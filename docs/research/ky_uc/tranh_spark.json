@@ -1,0 +1,57 @@
+[
+ {
+  "noi": "44",
+  "tep": "assets/ky_uc/kuc_nha_tho_con_ga.webp",
+  "mo_ta": "Nhà thờ Con Gà buổi sáng sương"
+ },
+ {
+  "noi": "52",
+  "tep": "assets/ky_uc/kuc_doi_cu.webp",
+  "mo_ta": "Đồi Cù nhìn xuống hồ Xuân Hương"
+ },
+ {
+  "noi": "24",
+  "tep": "assets/ky_uc/kuc_dinh_1.webp",
+  "mo_ta": "Dinh I giữa đồi thông"
+ },
+ {
+  "noi": "26",
+  "tep": "assets/ky_uc/kuc_dinh_3.webp",
+  "mo_ta": "Biệt điện Bảo Đại, vườn hoa trước sân"
+ },
+ {
+  "noi": "78",
+  "tep": "assets/ky_uc/kuc_lang_nguyen_huu_hao.webp",
+  "mo_ta": "Lăng Long Mỹ trên đồi thông"
+ },
+ {
+  "noi": "71",
+  "tep": "assets/ky_uc/kuc_domaine_de_marie.webp",
+  "mo_ta": "Domaine de Marie, trẻ đá banh trên dốc"
+ },
+ {
+  "noi": "57",
+  "tep": "assets/ky_uc/kuc_chua_linh_son.webp",
+  "mo_ta": "Chùa Linh Sơn, rồng và gác chuông"
+ },
+ {
+  "noi": "23",
+  "tep": "assets/ky_uc/kuc_buu_dien.webp",
+  "mo_ta": "Bưu điện, buồng điện thoại cửa xếp"
+ },
+ {
+  "noi": "Hồ Than Thở",
+  "tep": "assets/ky_uc/kuc_ho_than_tho.webp",
+  "mo_ta": "Hồ Than Thở, xe đạp bên lối mòn"
+ },
+ {
+  "noi": "53",
+  "tep": "assets/ky_uc/kuc_rap_hoa_binh.webp",
+  "mo_ta": "Rạp Hòa Bình, học trò xếp hàng mua vé"
+ },
+ {
+  "noi": "Thung lũng Tình Yêu",
+  "tep": "assets/ky_uc/kuc_thung_lung_tinh_yeu.webp",
+  "mo_ta": "Thung lũng Tình Yêu, picnic bên suối"
+ }
+]

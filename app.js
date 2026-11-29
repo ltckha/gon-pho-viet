@@ -1112,7 +1112,7 @@
       if (!start.moved && e.type === 'pointerup') {
         var r0 = khungSvg(), tx = start.x - r0.left, ty = start.y - r0.top;
         var gan = layer && layer.kind === 'duong' ? pins.filter(function (g) {
-          if (g._fixed) return false;
+          if (g._fixed || g._an) return false;          // ghim đang ẩn (nhường chỗ) không tính là chồng — trước đây chạm nhà thờ Con Gà bị phóng to thay vì mở thẻ
           var sx = g._x * view.s + view.x, sy = g._y * view.s + view.y - 17;
           return Math.hypot(sx - tx, sy - ty) < 26;
         }) : [];
@@ -1218,7 +1218,7 @@
     if (k.anh.length) h += '<div class="ku-anh">' + k.anh.map(function (a) {
       return '<figure><img class="ku-xem" loading="lazy" src="' + esc(a.src) + '" data-goc="' + esc(a.goc || '') + '" alt="' + esc(a.mo_ta) + '" onerror="var g=this.getAttribute(\'data-goc\');if(g&&this.src!==g){this.src=g}else{this.closest(\'figure\').remove()}">' +
         '<figcaption>' + esc(a.mo_ta) + '<br><span>' + esc([a.nam, a.tac_gia, a.giay_phep].filter(Boolean).join(' · ')) +
-        ' · <a href="' + esc(a.trang) + '" target="_blank" rel="noopener">Nguồn</a></span></figcaption></figure>';
+        (a.trang ? ' · <a href="' + esc(a.trang) + '" target="_blank" rel="noopener">Nguồn</a>' : '') + '</span></figcaption></figure>';
     }).join('') + '</div>';
     h += '<ul class="ku-dong">' + k.dong.map(function (d) {
       return '<li><details><summary>' + esc(d.d) + (d.cc ? ' <i class="chua-chac" title="mới một người kể / chưa chắc">?</i>' : '') + '</summary>' +

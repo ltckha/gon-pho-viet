@@ -1,4 +1,4 @@
-# Spark đợt 68: tranh "ký ức" Đà Lạt những năm 1960 cho 11 nơi chưa có ảnh xưa dùng được (29/11/2026)
+# Spark đợt 68: tranh "ký ức" Đà Lạt những năm 1960 cho 11 nơi chưa có ảnh xưa dùng được (29/11/2026) — ĐÃ GHÉP 29/11/2026 (11 tranh, cắt dấu ✦ góc dưới phải)
 
 Vẽ từ MÔ TẢ BẰNG LỜI theo tư liệu (docs/research/ky_uc), không đính kèm ảnh của ai. Trên thẻ ghi "Tranh vẽ lại (Spark)".
 Ghép (anh báo "xong 68"): tải về, xem tận mắt, thu nhỏ webp 720 px vào assets/ky_uc/, thêm vào ky_uc.json làm ảnh đầu thẻ có nhãn tranh vẽ.

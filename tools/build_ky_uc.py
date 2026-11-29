@@ -47,6 +47,11 @@ for x in json.load(open('docs/research/ky_uc/soat_anh_bao.json', encoding='utf-8
     if any(b['src'] == a['src'] for b in e['anh']): continue
     if str(x.get('nam', ''))[:4] > '1963': e['anh'].append(a)      # ảnh sau 1963 xếp sau
     else: e['anh'].insert(0, a)                                    # ảnh xưa hơn xếp trước
+# tranh ký ức Spark đợt 68 (vẽ từ mô tả bằng lời, không theo ảnh của ai) — ảnh đầu thẻ, ghi rõ là tranh vẽ lại
+for t in json.load(open('docs/research/ky_uc/tranh_spark.json', encoding='utf-8')):
+    e = so.get(t['noi']) or nhan.get(t['noi'])
+    if e and os.path.exists(t['tep']) and all(b['src'] != t['tep'] for b in e['anh']):
+        e['anh'].insert(0, {'src': t['tep'], 'goc': '', 'trang': '', 'nam': 'thập niên 1960', 'tac_gia': 'Tranh vẽ lại (Spark, đợt 68) theo tư liệu', 'giay_phep': '', 'mo_ta': t['mo_ta'], 've': 1})
 json.dump({'nguon': 'docs/research/ky_uc (nghiên cứu 28/11/2026)', 'so': so, 'nhan': nhan},
           open('data/lam-dong/da-lat/ky_uc.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('thẻ số:', len(so), '· nhãn:', sorted(nhan), '· ảnh hiện:', sum(len(e['anh']) for e in list(so.values()) + list(nhan.values())), '· bỏ ảnh chưa chắc:', bo)

@@ -682,6 +682,13 @@
       labels.appendChild(t);
       pointLbl.push({ el: t, x: px(p.lon), y: py(p.lat), n: p.ten.length + 2, minZ: p.loai in MINZ ? MINZ[p.loai] : 2.5, mid: mid });
     });
+    // nơi có ký ức mà bản đồ 1963 không in tên (thác Cam Ly, Thung lũng Tình Yêu): điểm chạm riêng, toạ độ OSM
+    Object.keys(KY_UC_NHAN).forEach(function (k) {
+      var e = KY_UC_NHAN[k]; if (e.lon === undefined || layer.sg) return;
+      var t = el('text', { x: px(e.lon), y: py(e.lat), 'class': 'lbl diem-1963 co-ky-uc', hidden: '', 'data-ku': k }, '◆ ' + k + ' 💭');
+      labels.appendChild(t);
+      pointLbl.push({ el: t, x: px(e.lon), y: py(e.lat), n: k.length + 4, minZ: 1.6, mid: false });
+    });
     // điểm cao độ in trên bản đồ (mét so với mực biển) — chỉ hiện khi phóng gần
     (data.do_cao || []).forEach(function (p) {
       var t = el('text', { x: px(p.lon), y: py(p.lat), 'class': 'lbl cao63', hidden: '' }, '• ' + p.m);

@@ -4,6 +4,8 @@ trang xem thử chặn ảnh lấy từ trang khác), luôn kèm tác giả + gi
 Bỏ ảnh đánh dấu chưa chắc đúng nơi. Ghép: so_1963 (+ so_khac) → thẻ công trình; nơi không số → tên nhãn trên bản đồ 1963 (NHAN).
 Chạy: python3 tools/build_ky_uc.py"""
 import json, glob, re, os, hashlib, urllib.parse
+# nơi không có tên in trên bản đồ 1963: điểm chạm riêng, toạ độ OpenStreetMap (Nominatim, 29/11/2026)
+DIEM = {'Thác Cam Ly': (108.4204763, 11.9418516), 'Thung lũng Tình Yêu': (108.4499229, 11.9781853)}
 NHAN = {'Hồ Xuân Hương': 'Hồ Xuân Hương', 'Hồ Than Thở': 'Hồ Than Thở', 'Hồ Chiến Thắng': 'Hồ Mê Linh', 'Ấp Ánh Sáng': 'Ấp Ánh Sáng',
         'Trại Hầm': 'Ấp Đa Lợi (Trại Hầm)', 'Khu Hòa Bình': 'Khu Hòa Bình'}
 def thu_nho(u):
@@ -33,6 +35,16 @@ for f in sorted(glob.glob('docs/research/ky_uc/nhom_*.json')):
         else:
             for k, v in NHAN.items():
                 if p['ten'].startswith(k) or k in p['ten'][:len(k) + 2]: nhan[v] = e; break
+            else:
+                for k, (lo, la) in DIEM.items():
+                    if p['ten'].startswith(k): e['lon'], e['lat'] = lo, la; nhan[k] = e
+# ảnh tự do tìm thêm khi soát ảnh báo (docs/research/ky_uc/soat_anh_bao.json; cắt từ tuần báo Indochine 1941–43, ảnh 1919, INHA 1929)
+for x in json.load(open('docs/research/ky_uc/soat_anh_bao.json', encoding='utf-8')):
+    if x.get('ket_luan') != 'dung_duoc' or not x.get('tep') or not os.path.exists(x['tep']): continue
+    e = so.get(str(x['so_1963'])) if x.get('so_1963') else next((nhan[v] for k, v in list(NHAN.items()) + [(q, q) for q in DIEM] if x['noi'].startswith(k) and v in nhan), None)
+    if not e: print('chưa có chỗ hiện:', x['noi']); continue
+    a = {'src': x['tep'], 'goc': '', 'trang': x['trang'], 'nam': x.get('nam', ''), 'tac_gia': x.get('tac_gia', ''), 'giay_phep': x.get('giay_phep', ''), 'mo_ta': x.get('mo_ta', '')}
+    if all(b['src'] != a['src'] for b in e['anh']): e['anh'].insert(0, a)
 json.dump({'nguon': 'docs/research/ky_uc (nghiên cứu 28/11/2026)', 'so': so, 'nhan': nhan},
           open('data/lam-dong/da-lat/ky_uc.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('thẻ số:', len(so), '· nhãn:', sorted(nhan), '· ảnh hiện:', sum(len(e['anh']) for e in list(so.values()) + list(nhan.values())), '· bỏ ảnh chưa chắc:', bo)

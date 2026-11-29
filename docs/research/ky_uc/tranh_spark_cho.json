@@ -1,0 +1,206 @@
+[
+ {
+  "dot": 69,
+  "noi": "6",
+  "ten": "kuc_cho_da_lat",
+  "mo_ta": "chợ Đà Lạt mới xây năm 1960"
+ },
+ {
+  "dot": 69,
+  "noi": "Khu Hòa Bình",
+  "ten": "kuc_khu_hoa_binh",
+  "mo_ta": "khu phố chợ cũ trên đồi"
+ },
+ {
+  "dot": 69,
+  "noi": "Hồ Xuân Hương",
+  "ten": "kuc_ho_xuan_huong",
+  "mo_ta": "hồ lớn giữa thành phố"
+ },
+ {
+  "dot": 69,
+  "noi": "66",
+  "ten": "kuc_thuy_ta",
+  "mo_ta": "nhà hàng trên mặt hồ hình tròn dẹt màu trắng"
+ },
+ {
+  "dot": 69,
+  "noi": "3",
+  "ten": "kuc_palace",
+  "mo_ta": "khách sạn lớn kiểu Pháp màu trắng kem nhiều tầng trên đồi nhìn xuống hồ"
+ },
+ {
+  "dot": 69,
+  "noi": "2",
+  "ten": "kuc_du_parc",
+  "mo_ta": "khách sạn kiểu Pháp ba tầng vừa phải"
+ },
+ {
+  "dot": 69,
+  "noi": "34",
+  "ten": "kuc_toa_thi_chanh",
+  "mo_ta": "toà nhà hành chính kiểu Pháp hai tầng màu vàng trên phố"
+ },
+ {
+  "dot": 69,
+  "noi": "54",
+  "ten": "kuc_thu_vien",
+  "mo_ta": "biệt thự cũ làm thư viện giữa vườn cỏ"
+ },
+ {
+  "dot": 69,
+  "noi": "105",
+  "ten": "kuc_ga_da_lat",
+  "mo_ta": "nhà ga Đà Lạt với ba mái nhọn hình răng cưa cao"
+ },
+ {
+  "dot": 69,
+  "noi": "75",
+  "ten": "kuc_cau_lac_bo_the_thao",
+  "mo_ta": "câu lạc bộ thể thao ven hồ"
+ },
+ {
+  "dot": 69,
+  "noi": "76",
+  "ten": "kuc_san_van_dong",
+  "mo_ta": "sân vận động nhỏ bên hồ"
+ },
+ {
+  "dot": 70,
+  "noi": "102",
+  "ten": "kuc_lycee_yersin",
+  "mo_ta": "trường trung học kiểu Pháp màu vàng với tháp chuông cao hình chóp nhọn"
+ },
+ {
+  "dot": 70,
+  "noi": "103",
+  "ten": "kuc_petit_lycee",
+  "mo_ta": "trường tiểu học kiểu Pháp nhỏ giữa rừng thông"
+ },
+ {
+  "dot": 70,
+  "noi": "86",
+  "ten": "kuc_couvent_des_oiseaux",
+  "mo_ta": "trường nữ học của các nữ tu"
+ },
+ {
+  "dot": 70,
+  "noi": "79",
+  "ten": "kuc_adran",
+  "mo_ta": "trường nam sinh của các sư huynh bên rừng thông"
+ },
+ {
+  "dot": 70,
+  "noi": "80",
+  "ten": "kuc_bui_thi_xuan",
+  "mo_ta": "trường nữ trung học"
+ },
+ {
+  "dot": 70,
+  "noi": "101",
+  "ten": "kuc_tran_hung_dao",
+  "mo_ta": "trường nam trung học trên đồi"
+ },
+ {
+  "dot": 70,
+  "noi": "81",
+  "ten": "kuc_vien_dai_hoc",
+  "mo_ta": "khuôn viên viện đại học giữa đồi thông"
+ },
+ {
+  "dot": 70,
+  "noi": "73",
+  "ten": "kuc_saint_paul",
+  "mo_ta": "tu viện và trường nữ tu kiểu Pháp khuất sau rừng thông"
+ },
+ {
+  "dot": 70,
+  "noi": "70",
+  "ten": "kuc_dong_chua_cuu_the",
+  "mo_ta": "tu viện lớn bằng đá xám năm tầng giữa rừng thông"
+ },
+ {
+  "dot": 70,
+  "noi": "69",
+  "ten": "kuc_tin_lanh",
+  "mo_ta": "nhà thờ Tin Lành nhỏ mái nhọn trên con dốc"
+ },
+ {
+  "dot": 70,
+  "noi": "56",
+  "ten": "kuc_chua_linh_quang",
+  "mo_ta": "ngôi chùa nhỏ mái cong gắn rồng"
+ },
+ {
+  "dot": 71,
+  "noi": "25",
+  "ten": "kuc_dinh_2",
+  "mo_ta": "dinh thự kiểu Pháp ốp đá xám trên đồi thông rộng"
+ },
+ {
+  "dot": 71,
+  "noi": "18",
+  "ten": "kuc_dinh_thi_truong",
+  "mo_ta": "toà dinh trắng trên ngọn đồi cao nhất trung tâm"
+ },
+ {
+  "dot": 71,
+  "noi": "87",
+  "ten": "kuc_pasteur",
+  "mo_ta": "viện nghiên cứu kiểu Pháp hai tầng màu vàng nhạt"
+ },
+ {
+  "dot": 71,
+  "noi": "39",
+  "ten": "kuc_nguyen_tu_luc",
+  "mo_ta": "toà nhà lò phản ứng hình tròn mái bằng hiện đại"
+ },
+ {
+  "dot": 71,
+  "noi": "84",
+  "ten": "kuc_vo_bi",
+  "mo_ta": "trường quân sự trên đồi rộng"
+ },
+ {
+  "dot": 71,
+  "noi": "83",
+  "ten": "kuc_dai_hoc_quan_su",
+  "mo_ta": "dãy nhà trường quân sự cạnh đồi thông"
+ },
+ {
+  "dot": 71,
+  "noi": "104",
+  "ten": "kuc_san_bay_cam_ly",
+  "mo_ta": "sân bay nhỏ trên đồi"
+ },
+ {
+  "dot": 71,
+  "noi": "106",
+  "ten": "kuc_nha_may_dien",
+  "mo_ta": "nhà máy điện nhỏ kiểu xưa xây gạch cạnh dòng suối"
+ },
+ {
+  "dot": 71,
+  "noi": "Thác Cam Ly",
+  "ten": "kuc_thac_cam_ly",
+  "mo_ta": "thác nước nhiều tầng đá đổ xuống hồ nhỏ giữa rừng thông"
+ },
+ {
+  "dot": 71,
+  "noi": "Hồ Mê Linh",
+  "ten": "kuc_ho_me_linh",
+  "mo_ta": "hồ nước nhỏ xanh giữa đồi thông vắng"
+ },
+ {
+  "dot": 71,
+  "noi": "Ấp Ánh Sáng",
+  "ten": "kuc_ap_anh_sang",
+  "mo_ta": "xóm 36 căn nhà nhỏ giống hệt nhau xếp hàng trên sườn đồi"
+ },
+ {
+  "dot": 71,
+  "noi": "Ấp Đa Lợi (Trại Hầm)",
+  "ten": "kuc_trai_ham",
+  "mo_ta": "ga xe lửa núi nhỏ giữa đồi thông"
+ }
+]

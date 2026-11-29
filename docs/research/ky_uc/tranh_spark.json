@@ -83,5 +83,60 @@
   "noi": "6",
   "tep": "assets/ky_uc/kuc_cho_da_lat.webp",
   "mo_ta": "Chợ Đà Lạt mới, hai cầu thang có bồn nước, sáng sớm"
+ },
+ {
+  "noi": "102",
+  "tep": "assets/ky_uc/kuc_lycee_yersin.webp",
+  "mo_ta": "Trường Yersin, tháp chuông, học trò áo len"
+ },
+ {
+  "noi": "103",
+  "tep": "assets/ky_uc/kuc_petit_lycee.webp",
+  "mo_ta": "Petit Lycée, giám thị soát áo len buổi sáng"
+ },
+ {
+  "noi": "86",
+  "tep": "assets/ky_uc/kuc_couvent_des_oiseaux.webp",
+  "mo_ta": "Couvent des Oiseaux, nữ sinh đi thành hàng"
+ },
+ {
+  "noi": "79",
+  "tep": "assets/ky_uc/kuc_adran.webp",
+  "mo_ta": "Trường Adran, sân bóng rổ"
+ },
+ {
+  "noi": "80",
+  "tep": "assets/ky_uc/kuc_bui_thi_xuan.webp",
+  "mo_ta": "Bùi Thị Xuân, nữ sinh áo dài tan trường"
+ },
+ {
+  "noi": "101",
+  "tep": "assets/ky_uc/kuc_tran_hung_dao.webp",
+  "mo_ta": "Trần Hưng Đạo, giờ đá banh"
+ },
+ {
+  "noi": "81",
+  "tep": "assets/ky_uc/kuc_vien_dai_hoc.webp",
+  "mo_ta": "Viện Đại học, ngày mở cửa trên bãi cỏ"
+ },
+ {
+  "noi": "73",
+  "tep": "assets/ky_uc/kuc_saint_paul.webp",
+  "mo_ta": "Tu viện Saint Paul sau rừng thông"
+ },
+ {
+  "noi": "70",
+  "tep": "assets/ky_uc/kuc_dong_chua_cuu_the.webp",
+  "mo_ta": "Dòng Chúa Cứu Thế, tu viện đá trong sương"
+ },
+ {
+  "noi": "69",
+  "tep": "assets/ky_uc/kuc_tin_lanh.webp",
+  "mo_ta": "Nhà thờ Tin Lành trên dốc"
+ },
+ {
+  "noi": "56",
+  "tep": "assets/ky_uc/kuc_chua_linh_quang.webp",
+  "mo_ta": "Chùa Linh Quang buổi sớm"
  }
 ]

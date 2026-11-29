@@ -53,5 +53,35 @@
   "noi": "Thung lũng Tình Yêu",
   "tep": "assets/ky_uc/kuc_thung_lung_tinh_yeu.webp",
   "mo_ta": "Thung lũng Tình Yêu, picnic bên suối"
+ },
+ {
+  "noi": "Khu Hòa Bình",
+  "tep": "assets/ky_uc/kuc_khu_hoa_binh.webp",
+  "mo_ta": "Khu Hòa Bình chiều lạnh, bắp nướng, xe đậu rang"
+ },
+ {
+  "noi": "Hồ Xuân Hương",
+  "tep": "assets/ky_uc/kuc_ho_xuan_huong.webp",
+  "mo_ta": "Hồ Xuân Hương, thuyền buồm, cậu bé câu cá"
+ },
+ {
+  "noi": "66",
+  "tep": "assets/ky_uc/kuc_thuy_ta.webp",
+  "mo_ta": "Thủy Tạ trên hồ, thuyền dưới sàn"
+ },
+ {
+  "noi": "3",
+  "tep": "assets/ky_uc/kuc_palace.webp",
+  "mo_ta": "Palace sáng sớm, sương phủ hồ"
+ },
+ {
+  "noi": "2",
+  "tep": "assets/ky_uc/kuc_du_parc.webp",
+  "mo_ta": "Du Parc, ăng-ten đài phát thanh trên mái"
+ },
+ {
+  "noi": "6",
+  "tep": "assets/ky_uc/kuc_cho_da_lat.webp",
+  "mo_ta": "Chợ Đà Lạt mới, hai cầu thang có bồn nước, sáng sớm"
  }
 ]

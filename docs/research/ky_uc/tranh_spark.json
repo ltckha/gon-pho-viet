@@ -198,5 +198,30 @@
   "noi": "Ấp Đa Lợi (Trại Hầm)",
   "tep": "assets/ky_uc/kuc_trai_ham.webp",
   "mo_ta": "Ga Trại Hầm, phiên chợ bên đường ray"
+ },
+ {
+  "noi": "34",
+  "tep": "assets/ky_uc/kuc_toa_thi_chanh.webp",
+  "mo_ta": "Tòa Thị Chánh, cột cờ, buổi chiều mưa phùn"
+ },
+ {
+  "noi": "54",
+  "tep": "assets/ky_uc/kuc_thu_vien.webp",
+  "mo_ta": "Thư viện, đèn vàng bên cửa sổ trong sương"
+ },
+ {
+  "noi": "105",
+  "tep": "assets/ky_uc/kuc_ga_da_lat.webp",
+  "mo_ta": "Ga Đà Lạt, chuyển rau lên toa xe lửa hơi nước"
+ },
+ {
+  "noi": "75",
+  "tep": "assets/ky_uc/kuc_cau_lac_bo_the_thao.webp",
+  "mo_ta": "Sân quần vợt câu lạc bộ thể thao ven hồ"
+ },
+ {
+  "noi": "76",
+  "tep": "assets/ky_uc/kuc_san_van_dong.webp",
+  "mo_ta": "Sân vận động bên hồ, trẻ con đá banh ngoài sân"
  }
 ]

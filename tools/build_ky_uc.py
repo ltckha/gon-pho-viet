@@ -39,12 +39,14 @@ for f in sorted(glob.glob('docs/research/ky_uc/nhom_*.json')):
                 for k, (lo, la) in DIEM.items():
                     if p['ten'].startswith(k): e['lon'], e['lat'] = lo, la; nhan[k] = e
 # ảnh tự do tìm thêm khi soát ảnh báo (docs/research/ky_uc/soat_anh_bao.json; cắt từ tuần báo Indochine 1941–43, ảnh 1919, INHA 1929)
-for x in json.load(open('docs/research/ky_uc/soat_anh_bao.json', encoding='utf-8')):
+for x in json.load(open('docs/research/ky_uc/soat_anh_bao.json', encoding='utf-8')) + [dict(y, ket_luan='dung_duoc') for y in json.load(open('docs/research/ky_uc/anh_sau_1963.json', encoding='utf-8')) if y.get('tep') and not y.get('chua_chac')]:
     if x.get('ket_luan') != 'dung_duoc' or not x.get('tep') or not os.path.exists(x['tep']): continue
     e = so.get(str(x['so_1963'])) if x.get('so_1963') else next((nhan[v] for k, v in list(NHAN.items()) + [(q, q) for q in DIEM] if x['noi'].startswith(k) and v in nhan), None)
     if not e: print('chưa có chỗ hiện:', x['noi']); continue
     a = {'src': x['tep'], 'goc': '', 'trang': x['trang'], 'nam': x.get('nam', ''), 'tac_gia': x.get('tac_gia', ''), 'giay_phep': x.get('giay_phep', ''), 'mo_ta': x.get('mo_ta', '')}
-    if all(b['src'] != a['src'] for b in e['anh']): e['anh'].insert(0, a)
+    if any(b['src'] == a['src'] for b in e['anh']): continue
+    if str(x.get('nam', ''))[:4] > '1963': e['anh'].append(a)      # ảnh sau 1963 xếp sau
+    else: e['anh'].insert(0, a)                                    # ảnh xưa hơn xếp trước
 json.dump({'nguon': 'docs/research/ky_uc (nghiên cứu 28/11/2026)', 'so': so, 'nhan': nhan},
           open('data/lam-dong/da-lat/ky_uc.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('thẻ số:', len(so), '· nhãn:', sorted(nhan), '· ảnh hiện:', sum(len(e['anh']) for e in list(so.values()) + list(nhan.values())), '· bỏ ảnh chưa chắc:', bo)

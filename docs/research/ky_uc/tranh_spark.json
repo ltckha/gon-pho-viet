@@ -138,5 +138,65 @@
   "noi": "56",
   "tep": "assets/ky_uc/kuc_chua_linh_quang.webp",
   "mo_ta": "Chùa Linh Quang buổi sớm"
+ },
+ {
+  "noi": "25",
+  "tep": "assets/ky_uc/kuc_dinh_2.webp",
+  "mo_ta": "Dinh II trên đồi thông"
+ },
+ {
+  "noi": "18",
+  "tep": "assets/ky_uc/kuc_dinh_thi_truong.webp",
+  "mo_ta": "Dinh Thị trưởng trên đồi cao"
+ },
+ {
+  "noi": "87",
+  "tep": "assets/ky_uc/kuc_pasteur.webp",
+  "mo_ta": "Viện Pasteur giữa rừng thông"
+ },
+ {
+  "noi": "39",
+  "tep": "assets/ky_uc/kuc_nguyen_tu_luc.webp",
+  "mo_ta": "Lò nguyên tử mái tròn giữa rừng thông"
+ },
+ {
+  "noi": "84",
+  "tep": "assets/ky_uc/kuc_vo_bi.webp",
+  "mo_ta": "Trường Võ bị, sân tập dưới chân đồi"
+ },
+ {
+  "noi": "83",
+  "tep": "assets/ky_uc/kuc_dai_hoc_quan_su.webp",
+  "mo_ta": "Trường Đại học Quân sự, giờ tập hàng"
+ },
+ {
+  "noi": "104",
+  "tep": "assets/ky_uc/kuc_san_bay_cam_ly.webp",
+  "mo_ta": "Sân bay Cam Ly, máy bay đậu trên đồi"
+ },
+ {
+  "noi": "106",
+  "tep": "assets/ky_uc/kuc_nha_may_dien.webp",
+  "mo_ta": "Nhà máy điện cạnh dòng suối"
+ },
+ {
+  "noi": "Thác Cam Ly",
+  "tep": "assets/ky_uc/kuc_thac_cam_ly.webp",
+  "mo_ta": "Ngồi chơi bên thác Cam Ly"
+ },
+ {
+  "noi": "Hồ Mê Linh",
+  "tep": "assets/ky_uc/kuc_ho_me_linh.webp",
+  "mo_ta": "Hồ Mê Linh vắng giữa đồi thông"
+ },
+ {
+  "noi": "Ấp Ánh Sáng",
+  "tep": "assets/ky_uc/kuc_ap_anh_sang.webp",
+  "mo_ta": "Ấp Ánh Sáng, dãy nhà gỗ bên suối"
+ },
+ {
+  "noi": "Ấp Đa Lợi (Trại Hầm)",
+  "tep": "assets/ky_uc/kuc_trai_ham.webp",
+  "mo_ta": "Ga Trại Hầm, phiên chợ bên đường ray"
  }
 ]

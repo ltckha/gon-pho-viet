@@ -95,6 +95,19 @@
      "khong_ro_cho": false
     },
     {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ho_xuan_huong_1930_humazur_10140.webp",
+     "nam": "1930",
+     "nam_so": "1930",
+     "thay_gi": "Ảnh máy bay chụp xiên: hồ dài bên phải, đường đắp thẳng chạy qua đầu hồ; toà nhà trắng lớn trên đồi phía sau (nhiều khả năng Langbian Palace), nhà và đường rải rác, đồi rừng xa.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/10140",
+     "tac_gia": "Aéronautique militaire (Escadrille n°2)",
+     "co": "1280×906",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ho_xuan_huong_1937_annam_dalat_le_lac_artificiel_pp0210079.webp",
      "nam": "1937–1938",
      "nam_so": "1937",
@@ -104,6 +117,19 @@
      "trang": "https://commons.wikimedia.org/wiki/File:Annam._Dalat._Le_lac_artificiel_(PP0210079).jpg",
      "do_phan_giai_goc": "1900×1175",
      "co": "1280×792",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ho_xuan_huong_1943_humazur_29846.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Tranh vẽ (không phải ảnh chụp) đăng đầu bài 'Dalat' của A. Berjoan, chú thích 'Le Dalat actuel – vue sur le lac de la terrasse du Langbian Palace': đồi thông, dải mặt hồ sáng giữa tranh, phố nhà bên kia, núi phía xa.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29846",
+     "tac_gia": null,
+     "co": "1280×863",
+     "loai": "ban_ve",
      "khong_ro_cho": false
     },
     {
@@ -291,6 +317,19 @@
      "do_phan_giai_goc": "962×687",
      "co": "960×686",
      "khong_ro_cho": true
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_cho_da_lat_cu_1942_humazur_29774.webp",
+     "nam": "1942",
+     "nam_so": "1942",
+     "thay_gi": "Bìa tuần báo Indochine n°114 (5/11/1942) 'Le marché de Dalat': mặt tiền chợ bê tông có phù điêu tròn trên cổng, tháp đồng hồ cao bên phải; xe ngựa, người đội mũ cối, nón lá trước chợ.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29774",
+     "tac_gia": "Young",
+     "co": "1144×1280",
+     "loai": "anh",
+     "khong_ro_cho": false
     },
     {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_cho_da_lat_2003_dalat_blick_von_der_grossen_treppe_auf_d.webp",
@@ -941,7 +980,34 @@
     }
    ],
    "chuyen_ke": null,
-   "anh": []
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_dinh_ii_1943_humazur_30017_1.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "'Vue sur les jardins': dinh trắng mái bằng, dãy vòm cuốn bên trái, thông lớn và vườn cỏ, bậc thềm phía trước.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30017",
+     "tac_gia": "Hesbay",
+     "co": "771×481",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_dinh_ii_1943_humazur_30017_2.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "'Le grand salon, côté hall': phòng khách lớn, ghế bành, đèn bình lớn, bình phong sơn mài bên trái, cầu thang và cửa kính cao phía sau.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30017",
+     "tac_gia": "Hesbay (trang trí: P. Foinet)",
+     "co": "771×533",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ]
   },
   {
    "id": "dinh_iii",
@@ -1710,7 +1776,73 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_khach_san_dalat_palace_1943_humazur_29853_1.webp",
+     "nam": "1942–1943 (trước đợt sửa)",
+     "nam_so": "1942",
+     "thay_gi": "'Avant les travaux': mặt tiền chính Palace kiểu cũ trước khi sửa, bảng chữ LANGBIAN PALACE trên đỉnh, ban công lan can, dây leo phủ cổng, bậc thang lớn phía trước.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29853",
+     "tac_gia": "Loan (Dalat)",
+     "co": "712×1280",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_khach_san_dalat_palace_1943_humazur_29853_4.webp",
+     "nam": "1942–1943 (trước đợt sửa)",
+     "nam_so": "1942",
+     "thay_gi": "Góc Palace nhìn chéo khi chưa sửa: mặt nhà nhiều trang trí, dây leo, cột đèn, cây trước nhà; bên phải có nhà nhỏ mái dốc và bậc thang.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29853",
+     "tac_gia": "Loan (Dalat)",
+     "co": "1280×920",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_khach_san_dalat_palace_1943_humazur_29853_2.webp",
+     "nam": "1943 (đầu tháng 1)",
+     "nam_so": "1943",
+     "thay_gi": "Đang sửa đầu tháng 1/1943: mặt tiền đã bỏ trang trí cũ, giàn giáo gỗ trước nhà, bậc thang phía trước.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29853",
+     "tac_gia": "Hesbay",
+     "co": "1124×1191",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_khach_san_dalat_palace_1943_humazur_29853_3.webp",
+     "nam": "1943 (đầu tháng 1)",
+     "nam_so": "1943",
+     "thay_gi": "Đang sửa đầu tháng 1/1943, nhìn chéo từ dưới dốc: các khối nhà đã trát phẳng, giàn giáo và cầu thang gỗ. Góc trái dưới bị ảnh khác che trên trang nên đã cắt phần đó.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29853",
+     "tac_gia": "Hesbay",
+     "co": "933×1280",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_khach_san_dalat_palace_1943_humazur_29872.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Bản vẽ phối cảnh (không phải ảnh chụp) mặt tiền Palace sau khi sửa, nhìn từ phía hồ: khối nhà phẳng ba tầng, chữ LANGBIAN-PALACE trên sảnh, bậc thang và bồn nước chạy xuống dốc.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29872",
+     "tac_gia": null,
+     "co": "1280×557",
+     "loai": "ban_ve",
+     "khong_ro_cho": false
+    }
+   ],
    "slug_pho": "tran-phu"
   },
   {
@@ -2443,7 +2575,47 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_lycee_yersin_1942_humazur_29690_1.webp",
+     "nam": "1942",
+     "nam_so": "1942",
+     "thay_gi": "Ảnh chụp chéo góc (báo đặt nghiêng): dãy nhà cong nhiều tầng uốn vòng, tháp chuông mái nhọn; góc phải dưới có một toà nhà mái dốc thấp.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29690",
+     "tac_gia": "Hesbay",
+     "co": "1280×1227",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_lycee_yersin_1942_humazur_29690_2.webp",
+     "nam": "1942",
+     "nam_so": "1942",
+     "thay_gi": "Mặt dãy nhà cong ba tầng, tầng trệt cửa vòm, chân tháp chuông bên phải; hàng thông non trước sân. Phần trên ảnh bị ảnh kia che trên trang báo nên đã cắt bỏ.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29690",
+     "tac_gia": "Hesbay",
+     "co": "1280×893",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_lycee_yersin_1943_humazur_29853.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Bìa Indochine n°128 (11/2/1943): dãy nhà cong nhiều vòm cuốn gạch nhìn từ dưới lên, tháp chuông mái nhọn phía sau.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29853",
+     "tac_gia": "Hesbay",
+     "co": "1273×1280",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "slug_pho": "yersin"
   },
   {
@@ -3301,7 +3473,21 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_deo_prenn_1943_humazur_30026.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Bản đồ phác 'Variante de Prenn (R.C. 20)': tuyến đường mới (nét đậm) từ Km 290+043 gần thác (Cascade) lên Km 298+568 gần ga Đà Lạt, chạy song song đường cũ số 20 qua Xuân Hòa, dọc suối Prenn; ghi điểm A, B, C, D.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30026",
+     "tac_gia": null,
+     "co": "919×1280",
+     "loai": "ban_do",
+     "khong_ro_cho": false
+    }
+   ],
    "slug_pho": "prenn"
   },
   {
@@ -3824,7 +4010,21 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_lang_biang_1919_humazur_6286.webp",
+     "nam": "1917–1919",
+     "nam_so": "1917",
+     "thay_gi": "Thung lũng ruộng bậc vùng Đankia, xa xa đỉnh núi (khớp dáng Lang Biang); mấy thân thông lớn tiền cảnh, một người đàn ông đứng cạnh gốc thông.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/6286",
+     "tac_gia": "Tétart, René",
+     "co": "1280×903",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "slug_pho": "lang-biang"
   },
   {

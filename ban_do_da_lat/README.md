@@ -61,6 +61,15 @@ Nguồn: OpenStreetMap, tải ngày 25/11/2026, giấy phép ODbL. Ranh giới p
 | thai_phien | 959 × 1271 | 108,4711–108,4932 | 11,9646–11,9932 |
 | van_thanh | 1688 × 976 | 108,3948–108,4335 | 11,9344–11,9564 |
 
+## chuyen_xua/ (chuyện kể + ảnh mọi thời kỳ)
+
+| File | Là gì |
+|---|---|
+| `stories_old_photos.json` | Mỗi nơi (`noi[]`): tên nay / tên cũ, `lat`, `lon` (WGS84, sai số ước `sai_so_m`, chưa đo tại chỗ), `cau_ngan[]` (câu ngắn có nguồn, `do_chac`), `chuyen_ke` (tiêu đề, câu mở khi xe tới gần, bài kể ~250 chữ, nguồn, `ngay_kiem`, `chua_chac`), `anh[]` (ảnh), `slug_pho` (trang nơi trên bản đồ nay), `the_1963` (thẻ trên bản đồ 1963). |
+| `anh/photo_<nơi>_<năm>_<tên file gốc>.webp` | Ảnh thật, chỉ phạm vi công cộng / CC (Wikimedia Commons), rộng tối đa 1280 điểm ảnh. Năm, giấy phép, link gốc, "trong ảnh thấy gì", góc chụp ghi trong JSON. `khong_ro_cho: true` = ảnh phố Đà Lạt xưa, không được nói là ảnh của nơi đó. |
+
+Nguồn: phiên Nghiên cứu ngoài (Ecosystem-Hub `docs/research/2026-12-02_dalat_*`, chép ở `docs/research/chuyen_xua/`) và chuyện từng phố `docs/research/chuyen_pho/<slug>.json` (viết theo `HUONG_DAN.md`). Dựng lại: `python3 tools/build_chuyen_xua.py [<Ecosystem-Hub>/docs/research]` rồi `python3 tools/build_ky_uc.py`.
+
 ## Không nằm ở đây
 - Hình mốc dùng chung cho cả bản đồ Việt Nam và Lâm Đồng (hồ, dinh, chợ hiện nay…): `assets/vn/moc_*.webp`. Cũng là tranh AI.
 - Tranh đầu phố, hình món ăn của trang phố: `assets/dau_pho/`, `assets/bt/`.

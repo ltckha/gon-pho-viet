@@ -1,4 +1,4 @@
-# Gọn Phố Việt — sổ tay cho Claude
+# Gọn Phố Việt — sổ tay cho Claude (phiên "Bản đồ Đà Lạt")
 
 Bản đồ phố Việt Nam cho điện thoại: tên đường thật (OpenStreetMap), địa giới mới từ 1/7/2025.
 Tầng: Việt Nam (34 tỉnh/thành) → tỉnh (xã/phường) → đường → phố & địa điểm. Bắt đầu: Lâm Đồng · Đà Lạt.
@@ -13,6 +13,9 @@ Người dùng: anh Kha. Lộ trình (Artifact): https://claude.ai/artifact/U8sJ
 - Nhờ Spark (Gemini) vẽ: soạn 1 khối để anh dán theo mẫu của game: "Vẽ tiếp đợt N… nét vẽ y hệt <đợt trước>" · quy cách (cỡ, nền, không chữ) · danh sách đánh số `tên_file: mô tả` · dòng cuối "Lưu lên Google Drive vào Spark/Inbox/Game_ve_thu/dotN_<tên>/, đúng tên file trên (.png)." (Spark tự lưu được; không bắt Spark mở Drive xem mẫu). Số đợt đánh chung với game. **Anh báo "xong N" là tự làm luôn, không hỏi lại**: `python3 -I tools/lay_spark.py N <thư mục tạm>` (thư mục mẹ `Game_ve_thu` đã mở link xem từ 26/11 nên KHÔNG cần gọi công cụ chia sẻ Drive nữa — anh không muốn bấm cho phép mỗi đợt), soát hình, thu nhỏ webp, ghép, kiểm thử, đăng bản xem thử.
 - Kho game `ltckha/giang-ho-ai` chỉ đọc, không sửa. Thấy game ghi sai thì báo anh để phiên game sửa.
 - Tên brand viết đầy đủ. Không dùng chữ "ASMR".
+
+- **Phiên "Bản đồ Đà Lạt"** (anh Kha 02/12, luật 1–2 Ecosystem-Hub `docs/SHARED_RULES.md`): nhà duy nhất dữ liệu địa điểm Đà Lạt (bản đồ 1963 + nay, chuyện xưa và nay, ảnh mọi thời kỳ, điểm tham quan, ăn uống). Tự tìm tài liệu, ảnh, viết chuyện, rà quán / điểm ~1 lần / tháng; mỗi chuyện / ảnh / điểm ghi nguồn + ngày kiểm, không nguồn thì "chưa chắc". Tự đẩy (quét bí mật trước, `git add` từng file, cấm `git add -A`); việc dở ở nhánh `claude/ban-do-xua`, chạy ổn mới gộp `main`. Thực thi · Xưởng video chỉ đọc `main`.
+- Chuyện + ảnh: `ban_do_da_lat/chuyen_xua/stories_old_photos.json` (`tools/build_chuyen_xua.py`), hiện ở mục "📖 Nghe kể" trang từng nơi và thẻ Ký ức 1963. Wikimedia chặn tải ảnh gốc (429): chỉ lấy bản thu nhỏ cỡ chuẩn 960 / 1280 (cỡ lạ như 800 bị từ chối); tên ảnh theo tên file gốc, KHÔNG theo thứ tự (02/12 ảnh nhận nhầm chú thích vì thế).
 
 ## Cấu trúc
 - `index.html`, `style.css`, `app.js` — trang tĩnh, không thư viện ngoài. Mỗi tầng khai báo trong `LAYERS` của `app.js`; địa chỉ `#lam-dong`, `#da-lat` để nút quay lại điện thoại dùng được.

@@ -40,16 +40,25 @@ Không ghi giá, giờ mở cửa, số sao hay lời nhận xét.
 - **Dinh I**: đóng 26/04/2024, rồi mở lại 15/06/2026 (SGGP, Báo Văn hoá). Trang `dinh-1` nếu ghi "đang đóng" thì phải sửa.
 - **Thác Cam Ly**: vẫn vào được nhưng vắng khách, nước ô nhiễm, có mùi (Báo Lâm Đồng 09/04/2026).
 - **Làng Cù Lần**: bị yêu cầu tạm dừng sau lũ quét 10/2023 (Tuổi Trẻ). Chưa thấy tin mở lại, dù bài 2025–2026 vẫn liệt kê.
-- **Nem nướng Bà Hùng**: nghi đã dời chỗ.
-  - mia, toplist, tatinta ghi 328 Phan Đình Phùng.
-  - vinwonders 07/2025 ghi 3 Trần Hưng Đạo.
-  - Điểm OSM "Nem Nuong Ba Hung" (sửa lần cuối 2020) cũng nằm ở đầu đường Trần Hưng Đạo.
-  - Kết quả tìm kiếm có trang Airbnb ghi "đóng cửa vĩnh viễn" (em chưa mở trang đó).
-- **Cung Tơ Chiều**: chỉ có bài VnExpress 2014. Lời bình trên Foody nói chủ định đóng năm 2021 (em chưa mở). OSM có điểm mới thêm 05/2024 ghi 27K Ngô Thì Sĩ. Chưa rõ còn mở hay không.
-- **Chùa Linh Quang**:
-  - bài mia 8 chùa ghi đường Hoàng Hoa Thám;
-  - điểm OSM nằm phía tây bắc, gần Hai Bà Trưng;
-  - một trang mia khác ghi 133 Hai Bà Trưng (em chỉ thấy ở tiêu đề kết quả tìm kiếm).
+- **Nem nướng Bà Hùng** (soát lại 02/12/2026): **không dời mà có nhiều cơ sở**, quán vẫn được giới thiệu 2025–2026.
+  - 328 Phan Đình Phùng (quán gốc): mia 2026, doimaydalat.vn 16/01/2026, lamdongtours.com 08/11/2026.
+  - 3 Trần Hưng Đạo: vinwonders 13/07/2025, doimaydalat 16/01/2026, mytour (cập nhật 15/11/2026). Điểm OSM "Nem Nuong Ba Hung" là cơ sở này.
+  - Khu quy hoạch Hoàng Văn Thụ: doimaydalat ghi số 52, lamdongtours ghi D51–D52 (gọi là cơ sở chính).
+  - Trang Airbnb "đóng cửa vĩnh viễn" mở ra là trang lỗi, không tính. Chưa có báo chính thống 2025–2026 viết riêng về quán.
+  - Link: https://doimaydalat.vn/top-8-quan-nem-nuong-da-lat/ · https://lamdongtours.com/am-thuc-da-lat/nem-nuong-da-lat/ · https://vinwonders.com/vi/wonderpedia/news/an-gi-o-da-lat/ · https://mytour.vn/vi/blog/bai-viet/bat-mi-top-5-quan-nem-nuong-chuan-vi-da-lat-mytour.html
+- **Cung Tơ Chiều** (soát lại 02/12/2026): **chưa chắc còn mở**.
+  - Lời bình Foody 23/02/2019 nói chủ "sẽ đóng cửa quán vào năm 2021"; bình luận Foody mới nhất 08/06/2019.
+  - Nhưng VTC News 17/04/2023 và trang Sở VHTTDL Lâm Đồng visitlamdong.vn 18/04/2023 (đăng lại cùng bài, tính 1 nguồn) vẫn tả quán có đêm nhạc cuối tuần → còn mở ít nhất đến 04/2023.
+  - Không tìm thấy báo 2024–2026. Bài mia 02/04/2025, mytour (cập nhật 15/11/2026) chỉ là bài giới thiệu chung, không chứng minh còn mở.
+  - Địa chỉ lệch: 27K Lê Hồng Phong (Foody, mia, mytour) / 1 Triệu Việt Vương (VTC 2023) / 27K Ngô Thì Sĩ (OSM 2024). Giữ toạ độ OSM, không ghi `dia_chi`.
+  - Link: https://vtcnews.vn/8-quan-ca-phe-nghe-nhac-da-lat-sieu-hut-khach-ar766293.html · https://visitlamdong.vn/vi/detailnews/?t=8-quan-ca-phe-nghe-nhac-da-lat-sieu-hut-khach&id=news_41085 · https://www.foody.vn/lam-dong/cung-to-chieu-cafe/binh-luan
+- **Chùa Linh Quang** (soát lại 02/12/2026): **133 Hai Bà Trưng** (đi hết đường Hai Bà Trưng, chùa bên trái), khớp điểm OSM.
+  - Nguồn: mia 10/03/2025, vinwonders 14/12/2025 (ghi phường Cam Ly), mytour. Câu "Hoàng Hoa Thám" trong bài mia 8 chùa nhiều khả năng là nhầm; đã bỏ "Linh Quang" khỏi mô tả đường Hoàng Hoa Thám.
+  - Năm lập còn lệch: mia 1931, vinwonders 1921 → ghi "1931?".
+  - Link: https://mia.vn/cam-nang-du-lich/chua-linh-quang-da-lat-13839 · https://vinwonders.com/vi/wonderpedia/news/chua-linh-quang-da-lat/
+- **Vườn thú ZooDoo** (soát lại 02/12/2026): tiểu khu 94A, Quốc lộ 27C (đường đi Nha Trang), xã Đạ Nhim cũ nay là Xã Lạc Dương, cách trung tâm ~32–40 km (mia 23/07/2026, vinwonders 17/07/2025, dalattrip).
+  - OSM không vẽ vườn thú (không có `tourism=zoo` quanh đó). Chỉ có node/4474545089 "zoodoo" (`amenity=cafe`, thêm 01/11/2016) nằm trên Quốc lộ 27C, Tu Póh — khớp địa chỉ, và ZooDoo có quán cà phê trong khu. Giữ làm toạ độ gần đúng, ghi `do_chac: "chưa chắc"` trong `toa_do`.
+  - Link: https://mia.vn/cam-nang-du-lich/cam-nang-tham-quan-vuon-thu-zoodoo-da-lat-21144 · https://vinwonders.com/vi/wonderpedia/news/vuon-thu-zoodoo-da-lat/ · https://www.dalattrip.com/zoodoo-zoo-and-cafe-in-dalat/
 - **Nhiều quán đổi số nhà giữa các bài** (đã ghi trong `ghi_chu`): Quán 33, Lẩu bò Quán Gỗ, Phở thố đá Chu Gia, Hủ tiếu Gia Cát, Bánh ướt chồng, Túi Mơ To.
 
 ## Đã loại, và lý do
@@ -77,10 +86,10 @@ Không ghi giá, giờ mở cửa, số sao hay lời nhận xét.
   - "Lẩu gà lá é Tao Ngộ" có 2 điểm vì là chuỗi.
 
 ## Cần người kiểm (đi ngang hoặc gọi hỏi)
-1. Nem nướng Bà Hùng: 328 Phan Đình Phùng hay 3 Trần Hưng Đạo, còn mở không.
-2. Cung Tơ Chiều: còn mở không.
+1. ~~Nem nướng Bà Hùng~~: xong 02/12 (nhiều cơ sở, xem trên).
+2. Cung Tơ Chiều: còn mở không — tra web chỉ tới 04/2023, vẫn cần đi ngang hoặc gọi hỏi.
 3. Làng Cù Lần: đã mở lại chưa.
-4. Chùa Linh Quang: ở Hoàng Hoa Thám hay Hai Bà Trưng.
-5. Vườn thú ZooDoo: điểm OSM ghi là quán cà phê "zoodoo", cần soát có đúng cổng vườn thú không.
+4. ~~Chùa Linh Quang~~: xong 02/12 (133 Hai Bà Trưng).
+5. Vườn thú ZooDoo: toạ độ OSM là điểm quán cà phê trong khu; nếu có người đi thì soát vị trí cổng.
 6. Các nơi `con_hoat_dong: null`: phần lớn chắc còn (Bảo tàng Lâm Đồng, chùa Linh Sơn, Ga Trại Mát, Crazy House…) nhưng chưa có bài 2025–2026 trong các nguồn đã mở.
 7. Trang `tran-hung-dao` ghi là "đường biệt thự Pháp". Ý này chỉ có trong nghiên cứu cũ, hai bài em mở lần này không nhắc.

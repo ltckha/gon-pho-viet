@@ -290,7 +290,7 @@
   {
    "ten": "Đường Hoàng Hoa Thám",
    "loai": "diem_tham_quan",
-   "mon_hoac_dac_trung": "Đường đồi phía đông: chùa Linh Phong, Linh Quang, cà phê ngắm bình minh",
+   "mon_hoac_dac_trung": "Đường đồi phía đông: chùa Linh Phong, cà phê ngắm bình minh",
    "khu_vuc": "đường Hoàng Hoa Thám, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
    "toa_do": {
     "lon": 108.464472,
@@ -1284,26 +1284,30 @@
    "ten": "Vườn thú ZooDoo",
    "loai": "diem_tham_quan",
    "mon_hoac_dac_trung": "Vườn thú",
-   "khu_vuc": "xã Đạ Nhim cũ, Lạc Dương (~34 km), Xã Lạc Dương (theo toạ độ OSM)",
+   "khu_vuc": "tiểu khu 94A, Quốc lộ 27C (đường đi Nha Trang), xã Đạ Nhim cũ, nay Xã Lạc Dương; cách trung tâm Đà Lạt ~32–40 km",
    "toa_do": {
     "lon": 108.586289,
     "lat": 12.112208,
     "osm": "node/4474545089",
     "ten_osm": "zoodoo",
     "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)",
-    "ghi_chu": "OSM ghi là quán cà phê tên \"zoodoo\" (amenity=cafe) — cần soát"
+    "ghi_chu": "OSM không vẽ vườn thú (không có tourism=zoo quanh đó). Điểm duy nhất là node \"zoodoo\" (amenity=cafe, thêm 01/11/2016) nằm trên Quốc lộ 27C, Tu Póh, Xã Lạc Dương — khớp địa chỉ báo, và ZooDoo có quán cà phê ngay trong khu (mia 23/07/2026, vinwonders 17/07/2025, dalattrip). Dùng làm toạ độ gần đúng của khu, chưa chắc là cổng.",
+    "do_chac": "chưa chắc"
    },
    "nam_bat_dau": null,
    "nguon": [
     "https://vinwonders.com/vi/bai-viet-du-lich/dia-diem-du-lich-da-lat/",
     "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi",
-    "https://momo.vn/blog/dia-diem-du-lich-da-lat-c101dt864"
+    "https://momo.vn/blog/dia-diem-du-lich-da-lat-c101dt864",
+    "https://mia.vn/cam-nang-du-lich/cam-nang-tham-quan-vuon-thu-zoodoo-da-lat-21144",
+    "https://vinwonders.com/vi/wonderpedia/news/vuon-thu-zoodoo-da-lat/",
+    "https://www.dalattrip.com/zoodoo-zoo-and-cafe-in-dalat/"
    ],
-   "so_trang_doc_lap": 3,
+   "so_trang_doc_lap": 5,
    "ngay_kiem": "2026-12-02",
    "do_chac": "cao",
    "con_hoat_dong": true,
-   "con_hoat_dong_nguon": "có trong bài 2025–2026: vinwonders 31/07/2025; chưa thấy tin đóng cửa",
+   "con_hoat_dong_nguon": "có trong bài 2025–2026: vinwonders 31/07/2025 và 17/07/2025, mia 23/07/2026; chưa thấy tin đóng cửa",
    "slug_pho": null
   },
   {
@@ -1518,7 +1522,7 @@
    "ten": "Chùa Linh Quang",
    "loai": "diem_tham_quan",
    "mon_hoac_dac_trung": "Chùa lập năm 1931",
-   "khu_vuc": "Phường Cam Ly - Đà Lạt (theo toạ độ OSM)",
+   "khu_vuc": "đường Hai Bà Trưng (cuối đường), Phường Cam Ly - Đà Lạt (theo toạ độ OSM)",
    "toa_do": {
     "lon": 108.428425,
     "lat": 11.956942,
@@ -1526,17 +1530,21 @@
     "ten_osm": "Chùa Linh Quang",
     "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
    },
-   "nam_bat_dau": "1931 (mia)",
+   "nam_bat_dau": "1931? (mia ghi 1931, vinwonders 14/12/2025 ghi 1921 — lệch)",
    "nguon": [
-    "https://mia.vn/cam-nang-du-lich/diem-danh-8-ngoi-chua-da-lat-co-view-dep-nhu-tien-canh-1530"
+    "https://mia.vn/cam-nang-du-lich/diem-danh-8-ngoi-chua-da-lat-co-view-dep-nhu-tien-canh-1530",
+    "https://mia.vn/cam-nang-du-lich/chua-linh-quang-da-lat-13839",
+    "https://vinwonders.com/vi/wonderpedia/news/chua-linh-quang-da-lat/",
+    "https://mytour.vn/vi/blog/bai-viet/chua-linh-quang-noi-sinh-soi-van-hoa-tin-nguong-o-da-lat.html"
    ],
-   "so_trang_doc_lap": 1,
+   "so_trang_doc_lap": 3,
    "ngay_kiem": "2026-12-02",
-   "do_chac": "vừa",
+   "do_chac": "cao",
    "con_hoat_dong": true,
-   "con_hoat_dong_nguon": "có trong bài 2025–2026: mia 01/07/2026; chưa thấy tin đóng cửa",
+   "con_hoat_dong_nguon": "có trong bài 2025–2026: mia 01/07/2026 (8 chùa), mia 10/03/2025, vinwonders 14/12/2025; chưa thấy tin đóng cửa",
    "slug_pho": null,
-   "ghi_chu": "Vị trí lệch: bài mia 8 chùa ghi đường Hoàng Hoa Thám, nhưng điểm OSM nằm phía tây bắc (gần Hai Bà Trưng) và tiêu đề một trang mia khác (chỉ thấy trong kết quả tìm kiếm) ghi 133 Hai Bà Trưng → cần người soát."
+   "ghi_chu": "Đã soát 02/12/2026: 133 Hai Bà Trưng (mia 10/03/2025, vinwonders 14/12/2025, mytour), khớp điểm OSM gần cuối đường Hai Bà Trưng. Câu \"đường Hoàng Hoa Thám\" trong bài mia 8 chùa nhiều khả năng là nhầm (3 trang khác nhau cùng ghi Hai Bà Trưng; Hoàng Hoa Thám là đường chùa Linh Phong). Năm lập còn lệch 1921/1931.",
+   "dia_chi": "133 Hai Bà Trưng"
   },
   {
    "ten": "Chùa Linh Phong",

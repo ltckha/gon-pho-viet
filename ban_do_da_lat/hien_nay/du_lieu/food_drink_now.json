@@ -6,7 +6,7 @@
    "ten": "Nem nướng Bà Hùng",
    "loai": "an_uong",
    "mon_hoac_dac_trung": "Nem nướng",
-   "khu_vuc": "đường Phan Đình Phùng, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+   "khu_vuc": "đường Phan Đình Phùng (quán gốc), Phường Xuân Hương - Đà Lạt; có thêm cơ sở ở Trần Hưng Đạo và khu quy hoạch Hoàng Văn Thụ",
    "dia_chi": "328 Phan Đình Phùng",
    "toa_do": {
     "lon": 108.439915,
@@ -14,7 +14,7 @@
     "osm": "node/6296989685",
     "ten_osm": "Nem Nuong Ba Hung",
     "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)",
-    "ghi_chu": "OSM node \"Nem Nuong Ba Hung\" (sửa lần cuối 01/03/2020) nằm gần đầu đường Trần Hưng Đạo, KHÔNG ở 328 Phan Đình Phùng — khớp địa chỉ 3 Trần Hưng Đạo của vinwonders"
+    "ghi_chu": "Điểm OSM \"Nem Nuong Ba Hung\" (sửa lần cuối 01/03/2020) là cơ sở 3 Trần Hưng Đạo, KHÔNG phải quán 328 Phan Đình Phùng. OSM chưa có điểm ở 328 Phan Đình Phùng (có thêm node/6296990085 ở khu Hoàng Văn Thụ nhưng tên ghi chữ Thái)."
    },
    "nam_bat_dau": null,
    "nguon": [
@@ -23,15 +23,23 @@
     "https://toplist.vn/top-list/tiem-an-lau-doi-thu-hut-nhat-da-lat-31834.htm",
     "https://tatinta.com/blogs/mon-ngon-da-lat/291",
     "https://vnexpress.net/quan-an-cho-ba-ngay-o-da-lat-4415080.html",
-    "https://vnexpress.net/nhung-mon-ngon-o-da-lat-2428971.html"
+    "https://vnexpress.net/nhung-mon-ngon-o-da-lat-2428971.html",
+    "https://vinwonders.com/vi/wonderpedia/news/an-gi-o-da-lat/",
+    "https://doimaydalat.vn/top-8-quan-nem-nuong-da-lat/",
+    "https://lamdongtours.com/am-thuc-da-lat/nem-nuong-da-lat/",
+    "https://mytour.vn/vi/blog/bai-viet/bat-mi-top-5-quan-nem-nuong-chuan-vi-da-lat-mytour.html"
    ],
-   "so_trang_doc_lap": 4,
+   "so_trang_doc_lap": 8,
    "ngay_kiem": "2026-12-02",
    "do_chac": "cao",
-   "con_hoat_dong": null,
-   "con_hoat_dong_nguon": "Nguồn lệch: mia 2026, toplist, tatinta ghi 328 Phan Đình Phùng; vinwonders 13/07/2025 ghi 3 Trần Hưng Đạo; tatinta ghi thêm 254 Phan Đình Phùng. Kết quả tìm kiếm có trang Airbnb ghi \"đóng cửa vĩnh viễn\" (em chưa mở trang đó).",
+   "con_hoat_dong": true,
+   "con_hoat_dong_nguon": "Không phải dời chỗ mà là nhiều cơ sở. Bài 2025–2026 vẫn giới thiệu: doimaydalat 16/01/2026 liệt kê cả 3 cơ sở (328 Phan Đình Phùng, 52 KQH Hoàng Văn Thụ, 03 Trần Hưng Đạo); lamdongtours 08/11/2026 (sửa 12/11/2026) ghi cơ sở chính D51–D52 KQH Hoàng Văn Thụ, tên quán còn ở 328 Phan Đình Phùng; vinwonders 13/07/2025 và mytour (cập nhật 15/11/2026) ghi 3 Trần Hưng Đạo. Trang Airbnb \"đóng cửa vĩnh viễn\" mở ra là trang lỗi, không tính. Chưa có báo chính thống 2025–2026 nói riêng về quán.",
    "slug_pho": "phan-dinh-phung",
-   "ghi_chu": "CẦN NGƯỜI KIỂM: còn mở ở 328 Phan Đình Phùng hay đã dời. VnExpress nhắc từ 2013 (quán lâu năm)."
+   "ghi_chu": "Đã soát 02/12/2026: Bà Hùng có ít nhất 3 cơ sở, 328 Phan Đình Phùng vẫn được ghi (≥2 trang 2026). Nếu đóng cơ sở nào thì chưa thấy tin. VnExpress nhắc từ 2013 (quán lâu năm).",
+   "co_so_khac": [
+    "3 Trần Hưng Đạo",
+    "khu quy hoạch Hoàng Văn Thụ (doimaydalat ghi số 52, lamdongtours ghi D51–D52)"
+   ]
   },
   {
    "ten": "Lẩu gà lá é Tao Ngộ",
@@ -1328,26 +1336,29 @@
    "ten": "Cung Tơ Chiều",
    "loai": "an_uong",
    "mon_hoac_dac_trung": "Cà phê nhạc xưa buổi tối gần Dinh III",
-   "khu_vuc": "gần Dinh III (Triệu Việt Vương), Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+   "khu_vuc": "gần Dinh III, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
    "toa_do": {
     "lon": 108.426471,
     "lat": 11.933041,
     "osm": "node/11918255875",
     "ten_osm": "Cung Tơ Chiều",
     "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)",
-    "ghi_chu": "OSM node thêm 19/05/2024, ghi 27K Ngô Thì Sĩ"
+    "ghi_chu": "OSM node thêm 19/05/2024, ghi 27K Ngô Thì Sĩ. Địa chỉ trên báo/trang du lịch lệch: 27K Lê Hồng Phong (Foody, mia, mytour) hoặc 1 Triệu Việt Vương (VTC News 2023, visitlamdong 2023)."
    },
    "nam_bat_dau": null,
    "nguon": [
-    "https://vnexpress.net/hoai-niem-pho-o-ca-phe-da-lat-3081445.html"
+    "https://vnexpress.net/hoai-niem-pho-o-ca-phe-da-lat-3081445.html",
+    "https://visitlamdong.vn/vi/detailnews/?t=8-quan-ca-phe-nghe-nhac-da-lat-sieu-hut-khach&id=news_41085",
+    "https://vtcnews.vn/8-quan-ca-phe-nghe-nhac-da-lat-sieu-hut-khach-ar766293.html",
+    "https://www.foody.vn/lam-dong/cung-to-chieu-cafe/binh-luan"
    ],
-   "so_trang_doc_lap": 1,
+   "so_trang_doc_lap": 3,
    "ngay_kiem": "2026-12-02",
-   "do_chac": "vừa",
+   "do_chac": "cao",
    "con_hoat_dong": null,
-   "con_hoat_dong_nguon": "VnExpress 2014 tả đang mở; kết quả tìm kiếm có lời bình Foody nói chủ sẽ đóng quán năm 2021 (em chưa mở trang đó)",
+   "con_hoat_dong_nguon": "Chưa chắc. Tin mới nhất có thật: VTC News 17/04/2023 và trang Sở VHTTDL Lâm Đồng visitlamdong.vn 18/04/2023 (đăng lại cùng bài VTC, tính 1 nguồn) vẫn tả quán có đêm nhạc cuối tuần (nên lời bình Foody 23/02/2019 \"chủ sẽ đóng quán năm 2021\" đã không xảy ra, ít nhất đến 2023). Không tìm thấy báo 2024–2026; bài mia 02/04/2025 và mytour (cập nhật 15/11/2026) là bài giới thiệu chung, không chứng minh quán còn mở. Foody: bình luận mới nhất 08/06/2019.",
    "slug_pho": null,
-   "ghi_chu": "CẦN NGƯỜI KIỂM: còn mở không. Bài vietnambooking chép lại VnExpress nên không tính là nguồn thứ hai."
+   "ghi_chu": "Đã soát 02/12/2026: có mở ít nhất đến 04/2023, chưa có tin 2024–2026 → vẫn cần người đi ngang hoặc gọi hỏi. Bài vietnambooking chép lại VnExpress nên không tính là nguồn."
   },
   {
    "ten": "Mê Linh Coffee Garden",

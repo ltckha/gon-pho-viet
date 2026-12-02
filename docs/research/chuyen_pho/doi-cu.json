@@ -1,0 +1,81 @@
+{
+ "slug": "doi-cu",
+ "ten_noi": "Đồi Cù (sân golf Dalat Palace)",
+ "ten": "Đồi Cù",
+ "ten_cu": null,
+ "tieu_de": "Đồi lưng cừu hay đồi đánh cù",
+ "cau_mo": "Bên tay mình, mấy ngọn đồi cỏ xanh thoai thoải chạy dài kia là Đồi Cù. Cái tên nghe ngồ ngộ, mà giải thích ra có tới hai cách đó bà con.",
+ "bai_ke": "Bà con mình ơi, nhìn qua bên kia đường coi. Mấy ngọn đồi cỏ thoai thoải, xanh mướt, nằm ngay cạnh hồ Xuân Hương. Người Đà Lạt gọi là Đồi Cù.\n\nVì sao là Cù? Có hai cách giải thích. Cách thứ nhất: mấy ngọn đồi tròn tròn, nhìn xa giống lưng mấy con cừu đang nằm. Cách thứ hai: hồi xưa người mình gọi môn golf là \"đánh cù\". Đồi để đánh cù thì thành Đồi Cù. Cách nào đúng thì tới giờ chưa ai chốt, bà con thích cách nào thì nhớ cách đó.\n\nSân golf ở đây có từ thời Pháp, được gọi là sân golf đầu tiên ở Đông Dương. Còn có từ năm nào thì sách báo ghi lệch nhau cả chục năm, nên tụi em không nói năm. Nghe đồn sân làm ra cho vua Bảo Đại. Nhưng một tạp chí golf nước ngoài tính lại thời gian thì thấy không khớp, vì lúc sân đã có người chơi, vua còn chưa từ Pháp về. Chỉ biết về sau vua có lên đây chơi golf.\n\nHồi đầu sân chỉ có chín lỗ. Tới đầu những năm chín mươi, sân mới được làm lại thành mười tám lỗ như bây giờ.\n\nNgười Đà Lạt xưa thì ít ai đánh cù. Đồi Cù với họ là chỗ đi dạo. Nghe kể, đôi lứa hay rủ nhau lên đồi cho khỏi đụng mặt người quen. Trên đồi còn có mấy hồ nhỏ hứng nước mưa.\n\nVậy đó bà con. Lưng cừu hay đánh cù gì cũng được, ngọn đồi xanh này vẫn là chỗ thở của phố núi.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Tên Đồi Cù: đồi thoai thoải như lưng cừu, hoặc vì golf xưa gọi là 'đánh cù'",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%93i_C%C3%B9",
+    "docs/research/ky_uc/nhom_a.json (kho)"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Sân golf đầu tiên ở Đông Dương (VOV) / đầu tiên ở Việt Nam (Wikipedia)",
+   "nguon": [
+    "https://english.vov.vn/en/travel/dalat-golf-course-shines-in-the-central-highlands-35346.vov",
+    "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%93i_C%C3%B9"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Năm có sân lệch: Wikipedia 1922, Golf Course Architecture 'chắc chắn đã chơi vào 1932', VOV 'câu lạc bộ xây 1936' → không nêu năm",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%93i_C%C3%B9",
+    "https://www.golfcoursearchitecture.net/digital/magazine/issue76/38/",
+    "https://english.vov.vn/en/travel/dalat-golf-course-shines-in-the-central-highlands-35346.vov"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Lời đồn sân xây cho Bảo Đại bị Golf Course Architecture cho là không thể vì thời điểm vua từ Pháp về",
+   "nguon": [
+    "https://www.golfcoursearchitecture.net/digital/magazine/issue76/38/"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Vua Bảo Đại từng chơi golf ở Đồi Cù",
+   "nguon": [
+    "https://english.vov.vn/en/travel/dalat-golf-course-shines-in-the-central-highlands-35346.vov"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Sân 9 lỗ; nâng lên 18 lỗ đầu thập niên 1990 (Wikipedia: giấy phép 8/8/1990; VOV: bắt đầu 1992 → không nêu năm)",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%93i_C%C3%B9",
+    "https://english.vov.vn/en/travel/dalat-golf-course-shines-in-the-central-highlands-35346.vov"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Đôi lứa lên Đồi Cù cho khỏi gặp người quen (hồi ức)",
+   "nguon": [
+    "https://www.muctimsonden.com/2024/04/mot-chut-huong-xua.html"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Đồi Cù có hồ nhỏ hứng nước mưa phía bắc hồ Xuân Hương (hồi ức)",
+   "nguon": [
+    "https://www.muctimsonden.com/2023/04/ho-xuan-huong-va-cac-ho-nho.html"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Quy hoạch làm 'lá phổi xanh' giữa thành phố",
+   "nguon": [
+    "https://english.vov.vn/en/travel/dalat-golf-course-shines-in-the-central-highlands-35346.vov"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false
+}

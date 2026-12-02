@@ -1,0 +1,21 @@
+{
+  "tai_lieu": {
+    "ten": "The Blood Hunters: a narrative of pioneer missionary work among the savages of French Indo-China",
+    "tac_gia": "Gordon Hedderly Smith",
+    "nam": 1943,
+    "nha_xuat_ban": "Chicago: World Wide Prayer & Missionary Union",
+    "link": "https://archive.org/details/bloodhuntersnarr00smit",
+    "ban_quyen": "Phạm vi công cộng theo cơ sở dữ liệu quyền của HathiTrust (Internet Archive ghi 'Public domain according to HathiTrust rights database').",
+    "ngay_kiem": "2026-12-02",
+    "ghi_chu": "Hồi ký giáo sĩ Tin Lành (Hội Truyền giáo CMA) ở Tây Nguyên 1929–1941; Đà Lạt chỉ được nhắc vài lần. Sách dùng chữ 'savages', 'Moi' (cách gọi miệt thị thời ấy). Số trang = số in trên đầu trang."
+  },
+  "du_kien": [
+    {"noi": "Trường con em giáo sĩ Tin Lành ở Đà Lạt", "nam": "khoảng 1929", "trich_goc": "Work had just been started among the Moi at Dalat, several hundred miles across from Kratié, by the missionary in charge of the school there.", "dien_giai": "Hội truyền giáo Tin Lành có một trường ở Đà Lạt; chính giáo sĩ trông trường này bắt đầu đi giảng cho người Thượng quanh Đà Lạt.", "trang": "30", "do_chac": "chắc"},
+    {"noi": "Trường con em giáo sĩ Tin Lành ở Đà Lạt", "nam": "1929–1941", "trich_goc": "Together with their heavy responsibilities in connection with the school for missionaries' children at the beautiful mountain city of Dalat, Annam, the Jacksons have carried on a successful Bible School", "dien_giai": "Vợ chồng mục sư H. A. Jackson lo trường cho con các giáo sĩ ở 'thành phố núi xinh đẹp Đà Lạt', đồng thời mở trường Kinh Thánh cho người Thượng; năm 1941 vùng Đà Lạt có khoảng một nghìn tín hữu.", "trang": "128–129", "do_chac": "chắc cho lời sách; vị trí trường chưa xác định"},
+    {"noi": "Vùng Đà Lạt (các dân tộc)", "nam": "khoảng 1941", "trich_goc": "Dalat District. Work has been well established among the K'ho, Riông, Ma, Chru and Kil tribes.", "dien_giai": "Quanh Đà Lạt có người Cơ Ho (K'ho), Riông, Mạ, Chu Ru, Chil; giáo dân tự dựng chừng một chục nhà nguyện.", "trang": "128", "do_chac": "chắc (OCR 'Ridng' đọc là Riông)"},
+    {"noi": "Cao nguyên Đà Lạt – Di Linh (ruộng nước)", "nam": "khoảng 1930s", "trich_goc": "Tribes living in marshy land, especially in the high plateau at Dalat and Djiring ... grow their rice in the orthodox way, by planting in water.", "dien_giai": "Người ở vùng đất trũng trên cao nguyên Đà Lạt, Di Linh trồng lúa nước: cho trâu giẫm bùn thay cày, gieo mạ rồi cấy tay.", "trang": "51", "do_chac": "chắc"},
+    {"noi": "Đà Lạt (nghỉ hè)", "nam": "khoảng 1930s", "trich_goc": "We enjoyed spending our vacation at Dalat in the trailer. Camped under a pine tree, with electric light attached, we were very comfortable.", "dien_giai": "Gia đình giáo sĩ nghỉ hè ở Đà Lạt trong chiếc xe nhà kéo (theo sách là xe nhà kéo đầu tiên ở xứ này), đậu dưới gốc thông, có câu điện.", "trang": "65", "do_chac": "chắc"},
+    {"noi": "Đường đèo xuống Đà Lạt", "nam": "khoảng 1930s", "trich_goc": "Ten miles from Dalat the rear spring of the car broke, probably on account of the very winding road", "dien_giai": "Đường lên Đà Lạt rất ngoằn ngoèo — cách Đà Lạt 10 dặm xe gãy nhíp vì kéo theo xe nhà.", "trang": "64", "do_chac": "chắc"},
+    {"noi": "Đà Lạt (hội nghị giáo sĩ)", "nam": "khoảng 1930s", "trich_goc": "When we went to Dalat ... to attend Conference, we took the trailer along to live in.", "dien_giai": "Các giáo sĩ Tin Lành họp hội nghị ở Đà Lạt; gia đình tác giả kéo xe nhà lên ở.", "trang": "64", "do_chac": "chắc (một chữ OCR lỗi giữa câu, đã lược)"}
+  ]
+}

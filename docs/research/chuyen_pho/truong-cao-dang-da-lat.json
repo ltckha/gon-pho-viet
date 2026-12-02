@@ -1,0 +1,51 @@
+{
+ "slug": "truong-cao-dang-da-lat",
+ "ten_noi": "Trường Cao đẳng Đà Lạt",
+ "ten": "Trường Cao đẳng Đà Lạt",
+ "ten_cu": "Lycée Yersin",
+ "tieu_de": "Ông Yersin dự lễ trường mang tên mình",
+ "cau_mo": "Ngọn tháp chuông và dãy nhà cong cong trên đồi phía đông hồ là Trường Cao đẳng Đà Lạt. Ngày xưa trường mang tên ông Yersin, mà chính ông còn về dự lễ ở đây nữa đó bà con.",
+ "bai_ke": "Bà con mình ơi, Trường Cao đẳng Đà Lạt ngày xưa là Lycée Yersin, trường trung học lớn của người Pháp. Còn đây là mấy chuyện ít người kể.\n\nChuyện thứ nhất: trường không sinh ra trên ngọn đồi này. Một tờ báo Pháp năm 1938 kể, trường lúc đầu dựng gần thác Cam Ly, sau mới làm lại trên ngọn đồi thông phía đông hồ. Học trò tăng nhanh lắm: từ hơn trăm rưỡi em, chỉ vài năm đã lên gần bốn trăm. Trường có hai khu nội trú, một cho con trai, một cho con gái, nằm trên hai sườn đồi. Tờ báo còn khen đây sẽ là một trong những trường trung học đẹp nhất thế giới.\n\nChuyện thứ hai là cái tên. Năm 1935, trường được đặt tên Lycée Yersin, theo tên ông bác sĩ đã tìm ra cao nguyên này. Lạ ở chỗ, lúc đó ông Yersin vẫn còn sống. Cuối năm học ấy, trường làm lễ phát thưởng, và chính ông Yersin có mặt. Người chủ lễ đứng lên đọc diễn văn, quay qua ông mà gọi là \"thưa Thầy kính mến\". Thử nghĩ coi, học trò lên nhận thưởng ngay trước mặt người có tên trên cổng trường.\n\nBây giờ học trò đã khác, tên trường cũng khác. Nhưng tòa nhà được xếp hạng di tích kiến trúc quốc gia, lại có tên trong danh sách một ngàn công trình kiến trúc tiêu biểu của thế giới thế kỷ hai mươi.\n\nVậy đó bà con. Ông Yersin đi tìm ra Đà Lạt, rồi có ngày ông ngồi dự lễ phát thưởng của chính ngôi trường mang tên mình.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Les Annales coloniales 29/8/1938: trường lúc đầu xây gần thác Cam Ly, sau dựng lại trên đồi phía đông hồ; 1933 hơn 150 học trò, 1937 hơn 380, năm học 1937–38 gần 400; hai khu nội trú nam, nữ trên hai sườn đồi; 'một trong những trường đẹp nhất thế giới'",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Nghị định 10/5/1935 đặt tên 'Lycée Yersin'",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf",
+    "https://en.wikipedia.org/wiki/Lyc%C3%A9e_Yersin"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Lễ phát thưởng 28/6/1935: toàn quyền đọc diễn văn, quay sang nói với Alexandre Yersin 'mon cher Maître' (ông có mặt)",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf",
+    "docs/research/ky_uc/nhom_b.json (kho)"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Grand Lycée khởi công 1929, xong 1941; KTS Moncet; di tích kiến trúc quốc gia 2001 (không nêu năm trong lời kể)",
+   "nguon": [
+    "https://nhandan.vn/doc-dao-kien-truc-truong-cao-dang-da-lat-post958014.html"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Có tên trong 1.000 công trình kiến trúc tiêu biểu thế kỷ 20 của Hiệp hội Kiến trúc sư quốc tế (UIA)",
+   "nguon": [
+    "https://nhandan.vn/doc-dao-kien-truc-truong-cao-dang-da-lat-post958014.html",
+    "https://kienthuc.net.vn/kho-tri-thuc/loat-cong-trinh-khien-da-lat-duoc-menh-danh-la-bao-tang-kien-truc-co-1897060.html"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false
+}

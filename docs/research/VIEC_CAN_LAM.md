@@ -9,9 +9,9 @@ Cập nhật: 02/12/2026. ☑ xong · ◐ đang làm · ☐ chưa.
 
 ## Chuyện kể
 - ☑ 37 chuyện: 36 nơi có trang riêng + khách sạn Palace (`docs/research/chuyen_pho/`, `chuyen_xua/`)
-- ◐ 19 nơi còn thiếu chuyện (Cầu Ông Đạo, Du Parc, Đồi Cù, thác Cam Ly, Dốc Nhà Bò, làng hoa Hà Đông, đồi Robin, các đường trung tâm…)
-- ◐ Trương Công Định thời "phố Tây"
-- ◐ Các "phố theo món / chủ đề": bánh căn, bánh tráng nướng, nem nướng, lẩu gà lá é, áo len, hoa… (đã có: cà phê, bánh ướt lòng gà, lẩu bò Ba Toa, kem bơ, chợ đêm)
+- ☑ 19 nơi còn thiếu chuyện (Cầu Ông Đạo, Du Parc, Đồi Cù, thác Cam Ly, Dốc Nhà Bò, làng hoa Hà Đông, đồi Robin, các đường trung tâm…)
+- ☑ Trương Công Định thời "phố Tây"
+- ☑ Các "phố theo món / chủ đề" (báo không gọi phố bánh căn, nem, lẩu gà…; viết được phố đi bộ Hòa Bình, cung đường nghệ thuật Lý Tự Trọng, góc đồ len): bánh căn, bánh tráng nướng, nem nướng, lẩu gà lá é, áo len, hoa… (đã có: cà phê, bánh ướt lòng gà, lẩu bò Ba Toa, kem bơ, chợ đêm)
 - ☐ Chuyện các ấp, làng xưa (Đa Thiện, Hà Đông, Trại Hầm, Ánh Sáng…) và người Cơ Ho / Lạch
 - ☐ Chuyện nghề Đà Lạt: rau, hoa, cà phê, dâu, atisô, đồ len, nhiếp ảnh
 - ☐ Chuyện các trường xưa, nhà thờ, chùa trên bản đồ 1963 chưa có chuyện (35 thẻ)
@@ -23,5 +23,7 @@ Cập nhật: 02/12/2026. ☑ xong · ◐ đang làm · ☐ chưa.
 - ☐ Ảnh cho 59 địa danh trong file chung, ảnh các phố theo món
 
 ## Điểm hiện tại
-- ◐ Rà ~60 điểm tham quan + ~60 quán / món lâu năm (≥2 nguồn, ngày kiểm, toạ độ OpenStreetMap)
+- ☑ Rà 67 điểm tham quan + 66 quán / món lâu năm (`ban_do_da_lat/hien_nay/du_lieu/attractions_now.json`, `food_drink_now.json`) (≥2 nguồn, ngày kiểm, toạ độ OpenStreetMap)
 - ☐ Rà lại hằng tháng (lịch ~1 lần / tháng)
+- ☐ Cần người kiểm (ghi ở `docs/research/diem_hien_nay/GHI_CHU.md`): Nem nướng Bà Hùng chuyển chỗ?, Cung Tơ Chiều còn mở?, chùa Linh Quang địa chỉ, toạ độ ZooDoo
+- ☐ Gắn điểm tham quan / ăn uống lên bản đồ nay (đang chỉ có dữ liệu)

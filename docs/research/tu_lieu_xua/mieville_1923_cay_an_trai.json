@@ -1,0 +1,24 @@
+{
+  "tai_lieu": {
+    "ten": "La culture des arbres fruitiers d'Europe sur les Hauts-Plateaux de l'Indochine",
+    "tac_gia": "R. Miéville",
+    "nam": 1923,
+    "tap_chi": "Revue de botanique appliquée et d'agriculture coloniale, tập 3, số 17 (31/1/1923), tr. 38–41",
+    "link": "https://archive.org/details/revue-int-de-botanique-appliquee-et-agriculture-tropicale_1923-01-31_3 (cũng có trên Persée: https://www.persee.fr/doc/jatba_0370-3681_1923_num_3_17_4022)",
+    "ban_quyen": "In 1923 — phạm vi công cộng ở Mỹ; Persée cho đọc tự do. Ở Pháp: năm mất tác giả chưa rõ → 'chưa chắc'.",
+    "ngay_kiem": "2026-12-02",
+    "ghi_chu": "Bài kỹ thuật nông nghiệp; phần '1° Station du Lang-Bian'. OCR có lỗi số: '4920' = 1920, '48 mois' có lẽ là '18 mois', '4500 mètres' = 1500 m."
+  },
+  "du_kien": [
+    {"noi": "Đà Lạt (đồi quanh phố)", "nam": "khoảng 1922", "trich_goc": "Aux environs immédiats de Dalat existent de larges mamelons à pente très douce ; l'altitude est de 1400 à 1500 m. Ces terres qui n'ont jamais été travaillées semblent à première vue infertiles", "dien_giai": "Quanh Đà Lạt là những đồi rộng dốc thoải, cao 1.400–1.500 m, đất chưa ai cày bao giờ, nhìn tưởng cằn — tác giả tin bón phân thì thành vườn cây trái, gửi trái xuống Sài Gòn bán được.", "trang": "38", "do_chac": "chắc"},
+    {"noi": "Đà Lạt (thung lũng trồng rau)", "nam": "khoảng 1922", "trich_goc": "Les bas-fonds riches en humus sont propres à la culture maraîchère", "dien_giai": "Các thung lũng trũng nhiều mùn hợp trồng rau — đúng chỗ sau này thành các vườn rau Đà Lạt (Trại Hầm, Hà Đông…); nhưng phải làm đất, bón nhiều lần cho hết chua.", "trang": "38", "do_chac": "chắc cho câu sách; nối với các ấp rau sau này là suy ra"},
+    {"noi": "Trạm Đankia (rau Âu)", "nam": "khoảng 1922", "trich_goc": "Les beaux produits maraîchers obtenus à Dankia, démontrent largement, qu'avec des engrais, tous les légumes d'Europe peuvent venir, et cela toute l'année", "dien_giai": "Rau đẹp trồng ở Đankia cho thấy có phân bón thì mọi loại rau châu Âu đều mọc được, quanh năm.", "trang": "38", "do_chac": "chắc"},
+    {"noi": "Trạm Đankia (cây ăn trái)", "nam": 1920, "trich_goc": "Au mois de janvier 1920, nous avons réservé 1028 arbres fruitiers pour la station de Dankia. Malheureusement ces arbres arrivèrent 4 mois après leur expédition.", "dien_giai": "Tháng 1/1920 gửi 1.028 cây ăn trái lên trạm Đankia, nhưng 4 tháng sau mới tới nơi; cứu được một phần, nhất là đào lai, đã có trái.", "trang": "38", "do_chac": "chắc (OCR in '4920')"},
+    {"noi": "Trạm Đankia (đào)", "nam": "khoảng 1922", "trich_goc": "Les hybrides sauvés existant à Dankia mûrissent leurs fruits de septembre à novembre", "dien_giai": "Đào lai ở Đankia chín vào tháng 9 đến tháng 11 (giống chín muộn).", "trang": "38", "do_chac": "chắc"},
+    {"noi": "Trạm Đankia (cây giống từ Trấn Ninh)", "nam": "khoảng 1922", "trich_goc": "la station du Tranninh a fourni à Dankia comme arbres greffés : 7 Abricotiers, 95 Pêchers, 35 Poiriers, 11 Pommiers, 77 Pruniers, 15 Châtaigniers du Japon", "dien_giai": "Trạm Trấn Ninh (Lào) gửi sang Đankia cây ghép: 7 mơ, 95 đào, 35 lê, 11 táo tây, 77 mận, hạt dẻ Nhật, Triều Tiên, 40 hồng Nhật… và hàng trăm cây không ghép (325 đào Lào). Đây là gốc gác một phần cây đào, hồng, mận ở Đà Lạt.", "trang": "39", "do_chac": "chắc cho danh sách; 'gốc gác' là suy ra"},
+    {"noi": "Trạm Đankia (cây hồng Nhật)", "nam": "khoảng 1922", "trich_goc": "40 Kakis du Japon", "dien_giai": "Trong đợt cây giống có 40 cây hồng Nhật (kaki) — hồng sau này thành trái đặc sản Đà Lạt.", "trang": "39", "do_chac": "chắc cho số cây; nối với hồng Đà Lạt nay là suy ra"},
+    {"noi": "Cao nguyên Lang Biang (táo dại)", "nam": "khoảng 1922", "trich_goc": "On trouve au Lang-Bian le Malus Doumeri (pommier à cidre) ; c'est un arbre à multiplier; il aura sa place toute indiquée en bordure des routes", "dien_giai": "Lang Biang có táo dại Malus doumeri (táo làm rượu cidre); tác giả đề nghị trồng dọc đường vừa lấy trái vừa làm cảnh.", "trang": "39", "do_chac": "chắc"},
+    {"noi": "Đà Lạt (cây sung, nho)", "nam": "khoảng 1922", "trich_goc": "Le Figuier est un arbre tout indiqué aussi pour être introduit à Dalat.", "dien_giai": "Tác giả đề nghị đưa cây vả (figuier) lên Đà Lạt; nho cũng nên trồng vì mối — loài phá nho ở Trấn Ninh — ít gặp ở Lang Biang.", "trang": "39", "do_chac": "chắc"},
+    {"noi": "Cao nguyên Lang Biang", "nam": "khoảng 1922", "trich_goc": "La station climatérique du Lang-Bian (Sud-Annam) ayant comme centre Dalat, est située à 1500 m. d'altitude, sur un vaste plateau mamelonné", "dien_giai": "Năm 1923, 'trạm khí hậu Lang Biang' lấy Đà Lạt làm trung tâm, cao 1.500 m, đồi nhấp nhô, chỗ có rừng, chỗ trống trảng cỏ — hợp trồng cây ăn trái và nuôi bò.", "trang": "38", "do_chac": "chắc"}
+  ]
+}

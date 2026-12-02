@@ -1,0 +1,64 @@
+{
+ "slug": "khach-san-du-parc",
+ "ten_noi": "Khách sạn Du Parc",
+ "ten": "Khách sạn Du Parc",
+ "ten_cu": "Hôtel du Parc; có thời là Khách sạn Đà Lạt, Novotel Dalat",
+ "tieu_de": "Khách sạn xây xong rồi ngồi chờ",
+ "cau_mo": "Tòa nhà kiểu Pháp nằm phía dưới đồi Palace kia là khách sạn Du Parc. Hồi mới xây xong, nó phải ngồi chờ mấy năm mới đón đủ khách đó bà con.",
+ "bai_ke": "Bà con mình ơi, khách sạn Du Parc được dựng lên để đỡ cho khách sạn Palace trên đồi, khi Palace hết phòng. Còn đây là chuyện những năm đầu của nó, đọc lại trong mấy tờ báo cũ thời ấy.\n\nĐầu năm 1931, một tờ báo viết: khách sạn Du Parc sắp xong, có bảy chục phòng, đồ đạc sắp đặt tiện nghi. Có tờ báo còn hăng quá, viết khách sạn mới có hơn sáu trăm phòng. Chắc là in lộn con số, vì các báo khác đều ghi chừng bảy chục.\n\nXây xong rồi, nhưng khách sạn chưa mở. Gần ba năm sau, vẫn có báo viết Du Parc \"đã xong từ nhiều tháng rồi\". Phải chờ có người nhận quản lý. Nghe nói người ta còn tính chuyển bàn ghế từ Palace xuống, đóng thêm đồ mới, rồi mới mở được.\n\nMà mở cũng không mở hết một lần. Theo giao kèo, khách sạn mở từng tầng một: tầng một trước, khách đông thì mở tiếp tầng hai, rồi tầng ba. Có năm, phòng thương mại Sài Gòn còn phải viết thư xin mở thêm tầng ba, để ngày lễ khỏi phải từ chối khách.\n\nNăm 1938, có một cuộc thi ảnh về cao nguyên, ảnh treo ở phòng đọc sách tầng trệt Du Parc. Ai chụp cảnh Đà Lạt đẹp nhất được thưởng bốn ngày ở miễn phí ngay tại khách sạn.\n\nVề sau Du Parc có thời mang tên khác, rồi lại về với tên cũ.\n\nVậy đó bà con. Một khách sạn bắt đầu bằng mấy năm ngồi chờ, mà rồi ở lại với Đà Lạt gần trăm năm.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Du Parc xây làm khách sạn phụ giá vừa cho Langbian Palace (đã kể ở chuyện Trần Phú nên chỉ nhắc một câu)",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf",
+    "docs/research/chuyen_pho/tran-phu.json (kho)"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "La Dépêche d'Indochine 6/2/1931: Hôtel du Parc sắp xong, 70 phòng, tiện nghi",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "La Dépêche d'Indochine 28/12/1931 viết 'hơn 600 phòng'; L'Avenir du Tonkin 22/6/1933 ghi 70 phòng → coi 600 là in sai",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "La Dépêche d'Indochine 12/12/1933: khách sạn 'terminé depuis de longs mois déjà'; người quản lý Palace có thể nhận quản lý; bàn ghế Palace có thể chuyển xuống (câu báo ở thể nghe nói)",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Giao kèo 24/11/1933: mở tầng 1 ngày 1/4/1934, tầng 2 năm 1935 và tầng 3 năm 1936 nếu cần; 1937 Phòng thương mại Sài Gòn đề nghị dọn tầng 3 để khỏi từ chối khách ngày lễ",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Cuộc thi ảnh Phục Sinh 1938 trưng bày ở phòng đọc tầng trệt Du Parc; giải nhất ảnh Đà Lạt được 4 ngày ở miễn phí tại Du Parc",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Có thời mang tên Khách sạn Đà Lạt (khoảng 1964–1975) và Novotel Dalat (1997–2010), rồi về tên Du Parc (không nêu năm vì mỗi ý một nguồn)",
+   "nguon": [
+    "https://mia.vn/cam-nang-du-lich/du-parc-hotel-dalat-review-19738",
+    "https://groups.google.com/g/dalatvanhoc/c/_wSXANl-hQs"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false
+}

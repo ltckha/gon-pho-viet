@@ -1,0 +1,67 @@
+{
+ "slug": "quang-trung",
+ "ten_noi": "Đường Quang Trung",
+ "ten": "Đường Quang Trung",
+ "ten_cu": "René Robin (trước 1953)",
+ "tieu_de": "Con đường mang tên ông toàn quyền",
+ "cau_mo": "Mình đang chạy trên đường Quang Trung, con đường dẫn tới ga Đà Lạt. Thời Pháp, nó mang tên một ông quan lớn người Pháp đó bà con.",
+ "bai_ke": "Bà con mình ơi, đường Quang Trung là con đường dẫn tới ga Đà Lạt. Ngôi ga ba mái nhọn nằm ngay số 1 của con đường này.\n\nMà trước năm 1953, đường không tên Quang Trung đâu. Theo bảng tên đường cũ, hồi đó nó mang tên René Robin. Ông Robin là toàn quyền Đông Dương, tức chức quan người Pháp đứng đầu cả xứ Đông Dương thời ấy. Ông từng lên Đà Lạt, đi coi khách sạn đang xây, dự lễ phát thưởng ở trường trung học. Nghe nói con đường mang tên ông hồi đó còn dài hơn bây giờ, tính luôn cả đường Phan Chu Trinh.\n\nRồi Đà Lạt đổi tên đường một loạt. Con đường nhận tên Quang Trung, vị vua áo vải nổi tiếng của nước mình. Lần này cái tên ở luôn. Bản đồ năm 1963 đã ghi là đại lộ Quang Trung, tới giờ vẫn là Quang Trung.\n\nĐi dọc con đường, bà con để ý mấy căn biệt thự cũ. Một tạp chí về di sản tả những biệt thự gần cuối đường Quang Trung làm theo kiểu miền Nam nước Pháp: mặt tiền cong như cánh cung, mái ngói viền ngói cong, phòng rộng lót sàn gỗ, có hiên với bậc thang lên một bên. Gần nhà ga còn có khu biệt thự của ngành đường sắt, nay có căn thành quán cà phê.\n\nVậy đó bà con. Một con đường mang tên ông toàn quyền người Pháp, rồi mang tên vị vua áo vải. Còn mấy căn biệt thự với nhà ga cuối đường thì vẫn đứng đó, nhìn bao nhiêu lớp người đi qua.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Bảng tên đường trước 1953: 'René Robin – Quang Trung và Phan Chu Trinh'",
+   "nguon": [
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "René Robin là toàn quyền Đông Dương; ông thăm Hôtel du Parc đang xây (18/3/1931) và chủ trì lễ phát thưởng Lycée Đà Lạt (28/6/1935)",
+   "nguon": [
+    "https://en.wikipedia.org/wiki/Ren%C3%A9_Robin",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Tên đường René Robin là tên ông toàn quyền này (suy từ tên đầy đủ trùng khớp; bảng tên không ghi chức vụ)",
+   "nguon": [
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Bản đồ AMS 1963 ghi 'Đại lộ Quang Trung' đúng đường nay",
+   "nguon": [
+    "https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho, dò từ bản đồ AMS 1963)"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Ga Đà Lạt ở số 1 Quang Trung",
+   "nguon": [
+    "https://vinwonders.com/vi/bai-viet-du-lich/ga-xe-lua-da-lat/",
+    "https://www.vietnambooking.com/du-lich/blog-du-lich/ga-da-lat.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Biệt thự gần cuối đường Quang Trung kiểu miền Nam nước Pháp: mặt tiền cong, mái ngói viền ngói cong, phòng rộng sàn gỗ, hiên một cầu thang bên trái (Vietnam Heritage, Nguyễn Hằng Tình)",
+   "nguon": [
+    "https://vietnamheritage.com.vn/?p=544"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Khu biệt thự đường sắt cạnh ga (1 Quang Trung), có căn làm quán cà phê",
+   "nguon": [
+    "https://www.vietnambooking.com/du-lich/blog-du-lich/dua-nhau-di-check-in-quan-ca-phe-toa-tau-xanh-ngat-giua-long-da-lat.html"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false
+}

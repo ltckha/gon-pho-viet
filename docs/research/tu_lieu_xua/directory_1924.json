@@ -1,0 +1,23 @@
+{
+  "tai_lieu": {
+    "ten": "The Directory and Chronicle for China, Japan, Corea, Indo-China, Straits Settlements ... for the year 1924 (62nd year)",
+    "tac_gia": "The Hongkong Daily Press Ltd",
+    "nam": 1924,
+    "link": "https://archive.org/details/chinadirectory1924",
+    "ban_quyen": "In 1924 — phạm vi công cộng ở Mỹ; đọc tự do trên Internet Archive (không ghi giấy phép).",
+    "ngay_kiem": "2026-12-02",
+    "ghi_chu": "Niên giám thương mại – hành chính, có danh sách công chức Đà Lạt 1923–1924. Số trang in: 1144 (tờ quét 1218), 1150 (tờ quét 1224), 1151 (tờ quét 1225); đoạn giới thiệu du lịch ở mục Indo-China (tờ quét 1184, số trang không đọc được). Chỉ ghi chức vụ/cơ quan, không đi sâu đời tư."
+  },
+  "du_kien": [
+    {"noi": "Ga Đà Lạt / đường Phan Rang – Đà Lạt (chuyến cuối tuần)", "nam": "khoảng 1923", "trich_goc": "The week-end train starting from Saigon on Friday evening runs to Phanrang Station, where motor-cars are waiting for travellers. After a splendid trip of three hours, amid fir-clad hills, the tourist arrives at Dalat", "dien_giai": "Khoảng 1923 có 'chuyến tàu cuối tuần': tối thứ Sáu rời Sài Gòn tới ga Phan Rang, ô tô chờ sẵn, chạy 3 tiếng qua đồi thông là tới Đà Lạt — nơi có một khách sạn lớn.", "trang": "mục Indo-China (tờ quét 1184)", "do_chac": "chắc (OCR 'Dalat Station' — có lẽ là 'trạm Đà Lạt', vì năm 1923 chưa có ga xe lửa ở Đà Lạt)"},
+    {"noi": "Tỉnh Lang Biang (tỉnh lỵ Đà Lạt)", "nam": "khoảng 1923", "trich_goc": "Annam is divided into 16 provinces: ... Langbian (Dalat).", "dien_giai": "Niên giám ghi Trung Kỳ có 16 tỉnh, trong đó có tỉnh Lang Biang, tỉnh lỵ Đà Lạt.", "trang": "mục Annam (tờ quét 1216)", "do_chac": "chắc cho lời sách (tên đơn vị hành chính thay đổi nhiều thời này, cần đối chiếu)"},
+    {"noi": "Toà Thị chính Đà Lạt (Sở Trạm nghỉ mát và Du lịch)", "nam": "khoảng 1924", "trich_goc": "Léon Garnier, directeur des services de la Station d'Altitude de Dalat et du Tourisme dans la région du Langbian, commissaire délégué du gouverneur général, Maire", "dien_giai": "Năm 1924 ông Léon Garnier vừa là Giám đốc 'Sở Trạm nghỉ mát Đà Lạt và Du lịch vùng Lang Biang', vừa là đại diện Toàn quyền, vừa là Thị trưởng.", "trang": "1144; 1151", "do_chac": "chắc"},
+    {"noi": "Trạm nông nghiệp Đankia", "nam": "khoảng 1924", "trich_goc": "Pierre Dulac, sous-inspecteur de 2e classe des services agricoles, chef de la station agricole de Dankia", "dien_giai": "Năm 1924 Trạm nông nghiệp Đankia vẫn hoạt động, trưởng trạm là Pierre Dulac (OCR in 'Bankia').", "trang": "1144", "do_chac": "chắc"},
+    {"noi": "Hạt Kiểm lâm Đà Lạt", "nam": "khoảng 1924", "trich_goc": "Millet (Fernand), garde général de 2e classe des forêts, chef du cantonnement de Dalat", "dien_giai": "Đà Lạt có hạt kiểm lâm riêng (cantonnement de Dalat); trưởng hạt Fernand Millet.", "trang": "1150", "do_chac": "chắc"},
+    {"noi": "Kiến trúc sư Đà Lạt", "nam": "khoảng 1924", "trich_goc": "Léo Craste, architecte D.P.L.G.", "dien_giai": "Trong bộ máy Đà Lạt 1924 có kiến trúc sư Léo Craste (bằng kiến trúc sư nhà nước Pháp) — thời kỳ làm quy hoạch và nhà công Đà Lạt.", "trang": "1144", "do_chac": "chắc cho tên và chức; công trình cụ thể chưa đối chiếu"},
+    {"noi": "Trạm vô tuyến điện (T.S.F.) Đà Lạt", "nam": "khoảng 1924", "trich_goc": "Gaston Appert, chef du poste de T.S.F.", "dien_giai": "Đà Lạt 1924 đã có trạm vô tuyến điện (T.S.F.).", "trang": "1144", "do_chac": "chắc"},
+    {"noi": "Trạm y tế Đà Lạt", "nam": "khoảng 1924", "trich_goc": "Ernest Xavier Paulet, médecin contractuel, chef du poste médical", "dien_giai": "Đà Lạt có trạm y tế (poste médical), bác sĩ Paulet đứng đầu, kiêm y tế cả tỉnh Đồng Nai Thượng.", "trang": "1144; 1150", "do_chac": "chắc"},
+    {"noi": "Công chánh Lang Biang (trụ sở Đà Lạt)", "nam": "khoảng 1924", "trich_goc": "Léonce Jumeau, ingénieur principal de 3e classe des travaux publics, chef de l'arrondissement spécial du Langbian", "dien_giai": "Khu công chánh đặc biệt Lang Biang có đông kỹ sư, giám thị — khớp với luận án Lê Văn Kim (lập 1923, bỏ 1925).", "trang": "1144", "do_chac": "chắc"},
+    {"noi": "Tỉnh Đồng Nai Thượng (Haut-Donnai)", "nam": "khoảng 1924", "trich_goc": "PROVINCE DU HAUT-DONNAI. Delibes (Emile-Léon-Jean-Marie), administrateur de 3e classe, chef de province", "dien_giai": "Cùng lúc có tỉnh Đồng Nai Thượng, có đồn ở Di Linh và Dran; người đứng đầu là Emile Delibes, đồng thời phó cho Thị trưởng Đà Lạt.", "trang": "1150", "do_chac": "chắc"}
+  ]
+}

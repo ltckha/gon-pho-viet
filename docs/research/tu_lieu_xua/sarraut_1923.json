@@ -1,0 +1,22 @@
+{
+  "tai_lieu": {
+    "ten": "La mise en valeur des colonies françaises",
+    "tac_gia": "Albert Sarraut",
+    "nam": 1923,
+    "nha_xuat_ban": "Paris: Payot & Cie",
+    "link": "https://archive.org/details/lamiseenvaleurde00sarr",
+    "ban_quyen": "In 1923 — phạm vi công cộng ở Mỹ (Internet Archive, bản Đại học Ottawa/Toronto). Ở Pháp còn bản quyền tới 2033 (tác giả mất 1962) — chỉ trích ngắn.",
+    "ngay_kiem": "2026-12-02",
+    "ghi_chu": "Chương trình đầu tư thuộc địa của Bộ trưởng Thuộc địa Sarraut; mục 'Aménagement du sanatorium de Dalat et de ses accès' tr. 494–495. Bỏ qua câu về đóng quân (quân sự)."
+  },
+  "du_kien": [
+    {"noi": "Đà Lạt (khu nghỉ dưỡng)", "nam": "1898 (theo sách)", "trich_goc": "C'est en 1898 que fut décidée la création, sur le plateau du Langbian, à 1.500 mètres d'altitude, d'un sanatorium dont le centre devait être Dalat.", "dien_giai": "Theo Sarraut, năm 1898 đã quyết định lập khu nghỉ dưỡng trên cao nguyên Lang Biang, lấy Đà Lạt làm trung tâm — nhưng đường lên khó nên mãi sau mới làm.", "trang": "494", "do_chac": "chắc cho lời sách"},
+    {"noi": "Đường ô tô lên Đà Lạt", "nam": "khoảng 1922", "trich_goc": "Deux routes conduisent actuellement à Dalat : l'une par Phanthiet et Djiring, l'autre par Phanrang et Dran. Ces deux routes, malgré leurs fortes déclivités et leurs tracés sinueux, ont facilité l'accès du plateau de Langbian aux automobiles", "dien_giai": "Đầu thập niên 1920 có hai đường ô tô lên Đà Lạt: qua Phan Thiết – Di Linh và qua Phan Rang – Dran; dốc gắt, quanh co nhưng xe hơi đã lên được.", "trang": "494", "do_chac": "chắc"},
+    {"noi": "Khách sạn Đà Lạt (hai khách sạn 1922)", "nam": 1922, "trich_goc": "Deux hôtels comprenant 60 chambres ont été ouverts en 1922", "dien_giai": "Năm 1922 mở hai khách sạn, tổng cộng 60 phòng, để người Âu đem gia đình lên ở dài ngày.", "trang": "494", "do_chac": "chắc cho lời sách; tên hai khách sạn sách không ghi"},
+    {"noi": "Đà Lạt (còn dang dở)", "nam": 1922, "trich_goc": "Les installations sanitaires sont à faire. La plupart des routes restent à tracer.", "dien_giai": "Năm 1922–23 Đà Lạt còn chưa có hệ thống vệ sinh, phần lớn đường phố còn chưa vạch.", "trang": "494", "do_chac": "chắc"},
+    {"noi": "Đường sắt răng cưa Tháp Chàm – Đà Lạt (dự tính)", "nam": 1923, "trich_goc": "Ce prolongement, qui aura environ 45 kilomètres de longueur, partira de Xomgon à la cote 200, pour arriver à la cote 1.500", "dien_giai": "Đoạn đường sắt nối dài từ Xóm Gòn (cao 200 m) lên Đà Lạt (1.500 m) dài khoảng 45 km; chở người, vật liệu xây cất, thực phẩm cho dân Đà Lạt.", "trang": "495", "do_chac": "chắc"},
+    {"noi": "Đường sắt răng cưa (Krông Pha – đèo Cascade/Bellevue)", "nam": 1923, "trich_goc": "la ligne remontera, par un trajet à crémaillère de 9 kilomètres, la vallée du Krongpha jusqu'au col de la Cascade (cote 1.000 environ), suivra la vallée du haut Danhim", "dien_giai": "Tuyến sẽ leo răng cưa 9 km theo thung lũng Krông Pha tới đèo Cascade (~1.000 m), đi theo thung lũng thượng Đa Nhim, rồi thêm một đoạn răng cưa 2–3 km từ 1.100 lên 1.500 m, sau đó chạy trên sống đồi tới Đà Lạt.", "trang": "495", "do_chac": "chắc"},
+    {"noi": "Đường sắt Xóm Gòn (nhánh lên Lang Biang)", "nam": 1913, "trich_goc": "les embranchements de Phanthiêt (12 kilomètres), de Phanrang (4 kilomètres) et de Xomgon (39 kilomètres), ce dernier remontant vers le plateau du Langbian.", "dien_giai": "Tuyến Sài Gòn – Nha Trang (xong cuối 1913) có nhánh Xóm Gòn dài 39 km hướng lên cao nguyên Lang Biang — đoạn đầu của đường sắt Đà Lạt.", "trang": "314", "do_chac": "chắc"},
+    {"noi": "Rừng thông Lang Biang", "nam": 1923, "trich_goc": "couvrent dans la colonie des milliers de kilomètres carrés, au Langbian, au Tranninh et au Cammon ... les nombreux cours d'eau de la région, du Langbian notamment, coupés de rapides ou de chutes", "dien_giai": "Rừng thông Lang Biang rộng hàng nghìn km²; Sarraut tính dùng gỗ thông làm bột giấy, nhờ suối thác nhiều để chạy máy.", "trang": "238", "do_chac": "chắc (OCR 'Gammon' = Cammon)"}
+  ]
+}

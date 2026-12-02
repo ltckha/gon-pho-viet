@@ -1,0 +1,20 @@
+{
+  "tai_lieu": {
+    "ten": "Choses de l'Indochine contemporaine (préface de M. Le Myre de Vilers)",
+    "tac_gia": "Maurice Rondet-Saint",
+    "nam": 1916,
+    "nha_xuat_ban": "Paris: Plon-Nourrit et Cie",
+    "link": "https://archive.org/details/bnf-bpt6k6101537h (bản Gallica BnF bpt6k6101537h)",
+    "ban_quyen": "In 1916 — phạm vi công cộng ở Mỹ; BnF/Gallica xếp tài liệu số hoá tự do. Năm mất tác giả chưa kiểm, nên ở Pháp ghi 'chưa chắc'.",
+    "ngay_kiem": "2026-12-02",
+    "ghi_chu": "Ghi chép chuyến đi Đông Dương (chuyến đi khoảng 1910–1912, chưa rõ năm chính xác). Ít chữ về Đà Lạt; chỉ có ý về đường sá, khách sạn đầu tiên. OCR mất dấu tiếng Pháp — trích dẫn dưới đây đã thêm lại dấu cho dễ đọc nhưng giữ nguyên chữ. Bỏ qua đoạn săn bắn voi."
+  },
+  "du_kien": [
+    {"noi": "Cao nguyên Lang Biang", "nam": "khoảng 1910–1912", "trich_goc": "« Allez visiter Djiring et le Lang-Bian, dans les montagnes méridionales de l'Annam ... une des plus belles parties, des moins couramment fréquentées de l'Indochine. »", "dien_giai": "Thời ấy người Sài Gòn khuyên khách: lên Di Linh và Lang Biang — một trong những vùng đẹp nhất mà ít người tới nhất Đông Dương.", "trang": "147", "do_chac": "chắc"},
+    {"noi": "Đường Di Linh – Đà Lạt; Đà Lạt – Đa Bàn (Daban)", "nam": "khoảng 1910–1912", "trich_goc": "la route de Djiring à Dalat et la route de Dalat à Daban doivent être améliorées progressivement à l'aide des ressources que procure la prestation des Mois", "dien_giai": "Đường Di Linh – Đà Lạt và Đà Lạt – Đa Bàn còn đang phải sửa dần, bằng công lao dịch của người Thượng.", "trang": "150", "do_chac": "chắc"},
+    {"noi": "Đà Lạt (khu nghỉ dưỡng dự tính)", "nam": "khoảng 1910–1912", "trich_goc": "les stations sanitaires projetées à Djiring et Dalat doivent être assimilées ... aux plages de Doson, Samson, Cap Saint-Jacques et à la station de Chapa.", "dien_giai": "Lúc ấy Đà Lạt (và Di Linh) vẫn chỉ là 'trạm nghỉ dưỡng dự tính'; công chức lương thấp sẽ được hưởng ưu đãi nghỉ ở đó như ở Đồ Sơn, Sầm Sơn, Vũng Tàu, Sa Pa.", "trang": "150", "do_chac": "chắc"},
+    {"noi": "Đường Di Linh – Đà Lạt", "nam": "khoảng 1910–1912", "trich_goc": "transportant à un millier de mètres dans la forêt du matériel Decauville, travées et wagonnets, servant à la construction de la route de Djiring-Dalat", "dien_giai": "Làm đường Di Linh – Đà Lạt có dùng đường ray nhỏ Decauville và xe goòng; voi rừng từng kéo cả đoạn ray, xe goòng vào rừng cả nghìn mét.", "trang": "222", "do_chac": "chắc (giai thoại do tác giả kể lại)"},
+    {"noi": "Khách sạn đầu tiên ở Đà Lạt", "nam": "khoảng 1910–1912", "trich_goc": "un petit hôtel se montait à Djiring, en plein pays Moï, lors de mon voyage, et on essaie d'en faire prendre un autre, 75 kilomètres plus loin, à Dalat.", "dien_giai": "Lúc tác giả đi, Di Linh đang dựng một khách sạn nhỏ, và người ta đang cố mở thêm một khách sạn ở Đà Lạt, cách đó 75 km — Đà Lạt khi ấy chưa có khách sạn đàng hoàng.", "trang": "228", "do_chac": "chắc"},
+    {"noi": "Vùng Di Linh – Lang Biang (nhà trạm)", "nam": "khoảng 1910–1912", "trich_goc": "abris aux voyageurs dans les montagnes d'Annam, — ont bien été instaurés, de-ci de-là, notamment dans la région de Djiring-Lang-Bian.", "dien_giai": "Vùng Di Linh – Lang Biang đã có vài nhà trạm cho khách đi đường nghỉ chân.", "trang": "228", "do_chac": "chắc"}
+  ]
+}

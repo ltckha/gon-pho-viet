@@ -1,0 +1,72 @@
+{
+ "slug": "rap-hoa-binh",
+ "ten_noi": "Rạp Hòa Bình (khu Hòa Bình)",
+ "ten": "Rạp Hòa Bình",
+ "ten_cu": "Rạp 3 Tháng 4 (tên sau này); chỗ Chợ Cây cũ",
+ "tieu_de": "Rạp chiếu bóng tối tân nhứt Đà Lạt",
+ "cau_mo": "Ngay trên đầu dốc chợ, tòa nhà có ngọn tháp khối vuông kia là rạp Hòa Bình. Hồi xưa, cả phố rủ nhau lên đây coi phim đó bà con.",
+ "bai_ke": "Bà con mình ơi, tòa nhà có ngọn tháp giữa khu Hòa Bình là rạp Hòa Bình. Chỗ này vốn là ngôi chợ cũ của Đà Lạt. Khi chợ mới dưới thung lũng mở cửa, ngôi chợ cũ trên dốc được sửa lại thành rạp chiếu bóng.\n\nRạp lớn lắm, chừng tám trăm chỗ ngồi. Năm 1962, một tờ bướm quảng cáo phim còn khoe đây là \"rạp chiếu bóng tối tân nhứt Đà Lạt\".\n\nHồi đó, đứng xa nhìn về phố, người ta thấy ba ngọn tháp. Một là tháp trường Lycée Yersin. Một là tháp nhà thờ Con Gà. Còn một là tháp rạp Hòa Bình. Trường học, nhà thờ, rạp hát, mỗi nơi một ngọn.\n\nNgười Đà Lạt lớn tuổi còn nhớ nhiều chuyện ở rạp. Có người kể vé chia ba hạng, giấy xanh, giấy vàng, giấy đỏ, ai mua vé đỏ thì ngồi ghế sát màn. Có ông còn kể hồi nhỏ, cả đám bạn trong xóm được vô coi phim thiếu nhi nhờ một lá thư tay của người lớn.\n\nSau này rạp có thêm tên mới là rạp 3 Tháng 4, nhưng khu chung quanh thì người ta vẫn gọi là Hòa Bình. Từ năm 2018, rạp không còn chiếu phim nữa. Có một tối, rạp sáng đèn trở lại cho một đêm nhạc giao hưởng. Rồi bên trong được tháo dỡ, hàng ghế cũ dỡ đi, còn mặt tiền với trần vòm cong thì được giữ lại.\n\nVậy đó bà con. Màn bạc tắt rồi, mà ngọn tháp vẫn đứng trên đầu dốc. Ai từng ngồi trong rạp, đi ngang đây chắc vẫn nhớ tiếng nhạc mở đầu phim.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Chợ Cây cũ trên đồi được cải tạo thành rạp Hòa Bình khi chợ mới mở (thập niên 1960), khoảng 800 chỗ (chuyện dời chợ đã kể ở chuyện Chợ Đà Lạt nên chỉ nhắc một câu)",
+   "nguon": [
+    "https://thanhnien.vn/da-lat-chuyen-khu-hoa-binh-tu-cho-cay-xua-den-rap-hoa-binh-nay-185839710.htm",
+    "https://vnexpress.net/rap-hoa-binh-ky-uc-vang-son-giua-long-da-lat-5127901.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Tờ bướm phim năm 1962 gọi Cinema Hòa Bình là 'rạp chiếu bóng tối tân nhứt Đà Lạt'",
+   "nguon": [
+    "https://vnexpress.net/rap-hoa-binh-ky-uc-vang-son-giua-long-da-lat-5127901.html"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Đà Lạt thập niên 1960 có ba ngọn tháp: Lycée Yersin, nhà thờ Chánh tòa (Con Gà), rạp Hòa Bình",
+   "nguon": [
+    "https://vnexpress.net/rap-hoa-binh-ky-uc-vang-son-giua-long-da-lat-5127901.html"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Vé ba hạng xanh, vàng, đỏ; ghế đỏ sát màn (hồi ức)",
+   "nguon": [
+    "https://www.muctimsonden.com/2026/11/khu-hoa-binh-lat-xua-tu-cho-cu-en-cho.html"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Trẻ trong xóm được vào xem phim thiếu nhi nhờ thư tay của người lớn (hồi ức; không nêu tên người)",
+   "nguon": [
+    "https://vnexpress.net/rap-hoa-binh-ky-uc-vang-son-giua-long-da-lat-5127901.html"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Rạp đổi tên 3 Tháng 4 sau 1975, tên khu Hòa Bình vẫn giữ",
+   "nguon": [
+    "https://thanhnien.vn/da-lat-chuyen-khu-hoa-binh-tu-cho-cay-xua-den-rap-hoa-binh-nay-185839710.htm",
+    "data/chuyen/khu-hoa-binh.json (kho)"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Từ 2018 rạp không còn chiếu phim; từ 17/9/2026 tháo dỡ bên trong (ghế, nền bậc), giữ mặt tiền, trần vòm",
+   "nguon": [
+    "https://nguoiquansat.vn/chinh-thuc-thao-do-rap-chieu-phim-hon-70-nam-cua-viet-nam-317761.html",
+    "docs/research/pho_khu-hoa-binh.md (kho)"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Tối 21/3/2026 rạp sáng đèn cho đêm nhạc giao hưởng thính phòng giao lưu Đà Lạt – Daegu",
+   "nguon": [
+    "https://baolamdong.vn/rap-hoa-binh-sang-den-danh-thuc-khong-gian-van-hoa-da-lat-431578.html"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false
+}

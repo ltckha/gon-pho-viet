@@ -41,6 +41,11 @@ PHO_NOI = {'ho-xuan-huong': 'Hồ Xuân Hương', 'khu-hoa-binh': 'Chợ Đà L�
            'van-thanh': 'Làng hoa Vạn Thành và Thái Phiên'}
 
 
+# sửa toạ độ sai trong file câu ngắn (soát 02/12 bằng OpenStreetMap / Nominatim): (lat, lon, ghi chú)
+SUA_TOA_DO = {'Đường Nguyễn Viết Xuân': (11.93453, 108.42872, 'file gốc ghi 11.944, 108.449 (sai chỗ); OSM: đường gần Viện Pasteur'),
+              'Dốc Nhà Bò': (11.93430, 108.43391, 'file gốc ghi giữa trung tâm; dốc nằm trên đường Đào Duy Từ (OSM), điểm chính xác của con dốc chưa đo')}
+
+
 def slug(s):
     s = unicodedata.normalize('NFD', s.replace('đ', 'd').replace('Đ', 'D'))
     return re.sub(r'[^a-z0-9]+', '_', ''.join(c for c in s if unicodedata.category(c) != 'Mn').lower()).strip('_')
@@ -90,7 +95,8 @@ def main():
     noi = []
     for d in facts['dia_danh']:
         n = {'id': slug(d['ten_nay'].split('(')[0]), 'ten_nay': d['ten_nay'], 'ten_cu': d.get('ten_cu'), 'lat': d['lat'], 'lon': d['lon'],
-             'sai_so_m': 300, 'the_1963': THE_1963.get(d['ten_nay']), 'cau_ngan': d['chuyen'], 'chuyen_ke': None, 'anh': []}
+             'sai_so_m': 300, 'sua_toa_do': SUA_TOA_DO.get(d['ten_nay'], (0, 0, None))[2], 'the_1963': THE_1963.get(d['ten_nay']), 'cau_ngan': d['chuyen'], 'chuyen_ke': None, 'anh': []}
+        if d['ten_nay'] in SUA_TOA_DO: n['lat'], n['lon'] = SUA_TOA_DO[d['ten_nay']][:2]
         noi.append(n)
     theo_ten = {n['ten_nay']: n for n in noi}
     bo = []

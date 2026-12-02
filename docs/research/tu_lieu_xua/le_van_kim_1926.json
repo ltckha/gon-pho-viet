@@ -1,0 +1,23 @@
+{
+  "tai_lieu": {
+    "ten": "Les Travaux Publics en Indochine (luận án)",
+    "tac_gia": "Le Van Kim (Lê Văn Kim)",
+    "nam": 1926,
+    "nha_xuat_ban": "Imprimerie Labor",
+    "link": "https://archive.org/details/IA41551810_0055",
+    "ban_quyen": "In 1926 — phạm vi công cộng ở Mỹ; đọc tự do trên Internet Archive (bộ luận án Leiden). Ở Pháp chưa chắc.",
+    "ngay_kiem": "2026-12-02",
+    "ghi_chu": "Luận án về ngành công chánh Đông Dương. Số trang in = số tờ quét trừ 2 (kiểm ở nhiều trang có in số)."
+  },
+  "du_kien": [
+    {"noi": "Đà Lạt (công chánh thành phố)", "nam": "khoảng 1925", "trich_goc": "En Annam, l'étude et l'exécution des travaux du budget de la commune de Dalat", "dien_giai": "Ở Trung Kỳ, Sở Công chánh lo riêng việc nghiên cứu và làm các công trình bằng ngân sách của thành phố (commune) Đà Lạt.", "trang": "36 (tờ quét 38)", "do_chac": "chắc"},
+    {"noi": "Khu công chánh Lang Biang (trụ sở Đà Lạt)", "nam": "1923–1925", "trich_goc": "un arrêté du 26 juillet 1923 a créé un arrondissement spécial autonome du Langbiang (siège à Dalat)", "dien_giai": "Nghị định 26/7/1923 lập Khu công chánh tự trị Lang Biang, trụ sở ở Đà Lạt; bỏ ngày 7/1/1925, nhập về Công chánh Trung Kỳ.", "trang": "39 (tờ quét 41)", "do_chac": "chắc"},
+    {"noi": "Nước máy Đà Lạt", "nam": "1923–1925", "trich_goc": "des grands travaux d'intérêt général tel que les études hydrauliques du Haut-Donnai, l'adduction d'eau de Dalat", "dien_giai": "Khu công chánh Lang Biang lo các việc lớn: nghiên cứu thuỷ lợi vùng Đồng Nai Thượng, đưa nước máy về Đà Lạt.", "trang": "39 (tờ quét 41)", "do_chac": "chắc"},
+    {"noi": "Đường sắt Krông Pha – Đà Lạt", "nam": "1923–1925", "trich_goc": "le contrôle de la construction par la Société d'Entreprises asiatiques du chemin de fer de Krongpha à Dalat", "dien_giai": "Đường sắt Krông Pha – Đà Lạt do Société d'Entreprises Asiatiques thi công, công chánh giám sát.", "trang": "39 (tờ quét 41)", "do_chac": "chắc"},
+    {"noi": "Đường sắt Krông Pha – Đà Lạt", "nam": 1925, "trich_goc": "Créée par l'arrêté du 8 avril 1925, elle est chargée de la surveillance de la construction de la ligne de Krongpha à Dalat", "dien_giai": "Từ 8/4/1925 có một ban riêng (Circonscription spéciale) giám sát việc làm đường sắt Krông Pha – Đà Lạt.", "trang": "44 (tờ quét 46)", "do_chac": "chắc"},
+    {"noi": "Đường sắt răng cưa Krông Pha – Đà Lạt", "nam": 1926, "trich_goc": "Krongpha à Dalat (mi-crémaillère, mi-adhérence), appelé encore embranchement du Langbiang : 45 km.500 dont une section est déjà mise en exploitation en 1926.", "dien_giai": "Tuyến Krông Pha – Đà Lạt dài 45,5 km, nửa chạy răng cưa nửa chạy thường, gọi là 'nhánh Lang Biang'; một đoạn đã chạy năm 1926.", "trang": "67 (tờ quét 69)", "do_chac": "chắc"},
+    {"noi": "Đường sắt Krông Pha – Đà Lạt", "nam": 1926, "trich_goc": "cette ligne a été construite pour faciliter l'accès du grand sanatorium édifié sur le plateau salubre et pittoresque du Lang-Biang", "dien_giai": "Đường sắt này làm ra chỉ để khách dễ lên khu nghỉ dưỡng lớn trên cao nguyên Lang Biang; Krông Pha là ga cuối nhánh Lang Biang nối vào mạng đường sắt miền Nam.", "trang": "76 (tờ quét 78)", "do_chac": "chắc"},
+    {"noi": "Khách sạn Langbian Palace (Dalat Palace)", "nam": "khoảng 1926", "trich_goc": "à Dalat (en Annam), où l'on a édifié un palace, le Lang-bian-Palace; possédant tout le confort moderne", "dien_giai": "Nhà nước tốn nhiều tiền làm khu nghỉ dưỡng ở Đà Lạt, trong đó có dựng khách sạn Lang-Bian Palace đủ tiện nghi hiện đại.", "trang": "107 (tờ quét 109)", "do_chac": "chắc"},
+    {"noi": "Đường Phan Thiết – Đà Lạt", "nam": "khoảng 1926", "trich_goc": "N° 12. Phanthiet-Dalat.", "dien_giai": "Bảng đường thuộc địa ghi đường số 12 Phan Thiết – Đà Lạt và số 11 Tháp Chàm – Phi Nôm (số km OCR lẫn cột, không dùng).", "trang": "79 (tờ quét 81)", "do_chac": "chắc cho tên đường; km không đọc được"}
+  ]
+}

@@ -1,0 +1,59 @@
+{
+ "slug": "cau-ong-dao",
+ "ten_noi": "Cầu Ông Đạo",
+ "ten": "Cầu Ông Đạo",
+ "ten_cu": null,
+ "tieu_de": "Cây cầu mang tên một chức quan",
+ "cau_mo": "Xe mình sắp chạy qua khúc đường đắp ngang đầu hồ Xuân Hương. Người Đà Lạt gọi khúc này là Cầu Ông Đạo, mà bên dưới đâu có con sông nào đâu bà con.",
+ "bai_ke": "Bà con mình ơi, chỗ mình sắp chạy qua là Cầu Ông Đạo. Nghe chữ cầu, nhiều người ngó xuống tìm sông. Mà không có sông đâu nha. Cây cầu này chính là mặt con đập chắn nước của hồ Xuân Hương.\n\nỞ đây mình kể chuyện cái tên.\n\n\"Ông Đạo\" không phải tên riêng của ai hết. Hồi xưa, vị quan người Việt đứng đầu vùng này mang chức quản đạo. Dân mình gọi gọn là ông Đạo. Mà con đập lại nằm ngay trước dinh của ông quản đạo. Đập xây xong, xe cộ với người đi bộ qua lại luôn trên mặt đập, thế là dân quen miệng gọi là Cầu Ông Đạo.\n\nCòn ông Đạo hồi đó là ai thì sách vở ghi mỗi nơi một tên. Có người viết hồi ức lại kể cầu được gọi theo vị quản đạo đương chức lúc xây, chứ không phải vì cái dinh. Tụi em không dám chọn giùm bà con. Cái dinh ấy giờ cũng không còn, nghe kể đã dỡ đi để làm bùng binh.\n\nCây cầu này còn làm thêm một việc nữa: giữ nước và xả nước cho hồ. Nước hồ chảy qua đây, xuống vùng trũng phía dưới, rồi theo dòng suối đổ về thác Cam Ly. Người ở vùng dưới còn nhớ, mùa mưa hồ phải xả nước, mấy vườn rau dưới chân hồ ngập trắng.\n\nVậy đó bà con. Một cây cầu không có sông, mang tên một chức quan mà không ai nhớ chắc là ông nào. Vậy mà ngày nào người Đà Lạt cũng đi qua, cũng gọi ông Đạo, ông Đạo, nghe thân như người trong nhà.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Cầu Ông Đạo là mặt con đập đá của hồ Xuân Hương; đập vừa là đường đi vừa điều tiết nước (chuyện bão 1932 và xây lại đập đã kể ở chuyện Hồ Xuân Hương nên không kể lại)",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng_(h%E1%BB%93_n%C6%B0%E1%BB%9Bc)",
+    "https://www.muctimsonden.com/2026/11/cau-ong-ao-va-chuyen-hinh-thanh-ho-xuan.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Tên gọi theo 'ông Đạo' — dân gọi vị quản đạo; đập nằm trước dinh Quản đạo",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng_(h%E1%BB%93_n%C6%B0%E1%BB%9Bc)",
+    "https://www.muctimsonden.com/2026/11/cau-ong-ao-va-chuyen-hinh-thanh-ho-xuan.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Ông Đạo là ai: Wikipedia ghi một tên, blog Mực Tím Sơn Đen (dẫn Hứa Hoành) ghi tên khác và cho rằng cầu mang tên vì xây dưới thời ông này → không nêu tên ai",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng_(h%E1%BB%93_n%C6%B0%E1%BB%9Bc)",
+    "https://www.muctimsonden.com/2026/11/cau-ong-ao-va-chuyen-hinh-thanh-ho-xuan.html"
+   ],
+   "do_chac": "chưa chắc"
+  },
+  {
+   "du_kien": "Nhà ông Quản đạo về sau dỡ đi để làm bùng binh",
+   "nguon": [
+    "https://www.muctimsonden.com/2026/11/cau-ong-ao-va-chuyen-hinh-thanh-ho-xuan.html"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Nước dưới cầu chảy qua vùng trũng (Ấp Ánh Sáng) rồi đổ về thác Cam Ly; nước hồ Xuân Hương đổ về thác",
+   "nguon": [
+    "https://www.muctimsonden.com/2026/11/cau-ong-ao-va-chuyen-hinh-thanh-ho-xuan.html",
+    "https://baolamdong.vn/tra-lai-su-trong-lanh-cho-thac-cam-ly-435065.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Mùa mưa hồ xả nước, vườn rau vùng trũng dưới chân hồ bị ngập",
+   "nguon": [
+    "https://www.muctimsonden.com/2026/11/cau-ong-ao-va-chuyen-hinh-thanh-ho-xuan.html"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false
+}

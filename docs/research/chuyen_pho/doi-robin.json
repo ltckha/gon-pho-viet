@@ -1,0 +1,73 @@
+{
+ "slug": "doi-robin",
+ "ten_noi": "Đồi Robin – cáp treo Đà Lạt",
+ "ten": "Đồi Robin – cáp treo Đà Lạt",
+ "ten_cu": null,
+ "tieu_de": "Mười hai phút qua rừng thông",
+ "cau_mo": "Mình đang lên đồi Robin, ngay đầu đèo Prenn. Từ đỉnh đồi này, mấy cái cabin nhỏ xíu bắt đầu đi qua rừng thông đó bà con.",
+ "bai_ke": "Bà con mình ơi, đồi Robin nằm ngay đầu đèo Prenn. Đứng trên đỉnh đồi, mình nhìn được một vùng rộng của Đà Lạt. Mà nhắc tới đồi Robin là người ta nhớ ngay cái cáp treo.\n\nTrước hết phải nói thật với bà con: vì sao ngọn đồi mang cái tên Robin, nghe rất Tây vậy, thì tụi em chưa tìm được tài liệu nào giải thích cho chắc. Nên mình không kể bừa.\n\nCòn chuyện cáp treo thì rõ ràng. Đầu năm 2002, người ta khởi công làm tuyến cáp. Chưa tới một năm sau, đầu năm 2003, cáp treo chạy chuyến đầu tiên. Đây là tuyến cáp treo đầu tiên của thành phố, và tới giờ vẫn là tuyến duy nhất.\n\nTuyến cáp do hãng Doppelmayr của nước Áo lắp đặt, theo công nghệ châu Âu. Đường cáp dài hơn hai cây số hai, có mười trụ đỡ, chừng năm chục cái cabin nối nhau, mỗi cabin cách nhau cỡ trăm hai chục mét.\n\nNgồi cabin chừng mười hai phút, mình đi từ đỉnh đồi Robin, lướt qua những rừng thông, những thung lũng, tới ga bên kia gần Thiền viện Trúc Lâm và hồ Tuyền Lâm. Ở ga cuối còn có chỗ ngồi nhìn về phía thành phố.\n\nCabin chạy chầm chậm, có lúc thấy rừng thông ngay dưới chân, có lúc thấy mái nhà, con đường xa xa.\n\nVậy đó bà con. Một ngọn đồi mà cái tên còn là câu đố, nhưng ngày nào cũng là chỗ bắt đầu cho mười hai phút ngắm rừng thông Đà Lạt từ trên cao.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Cáp treo ở đầu đèo Prenn, trên đỉnh đồi Robin; đồi nhìn được toàn cảnh Đà Lạt",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/C%C3%A1p_treo_%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://mia.vn/cam-nang-du-lich/doi-robin-ngam-nhin-toan-canh-da-lat-tho-mong-tu-tren-cao-1375"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Không tìm được nguồn giải thích tên Robin (đã tra web; không gắn với tên toàn quyền René Robin vì không có nguồn)",
+   "nguon": [],
+   "do_chac": "chưa chắc"
+  },
+  {
+   "du_kien": "Khởi công 3/2/2002, khánh thành 24/1/2003, chạy chính thức 1/2/2003",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/C%C3%A1p_treo_%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://www.bestpricetravel.com/travel-guide/dalat-cable-car-2758.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Tuyến cáp treo đầu tiên và duy nhất của thành phố",
+   "nguon": [
+    "https://mia.vn/cam-nang-du-lich/cap-treo-da-lat-co-gi-dac-sac-19550"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Hãng Doppelmayr (Áo) lắp đặt, công nghệ châu Âu (vai trò hãng các trang ghi hơi khác nhau)",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/C%C3%A1p_treo_%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://mia.vn/cam-nang-du-lich/cap-treo-da-lat-co-gi-dac-sac-19550"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Dài 2.267 m, 10 trụ, 50 cabin cách nhau 120 m",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/C%C3%A1p_treo_%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://mia.vn/cam-nang-du-lich/cap-treo-da-lat-co-gi-dac-sac-19550"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Khoảng 12 phút tới ga cuối gần Thiền viện Trúc Lâm; ga cuối có quán cà phê ngắm thành phố",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/C%C3%A1p_treo_%C4%90%C3%A0_L%E1%BA%A1t",
+    "docs/research/chuyen_pho/truc-lam.json (kho)"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Không nêu độ cao đồi (Wikipedia 1.575 m, mia.vn 1.515 m lệch nhau)",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/C%C3%A1p_treo_%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://mia.vn/cam-nang-du-lich/doi-robin-ngam-nhin-toan-canh-da-lat-tho-mong-tu-tren-cao-1375"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false
+}

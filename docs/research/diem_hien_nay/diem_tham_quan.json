@@ -1,0 +1,1634 @@
+[
+ {
+  "ten": "Hồ Xuân Hương",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Hồ giữa trung tâm, ~38 ha, đi dạo quanh hồ",
+  "khu_vuc": "trung tâm, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.448722,
+   "lat": 11.94508,
+   "osm": "relation/2390139",
+   "ten_osm": "Hồ Xuân Hương",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": "1919 (tạo hồ, theo Wikipedia)",
+  "nguon": [
+   "https://vnexpress.net/cam-nang-du-lich-lam-dong-4807324.html",
+   "https://vinwonders.com/vi/bai-viet-du-lich/dia-diem-du-lich-da-lat/",
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi",
+   "https://mia.vn/cam-nang-du-lich/canh-dep-da-lat-an-tuong-16290",
+   "https://vi.wikipedia.org/wiki/Đà_Lạt"
+  ],
+  "so_trang_doc_lap": 5,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: vinwonders 31/07/2025, mia 13/11/2026; chưa thấy tin đóng cửa",
+  "slug_pho": "ho-xuan-huong"
+ },
+ {
+  "ten": "Chợ đêm Đà Lạt (đường Nguyễn Thị Minh Khai)",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Chợ đêm ăn vặt: bánh tráng nướng, sữa đậu nành, bắp, khoai nướng",
+  "khu_vuc": "đường Nguyễn Thị Minh Khai, cạnh Chợ Đà Lạt, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.437623,
+   "lat": 11.943947,
+   "osm": "way/125314011",
+   "ten_osm": "Nguyễn Thị Minh Khai",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vinwonders.com/vi/wonderpedia/news/an-gi-o-da-lat/",
+   "https://vinwonders.com/vi/bai-viet-du-lich/dia-diem-du-lich-da-lat/",
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "là con đường; quán trên đường xem an_uong.json",
+  "slug_pho": "nguyen-thi-minh-khai",
+  "kieu_trang": "duong"
+ },
+ {
+  "ten": "Khu Hoà Bình",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Khu phố cũ trên đồi trước chợ; Cà phê Tùng, quán ăn quanh chợ",
+  "khu_vuc": "khu Hoà Bình, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.436151,
+   "lat": 11.943428,
+   "osm": "way/308440895",
+   "ten_osm": "Khu Hòa Bình",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://mia.vn/cam-nang-du-lich/4-quan-cafe-xua-cu-o-da-lat-cho-ngay-song-cham-giua-long-pho-thi-7861",
+   "https://tatinta.com/blogs/mon-ngon-da-lat/291",
+   "https://toplist.vn/top-list/quan-kem-bo-noi-tieng-ngon-bo-re-nhat-da-lat-34425.htm"
+  ],
+  "so_trang_doc_lap": 3,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: mia 28/11/2026; chưa thấy tin đóng cửa",
+  "slug_pho": "khu-hoa-binh"
+ },
+ {
+  "ten": "Đường Tăng Bạt Hổ",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Dốc sau chợ: bánh ướt lòng gà, bánh căn, sữa đậu nành",
+  "khu_vuc": "đường Tăng Bạt Hổ, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.43515,
+   "lat": 11.94407,
+   "osm": "way/99660934",
+   "ten_osm": "Tăng Bạt Hổ",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://mytour.vn/vi/blog/bai-viet/danh-sach-dia-diem-cuoi-tuan-ba-quan-am-thuc-lau-nam-gan-cho-da-lat.html",
+   "https://vnexpress.net/nhung-mon-ngon-o-da-lat-2428971.html",
+   "https://vinwonders.com/vi/wonderpedia/news/12-quan-banh-can-da-lat-sieu-ngon/"
+  ],
+  "so_trang_doc_lap": 3,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "là con đường; quán trên đường xem an_uong.json",
+  "slug_pho": "tang-bat-ho",
+  "kieu_trang": "duong"
+ },
+ {
+  "ten": "Dốc Nguyễn Chí Thanh",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Dốc cạnh chợ: cà phê lâu năm (Café Nga), miến gà, ốc",
+  "khu_vuc": "đường Nguyễn Chí Thanh, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.435869,
+   "lat": 11.942871,
+   "osm": "way/1215271180",
+   "ten_osm": "Nguyễn Chí Thanh",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://mia.vn/cam-nang-du-lich/4-quan-cafe-xua-cu-o-da-lat-cho-ngay-song-cham-giua-long-pho-thi-7861",
+   "https://vinwonders.com/vi/wonderpedia/news/an-gi-o-da-lat/",
+   "https://mia.vn/cam-nang-du-lich/quan-an-da-lat-19915"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "là con đường; quán trên đường xem an_uong.json",
+  "slug_pho": "pho-ca-phe",
+  "kieu_trang": "duong"
+ },
+ {
+  "ten": "Đường Phan Đình Phùng",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Phố buôn bán lâu đời: nem nướng, bánh bèo, mì Tàu, bún thịt nướng",
+  "khu_vuc": "đường Phan Đình Phùng, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.435729,
+   "lat": 11.948195,
+   "osm": "way/125315462",
+   "ten_osm": "Phan Đình Phùng",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vnexpress.net/nhung-mon-ngon-o-da-lat-2428971.html",
+   "https://mia.vn/cam-nang-du-lich/an-sang-tai-da-lat-top-10-dia-diem-ngon-lac-loi-nhat-dinh-phai-den-1352",
+   "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/an-sang-da-lat"
+  ],
+  "so_trang_doc_lap": 3,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "là con đường; quán trên đường xem an_uong.json",
+  "slug_pho": "phan-dinh-phung",
+  "kieu_trang": "duong"
+ },
+ {
+  "ten": "Đường Nguyễn Văn Trỗi",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Phố kem bơ (Thanh Thảo, Phụng, Nari), bánh tráng nướng",
+  "khu_vuc": "đường Nguyễn Văn Trỗi, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.436542,
+   "lat": 11.947296,
+   "osm": "way/99660976",
+   "ten_osm": "Nguyễn Văn Trỗi",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vietnamnet.vn/da-lat-lanh-14-do-c-khach-van-xuyt-xoa-xep-hang-o-pho-kem-bo-2080453.html",
+   "https://toplist.vn/top-list/quan-kem-bo-noi-tieng-ngon-bo-re-nhat-da-lat-34425.htm",
+   "https://mytour.vn/vi/blog/bai-viet/danh-gia-12-quan-banh-trang-nuong-da-lat-ngon-tu-long-dan-dia-phuong.html"
+  ],
+  "so_trang_doc_lap": 3,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "là con đường; quán trên đường xem an_uong.json",
+  "slug_pho": "nguyen-van-troi",
+  "kieu_trang": "duong"
+ },
+ {
+  "ten": "Ba Toa – đường Hoàng Diệu",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Lẩu bò Ba Toa (Quán Gỗ), bánh tráng nướng Dì Đinh, bánh mì xíu mại",
+  "khu_vuc": "đường Hoàng Diệu, Phường Cam Ly - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.428553,
+   "lat": 11.942796,
+   "osm": "way/99660927",
+   "ten_osm": "Hoàng Diệu",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://mia.vn/cam-nang-du-lich/quan-an-da-lat-19915",
+   "https://vnexpress.net/quan-an-cho-ba-ngay-o-da-lat-4415080.html",
+   "https://mytour.vn/vi/blog/bai-viet/danh-gia-12-quan-banh-trang-nuong-da-lat-ngon-tu-long-dan-dia-phuong.html"
+  ],
+  "so_trang_doc_lap": 3,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "là con đường; quán trên đường xem an_uong.json",
+  "slug_pho": "hoang-dieu",
+  "kieu_trang": "duong"
+ },
+ {
+  "ten": "Đường Trần Phú",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Trục di sản: Nhà thờ Con Gà (15 Trần Phú), Thư viện tỉnh (22 Trần Phú)",
+  "khu_vuc": "đường Trần Phú, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.433404,
+   "lat": 11.93615,
+   "osm": "way/1080150706",
+   "ten_osm": "Trần Phú",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi",
+   "https://vi.wikipedia.org/wiki/Đà_Lạt"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "là con đường; quán trên đường xem an_uong.json",
+  "slug_pho": "tran-phu",
+  "kieu_trang": "duong"
+ },
+ {
+  "ten": "Đường Bùi Thị Xuân",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Nem nướng, cháo ếch, đồ nướng; Ngã 5 Đại học bắp khoai nướng",
+  "khu_vuc": "đường Bùi Thị Xuân, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.440402,
+   "lat": 11.943134,
+   "osm": "way/99660941",
+   "ten_osm": "Bùi Thị Xuân",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vinwonders.com/vi/wonderpedia/news/an-gi-o-da-lat/",
+   "https://mia.vn/cam-nang-du-lich/an-sang-tai-da-lat-top-10-dia-diem-ngon-lac-loi-nhat-dinh-phai-den-1352",
+   "https://tatinta.com/blogs/mon-ngon-da-lat/291"
+  ],
+  "so_trang_doc_lap": 3,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "là con đường; quán trên đường xem an_uong.json",
+  "slug_pho": "bui-thi-xuan",
+  "kieu_trang": "duong"
+ },
+ {
+  "ten": "Đường Hai Bà Trưng",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Ốc nhồi thịt Quán 33, lẩu gà lá é, bánh ướt chồng",
+  "khu_vuc": "đường Hai Bà Trưng, Phường Cam Ly - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.433552,
+   "lat": 11.948317,
+   "osm": "way/125322555",
+   "ten_osm": "Hai Bà Trưng",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://mia.vn/cam-nang-du-lich/quan-an-ngon-da-lat-19896",
+   "https://vnexpress.net/quan-an-cho-ba-ngay-o-da-lat-4415080.html",
+   "https://vinwonders.com/vi/wonderpedia/news/quan-an-ngon-da-lat/"
+  ],
+  "so_trang_doc_lap": 3,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "là con đường; quán trên đường xem an_uong.json",
+  "slug_pho": "hai-ba-trung",
+  "kieu_trang": "duong"
+ },
+ {
+  "ten": "Đường Hoàng Hoa Thám",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Đường đồi phía đông: chùa Linh Phong, Linh Quang, cà phê ngắm bình minh",
+  "khu_vuc": "đường Hoàng Hoa Thám, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.464472,
+   "lat": 11.931276,
+   "osm": "way/99661199",
+   "ten_osm": "Hoàng Hoa Thám",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://mia.vn/cam-nang-du-lich/diem-danh-8-ngoi-chua-da-lat-co-view-dep-nhu-tien-canh-1530",
+   "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/cafe-da-lat"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "là con đường; quán trên đường xem an_uong.json",
+  "slug_pho": "hoang-hoa-tham",
+  "kieu_trang": "duong"
+ },
+ {
+  "ten": "Đường Nguyễn Công Trứ",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Quán ăn: hủ tiếu Nam Vang, mì Quảng, bánh tráng nướng",
+  "khu_vuc": "đường Nguyễn Công Trứ, phường Lâm Viên",
+  "toa_do": {
+   "lon": 108.433547,
+   "lat": 11.956149,
+   "osm": "way/808647723",
+   "ten_osm": "Nguyễn Công Trứ",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://mia.vn/cam-nang-du-lich/quan-an-da-lat-19915",
+   "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/an-sang-da-lat",
+   "https://mytour.vn/vi/blog/bai-viet/danh-gia-12-quan-banh-trang-nuong-da-lat-ngon-tu-long-dan-dia-phuong.html"
+  ],
+  "so_trang_doc_lap": 3,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "là con đường; quán trên đường xem an_uong.json",
+  "slug_pho": "nguyen-cong-tru",
+  "kieu_trang": "duong"
+ },
+ {
+  "ten": "Đường Phan Bội Châu",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Đường sát chợ: phở, bún riêu, đồ nướng",
+  "khu_vuc": "đường Phan Bội Châu, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.438454,
+   "lat": 11.943999,
+   "osm": "way/620575669",
+   "ten_osm": "Phan Bội Châu",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vinwonders.com/vi/wonderpedia/news/quan-an-ngon-da-lat/",
+   "https://vinwonders.com/vi/wonderpedia/news/an-gi-o-da-lat/",
+   "https://mia.vn/cam-nang-du-lich/an-sang-tai-da-lat-top-10-dia-diem-ngon-lac-loi-nhat-dinh-phai-den-1352"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "là con đường; quán trên đường xem an_uong.json",
+  "slug_pho": "phan-boi-chau",
+  "kieu_trang": "duong",
+  "ghi_chu": "Hai nguồn vinwonders cùng chủ; nguồn thứ hai độc lập là mia.vn."
+ },
+ {
+  "ten": "Đường Trần Hưng Đạo",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Đường dốc nhìn hồ Xuân Hương, nhà hàng (Đà Lạt Xưa, Song Mây)",
+  "khu_vuc": "đường Trần Hưng Đạo, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.442443,
+   "lat": 11.936565,
+   "osm": "way/52739935",
+   "ten_osm": "Trần Hưng Đạo",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vinwonders.com/vi/wonderpedia/news/an-gi-o-da-lat/",
+   "https://tatinta.com/blogs/mon-ngon-da-lat/291"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "là con đường; quán trên đường xem an_uong.json",
+  "slug_pho": "tran-hung-dao",
+  "kieu_trang": "duong",
+  "ghi_chu": "Chuyện biệt thự Pháp có trong nghiên cứu cũ (docs/research/pho_tran-hung-dao.md); hai bài em mở lần này chỉ nói về quán ăn."
+ },
+ {
+  "ten": "Đường Yersin",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Trường Cao đẳng Sư phạm (Lycée Yersin cũ), bánh căn, bánh mì xíu mại",
+  "khu_vuc": "đường Yersin, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.448253,
+   "lat": 11.940686,
+   "osm": "way/31908775",
+   "ten_osm": "Yersin",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": "Lycée Yersin: khởi công 1929, khai giảng 1933, khánh thành 1935 (Wikipedia); mia ghi 1927",
+  "nguon": [
+   "https://vi.wikipedia.org/wiki/Đà_Lạt",
+   "https://mia.vn/cam-nang-du-lich/canh-dep-da-lat-an-tuong-16290",
+   "https://mia.vn/cam-nang-du-lich/quan-an-ngon-da-lat-19896"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "là con đường; quán trên đường xem an_uong.json",
+  "slug_pho": "yersin",
+  "kieu_trang": "duong"
+ },
+ {
+  "ten": "Dinh III Bảo Đại",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Biệt điện mùa hè của vua Bảo Đại",
+  "khu_vuc": "đường Triệu Việt Vương, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.429674,
+   "lat": 11.930047,
+   "osm": "node/5274759821",
+   "ten_osm": "Dinh III Bảo Đại",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": "1933–1938 (Wikipedia); mia ghi 1933",
+  "nguon": [
+   "https://en.wikipedia.org/wiki/Dinh_III",
+   "https://mia.vn/cam-nang-du-lich/canh-dep-da-lat-an-tuong-16290"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: mia 13/11/2026; chưa thấy tin đóng cửa",
+  "slug_pho": "trieu-viet-vuong"
+ },
+ {
+  "ten": "Ga Đà Lạt",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Ga xe lửa kiến trúc Pháp, tàu du lịch đi Trại Mát",
+  "khu_vuc": "đường Quang Trung, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.454235,
+   "lat": 11.94156,
+   "osm": "node/5661470624",
+   "ten_osm": "Ga Đà Lạt",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": "1932–1938 (Wikipedia); mia ghi 1935–1938",
+  "nguon": [
+   "https://vi.wikipedia.org/wiki/Đà_Lạt",
+   "https://mia.vn/cam-nang-du-lich/canh-dep-da-lat-an-tuong-16290",
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi",
+   "https://vinwonders.com/vi/bai-viet-du-lich/dia-diem-du-lich-da-lat/"
+  ],
+  "so_trang_doc_lap": 4,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: mia 13/11/2026, vinwonders 31/07/2025; chưa thấy tin đóng cửa",
+  "slug_pho": "ga-da-lat"
+ },
+ {
+  "ten": "Thung lũng Tình Yêu",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Khu du lịch thung lũng",
+  "khu_vuc": "cách trung tâm ~7 km (VNA), Phường Lâm Viên - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.449923,
+   "lat": 11.978185,
+   "osm": "node/1160978742",
+   "ten_osm": "Thung Lũng Tình Yêu",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vnexpress.net/cam-nang-du-lich-lam-dong-4807324.html",
+   "https://vinwonders.com/vi/bai-viet-du-lich/dia-diem-du-lich-da-lat/",
+   "https://mia.vn/cam-nang-du-lich/canh-dep-da-lat-an-tuong-16290"
+  ],
+  "so_trang_doc_lap": 3,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: vinwonders 31/07/2025, mia 13/11/2026; chưa thấy tin đóng cửa",
+  "slug_pho": "thung-lung-tinh-yeu"
+ },
+ {
+  "ten": "Thiền viện Trúc Lâm – Hồ Tuyền Lâm",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Thiền viện bên hồ Tuyền Lâm, nối cáp treo Đồi Robin",
+  "khu_vuc": "đường Trần Thánh Tông, khu Tuyền Lâm, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.434787,
+   "lat": 11.904158,
+   "osm": "way/1356287796",
+   "ten_osm": "Thiền Viện Trúc Lâm",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vinwonders.com/vi/bai-viet-du-lich/dia-diem-du-lich-da-lat/",
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi",
+   "https://mia.vn/cam-nang-du-lich/diem-danh-8-ngoi-chua-da-lat-co-view-dep-nhu-tien-canh-1530",
+   "https://vnexpress.net/cam-nang-du-lich-lam-dong-4807324.html"
+  ],
+  "so_trang_doc_lap": 4,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: vinwonders 31/07/2025, mia 01/07/2026; chưa thấy tin đóng cửa",
+  "slug_pho": "truc-lam"
+ },
+ {
+  "ten": "Làng hoa Thái Phiên",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Làng trồng hoa (phường 12 cũ)",
+  "khu_vuc": "Thái Phiên, cách trung tâm ~7 km, Phường Lâm Viên - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.482456,
+   "lat": 11.972631,
+   "osm": "node/11916375221",
+   "ten_osm": "Làng hoa thái phiên",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html",
+   "https://tuoitre.vn/hoa-da-lat-tu-35-luu-dan-ha-thanh-den-vua-hoa-chau-a-20260219102222009.htm"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: Tuổi Trẻ 19/02/2026; chưa thấy tin đóng cửa",
+  "slug_pho": "thai-phien"
+ },
+ {
+  "ten": "Làng hoa Vạn Thành",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Làng trồng hoa, dân gốc Hà Nam",
+  "khu_vuc": "Vạn Thành, cách trung tâm ~3 km, Phường Cam Ly - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.404534,
+   "lat": 11.949411,
+   "osm": "way/172307603",
+   "ten_osm": "Vạn Thành",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)",
+   "ghi_chu": "đường Vạn Thành (OSM), không phải ranh làng"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html",
+   "https://vnexpress.net/cam-nang-du-lich-lam-dong-4807324.html",
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi",
+   "https://tuoitre.vn/hoa-da-lat-tu-35-luu-dan-ha-thanh-den-vua-hoa-chau-a-20260219102222009.htm"
+  ],
+  "so_trang_doc_lap": 3,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: Tuổi Trẻ 19/02/2026; chưa thấy tin đóng cửa",
+  "slug_pho": "van-thanh"
+ },
+ {
+  "ten": "Ga Trại Mát",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Ga cuối tuyến tàu du lịch Đà Lạt – Trại Mát (~7 km), gần chùa Ve Chai",
+  "khu_vuc": "Trại Mát, Phường Xuân Trường - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.502033,
+   "lat": 11.946078,
+   "osm": "node/3377406129",
+   "ten_osm": "Trại Mát",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": "tuyến du lịch phục hồi từ 1991 (Wikipedia)",
+  "nguon": [
+   "https://vi.wikipedia.org/wiki/Đà_Lạt",
+   "https://en.wikipedia.org/wiki/Linh_Ph%C6%B0%E1%BB%9Bc_Temple",
+   "https://vnexpress.net/cam-nang-du-lich-lam-dong-4807324.html"
+  ],
+  "so_trang_doc_lap": 3,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": null,
+  "con_hoat_dong_nguon": "các nguồn đã mở không có bài 2025–2026 → chưa xác nhận còn hoạt động",
+  "slug_pho": "trai-mat"
+ },
+ {
+  "ten": "Núi Lang Biang",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Núi cao ~2.167 m, ngắm toàn cảnh",
+  "khu_vuc": "cách trung tâm ~12 km (thị trấn Lạc Dương cũ), Phường Lang Biang - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.440583,
+   "lat": 12.047257,
+   "osm": "node/2688028631",
+   "ten_osm": "Núi Lang Biang",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vnexpress.net/cam-nang-du-lich-lam-dong-4807324.html",
+   "https://vinwonders.com/vi/bai-viet-du-lich/dia-diem-du-lich-da-lat/",
+   "https://momo.vn/blog/dia-diem-du-lich-da-lat-c101dt864",
+   "https://mia.vn/cam-nang-du-lich/canh-dep-da-lat-an-tuong-16290"
+  ],
+  "so_trang_doc_lap": 4,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: vinwonders 31/07/2025, mia 13/11/2026; chưa thấy tin đóng cửa",
+  "slug_pho": "lang-biang"
+ },
+ {
+  "ten": "Đồi chè Cầu Đất",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Đồi chè trăm năm, Cầu Đất Farm",
+  "khu_vuc": "Cầu Đất, xã Xuân Trường cũ, cách ~20 km, Phường Xuân Trường - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.560337,
+   "lat": 11.877753,
+   "osm": "node/6546337786",
+   "ten_osm": "đồi chè cầu đất",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)",
+   "ghi_chu": "OSM: điểm tourism=artwork tên \"đồi chè cầu đất\""
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vnexpress.net/cam-nang-du-lich-lam-dong-4807324.html",
+   "https://vinwonders.com/vi/bai-viet-du-lich/dia-diem-du-lich-da-lat/",
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi",
+   "https://momo.vn/blog/dia-diem-du-lich-da-lat-c101dt864",
+   "https://mia.vn/cam-nang-du-lich/canh-dep-da-lat-an-tuong-16290"
+  ],
+  "so_trang_doc_lap": 5,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: vinwonders 31/07/2025, mia 13/11/2026; chưa thấy tin đóng cửa",
+  "slug_pho": "cau-dat"
+ },
+ {
+  "ten": "Nhà thờ Domaine de Marie",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Nhà thờ – tu viện nữ trên đồi, cho khách tham quan",
+  "khu_vuc": "đường Ngô Quyền, Phường Cam Ly - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.430137,
+   "lat": 11.949663,
+   "osm": "way/361692265",
+   "ten_osm": "Nhà thờ Domaine de Marie",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": "1940–1942 (Wikipedia); mia ghi thập niên 1940",
+  "nguon": [
+   "https://en.wikipedia.org/wiki/Domaine_de_Marie",
+   "https://momo.vn/blog/dia-diem-du-lich-da-lat-c101dt864",
+   "https://mia.vn/cam-nang-du-lich/canh-dep-da-lat-an-tuong-16290",
+   "https://vinwonders.com/vi/bai-viet-du-lich/dia-diem-du-lich-da-lat/"
+  ],
+  "so_trang_doc_lap": 4,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: mia 13/11/2026, vinwonders 31/07/2025; chưa thấy tin đóng cửa",
+  "slug_pho": "domaine-de-marie",
+  "ghi_chu": "dia_chi chỉ momo ghi 1 Ngô Quyền; Wikipedia không ghi số nhà → để ở khu_vuc."
+ },
+ {
+  "ten": "Biệt thự Hằng Nga (Crazy House)",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Nhà kiến trúc lạ của KTS Đặng Việt Nga, có phòng nghỉ",
+  "khu_vuc": "Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.430512,
+   "lat": 11.934562,
+   "osm": "relation/20657435",
+   "ten_osm": "Ngôi nhà quái dị",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": "mở đón khách 1990 (Wikipedia)",
+  "nguon": [
+   "https://en.wikipedia.org/wiki/H%E1%BA%B1ng_Nga_Guesthouse",
+   "https://vi.wikipedia.org/wiki/Đà_Lạt"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": null,
+  "con_hoat_dong_nguon": "các nguồn đã mở không có bài 2025–2026 → chưa xác nhận còn hoạt động",
+  "slug_pho": "hang-nga"
+ },
+ {
+  "ten": "Dinh I",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Dinh thự của vua Bảo Đại trên đồi thông",
+  "khu_vuc": "Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.467562,
+   "lat": 11.943277,
+   "osm": "node/6031332170",
+   "ten_osm": "King Palace",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)",
+   "ghi_chu": "điểm OSM là quầy vé \"King Palace\" ở cổng Dinh I"
+  },
+  "nam_bat_dau": "mở làm điểm du lịch 19/09/2015 (Tuổi Trẻ)",
+  "nguon": [
+   "https://tuoitre.vn/dinh-1.html",
+   "https://www.sggp.org.vn/dinh-1-bao-dai-mo-cua-tro-lai-sau-hon-2-nam-tam-ngung-don-khach-post857458.html",
+   "https://baovanhoa.vn/du-lich/dinh-1-da-lat-mo-cua-tro-lai-sau-hon-hai-nam-ngung-hoat-dong-239661.html",
+   "https://vinwonders.com/vi/bai-viet-du-lich/dia-diem-du-lich-da-lat/"
+  ],
+  "so_trang_doc_lap": 4,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "Đóng cửa 26/04/2024 (Tuổi Trẻ); mở lại đón khách 15/06/2026 (SGGP 15/06/2026, Báo Văn hoá 24/06/2026)",
+  "slug_pho": "dinh-1",
+  "ghi_chu": "Có giai đoạn đóng cửa 4/2024 – 6/2026 vì vụ cho thuê không qua đấu giá; nếu trang nơi có ghi \"đang đóng\" thì sửa lại."
+ },
+ {
+  "ten": "Hồ Than Thở",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Hồ và Đồi thông hai mộ, chuyện tình gắn tên hồ",
+  "khu_vuc": "đường Hồ Xuân Hương (QL27C), cách trung tâm ~6–7 km, Phường Lâm Viên - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.479309,
+   "lat": 11.957024,
+   "osm": "way/473771570",
+   "ten_osm": "Hồ Than Thở",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": "đổi tên Than Thở theo Nghị định 143/NV ngày 22/10/1956 (mia)",
+  "nguon": [
+   "https://mia.vn/cam-nang-du-lich/ho-than-tho-da-lat-19624",
+   "https://vi.wikipedia.org/wiki/Đà_Lạt"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: mia 14/11/2025; chưa thấy tin đóng cửa",
+  "slug_pho": "ho-than-tho"
+ },
+ {
+  "ten": "Thác Datanla",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Thác bên QL20 trên đèo Prenn",
+  "khu_vuc": "QL20, đèo Prenn, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.448844,
+   "lat": 11.901177,
+   "osm": "node/4502225092",
+   "ten_osm": "Thác Datanla",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vnexpress.net/cam-nang-du-lich-lam-dong-4807324.html",
+   "https://vinwonders.com/vi/bai-viet-du-lich/dia-diem-du-lich-da-lat/",
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi",
+   "https://momo.vn/blog/dia-diem-du-lich-da-lat-c101dt864",
+   "https://mia.vn/cam-nang-du-lich/canh-dep-da-lat-an-tuong-16290"
+  ],
+  "so_trang_doc_lap": 5,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: vinwonders 31/07/2025, mia 13/11/2026; chưa thấy tin đóng cửa",
+  "slug_pho": "datanla"
+ },
+ {
+  "ten": "Thác Prenn – đèo Prenn",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Thác cao hơn 10 m dưới chân đèo, công viên nước, đền Âu Lạc",
+  "khu_vuc": "chân đèo Prenn, cách trung tâm ~10 km, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.470104,
+   "lat": 11.876519,
+   "osm": "node/4096525696",
+   "ten_osm": "Thác Prenn",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://www.sggp.org.vn/doi-thay-o-khu-du-lich-thac-prenn-post875448.html",
+   "https://vi.wikipedia.org/wiki/Đà_Lạt"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "SGGP 08/10/2026 tả cuối tuần đông khách",
+  "slug_pho": "prenn"
+ },
+ {
+  "ten": "Đường hầm đất sét (Đường hầm điêu khắc)",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Đường hầm và tượng điêu khắc đất đỏ bazan, Hồ Vô Cực",
+  "khu_vuc": "khu du lịch hồ Tuyền Lâm, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.411222,
+   "lat": 11.882871,
+   "osm": "node/4368051989",
+   "ten_osm": "Đường hầm điêu khắc",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi",
+   "https://momo.vn/blog/dia-diem-du-lich-da-lat-c101dt864"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": null,
+  "con_hoat_dong_nguon": "các nguồn đã mở không có bài 2025–2026 → chưa xác nhận còn hoạt động",
+  "slug_pho": "duong-ham-dat-set"
+ },
+ {
+  "ten": "Chùa Linh Phước (Chùa Ve Chai)",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Chùa khảm sành, rồng 49 m bằng vỏ chai",
+  "khu_vuc": "120 Tự Phước, Trại Mát, Phường Xuân Trường - Đà Lạt (theo toạ độ OSM)",
+  "dia_chi": "120 Tự Phước",
+  "toa_do": {
+   "lon": 108.499399,
+   "lat": 11.94428,
+   "osm": "way/1048566814",
+   "ten_osm": "Chùa Linh Phước",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": "1949–1952 (Wikipedia)",
+  "nguon": [
+   "https://en.wikipedia.org/wiki/Linh_Ph%C6%B0%E1%BB%9Bc_Temple",
+   "https://mia.vn/cam-nang-du-lich/diem-danh-8-ngoi-chua-da-lat-co-view-dep-nhu-tien-canh-1530",
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi",
+   "https://mia.vn/cam-nang-du-lich/canh-dep-da-lat-an-tuong-16290"
+  ],
+  "so_trang_doc_lap": 3,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: mia 01/07/2026, mia 13/11/2026; chưa thấy tin đóng cửa",
+  "slug_pho": "chua-linh-phuoc"
+ },
+ {
+  "ten": "Đại học Đà Lạt",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Khuôn viên đồi thông phía bắc hồ Xuân Hương",
+  "khu_vuc": "phía bắc hồ Xuân Hương (Wikipedia), Phường Lâm Viên - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.445379,
+   "lat": 11.956086,
+   "osm": "way/969458761",
+   "ten_osm": "Trường Đại học Đà Lạt",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": "1957 (Viện Đại học Đà Lạt; tên nay từ 1976, Wikipedia)",
+  "nguon": [
+   "https://en.wikipedia.org/wiki/Dalat_University"
+  ],
+  "so_trang_doc_lap": 1,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "vừa",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "trường đại học công lập đang hoạt động (Wikipedia)",
+  "slug_pho": "dai-hoc-da-lat",
+  "ghi_chu": "Chỉ 1 nguồn em mở lần này (Wikipedia); nghiên cứu cũ ở docs/research/pho_dai-hoc-da-lat.md có thêm nguồn."
+ },
+ {
+  "ten": "Viện Pasteur Đà Lạt",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Viện do Yersin lập, nay sản xuất vắc-xin (DAVAC)",
+  "khu_vuc": "Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.427245,
+   "lat": 11.933364,
+   "osm": "way/1305208733",
+   "ten_osm": "Công ty Vắc xin Pasteur Đà Lạt",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": "1936 (khánh thành 01/01/1936 theo Wikipedia tiếng Việt)",
+  "nguon": [
+   "https://en.wikipedia.org/wiki/Institut_Pasteur_de_Dalat",
+   "https://vi.wikipedia.org/wiki/Đà_Lạt"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "vẫn là cơ sở sản xuất vắc-xin, không phải điểm tham quan mở cửa tự do (Wikipedia)",
+  "slug_pho": "vien-pasteur"
+ },
+ {
+  "ten": "Nhà thờ Con Gà (Nhà thờ Chánh toà Đà Lạt)",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Nhà thờ có con gà trên tháp chuông",
+  "khu_vuc": "15 Trần Phú, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.437688,
+   "lat": 11.936237,
+   "osm": "way/452519411",
+   "ten_osm": "Nhà thờ Chánh Tòa",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": "khánh thành 1942 (Wikipedia)",
+  "nguon": [
+   "https://vi.wikipedia.org/wiki/Đà_Lạt",
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi",
+   "https://mia.vn/cam-nang-du-lich/canh-dep-da-lat-an-tuong-16290"
+  ],
+  "so_trang_doc_lap": 3,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: mia 13/11/2026; chưa thấy tin đóng cửa",
+  "slug_pho": "nha-tho-con-ga"
+ },
+ {
+  "ten": "Chợ Đà Lạt",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Chợ trung tâm, đặc sản, hoa quả, ăn uống",
+  "khu_vuc": "khu Hoà Bình – Nguyễn Thị Minh Khai, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.437178,
+   "lat": 11.943436,
+   "osm": "relation/4119185",
+   "ten_osm": "Chợ Đà Lạt",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vnexpress.net/cam-nang-du-lich-lam-dong-4807324.html",
+   "https://vi.wikipedia.org/wiki/Đà_Lạt",
+   "https://mytour.vn/vi/blog/bai-viet/danh-gia-12-quan-banh-trang-nuong-da-lat-ngon-tu-long-dan-dia-phuong.html"
+  ],
+  "so_trang_doc_lap": 3,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: mytour cập nhật 15/11/2026; chưa thấy tin đóng cửa",
+  "slug_pho": null,
+  "ghi_chu": "Wikipedia ghi nhà chợ 1937 là chợ cũ (thay chợ gỗ bị cháy); nhà chợ hiện nay xây sau — cần soát năm trước khi dùng."
+ },
+ {
+  "ten": "Quảng trường Lâm Viên",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Quảng trường bên hồ Xuân Hương, khối nụ hoa atiso và hoa dã quỳ kính màu",
+  "khu_vuc": "đường Trần Quốc Toản, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.445013,
+   "lat": 11.938841,
+   "osm": "way/1303837487",
+   "ten_osm": "Quảng Trường Lâm Viên",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vinwonders.com/vi/bai-viet-du-lich/dia-diem-du-lich-da-lat/",
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi",
+   "https://mia.vn/cam-nang-du-lich/canh-dep-da-lat-an-tuong-16290"
+  ],
+  "so_trang_doc_lap": 3,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: vinwonders 31/07/2025, mia 13/11/2026; chưa thấy tin đóng cửa",
+  "slug_pho": null
+ },
+ {
+  "ten": "Vườn hoa thành phố Đà Lạt",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Vườn hoa lớn cạnh hồ Xuân Hương",
+  "khu_vuc": "trung tâm (VnExpress), ~3 km (VNA), Phường Lâm Viên - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.44944,
+   "lat": 11.951816,
+   "osm": "way/473547263",
+   "ten_osm": "Vườn hoa Thành phố Đà Lạt",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vnexpress.net/cam-nang-du-lich-lam-dong-4807324.html",
+   "https://vinwonders.com/vi/bai-viet-du-lich/dia-diem-du-lich-da-lat/",
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi"
+  ],
+  "so_trang_doc_lap": 3,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: vinwonders 31/07/2025; chưa thấy tin đóng cửa",
+  "slug_pho": null
+ },
+ {
+  "ten": "Bảo tàng Lâm Đồng (cả Cung Nam Phương Hoàng hậu)",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Bảo tàng tỉnh, hơn 15.000 hiện vật; dinh Nguyễn Hữu Hào cho con gái",
+  "khu_vuc": "4 Hùng Vương, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "dia_chi": "4 Hùng Vương",
+  "toa_do": {
+   "lon": 108.459904,
+   "lat": 11.940576,
+   "osm": "node/1152350875",
+   "ten_osm": "Bảo Tàng Lâm Đồng",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": "bảo tàng: 1978 (Wikipedia), hoạt động chính thức 1982 (mia); cung: 1930 (momo) / 1932 (mia)",
+  "nguon": [
+   "https://mia.vn/cam-nang-du-lich/tham-quan-bao-tang-lam-dong-14093",
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi",
+   "https://momo.vn/blog/dia-diem-du-lich-da-lat-c101dt864",
+   "https://vi.wikipedia.org/wiki/Đà_Lạt"
+  ],
+  "so_trang_doc_lap": 4,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": null,
+  "con_hoat_dong_nguon": "các nguồn đã mở không có bài 2025–2026 → chưa xác nhận còn hoạt động",
+  "slug_pho": null,
+  "ghi_chu": "Năm xây cung Nam Phương hai nguồn lệch (1930/1932)."
+ },
+ {
+  "ten": "Chùa Linh Sơn",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Chùa lớn gần trung tâm, trụ sở Phật giáo tỉnh",
+  "khu_vuc": "120 Nguyễn Văn Trỗi, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "dia_chi": "120 Nguyễn Văn Trỗi",
+  "toa_do": {
+   "lon": 108.43702,
+   "lat": 11.950258,
+   "osm": "way/361851927",
+   "ten_osm": "Chùa Linh Sơn",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": "khởi công 1938, xong 1940 (Wikipedia)",
+  "nguon": [
+   "https://en.wikipedia.org/wiki/Linh_S%C6%A1n_Temple",
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": null,
+  "con_hoat_dong_nguon": "các nguồn đã mở không có bài 2025–2026 → chưa xác nhận còn hoạt động",
+  "slug_pho": null
+ },
+ {
+  "ten": "Thung lũng Vàng",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Rừng thông, đồi cỏ hồng bên hồ Suối Vàng – Đan Kia",
+  "khu_vuc": "đường Ankroet, Phường Lang Biang - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.382789,
+   "lat": 12.006701,
+   "osm": "node/4293297115",
+   "ten_osm": "Thung Lũng Vàng",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)",
+   "ghi_chu": "OSM: điểm tourism=artwork tên \"Thung Lũng Vàng\""
+  },
+  "nam_bat_dau": "đưa vào khai thác 09/02/2005 (mia)",
+  "nguon": [
+   "https://mia.vn/cam-nang-du-lich/thung-lung-vang-thung-lung-day-tho-mong-tai-cao-nguyen-lam-vien-1315",
+   "https://vinwonders.com/vi/wonderpedia/news/thung-lung-vang-da-lat/",
+   "https://vnexpress.net/cam-nang-du-lich-lam-dong-4807324.html"
+  ],
+  "so_trang_doc_lap": 3,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: mia 25/02/2026, vinwonders 16/07/2025; chưa thấy tin đóng cửa",
+  "slug_pho": null
+ },
+ {
+  "ten": "Hồ Đan Kia – Suối Vàng",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Hồ chứa nước trên cao nguyên Lang Biang, rừng thông",
+  "khu_vuc": "phía tây bắc, cách ~20 km, Phường Lang Biang - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.368087,
+   "lat": 11.999729,
+   "osm": "way/141724809",
+   "ten_osm": "Hồ Suối Vàng",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi",
+   "https://mia.vn/cam-nang-du-lich/canh-dep-da-lat-an-tuong-16290",
+   "https://vinwonders.com/vi/wonderpedia/news/thung-lung-vang-da-lat/"
+  ],
+  "so_trang_doc_lap": 3,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: mia 13/11/2026, vinwonders 16/07/2025; chưa thấy tin đóng cửa",
+  "slug_pho": null
+ },
+ {
+  "ten": "Đồi Robin – Cáp treo Đà Lạt",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Đồi ngắm cảnh, cáp treo xuống Thiền viện Trúc Lâm",
+  "khu_vuc": "1 Đống Đa, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "dia_chi": "Đống Đa (số 1 theo VNA; momo ghi hẻm Đống Đa)",
+  "toa_do": {
+   "lon": 108.44343,
+   "lat": 11.923039,
+   "osm": "node/357447237",
+   "ten_osm": "Cáp Treo Đà Lạt",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi",
+   "https://momo.vn/blog/dia-diem-du-lich-da-lat-c101dt864"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": null,
+  "con_hoat_dong_nguon": "các nguồn đã mở không có bài 2025–2026 → chưa xác nhận còn hoạt động",
+  "slug_pho": null
+ },
+ {
+  "ten": "Cổng trời Bali (Bali Green Hills)",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Điểm chụp ảnh trong khu cáp treo Đồi Robin",
+  "khu_vuc": "khu cáp treo Đồi Robin",
+  "toa_do": null,
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vinwonders.com/vi/bai-viet-du-lich/dia-diem-du-lich-da-lat/",
+   "https://momo.vn/blog/dia-diem-du-lich-da-lat-c101dt864"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: vinwonders 31/07/2025; chưa thấy tin đóng cửa",
+  "slug_pho": null
+ },
+ {
+  "ten": "Vườn ánh sáng Lumiere",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Vườn đèn nghệ thuật",
+  "khu_vuc": "222B Mai Anh Đào",
+  "dia_chi": "222B Mai Anh Đào",
+  "toa_do": null,
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi",
+   "https://momo.vn/blog/dia-diem-du-lich-da-lat-c101dt864"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": null,
+  "con_hoat_dong_nguon": "các nguồn đã mở không có bài 2025–2026 → chưa xác nhận còn hoạt động",
+  "slug_pho": null
+ },
+ {
+  "ten": "Đồi Đa Phú",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Đồi cỏ, ngắm bình minh và mây",
+  "khu_vuc": "phía tây bắc (phường 7 cũ), ~12 km, Phường Lang Biang - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.404055,
+   "lat": 11.982128,
+   "osm": "node/11810221807",
+   "ten_osm": "Đồi Đa Phú",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vnexpress.net/cam-nang-du-lich-lam-dong-4807324.html",
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi",
+   "https://momo.vn/blog/dia-diem-du-lich-da-lat-c101dt864",
+   "https://mia.vn/cam-nang-du-lich/canh-dep-da-lat-an-tuong-16290"
+  ],
+  "so_trang_doc_lap": 4,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: mia 13/11/2026; chưa thấy tin đóng cửa",
+  "slug_pho": null
+ },
+ {
+  "ten": "Đồi Thiên Phúc Đức",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Đồi ngắm mây, bình minh",
+  "khu_vuc": "phía tây bắc (phường 7 cũ)",
+  "toa_do": null,
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vnexpress.net/cam-nang-du-lich-lam-dong-4807324.html",
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi",
+   "https://momo.vn/blog/dia-diem-du-lich-da-lat-c101dt864",
+   "https://mia.vn/cam-nang-du-lich/canh-dep-da-lat-an-tuong-16290"
+  ],
+  "so_trang_doc_lap": 4,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: mia 13/11/2026; chưa thấy tin đóng cửa",
+  "slug_pho": null
+ },
+ {
+  "ten": "Biệt điện Trần Lệ Xuân",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Biệt thự xưa, nay là Trung tâm Lưu trữ quốc gia IV",
+  "khu_vuc": "2 Yết Kiêu, Phường Cam Ly - Đà Lạt (theo toạ độ OSM)",
+  "dia_chi": "2 Yết Kiêu (momo)",
+  "toa_do": {
+   "lon": 108.426285,
+   "lat": 11.945901,
+   "osm": "way/1016426047",
+   "ten_osm": "Trung tâm Lưu trữ Quốc gia IV",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)",
+   "ghi_chu": "OSM: Trung tâm Lưu trữ Quốc gia IV"
+  },
+  "nam_bat_dau": "khai thác du lịch từ 1964 (Wikipedia)",
+  "nguon": [
+   "https://momo.vn/blog/dia-diem-du-lich-da-lat-c101dt864",
+   "https://vi.wikipedia.org/wiki/Đà_Lạt"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": null,
+  "slug_pho": null
+ },
+ {
+  "ten": "Lăng Nguyễn Hữu Hào",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Lăng thân phụ Nam Phương Hoàng hậu, kiến trúc cung đình Huế",
+  "khu_vuc": "đường Hoàng Văn Thụ, Phường Cam Ly - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.415134,
+   "lat": 11.942995,
+   "osm": "way/1244767000",
+   "ten_osm": "Lăng Nguyễn Hữu Hào",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://momo.vn/blog/dia-diem-du-lich-da-lat-c101dt864",
+   "https://vi.wikipedia.org/wiki/Đà_Lạt"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": null,
+  "slug_pho": null
+ },
+ {
+  "ten": "Viện Sinh học Tây Nguyên (Bảo tàng sinh vật)",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Viện nghiên cứu sinh học gần 80 năm tuổi (momo)",
+  "khu_vuc": "117 Xô Viết Nghệ Tĩnh",
+  "dia_chi": "117 Xô Viết Nghệ Tĩnh (momo)",
+  "toa_do": null,
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://momo.vn/blog/dia-diem-du-lich-da-lat-c101dt864",
+   "https://vi.wikipedia.org/wiki/Đà_Lạt"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": null,
+  "slug_pho": null
+ },
+ {
+  "ten": "Vườn thú ZooDoo",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Vườn thú",
+  "khu_vuc": "xã Đạ Nhim cũ, Lạc Dương (~34 km), Xã Lạc Dương (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.586289,
+   "lat": 12.112208,
+   "osm": "node/4474545089",
+   "ten_osm": "zoodoo",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)",
+   "ghi_chu": "OSM ghi là quán cà phê tên \"zoodoo\" (amenity=cafe) — cần soát"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vinwonders.com/vi/bai-viet-du-lich/dia-diem-du-lich-da-lat/",
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi",
+   "https://momo.vn/blog/dia-diem-du-lich-da-lat-c101dt864"
+  ],
+  "so_trang_doc_lap": 3,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: vinwonders 31/07/2025; chưa thấy tin đóng cửa",
+  "slug_pho": null
+ },
+ {
+  "ten": "Fresh Garden Dalat",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Vườn hoa, điểm chụp ảnh",
+  "khu_vuc": "cách trung tâm ~3 km",
+  "toa_do": null,
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vinwonders.com/vi/bai-viet-du-lich/dia-diem-du-lich-da-lat/",
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: vinwonders 31/07/2025; chưa thấy tin đóng cửa",
+  "slug_pho": null
+ },
+ {
+  "ten": "Vườn cổ tích Tulu Tula",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Vườn cổ tích, cà phê",
+  "khu_vuc": "QL20, Xuân Trường",
+  "toa_do": null,
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vinwonders.com/vi/bai-viet-du-lich/dia-diem-du-lich-da-lat/",
+   "https://momo.vn/blog/dia-diem-du-lich-da-lat-c101dt864"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: vinwonders 31/07/2025; chưa thấy tin đóng cửa",
+  "slug_pho": null
+ },
+ {
+  "ten": "Samten Hills Dalat",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Khu tham quan (chỉ vinwonders liệt kê)",
+  "khu_vuc": "chưa rõ (nguồn không ghi)",
+  "toa_do": null,
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vinwonders.com/vi/bai-viet-du-lich/dia-diem-du-lich-da-lat/"
+  ],
+  "so_trang_doc_lap": 1,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "vừa",
+  "con_hoat_dong": null,
+  "slug_pho": null,
+  "ghi_chu": "Chỉ 1 nguồn (vinwonders)."
+ },
+ {
+  "ten": "An Sơn Hồ",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Điểm chụp ảnh bên hồ",
+  "khu_vuc": "đường An Sơn, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.429907,
+   "lat": 11.927238,
+   "osm": "node/11491584527",
+   "ten_osm": "An Sơn Hồ Đà Lạt",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)",
+   "ghi_chu": "OSM ghi là nhà hàng \"An Sơn Hồ Đà Lạt\""
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vinwonders.com/vi/bai-viet-du-lich/dia-diem-du-lich-da-lat/",
+   "https://momo.vn/blog/dia-diem-du-lich-da-lat-c101dt864"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: vinwonders 31/07/2025; chưa thấy tin đóng cửa",
+  "slug_pho": null
+ },
+ {
+  "ten": "Làng Cù Lần",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Khu du lịch làng dưới chân Lang Biang",
+  "khu_vuc": "xã Lát cũ, Lạc Dương (~20–25 km), Phường Lang Biang - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.362662,
+   "lat": 12.026509,
+   "osm": "way/1509937793",
+   "ten_osm": "Làng Cu Lần",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vinwonders.com/vi/bai-viet-du-lich/dia-diem-du-lich-da-lat/",
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi",
+   "https://mia.vn/cam-nang-du-lich/canh-dep-da-lat-an-tuong-16290",
+   "https://tuoitre.vn/xe-uaz.html"
+  ],
+  "so_trang_doc_lap": 4,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": null,
+  "con_hoat_dong_nguon": "Bị yêu cầu tạm dừng sau lũ quét làm 4 du khách Hàn Quốc tử vong (Tuổi Trẻ 25/10/2023); chưa tìm thấy tin mở lại dù bài hướng dẫn 2025–2026 vẫn liệt kê",
+  "slug_pho": null,
+  "ghi_chu": "CẦN NGƯỜI KIỂM: còn mở hay không."
+ },
+ {
+  "ten": "Tuyệt Tình Cốc",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Điểm chụp ảnh bên hồ; mia khuyên không đi ngày mưa",
+  "khu_vuc": "Phường Lang Biang - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.338526,
+   "lat": 12.046263,
+   "osm": "way/1489447780",
+   "ten_osm": "Tuyệt Tình Cốc",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vinwonders.com/vi/bai-viet-du-lich/dia-diem-du-lich-da-lat/",
+   "https://mia.vn/cam-nang-du-lich/canh-dep-da-lat-an-tuong-16290"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: vinwonders 31/07/2025, mia 13/11/2026; chưa thấy tin đóng cửa",
+  "slug_pho": null
+ },
+ {
+  "ten": "Hoa Sơn Điền Trang",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Khu du lịch trong rừng thông",
+  "khu_vuc": "chưa rõ (nguồn không ghi)",
+  "toa_do": null,
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vinwonders.com/vi/bai-viet-du-lich/dia-diem-du-lich-da-lat/",
+   "https://mia.vn/cam-nang-du-lich/canh-dep-da-lat-an-tuong-16290"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: vinwonders 31/07/2025, mia 13/11/2026; chưa thấy tin đóng cửa",
+  "slug_pho": null
+ },
+ {
+  "ten": "Vườn hoa cẩm tú cầu (Trại Mát)",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Vườn cẩm tú cầu (nhiều vườn tư nhân)",
+  "khu_vuc": "Trại Mát",
+  "toa_do": null,
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://vnexpress.net/cam-nang-du-lich-lam-dong-4807324.html",
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": null,
+  "con_hoat_dong_nguon": "các nguồn đã mở không có bài 2025–2026 → chưa xác nhận còn hoạt động",
+  "slug_pho": null,
+  "ghi_chu": "Là cụm vườn, không phải một điểm → không gán toạ độ."
+ },
+ {
+  "ten": "Thác Cam Ly",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Thác gần trung tâm, di tích danh thắng quốc gia",
+  "khu_vuc": "8b Hoàng Văn Thụ (VNA), Phường Cam Ly - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.420476,
+   "lat": 11.941852,
+   "osm": "node/4097464935",
+   "ten_osm": "Thác Cam Ly",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi",
+   "https://baolamdong.vn/tra-lai-su-trong-lanh-cho-thac-cam-ly-435065.html",
+   "https://vi.wikipedia.org/wiki/Đà_Lạt"
+  ],
+  "so_trang_doc_lap": 3,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "Báo Lâm Đồng 09/04/2026: vẫn vào được nhưng vắng khách, nước ô nhiễm, có mùi",
+  "slug_pho": null
+ },
+ {
+  "ten": "Hồ Prenn",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Hồ cạnh đường cao tốc Liên Khương – Prenn",
+  "khu_vuc": "chân đèo Prenn",
+  "toa_do": null,
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi"
+  ],
+  "so_trang_doc_lap": 1,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "vừa",
+  "con_hoat_dong": null,
+  "slug_pho": null,
+  "ghi_chu": "Chỉ 1 nguồn."
+ },
+ {
+  "ten": "Chùa Linh Quang",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Chùa lập năm 1931",
+  "khu_vuc": "Phường Cam Ly - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.428425,
+   "lat": 11.956942,
+   "osm": "way/232458166",
+   "ten_osm": "Chùa Linh Quang",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": "1931 (mia)",
+  "nguon": [
+   "https://mia.vn/cam-nang-du-lich/diem-danh-8-ngoi-chua-da-lat-co-view-dep-nhu-tien-canh-1530"
+  ],
+  "so_trang_doc_lap": 1,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "vừa",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: mia 01/07/2026; chưa thấy tin đóng cửa",
+  "slug_pho": null,
+  "ghi_chu": "Vị trí lệch: bài mia 8 chùa ghi đường Hoàng Hoa Thám, nhưng điểm OSM nằm phía tây bắc (gần Hai Bà Trưng) và tiêu đề một trang mia khác (chỉ thấy trong kết quả tìm kiếm) ghi 133 Hai Bà Trưng → cần người soát."
+ },
+ {
+  "ten": "Chùa Linh Phong",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Chùa gần 80 năm trên đường Hoàng Hoa Thám",
+  "khu_vuc": "đường Hoàng Hoa Thám, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.464944,
+   "lat": 11.929583,
+   "osm": "node/11277754062",
+   "ten_osm": "Chùa Linh Phong",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://mia.vn/cam-nang-du-lich/diem-danh-8-ngoi-chua-da-lat-co-view-dep-nhu-tien-canh-1530"
+  ],
+  "so_trang_doc_lap": 1,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "vừa",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: mia 01/07/2026; chưa thấy tin đóng cửa",
+  "slug_pho": null,
+  "slug_pho_gan": "hoang-hoa-tham"
+ },
+ {
+  "ten": "Thiên Vương Cổ Sát (Chùa Tàu)",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Chùa trên đường Khe Sanh",
+  "khu_vuc": "đường Khe Sanh, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.45959,
+   "lat": 11.925943,
+   "osm": "node/1152350935",
+   "ten_osm": "Thiên Vương Cổ Sát (Chùa Tàu)",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://mia.vn/cam-nang-du-lich/diem-danh-8-ngoi-chua-da-lat-co-view-dep-nhu-tien-canh-1530"
+  ],
+  "so_trang_doc_lap": 1,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "vừa",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: mia 01/07/2026; chưa thấy tin đóng cửa",
+  "slug_pho": null
+ },
+ {
+  "ten": "Làng hoa Hà Đông",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Làng hoa cổ nhất Đà Lạt, dân gốc Hà Đông",
+  "khu_vuc": "ấp Hà Đông, Phường Lâm Viên - Đà Lạt (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.441196,
+   "lat": 11.969129,
+   "osm": "way/707041015",
+   "ten_osm": "Hà Đông",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)",
+   "ghi_chu": "đường Hà Đông (OSM), không phải ranh làng"
+  },
+  "nam_bat_dau": "1938 (VnExpress 2013; Tuổi Trẻ 19/02/2026)",
+  "nguon": [
+   "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html",
+   "https://tuoitre.vn/hoa-da-lat-tu-35-luu-dan-ha-thanh-den-vua-hoa-chau-a-20260219102222009.htm"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": true,
+  "con_hoat_dong_nguon": "có trong bài 2025–2026: Tuổi Trẻ 19/02/2026; chưa thấy tin đóng cửa",
+  "slug_pho": null
+ },
+ {
+  "ten": "Thác Voi",
+  "loai": "diem_tham_quan",
+  "mon_hoac_dac_trung": "Thác lớn ở Nam Ban, danh thắng quốc gia",
+  "khu_vuc": "xã Nam Ban Lâm Hà, ~30 km tây nam Đà Lạt, Xã Nam Ban Lâm Hà (theo toạ độ OSM)",
+  "toa_do": {
+   "lon": 108.334904,
+   "lat": 11.823509,
+   "osm": "node/2706917665",
+   "ten_osm": "Thác Voi",
+   "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)"
+  },
+  "nam_bat_dau": null,
+  "nguon": [
+   "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi",
+   "https://baolamdong.vn/thac-voi-ngu-den-bao-gio-464168.html"
+  ],
+  "so_trang_doc_lap": 2,
+  "ngay_kiem": "2026-12-02",
+  "do_chac": "cao",
+  "con_hoat_dong": false,
+  "con_hoat_dong_nguon": "Báo Lâm Đồng 11/09/2026: đóng cửa hoàn toàn từ 2021, chỉ đứng xa nhìn",
+  "slug_pho": null
+ }
+]

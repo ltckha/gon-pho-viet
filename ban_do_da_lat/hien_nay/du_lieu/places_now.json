@@ -6775,8 +6775,28 @@
      },
      {
       "nam": "1932",
-      "su_kien": "Khởi công nhà ga Đà Lạt; thiết kế: kiến trúc sư Pháp Reveron, Moncet hoàn chỉnh chi tiết và giám sát.",
+      "su_kien": "Ngày 1/12/1932 tàu bắt đầu chạy thẳng lên tới Đà Lạt.",
       "nguon": [
+       {
+        "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfY19321018.1.1",
+        "trang": "baochi.nlv.gov.vn"
+       }
+      ],
+      "mot_nguon": true,
+      "muc": "chac"
+     },
+     {
+      "nam": "1936",
+      "su_kien": "Sáng 21/11/1936 sở Công chánh mở thầu xây nhà ga Đà Lạt, giá dự tính 99.000 đồng. Thiết kế: kiến trúc sư Revéron; Moncet hoàn chỉnh chi tiết và giám sát.",
+      "nguon": [
+       {
+        "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361114.2.10",
+        "trang": "baochi.nlv.gov.vn"
+       },
+       {
+        "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361114.1.3",
+        "trang": "baochi.nlv.gov.vn"
+       },
        {
         "link": "https://nhandan.vn/doc-dao-kien-truc-ga-da-lat-post968689.html",
         "trang": "nhandan.vn"
@@ -6799,8 +6819,16 @@
      },
      {
       "nam": "1938",
-      "su_kien": "Nhà ga hoàn thành.",
+      "su_kien": "Cuối tháng 11/1938 nhà ga xây xong; hạ tuần tháng 11 Khâm sứ Graffeuil khánh thành. Báo xưa gọi là \"ga đẹp nhất trong cõi Đông Dương\".",
       "nguon": [
+       {
+        "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381129.2.12",
+        "trang": "baochi.nlv.gov.vn"
+       },
+       {
+        "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381209.2.8",
+        "trang": "baochi.nlv.gov.vn"
+       },
        {
         "link": "https://nhandan.vn/doc-dao-kien-truc-ga-da-lat-post968689.html",
         "trang": "nhandan.vn"
@@ -8968,8 +8996,16 @@
      },
      {
       "nam": "1932",
-      "su_kien": "Bão lớn làm vỡ cả hai đập, ngập vùng dưới hồ.",
+      "su_kien": "Đêm 3 rạng 4/5/1932 bão lớn làm suối Cam Ly dâng, vỡ đập của hồ (báo xưa: vỡ \"bờ đê chắn ngang hồ mới và hồ cũ\"), ngập vùng dưới hồ.",
       "nguon": [
+       {
+        "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19320507.2.7",
+        "trang": "baochi.nlv.gov.vn"
+       },
+       {
+        "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfY19320525.2.7",
+        "trang": "baochi.nlv.gov.vn"
+       },
        {
         "link": "https://vi.wikipedia.org/wiki/H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng_(h%E1%BB%93_n%C6%B0%E1%BB%9Bc)",
         "trang": "vi.wikipedia.org"
@@ -12656,6 +12692,10 @@
        {
         "link": "https://vinwonders.com/vi/wonderpedia/news/deo-prenn-da-lat/",
         "trang": "vinwonders.com"
+       },
+       {
+        "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19420627.2.14",
+        "trang": "baochi.nlv.gov.vn"
        }
       ],
       "mot_nguon": false,

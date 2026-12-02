@@ -1,0 +1,116 @@
+"""Chuyện kể + ảnh xưa Đà Lạt (phiên Nghiên cứu ngoài viết ở Ecosystem-Hub/docs/research/, 02/12/2026) → bản đồ.
+
+Chạy:  python3 tools/build_chuyen_xua.py [<Ecosystem-Hub>/docs/research]
+  - có đường dẫn: chép 3 file 2026-12-02_dalat_* mới nhất về docs/research/chuyen_xua/ (bản gốc trong kho này)
+  - đọc docs/research/chuyen_xua/, tải ảnh (chỉ ảnh phạm vi công cộng / CC, rộng tối đa 1280 điểm ảnh) về ban_do_da_lat/chuyen_xua/anh/
+  - ra ban_do_da_lat/chuyen_xua/stories_old_photos.json: mỗi nơi có toạ độ, câu ngắn có nguồn, chuyện kể, ảnh
+Sau đó chạy tools/build_ky_uc.py để gắn chuyện + ảnh lên thẻ Ký ức bản đồ 1963.
+"""
+import json, os, re, shutil, sys, time, unicodedata, urllib.parse, urllib.request
+from io import BytesIO
+from PIL import Image
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC = os.path.join(ROOT, 'docs', 'research', 'chuyen_xua')
+OUT = os.path.join(ROOT, 'ban_do_da_lat', 'chuyen_xua')
+FILES = ['2026-12-02_dalat_stories_old_photos.md', '2026-12-02_dalat_stories_old_photos.json', '2026-12-02_dalat_history_facts.json']
+UA = {'User-Agent': 'GonPhoViet-map-builder/1.0 (static map, low volume)'}
+
+# nơi trong file chuyện kể → nơi trong file câu ngắn (cùng chỗ)
+GHEP = {'Hồ Xuân Hương': 'Hồ Xuân Hương', 'Chợ Đà Lạt': 'Chợ Đà Lạt', 'Ga Đà Lạt': 'Ga Đà Lạt', 'Khách sạn Dalat Palace': 'Khách sạn Dalat Palace',
+        'Nhà thờ Chính tòa Đà Lạt': 'Nhà thờ Chính tòa Đà Lạt (Nhà thờ Con Gà)', 'Đường Trần Hưng Đạo': 'Đường Trần Hưng Đạo'}
+# tên chuyện dựng từ ảnh (bảng "Phần 2" của file .md); Trần Hưng Đạo dùng chuyện mục 6 phần 1
+TIEU_DE = {'Hồ Xuân Hương': 'Đồi trọc thành đồi thông', 'Chợ Đà Lạt': 'Đà Lạt nhà gỗ, đường đất, rồi Chợ Cây', 'Ga Đà Lạt': 'Buổi sáng rau lên tàu',
+           'Khách sạn Dalat Palace': 'Một toà nhà, hai dáng mặt tiền', 'Nhà thờ Chính tòa Đà Lạt': 'Tìm con gà trên tháp', 'Đường Trần Hưng Đạo': 'Con đường nhớ quê'}
+# nơi trên bản đồ 1963 (số công trình in trên bản đồ, hoặc tên nhãn) để hiện chuyện trong thẻ Ký ức
+THE_1963 = {'Hồ Xuân Hương': {'nhan': 'Hồ Xuân Hương'}, 'Chợ Đà Lạt': {'so': '6'}, 'Rạp Hòa Bình (khu Hòa Bình)': {'so': '53'},
+            'Ga Đà Lạt': {'so': '105'}, 'Nhà thờ Chính tòa Đà Lạt (Nhà thờ Con Gà)': {'so': '44'}, 'Khách sạn Dalat Palace': {'so': '3'},
+            'Khách sạn Du Parc': {'so': '2'}, 'Dinh I': {'so': '24'}, 'Dinh II': {'so': '25'}, 'Dinh III (Dinh Bảo Đại)': {'so': '26'},
+            'Trường Cao đẳng Đà Lạt': {'so': '102'}, 'Viện Pasteur Đà Lạt': {'so': '87'}, 'Nhà thờ Domaine de Marie': {'so': '71'},
+            'Đồi Cù (sân golf Dalat Palace)': {'so': '52'}, 'Thác Cam Ly': {'nhan': 'Thác Cam Ly'}, 'Hồ Than Thở': {'nhan': 'Hồ Than Thở'},
+            'Thung lũng Tình Yêu': {'nhan': 'Thung lũng Tình Yêu'}}
+
+
+def slug(s):
+    s = unicodedata.normalize('NFD', s.replace('đ', 'd').replace('Đ', 'D'))
+    return re.sub(r'[^a-z0-9]+', '_', ''.join(c for c in s if unicodedata.category(c) != 'Mn').lower()).strip('_')
+
+
+def dung_duoc(a):
+    """Chỉ ảnh có giấy phép rõ: phạm vi công cộng / CC; bỏ ảnh thiếu nhãn PD-US, bỏ link trang nhóm (không phải 1 ảnh)."""
+    g = a.get('giay_phep', '')
+    return '/File:' in a['link'] and 'THIẾU' not in g.upper() and 'thiếu' not in g and re.search(r'PD|Public domain|CC BY', g)
+
+
+def tai(link, tep):
+    if os.path.exists(tep): return True
+    ten = urllib.parse.unquote(link.split('/File:')[1])
+    api = 'https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size&titles=' + urllib.parse.quote('File:' + ten)
+    for lan in range(4):
+        try:
+            info = next(iter(json.load(urllib.request.urlopen(urllib.request.Request(api, headers=UA), timeout=60))['query']['pages'].values()))['imageinfo'][0]
+            # ảnh gốc hay bị chặn (429) → lấy bản thu nhỏ cỡ chuẩn của Commons (cỡ lạ như 800 bị từ chối)
+            m = re.match(r'(https://upload\.wikimedia\.org/wikipedia/commons/)(\w/\w\w/)(.+)$', info['url'].split('?')[0])
+            url = '%sthumb/%s%s/%dpx-%s' % (m.group(1), m.group(2), m.group(3), 1280 if info['width'] > 1280 else 960, m.group(3))
+            im = Image.open(BytesIO(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120).read())).convert('RGB')
+            im.thumbnail((1280, 1280), Image.LANCZOS)
+            im.save(tep, 'WEBP', quality=82)
+            time.sleep(2)
+            return True
+        except Exception as e:
+            print('  thử lại', lan + 1, ten, str(e)[:80]); time.sleep(10 * (lan + 1))
+    return False
+
+
+def chuyen_tran_hung_dao(md):
+    """Lấy toàn văn chuyện "Con đường nhớ quê" (mục 6, phần 1 file .md) — file .json chỉ ghi chỗ dẫn tới."""
+    m = re.search(r'## 6\. Đường Trần Hưng Đạo.*?\*\*Chuyện kể[^\n]*\n\n(.*?)\n\n<details>', md, re.S)
+    return ' '.join(p.strip() for p in m.group(1).split('\n\n')) if m else ''
+
+
+def main():
+    if len(sys.argv) > 1:
+        os.makedirs(SRC, exist_ok=True)
+        for f in FILES: shutil.copy(os.path.join(sys.argv[1], f), os.path.join(SRC, f))
+    ke = json.load(open(os.path.join(SRC, FILES[1]), encoding='utf-8'))
+    facts = json.load(open(os.path.join(SRC, FILES[2]), encoding='utf-8'))
+    md = open(os.path.join(SRC, FILES[0]), encoding='utf-8').read()
+    os.makedirs(os.path.join(OUT, 'anh'), exist_ok=True)
+
+    noi = []
+    for d in facts['dia_danh']:
+        n = {'id': slug(d['ten_nay'].split('(')[0]), 'ten_nay': d['ten_nay'], 'ten_cu': d.get('ten_cu'), 'lat': d['lat'], 'lon': d['lon'],
+             'sai_so_m': 300, 'the_1963': THE_1963.get(d['ten_nay']), 'cau_ngan': d['chuyen'], 'chuyen_ke': None, 'anh': []}
+        noi.append(n)
+    theo_ten = {n['ten_nay']: n for n in noi}
+    bo = []
+    for m in ke['muc']:
+        k = next(k for k in GHEP if m['noi']['ten_nay'].startswith(k))
+        n = theo_ten[GHEP[k]]
+        c = m['chuyen']
+        bai = chuyen_tran_hung_dao(md) if c['bai_ke'].startswith('(Dùng chuyện') else c['bai_ke']
+        if bai and (not n['chuyen_ke'] or n['chuyen_ke']['bai_ke'].startswith('(')):
+            n['chuyen_ke'] = {'tieu_de': TIEU_DE[k], 'cau_mo': c['cau_mo_khi_toi_gan'], 'bai_ke': bai, 'nguon': c['nguon']}
+        n['ten_cu'] = n['ten_cu'] or m['noi'].get('ten_cu')
+        n['do_chac'] = m.get('do_chac')
+        for a in m['anh']:
+            if not dung_duoc(a): bo.append(a['link']); continue
+            nam = re.search(r'\d{4}', a['nam']).group(0)
+            i = 1 + sum(1 for x in n['anh'] if x['nam_so'] == nam)
+            tep = 'ban_do_da_lat/chuyen_xua/anh/photo_%s_%s%s.webp' % (n['id'], nam, '' if i == 1 else '_%d' % i)
+            if not tai(a['link'], os.path.join(ROOT, tep)): bo.append(a['link']); continue
+            w, h = Image.open(os.path.join(ROOT, tep)).size
+            n['anh'].append({'tep': tep, 'nam': a['nam'], 'nam_so': nam, 'thay_gi': a.get('thay_gi', ''), 'goc_chup': a.get('goc_chup', ''),
+                             'giay_phep': a['giay_phep'], 'trang': a['link'], 'do_phan_giai_goc': a.get('do_phan_giai', ''), 'co': '%d×%d' % (w, h),
+                             'khong_ro_cho': 'không ghi chỗ' in (a.get('thay_gi', '') + a.get('goc_chup', '')).lower() or 'Không suy được' in a.get('goc_chup', '') or 'đừng nói là ảnh chợ' in a.get('goc_chup', '').lower()})
+    for n in noi:
+        n['anh'].sort(key=lambda x: x['nam_so'])
+    out = {'ngay': ke['ngay'], 'nguon': 'Ecosystem-Hub/docs/research/2026-12-02_dalat_* (phiên Nghiên cứu ngoài), bản chép: docs/research/chuyen_xua/',
+           'cach_dung': facts['cach_dung'] + ke['cach_dung'] + ["anh[].khong_ro_cho = true: ảnh phố Đà Lạt xưa, KHÔNG nói là ảnh của nơi này"],
+           'he_toa_do': 'WGS84 (GPS), lat/lon độ', 'ban_do_1947': ke.get('ban_do_nen'), 'noi': noi, 'anh_khong_dung': bo}
+    json.dump(out, open(os.path.join(OUT, 'stories_old_photos.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print('nơi:', len(noi), '· có chuyện kể:', sum(1 for n in noi if n['chuyen_ke']), '· ảnh:', sum(len(n['anh']) for n in noi), '· bỏ:', len(bo))
+
+
+if __name__ == '__main__':
+    main()

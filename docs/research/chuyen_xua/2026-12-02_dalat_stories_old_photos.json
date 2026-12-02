@@ -1,0 +1,339 @@
+{
+ "ngay": "2026-12-02",
+ "nguoi_soan": "Nghiên cứu ngoài 2026T49",
+ "dung_cho": "Kênh Ờ Đà Lạt vậy thôi: ráp ảnh xưa + chuyện kể lên bản đồ Đà Lạt, moi ra theo chỗ xe đi qua",
+ "cach_dung": [
+  "lat/lon là chỗ (hoặc chỗ đứng chụp), sai_so_m là sai số ước; chưa đo tại chỗ",
+  "chi tiết 'trong ảnh thấy' là quan sát từ ảnh, không phải dữ kiện có nguồn",
+  "chỉ dùng ảnh có giay_phep phạm vi công cộng / CC; ảnh Trần Hưng Đạo 1925 thiếu nhãn PD-US"
+ ],
+ "ban_do_nen": {
+  "link": "https://commons.wikimedia.org/wiki/File:Dalat_-_btv1b53266861n.jpg",
+  "nam": "1947",
+  "thay_gi": "Bản đồ thành phố Đà Lạt tỉ lệ 1:10.000 (Sở Địa dư Đông Dương)",
+  "giay_phep": "Public domain",
+  "do_phan_giai": "11814×9110"
+ },
+ "muc": [
+  {
+   "noi": {
+    "ten_nay": "Hồ Xuân Hương",
+    "ten_cu": "Grand Lac (Hồ Lớn)"
+   },
+   "lat": 11.9372,
+   "lon": 108.443,
+   "sai_so_m": 300,
+   "thoi_ky": "1920–1940",
+   "anh": [
+    {
+     "link": "https://commons.wikimedia.org/wiki/File:Xuan_Huong_Lake_1920s.jpg",
+     "nam": "khoảng 1925",
+     "thay_gi": "Từ đồi cao: mặt hồ dài giữa đồi cỏ trọc, hầu như chưa có thông; hai đỉnh núi ở chân trời; bờ gần có dãy nhà thấp, con đường, vài cột điện",
+     "goc_chup": "Đồi phía nam gần Dalat Palace (ước 11.9368, 108.4405, ±400 m), nhìn bắc / đông bắc",
+     "giay_phep": "PD (Raymond Chagneau); file 'Le Grand Lac ca. 1925.jpg' là bản trùng",
+     "do_phan_giai": "864×564"
+    },
+    {
+     "link": "https://commons.wikimedia.org/wiki/File:Le_Grand_Lac_and_LangBiang.jpg",
+     "nam": "khoảng 1925",
+     "thay_gi": "2 người đứng trên đường đất sát mép nước; hồ phẳng; bên kia đồi thấp có vài mái nhà; núi xa mờ",
+     "goc_chup": "Ngang mặt hồ, bờ nam hoặc tây (±800 m), nhìn về bắc",
+     "giay_phep": "PD (Raymond Chagneau)",
+     "do_phan_giai": "916×615"
+    },
+    {
+     "link": "https://commons.wikimedia.org/wiki/File:Annam._Dalat._Le_lac_artificiel_(PP0210079).jpg",
+     "nam": "1937–1938",
+     "thay_gi": "Tiền cảnh hàng thông; hồ uốn cong; giữa hồ có bán đảo tròn với công trình nhỏ; bên kia đồi cỏ rộng (vùng Đồi Cù nay); đường ven hồ còn trơ đất",
+     "goc_chup": "Đồi thông bờ nam (ước 11.9372, 108.4430, ±300 m), nhìn bắc",
+     "giay_phep": "PD (Lucienne Delmas, musée du quai Branly)",
+     "do_phan_giai": "1900×1175"
+    },
+    {
+     "link": "https://commons.wikimedia.org/wiki/File:The_Dalat_Lake_(3599592258).jpg",
+     "nam": "2009 (ảnh nay)",
+     "thay_gi": "Hồ Xuân Hương ngày nay",
+     "goc_chup": "chưa ghi",
+     "giay_phep": "CC BY-SA 2.0",
+     "do_phan_giai": "4368×2912"
+    }
+   ],
+   "chuyen": {
+    "cau_mo_khi_toi_gan": "Mặt nước bắt đầu hiện ra rồi đó bà con. Gần trăm năm trước, quanh cái hồ này còn chưa có cây thông nào.",
+    "bai_ke": "Hồ Xuân Hương không phải hồ tự nhiên. Xưa kia đây là thung lũng có suối Cam Ly chảy qua. Năm 1919, người Pháp đắp đập chặn suối, thành hồ. Nhìn ảnh khoảng giữa thập niên 1920, trong ảnh thấy đồi quanh hồ còn trọc. Gần như chưa có thông. Chỉ có vài mái nhà thấp bên bờ, và hai đỉnh Lang Biang xa xa. Đập cũ không bền. Một cơn bão lớn làm vỡ đập. Rồi người ta xây lại một con đập đá chắc chắn, chính là cầu Ông Đạo bây giờ. Đến cuối thập niên 1930, trong ảnh đã thấy hàng thông xanh ở tiền cảnh. Hồ uốn cong mềm mại. Bên kia là đồi cỏ rộng. Hồi đó người Pháp gọi hồ là Grand Lac, nghĩa là Hồ Lớn. Cái tên Xuân Hương đến sau này mới có.",
+    "nguon": [
+     "https://vi.wikipedia.org/wiki/Hồ_Xuân_Hương_(hồ_nước)",
+     "https://en.wikipedia.org/wiki/Xu%C3%A2n_H%C6%B0%C6%A1ng_Lake",
+     "https://commons.wikimedia.org/wiki/File:Xuan_Huong_Lake_1920s.jpg",
+     "https://commons.wikimedia.org/wiki/File:Annam._Dalat._Le_lac_artificiel_(PP0210079).jpg"
+    ]
+   },
+   "do_chac": "cao (ảnh đúng hồ); toạ độ chỗ đứng chụp là ước"
+  },
+  {
+   "noi": {
+    "ten_nay": "Chợ Đà Lạt / khu Hòa Bình",
+    "ten_cu": "Chợ Cây"
+   },
+   "lat": 11.94295,
+   "lon": 108.43682,
+   "sai_so_m": 500,
+   "thoi_ky": "1920–1940 (phố xưa, chưa chắc là chợ) → nay",
+   "anh": [
+    {
+     "link": "https://commons.wikimedia.org/wiki/File:A_street_of_Da_Lat_ca._1925_(3).jpg",
+     "nam": "khoảng 1925",
+     "thay_gi": "Phụ nữ đội nón lá, mặc áo dài; xe kéo; dọc đường đất dưới hàng cây có dù che sạp, người đông như họp chợ",
+     "goc_chup": "Không suy được; chú thích không ghi tên chỗ — ĐỪNG nói là ảnh chợ",
+     "giay_phep": "PD (Raymond Chagneau)",
+     "do_phan_giai": "979×649"
+    },
+    {
+     "link": "https://commons.wikimedia.org/wiki/File:A_street_of_Da_Lat_ca._1925.jpg",
+     "nam": "khoảng 1925",
+     "thay_gi": "Dãy nhà gỗ 2 tầng có ban công; người đội nón, che dù đi trên đường đất",
+     "goc_chup": "Không suy được",
+     "giay_phep": "PD (Raymond Chagneau)",
+     "do_phan_giai": "956×651"
+    },
+    {
+     "link": "https://commons.wikimedia.org/wiki/File:A_chinese_shop_in_Da_Lat_ca._1925.jpg",
+     "nam": "khoảng 1925",
+     "thay_gi": "Tiệm vách ván, bảng hiệu chữ Hán; nồi xoong treo, kệ chai lọ, vành bánh xe; hai người đàn ông ngồi trước tiệm",
+     "goc_chup": "Không suy được",
+     "giay_phep": "PD (Raymond Chagneau)",
+     "do_phan_giai": "962×687"
+    },
+    {
+     "link": "https://commons.wikimedia.org/wiki/File:Dalat_-_Blick_von_der_grossen_Treppe_auf_den_Kreisel_beim_Markt.jpg",
+     "nam": "2003",
+     "thay_gi": "Từ cầu thang lớn nhìn xuống vòng xoay trước chợ",
+     "goc_chup": "Cầu thang lớn (ước 11.9420, 108.4378, ±150 m), nhìn xuống chợ",
+     "giay_phep": "CC BY-SA 1.0",
+     "do_phan_giai": "800×600"
+    },
+    {
+     "link": "https://commons.wikimedia.org/wiki/File:Chợ_Đà_Lạt.jpg",
+     "nam": "2008",
+     "thay_gi": "Chợ Đà Lạt buổi sáng",
+     "goc_chup": "chưa ghi",
+     "giay_phep": "CC BY-SA 3.0",
+     "do_phan_giai": "3264×2448"
+    }
+   ],
+   "chuyen": {
+    "cau_mo_khi_toi_gan": "Xe mình đang tới gần trái tim phố núi. Thử hình dung khu chợ này hồi Đà Lạt còn toàn nhà gỗ, đường đất.",
+    "bai_ke": "Đà Lạt hồi mới lập còn nhỏ lắm. Trong ảnh xưa thấy những dãy nhà bằng gỗ. Đường còn là đường đất. Phụ nữ đội nón lá, mặc áo dài, đi bộ ngang qua. Có cả xe kéo đứng chờ khách. Xa xa, dưới tán cây, người ta giăng dù che sạp, đông như họp chợ. Một tiệm của người Hoa treo đầy nồi, xoong, kệ chai lọ cao tới mái. Năm 1929, Đà Lạt dựng một ngôi chợ bằng cây, lợp tôn, người ta gọi là Chợ Cây. Chợ nằm ở chỗ rạp chiếu bóng khu Hòa Bình bây giờ. Sau một trận cháy lớn, chợ gỗ được thay bằng chợ gạch. Còn ngôi chợ lầu mình thấy hôm nay thì đến năm 1960 mới xong.",
+    "nguon": [
+     "https://vi.wikipedia.org/wiki/Chợ_Đà_Lạt",
+     "https://vinwonders.com/vi/wonderpedia/news/cho-da-lat/",
+     "https://commons.wikimedia.org/wiki/File:A_street_of_Da_Lat_ca._1925_(3).jpg",
+     "https://commons.wikimedia.org/wiki/File:A_chinese_shop_in_Da_Lat_ca._1925.jpg"
+    ]
+   },
+   "do_chac": "vừa (ảnh 1925 là phố Đà Lạt, chưa chắc là vùng chợ; dữ kiện chợ có nguồn)"
+  },
+  {
+   "noi": {
+    "ten_nay": "Ga Đà Lạt",
+    "ten_cu": "Ga xe lửa Đà Lạt"
+   },
+   "lat": 11.9415,
+   "lon": 108.455,
+   "sai_so_m": 150,
+   "thoi_ky": "1960–1975 → nay",
+   "anh": [
+    {
+     "link": "https://commons.wikimedia.org/wiki/File:Vegetable_vendors_bring_their_goods_to_Dalat_train_station_for_loading_and_shipment_to_Phan_Rang_Air_Base.jpg",
+     "nam": "03/10/1966",
+     "thay_gi": "Dãy toa hàng gỗ cửa trượt; rất nhiều sọt tre tròn và bao bố chất trên nền đất đỏ; khoảng 10 người áo sơ mi, quần dài, có người đội mũ tai bèo; góc trên phải có mép mái ngói đỏ (có lẽ nhà ga); đồi thông phía sau",
+     "goc_chup": "Từ trên cao (dốc hoặc mái) nhìn xuống bãi hàng sau ga; hướng nhìn chưa xác định",
+     "giay_phep": "Public domain (ảnh Lục quân Mỹ, SP5 Allan K. Holm, NARA 111-CCV-221-CC36604)",
+     "do_phan_giai": "1115×1156"
+    },
+    {
+     "link": "https://commons.wikimedia.org/wiki/File:474_Vietnam_Bahnhof_Dalat.jpg",
+     "nam": "03/2006",
+     "thay_gi": "Mặt sau nhà ga phía sân ga: 3 mái nhọn ngói cam, 2 toa xe dưới mái che",
+     "goc_chup": "Đứng giữa đường ray nhìn về nhà ga",
+     "giay_phep": "CC BY-SA 3.0 (Alice Stoecklin)",
+     "do_phan_giai": "2468×1586"
+    },
+    {
+     "link": "https://commons.wikimedia.org/wiki/File:Dalat_Bf_1.jpg",
+     "nam": "2007",
+     "thay_gi": "Nhà ga (ảnh nay, dự phòng)",
+     "goc_chup": "chưa ghi",
+     "giay_phep": "Public domain",
+     "do_phan_giai": "3153×2095"
+    }
+   ],
+   "chuyen": {
+    "cau_mo_khi_toi_gan": "Ga xe lửa phía trước từng có những buổi sáng chất đầy rau Đà Lạt chờ lên tàu.",
+    "bai_ke": "Một buổi sáng sớm năm 1966, sân ga Đà Lạt đầy rau. Trong ảnh thấy hàng chục sọt tre tròn và bao bố, chất cao trên nền đất đỏ, ngay trước dãy toa hàng bằng gỗ. Người bán rau đứng chờ quanh đó, áo sơ mi, quần dài, có người đội mũ tai bèo. Theo chú thích ảnh, rau này được chất lên tàu, chở xuống tận Phan Rang. Góc trên tấm ảnh còn ló mép mái ngói đỏ của nhà ga, sau lưng là đồi thông. Bốn mươi năm sau, năm 2006, đường ray ở đây chỉ còn đón khách du lịch đi ngắm cảnh. Rau Đà Lạt bây giờ xuống núi bằng xe tải. Còn ba mái nhọn của nhà ga thì vẫn đứng đó, như ngày nào.",
+    "nguon": [
+     "https://commons.wikimedia.org/wiki/File:Vegetable_vendors_bring_their_goods_to_Dalat_train_station_for_loading_and_shipment_to_Phan_Rang_Air_Base.jpg",
+     "https://commons.wikimedia.org/wiki/File:474_Vietnam_Bahnhof_Dalat.jpg"
+    ]
+   },
+   "do_chac": "cao (ảnh có chú thích gốc NARA); toạ độ chỗ đứng chụp là ước"
+  },
+  {
+   "noi": {
+    "ten_nay": "Khách sạn Dalat Palace",
+    "ten_cu": "Langbian Palace"
+   },
+   "lat": 11.9367,
+   "lon": 108.438,
+   "sai_so_m": 100,
+   "thoi_ky": "1920–1940 → nay",
+   "anh": [
+    {
+     "link": "https://commons.wikimedia.org/wiki/File:Langbian_Palace_1920s.jpg",
+     "nam": "khoảng 1925",
+     "thay_gi": "Mặt tiền 4 tầng, mái có lan can và chóp trang trí, cửa vòm; một cây thông non trên bãi cỏ trống",
+     "goc_chup": "Đứng xa trên bãi cỏ phía dưới, gần chính diện, hơi lệch trái",
+     "giay_phep": "PD-Vietnam (Raymond Chagneau)",
+     "do_phan_giai": "888×609"
+    },
+    {
+     "link": "https://commons.wikimedia.org/wiki/File:Dalat._Le_Palace_Hôtel.jpg",
+     "nam": "khoảng thập niên 1930",
+     "thay_gi": "Mặt tiền cầu kỳ chụp xéo góc, cành thông che phía trên, bậc thềm lớn bên trái",
+     "goc_chup": "Trên bãi cỏ trước mặt tiền, lệch trái, nhìn chéo sang phải",
+     "giay_phep": "Public domain (Hum@zur)",
+     "do_phan_giai": "3740×2959"
+    },
+    {
+     "link": "https://commons.wikimedia.org/wiki/File:Dalat_Palace_Hotel.jpg",
+     "nam": "2011",
+     "thay_gi": "Mặt tiền trắng phẳng, bậc thềm rộng, chữ 'Dalat Palace', xe Citroën cổ vàng đen đậu trước cửa",
+     "goc_chup": "Trước cửa chính",
+     "giay_phep": "Public domain",
+     "do_phan_giai": "3066×2063"
+    }
+   ],
+   "chuyen": {
+    "cau_mo_khi_toi_gan": "Toà nhà trắng trên đồi bên hồ kia, gần trăm năm trước trông khác hẳn bây giờ.",
+    "bai_ke": "Khoảng năm 1925, khách sạn Langbian Palace vừa xây xong trên ngọn đồi cạnh hồ. Trong ảnh thấy bãi cỏ phía trước còn trống trơn. Chỉ có một cây thông non đứng trước mặt nhà. Mặt tiền ngày ấy cầu kỳ lắm: lan can trên mái, chóp nhọn, cửa vòm. Nay khách sạn tên là Dalat Palace. Ảnh chụp năm 2011 cho thấy mặt tiền trắng, phẳng, gọn gàng, khác hẳn ngày đầu. Trước cửa còn đậu một chiếc xe cổ màu vàng đen. Cùng một ngọn đồi, cùng một toà nhà, mà hai tấm ảnh nhìn như hai khách sạn khác nhau.",
+    "nguon": [
+     "https://commons.wikimedia.org/wiki/File:Langbian_Palace_1920s.jpg",
+     "https://commons.wikimedia.org/wiki/File:Dalat_Palace_Hotel.jpg",
+     "https://en.wikipedia.org/wiki/Dalat_Palace_Hotel"
+    ]
+   },
+   "do_chac": "cao"
+  },
+  {
+   "noi": {
+    "ten_nay": "Nhà thờ Chính tòa Đà Lạt (Nhà thờ Con Gà)",
+    "ten_cu": null
+   },
+   "lat": 11.9364,
+   "lon": 108.43764,
+   "sai_so_m": 60,
+   "thoi_ky": "nay (2006–2011); không có ảnh trước 2000 giấy phép rõ",
+   "anh": [
+    {
+     "link": "https://commons.wikimedia.org/wiki/File:Cathedral_of_Da_Lat.jpg",
+     "nam": "20/08/2006",
+     "thay_gi": "Mặt tiền và tháp chuông có con gà; tường gạch hồng; tháp nhỏ bát giác mái nhọn ở góc; bậc đá xám, tường đá thấp hai bên lối lên; bụi cây cắt tròn; cây thông cao bên trái",
+     "goc_chup": "Mép đường Trần Phú, cách tháp 30–60 m, máy thấp, ống góc rộng; hướng nhìn chưa xác định",
+     "giay_phep": "CC BY-SA 2.0 (qiv)",
+     "do_phan_giai": "2308×2307"
+    },
+    {
+     "link": "https://commons.wikimedia.org/wiki/Category:Cathedral_of_Da_Lat",
+     "nam": "2011",
+     "thay_gi": "Loạt ảnh 05–14 của Diane Selwyn trong khuôn viên nhà thờ (ảnh 09 là nhà mái ngói thấp, không phải nhà thờ)",
+     "goc_chup": "nhiều góc",
+     "giay_phep": "Public domain",
+     "do_phan_giai": "3072×2304"
+    }
+   ],
+   "chuyen": {
+    "cau_mo_khi_toi_gan": "Nhìn lên kìa, trên đỉnh ngọn tháp cao nhất phía trước có một chú gà nhỏ. Thử đoán xem hôm nay gió đang thổi về đâu nào!",
+    "bai_ke": "Đứng ngay mép đường Trần Phú, ngẩng lên là thấy tháp chuông. Trên chóp tháp có một con gà. Người Đà Lạt gọi luôn là nhà thờ Con Gà, còn tên chính thức là Nhà thờ chính tòa Thánh Nicôla. Trong ảnh thấy tường gạch màu hồng đậm. Góc phải có một tháp nhỏ, mái nhọn như cây bút chì. Lối lên là bậc đá xám, hai bên xây tường đá thấp. Phía trước có bụi cây cắt tròn, bên trái có cây thông cao gần ngang tháp. Nhà thờ xây hơn mười năm mới xong, khánh thành năm 1942. Con gà đồng trên đỉnh gắn trên trục quay, gió thổi hướng nào thì nó quay theo hướng đó. Lần tới đi ngang, mình thử ngẩng đầu tìm nó.",
+    "nguon": [
+     "https://commons.wikimedia.org/wiki/File:Cathedral_of_Da_Lat.jpg",
+     "https://vi.wikipedia.org/wiki/Nhà_thờ_chính_tòa_Đà_Lạt"
+    ]
+   },
+   "do_chac": "cao (ảnh nay); thiếu ảnh xưa"
+  },
+  {
+   "noi": {
+    "ten_nay": "Đường Trần Hưng Đạo — dinh nghỉ hè Thống đốc Nam Kỳ",
+    "ten_cu": "Đường Paul Doumer"
+   },
+   "lat": 11.937,
+   "lon": 108.4445,
+   "sai_so_m": 300,
+   "thoi_ky": "1920–1940",
+   "anh": [
+    {
+     "link": "https://commons.wikimedia.org/wiki/File:Cochinchina_Governor%27s_Palace_ca._1925.jpg",
+     "nam": "khoảng 1925",
+     "thay_gi": "Đường sỏi uốn cong lên ngôi nhà lớn trên đồi cỏ; trụ cổng vuông trắng mép trái; hiên quanh nhà, cột mảnh, lan can trắng; 2 cầu thang ngoài trời; mái ngói dốc có ống khói; cột cờ cao bên phải; luống hoa lá to hoa trắng; rặng thông phía sau; dây điện vắt ngang; không người, không xe",
+     "goc_chup": "Từ cổng vào, sát trụ cổng trái, nhìn dọc đường sỏi lên nhà; toạ độ chỗ đứng chưa suy được",
+     "giay_phep": "PD-Vietnam (Raymond Chagneau), THIẾU nhãn PD-US, nguồn trang cá nhân",
+     "do_phan_giai": "944×685"
+    },
+    {
+     "link": "https://commons.wikimedia.org/wiki/File:Cochinchina_Governor%27s_Palace_ca._1925_(2).jpg",
+     "nam": "khoảng 1925",
+     "thay_gi": "Cùng ngôi nhà, đứng lùi xa hơn, không thấy trụ cổng",
+     "goc_chup": "Xa hơn ảnh trên",
+     "giay_phep": "PD-Vietnam, thiếu PD-US",
+     "do_phan_giai": "797×493"
+    }
+   ],
+   "chuyen": {
+    "cau_mo_khi_toi_gan": "Con đường rợp thông phía trước, gần trăm năm trước mang một cái tên Pháp: Paul Doumer.",
+    "bai_ke": "Trong ảnh xưa thấy một con đường sỏi uốn cong, dẫn lên một ngôi nhà lớn trên đồi cỏ. Mép trái là trụ cổng vuông màu trắng. Ngôi nhà có hiên chạy quanh, hàng cột mảnh và lan can trắng. Hai cầu thang ngoài trời đi chéo từ bãi cỏ lên hiên. Mái ngói dốc, trên có ống khói. Dọc đường có luống hoa trắng, phía sau là rặng thông. Không thấy người, không thấy xe. Trang lưu ảnh ghi đây là dinh nghỉ hè của Thống đốc Nam Kỳ, chụp khoảng năm 1925. Con đường lúc đó tên Paul Doumer, nay là Trần Hưng Đạo. Thử đứng cạnh một trụ cổng, nhìn theo đường cong ấy, xem hàng thông phía sau giờ còn hay đã khác.",
+    "nguon": [
+     "https://commons.wikimedia.org/wiki/File:Cochinchina_Governor%27s_Palace_ca._1925_(2).jpg",
+     "https://baophapluat.vn/nhan-sac-cua-thoi-gian-post74747.html"
+    ]
+   },
+   "do_chac": "vừa (chưa xác minh đúng toà nào trên đường; giấy phép thiếu PD-US — dùng phải chấp nhận rủi ro)"
+  },
+  {
+   "noi": {
+    "ten_nay": "Đường Trần Hưng Đạo — khu biệt thự, Dinh II",
+    "ten_cu": "Đường Paul Doumer"
+   },
+   "lat": 11.93549,
+   "lon": 108.44802,
+   "sai_so_m": 80,
+   "thoi_ky": "nay (2011)",
+   "anh": [
+    {
+     "link": "https://commons.wikimedia.org/wiki/File:Tran_Hung_Dao_Street,_Da_Lat_01.jpg",
+     "nam": "2011",
+     "thay_gi": "Đường 2 làn, lề gạch đỏ, cột trụ trắng, lan can con tiện bên phải, cây trụi lá mùa khô (có thêm ảnh _02, _03)",
+     "goc_chup": "Trên đường",
+     "giay_phep": "Public domain (Diane Selwyn)",
+     "do_phan_giai": "3072×2304"
+    },
+    {
+     "link": "https://commons.wikimedia.org/wiki/File:Dinh_2.jpg",
+     "nam": "2011",
+     "thay_gi": "Dinh II màu kem thấp thoáng sau rừng thông, nền đất đỏ",
+     "goc_chup": "Trong vườn thông cách nhà 50–100 m",
+     "giay_phep": "Public domain",
+     "do_phan_giai": "3072×2304"
+    }
+   ],
+   "chuyen": {
+    "cau_mo_khi_toi_gan": "Con đường rợp thông phía trước từng mang một cái tên Pháp. Ở đây có những ngôi nhà được xây vì nỗi nhớ quê đấy!",
+    "bai_ke": "(Dùng chuyện 'Con đường nhớ quê' ở mục 6 của file .md: người Pháp xa quê xây biệt thự theo kiểu nhà vùng mình; 13 căn nay được cải tạo đón khách.)",
+    "nguon": [
+     "https://baophapluat.vn/nhan-sac-cua-thoi-gian-post74747.html",
+     "https://baophapluat.vn/kien-truc-co-hon-pho-da-lat-post95106.html"
+    ]
+   },
+   "do_chac": "cao (ảnh nay)"
+  }
+ ]
+}

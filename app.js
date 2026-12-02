@@ -1222,6 +1222,9 @@
         '<figcaption>' + esc(a.mo_ta) + '<br><span>' + esc([a.nam, a.tac_gia, a.giay_phep].filter(Boolean).join(' · ')) +
         (a.trang ? ' · <a href="' + esc(a.trang) + '" target="_blank" rel="noopener">Nguồn</a>' : '') + '</span></figcaption></figure>';
     }).join('') + '</div>';
+    // chuyện kể (phiên Nghiên cứu ngoài 02/12): gập lại, chạm mới mở (anh Kha "ít chữ, nhiều hình")
+    if (k.ke) h += '<details class="ku-ke"><summary>📖 Nghe kể: ' + esc(k.ke.tieu_de) + '</summary><p class="ku-mo">' + esc(k.ke.cau_mo) + '</p><p>' + esc(k.ke.bai_ke) + '</p>' +
+      '<span class="src">Nguồn: ' + k.ke.nguon.map(function (u) { return '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(u.replace(/^https?:\/\/(www\.)?/, '').split('/')[0]) + '</a>'; }).join(' · ') + '</span></details>';
     h += '<ul class="ku-dong">' + k.dong.map(function (d) {
       return '<li><details><summary>' + esc(d.d) + (d.cc ? ' <i class="chua-chac" title="mới một người kể / chưa chắc">?</i>' : '') + '</summary>' +
         (d.nguon ? '<span class="src">Nguồn: <a href="' + esc(d.nguon) + '" target="_blank" rel="noopener">' + esc(d.nguon.replace(/^https?:\/\/(www\.)?/, '').split('/')[0]) + '</a></span>' : '') + '</details></li>';

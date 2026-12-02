@@ -1,0 +1,1152 @@
+{
+ "ngay": "2026-12-02",
+ "nguoi_soan": "Nghiên cứu ngoài 2026T49",
+ "dung_cho": "Kênh Ờ Đà Lạt vậy thôi: giọng đọc kể chuyện Đà Lạt xưa theo đường xe. AI chỉ được kể các câu trong file này.",
+ "cach_dung": [
+  "lat/lon là toạ độ gần đúng (sai số ~100–300 m, đường là điểm giữa); nên so GPS trong bán kính ~300 m, với đường dài nên dùng tên đường từ bản đồ thay vì toạ độ",
+  "do_chac: cao = 2 nguồn khớp hoặc nguồn chính thức; vừa = 1 nguồn báo / Wikipedia",
+  "câu có chữ 'khoảng' hoặc 'tương truyền' phải giữ nguyên chữ đó khi đọc"
+ ],
+ "gioi_han": [
+  "Không đọc được PDF triển lãm EFEO 'Đà Lạt 120 năm', không tìm được bài của Trung tâm Lưu trữ Quốc gia IV, không có sách Imperial Heights: phần lớn ở mức 'vừa'",
+  "Danh sách tên đường cũ trước 1975 chủ yếu từ Wikipedia tiếng Việt mục Đà Lạt",
+  "Đã bỏ: Biệt thự Hằng Nga (chuyện về người còn sống), hồ Chiến Thắng (không có nguồn), Hai Bà Trưng (không có chuyện có nguồn), chuyện chính trị / quân sự / tai nạn",
+  "Toạ độ Huỳnh Thúc Kháng, Nguyễn Viết Xuân, Cầu Đất, Dốc Nhà Bò cần kiểm lại trên bản đồ"
+ ],
+ "dia_danh": [
+  {
+   "ten_nay": "Hồ Xuân Hương",
+   "ten_cu": "Grand Lac (Hồ Lớn)",
+   "lat": 11.942,
+   "lon": 108.442,
+   "chuyen": [
+    {
+     "cau": "Ngày xưa ở đây chỉ là thung lũng có suối Cam Ly chảy qua. Năm 1919 người ta đắp đập chặn suối, thế là có hồ.",
+     "nguon": "https://en.wikipedia.org/wiki/Xu%C3%A2n_H%C6%B0%C6%A1ng_Lake",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Thời Pháp, hồ có tên Grand Lac, tức Hồ Lớn. Đến năm 1953 hồ mới mang tên Xuân Hương.",
+     "nguon": "https://www.vietnamtourism.com/vi/quang-truong-lam-vien-va-ho-xuan-huong-o-a-lat-huong-dan-ay",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Tháng 3 năm 1932, một trận bão lớn làm vỡ cả hai con đập cũ của hồ.",
+     "nguon": "https://vi.wikipedia.org/wiki/Hồ_Xuân_Hương_(Đà_Lạt)",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Khoảng năm 1934–1935, kỹ sư Trần Đăng Khoa xây đập đá chắc hơn, và hồ có dáng như ta thấy ngày nay.",
+     "nguon": "https://en.wikipedia.org/wiki/Xu%C3%A2n_H%C6%B0%C6%A1ng_Lake",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Hồ rộng khoảng 25 héc-ta, đi một vòng quanh hồ chừng 5 cây số.",
+     "nguon": "https://vi.wikipedia.org/wiki/Hồ_Xuân_Hương_(Đà_Lạt)",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Cầu Ông Đạo",
+   "ten_cu": null,
+   "lat": 11.9405,
+   "lon": 108.4385,
+   "chuyen": [
+    {
+     "cau": "Cầu Ông Đạo vốn là con đập đá của hồ Xuân Hương, xây khoảng năm 1934–1935.",
+     "nguon": "https://vi.wikipedia.org/wiki/Hồ_Xuân_Hương_(Đà_Lạt)",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Người dân gọi vị quan đứng đầu vùng thời đó là \"Ông Đạo\", nên con đập thành cầu Ông Đạo.",
+     "nguon": "https://vi.wikipedia.org/wiki/Hồ_Xuân_Hương_(Đà_Lạt)",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Chợ Đà Lạt",
+   "ten_cu": "Chợ Cây (chợ gỗ cũ)",
+   "lat": 11.943,
+   "lon": 108.4368,
+   "chuyen": [
+    {
+     "cau": "Năm 1929, chợ đầu tiên làm bằng gỗ lợp tôn, nên người dân gọi thân mật là Chợ Cây.",
+     "nguon": "https://vinwonders.com/vi/wonderpedia/news/cho-da-lat/",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Chợ Cây bị cháy, rồi năm 1937 người ta xây lại một ngôi chợ bằng gạch.",
+     "nguon": "https://kienthuc.net.vn/kho-tri-thuc/cong-trinh-hinh-chiec-dan-piano-cua-cha-de-dinh-doc-lap-o-da-lat-1909829.html",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Chợ ngày nay xây năm 1958 trên một khu đất lầy, trước kia là ruộng xà lách xoong.",
+     "nguon": "https://vi.wikipedia.org/wiki/Chợ_Đà_Lạt",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Chợ do kiến trúc sư Nguyễn Duy Đức thiết kế, làm xong năm 1960, là một trong những chợ có lầu đầu tiên của Việt Nam.",
+     "nguon": "https://kienthuc.net.vn/kho-tri-thuc/cong-trinh-hinh-chiec-dan-piano-cua-cha-de-dinh-doc-lap-o-da-lat-1909829.html",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Về sau kiến trúc sư Ngô Viết Thụ sửa lại mặt tiền, nhiều người thấy chợ giống một cây đàn piano.",
+     "nguon": "https://kienthuc.net.vn/kho-tri-thuc/cong-trinh-hinh-chiec-dan-piano-cua-cha-de-dinh-doc-lap-o-da-lat-1909829.html",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Rạp Hòa Bình (khu Hòa Bình)",
+   "ten_cu": "Place du Marché (quảng trường chợ); chỗ Chợ Cây cũ",
+   "lat": 11.9425,
+   "lon": 108.4378,
+   "chuyen": [
+    {
+     "cau": "Quảng trường trước chợ Đà Lạt thời Pháp tên là Place du Marché, sau đổi thành khu Hòa Bình.",
+     "nguon": "https://lifestyle.zingnews.vn/khong-nhan-ra-da-lat-70-nam-truoc-post1595616.html",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Chỗ rạp Hòa Bình bây giờ chính là nơi có Chợ Cây, ngôi chợ gỗ đầu tiên của Đà Lạt năm 1929.",
+     "nguon": "https://vinwonders.com/vi/wonderpedia/news/cho-da-lat/",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Tòa rạp ghi là xây năm 1952, rộng khoảng 643 mét vuông.",
+     "nguon": "https://tuoitre.vn/rap-hoa-binh-da-lat-va-nhieu-biet-thu-cong-dang-bi-hu-hai-20260326164128795.htm",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Tháng 3 năm 2026, rạp sáng đèn trở lại với đêm nhạc giao lưu giữa Đà Lạt và thành phố Daegu của Hàn Quốc.",
+     "nguon": "https://baolamdong.vn/rap-hoa-binh-sang-den-danh-thuc-khong-gian-van-hoa-da-lat-431578.html",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Năm 1937, sau một trận cháy, chợ Cây được thay bằng chợ gạch.",
+     "nguon": "https://vi.wikipedia.org/wiki/Chợ_Đà_Lạt",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Ga Đà Lạt",
+   "ten_cu": "Ga xe lửa Đà Lạt",
+   "lat": 11.9422,
+   "lon": 108.4556,
+   "chuyen": [
+    {
+     "cau": "Nhà ga xây từ năm 1932, xong năm 1938, do hai kiến trúc sư người Pháp là Moncet và Reveron thiết kế.",
+     "nguon": "https://nhandan.vn/doc-dao-kien-truc-ga-da-lat-post968689.html",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Ba chóp mái nhà ga được cho là gợi dáng núi Lang Biang, cũng có người thấy giống nhà rông Tây Nguyên.",
+     "nguon": "https://nhandan.vn/doc-dao-kien-truc-ga-da-lat-post968689.html",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Đường sắt Tháp Chàm – Đà Lạt dài khoảng 84 cây số, có đoạn ray răng cưa để tàu leo dốc núi.",
+     "nguon": "https://vi.wikipedia.org/wiki/Ga_Đà_Lạt",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Ngày nay tàu chỉ chạy đoạn ngắn chừng 7 cây số từ Đà Lạt xuống Trại Mát cho khách du lịch.",
+     "nguon": "https://nhandan.vn/doc-dao-kien-truc-ga-da-lat-post968689.html",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Nhà ga được công nhận là di tích quốc gia năm 2001.",
+     "nguon": "https://nhandan.vn/doc-dao-kien-truc-ga-da-lat-post968689.html",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Nhà thờ Chính tòa Đà Lạt (Nhà thờ Con Gà)",
+   "ten_cu": null,
+   "lat": 11.9364,
+   "lon": 108.4376,
+   "chuyen": [
+    {
+     "cau": "Nhà thờ xây từ năm 1931 đến năm 1942, mất khoảng 11 năm.",
+     "nguon": "https://vietnamnet.vn/en/da-lat-s-chicken-church-showcases-french-architecture-from-the-1930s-2393617.html",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Trên đỉnh tháp chuông có con gà trống, nên người Đà Lạt gọi vui là nhà thờ Con Gà.",
+     "nguon": "https://vi.wikipedia.org/wiki/Nhà_thờ_chính_tòa_Đà_Lạt",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Tháp chuông cao 47 mét, con gà trống trên đó còn xoay theo chiều gió.",
+     "nguon": "https://vi.wikipedia.org/wiki/Nhà_thờ_chính_tòa_Đà_Lạt",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Nhà thờ có 70 ô kính màu, làm ở một xưởng tại thành phố Grenoble bên Pháp.",
+     "nguon": "https://vi.wikipedia.org/wiki/Nhà_thờ_chính_tòa_Đà_Lạt",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Khách sạn Dalat Palace",
+   "ten_cu": "Langbian Palace",
+   "lat": 11.9376,
+   "lon": 108.4405,
+   "chuyen": [
+    {
+     "cau": "Khách sạn khởi công năm 1916 và mở cửa đón khách năm 1922.",
+     "nguon": "https://www.dalatpalacehotel.com/en/history",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Tên đầu tiên của khách sạn là Langbian Palace.",
+     "nguon": "https://vi.wikipedia.org/wiki/Khách_sạn_Dalat_Palace",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Khách sạn được sửa lớn rồi mở cửa lại năm 1995.",
+     "nguon": "https://www.dalatpalacehotel.com/en/history",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Khách sạn Du Parc",
+   "ten_cu": "Hotel du Parc, có thời là Novotel Dalat",
+   "lat": 11.937,
+   "lon": 108.4385,
+   "chuyen": [
+    {
+     "cau": "Du Parc khánh thành khoảng năm 1932, thời người Pháp, ở số 15A Trần Phú.",
+     "nguon": "https://mia.vn/cam-nang-du-lich/du-parc-hotel-dalat-review-19738",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Khách sạn có chiếc thang máy khung sắt kiểu xưa, nhìn được từ bên ngoài.",
+     "nguon": "https://mia.vn/cam-nang-du-lich/du-parc-hotel-dalat-review-19738",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Năm 1997 khách sạn mở lại với tên Novotel Dalat, năm 2010 đổi về tên Du Parc.",
+     "nguon": "https://mia.vn/cam-nang-du-lich/du-parc-hotel-dalat-review-19738",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Dinh I",
+   "ten_cu": null,
+   "lat": 11.9405,
+   "lon": 108.4615,
+   "chuyen": [
+    {
+     "cau": "Dinh I do một triệu phú người Pháp tên Robert Clément Bourgery cho xây; sách báo ghi năm xây khác nhau, khoảng thập niên 1930–1940.",
+     "nguon": "https://e.vnexpress.net/news/travel/places/da-lat-palace-of-vietnam-s-last-king-laden-with-history-3910666.html",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Năm 1949, vua Bảo Đại mua lại dinh với giá 500.000 đồng bạc Đông Dương.",
+     "nguon": "https://kienthuc.net.vn/kho-tri-thuc/loat-cong-trinh-khien-da-lat-duoc-menh-danh-la-bao-tang-kien-truc-co-1897060.html",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Khu dinh rộng 18 héc-ta, lối vào lát đá dài gần 500 mét, gỗ trong nhà đều mang từ Thái Lan sang.",
+     "nguon": "https://e.vnexpress.net/news/travel/places/da-lat-palace-of-vietnam-s-last-king-laden-with-history-3910666.html",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Năm 2015, sau khi trùng tu, dinh mở cửa đón khách tham quan.",
+     "nguon": "https://e.vnexpress.net/news/travel/places/da-lat-palace-of-vietnam-s-last-king-laden-with-history-3910666.html",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Dinh II",
+   "ten_cu": "Dinh Toàn quyền",
+   "lat": 11.9395,
+   "lon": 108.447,
+   "chuyen": [
+    {
+     "cau": "Dinh II ở số 12 Trần Hưng Đạo, xây từ khoảng năm 1933 đến năm 1937.",
+     "nguon": "https://mia.vn/cam-nang-du-lich/dinh-2-da-lat-dinh-toan-quyen-decoux-dinh-thu-xa-hoa-long-lay-giua-doi-thong-1309",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Dinh có 25 phòng, từng là nhà nghỉ mát mùa hè của Toàn quyền Đông Dương.",
+     "nguon": "https://kienthuc.net.vn/kho-tri-thuc/loat-cong-trinh-khien-da-lat-duoc-menh-danh-la-bao-tang-kien-truc-co-1897060.html",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Dinh nằm giữa đồi thông, có vườn, đài phun nước và nhìn xuống hồ Xuân Hương.",
+     "nguon": "https://mia.vn/cam-nang-du-lich/dinh-2-da-lat-dinh-toan-quyen-decoux-dinh-thu-xa-hoa-long-lay-giua-doi-thong-1309",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Dinh III (Dinh Bảo Đại)",
+   "ten_cu": null,
+   "lat": 11.9301,
+   "lon": 108.4297,
+   "chuyen": [
+    {
+     "cau": "Dinh III xây từ năm 1933 đến năm 1938, do kiến trúc sư người Pháp Paul Veysseyre cùng cộng sự thiết kế.",
+     "nguon": "https://en.wikipedia.org/wiki/Dinh_III",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Dinh có 25 phòng, nằm giữa rừng thông Ái Ân.",
+     "nguon": "https://kienthuc.net.vn/kho-tri-thuc/loat-cong-trinh-khien-da-lat-duoc-menh-danh-la-bao-tang-kien-truc-co-1897060.html",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Vua Bảo Đại cùng gia đình về đây nghỉ hè mỗi năm, từ năm 1938 đến năm 1945.",
+     "nguon": "https://kienthuc.net.vn/kho-tri-thuc/loat-cong-trinh-khien-da-lat-duoc-menh-danh-la-bao-tang-kien-truc-co-1897060.html",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Tầng dưới là phòng khách, thư viện, phòng làm việc; tầng trên là phòng ngủ của gia đình.",
+     "nguon": "https://vi.wikipedia.org/wiki/Dinh_III",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Trường Cao đẳng Đà Lạt",
+   "ten_cu": "Lycée Yersin (Trường Cao đẳng Sư phạm Đà Lạt)",
+   "lat": 11.9456,
+   "lon": 108.4528,
+   "chuyen": [
+    {
+     "cau": "Trường được lập năm 1927 với tên Petit Lycée, đến năm 1935 mới đổi tên thành Lycée Yersin.",
+     "nguon": "https://en.wikipedia.org/wiki/Lyc%C3%A9e_Yersin",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Dãy lớp học uốn cong như vầng trăng: vòng ngoài dài 90 mét, vòng trong 77 mét.",
+     "nguon": "https://nhandan.vn/doc-dao-kien-truc-truong-cao-dang-da-lat-post958014.html",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Tháp chuông của trường cao 54 mét, do kiến trúc sư Moncet thiết kế.",
+     "nguon": "https://nhandan.vn/doc-dao-kien-truc-truong-cao-dang-da-lat-post958014.html",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Đây là công trình duy nhất của Việt Nam nằm trong danh sách 1.000 công trình kiến trúc tiêu biểu thế kỷ 20 của Hiệp hội Kiến trúc sư quốc tế.",
+     "nguon": "https://kienthuc.net.vn/kho-tri-thuc/loat-cong-trinh-khien-da-lat-duoc-menh-danh-la-bao-tang-kien-truc-co-1897060.html",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Viện Pasteur Đà Lạt",
+   "ten_cu": "Institut Pasteur de Dalat",
+   "lat": 11.933,
+   "lon": 108.4272,
+   "chuyen": [
+    {
+     "cau": "Viện Pasteur Đà Lạt ra đời năm 1936, do bác sĩ Alexandre Yersin lập và đứng đầu những ngày đầu.",
+     "nguon": "https://en.wikipedia.org/wiki/Institut_Pasteur_de_Dalat",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Thuở đầu, viện làm vắc xin phòng đậu mùa và bệnh dịch tả trâu bò.",
+     "nguon": "https://en.wikipedia.org/wiki/Institut_Pasteur_de_Dalat",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Nhà thờ Domaine de Marie",
+   "ten_cu": "Nhà thờ Mai Anh",
+   "lat": 11.9495,
+   "lon": 108.4303,
+   "chuyen": [
+    {
+     "cau": "Nhà thờ khởi công năm 1940 và khánh thành tháng 11 năm 1942.",
+     "nguon": "https://en.wikipedia.org/wiki/Domaine_de_Marie",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Tường nhà thờ màu hồng, người dân gọi là nhà thờ Mai Anh vì đồi này xưa trồng nhiều hoa anh đào.",
+     "nguon": "https://kienthuc.net.vn/kho-tri-thuc/loat-cong-trinh-khien-da-lat-duoc-menh-danh-la-bao-tang-kien-truc-co-1897060.html",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Trong khuôn viên có tượng Đức Mẹ cao 3 mét đứng trên quả địa cầu, thiết kế năm 1943, trông giống một phụ nữ Việt Nam.",
+     "nguon": "https://en.wikipedia.org/wiki/Domaine_de_Marie",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Đồi Cù (sân golf Dalat Palace)",
+   "ten_cu": null,
+   "lat": 11.948,
+   "lon": 108.444,
+   "chuyen": [
+    {
+     "cau": "Sân golf Đồi Cù đã chơi được từ khoảng năm 1932; tin đồn \"vua Bảo Đại cho xây\" có lẽ không đúng.",
+     "nguon": "https://www.golfcoursearchitecture.net/digital/magazine/issue76/38/",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Sân ban đầu chỉ có 9 lỗ, đến năm 1992 được làm lại thành sân 18 lỗ.",
+     "nguon": "https://english.vov.vn/en/travel/dalat-golf-course-shines-in-the-central-highlands-35346.vov",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Đồi Cù rộng khoảng 65 héc-ta, từ năm 1936 đã được quy hoạch làm \"lá phổi xanh\" của Đà Lạt.",
+     "nguon": "https://english.vov.vn/en/travel/dalat-golf-course-shines-in-the-central-highlands-35346.vov",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Đà Lạt thuở ban đầu (dùng chung khi đi qua trung tâm)",
+   "ten_cu": null,
+   "lat": 11.94,
+   "lon": 108.438,
+   "chuyen": [
+    {
+     "cau": "Khách sạn đầu tiên của Đà Lạt là Hôtel du Lac, làm bằng gỗ năm 1907; một du khách còn chê giường gỗ chẳng hấp dẫn chút nào.",
+     "nguon": "https://baolamdong.vn/da-lat-thua-ban-dau-283755.html",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Năm 1908, Đà Lạt còn rất nhỏ, chỉ có một nhà bưu điện đơn sơ.",
+     "nguon": "https://baolamdong.vn/da-lat-thua-ban-dau-283755.html",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Năm 1908, khu chợ chỉ có tám đến mười nếp nhà tranh, rau tươi hiếm nên lính phải tự trồng rau mà ăn.",
+     "nguon": "https://baolamdong.vn/da-lat-thua-ban-dau-283755.html",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Đường Trần Hưng Đạo",
+   "ten_cu": "Đường Paul Doumer",
+   "lat": 11.9367,
+   "lon": 108.445,
+   "chuyen": [
+    {
+     "cau": "Thời Pháp, con đường biệt thự này mang tên Paul Doumer, sau đổi thành Trần Hưng Đạo.",
+     "nguon": "https://baophapluat.vn/nhan-sac-cua-thoi-gian-post74747.html",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Khu biệt thự cổ trên đường Trần Hưng Đạo có từ những năm 1920; 13 căn đã được cải tạo và nay đón khách nghỉ dưỡng.",
+     "nguon": "https://baophapluat.vn/kien-truc-co-hon-pho-da-lat-post95106.html",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Biệt thự số 14, 18, 20 trên đường này làm theo kiểu nhà miền Bắc nước Pháp, nhưng mặt tiền và cách chia phòng mỗi căn mỗi khác.",
+     "nguon": "https://vietnamheritage.com.vn/?p=544",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Quy hoạch thành phố xếp khu biệt thự Trần Hưng Đạo là một trong hai khu bảo tồn kiến trúc, cùng với khu Lê Lai.",
+     "nguon": "https://baophapluat.vn/kien-truc-co-hon-pho-da-lat-post95106.html",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Đường Trần Phú",
+   "ten_cu": "Đại lộ Yersin",
+   "lat": 11.938,
+   "lon": 108.4335,
+   "chuyen": [
+    {
+     "cau": "Trước năm 1975, đường Trần Phú mang tên Đại lộ Yersin.",
+     "nguon": "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Khách sạn Palace ở số 2 Trần Phú lúc mới mở chỉ có 38 phòng, nhưng có cả dàn nhạc, rạp chiếu phim, sân quần vợt và phòng khiêu vũ.",
+     "nguon": "https://en.wikipedia.org/wiki/Dalat_Palace_Hotel",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Con gà đồng trên tháp chuông nhà thờ Con Gà cao 66 cm.",
+     "nguon": "https://vietnamnet.vn/en/da-lat-s-chicken-church-showcases-french-architecture-from-the-1930s-2393617.html",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Thư viện tỉnh ở số 22 Trần Phú vốn là Thư viện Đà Lạt, mở từ năm 1958.",
+     "nguon": "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Đường Lê Đại Hành",
+   "ten_cu": null,
+   "lat": 11.9405,
+   "lon": 108.437,
+   "chuyen": [
+    {
+     "cau": "Nhà thờ Con Gà đứng ngay đầu dốc nơi Trần Phú gặp Lê Đại Hành, sát bên Hồ Xuân Hương.",
+     "nguon": "https://vnexpress.net/nhung-con-duong-thong-tho-mong-o-da-lat-3032433.html",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Ở khu Hòa Bình có một con dốc ngoặt từ Lê Đại Hành lên Nguyễn Chí Thanh.",
+     "nguon": "https://baophapluat.vn/da-lat-suc-hut-la-ki-cua-pho-doc-post242247.html",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Đường Nguyễn Thị Minh Khai",
+   "ten_cu": "Đường vào chợ Đà Lạt",
+   "lat": 11.943,
+   "lon": 108.4362,
+   "chuyen": [
+    {
+     "cau": "Con đường vào chợ Đà Lạt ngày xưa nay chính là đường Nguyễn Thị Minh Khai.",
+     "nguon": "https://vnexpress.net/da-lat-trong-mat-nhiep-anh-gia-my-hon-60-nam-truoc-4962597.html",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Ảnh những năm 1960 cho thấy đường vào chợ còn thưa cây, thưa nhà; nay hai bên nhà cửa san sát.",
+     "nguon": "https://vnexpress.net/da-lat-xua-va-nay-3291303.html",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Cầu thang chợ cũ vẫn còn, nằm cạnh một tòa nhà trên đường Nguyễn Thị Minh Khai.",
+     "nguon": "https://lifestyle.zingnews.vn/khong-nhan-ra-da-lat-70-nam-truoc-post1595616.html",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Đường Trương Công Định",
+   "ten_cu": "Phố / dốc Minh Mạng",
+   "lat": 11.9437,
+   "lon": 108.4345,
+   "chuyen": [
+    {
+     "cau": "Dốc Minh Mạng ngày xưa nay là đường Trương Công Định, nằm sau khu Hòa Bình.",
+     "nguon": "https://vnexpress.net/da-lat-trong-mat-nhiep-anh-gia-my-hon-60-nam-truoc-4962597.html",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Từ thập niên 1960, đây đã là một trong những phố sầm uất của Đà Lạt, cách chợ chừng 300 m.",
+     "nguon": "https://vnexpress.net/da-lat-trong-mat-nhiep-anh-gia-my-hon-60-nam-truoc-4962597.html",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Mùa hoa anh đào tháng 2–3, đoạn Phan Đình Phùng nối lên Trương Công Định rất thơ.",
+     "nguon": "https://baophapluat.vn/da-lat-suc-hut-la-ki-cua-pho-doc-post242247.html",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Đường Phan Đình Phùng",
+   "ten_cu": null,
+   "lat": 11.948,
+   "lon": 108.433,
+   "chuyen": [
+    {
+     "cau": "Có ảnh chụp đời sống thường ngày trên phố Phan Đình Phùng từ khoảng 60 năm trước.",
+     "nguon": "https://vnexpress.net/da-lat-trong-mat-nhiep-anh-gia-my-hon-60-nam-truoc-4962597.html",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Ngày nay Phan Đình Phùng là phố trung tâm, nhiều quán ăn và cửa hàng thời trang.",
+     "nguon": "https://vnexpress.net/da-lat-trong-mat-nhiep-anh-gia-my-hon-60-nam-truoc-4962597.html",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Đường 3 Tháng 2",
+   "ten_cu": "Phố Duy Tân",
+   "lat": 11.9445,
+   "lon": 108.432,
+   "chuyen": [
+    {
+     "cau": "Đường 3 Tháng 2 ngày xưa tên là Duy Tân; báo Lâm Đồng còn giữ ảnh con đường này năm 1950.",
+     "nguon": "https://baolamdong.vn/print/283755.html",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Đường 3 Tháng 4",
+   "ten_cu": "Đường Nguyễn Tri Phương và Đặng Thái Thân",
+   "lat": 11.92,
+   "lon": 108.444,
+   "chuyen": [
+    {
+     "cau": "Đường 3 Tháng 4 ngày nay gộp từ hai con đường cũ là Nguyễn Tri Phương và Đặng Thái Thân.",
+     "nguon": "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Ai đi từ sân bay Liên Khương lên Đà Lạt cũng qua đèo Prenn rồi vào đường này.",
+     "nguon": "https://vnexpress.net/nhung-con-deo-no-hoa-dan-den-da-lat-2957340.html",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Đường Hùng Vương",
+   "ten_cu": "Đại lộ Lê Thái Tổ",
+   "lat": 11.933,
+   "lon": 108.456,
+   "chuyen": [
+    {
+     "cau": "Đường Hùng Vương trước 1975 mang tên Đại lộ Lê Thái Tổ.",
+     "nguon": "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Dinh thự ở số 4 Hùng Vương xây khoảng những năm 1930, kiểu Art Deco, nhiều vật liệu chở từ châu Âu sang.",
+     "nguon": "https://baovanhoa.vn/van-hoa/cung-nam-phuong-hoang-hau-dau-an-quy-phai-giua-long-da-lat-217803.html",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Dinh này từng là quà hồi môn của một điền chủ Nam Kỳ cho con gái, người sau làm hoàng hậu, nên gọi là cung Nam Phương Hoàng hậu.",
+     "nguon": "https://baovanhoa.vn/van-hoa/cung-nam-phuong-hoang-hau-dau-an-quy-phai-giua-long-da-lat-217803.html",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Bảo tàng Lâm Đồng dời về số 4 Hùng Vương từ năm 1999.",
+     "nguon": "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Đường Yersin",
+   "ten_cu": "Đại lộ Thống Nhất và Trần Quốc Toản",
+   "lat": 11.9395,
+   "lon": 108.451,
+   "chuyen": [
+    {
+     "cau": "Đường Yersin ngày nay gộp từ hai đại lộ cũ là Thống Nhất và Trần Quốc Toản.",
+     "nguon": "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Ngôi trường ở số 109 Yersin xây bằng gạch đỏ chở từ châu Âu sang, dáng cong hình vòng cung, có tháp chuông cao.",
+     "nguon": "https://en.wikipedia.org/wiki/Lyc%C3%A9e_Yersin",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Nhà ga Đà Lạt nằm trên con dốc đường Yersin, xây từ năm 1932 đến 1938.",
+     "nguon": "https://kienthuc.net.vn/kho-tri-thuc/tan-muc-nha-ga-xe-lua-dep-doc-la-nhat-viet-nam-1571883.html",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Đường Quang Trung",
+   "ten_cu": null,
+   "lat": 11.942,
+   "lon": 108.4535,
+   "chuyen": [
+    {
+     "cau": "Những biệt thự gần cuối đường Quang Trung làm theo kiểu miền Nam nước Pháp: mặt trước cong, mái ngói đất nung, sàn gỗ rộng.",
+     "nguon": "https://vietnamheritage.com.vn/?p=544",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Đường Nguyễn Chí Thanh",
+   "ten_cu": "Phố Thành Thái",
+   "lat": 11.9408,
+   "lon": 108.4385,
+   "chuyen": [
+    {
+     "cau": "Phố Thành Thái trước 1975 nay là đường Nguyễn Chí Thanh.",
+     "nguon": "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Đường Bùi Thị Xuân",
+   "ten_cu": "Đường Võ Tánh",
+   "lat": 11.946,
+   "lon": 108.443,
+   "chuyen": [
+    {
+     "cau": "Đường Bùi Thị Xuân trước 1975 có tên là Võ Tánh.",
+     "nguon": "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Đường Lê Hồng Phong",
+   "ten_cu": "Đại lộ Pasteur",
+   "lat": 11.933,
+   "lon": 108.4285,
+   "chuyen": [
+    {
+     "cau": "Đường Lê Hồng Phong trước 1975 mang tên Đại lộ Pasteur.",
+     "nguon": "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Viện Pasteur Đà Lạt do bác sĩ Yersin lập năm 1936, ngày nay là công ty vắc xin Pasteur Đà Lạt.",
+     "nguon": "https://en.wikipedia.org/wiki/Institut_Pasteur_de_Dalat",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Đường Huỳnh Thúc Kháng",
+   "ten_cu": "Rue des Roses (đường Hoa Hồng)",
+   "lat": 11.936,
+   "lon": 108.432,
+   "chuyen": [
+    {
+     "cau": "Thời Pháp, con đường này tên là Rue des Roses, nghĩa là đường Hoa Hồng.",
+     "nguon": "https://baophapluat.vn/nhan-sac-cua-thoi-gian-post74747.html",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Đường Nguyễn Viết Xuân",
+   "ten_cu": "Rue des Glaïeuls (đường Hoa Lay-ơn)",
+   "lat": 11.944,
+   "lon": 108.449,
+   "chuyen": [
+    {
+     "cau": "Thời Pháp, con đường này tên là Rue des Glaïeuls, tức đường Hoa Lay-ơn, hai bên có nhiều biệt thự xinh xắn.",
+     "nguon": "https://baophapluat.vn/nhan-sac-cua-thoi-gian-post74747.html",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Dốc Nhà Bò",
+   "ten_cu": "đường Đào Duy Từ (tên trên bản đồ từ 1953)",
+   "lat": 11.9395,
+   "lon": 108.4365,
+   "chuyen": [
+    {
+     "cau": "Tương truyền thời Pháp có một chuồng bò ở chân dốc, nên bà con quen miệng gọi luôn là dốc Nhà Bò.",
+     "nguon": "https://fptshop.com.vn/tin-tuc/danh-gia/doc-nha-bo-182936",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Năm 1953 con dốc được ghi tên đường Đào Duy Từ, nhưng người Đà Lạt vẫn thương gọi là dốc Nhà Bò.",
+     "nguon": "https://fptshop.com.vn/tin-tuc/danh-gia/doc-nha-bo-182936",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Đà Lạt có thói quen đặt tên dốc thân thương như dốc Nhà Bò, dốc Ánh Sáng, dốc Tin Lành.",
+     "nguon": "https://baophapluat.vn/da-lat-suc-hut-la-ki-cua-pho-doc-post242247.html",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Đồi chè Cầu Đất",
+   "ten_cu": "Hòn Bà; Sở trà Cầu Đất",
+   "lat": 11.865,
+   "lon": 108.564,
+   "chuyen": [
+    {
+     "cau": "Khoảng năm 1915, người Pháp chọn vùng Hòn Bà (nay là Cầu Đất) để trồng thử cây chè vì khí hậu mát.",
+     "nguon": "https://vnexpress.net/thoi-su/ly-do-tra-cau-dat-qua-tram-nam-van-thom-ngon-3765604.html",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Sở trà Cầu Đất ra đời khoảng năm 1927 (có nguồn ghi 1929), trà đen làm ra từng được gửi sang châu Âu.",
+     "nguon": "https://vnexpress.net/thoi-su/ly-do-tra-cau-dat-qua-tram-nam-van-thom-ngon-3765604.html",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Đồi chè nằm cao hơn 1.650 m so với mực nước biển, rộng dần lên khoảng 500 ha.",
+     "nguon": "https://vnexpress.net/thoi-su/ly-do-tra-cau-dat-qua-tram-nam-van-thom-ngon-3765604.html",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Nhà sở trà cũ thời Pháp nay được làm lại thành bảo tàng trà cho khách ghé xem.",
+     "nguon": "https://vnexpress.net/bao-tang-tra-da-lat-4427714.html",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Đèo Prenn",
+   "ten_cu": "đường Prenn cũ (nay là đèo Mimosa)",
+   "lat": 11.9054,
+   "lon": 108.4481,
+   "chuyen": [
+    {
+     "cau": "Đèo Prenn ngày nay bắt đầu làm từ tháng 2/1943, thay cho con đường cũ từ thác Prenn lên Đà Lạt.",
+     "nguon": "https://vi.wikipedia.org/wiki/Đèo_Prenn",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Đèo dài khoảng 7,4 km với 79 khúc cua, lái xe lên là thấy trời mát dần.",
+     "nguon": "https://vi.wikipedia.org/wiki/Đèo_Prenn",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Con đường Prenn cũ được nâng cấp khoảng năm 2002 và mang tên mới là đèo Mimosa.",
+     "nguon": "https://vi.wikipedia.org/wiki/Đèo_Prenn",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Đèo Prenn được làm mới và thông xe toàn tuyến ngày 31/1/2024.",
+     "nguon": "https://vi.wikipedia.org/wiki/Đèo_Prenn",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Thác Prenn",
+   "ten_cu": "Thác Tiên Sa (tên khách hay gọi)",
+   "lat": 11.8767,
+   "lon": 108.4703,
+   "chuyen": [
+    {
+     "cau": "Ngày 21/6/1893, bác sĩ Yersin đi tới thác Prenn rồi mới lên cao nguyên Lang Biang.",
+     "nguon": "https://yersin.edu.vn/en/?p=1931",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Các cụ kể chữ Prenn có thể từ tiếng K'Ho 'Prềnh', tức cây cà đắng.",
+     "nguon": "https://vi.wikipedia.org/wiki/Thác_Prenn",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Dòng thác trắng xoá được ví như mái tóc nàng tiên, nên có người gọi là thác Tiên Sa.",
+     "nguon": "https://vi.wikipedia.org/wiki/Thác_Prenn",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Thác Prenn được công nhận di tích cấp quốc gia năm 2000.",
+     "nguon": "https://vi.wikipedia.org/wiki/Thác_Prenn",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Thác Cam Ly",
+   "ten_cu": "Liêng Tô Sra (tên người Cơ Ho)",
+   "lat": 11.9467,
+   "lon": 108.4226,
+   "chuyen": [
+    {
+     "cau": "Người Cơ Ho xưa gọi thác là Liêng Tô Sra.",
+     "nguon": "https://vi.wikipedia.org/wiki/Thác_Cam_Ly",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Tương truyền suối Cam Ly mang tên một tù trưởng tên K'Mly, đọc lâu thành 'Cam Ly'.",
+     "nguon": "https://vi.wikipedia.org/wiki/Thác_Cam_Ly",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Có cách hiểu khác: 'cam' là ngọt, 'ly' là thấm, tức dòng suối nước ngọt.",
+     "nguon": "https://vi.wikipedia.org/wiki/Thác_Cam_Ly",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Thác chỉ cách trung tâm Đà Lạt khoảng 2 km, còn ảnh chụp từ khoảng năm 1925.",
+     "nguon": "https://vi.wikipedia.org/wiki/Thác_Cam_Ly",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Thác Datanla",
+   "ten_cu": "Đạh-Tam-N'ha; Đatina",
+   "lat": 11.9014,
+   "lon": 108.4454,
+   "chuyen": [
+    {
+     "cau": "Tên thác từ tiếng K'Ho 'Đạh-Tam-N'ha', nghĩa là 'dưới lá có nước'.",
+     "nguon": "https://vi.wikipedia.org/wiki/Thác_Đatanla",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Tương truyền các nàng tiên hay xuống tắm ở dòng nước trong vắt giấu dưới tán lá.",
+     "nguon": "https://vi.wikipedia.org/wiki/Thác_Đatanla",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Thác cao khoảng 20 m, vũng nước dưới chân được gọi là Suối Tiên.",
+     "nguon": "https://vi.wikipedia.org/wiki/Thác_Đatanla",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Ở đây có máng trượt dài khoảng 1.000 m, xuống thác chỉ mất chừng 2 phút.",
+     "nguon": "https://vi.wikipedia.org/wiki/Thác_Đatanla",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Hồ Than Thở",
+   "ten_cu": "Lac des Soupirs; hồ Sương Mai",
+   "lat": 11.953,
+   "lon": 108.474,
+   "chuyen": [
+    {
+     "cau": "Năm 1917 người Pháp đắp đập làm hồ để lấy nước cho Đà Lạt.",
+     "nguon": "https://vi.wikipedia.org/wiki/Hồ_Than_Thở",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Người Pháp gọi là Lac des Soupirs, tức 'hồ tiếng thở dài'.",
+     "nguon": "https://vietnamnet.vn/net-duyen-cac-ho-o-da-lat-34049.html",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Có lúc hồ mang tên Sương Mai, nhưng du khách vẫn gọi Than Thở, rồi tên cũ được dùng lại.",
+     "nguon": "https://vietnamnet.vn/net-duyen-cac-ho-o-da-lat-34049.html",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Người ta kể rừng thông quanh hồ reo như tiếng ai thở dài.",
+     "nguon": "https://vietnamnet.vn/net-duyen-cac-ho-o-da-lat-34049.html",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Thung lũng Tình Yêu",
+   "ten_cu": "Vallée d'Amour; Thung lũng Hòa Bình",
+   "lat": 11.9808,
+   "lon": 108.4504,
+   "chuyen": [
+    {
+     "cau": "Khoảng thập niên 1930, các cặp đôi người Pháp hay hẹn hò ở đây nên gọi là Vallée d'Amour.",
+     "nguon": "https://vi.wikipedia.org/wiki/Thung_lũng_Tình_Yêu",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Có thời nơi này được gọi là Thung lũng Hòa Bình.",
+     "nguon": "https://vi.wikipedia.org/wiki/Thung_lũng_Tình_Yêu",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Năm 1953, tên 'Thung lũng Tình Yêu' được đề xuất và giữ đến nay.",
+     "nguon": "https://vi.wikipedia.org/wiki/Thung_lũng_Tình_Yêu",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Năm 1972, một con đập chắn ngang thung lũng tạo nên hồ Đa Thiện, người địa phương gọi vui là 'đập 3'.",
+     "nguon": "https://vi.wikipedia.org/wiki/Thung_lũng_Tình_Yêu",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Hồ Tuyền Lâm",
+   "ten_cu": "hồ Quang Trung",
+   "lat": 11.8997,
+   "lon": 108.4323,
+   "chuyen": [
+    {
+     "cau": "Hồ được làm khoảng 1982–1987 bằng con đập chắn suối Tía.",
+     "nguon": "https://vi.wikipedia.org/wiki/Hồ_Tuyền_Lâm",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Lúc đầu hồ tên Quang Trung, sau đổi thành Tuyền Lâm.",
+     "nguon": "https://vi.wikipedia.org/wiki/Hồ_Tuyền_Lâm",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Tên Tuyền Lâm nói về nơi gặp nhau của suối, sông và rừng cây.",
+     "nguon": "https://vi.wikipedia.org/wiki/Hồ_Tuyền_Lâm",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Hồ rộng khoảng 320–350 ha, giữa rừng thông và có nhiều đảo nhỏ.",
+     "nguon": "https://vietnamnet.vn/net-duyen-cac-ho-o-da-lat-34049.html",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Núi Langbiang (Lạc Dương)",
+   "ten_cu": null,
+   "lat": 12.0472,
+   "lon": 108.44,
+   "chuyen": [
+    {
+     "cau": "Tương truyền tên núi ghép từ tên đôi trai gái K'Lang và H'Biang của người K'Ho.",
+     "nguon": "https://vi.wikipedia.org/wiki/Núi_Langbiang",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Tương truyền nước mắt thương nhớ đã thành dòng suối Đạ Nhim.",
+     "nguon": "https://vi.wikipedia.org/wiki/Núi_Langbiang",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Đỉnh cao nhất là núi Bà, khoảng 2.167 m; bên cạnh là núi Ông.",
+     "nguon": "https://vi.wikipedia.org/wiki/Núi_Langbiang",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Chiều 21/6/1893, bác sĩ Yersin và đoàn đặt chân lên cao nguyên Lang Biang.",
+     "nguon": "https://vietnamnews.vn/life-style/1720289/exhibition-celebrates-132-years-since-doctor-yersin-set-foot-on-lang-biang-plateau.html",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Ga Trại Mát",
+   "ten_cu": null,
+   "lat": 11.9461,
+   "lon": 108.5014,
+   "chuyen": [
+    {
+     "cau": "Trại Mát là ga ngay trước ga Đà Lạt trên tuyến đường sắt Tháp Chàm – Đà Lạt xưa.",
+     "nguon": "https://vi.wikipedia.org/wiki/Ga_Trại_Mát",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Từ năm 1991, tàu du lịch chạy Đà Lạt – Trại Mát, dài khoảng 7 km, mất chừng 30 phút.",
+     "nguon": "https://tuoitre.vn/tren-7km-duong-ray-539282.htm",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Tàu dừng ở Trại Mát khoảng 30 phút để khách dạo chợ, ghé chùa Linh Phước.",
+     "nguon": "https://tuoitre.vn/tren-7km-duong-ray-539282.htm",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Chùa Linh Phước",
+   "ten_cu": "chùa Ve Chai (tên dân gian)",
+   "lat": 11.9443,
+   "lon": 108.4995,
+   "chuyen": [
+    {
+     "cau": "Chùa xây khoảng 1949–1950 ở Trại Mát.",
+     "nguon": "https://vi.wikipedia.org/wiki/Chùa_Linh_Phước",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Con rồng dài 49 m trong sân được ghép từ khoảng 12.000 vỏ chai bia, nên gọi vui là chùa Ve Chai.",
+     "nguon": "https://vi.wikipedia.org/wiki/Chùa_Linh_Phước",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Chuông đại hồng chung đúc năm 1999 nặng khoảng 8.500 kg, treo trong tháp hơn 37 m.",
+     "nguon": "https://vi.wikipedia.org/wiki/Chùa_Linh_Phước",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Thiền viện Trúc Lâm",
+   "ten_cu": null,
+   "lat": 11.9307,
+   "lon": 108.4595,
+   "chuyen": [
+    {
+     "cau": "Thiền viện được xây khoảng 1993–1994 trên đồi Phụng Hoàng.",
+     "nguon": "https://vi.wikipedia.org/wiki/Thiền_viện_Trúc_Lâm_(Đà_Lạt)",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Thiền viện nhìn xuống hồ Tuyền Lâm, cách trung tâm khoảng 5 km.",
+     "nguon": "https://vi.wikipedia.org/wiki/Thiền_viện_Trúc_Lâm_(Đà_Lạt)",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Đồi Robin – cáp treo Đà Lạt",
+   "ten_cu": null,
+   "lat": 11.928,
+   "lon": 108.438,
+   "chuyen": [
+    {
+     "cau": "Cáp treo khởi công tháng 2/2002, chạy từ ngày 1/2/2003.",
+     "nguon": "https://vi.wikipedia.org/wiki/Cáp_treo_Đà_Lạt",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Tuyến dài 2.267 m, do hãng Doppelmayr của nước Áo làm.",
+     "nguon": "https://vi.wikipedia.org/wiki/Cáp_treo_Đà_Lạt",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Ngồi cáp khoảng 12 phút từ đồi Robin xuống gần Thiền viện Trúc Lâm.",
+     "nguon": "https://vi.wikipedia.org/wiki/Cáp_treo_Đà_Lạt",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Ấp Hà Đông (làng hoa Hà Đông)",
+   "ten_cu": null,
+   "lat": 11.944,
+   "lon": 108.42,
+   "chuyen": [
+    {
+     "cau": "Làng hoa Hà Đông chính thức ra đời năm 1938, là làng hoa lâu đời nhất Đà Lạt.",
+     "nguon": "https://tuoitre.vn/hoa-da-lat-tu-35-luu-dan-ha-thanh-den-vua-hoa-chau-a-20260219102222009.htm",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Khoảng 35 người từ các làng hoa quanh Hồ Tây như Ngọc Hà, Quảng Bá, Tây Tựu lên lập nghiệp.",
+     "nguon": "https://tuoitre.vn/hoa-da-lat-tu-35-luu-dan-ha-thanh-den-vua-hoa-chau-a-20260219102222009.htm",
+     "do_chac": "cao"
+    },
+    {
+     "cau": "Họ mang theo khoảng 2.000 củ lay ơn đầu tiên lên Đà Lạt.",
+     "nguon": "https://tuoitre.vn/hoa-da-lat-tu-35-luu-dan-ha-thanh-den-vua-hoa-chau-a-20260219102222009.htm",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Làng cách trung tâm khoảng 2 km về phía tây, xưa trồng dâu tây, cúc, huệ, lay ơn.",
+     "nguon": "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html",
+     "do_chac": "vừa"
+    }
+   ]
+  },
+  {
+   "ten_nay": "Làng hoa Vạn Thành và Thái Phiên",
+   "ten_cu": null,
+   "lat": 11.931,
+   "lon": 108.41,
+   "chuyen": [
+    {
+     "cau": "Nghề hoa từ ấp Hà Đông lan dần sang Vạn Thành và Thái Phiên.",
+     "nguon": "https://tuoitre.vn/hoa-da-lat-tu-35-luu-dan-ha-thanh-den-vua-hoa-chau-a-20260219102222009.htm",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Vạn Thành do bà con gốc Hà Nam lên lập, nổi tiếng với hoa hồng (khoảng 80% hồng Đà Lạt).",
+     "nguon": "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html",
+     "do_chac": "vừa"
+    },
+    {
+     "cau": "Thái Phiên cách trung tâm khoảng 7 km, trồng hoa quanh năm, có cả tulip và cát tường.",
+     "nguon": "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html",
+     "do_chac": "vừa"
+    }
+   ]
+  }
+ ]
+}

@@ -52,6 +52,25 @@ for t in json.load(open('docs/research/ky_uc/tranh_spark.json', encoding='utf-8'
     e = so.get(t['noi']) or nhan.get(t['noi'])
     if e and os.path.exists(t['tep']) and all(b['src'] != t['tep'] for b in e['anh']):
         e['anh'].insert(0, {'src': t['tep'], 'goc': '', 'trang': '', 'nam': 'thập niên 1960', 'tac_gia': 'Tranh vẽ lại (Spark) theo tư liệu', 'giay_phep': '', 'mo_ta': t['mo_ta'], 've': 1})
+# chuyện kể + ảnh xưa của phiên Nghiên cứu ngoài (tools/build_chuyen_xua.py → ban_do_da_lat/chuyen_xua/stories_old_photos.json, 02/12/2026)
+def _ten_file(u):
+    t = urllib.parse.unquote(u.split('/File:')[-1]).replace(' ', '_')
+    return {'Xuan_Huong_Lake_1920s.jpg': 'Le_Grand_Lac_ca._1925.jpg'}.get(t, t)       # cùng một ảnh, hai tên trên Commons
+_cx = 'ban_do_da_lat/chuyen_xua/stories_old_photos.json'
+for n in (json.load(open(_cx, encoding='utf-8'))['noi'] if os.path.exists(_cx) else []):
+    t = n.get('the_1963') or {}
+    e = so.get(t['so']) if t.get('so') else nhan.get(t.get('nhan'))
+    if not e or not (n['chuyen_ke'] or n['anh']): continue
+    if n['chuyen_ke']: e['ke'] = n['chuyen_ke']
+    co = {_ten_file(b['trang']) for b in e['anh'] if b.get('trang')}
+    for x in n['anh']:
+        if _ten_file(x['trang']) in co: continue                     # ảnh này thẻ đã có
+        a = {'src': x['tep'], 'goc': '', 'trang': x['trang'], 'nam': x['nam'], 'tac_gia': '', 'giay_phep': x['giay_phep'],
+             'mo_ta': ('Phố Đà Lạt xưa (không rõ chỗ). ' if x.get('khong_ro_cho') else '') + x['thay_gi']}
+        if x['nam_so'] > '1963': e['anh'].append(a)
+        else:
+            i = sum(1 for b in e['anh'] if b.get('ve') or str(b.get('nam', ''))[:4] < x['nam_so'])   # sau tranh vẽ + ảnh xưa hơn
+            e['anh'].insert(i, a)
 json.dump({'nguon': 'docs/research/ky_uc (nghiên cứu 28/11/2026)', 'so': so, 'nhan': nhan},
           open('ban_do_da_lat/1963/du_lieu/memories_1963.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('thẻ số:', len(so), '· nhãn:', sorted(nhan), '· ảnh hiện:', sum(len(e['anh']) for e in list(so.values()) + list(nhan.values())), '· bỏ ảnh chưa chắc:', bo)

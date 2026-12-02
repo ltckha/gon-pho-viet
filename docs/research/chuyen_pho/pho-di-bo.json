@@ -1,0 +1,71 @@
+{
+ "slug": "pho-di-bo",
+ "ten": "Phố đi bộ Khu Hòa Bình",
+ "ten_cu": null,
+ "tieu_de": "Tối cuối tuần, phố trả cho người đi bộ",
+ "cau_mo": "Xe mình đang lên tới Khu Hòa Bình, ngay phía trên chợ Đà Lạt. Tối cuối tuần, khúc này xe phải nhường hết đường cho người đi bộ đó bà con.",
+ "bai_ke": "Bà con mình ơi, Khu Hòa Bình là cái bụng của trung tâm Đà Lạt. Giữa khu là rạp 3 tháng 4, xung quanh là mấy con đường nhỏ, con dốc nhỏ dẫn xuống chợ, xuống chợ đêm.\n\nNghe kể, từ cuối năm 2013, thành phố bắt đầu dành khu này cho người đi bộ vào buổi tối cuối tuần. Khu trung tâm chật, đường nhỏ, lại toàn dốc. Tối thứ Bảy, Chủ nhật, khách lên chơi đông, ai cũng muốn ra chợ đêm, xe máy xe hơi chen nhau kẹt cứng, nhất là mấy dịp lễ.\n\nĐóng đường cho xe rồi, khu trung tâm bỗng thành một cái sân chung. Người ta thong thả đi từ trước rạp, xuống con dốc Lê Đại Hành, qua cầu thang La Tulip, rồi xuống tới chợ đêm.\n\nRồi có một thời gian khá dài, phố đi bộ phải tạm dừng. Một phần vì chuyện giữ trật tự giao thông, một phần vì mấy năm dịch bệnh.\n\nTới cuối tháng Tư năm 2024, phố đi bộ Hòa Bình mở lại. Lễ mở màn làm ngay trước rạp 3 tháng 4. Vòng đi bộ dài chừng một cây số, gồm mấy đường quanh rạp như Tăng Bạt Hổ, Trương Công Định, Nguyễn Chí Thanh, Nguyễn Thị Minh Khai và con dốc Lê Đại Hành. Trước rạp có sân khấu ca múa. Dốc Lê Đại Hành có nhạc đường phố.\n\nVậy đó bà con. Ngày thường, xe chạy tấp nập. Tối cuối tuần, phố được trả lại cho người đi bộ, cho tiếng đàn tiếng hát giữa trời lạnh của phố núi.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Phố đi bộ Đà Lạt chính thức hoạt động ngày 22/11/2013, lấy Khu Hòa Bình làm trung tâm (chỉ một trang du lịch ghi; bài kể dùng 'nghe kể', 'cuối năm 2013')",
+   "nguon": [
+    "https://mia.vn/cam-nang-du-lich/pho-di-bo-da-lat-khong-don-gian-chi-la-mot-con-pho-nhon-nhip-moi-toi-cuoi-tuan-1489"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Khu Hòa Bình và chợ Đà Lạt tập trung đông người nên hay ùn tắc, kẹt xe nghiêm trọng dịp lễ",
+   "nguon": [
+    "https://vneconomy.vn/da-lat-muon-xay-them-cho-dem-va-pho-di-bo-de-giu-chan-du-khach.htm",
+    "https://nhandan.vn/ocop/them-mot-tuyen-pho-di-bo-lang-man-tai-pho-nui-da-lat-post813400.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Phố đi bộ tạm ngừng một thời gian khá dài vì trật tự an toàn giao thông và dịch Covid-19 (Nhân Dân nêu Covid, Báo Văn hóa nêu 'lý do khách quan khác')",
+   "nguon": [
+    "https://nhandan.vn/ocop/pho-di-bo-tai-trung-tam-da-lat-hoat-dong-tro-lai-post807003.html",
+    "https://baovanhoa.vn/du-lich/pho-di-bo-hoa-binh-da-lat-hoat-dong-tro-lai-92120.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Lễ mở lại tối 27/4/2024 trước rạp 3/4; chính thức hoạt động lại 28/4/2024",
+   "nguon": [
+    "https://nhandan.vn/ocop/pho-di-bo-tai-trung-tam-da-lat-hoat-dong-tro-lai-post807003.html",
+    "https://baovanhoa.vn/du-lich/pho-di-bo-hoa-binh-da-lat-hoat-dong-tro-lai-92120.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Dài khoảng 1 km quanh rạp 3/4, gồm Tăng Bạt Hổ, Trương Công Định, Nguyễn Chí Thanh, Nguyễn Thị Minh Khai, dốc Lê Đại Hành, cầu thang La Tulip; tối thứ Bảy, Chủ nhật",
+   "nguon": [
+    "https://nhandan.vn/ocop/pho-di-bo-tai-trung-tam-da-lat-hoat-dong-tro-lai-post807003.html",
+    "https://baovanhoa.vn/du-lich/pho-di-bo-hoa-binh-da-lat-hoat-dong-tro-lai-92120.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Trước rạp 3/4 có biểu diễn văn hóa, văn nghệ; nhạc đường phố ở dốc Lê Đại Hành",
+   "nguon": [
+    "https://nhandan.vn/ocop/pho-di-bo-tai-trung-tam-da-lat-hoat-dong-tro-lai-post807003.html",
+    "https://baovanhoa.vn/du-lich/pho-di-bo-hoa-binh-da-lat-hoat-dong-tro-lai-92120.html"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false,
+ "loai": "pho_mon",
+ "chu_de": "phố đi bộ, phố đêm cuối tuần",
+ "duong": [
+  "Tăng Bạt Hổ",
+  "Trương Công Định",
+  "Nguyễn Chí Thanh",
+  "Nguyễn Thị Minh Khai",
+  "Lê Đại Hành"
+ ],
+ "lat": 11.9428597,
+ "lon": 108.4360099,
+ "ghi_chu": "Toạ độ: một điểm trên dốc Lê Đại Hành (Nominatim, đoạn Đồi Petrus Ký), nằm trong vòng phố đi bộ. Phố đi bộ Trần Quốc Toản ven hồ (mở 8/6/2024, đóng khoảng 10/2025) là nơi khác, không kể ở đây."
+}

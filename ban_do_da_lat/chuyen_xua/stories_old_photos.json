@@ -347,6 +347,18 @@
    },
    "anh": [
     {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ga_da_lat_1966_vegetable_vendors_bring_their_goods_to_d.webp",
+     "nam": "03/10/1966",
+     "nam_so": "1966",
+     "thay_gi": "Dãy toa hàng gỗ cửa trượt; rất nhiều sọt tre tròn và bao bố chất trên nền đất đỏ; khoảng 10 người áo sơ mi, quần dài, có người đội mũ tai bèo; góc trên phải có mép mái ngói đỏ (có lẽ nhà ga); đồi thông phía sau",
+     "goc_chup": "Từ trên cao (dốc hoặc mái) nhìn xuống bãi hàng sau ga; hướng nhìn chưa xác định",
+     "giay_phep": "Public domain (ảnh Lục quân Mỹ, SP5 Allan K. Holm, NARA 111-CCV-221-CC36604)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Vegetable_vendors_bring_their_goods_to_Dalat_train_station_for_loading_and_shipment_to_Phan_Rang_Air_Base.jpg",
+     "do_phan_giai_goc": "1115×1156",
+     "co": "960×995",
+     "khong_ro_cho": false
+    },
+    {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ga_da_lat_2006_474_vietnam_bahnhof_dalat.webp",
      "nam": "03/2006",
      "nam_so": "2006",
@@ -3169,6 +3181,9 @@
     "chua_chac": false
    },
    "anh": [],
+   "loai": null,
+   "chu_de": null,
+   "duong": null,
    "slug_pho": "dai-hoc-da-lat"
   },
   {
@@ -3234,6 +3249,9 @@
     "chua_chac": false
    },
    "anh": [],
+   "loai": null,
+   "chu_de": null,
+   "duong": null,
    "slug_pho": "duong-ham-dat-set"
   },
   {
@@ -3328,6 +3346,9 @@
     "chua_chac": false
    },
    "anh": [],
+   "loai": null,
+   "chu_de": null,
+   "duong": null,
    "slug_pho": "hai-ba-trung"
   },
   {
@@ -3423,6 +3444,9 @@
     "chua_chac": false
    },
    "anh": [],
+   "loai": null,
+   "chu_de": null,
+   "duong": null,
    "slug_pho": "hang-nga"
   },
   {
@@ -3506,6 +3530,9 @@
     "chua_chac": false
    },
    "anh": [],
+   "loai": null,
+   "chu_de": null,
+   "duong": null,
    "slug_pho": "hoang-dieu"
   },
   {
@@ -3580,6 +3607,9 @@
     "chua_chac": false
    },
    "anh": [],
+   "loai": null,
+   "chu_de": null,
+   "duong": null,
    "slug_pho": "hoang-hoa-tham"
   },
   {
@@ -3683,6 +3713,9 @@
     "chua_chac": false
    },
    "anh": [],
+   "loai": null,
+   "chu_de": null,
+   "duong": null,
    "slug_pho": "nguyen-cong-tru"
   },
   {
@@ -3775,6 +3808,9 @@
     "chua_chac": false
    },
    "anh": [],
+   "loai": null,
+   "chu_de": null,
+   "duong": null,
    "slug_pho": "nguyen-van-troi"
   },
   {
@@ -3847,7 +3883,282 @@
     "chua_chac": true
    },
    "anh": [],
+   "loai": null,
+   "chu_de": null,
+   "duong": null,
    "slug_pho": "phan-boi-chau"
+  },
+  {
+   "id": "pho_di_bo",
+   "ten_nay": "Phố đi bộ Khu Hòa Bình",
+   "ten_cu": null,
+   "lat": 11.9428597,
+   "lon": 108.4360099,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Tối cuối tuần, phố trả cho người đi bộ",
+    "cau_mo": "Xe mình đang lên tới Khu Hòa Bình, ngay phía trên chợ Đà Lạt. Tối cuối tuần, khúc này xe phải nhường hết đường cho người đi bộ đó bà con.",
+    "bai_ke": "Bà con mình ơi, Khu Hòa Bình là cái bụng của trung tâm Đà Lạt. Giữa khu là rạp 3 tháng 4, xung quanh là mấy con đường nhỏ, con dốc nhỏ dẫn xuống chợ, xuống chợ đêm.\n\nNghe kể, từ cuối năm 2013, thành phố bắt đầu dành khu này cho người đi bộ vào buổi tối cuối tuần. Khu trung tâm chật, đường nhỏ, lại toàn dốc. Tối thứ Bảy, Chủ nhật, khách lên chơi đông, ai cũng muốn ra chợ đêm, xe máy xe hơi chen nhau kẹt cứng, nhất là mấy dịp lễ.\n\nĐóng đường cho xe rồi, khu trung tâm bỗng thành một cái sân chung. Người ta thong thả đi từ trước rạp, xuống con dốc Lê Đại Hành, qua cầu thang La Tulip, rồi xuống tới chợ đêm.\n\nRồi có một thời gian khá dài, phố đi bộ phải tạm dừng. Một phần vì chuyện giữ trật tự giao thông, một phần vì mấy năm dịch bệnh.\n\nTới cuối tháng Tư năm 2024, phố đi bộ Hòa Bình mở lại. Lễ mở màn làm ngay trước rạp 3 tháng 4. Vòng đi bộ dài chừng một cây số, gồm mấy đường quanh rạp như Tăng Bạt Hổ, Trương Công Định, Nguyễn Chí Thanh, Nguyễn Thị Minh Khai và con dốc Lê Đại Hành. Trước rạp có sân khấu ca múa. Dốc Lê Đại Hành có nhạc đường phố.\n\nVậy đó bà con. Ngày thường, xe chạy tấp nập. Tối cuối tuần, phố được trả lại cho người đi bộ, cho tiếng đàn tiếng hát giữa trời lạnh của phố núi.",
+    "nguon": [
+     "https://mia.vn/cam-nang-du-lich/pho-di-bo-da-lat-khong-don-gian-chi-la-mot-con-pho-nhon-nhip-moi-toi-cuoi-tuan-1489",
+     "https://vneconomy.vn/da-lat-muon-xay-them-cho-dem-va-pho-di-bo-de-giu-chan-du-khach.htm",
+     "https://nhandan.vn/ocop/them-mot-tuyen-pho-di-bo-lang-man-tai-pho-nui-da-lat-post813400.html",
+     "https://nhandan.vn/ocop/pho-di-bo-tai-trung-tam-da-lat-hoat-dong-tro-lai-post807003.html",
+     "https://baovanhoa.vn/du-lich/pho-di-bo-hoa-binh-da-lat-hoat-dong-tro-lai-92120.html"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Phố đi bộ Đà Lạt chính thức hoạt động ngày 22/11/2013, lấy Khu Hòa Bình làm trung tâm (chỉ một trang du lịch ghi; bài kể dùng 'nghe kể', 'cuối năm 2013')",
+      "nguon": [
+       "https://mia.vn/cam-nang-du-lich/pho-di-bo-da-lat-khong-don-gian-chi-la-mot-con-pho-nhon-nhip-moi-toi-cuoi-tuan-1489"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Khu Hòa Bình và chợ Đà Lạt tập trung đông người nên hay ùn tắc, kẹt xe nghiêm trọng dịp lễ",
+      "nguon": [
+       "https://vneconomy.vn/da-lat-muon-xay-them-cho-dem-va-pho-di-bo-de-giu-chan-du-khach.htm",
+       "https://nhandan.vn/ocop/them-mot-tuyen-pho-di-bo-lang-man-tai-pho-nui-da-lat-post813400.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Phố đi bộ tạm ngừng một thời gian khá dài vì trật tự an toàn giao thông và dịch Covid-19 (Nhân Dân nêu Covid, Báo Văn hóa nêu 'lý do khách quan khác')",
+      "nguon": [
+       "https://nhandan.vn/ocop/pho-di-bo-tai-trung-tam-da-lat-hoat-dong-tro-lai-post807003.html",
+       "https://baovanhoa.vn/du-lich/pho-di-bo-hoa-binh-da-lat-hoat-dong-tro-lai-92120.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Lễ mở lại tối 27/4/2024 trước rạp 3/4; chính thức hoạt động lại 28/4/2024",
+      "nguon": [
+       "https://nhandan.vn/ocop/pho-di-bo-tai-trung-tam-da-lat-hoat-dong-tro-lai-post807003.html",
+       "https://baovanhoa.vn/du-lich/pho-di-bo-hoa-binh-da-lat-hoat-dong-tro-lai-92120.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Dài khoảng 1 km quanh rạp 3/4, gồm Tăng Bạt Hổ, Trương Công Định, Nguyễn Chí Thanh, Nguyễn Thị Minh Khai, dốc Lê Đại Hành, cầu thang La Tulip; tối thứ Bảy, Chủ nhật",
+      "nguon": [
+       "https://nhandan.vn/ocop/pho-di-bo-tai-trung-tam-da-lat-hoat-dong-tro-lai-post807003.html",
+       "https://baovanhoa.vn/du-lich/pho-di-bo-hoa-binh-da-lat-hoat-dong-tro-lai-92120.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Trước rạp 3/4 có biểu diễn văn hóa, văn nghệ; nhạc đường phố ở dốc Lê Đại Hành",
+      "nguon": [
+       "https://nhandan.vn/ocop/pho-di-bo-tai-trung-tam-da-lat-hoat-dong-tro-lai-post807003.html",
+       "https://baovanhoa.vn/du-lich/pho-di-bo-hoa-binh-da-lat-hoat-dong-tro-lai-92120.html"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "pho_mon",
+   "chu_de": "phố đi bộ, phố đêm cuối tuần",
+   "duong": [
+    "Tăng Bạt Hổ",
+    "Trương Công Định",
+    "Nguyễn Chí Thanh",
+    "Nguyễn Thị Minh Khai",
+    "Lê Đại Hành"
+   ]
+  },
+  {
+   "id": "pho_do_len",
+   "ten_nay": "Góc đồ len, đồ ấm bên chợ Đà Lạt",
+   "ten_cu": null,
+   "lat": 11.9434358,
+   "lon": 108.4371779,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Áo len phố núi, từ hiên nhà ra chợ",
+    "cau_mo": "Xe mình đang vòng quanh chợ Đà Lạt. Chiều xuống, mấy sạp áo len, khăn len, mũ len bắt đầu bày ra đó bà con.",
+    "bai_ke": "Bà con mình ơi, lên Đà Lạt mà quên mang áo ấm thì cũng đừng lo. Chiều chiều, ngay bên cạnh chợ Đà Lạt, có cả một góc bán đồ len, đồ ấm.\n\nTrời Đà Lạt se lạnh quanh năm, nên cái áo len gần như nhà nào cũng cần. Đan len, móc len là việc gắn với đời sống của nhiều phụ nữ Đà Lạt. Mấy bà, mấy mẹ ngồi bên hiên nhà, vừa trò chuyện vừa đan. Áo, khăn, mũ, găng tay, bít tất, trước là để cả nhà mặc cho ấm, sau là đem bán cho khách. Nghe kể có nhà nuôi con ăn học bằng chính mấy cuộn len đó.\n\nRồi tới đầu thế kỷ này, máy dệt, xưởng dệt kim ra đời. Áo len làm bằng máy nhanh hơn, rẻ hơn, dần dần thay chỗ áo đan tay.\n\nCòn góc chợ đồ ấm thì nghe kể bắt đầu chỉ từ mấy sạp nhỏ gần cầu thang lên xuống chợ. Khách du lịch lên đông, nhiều người quên mang đồ lạnh, ghé mua tạm một cái áo khoác, một cái khăn. Vậy là sạp cứ thêm dần. Hàng có đồ cũ, áo len mới, mũ len, khăn quàng, găng tay.\n\nNgày nay, đồ len đan tay còn ít người làm. Nhưng chiều tối nào đi ngang góc chợ này, nhìn mấy chồng áo len xếp cao, là thấy ngay cái lạnh rất riêng của Đà Lạt.\n\nVậy đó bà con. Một cái áo len ở phố núi, có khi là cả câu chuyện của mấy thế hệ phụ nữ Đà Lạt.",
+    "nguon": [
+     "https://vnexpress.net/vui-nhu-di-cho-do-cu-da-lat-2868173.html",
+     "https://mia.vn/cam-nang-du-lich/goi-y-kinh-nghiem-di-cho-do-si-da-lat-tuong-tan-nhat-1686",
+     "https://mytour.vn/vi/blog/bai-viet/bi-quyet-tan-huong-mua-sam-do-cu-tai-cho-da-lat.html",
+     "https://baolamdong.vn/gin-giu-nghe-dan-len-truyen-thong-truoc-nguy-co-mai-mot-430860.html",
+     "https://baophapluat.vn/san-pham-len-mi-ni-hut-khach-du-lich-post107185.html"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Chợ đồ cũ ngay bên cạnh chợ Đà Lạt, bán buổi chiều tối; có áo len mới, áo khoác, mũ len, khăn, vớ, găng tay; đồ giữ ấm cho mùa lạnh",
+      "nguon": [
+       "https://vnexpress.net/vui-nhu-di-cho-do-cu-da-lat-2868173.html",
+       "https://mia.vn/cam-nang-du-lich/goi-y-kinh-nghiem-di-cho-do-si-da-lat-tuong-tan-nhat-1686"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Khí hậu se lạnh quanh năm, nhiều du khách quên mang áo ấm nên ghé mua",
+      "nguon": [
+       "https://mytour.vn/vi/blog/bai-viet/bi-quyet-tan-huong-mua-sam-do-cu-tai-cho-da-lat.html",
+       "https://vnexpress.net/vui-nhu-di-cho-do-cu-da-lat-2868173.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Chợ đồ cũ bắt đầu từ mấy sạp nhỏ gần cầu thang lên xuống chợ (một trang du lịch → 'nghe kể')",
+      "nguon": [
+       "https://mytour.vn/vi/blog/bai-viet/bi-quyet-tan-huong-mua-sam-do-cu-tai-cho-da-lat.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đan len, móc len gắn với đời sống nhiều phụ nữ Đà Lạt; đan ở hiên nhà, vừa giữ ấm gia đình vừa bán cho du khách",
+      "nguon": [
+       "https://baolamdong.vn/gin-giu-nghe-dan-len-truyen-thong-truoc-nguy-co-mai-mot-430860.html",
+       "https://baophapluat.vn/san-pham-len-mi-ni-hut-khach-du-lich-post107185.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Nhiều gia đình nuôi con ăn học nhờ đan len (chỉ Báo Lâm Đồng → 'nghe kể')",
+      "nguon": [
+       "https://baolamdong.vn/gin-giu-nghe-dan-len-truyen-thong-truoc-nguy-co-mai-mot-430860.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đầu thế kỷ XXI máy dệt, nhà máy dệt kim ra đời, hàng công nghiệp dần thay đồ len thủ công; nay nghề đan tay ít người làm, nhiều người chuyển sang hoa len, móc khóa, túi",
+      "nguon": [
+       "https://baolamdong.vn/gin-giu-nghe-dan-len-truyen-thong-truoc-nguy-co-mai-mot-430860.html"
+      ],
+      "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "pho_mon",
+   "chu_de": "áo len, đồ ấm, đồ cũ",
+   "duong": [
+    "Nguyễn Thị Minh Khai",
+    "Khu Hòa Bình (quanh chợ Đà Lạt)"
+   ]
+  },
+  {
+   "id": "pho_nghe_thuat",
+   "ten_nay": "Cung đường nghệ thuật Lý Tự Trọng",
+   "ten_cu": null,
+   "lat": 11.946515,
+   "lon": 108.4386839,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Con đường thông thành phòng tranh ngoài trời",
+    "cau_mo": "Xe mình đang chạy vô một con đường nhỏ rợp thông, ven đường có ảnh, có tượng bày ngoài trời. Đây là cung đường nghệ thuật của Đà Lạt đó bà con.",
+    "bai_ke": "Bà con mình ơi, con đường này là Lý Tự Trọng. Đường nhỏ, quanh co, nằm ngay giữa trung tâm mà nhà cửa lại thưa. Nghe nói ở đây có những hàng thông già cả trăm tuổi. Trên đường còn có tòa dinh tỉnh trưởng do người Pháp xây ngày trước.\n\nYên tĩnh, nhiều cây như vậy, nên con đường được chọn để làm một chuyện lạ. Ngày 14 tháng 11 năm 2023, nhân dịp Đà Lạt tròn 130 năm, thành phố cùng một không gian nghệ thuật tên Stop And Go ra mắt \"Cung đường nghệ thuật\" ngay tại đây.\n\nÝ tưởng đơn giản thôi: đem nghệ thuật ra đường. Không cần vô phòng tranh, không cần mua vé. Ảnh, tranh, tượng, các món sắp đặt bày ngoài trời, dọc lề đường, trên đồi bên cạnh. Mỗi tuần một trò mới: đàn hát, trình diễn thời trang đường phố, vẽ tranh 3D, ngồi nói chuyện với nghệ sĩ. Nghe nói cả đoạn chỉ dài chừng ba trăm mét.\n\nLúc đầu chỉ là làm thử. Mà khách ghé đông, nên làm tiếp mùa thứ hai. Mùa này có thêm nghệ thuật ánh sáng, có hiện vật văn hóa Tây Nguyên như nông cụ, nhạc cụ, đồ trang sức. Tới giờ, con đường vẫn còn những đợt triển lãm mới.\n\nVậy đó bà con. Đà Lạt có phố cà phê, phố lẩu, phố kem. Còn con đường nhỏ rợp thông này thì người ta gọi là cung đường nghệ thuật. Đi ngang thì chạy chậm lại, biết đâu có tấm ảnh đẹp đang chờ mình.",
+    "nguon": [
+     "https://tuoitre.vn/da-lat-co-cung-duong-nghe-thuat-20231114141040274.htm",
+     "https://www.sggp.org.vn/cung-duong-nghe-thuat-da-lat-city-of-arts-duy-tri-den-thang-5-2024-post714042.html",
+     "https://baovanhoa.vn/nghe-thuat/doc-dao-cung-duong-nghe-thuat-giua-long-da-lat-62044.html",
+     "docs/research/pho_domaine-de-marie.md (mia.vn: Dinh Tỉnh trưởng 1 Lý Tự Trọng, Pháp xây trước 1910)",
+     "https://tienphong.vn/cung-duong-nghe-thuat-da-lat-post1632866.tpo",
+     "https://tuoitre.vn/cung-duong-nghe-thuat.html",
+     "https://nhandan.vn/thuong-lam-anh-sang-nghe-thuat-tren-cung-duong-nghe-thuat-da-lat-post818635.html",
+     "https://baovanhoa.vn/nghe-thuat/lam-dong-khai-mac-trien-lam-anh-nghe-thuat-ky-uc-cac-thanh-pho-220497.html"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Cung đường nghệ thuật trên đường Lý Tự Trọng, ra mắt 14/11/2023, UBND TP Đà Lạt phối hợp Stop And Go Art Space, mừng 130 năm Đà Lạt",
+      "nguon": [
+       "https://tuoitre.vn/da-lat-co-cung-duong-nghe-thuat-20231114141040274.htm",
+       "https://www.sggp.org.vn/cung-duong-nghe-thuat-da-lat-city-of-arts-duy-tri-den-thang-5-2024-post714042.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Lý Tự Trọng là tuyến đường nhỏ, nhiều cây xanh, ở trung tâm, dân cư tương đối thưa",
+      "nguon": [
+       "https://tuoitre.vn/da-lat-co-cung-duong-nghe-thuat-20231114141040274.htm",
+       "https://baovanhoa.vn/nghe-thuat/doc-dao-cung-duong-nghe-thuat-giua-long-da-lat-62044.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Hàng thông già tuổi đời lên đến cả trăm năm (chỉ Báo Văn hóa ghi → 'nghe nói')",
+      "nguon": [
+       "https://baovanhoa.vn/nghe-thuat/doc-dao-cung-duong-nghe-thuat-giua-long-da-lat-62044.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Dinh tỉnh trưởng do Pháp xây nằm trên đường Lý Tự Trọng (số 1)",
+      "nguon": [
+       "https://baovanhoa.vn/nghe-thuat/doc-dao-cung-duong-nghe-thuat-giua-long-da-lat-62044.html",
+       "docs/research/pho_domaine-de-marie.md (mia.vn: Dinh Tỉnh trưởng 1 Lý Tự Trọng, Pháp xây trước 1910)"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Trưng bày ngoài trời: nhiếp ảnh, điêu khắc, hội họa, sắp đặt; mỗi tuần có âm nhạc, thời trang đường phố, vẽ 3D, giao lưu nghệ sĩ",
+      "nguon": [
+       "https://tuoitre.vn/da-lat-co-cung-duong-nghe-thuat-20231114141040274.htm",
+       "https://tienphong.vn/cung-duong-nghe-thuat-da-lat-post1632866.tpo"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Ban đầu là cung đường thử nghiệm",
+      "nguon": [
+       "https://tuoitre.vn/da-lat-co-cung-duong-nghe-thuat-20231114141040274.htm",
+       "https://baovanhoa.vn/nghe-thuat/doc-dao-cung-duong-nghe-thuat-giua-long-da-lat-62044.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Hoạt động trên quãng đường dài 300 m (lời Sở VHTTDL Lâm Đồng, chỉ Tiền Phong ghi → 'nghe nói')",
+      "nguon": [
+       "https://tienphong.vn/cung-duong-nghe-thuat-da-lat-post1632866.tpo"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Khách đến hàng nghìn lượt mỗi tháng; làm tiếp vì hút khách",
+      "nguon": [
+       "https://tienphong.vn/cung-duong-nghe-thuat-da-lat-post1632866.tpo",
+       "https://tuoitre.vn/cung-duong-nghe-thuat.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Mùa 2 'Ánh sáng nghệ thuật' (ra mắt 11/7/2024, dự kiến tới 5/2025): nghệ thuật ánh sáng, hiện vật văn hóa Tây Nguyên (nông cụ, nhạc cụ, trang sức, đồ cúng), màn hình LED kiến trúc xưa, cồng chiêng, Đà Lạt thành phố âm nhạc",
+      "nguon": [
+       "https://nhandan.vn/thuong-lam-anh-sang-nghe-thuat-tren-cung-duong-nghe-thuat-da-lat-post818635.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "18/4/2026 khai mạc triển lãm 'Ký ức các thành phố' gần 200 ảnh của 17 nghệ sĩ tại Cung đường Nghệ thuật Lý Tự Trọng; chuỗi sự kiện kéo dài tới 1/2027",
+      "nguon": [
+       "https://baovanhoa.vn/nghe-thuat/lam-dong-khai-mac-trien-lam-anh-nghe-thuat-ky-uc-cac-thanh-pho-220497.html"
+      ],
+      "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "pho_mon",
+   "chu_de": "nghệ thuật ngoài trời (ảnh, tượng, sắp đặt)",
+   "duong": [
+    "Lý Tự Trọng"
+   ]
   },
   {
    "id": "tang_bat_ho",
@@ -3923,6 +4234,9 @@
     "chua_chac": false
    },
    "anh": [],
+   "loai": null,
+   "chu_de": null,
+   "duong": null,
    "slug_pho": "tang-bat-ho"
   },
   {
@@ -4020,11 +4334,13 @@
     "chua_chac": false
    },
    "anh": [],
+   "loai": null,
+   "chu_de": null,
+   "duong": null,
    "slug_pho": "thai-phien"
   }
  ],
  "anh_khong_dung": [
-  "https://commons.wikimedia.org/wiki/File:Vegetable_vendors_bring_their_goods_to_Dalat_train_station_for_loading_and_shipment_to_Phan_Rang_Air_Base.jpg",
   "https://commons.wikimedia.org/wiki/Category:Cathedral_of_Da_Lat",
   "https://commons.wikimedia.org/wiki/File:Cochinchina_Governor%27s_Palace_ca._1925.jpg",
   "https://commons.wikimedia.org/wiki/File:Cochinchina_Governor%27s_Palace_ca._1925_(2).jpg"

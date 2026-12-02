@@ -1,0 +1,69 @@
+{
+ "slug": "nay-vuon-dau-du-khach",
+ "ten": "Vườn dâu, nông trại đón khách ở Đà Lạt",
+ "ten_cu": null,
+ "tieu_de": "Vườn rau thành chỗ đi chơi",
+ "cau_mo": "Mấy cái nhà kính ven đường mình đang chạy, có cái treo bảng mời khách vô hái dâu đó bà con.",
+ "bai_ke": "Bà con mình ơi, hồi trước vườn Đà Lạt là chỗ làm ăn, khách lạ ít ai vô. Giờ thì khác. Nhiều nhà vườn mở cửa, mời khách vô coi, vô hái, rồi mua về làm quà.\n\nNổi nhất là vườn dâu tây. Ngày xưa dâu trồng sát đất, ai hái cũng phải khom lưng. Bây giờ nhiều vườn đưa dâu lên giàn, cao chừng ngang bụng, có nơi treo cả lên mái nhà kính. Cây trồng trong máng, tưới nhỏ giọt. Trái sạch, đẹp, khách đi giữa hai hàng giàn, cầm cái giỏ nhỏ, thấy trái nào chín thì ngắt.\n\nKhông chỉ dâu. Có vườn trồng rau không cần đất, rễ ngâm trong nước. Có làng hoa trồng cả ngàn loài hoa. Có vườn cà phê cho khách coi từ trái chín trên cây tới lúc rang, lúc pha. Người ta gọi chung là du lịch nông nghiệp.\n\nVì sao nhà vườn chịu mở cửa? Báo kể có vườn bán thẳng cho khách gần một nửa số dâu hái được. Khách vô tham quan thì nhà vườn đỡ công hái, lại có thêm mối mua. Chính quyền cũng khuyến khích, mong mỗi nhà kính, mỗi trang trại thành một chỗ cho khách trải nghiệm.\n\nCó điều, vườn nào cũng là nhà của người ta. Có vườn cho tự hái, có vườn phải xin phép chủ trước. Đi thì nhớ hỏi một tiếng cho phải phép.\n\nVậy đó bà con. Trái dâu đã ở Đà Lạt cả trăm năm. Mà phải tới bây giờ, vườn dâu mới thành chỗ để người ta đi chơi.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Dâu treo / dâu trên giàn trong nhà kính; khách hái dâu bằng giỏ nhỏ, có tour giáo dục",
+   "nguon": [
+    "https://www.vietnam.travel/vi/things-to-do/farm-tours-flowers-strawberries-and-coffee-agrotourism-dalat",
+    "https://thuonghieucongluan.com.vn/lam-dong-hieu-qua-tu-mo-hinh-trong-dau-tay-tren-gian-gan-voi-du-lich-trai-nghiem-tai-da-lat-a311913.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Giàn cao khoảng 1,2 m, máng giá thể, tưới nhỏ giọt; trái sạch, đẹp; vườn mở cửa cho khách hái và thưởng thức tại chỗ",
+   "nguon": [
+    "https://thuonghieucongluan.com.vn/lam-dong-hieu-qua-tu-mo-hinh-trong-dau-tay-tren-gian-gan-voi-du-lich-trai-nghiem-tai-da-lat-a311913.html"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Rau thủy canh trong nhà kính; làng hoa Thái Phiên gần 1.000 loài hoa; tour cà phê từ quả đến rang, pha",
+   "nguon": [
+    "https://www.vietnam.travel/vi/things-to-do/farm-tours-flowers-strawberries-and-coffee-agrotourism-dalat"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Một vườn bán trực tiếp cho khách khoảng 40–50% sản lượng dâu; phường Lang Biang - Đà Lạt khuyến khích nhà kính, vườn hữu cơ, trang trại sinh thái gắn du lịch trải nghiệm",
+   "nguon": [
+    "https://baolamdong.vn/khi-nong-nghiep-bat-nhip-du-lich-434642.html"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Hái dâu giúp giảm chi phí thu hoạch, tạo nguồn thu ổn định",
+   "nguon": [
+    "https://thuonghieucongluan.com.vn/lam-dong-hieu-qua-tu-mo-hinh-trong-dau-tay-tren-gian-gan-voi-du-lich-trai-nghiem-tai-da-lat-a311913.html",
+    "https://baolamdong.vn/khi-nong-nghiep-bat-nhip-du-lich-434642.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Có vườn cho khách tự hái, có vườn yêu cầu xin phép chủ vườn",
+   "nguon": [
+    "https://vinwonders.com/vi/wonderpedia/news/vuon-dau-da-lat/"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Dâu tây có ở Đà Lạt hơn trăm năm",
+   "nguon": [
+    "docs/research/chuyen_pho/nghe-trong-dau-tay.json"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false,
+ "loai": "chuyen_nay",
+ "chu_de": "điểm mới nổi",
+ "ten_noi": "Vườn dâu, nông trại đón khách ở Đà Lạt",
+ "lat": 12.0086648,
+ "lon": 108.4190669,
+ "ghi_chu": "Toạ độ: Lạc Dương (Nominatim node/12925900845), nay thuộc phường Lang Biang - Đà Lạt, nơi Báo Lâm Đồng kể các vườn dâu đón khách. Không nêu năm bắt đầu (chưa có nguồn). Không nêu tên vườn, tên công ty, giá vé, giá dâu. Câu 'ngày xưa dâu trồng sát đất' là nói chung, đối chiếu với 'trồng dâu treo thay vì trên luống đất' (vietnam.travel)."
+}

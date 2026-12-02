@@ -1,0 +1,73 @@
+{
+ "slug": "nay-quang-truong-lam-vien",
+ "ten": "Quảng trường Lâm Viên",
+ "ten_cu": null,
+ "tieu_de": "Bông dã quỳ bằng kính bên hồ",
+ "cau_mo": "Phía trước bên hồ Xuân Hương là một bông hoa vàng khổng lồ bằng kính. Đó là Quảng trường Lâm Viên đó bà con.",
+ "bai_ke": "Bà con mình ơi, bây giờ nhắc tới Đà Lạt, nhiều người nghĩ ngay tới bông hoa vàng to đùng bên hồ Xuân Hương. Mà cái bông hoa đó còn trẻ lắm, chưa tới chục tuổi đâu.\n\nĐây là Quảng trường Lâm Viên, nằm trên đường Trần Quốc Toản, ngó qua mặt hồ. Cả khu rộng chừng bảy héc ta. Công trình khởi công năm 2009, làm ròng rã mấy năm trời, tới khoảng năm 2016 mới xong.\n\nGiữa quảng trường có hai khối lớn. Khối thứ nhất là bông dã quỳ, cao chừng mười bảy, mười tám mét. Cánh hoa lợp kính vàng, nhụy lợp kính xanh. Bên trong làm thành chỗ biểu diễn nghệ thuật. Khối thứ hai là một cái nụ hoa xoắn, cao chừng mười lăm mét, người ta hay gọi là nụ atisô. Bên trong nụ là chỗ ngồi uống nước.\n\nVì sao lại là dã quỳ với atisô? Một bên là loài hoa vàng quen mặt của cao nguyên. Một bên là thứ cây đã gắn với vườn tược Đà Lạt từ lâu, thành trà, thành quà mang về.\n\nKhoảng sân rộng trước hồ giờ thành chỗ tụ họp của cả thành phố. Lễ hội hoa mai anh đào mở màn ở đây. Festival Hoa Đà Lạt cũng chọn đây làm sân khấu khai mạc. Ngày thường thì có người đi bộ, trẻ con chạy giỡn, khách đứng chụp hình với bông hoa vàng.\n\nVậy đó bà con. Đà Lạt có nhà thờ trăm tuổi, có ga xe lửa xưa. Còn bông dã quỳ bằng kính này là biểu tượng của Đà Lạt bây giờ.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Quảng trường trên đường Trần Quốc Toản, đối diện hồ Xuân Hương",
+   "nguon": [
+    "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/quang-truong-da-lat",
+    "ban_do_da_lat/hien_nay/du_lieu/attractions_now.json (OSM way/1303837487)"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Diện tích khoảng 7 ha (Tuổi Trẻ: trên 72.000 m²; Vietnam Airlines: khoảng 70.000 m²)",
+   "nguon": [
+    "https://tuoitre.vn/xay-quang-truong-lam-vien-da-lat-xong-du-111-ti-983047.htm",
+    "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/quang-truong-da-lat"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Khởi công tháng 8/2009; tháng 10/2015 xong khoảng 90%, dự kiến hoàn thành cuối quý I/2016 (Tuổi Trẻ); hoàn thành 2016 (Vietnam Airlines)",
+   "nguon": [
+    "https://tuoitre.vn/xay-quang-truong-lam-vien-da-lat-xong-du-111-ti-983047.htm",
+    "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/quang-truong-da-lat"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Khối hoa dã quỳ cao 17 m (Tuổi Trẻ) / khoảng 18 m (Vietnam Airlines), cánh kính vàng, nhụy kính xanh, là cung nghệ thuật",
+   "nguon": [
+    "https://tuoitre.vn/xay-quang-truong-lam-vien-da-lat-xong-du-111-ti-983047.htm",
+    "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/quang-truong-da-lat"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Khối nụ hoa (nụ atisô) cao 15 m, bên trong là quán cà phê",
+   "nguon": [
+    "https://tuoitre.vn/xay-quang-truong-lam-vien-da-lat-xong-du-111-ti-983047.htm",
+    "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/quang-truong-da-lat"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Lễ hội hoa mai anh đào Xuân 2026 khai mạc tại Quảng trường Lâm Viên; Festival Hoa lần XI dự kiến khai mạc tại đây",
+   "nguon": [
+    "https://baovanhoa.vn/van-hoa/lam-dong-se-to-chuc-le-hoi-hoa-mai-anh-dao-da-lat-195667.html",
+    "https://baovanhoa.vn/du-lich/festival-hoa-da-lat-lan-thu-11-ban-giao-hoa-cua-sac-hoa-va-am-nhac-237611.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Atisô gắn với vườn Đà Lạt, thành trà đặc sản",
+   "nguon": [
+    "docs/research/chuyen_pho/nghe-atiso-da-lat.json"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false,
+ "loai": "chuyen_nay",
+ "chu_de": "điểm mới nổi",
+ "ten_noi": "Quảng trường Lâm Viên",
+ "lat": 11.938841,
+ "lon": 108.445013,
+ "ghi_chu": "Toạ độ: Quảng Trường Lâm Viên (Nominatim/OSM way/1303837487). Chiều cao khối dã quỳ lệch 17/18 m → kể 'chừng mười bảy, mười tám mét'. Không nêu tên quán trong nụ atisô, không nêu vốn đầu tư. 'Chưa tới chục tuổi' tính từ khoảng 2016 tới 2026."
+}

@@ -1,0 +1,56 @@
+{
+ "slug": "nay-leo-nui-lang-biang",
+ "ten": "Leo núi Lang Biang – khu dự trữ sinh quyển",
+ "ten_cu": null,
+ "tieu_de": "Ngọn núi thành đường leo của khách",
+ "cau_mo": "Hai đỉnh núi phía bắc kia là Lang Biang. Ngày nay khách lên đó bằng xe jeep, hoặc tự leo bằng hai chân đó bà con.",
+ "bai_ke": "Bà con mình ơi, chuyện tên núi Lang Biang, chuyện chàng K'Lang nàng H'Biang, bà con nghe rồi. Bữa nay kể chuyện núi bây giờ.\n\nNgày 9 tháng 6 năm 2015, UNESCO công nhận Langbiang là khu dự trữ sinh quyển thế giới. Đây là khu dự trữ sinh quyển đầu tiên ở Tây Nguyên. Cả khu rộng hơn hai trăm bảy mươi ngàn héc ta, phần lõi là Vườn quốc gia Bidoup – Núi Bà. Báo viết trong rừng có gần hai ngàn loài cây, riêng lan đã gần ba trăm loài.\n\nCòn khách du lịch thì lên núi bằng hai cách. Cách nhẹ nhàng là ngồi xe jeep chạy theo đường đất lên đồi Radar. Đồi này chưa phải đỉnh, mà là chỗ đứng ngắm cảnh, nhìn xuống thấy cả thung lũng, hồ nước, nhà cửa ở xa.\n\nCách thứ hai là leo bộ lên đỉnh Bà, cao chừng hai ngàn một trăm sáu mươi mét. Người khỏe leo mất vài tiếng đồng hồ. Đường mòn đi qua rừng thông, khúc cuối dốc gắt, nhiều đá, trời mưa thì trơn. Có người còn mang lều lên cắm trại, ngủ lại đợi bình minh.\n\nNên đi lúc trời đẹp, mang giày cho chắc, đừng đi một mình.\n\nVậy đó bà con. Ngày xưa Lang Biang là ngọn núi của truyền thuyết. Ngày nay nó vừa là chỗ leo núi của khách, vừa là một khu rừng mà cả thế giới ghi tên.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "UNESCO công nhận Khu dự trữ sinh quyển Langbiang ngày 9/6/2015, đầu tiên ở Tây Nguyên, 275.439 ha, vùng lõi là Vườn quốc gia Bidoup Núi Bà",
+   "nguon": [
+    "https://www.vietnamplus.vn/kham-pha-langbiang-khu-du-tru-sinh-quyen-dau-tien-tai-tay-nguyen-post743501.vnp",
+    "https://baovanhoa.vn/doi-song-xanh/kham-pha-langbiang-khu-du-tru-sinh-quyen-dau-tien-tai-tay-nguyen-52975.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "1.940 loài thực vật, 297 loài lan",
+   "nguon": [
+    "https://baovanhoa.vn/doi-song-xanh/kham-pha-langbiang-khu-du-tru-sinh-quyen-dau-tien-tai-tay-nguyen-52975.html"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Đồi Radar là điểm ngắm cảnh, không phải đỉnh; lên bằng xe jeep theo đường đất hoặc đi bộ",
+   "nguon": [
+    "https://www.vietnamtourism.com/vi/nui-lang-biang-gan-da-lat-truyen-thuyet-di-bo-hay-di-jeep",
+    "https://mia.vn/cam-nang-du-lich/kham-pha-dinh-langbiang-noc-nha-cua-da-lat-1326"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Đỉnh Bà (Lang Biang) cao khoảng 2.167 m; leo bộ 2–3 tiếng (mia) / 2–4 tiếng khứ hồi (vietnamtourism); đoạn cuối dốc, trơn khi mưa",
+   "nguon": [
+    "https://www.vietnamtourism.com/vi/nui-lang-biang-gan-da-lat-truyen-thuyet-di-bo-hay-di-jeep",
+    "https://mia.vn/cam-nang-du-lich/kham-pha-dinh-langbiang-noc-nha-cua-da-lat-1326"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Có thể cắm trại qua đêm trên núi",
+   "nguon": [
+    "https://mia.vn/cam-nang-du-lich/kham-pha-dinh-langbiang-noc-nha-cua-da-lat-1326"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false,
+ "loai": "chuyen_nay",
+ "chu_de": "điểm mới nổi",
+ "ten_noi": "Leo núi Lang Biang – khu dự trữ sinh quyển",
+ "lat": 12.047257,
+ "lon": 108.440583,
+ "ghi_chu": "Toạ độ: Núi Lang Biang (Nominatim node/2688028631, từ attractions_now.json). Truyền thuyết tên núi đã ở lang-biang.json → chỉ nhắc một câu. Câu 'đi lúc trời đẹp, đừng đi một mình' là lời dặn chung theo mia.vn (chỉ leo khi thời tiết đẹp), không nói tai nạn. Không nêu giá xe jeep."
+}

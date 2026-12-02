@@ -7350,6 +7350,726 @@
    "duong": null
   },
   {
+   "id": "nay_festival_hoa",
+   "ten_nay": "Festival Hoa Đà Lạt",
+   "ten_cu": null,
+   "lat": 11.9450803,
+   "lon": 108.4487222,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Hai năm một lần, cả phố thành vườn",
+    "cau_mo": "Mình đang chạy vòng quanh hồ Xuân Hương. Cứ tới mùa Festival Hoa là quanh hồ này kín hoa, kín người đó bà con.",
+    "bai_ke": "Bà con mình ơi, Đà Lạt trồng hoa cả trăm năm nay rồi. Mà phải tới gần đây mới có một cái hội lớn cho hoa, gọi là Festival Hoa Đà Lạt.\n\nChuyện bắt đầu từ cuối năm 2004. Hồi đó thành phố làm thử một lễ hội tên là \"Sắc hoa Đà Lạt\", coi như tập dượt. Vậy mà hàng chục ngàn người xuống phố coi hoa.\n\nThấy được, qua năm 2005, Festival Hoa Đà Lạt lần thứ nhất ra đời, với tên gọi \"Đà Lạt – Điểm hẹn muôn sắc hoa\". Đêm khai mạc làm ngay trên mặt hồ Xuân Hương. Báo kể bữa đó có hơn mười vạn người đi coi.\n\nTừ đó, cứ hai năm một lần, thường vào tháng Chạp, Đà Lạt lại mở hội. Có lần thì có xe hoa, có đường phố hoa và ánh sáng. Có lần thì có cồng chiêng của bà con Tây Nguyên. Có lần quanh hồ dựng đầy tiểu cảnh bằng hoa. Cũng có một lần phải lùi lại một năm vì mấy năm dịch bệnh.\n\nTới kỳ thứ mười một, festival mang tên \"Đà Lạt – Bản giao hòa của sắc hoa và âm nhạc\". Khai mạc ở Quảng trường Lâm Viên. Hoa bày quanh hồ Xuân Hương, ở công viên Yersin, ở khu cầu Ông Đạo. Có cả lễ hội nhạc jazz làm trên mặt hồ. Tỉnh còn rủ bà con mỗi nhà trồng thêm hoa trước ngõ.\n\nVậy đó bà con. Hoa thì Đà Lạt trồng quanh năm, để bán đi khắp nơi. Còn mùa festival là lúc người Đà Lạt bày hoa ra cho cả nước coi.",
+    "nguon": [
+     "https://baolamdong.vn/dau-an-10-mua-festival-hoa-473778.html",
+     "https://nhandan.vn/da-lat-mua-hoi-hoa-post844718.html",
+     "https://en.wikipedia.org/wiki/Dalat_Flower_Festival",
+     "https://baovanhoa.vn/du-lich/festival-hoa-da-lat-lan-thu-11-ban-giao-hoa-cua-sac-hoa-va-am-nhac-237611.html",
+     "https://daibieunhandan.vn/festival-hoa-da-lat-2026-ban-giao-hoa-cua-sac-hoa-va-am-nhac-10420730.html"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Cuối năm 2004 tổ chức Lễ hội Sắc hoa Đà Lạt như một bước tập dượt, thu hút hàng chục ngàn người; là khởi đầu cho Festival",
+      "nguon": [
+       "https://baolamdong.vn/dau-an-10-mua-festival-hoa-473778.html",
+       "https://nhandan.vn/da-lat-mua-hoi-hoa-post844718.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Festival Hoa lần đầu năm 2005, chủ đề 'Đà Lạt - Điểm hẹn muôn sắc Hoa', khai mạc trên hồ Xuân Hương, hơn 10 vạn khán giả (con số khán giả chỉ Báo Lâm Đồng; Wikipedia ghi khoảng 80.000 khách cả kỳ)",
+      "nguon": [
+       "https://baolamdong.vn/dau-an-10-mua-festival-hoa-473778.html",
+       "https://en.wikipedia.org/wiki/Dalat_Flower_Festival"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Tổ chức hai năm một lần, thường tháng 12",
+      "nguon": [
+       "https://baolamdong.vn/dau-an-10-mua-festival-hoa-473778.html",
+       "https://nhandan.vn/da-lat-mua-hoi-hoa-post844718.html",
+       "https://en.wikipedia.org/wiki/Dalat_Flower_Festival"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Các kỳ có xe hoa, lễ hội đường phố 'Hoa và ánh sáng' (2010), cồng chiêng 5 tỉnh Tây Nguyên (2013), tiểu cảnh hoa quanh hồ (2019)",
+      "nguon": [
+       "https://baolamdong.vn/dau-an-10-mua-festival-hoa-473778.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Lần IX lùi một năm vì dịch Covid-19, tổ chức 1/11–31/12/2022",
+      "nguon": [
+       "https://baolamdong.vn/dau-an-10-mua-festival-hoa-473778.html",
+       "https://en.wikipedia.org/wiki/Dalat_Flower_Festival"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Lần XI (2026) chủ đề 'Đà Lạt - Bản giao hòa của sắc hoa và âm nhạc', khai mạc dự kiến tại Quảng trường Lâm Viên; không gian hoa ở hồ Xuân Hương, công viên Yersin, cầu Ông Đạo; Lễ hội nhạc Jazz trên mặt hồ Xuân Hương; chiến dịch 'nhà nhà trồng hoa'",
+      "nguon": [
+       "https://baovanhoa.vn/du-lich/festival-hoa-da-lat-lan-thu-11-ban-giao-hoa-cua-sac-hoa-va-am-nhac-237611.html",
+       "https://daibieunhandan.vn/festival-hoa-da-lat-2026-ban-giao-hoa-cua-sac-hoa-va-am-nhac-10420730.html"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_nay",
+   "chu_de": "điểm mới nổi",
+   "duong": null
+  },
+  {
+   "id": "nay_ho_tuyen_lam_khu_du_lich",
+   "ten_nay": "Khu du lịch quốc gia Hồ Tuyền Lâm",
+   "ten_cu": null,
+   "lat": 11.8907954,
+   "lon": 108.4250836,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Cái hồ thủy lợi thành khu du lịch quốc gia",
+    "cau_mo": "Bên tay mình là mặt hồ Tuyền Lâm, xung quanh toàn rừng thông. Cả vùng này giờ là một khu du lịch quốc gia đó bà con.",
+    "bai_ke": "Bà con mình ơi, hồ Tuyền Lâm lúc đầu đâu phải làm ra để du lịch. Hồi những năm tám mươi, người ta đắp một con đập dài hơn hai trăm mét chắn ngang suối Tía, giữ nước lại. Nước dâng lên giữa rừng thông, thành cái hồ mình thấy bây giờ.\n\nHồ đẹp, rừng đẹp, nên người ta lên đây ngày càng đông. Người thì đi chùa trên núi, người thì chèo thuyền, câu cá, cắm trại bên bờ, người thì chỉ đi dạo dưới tán thông.\n\nTới ngày 15 tháng 2 năm 2017, Chính phủ ra quyết định công nhận hồ Tuyền Lâm là khu du lịch quốc gia. Báo viết đây là khu du lịch quốc gia đầu tiên của cả nước. Một cái hồ thủy lợi giữa rừng, giờ thành một cái tên lớn trên bản đồ du lịch.\n\nCả khu được quy hoạch rộng gần ba ngàn héc ta, gồm mặt hồ, rừng thông và đồi núi chung quanh. Trong quy hoạch có chỗ nghỉ dưỡng, chỗ hội họp, chỗ chơi thể thao, có đường thủy, đường bộ, có cáp treo để ngắm cảnh, có cả chùa chiền cho người đi lễ.\n\nMà làm du lịch giữa rừng thì đâu có dễ. Báo kể trong mấy chục dự án ở đây, mới chừng một nửa đi vào hoạt động, còn nhiều dự án chậm. Tỉnh vừa duyệt lại quy hoạch cho lâu dài, mong giữ được cả rừng lẫn hồ.\n\nVậy đó bà con. Ngày trước nó chỉ là một cái hồ giữ nước giữa rừng. Bây giờ nó là khu du lịch quốc gia đầu tiên của Việt Nam, nằm ngay ven Đà Lạt.",
+    "nguon": [
+     "https://tapchicongthuong.vn/ho-tuyen-lam---canh-dep-khong-bao-gio-cu-115828.htm",
+     "docs/research/chuyen_pho/truc-lam.json",
+     "https://baovanhoa.vn/du-lich/khu-du-lich-quoc-gia-ho-tuyen-lam-da-lat%C2%A0-bai-toan-hieu-qua-va-ben-vung-1969.html",
+     "https://www.sggp.org.vn/phat-huy-xung-tam-khu-du-lich-quoc-gia-ho-tuyen-lam-post870025.html"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Đập dài 235 m chắn suối Tía, xây khoảng 1982–1987; truc-lam.json ghi đập những năm 1980",
+      "nguon": [
+       "https://tapchicongthuong.vn/ho-tuyen-lam---canh-dep-khong-bao-gio-cu-115828.htm",
+       "docs/research/chuyen_pho/truc-lam.json"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Hoạt động: chèo thuyền kayak, câu cá, tản bộ, cắm trại",
+      "nguon": [
+       "https://tapchicongthuong.vn/ho-tuyen-lam---canh-dep-khong-bao-gio-cu-115828.htm"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Quyết định 205/QĐ-TTg ngày 15/2/2017 công nhận Khu du lịch quốc gia hồ Tuyền Lâm, khu du lịch quốc gia đầu tiên cả nước",
+      "nguon": [
+       "https://baovanhoa.vn/du-lich/khu-du-lich-quoc-gia-ho-tuyen-lam-da-lat%C2%A0-bai-toan-hieu-qua-va-ben-vung-1969.html",
+       "https://tapchicongthuong.vn/ho-tuyen-lam---canh-dep-khong-bao-gio-cu-115828.htm",
+       "https://www.sggp.org.vn/phat-huy-xung-tam-khu-du-lich-quoc-gia-ho-tuyen-lam-post870025.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Quy hoạch khoảng 2.944 ha",
+      "nguon": [
+       "https://baovanhoa.vn/du-lich/khu-du-lich-quoc-gia-ho-tuyen-lam-da-lat%C2%A0-bai-toan-hieu-qua-va-ben-vung-1969.html",
+       "https://www.sggp.org.vn/phat-huy-xung-tam-khu-du-lich-quoc-gia-ho-tuyen-lam-post870025.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Loại hình theo quy hoạch: nghỉ dưỡng kết hợp hội nghị; thể thao, vui chơi; sinh thái; tham quan bằng đường thủy, đường bộ, cáp treo; văn hóa, tôn giáo",
+      "nguon": [
+       "https://baovanhoa.vn/du-lich/khu-du-lich-quoc-gia-ho-tuyen-lam-da-lat%C2%A0-bai-toan-hieu-qua-va-ben-vung-1969.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "33 dự án còn hiệu lực, 16 đã hoạt động, nhiều dự án chậm; UBND tỉnh vừa duyệt nhiệm vụ quy hoạch chung đến 2050 (SGGP 3/9/2026)",
+      "nguon": [
+       "https://www.sggp.org.vn/phat-huy-xung-tam-khu-du-lich-quoc-gia-ho-tuyen-lam-post870025.html"
+      ],
+      "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_nay",
+   "chu_de": "điểm mới nổi",
+   "duong": null
+  },
+  {
+   "id": "nay_leo_nui_lang_biang",
+   "ten_nay": "Leo núi Lang Biang – khu dự trữ sinh quyển",
+   "ten_cu": null,
+   "lat": 12.047257,
+   "lon": 108.440583,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Ngọn núi thành đường leo của khách",
+    "cau_mo": "Hai đỉnh núi phía bắc kia là Lang Biang. Ngày nay khách lên đó bằng xe jeep, hoặc tự leo bằng hai chân đó bà con.",
+    "bai_ke": "Bà con mình ơi, chuyện tên núi Lang Biang, chuyện chàng K'Lang nàng H'Biang, bà con nghe rồi. Bữa nay kể chuyện núi bây giờ.\n\nNgày 9 tháng 6 năm 2015, UNESCO công nhận Langbiang là khu dự trữ sinh quyển thế giới. Đây là khu dự trữ sinh quyển đầu tiên ở Tây Nguyên. Cả khu rộng hơn hai trăm bảy mươi ngàn héc ta, phần lõi là Vườn quốc gia Bidoup – Núi Bà. Báo viết trong rừng có gần hai ngàn loài cây, riêng lan đã gần ba trăm loài.\n\nCòn khách du lịch thì lên núi bằng hai cách. Cách nhẹ nhàng là ngồi xe jeep chạy theo đường đất lên đồi Radar. Đồi này chưa phải đỉnh, mà là chỗ đứng ngắm cảnh, nhìn xuống thấy cả thung lũng, hồ nước, nhà cửa ở xa.\n\nCách thứ hai là leo bộ lên đỉnh Bà, cao chừng hai ngàn một trăm sáu mươi mét. Người khỏe leo mất vài tiếng đồng hồ. Đường mòn đi qua rừng thông, khúc cuối dốc gắt, nhiều đá, trời mưa thì trơn. Có người còn mang lều lên cắm trại, ngủ lại đợi bình minh.\n\nNên đi lúc trời đẹp, mang giày cho chắc, đừng đi một mình.\n\nVậy đó bà con. Ngày xưa Lang Biang là ngọn núi của truyền thuyết. Ngày nay nó vừa là chỗ leo núi của khách, vừa là một khu rừng mà cả thế giới ghi tên.",
+    "nguon": [
+     "https://www.vietnamplus.vn/kham-pha-langbiang-khu-du-tru-sinh-quyen-dau-tien-tai-tay-nguyen-post743501.vnp",
+     "https://baovanhoa.vn/doi-song-xanh/kham-pha-langbiang-khu-du-tru-sinh-quyen-dau-tien-tai-tay-nguyen-52975.html",
+     "https://www.vietnamtourism.com/vi/nui-lang-biang-gan-da-lat-truyen-thuyet-di-bo-hay-di-jeep",
+     "https://mia.vn/cam-nang-du-lich/kham-pha-dinh-langbiang-noc-nha-cua-da-lat-1326"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "UNESCO công nhận Khu dự trữ sinh quyển Langbiang ngày 9/6/2015, đầu tiên ở Tây Nguyên, 275.439 ha, vùng lõi là Vườn quốc gia Bidoup Núi Bà",
+      "nguon": [
+       "https://www.vietnamplus.vn/kham-pha-langbiang-khu-du-tru-sinh-quyen-dau-tien-tai-tay-nguyen-post743501.vnp",
+       "https://baovanhoa.vn/doi-song-xanh/kham-pha-langbiang-khu-du-tru-sinh-quyen-dau-tien-tai-tay-nguyen-52975.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "1.940 loài thực vật, 297 loài lan",
+      "nguon": [
+       "https://baovanhoa.vn/doi-song-xanh/kham-pha-langbiang-khu-du-tru-sinh-quyen-dau-tien-tai-tay-nguyen-52975.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đồi Radar là điểm ngắm cảnh, không phải đỉnh; lên bằng xe jeep theo đường đất hoặc đi bộ",
+      "nguon": [
+       "https://www.vietnamtourism.com/vi/nui-lang-biang-gan-da-lat-truyen-thuyet-di-bo-hay-di-jeep",
+       "https://mia.vn/cam-nang-du-lich/kham-pha-dinh-langbiang-noc-nha-cua-da-lat-1326"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Đỉnh Bà (Lang Biang) cao khoảng 2.167 m; leo bộ 2–3 tiếng (mia) / 2–4 tiếng khứ hồi (vietnamtourism); đoạn cuối dốc, trơn khi mưa",
+      "nguon": [
+       "https://www.vietnamtourism.com/vi/nui-lang-biang-gan-da-lat-truyen-thuyet-di-bo-hay-di-jeep",
+       "https://mia.vn/cam-nang-du-lich/kham-pha-dinh-langbiang-noc-nha-cua-da-lat-1326"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Có thể cắm trại qua đêm trên núi",
+      "nguon": [
+       "https://mia.vn/cam-nang-du-lich/kham-pha-dinh-langbiang-noc-nha-cua-da-lat-1326"
+      ],
+      "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_nay",
+   "chu_de": "điểm mới nổi",
+   "duong": null
+  },
+  {
+   "id": "nay_mua_co_hong",
+   "ten_nay": "Mùa cỏ hồng – Thung lũng Vàng, Đankia",
+   "ten_cu": null,
+   "lat": 12.0067009,
+   "lon": 108.3827889,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Mỗi cuối năm, đồi trọc ửng hồng",
+    "cau_mo": "Mình đang chạy về phía Thung lũng Vàng. Nếu là cuối tháng Mười một, mấy sườn đồi quanh đây sẽ ửng hồng cả một vùng đó bà con.",
+    "bai_ke": "Bà con mình ơi, Đà Lạt có một mùa mà người ở xa ít biết, là mùa cỏ hồng.\n\nCỏ hồng là một loài cỏ dại, mọc thành bụi nhỏ, thân lá mảnh. Ngày thường nó lẫn trong cỏ xanh, chẳng ai để ý. Mùa mưa qua, cỏ non nhú lên. Tới khoảng tháng Mười một, đầu mùa khô, lá với hoa nhỏ của nó ngả màu tím hồng. Cả sườn đồi như phủ một tấm thảm hồng. Có người gọi nó là cỏ tuyết, vì sáng sớm sương đọng trắng trên ngọn cỏ.\n\nBáo viết màu cỏ đẹp nhất là khi có đủ sương, đủ nắng. Trời mưa, trời âm u thì màu nhạt đi. Mùa cỏ chỉ có một lần trong năm, đẹp nhất vào cuối tháng Mười một, và kéo dài tới tháng Chạp.\n\nChỗ nhiều cỏ hồng là mấy đồi trọc phía tây bắc Đà Lạt: Thung lũng Vàng, quanh hồ Đankia – Suối Vàng, cái đồi có cây thông đứng một mình mà người ta gọi là cây thông cô đơn.\n\nMấy năm gần đây, mùa cỏ hồng thành mùa chụp hình. Sáng sớm, người ta kéo nhau lên đồi đợi mặt trời mọc. Có người cắm trại qua đêm. Có gia đình dắt nhau đi chụp ảnh kỷ niệm. Có một mùa, báo đếm được cả ba chục cặp cô dâu chú rể từ khắp nơi lên chụp ảnh cưới chỉ trong một buổi sáng, nên có khúc đồi được gọi vui là \"đồi cô dâu\".\n\nVậy đó bà con. Một loài cỏ dại thôi, mà mỗi năm làm cả một vùng đồi đông như hội.",
+    "nguon": [
+     "https://vnexpress.net/mua-co-hong-o-da-lat-4681028.html",
+     "https://baovanhoa.vn/da-lat-dep-ngo-ngang-trong-mua-co-hong.html",
+     "https://vinpearl.com/vi/doi-co-hong-da-lat",
+     "https://vietnamnet.vn/doi-co-hong-da-lat-dong-nghet-co-dau-chu-re-tu-cac-tinh-ve-san-anh-cuoi-794999.html"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Cỏ hồng là loài cỏ dại, mọc bụi nhỏ, thân lá mảnh; nhú lên sau mùa mưa; còn gọi 'cỏ tuyết' vì sương đọng",
+      "nguon": [
+       "https://vnexpress.net/mua-co-hong-o-da-lat-4681028.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Mùa cỏ hồng chỉ một lần trong năm, khoảng tháng 11 đến tháng 12, đẹp nhất cuối tháng 11, khi Đà Lạt vào mùa khô",
+      "nguon": [
+       "https://vnexpress.net/mua-co-hong-o-da-lat-4681028.html",
+       "https://baovanhoa.vn/da-lat-dep-ngo-ngang-trong-mua-co-hong.html",
+       "https://vinpearl.com/vi/doi-co-hong-da-lat"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Màu lên rõ khi đủ sương và nắng; trời mưa, âm u thì nhạt",
+      "nguon": [
+       "https://vnexpress.net/mua-co-hong-o-da-lat-4681028.html",
+       "https://vietnamnet.vn/doi-co-hong-da-lat-dong-nghet-co-dau-chu-re-tu-cac-tinh-ve-san-anh-cuoi-794999.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Điểm cỏ hồng: Thung lũng Vàng, đồi trọc và cây cô đơn Dankia, khu hồ Đan Kia – Suối Vàng",
+      "nguon": [
+       "https://vnexpress.net/mua-co-hong-o-da-lat-4681028.html",
+       "https://baovanhoa.vn/da-lat-dep-ngo-ngang-trong-mua-co-hong.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Du khách đến từ sáng sớm, cắm trại đón bình minh, cặp đôi chụp ảnh cưới, gia đình chụp ảnh",
+      "nguon": [
+       "https://baovanhoa.vn/da-lat-dep-ngo-ngang-trong-mua-co-hong.html",
+       "https://vietnamnet.vn/doi-co-hong-da-lat-dong-nghet-co-dau-chu-re-tu-cac-tinh-ve-san-anh-cuoi-794999.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Sáng 21/11/2021 khoảng 30 cặp đôi chụp ảnh cưới ở đồi cỏ hồng Thung lũng Vàng; khu vực được gọi là 'đồi cô dâu'",
+      "nguon": [
+       "https://vietnamnet.vn/doi-co-hong-da-lat-dong-nghet-co-dau-chu-re-tu-cac-tinh-ve-san-anh-cuoi-794999.html"
+      ],
+      "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_nay",
+   "chu_de": "điểm mới nổi",
+   "duong": null
+  },
+  {
+   "id": "nay_nha_kinh_den_dem",
+   "ten_nay": "Nhà kính và đèn đêm ở các làng hoa Đà Lạt",
+   "ten_cu": null,
+   "lat": 11.979187,
+   "lon": 108.4846271,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Ban đêm, thung lũng sáng đèn",
+    "cau_mo": "Nếu mình chạy ngang làng hoa lúc trời tối, bà con sẽ thấy cả thung lũng sáng rực. Đó là đèn trong nhà kính trồng hoa đó.",
+    "bai_ke": "Bà con mình ơi, đứng trên đồi nhìn xuống Đà Lạt, giờ đâu đâu cũng thấy mái nhà kính trắng. Ban ngày nó trắng như một lớp tuyết. Ban đêm thì nó sáng như một thành phố khác.\n\nNhà kính ở đây là nhà khung, lợp màng ni lông, che cho rau, cho hoa bên dưới. Nghe kể cái nhà kính phủ ni lông đầu tiên mọc lên ở Đà Lạt cách nay chừng hơn hai chục năm. Bà con làm vườn thích lắm, vì nó che được mưa, gió, mưa đá, sương muối, trồng được quanh năm. Vậy là nhà kính mọc lên khắp nơi. Báo viết riêng Đà Lạt đã có chừng hai ngàn tám trăm héc ta nhà kính.\n\nCòn đèn ban đêm là chuyện của hoa. Trời tối, nhà vườn bật đèn để sưởi và để cho cây có thêm ánh sáng. Như cây hoa cúc, người ta phải thắp đèn tám tới mười tiếng mỗi đêm. Không thắp thì cây mới cao một gang tay đã trổ bông, thân ngắn, không đạt chuẩn để bán.\n\nBởi vậy, tối tối, mấy làng hoa như Thái Phiên, Hà Đông, quanh hồ Than Thở sáng đèn cả vùng.\n\nMà nhà kính nhiều quá cũng có cái lo, nhất là chuyện cảnh quan thành phố. Nên tỉnh đã có đề án dời bớt nhà kính ra khỏi nội ô, giảm dần cho tới năm 2030.\n\nVậy đó bà con. Ánh đèn lung linh ban đêm ở Đà Lạt, nhiều khi không phải đèn phố, mà là đèn của những vườn hoa đang thức.",
+    "nguon": [
+     "https://www.sggp.org.vn/quy-hoach-nha-kinh-de-bao-ve-da-lat-post531235.html",
+     "https://nhandan.vn/giam-dien-tich-nha-kinh-khong-dat-chuan-post915897.html",
+     "https://thanhtra.com.vn/van-hoa-the-thao-BE2162E3A/vuon-hoa-da-lat-lung-linh-ve-dem-5A53578A.html",
+     "https://mia.vn/cam-nang-du-lich/da-lat-ve-dem-ve-dep-thap-sang-ca-thanh-pho-tinh-yeu-10846",
+     "https://baolamdong.vn/trong-bong-cuc-bang-dien-mat-troi-272954.html",
+     "https://www.sggp.org.vn/mo-hinh-nha-kinh-trong-san-xuat-nong-nghiep-cong-va-toi-bai-2-dua-nha-kinh-khoi-noi-do-da-lat-post700086.html"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Nhà kính phủ màng ni lông đầu tiên ở Đà Lạt xây 'hơn 20 năm' trước 2019 (chỉ SGGP → 'nghe kể')",
+      "nguon": [
+       "https://www.sggp.org.vn/quy-hoach-nha-kinh-de-bao-ve-da-lat-post531235.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Nhà kính hạn chế mưa, gió bão, mưa đá, sương muối; cung cấp sản phẩm ổn định quanh năm",
+      "nguon": [
+       "https://www.sggp.org.vn/quy-hoach-nha-kinh-de-bao-ve-da-lat-post531235.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đà Lạt khoảng 2.800 ha nhà kính (SGGP 2019); toàn tỉnh hơn 5.700 ha, tập trung chủ yếu ở Đà Lạt và Lạc Dương cũ (Nhân Dân 2025)",
+      "nguon": [
+       "https://www.sggp.org.vn/quy-hoach-nha-kinh-de-bao-ve-da-lat-post531235.html",
+       "https://nhandan.vn/giam-dien-tich-nha-kinh-khong-dat-chuan-post915897.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Ban đêm nhà vườn thắp điện cung cấp nhiệt và ánh sáng cho hoa; làng hoa Thái Phiên, Hà Đông, Định An gần hồ Than Thở sáng đèn",
+      "nguon": [
+       "https://thanhtra.com.vn/van-hoa-the-thao-BE2162E3A/vuon-hoa-da-lat-lung-linh-ve-dem-5A53578A.html",
+       "https://mia.vn/cam-nang-du-lich/da-lat-ve-dem-ve-dep-thap-sang-ca-thanh-pho-tinh-yeu-10846"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Hoa cúc phải thắp đèn 8–10 tiếng mỗi đêm; không thắp thì cây cao 10–15 cm đã nở hoa",
+      "nguon": [
+       "https://baolamdong.vn/trong-bong-cuc-bang-dien-mat-troi-272954.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đề án quản lý nhà kính (duyệt 2023, đến 2030): giảm dần nhà kính nội ô Đà Lạt; đưa nhà kính khỏi nội đô",
+      "nguon": [
+       "https://nhandan.vn/giam-dien-tich-nha-kinh-khong-dat-chuan-post915897.html",
+       "https://www.sggp.org.vn/mo-hinh-nha-kinh-trong-san-xuat-nong-nghiep-cong-va-toi-bai-2-dua-nha-kinh-khoi-noi-do-da-lat-post700086.html"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_nay",
+   "chu_de": "điểm mới nổi",
+   "duong": null
+  },
+  {
+   "id": "nay_quang_truong_lam_vien",
+   "ten_nay": "Quảng trường Lâm Viên",
+   "ten_cu": null,
+   "lat": 11.938841,
+   "lon": 108.445013,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Bông dã quỳ bằng kính bên hồ",
+    "cau_mo": "Phía trước bên hồ Xuân Hương là một bông hoa vàng khổng lồ bằng kính. Đó là Quảng trường Lâm Viên đó bà con.",
+    "bai_ke": "Bà con mình ơi, bây giờ nhắc tới Đà Lạt, nhiều người nghĩ ngay tới bông hoa vàng to đùng bên hồ Xuân Hương. Mà cái bông hoa đó còn trẻ lắm, chưa tới chục tuổi đâu.\n\nĐây là Quảng trường Lâm Viên, nằm trên đường Trần Quốc Toản, ngó qua mặt hồ. Cả khu rộng chừng bảy héc ta. Công trình khởi công năm 2009, làm ròng rã mấy năm trời, tới khoảng năm 2016 mới xong.\n\nGiữa quảng trường có hai khối lớn. Khối thứ nhất là bông dã quỳ, cao chừng mười bảy, mười tám mét. Cánh hoa lợp kính vàng, nhụy lợp kính xanh. Bên trong làm thành chỗ biểu diễn nghệ thuật. Khối thứ hai là một cái nụ hoa xoắn, cao chừng mười lăm mét, người ta hay gọi là nụ atisô. Bên trong nụ là chỗ ngồi uống nước.\n\nVì sao lại là dã quỳ với atisô? Một bên là loài hoa vàng quen mặt của cao nguyên. Một bên là thứ cây đã gắn với vườn tược Đà Lạt từ lâu, thành trà, thành quà mang về.\n\nKhoảng sân rộng trước hồ giờ thành chỗ tụ họp của cả thành phố. Lễ hội hoa mai anh đào mở màn ở đây. Festival Hoa Đà Lạt cũng chọn đây làm sân khấu khai mạc. Ngày thường thì có người đi bộ, trẻ con chạy giỡn, khách đứng chụp hình với bông hoa vàng.\n\nVậy đó bà con. Đà Lạt có nhà thờ trăm tuổi, có ga xe lửa xưa. Còn bông dã quỳ bằng kính này là biểu tượng của Đà Lạt bây giờ.",
+    "nguon": [
+     "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/quang-truong-da-lat",
+     "ban_do_da_lat/hien_nay/du_lieu/attractions_now.json (OSM way/1303837487)",
+     "https://tuoitre.vn/xay-quang-truong-lam-vien-da-lat-xong-du-111-ti-983047.htm",
+     "https://baovanhoa.vn/van-hoa/lam-dong-se-to-chuc-le-hoi-hoa-mai-anh-dao-da-lat-195667.html",
+     "https://baovanhoa.vn/du-lich/festival-hoa-da-lat-lan-thu-11-ban-giao-hoa-cua-sac-hoa-va-am-nhac-237611.html",
+     "docs/research/chuyen_pho/nghe-atiso-da-lat.json"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Quảng trường trên đường Trần Quốc Toản, đối diện hồ Xuân Hương",
+      "nguon": [
+       "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/quang-truong-da-lat",
+       "ban_do_da_lat/hien_nay/du_lieu/attractions_now.json (OSM way/1303837487)"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Diện tích khoảng 7 ha (Tuổi Trẻ: trên 72.000 m²; Vietnam Airlines: khoảng 70.000 m²)",
+      "nguon": [
+       "https://tuoitre.vn/xay-quang-truong-lam-vien-da-lat-xong-du-111-ti-983047.htm",
+       "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/quang-truong-da-lat"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Khởi công tháng 8/2009; tháng 10/2015 xong khoảng 90%, dự kiến hoàn thành cuối quý I/2016 (Tuổi Trẻ); hoàn thành 2016 (Vietnam Airlines)",
+      "nguon": [
+       "https://tuoitre.vn/xay-quang-truong-lam-vien-da-lat-xong-du-111-ti-983047.htm",
+       "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/quang-truong-da-lat"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Khối hoa dã quỳ cao 17 m (Tuổi Trẻ) / khoảng 18 m (Vietnam Airlines), cánh kính vàng, nhụy kính xanh, là cung nghệ thuật",
+      "nguon": [
+       "https://tuoitre.vn/xay-quang-truong-lam-vien-da-lat-xong-du-111-ti-983047.htm",
+       "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/quang-truong-da-lat"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Khối nụ hoa (nụ atisô) cao 15 m, bên trong là quán cà phê",
+      "nguon": [
+       "https://tuoitre.vn/xay-quang-truong-lam-vien-da-lat-xong-du-111-ti-983047.htm",
+       "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/quang-truong-da-lat"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Lễ hội hoa mai anh đào Xuân 2026 khai mạc tại Quảng trường Lâm Viên; Festival Hoa lần XI dự kiến khai mạc tại đây",
+      "nguon": [
+       "https://baovanhoa.vn/van-hoa/lam-dong-se-to-chuc-le-hoi-hoa-mai-anh-dao-da-lat-195667.html",
+       "https://baovanhoa.vn/du-lich/festival-hoa-da-lat-lan-thu-11-ban-giao-hoa-cua-sac-hoa-va-am-nhac-237611.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Atisô gắn với vườn Đà Lạt, thành trà đặc sản",
+      "nguon": [
+       "docs/research/chuyen_pho/nghe-atiso-da-lat.json"
+      ],
+      "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_nay",
+   "chu_de": "điểm mới nổi",
+   "duong": null
+  },
+  {
+   "id": "nay_san_may",
+   "ten_nay": "Săn mây ven Đà Lạt (đồi Đa Phú, Cầu Đất, Hòn Bồ…)",
+   "ten_cu": null,
+   "lat": 11.982128,
+   "lon": 108.404055,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Dậy từ bốn giờ sáng đi bắt mây",
+    "cau_mo": "Bà con thấy mấy ngọn đồi trọc ven Đà Lạt chưa? Sáng sớm, trên đó toàn người đứng chờ mây đó bà con.",
+    "bai_ke": "Bà con mình ơi, ở Đà Lạt có một thú chơi lạ: đi săn mây. Nghe như chuyện cổ tích, mà ngày nào cũng có người đi.\n\nSăn mây là vầy. Mấy ngọn đồi cao quanh thành phố, như đồi Đa Phú, đồi Thiên Phúc Đức, đồi chè Cầu Đất hay núi Hòn Bồ, nằm cách trung tâm chừng mười mấy tới hai chục cây số. Sáng sớm, dưới thung lũng mây nằm trắng xóa như một cái biển. Người ta đứng trên đồi, nhìn xuống, thấy mình như đứng trên mây.\n\nMuốn thấy thì phải dậy sớm. Bốn giờ, bốn giờ rưỡi sáng là đã phải lên xe, chạy trong trời lạnh, áo ấm quấn kín người. Tới nơi thì ngồi chờ mặt trời lên. Nắng lên một hồi là mây tan.\n\nMà mây đâu phải ngày nào cũng có. Báo viết mùa mây đẹp nhất thường rơi vào giữa năm, khoảng tháng Sáu tới tháng Tám. Nghe nói phải gặp bữa trời đứng gió, sương nhiều thì mây mới dày. Vậy nên đi săn mây, chuyện về tay không cũng là thường.\n\nTrào lưu này có từ năm nào thì không ai nói chắc. Nghe kể đồi Đa Phú nổi lên sau khi có người đăng một bộ ảnh mây lên mạng. Rồi người này rủ người kia, tới nay báo chí gọi săn mây là một món \"đặc sản\" du lịch của Lâm Đồng.\n\nVậy đó bà con. Ngày trước, mây sáng sớm chỉ là chuyện thường của bà con làm vườn. Giờ thì người ta chạy cả chục cây số trong đêm, chỉ để đứng ngắm nó một lúc trước khi nắng lên.",
+    "nguon": [
+     "https://lifestyle.zingnews.vn/bien-may-phu-trang-nui-doi-da-lat-chi-danh-cho-nguoi-day-som-post1080451.html",
+     "https://vnexpress.net/da-lat-cuoi-mua-san-may-4509908.html",
+     "https://mia.vn/cam-nang-du-lich/kinh-nghiem-san-may-tren-doi-da-phu-chi-tiet-va-day-du-nhat-1584",
+     "ban_do_da_lat/hien_nay/du_lieu/attractions_now.json (toạ độ OSM)",
+     "https://tuoitre.vn/plo/san-may-dac-san-du-lich-cua-tinh-lam-dong-post760166.html",
+     "https://mia.vn/cam-nang-du-lich/san-may-doi-da-phu-trai-nghiem-ngam-canh-tuyet-voi-tai-da-lat-11684"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Các điểm săn mây quanh Đà Lạt: Cầu Đất, đồi Thiên Phúc Đức, Đa Phú, Hòn Bồ, đồi Trọc…; cách trung tâm khoảng 15–20 km",
+      "nguon": [
+       "https://lifestyle.zingnews.vn/bien-may-phu-trang-nui-doi-da-lat-chi-danh-cho-nguoi-day-som-post1080451.html",
+       "https://vnexpress.net/da-lat-cuoi-mua-san-may-4509908.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Đồi Đa Phú cách trung tâm khoảng 12 km, thuộc phường Lang Biang - Đà Lạt",
+      "nguon": [
+       "https://mia.vn/cam-nang-du-lich/kinh-nghiem-san-may-tren-doi-da-phu-chi-tiet-va-day-du-nhat-1584",
+       "ban_do_da_lat/hien_nay/du_lieu/attractions_now.json (toạ độ OSM)"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Phải dậy khoảng 4h; giờ đẹp ở Cầu Đất khoảng 4h30–5h30; sáng sớm rất lạnh",
+      "nguon": [
+       "https://lifestyle.zingnews.vn/bien-may-phu-trang-nui-doi-da-lat-chi-danh-cho-nguoi-day-som-post1080451.html",
+       "https://tuoitre.vn/plo/san-may-dac-san-du-lich-cua-tinh-lam-dong-post760166.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Mùa mây đẹp nhất khoảng tháng 6–8 (VnExpress: tháng 6 đến hết tháng 8; Zing: tháng 6, 7); PLO ghi rộng hơn (tháng 4–11)",
+      "nguon": [
+       "https://vnexpress.net/da-lat-cuoi-mua-san-may-4509908.html",
+       "https://lifestyle.zingnews.vn/bien-may-phu-trang-nui-doi-da-lat-chi-danh-cho-nguoi-day-som-post1080451.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Điều kiện có mây: trời đứng gió, sương nhiều, không mưa; khả năng săn hụt cao (chỉ Zing → 'nghe nói')",
+      "nguon": [
+       "https://lifestyle.zingnews.vn/bien-may-phu-trang-nui-doi-da-lat-chi-danh-cho-nguoi-day-som-post1080451.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đồi Đa Phú thu hút người săn mây sau khi một blogger chia sẻ bộ ảnh (chỉ trang cẩm nang → 'nghe kể')",
+      "nguon": [
+       "https://mia.vn/cam-nang-du-lich/san-may-doi-da-phu-trai-nghiem-ngam-canh-tuyet-voi-tai-da-lat-11684"
+      ],
+      "do_chac": "chưa chắc"
+     },
+     {
+      "du_kien": "Báo gọi săn mây là 'đặc sản du lịch' của Lâm Đồng; nhiều bạn trẻ đến Cầu Đất",
+      "nguon": [
+       "https://tuoitre.vn/plo/san-may-dac-san-du-lich-cua-tinh-lam-dong-post760166.html"
+      ],
+      "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_nay",
+   "chu_de": "điểm mới nổi",
+   "duong": null
+  },
+  {
+   "id": "nay_thanh_pho_am_nhac",
+   "ten_nay": "Đà Lạt – Thành phố sáng tạo âm nhạc UNESCO",
+   "ten_cu": null,
+   "lat": 11.9450803,
+   "lon": 108.4487222,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Ba trăm bài hát và một danh hiệu",
+    "cau_mo": "Đi quanh hồ Xuân Hương buổi tối, bà con nghe tiếng đàn hát vọng ra đâu đó chưa? Đà Lạt giờ được thế giới ghi tên là thành phố âm nhạc đó.",
+    "bai_ke": "Bà con mình ơi, người ta hay nói Đà Lạt là thành phố của hoa. Mà từ cuối năm 2023, Đà Lạt có thêm một cái tên nữa: thành phố sáng tạo âm nhạc.\n\nNgày 31 tháng 10 năm 2023, nhân Ngày các thành phố thế giới, UNESCO công bố năm mươi lăm thành phố mới vào mạng lưới thành phố sáng tạo. Việt Nam có hai: Hội An về thủ công và nghệ thuật dân gian, còn Đà Lạt về âm nhạc. Cũng năm đó, Đà Lạt tròn một trăm ba mươi tuổi.\n\nVì sao lại là âm nhạc? Báo viết đã có hơn ba trăm bài hát viết về Đà Lạt. Nhạc ở đây không chỉ nằm trên sân khấu. Nó ở trong quán cà phê, trên sân khấu ngoài trời, ở góc phố, lề đường. Có những nhóm hát rong phố núi, có những đêm nhạc trước rạp, trên dốc, giữa trời lạnh. Rồi còn tiếng cồng chiêng của bà con Cơ Ho, người Lạch dưới chân núi.\n\nCó danh hiệu rồi thì phải giữ. Festival Hoa kỳ thứ mười một lấy tên \"Bản giao hòa của sắc hoa và âm nhạc\". Có cả lễ hội nhạc jazz làm ngay trên mặt hồ Xuân Hương. Nhiều người góp ý, muốn giữ lâu thì phải lo dạy nhạc cho con nít, cho người trẻ nữa.\n\nVậy đó bà con. Bông hoa thì nhìn bằng mắt. Còn Đà Lạt bây giờ muốn khách nhớ mình bằng cả lỗ tai. Lần sau lên đây, tối đi bộ quanh hồ, nhớ lắng nghe một chút.",
+    "nguon": [
+     "https://nhandan.vn/post-780394.html",
+     "https://www.vietnamplus.vn/thanh-pho-sang-tao-am-nhac-unesco-voi-nhung-gia-tri-da-lat-nguyen-ban-post914566.vnp",
+     "docs/research/chuyen_pho/pho-nghe-thuat.json (Tuổi Trẻ: cung đường nghệ thuật mừng 130 năm)",
+     "https://www.sggp.org.vn/da-lat-thanh-pho-giau-cam-xuc-am-nhac-post693965.html",
+     "https://nhandan.vn/ocop/pho-di-bo-tai-trung-tam-da-lat-hoat-dong-tro-lai-post807003.html",
+     "https://baovanhoa.vn/du-lich/pho-di-bo-hoa-binh-da-lat-hoat-dong-tro-lai-92120.html",
+     "docs/research/chuyen_pho/cong-chieng-chan-lang-biang.json",
+     "https://baovanhoa.vn/du-lich/festival-hoa-da-lat-lan-thu-11-ban-giao-hoa-cua-sac-hoa-va-am-nhac-237611.html",
+     "https://daibieunhandan.vn/festival-hoa-da-lat-2026-ban-giao-hoa-cua-sac-hoa-va-am-nhac-10420730.html",
+     "https://tuoitre.vn/trong-mang-luoi-sang-tao-unesco-diem-yeu-cot-tu-cua-thanh-pho-am-nhac-da-lat-la-gi-20250222115416568.htm"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "UNESCO công nhận Đà Lạt là Thành phố sáng tạo lĩnh vực Âm nhạc ngày 31/10/2023 (Ngày Các thành phố Thế giới), cùng Hội An (Thủ công và Nghệ thuật dân gian); 55 thành phố gia nhập đợt này",
+      "nguon": [
+       "https://nhandan.vn/post-780394.html",
+       "https://www.vietnamplus.vn/thanh-pho-sang-tao-am-nhac-unesco-voi-nhung-gia-tri-da-lat-nguyen-ban-post914566.vnp"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Năm 2023 Đà Lạt kỷ niệm 130 năm hình thành",
+      "nguon": [
+       "https://nhandan.vn/post-780394.html",
+       "docs/research/chuyen_pho/pho-nghe-thuat.json (Tuổi Trẻ: cung đường nghệ thuật mừng 130 năm)"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Đã có khoảng/hơn 300 ca khúc viết về Đà Lạt",
+      "nguon": [
+       "https://www.sggp.org.vn/da-lat-thanh-pho-giau-cam-xuc-am-nhac-post693965.html",
+       "https://www.vietnamplus.vn/thanh-pho-sang-tao-am-nhac-unesco-voi-nhung-gia-tri-da-lat-nguyen-ban-post914566.vnp"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Âm nhạc biểu diễn ở quán cà phê, sân khấu ngoài trời, góc phố, lề đường; nhóm 'du ca' phố núi; lễ hội cồng chiêng",
+      "nguon": [
+       "https://www.sggp.org.vn/da-lat-thanh-pho-giau-cam-xuc-am-nhac-post693965.html",
+       "https://www.vietnamplus.vn/thanh-pho-sang-tao-am-nhac-unesco-voi-nhung-gia-tri-da-lat-nguyen-ban-post914566.vnp"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Phố đi bộ Hòa Bình: biểu diễn trước rạp 3/4, nhạc đường phố ở dốc Lê Đại Hành",
+      "nguon": [
+       "https://nhandan.vn/ocop/pho-di-bo-tai-trung-tam-da-lat-hoat-dong-tro-lai-post807003.html",
+       "https://baovanhoa.vn/du-lich/pho-di-bo-hoa-binh-da-lat-hoat-dong-tro-lai-92120.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Cồng chiêng của người Cơ Ho, Lạch dưới chân Lang Biang",
+      "nguon": [
+       "docs/research/chuyen_pho/cong-chieng-chan-lang-biang.json"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Festival Hoa lần XI chủ đề 'Đà Lạt - Bản giao hòa của sắc hoa và âm nhạc'; Lễ hội nhạc Jazz Việt Nam 2026 trên mặt hồ Xuân Hương",
+      "nguon": [
+       "https://baovanhoa.vn/du-lich/festival-hoa-da-lat-lan-thu-11-ban-giao-hoa-cua-sac-hoa-va-am-nhac-237611.html",
+       "https://daibieunhandan.vn/festival-hoa-da-lat-2026-ban-giao-hoa-cua-sac-hoa-va-am-nhac-10420730.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Chuyên gia nêu giáo dục âm nhạc là điểm yếu cần lo để giữ danh hiệu",
+      "nguon": [
+       "https://tuoitre.vn/trong-mang-luoi-sang-tao-unesco-diem-yeu-cot-tu-cua-thanh-pho-am-nhac-da-lat-la-gi-20250222115416568.htm"
+      ],
+      "do_chac": "chưa chắc"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_nay",
+   "chu_de": "điểm mới nổi",
+   "duong": null
+  },
+  {
+   "id": "nay_vuon_dau_du_khach",
+   "ten_nay": "Vườn dâu, nông trại đón khách ở Đà Lạt",
+   "ten_cu": null,
+   "lat": 12.0086648,
+   "lon": 108.4190669,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Vườn rau thành chỗ đi chơi",
+    "cau_mo": "Mấy cái nhà kính ven đường mình đang chạy, có cái treo bảng mời khách vô hái dâu đó bà con.",
+    "bai_ke": "Bà con mình ơi, hồi trước vườn Đà Lạt là chỗ làm ăn, khách lạ ít ai vô. Giờ thì khác. Nhiều nhà vườn mở cửa, mời khách vô coi, vô hái, rồi mua về làm quà.\n\nNổi nhất là vườn dâu tây. Ngày xưa dâu trồng sát đất, ai hái cũng phải khom lưng. Bây giờ nhiều vườn đưa dâu lên giàn, cao chừng ngang bụng, có nơi treo cả lên mái nhà kính. Cây trồng trong máng, tưới nhỏ giọt. Trái sạch, đẹp, khách đi giữa hai hàng giàn, cầm cái giỏ nhỏ, thấy trái nào chín thì ngắt.\n\nKhông chỉ dâu. Có vườn trồng rau không cần đất, rễ ngâm trong nước. Có làng hoa trồng cả ngàn loài hoa. Có vườn cà phê cho khách coi từ trái chín trên cây tới lúc rang, lúc pha. Người ta gọi chung là du lịch nông nghiệp.\n\nVì sao nhà vườn chịu mở cửa? Báo kể có vườn bán thẳng cho khách gần một nửa số dâu hái được. Khách vô tham quan thì nhà vườn đỡ công hái, lại có thêm mối mua. Chính quyền cũng khuyến khích, mong mỗi nhà kính, mỗi trang trại thành một chỗ cho khách trải nghiệm.\n\nCó điều, vườn nào cũng là nhà của người ta. Có vườn cho tự hái, có vườn phải xin phép chủ trước. Đi thì nhớ hỏi một tiếng cho phải phép.\n\nVậy đó bà con. Trái dâu đã ở Đà Lạt cả trăm năm. Mà phải tới bây giờ, vườn dâu mới thành chỗ để người ta đi chơi.",
+    "nguon": [
+     "https://www.vietnam.travel/vi/things-to-do/farm-tours-flowers-strawberries-and-coffee-agrotourism-dalat",
+     "https://thuonghieucongluan.com.vn/lam-dong-hieu-qua-tu-mo-hinh-trong-dau-tay-tren-gian-gan-voi-du-lich-trai-nghiem-tai-da-lat-a311913.html",
+     "https://baolamdong.vn/khi-nong-nghiep-bat-nhip-du-lich-434642.html",
+     "https://vinwonders.com/vi/wonderpedia/news/vuon-dau-da-lat/",
+     "docs/research/chuyen_pho/nghe-trong-dau-tay.json"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Dâu treo / dâu trên giàn trong nhà kính; khách hái dâu bằng giỏ nhỏ, có tour giáo dục",
+      "nguon": [
+       "https://www.vietnam.travel/vi/things-to-do/farm-tours-flowers-strawberries-and-coffee-agrotourism-dalat",
+       "https://thuonghieucongluan.com.vn/lam-dong-hieu-qua-tu-mo-hinh-trong-dau-tay-tren-gian-gan-voi-du-lich-trai-nghiem-tai-da-lat-a311913.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Giàn cao khoảng 1,2 m, máng giá thể, tưới nhỏ giọt; trái sạch, đẹp; vườn mở cửa cho khách hái và thưởng thức tại chỗ",
+      "nguon": [
+       "https://thuonghieucongluan.com.vn/lam-dong-hieu-qua-tu-mo-hinh-trong-dau-tay-tren-gian-gan-voi-du-lich-trai-nghiem-tai-da-lat-a311913.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Rau thủy canh trong nhà kính; làng hoa Thái Phiên gần 1.000 loài hoa; tour cà phê từ quả đến rang, pha",
+      "nguon": [
+       "https://www.vietnam.travel/vi/things-to-do/farm-tours-flowers-strawberries-and-coffee-agrotourism-dalat"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Một vườn bán trực tiếp cho khách khoảng 40–50% sản lượng dâu; phường Lang Biang - Đà Lạt khuyến khích nhà kính, vườn hữu cơ, trang trại sinh thái gắn du lịch trải nghiệm",
+      "nguon": [
+       "https://baolamdong.vn/khi-nong-nghiep-bat-nhip-du-lich-434642.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Hái dâu giúp giảm chi phí thu hoạch, tạo nguồn thu ổn định",
+      "nguon": [
+       "https://thuonghieucongluan.com.vn/lam-dong-hieu-qua-tu-mo-hinh-trong-dau-tay-tren-gian-gan-voi-du-lich-trai-nghiem-tai-da-lat-a311913.html",
+       "https://baolamdong.vn/khi-nong-nghiep-bat-nhip-du-lich-434642.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Có vườn cho khách tự hái, có vườn yêu cầu xin phép chủ vườn",
+      "nguon": [
+       "https://vinwonders.com/vi/wonderpedia/news/vuon-dau-da-lat/"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Dâu tây có ở Đà Lạt hơn trăm năm",
+      "nguon": [
+       "docs/research/chuyen_pho/nghe-trong-dau-tay.json"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_nay",
+   "chu_de": "điểm mới nổi",
+   "duong": null
+  },
+  {
    "id": "nghe_atiso_da_lat",
    "ten_nay": "Atisô Đà Lạt",
    "ten_cu": null,

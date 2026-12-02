@@ -1,0 +1,68 @@
+{
+ "slug": "trai-mat",
+ "ten": "Ga Trại Mát",
+ "ten_cu": null,
+ "tieu_de": "Bảy cây số còn lại",
+ "cau_mo": "Nếu bà con nghe tiếng còi tàu quanh đây, thì đó là chuyến tàu nhỏ đang về ga Trại Mát.",
+ "bai_ke": "Bà con mình biết không, ngày xưa có một tuyến xe lửa leo núi, chạy từ Tháp Chàm dưới đồng bằng lên tới Đà Lạt. Dài chừng tám mươi tư cây số, có đoạn phải gắn răng cưa cho tàu bám mà leo dốc. Năm 1932 thì tuyến này làm xong.\n\nTrên tuyến đó, Trại Mát là ga ngay trước ga Đà Lạt.\n\nRồi tuyến đường dài ấy ngưng chạy. Đường ray bị tháo gần hết. Chỉ còn lại một khúc ngắn chừng bảy cây số, nối ga Đà Lạt với ga Trại Mát.\n\nNghe kể từ năm 1991, khúc đường ray ngắn ấy được dùng để chạy tàu du lịch. Đi chừng nửa tiếng là tới Trại Mát. Tàu dừng một lúc cho khách đi bộ sang chùa, ra chợ, rồi đổi đầu máy quay về.\n\nChợ Trại Mát nằm cách nhà ga không xa, nên nhiều người chọn làm điểm dừng cuối: ngắm hàng hoa trái, uống ly cà phê, vẫn đủ gần để nghe còi tàu gọi về. Ban đêm, nhà kính trồng rau, trồng hoa quanh vùng bật đèn cho cây lớn. Nhìn xuống, cả thung lũng sáng lấp lánh.\n\nCòn vì sao chỗ này tên là Trại Mát? Có người kể xưa ở đây có trại nghỉ mát, có người kể là trại nghỉ của thợ làm đường. Tới giờ chưa có tài liệu nào ghi chắc, nên mình chỉ nghe cho biết.\n\nVậy đó bà con. Cả tuyến đường sắt dài ngày xưa, giờ chỉ còn bảy cây số. Mà bảy cây số ấy vẫn đủ để mình ngồi tàu, nghe tiếng bánh sắt, ngắm Đà Lạt chậm lại một chút.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Tuyến răng cưa Tháp Chàm – Đà Lạt dài khoảng 84 km, xong năm 1932",
+   "nguon": [
+    "https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html",
+    "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Trại Mát là ga ngay trước ga Đà Lạt",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/Ga_Tr%E1%BA%A1i_M%C3%A1t",
+    "https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Ray gần như bị tháo hết, còn gần 7 km Đà Lạt – Trại Mát chạy tàu du lịch (năm ngưng lệch → không nêu)",
+   "nguon": [
+    "https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html",
+    "https://vtcnews.vn/tai-nan-hy-huu-giua-tau-du-lich-co-o-da-lat-va-oto-con-ar1037422.html",
+    "https://tuoitre.vn/tren-7km-duong-ray-539282.htm"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Từ năm 1991 chạy tàu du lịch, khoảng 30 phút; tàu dừng cho khách sang chùa, ra chợ rồi đổi đầu máy quay về",
+   "nguon": [
+    "https://tuoitre.vn/tren-7km-duong-ray-539282.htm",
+    "https://daidoanket.vn/trai-nghiem-hoa-xa-da-lat-10291022.html"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Chợ Trại Mát gần ga, khách chọn làm điểm cuối, đủ gần để nghe còi tàu",
+   "nguon": [
+    "https://nhandan.vn/cung-duong-hoai-niem-post371581.html",
+    "https://tuoitre.vn/tren-7km-duong-ray-539282.htm"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Ban đêm đèn nhà kính quanh Trại Mát sáng cả thung lũng",
+   "nguon": [
+    "https://vietnamcoracle.com/19-coffee-shops-in-da-lat-with-a-view",
+    "https://nhandan.vn/cung-duong-hoai-niem-post371581.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Gốc tên 'Trại Mát' (trại nghỉ mát / trại thợ làm đường) — chỉ mia.vn, kể là chưa chắc",
+   "nguon": [
+    "https://mia.vn/cam-nang-du-lich/trai-mat-da-lat-co-gi-18974"
+   ],
+   "do_chac": "chưa chắc"
+  }
+ ],
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false
+}

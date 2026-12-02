@@ -31,6 +31,16 @@ THE_1963 = {'Hồ Xuân Hương': {'nhan': 'Hồ Xuân Hương'}, 'Chợ Đà L�
             'Thung lũng Tình Yêu': {'nhan': 'Thung lũng Tình Yêu'}}
 
 
+# trang phố / điểm trên bản đồ nay (slug) → nơi trong file câu ngắn
+PHO_NOI = {'ho-xuan-huong': 'Hồ Xuân Hương', 'khu-hoa-binh': 'Chợ Đà Lạt', 'ga-da-lat': 'Ga Đà Lạt', 'nha-tho-con-ga': 'Nhà thờ Chính tòa Đà Lạt (Nhà thờ Con Gà)',
+           'tran-hung-dao': 'Đường Trần Hưng Đạo', 'tran-phu': 'Đường Trần Phú', 'phan-dinh-phung': 'Đường Phan Đình Phùng', 'pho-ca-phe': 'Đường Nguyễn Chí Thanh',
+           'bui-thi-xuan': 'Đường Bùi Thị Xuân', 'nguyen-thi-minh-khai': 'Đường Nguyễn Thị Minh Khai', 'yersin': 'Đường Yersin', 'dinh-1': 'Dinh I',
+           'trieu-viet-vuong': 'Dinh III (Dinh Bảo Đại)', 'vien-pasteur': 'Viện Pasteur Đà Lạt', 'domaine-de-marie': 'Nhà thờ Domaine de Marie',
+           'chua-linh-phuoc': 'Chùa Linh Phước', 'cau-dat': 'Đồi chè Cầu Đất', 'prenn': 'Thác Prenn', 'datanla': 'Thác Datanla', 'ho-than-tho': 'Hồ Than Thở',
+           'thung-lung-tinh-yeu': 'Thung lũng Tình Yêu', 'lang-biang': 'Núi Langbiang (Lạc Dương)', 'trai-mat': 'Ga Trại Mát', 'truc-lam': 'Thiền viện Trúc Lâm',
+           'van-thanh': 'Làng hoa Vạn Thành và Thái Phiên'}
+
+
 def slug(s):
     s = unicodedata.normalize('NFD', s.replace('đ', 'd').replace('Đ', 'D'))
     return re.sub(r'[^a-z0-9]+', '_', ''.join(c for c in s if unicodedata.category(c) != 'Mn').lower()).strip('_')
@@ -105,6 +115,29 @@ def main():
                              'khong_ro_cho': 'không ghi chỗ' in (a.get('thay_gi', '') + a.get('goc_chup', '')).lower() or 'Không suy được' in a.get('goc_chup', '') or 'đừng nói là ảnh chợ' in a.get('goc_chup', '').lower()})
     for n in noi:
         n['anh'].sort(key=lambda x: x['nam_so'])
+    # chuyện kể từng phố / điểm (docs/research/chuyen_pho/<slug>.json, viết 02/12 theo HUONG_DAN.md); slug_pho = trang nơi trên bản đồ nay
+    for sl, ten in PHO_NOI.items():
+        if ten in theo_ten: theo_ten[ten]['slug_pho'] = sl
+    pho = {p['slug']: p for p in json.load(open(os.path.join(ROOT, 'ban_do_da_lat', 'hien_nay', 'du_lieu', 'places_now.json'), encoding='utf-8'))['pho']}
+    for f in sorted(os.listdir(os.path.join(ROOT, 'docs', 'research', 'chuyen_pho'))):
+        if not f.endswith('.json'): continue
+        c = json.load(open(os.path.join(ROOT, 'docs', 'research', 'chuyen_pho', f), encoding='utf-8'))
+        n = theo_ten.get(PHO_NOI.get(c['slug'], ''))
+        if not n:
+            p = pho[c['slug']]
+            n = {'id': c['slug'].replace('-', '_'), 'ten_nay': c['ten'], 'ten_cu': c.get('ten_cu'), 'lat': p['lat'], 'lon': p['lon'], 'sai_so_m': 300,
+                 'the_1963': None, 'cau_ngan': [], 'chuyen_ke': None, 'anh': []}
+            noi.append(n); theo_ten[c['ten']] = n
+        n['slug_pho'] = c['slug']
+        if n['chuyen_ke']: continue                      # đã có chuyện của phiên Nghiên cứu ngoài
+        url = []
+        for d in c['nguon_du_kien']:
+            for u in d['nguon']:
+                if u not in url: url.append(u)
+        n['chuyen_ke'] = {'tieu_de': c['tieu_de'], 'cau_mo': c['cau_mo'], 'bai_ke': c['bai_ke'], 'nguon': url, 'nguon_du_kien': c['nguon_du_kien'],
+                          'ngay_kiem': c.get('ngay_kiem', ''), 'chua_chac': bool(c.get('chua_chac'))}
+    for n in noi:
+        if n['chuyen_ke']: n['chuyen_ke'].setdefault('ngay_kiem', ke['ngay'])
     out = {'ngay': ke['ngay'], 'nguon': 'Ecosystem-Hub/docs/research/2026-12-02_dalat_* (phiên Nghiên cứu ngoài), bản chép: docs/research/chuyen_xua/',
            'cach_dung': facts['cach_dung'] + ke['cach_dung'] + ["anh[].khong_ro_cho = true: ảnh phố Đà Lạt xưa, KHÔNG nói là ảnh của nơi này"],
            'he_toa_do': 'WGS84 (GPS), lat/lon độ', 'ban_do_1947': ke.get('ban_do_nen'), 'noi': noi, 'anh_khong_dung': bo}

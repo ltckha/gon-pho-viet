@@ -1,0 +1,51 @@
+{
+ "slug": "datanla",
+ "ten": "Thác Datanla",
+ "ten_cu": "Đạh Tam N'ha (tên tiếng K'Ho)",
+ "tieu_de": "Dòng nước giấu dưới lá",
+ "cau_mo": "Rừng hai bên đèo bắt đầu rậm lại rồi đó bà con. Ngay dưới tán lá kia có một con thác mang cái tên nghe rất lạ.",
+ "bai_ke": "Bà con mình nghe tên Datanla chắc thấy giống tiếng Tây. Mà không phải đâu nha. Cái tên này gốc từ tiếng của người K'Ho, những người ở vùng núi này từ xưa.\n\nNgười K'Ho gọi con thác là Đạh Tam N'ha. Dịch ra nghĩa là \"dưới lá có nước\". Về sau người Pháp, rồi người Kinh đọc theo cách của mình, lâu dần thành Datanla như mình gọi bây giờ.\n\nSao lại là dưới lá có nước? Bà con thử hình dung: dòng suối ở đây chảy khuất dưới nhiều tầng lá. Nước trong veo mà bị cây che kín, đi ngang qua có khi chẳng thấy.\n\nVề cái tên ấy, trong vùng có mấy chuyện kể. Tương truyền, ngày xưa các nàng tiên thích dòng nước trong, lại có lá che, nên hay rủ nhau xuống đây tắm. Bởi vậy vũng nước dưới chân thác, người ta gọi là Suối Tiên.\n\nLại có chuyện kể rằng đây là chỗ chàng dũng sĩ K'Lang đánh nhau với bầy thú dữ, rồi gặp nàng Hơbiang. Đôi trai gái này, bà con sẽ còn nghe nhắc lại khi mình đi ngang núi Lang Biang.\n\nChuyện tiên, chuyện dũng sĩ thì mình nghe cho vui, vì đó là truyền thuyết. Còn cái nghĩa \"dưới lá có nước\" thì tới tận nơi sẽ thấy đúng y vậy. Thác đổ xuống từ một ghềnh đá cao chừng hai chục mét, giữa rừng cây xanh rì.\n\nVậy đó bà con. Lần sau đi ngang đây, mình thử lắng tai nghe. Dưới mấy tầng lá kia, con nước vẫn đang chảy, y như cái tên người K'Ho đặt cho nó từ bao đời.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Tên thác từ tiếng K'Ho 'Đạh Tam N'ha' (Đạ Tam Nha), nghĩa 'dưới lá có nước'; người Pháp, người Kinh đọc thành Đatanla",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/Th%C3%A1c_%C4%90atanla",
+    "https://dantri.com.vn/du-lich/kham-pha-ngon-thac-tu-than-khien-ba-du-khach-tu-nan-tren-da-lat-20160226221337186.htm",
+    "https://thanhnien.vn/ky-thu-nhung-cung-deo-giai-ma-ten-goi-deo-prenn-185261124202911093.htm"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Tương truyền tiên hay xuống tắm vì nước trong, che kín bởi nhiều tầng lá",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/Th%C3%A1c_%C4%90atanla",
+    "https://dantri.com.vn/du-lich/kham-pha-ngon-thac-tu-than-khien-ba-du-khach-tu-nan-tren-da-lat-20160226221337186.htm"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Tương truyền đây là chỗ K'Lang đánh bầy thú dữ rồi gặp nàng Hơbiang (chi tiết bầy thú các nguồn kể khác nhau → không kể chi tiết)",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/Th%C3%A1c_%C4%90atanla",
+    "https://dantri.com.vn/du-lich/kham-pha-ngon-thac-tu-than-khien-ba-du-khach-tu-nan-tren-da-lat-20160226221337186.htm"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Nước dưới chân thác rất trong nên gọi là Suối Tiên",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/Th%C3%A1c_%C4%90atanla"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Thác đổ từ ghềnh cao khoảng 20 m",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/Th%C3%A1c_%C4%90atanla"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false
+}

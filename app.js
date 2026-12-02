@@ -1214,6 +1214,22 @@
   // hình mốc dáng năm 1963 (Spark đợt 51) nằm ở ban_do_da_lat/1963/tranh_ai/, mốc khác dùng chung assets/vn/
   function hinhMoc63(h) { return /_1963$/.test(h) ? 'ban_do_da_lat/1963/tranh_ai/icon_' + h + '.webp' : 'assets/vn/moc_' + h + '.webp'; }
   function napKyUc() { return P_KY_UC || (P_KY_UC = loadJSON('ban_do_da_lat/1963/du_lieu/memories_1963.json').then(function (d) { KY_UC = d; KY_UC_NHAN = d.nhan || {}; }).catch(function () {})); }
+  // chuyện kể của một nơi (ban_do_da_lat/chuyen_xua/stories_old_photos.json): gập lại, chạm mới mở (anh Kha "ít chữ, nhiều hình")
+  function keHtml(ke) {
+    if (!ke) return '';
+    return '<details class="ku-ke"><summary>📖 Nghe kể: ' + esc(ke.tieu_de) + (ke.chua_chac ? ' <i class="chua-chac" title="chưa chắc">?</i>' : '') + '</summary>' +
+      '<p class="ku-mo">' + esc(ke.cau_mo) + '</p>' + ke.bai_ke.split(/\n\n+/).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') +
+      '<span class="src">Nguồn: ' + ke.nguon.map(function (u) { return '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(u.replace(/^https?:\/\/(www\.)?/, '').split('/')[0]) + '</a>'; }).join(' · ') +
+      (ke.ngay_kiem ? ' · kiểm ' + esc(ke.ngay_kiem.split('-').reverse().join('/')) : '') + '</span></details>';
+  }
+  var P_KE = null;
+  function napKe(slug, cho) {
+    if (!cho) return;
+    (P_KE || (P_KE = loadJSON('ban_do_da_lat/chuyen_xua/stories_old_photos.json').catch(function () { return { noi: [] }; }))).then(function (d) {
+      var n = d.noi.filter(function (x) { return x.slug_pho === slug && x.chuyen_ke; })[0];
+      if (n) cho.innerHTML = '<section class="phan"><h3>📖 Nghe kể</h3>' + keHtml(n.chuyen_ke) + '</section>';
+    });
+  }
   function veKyUc(cho, k) {
     if (!cho || !k) return;
     var h = '<section class="phan ky-uc"><h3>💭 Ký ức</h3>';
@@ -1222,9 +1238,7 @@
         '<figcaption>' + esc(a.mo_ta) + '<br><span>' + esc([a.nam, a.tac_gia, a.giay_phep].filter(Boolean).join(' · ')) +
         (a.trang ? ' · <a href="' + esc(a.trang) + '" target="_blank" rel="noopener">Nguồn</a>' : '') + '</span></figcaption></figure>';
     }).join('') + '</div>';
-    // chuyện kể (phiên Nghiên cứu ngoài 02/12): gập lại, chạm mới mở (anh Kha "ít chữ, nhiều hình")
-    if (k.ke) h += '<details class="ku-ke"><summary>📖 Nghe kể: ' + esc(k.ke.tieu_de) + '</summary><p class="ku-mo">' + esc(k.ke.cau_mo) + '</p><p>' + esc(k.ke.bai_ke) + '</p>' +
-      '<span class="src">Nguồn: ' + k.ke.nguon.map(function (u) { return '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(u.replace(/^https?:\/\/(www\.)?/, '').split('/')[0]) + '</a>'; }).join(' · ') + '</span></details>';
+    h += keHtml(k.ke);
     h += '<ul class="ku-dong">' + k.dong.map(function (d) {
       return '<li><details><summary>' + esc(d.d) + (d.cc ? ' <i class="chua-chac" title="mới một người kể / chưa chắc">?</i>' : '') + '</summary>' +
         (d.nguon ? '<span class="src">Nguồn: <a href="' + esc(d.nguon) + '" target="_blank" rel="noopener">' + esc(d.nguon.replace(/^https?:\/\/(www\.)?/, '').split('/')[0]) + '</a></span>' : '') + '</details></li>';
@@ -1492,6 +1506,7 @@
       gan.map(function (m) { return '<span>' + bieuTuong(m.ten) + ' ' + esc(m.ten) + '</span>'; }).join('') +
       '</div>' +
       '<button class="go" type="button" id="seeMap">Xem trên bản đồ thật</button></section>';
+    h += '<div class="ke-pho"></div>';
     if (ph.chuyen) h += chuyenHtml(ph.chuyen);
     h += '<section class="phan nay"><h3>🧺 Nay có gì</h3>';
     if (ph.ban_gi) {
@@ -1512,6 +1527,7 @@
       '<p class="note">Mỗi ý ghi nguồn bấm được; ý chỉ có 1 nguồn, hay chỉ dựa trang du lịch, blog thì ghi rõ. Đường và vị trí: © OpenStreetMap. ' +
       '<a href="' + esc(ph.nghien_cuu) + '" target="_blank" rel="noopener">Xem nghiên cứu</a>.</p>';
     sheetBody.innerHTML = h;
+    napKe(ph.slug, sheetBody.querySelector('.ke-pho'));
     sheet.classList.add('full');
     sheet.scrollTop = 0;
     srcSheet.hidden = true;

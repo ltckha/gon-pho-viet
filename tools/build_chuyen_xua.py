@@ -106,8 +106,9 @@ def main():
         for a in m['anh']:
             if not dung_duoc(a): bo.append(a['link']); continue
             nam = re.search(r'\d{4}', a['nam']).group(0)
-            i = 1 + sum(1 for x in n['anh'] if x['nam_so'] == nam)
-            tep = 'ban_do_da_lat/chuyen_xua/anh/photo_%s_%s%s.webp' % (n['id'], nam, '' if i == 1 else '_%d' % i)
+            # tên file theo đúng ảnh gốc trên Commons (không theo thứ tự: tải hỏng một ảnh thì thứ tự lệch, ảnh nhận nhầm chú thích)
+            goc = slug(re.sub(r'\.\w+$', '', urllib.parse.unquote(a['link'].split('/File:')[1])))[:40].strip('_')
+            tep = 'ban_do_da_lat/chuyen_xua/anh/photo_%s_%s_%s.webp' % (n['id'], nam, goc)
             if not tai(a['link'], os.path.join(ROOT, tep)): bo.append(a['link']); continue
             w, h = Image.open(os.path.join(ROOT, tep)).size
             n['anh'].append({'tep': tep, 'nam': a['nam'], 'nam_so': nam, 'thay_gi': a.get('thay_gi', ''), 'goc_chup': a.get('goc_chup', ''),

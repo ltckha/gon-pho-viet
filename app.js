@@ -1227,7 +1227,13 @@
     if (!cho) return;
     (P_KE || (P_KE = loadJSON('ban_do_da_lat/chuyen_xua/stories_old_photos.json').catch(function () { return { noi: [] }; }))).then(function (d) {
       var n = d.noi.filter(function (x) { return x.slug_pho === slug && x.chuyen_ke; })[0];
-      if (n) cho.innerHTML = '<section class="phan"><h3>📖 Nghe kể</h3>' + keHtml(n.chuyen_ke) + '</section>';
+      if (!n) return;
+      // ảnh mọi thời kỳ của nơi này (phạm vi công cộng / CC), xưa trước nay sau; ảnh "không rõ chỗ" ghi rõ
+      var anh = n.anh.length ? '<div class="ku-anh">' + n.anh.map(function (a) {
+        return '<figure><img loading="lazy" src="' + esc(a.tep) + '" alt="' + esc(a.thay_gi) + '"><figcaption>' + (a.khong_ro_cho ? 'Phố Đà Lạt xưa, không rõ chỗ. ' : '') + esc(a.thay_gi) +
+          '<br><span>' + esc([a.nam, a.giay_phep].filter(Boolean).join(' · ')) + ' · <a href="' + esc(a.trang) + '" target="_blank" rel="noopener">Nguồn</a></span></figcaption></figure>';
+      }).join('') + '</div>' : '';
+      cho.innerHTML = '<section class="phan ky-uc">' + anh + keHtml(n.chuyen_ke) + '</section>';
     });
   }
   function veKyUc(cho, k) {

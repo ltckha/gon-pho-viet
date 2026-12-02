@@ -2,6 +2,11 @@
 
 Cập nhật: 02/12/2026. ☑ xong · ◐ đang làm · ☐ chưa.
 
+## Kho nguồn tư liệu (nền cho mọi việc khác)
+- ◐ Danh mục nguồn: sách, báo xưa, lưu trữ, luận văn, trang chính quyền, kho ảnh, bản đồ xưa (`docs/research/nguon_tu_lieu/`)
+- ◐ Đào sách báo xưa mở (Internet Archive, HathiTrust, Persée, HAL…): dữ kiện theo nơi, có trang và trích gốc (`docs/research/tu_lieu_xua/`)
+- ☐ Đào tiếp từng nguồn trong danh mục, mỗi tháng thêm nguồn mới
+
 ## Chuyện kể
 - ☑ 37 chuyện: 36 nơi có trang riêng + khách sạn Palace (`docs/research/chuyen_pho/`, `chuyen_xua/`)
 - ◐ 19 nơi còn thiếu chuyện (Cầu Ông Đạo, Du Parc, Đồi Cù, thác Cam Ly, Dốc Nhà Bò, làng hoa Hà Đông, đồi Robin, các đường trung tâm…)

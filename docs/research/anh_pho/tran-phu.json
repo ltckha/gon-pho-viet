@@ -1,0 +1,41 @@
+{
+ "slug": "tran-phu",
+ "ten": "Đường Trần Phú",
+ "ngay_kiem": "2026-12-02",
+ "anh": [
+  {
+   "link": "https://commons.wikimedia.org/wiki/File:A_street_of_Da_Lat_ca._1925_(2).jpg",
+   "nam": "khoảng 1925",
+   "thoi_ky": "truoc_1945",
+   "thay_gi": "Một con đường Đà Lạt khoảng năm 1925; Commons xếp ảnh vào thể loại \"People's Committee Building of Lam Dong Province\" (trụ sở UBND tỉnh Lâm Đồng) (chưa xem ảnh, mô tả theo chú thích trên trang Commons)",
+   "goc_chup": "chưa ghi",
+   "tac_gia": "Raymond Chagneau",
+   "giay_phep": "Public domain (PD-Vietnam; trang ảnh KHÔNG có nhãn PD-US)",
+   "do_phan_giai": "932x594",
+   "khong_ro_cho": true
+  },
+  {
+   "link": "https://commons.wikimedia.org/wiki/File:Tran_Phu_Street,_Da_Lat_01.JPG",
+   "nam": "2011",
+   "thoi_ky": "sau_2000",
+   "thay_gi": "Đường Trần Phú, đoạn có Le Café de la Poste (chưa xem ảnh, mô tả theo chú thích trên trang Commons)",
+   "goc_chup": "Trên đường",
+   "tac_gia": "Diane Selwyn",
+   "giay_phep": "Public domain (PD-self)",
+   "do_phan_giai": "3072x2304",
+   "khong_ro_cho": false
+  },
+  {
+   "link": "https://commons.wikimedia.org/wiki/File:Tran_Phu_Street,_Da_Lat.jpg",
+   "nam": "2011",
+   "thoi_ky": "sau_2000",
+   "thay_gi": "Đường Trần Phú (chưa xem ảnh, mô tả theo chú thích trên trang Commons)",
+   "goc_chup": "Trên đường",
+   "tac_gia": "Diane Selwyn",
+   "giay_phep": "Public domain (PD-self)",
+   "do_phan_giai": "2440x1922",
+   "khong_ro_cho": false
+  }
+ ],
+ "ghi_chu": "Đã tìm trên Wikimedia Commons: các thể loại \"Da Lat in the 1920s/1930s/1940s/1950s/1960s\", \"Da Lat in the 19th/20th century\", \"Da Lat during the French protectorate\", thể loại của chính nơi này (nếu có) và tìm chữ theo tên Việt/Anh/Pháp. NARA catalog (API cần khoá) và Flickr Commons (API cần khoá) chưa tra được bằng máy; Gallica, Thư viện Quốc hội Mỹ bỏ qua theo yêu cầu. Ảnh khoảng 1925 (Raymond Chagneau) được Commons xếp vào thể loại trụ sở UBND tỉnh Lâm Đồng — chưa xác minh toà nhà đó nằm trên đường Trần Phú (Rue Maréchal Foch cũ) hay đường khác, nên để khong_ro_cho; giấy phép chỉ có PD-Vietnam, thiếu nhãn PD-US. Ảnh nay lấy từ thể loại \"Tran Phu Street, Da Lat\". Các ảnh Nhà thờ Con Gà trong thể loại này để ở trang nha-tho-con-ga."
+}

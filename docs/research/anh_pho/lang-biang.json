@@ -1,0 +1,41 @@
+{
+ "slug": "lang-biang",
+ "ten": "Chân núi Lang Biang",
+ "ngay_kiem": "2026-12-02",
+ "anh": [
+  {
+   "link": "https://commons.wikimedia.org/wiki/File:Alexandre_Yersin_-_plateau_Lang_Biang_1893.jpg",
+   "nam": "1893",
+   "thoi_ky": "truoc_1945",
+   "thay_gi": "Alexandre Yersin trên cao nguyên Lang Biang năm 1893 (có voi; Commons xếp vào \"Elephant riding in Vietnam\") (chưa xem ảnh, mô tả theo chú thích trên trang Commons)",
+   "goc_chup": "chưa ghi",
+   "tac_gia": "Alexandre Yersin",
+   "giay_phep": "Public domain (PD-Vietnam; tác giả mất 1943, PD-old)",
+   "do_phan_giai": "278x182",
+   "khong_ro_cho": true
+  },
+  {
+   "link": "https://commons.wikimedia.org/wiki/File:Langbiang_Mountain.JPG",
+   "nam": "03/2009",
+   "thoi_ky": "sau_2000",
+   "thay_gi": "Núi Lang Biang (huyện Lạc Dương) (chưa xem ảnh, mô tả theo chú thích trên trang Commons)",
+   "goc_chup": "chưa ghi",
+   "tac_gia": "Tilamdong",
+   "giay_phep": "Public domain (PD-self)",
+   "do_phan_giai": "3456x2592",
+   "khong_ro_cho": false
+  },
+  {
+   "link": "https://commons.wikimedia.org/wiki/File:Lang_Biang_mountain_1.jpg",
+   "nam": "05/2008",
+   "thoi_ky": "sau_2000",
+   "thay_gi": "Núi Lang Biang (chưa xem ảnh, mô tả theo chú thích trên trang Commons)",
+   "goc_chup": "chưa ghi",
+   "tac_gia": "Nomad Tales",
+   "giay_phep": "CC BY-SA 2.0",
+   "do_phan_giai": "1500x1000",
+   "khong_ro_cho": false
+  }
+ ],
+ "ghi_chu": "Đã tìm trên Wikimedia Commons: các thể loại \"Da Lat in the 1920s/1930s/1940s/1950s/1960s\", \"Da Lat in the 19th/20th century\", \"Da Lat during the French protectorate\", thể loại của chính nơi này (nếu có) và tìm chữ theo tên Việt/Anh/Pháp. NARA catalog (API cần khoá) và Flickr Commons (API cần khoá) chưa tra được bằng máy; Gallica, Thư viện Quốc hội Mỹ bỏ qua theo yêu cầu. Ảnh Yersin 1893 trên cao nguyên Lang Biang rất nhỏ (278x182), là cao nguyên nói chung, không chắc ở chân núi Lang Biang nên khong_ro_cho; giấy phép PD-Vietnam, tác giả mất 1943 (PD-old) — Commons không ghi nhãn PD-US riêng. Ảnh \"Le Grand Lac and LangBiang\" đã có ở hồ Xuân Hương nên không lặp."
+}

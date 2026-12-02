@@ -1,0 +1,63 @@
+{
+ "slug": "vien-pasteur",
+ "ten": "Viện Pasteur Đà Lạt",
+ "ten_cu": "Institut Pasteur de Dalat",
+ "tieu_de": "Vắc xin cần trời mát Đà Lạt",
+ "cau_mo": "Tòa nhà trắng có chân dung một ông bác sĩ trên mặt tiền kia là Viện Pasteur Đà Lạt. Nơi này lên Đà Lạt chỉ vì một lý do: trời ở đây mát.",
+ "bai_ke": "Bà con có biết vì sao người ta làm vắc xin trên Đà Lạt không? Câu trả lời đơn giản lắm: vì trời mát.\n\nHồi đó, vắc xin làm ở Sài Gòn, Nha Trang hay gặp khó. Trời nóng, trời ẩm, thuốc khó làm mà cũng khó giữ. Bác sĩ Yersin, người đi tìm ra cao nguyên Lang Biang, mới đề nghị lập một viện trên Đà Lạt. Lúc đó dịch tả đang hoành hành nhiều nơi, cần vắc xin lắm.\n\nThế là một tòa nhà được dựng lên ở đây. Đầu năm 1936, viện mở cửa. Phòng làm vắc xin của Viện Pasteur Sài Gòn được dời hẳn lên Đà Lạt, vì khí trời ở đây hợp hơn.\n\nBà con biết năm đầu làm được bao nhiêu không? Hơn ba triệu liều vắc xin. Phần lớn là vắc xin ngừa bệnh tả. Từ một thị trấn nhỏ trên núi, thuốc theo đường xe đi khắp nơi.\n\nBà con nhìn lên mặt tiền tòa nhà coi. Nhà hai tầng, gần như cân đối hai bên, đường nét gọn gàng. Ngay giữa có đắp nổi chân dung ông Louis Pasteur, nhà khoa học người Pháp mà viện mang tên. Phía trên là dòng chữ Viện Pasteur Việt Nam, Chi nhánh Đà Lạt. Quanh viện còn mấy căn biệt thự xưa, chỗ các bác sĩ ở ngày trước.\n\nGần trăm năm rồi, chỗ này vẫn làm vắc xin. Bây giờ là vắc xin thương hàn.\n\nVậy đó bà con. Cái lạnh Đà Lạt mà mình hay xuýt xoa, có thời là thứ quý giá để làm thuốc cứu người.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Làm vắc xin ở nơi nóng ẩm khó; phòng vắc xin của Viện Pasteur Sài Gòn chuyển lên Đà Lạt vì khí hậu",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Institut_Pasteur_Dalat.pdf",
+    "https://baolamdong.vn/da-lat-nam-1937-tiep-theo-va-het-283844.html",
+    "https://www.davac.com.vn/gioi-thieu/lich-su-hinh-thanh/"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Yersin đề xuất lập viện, lúc có dịch tả",
+   "nguon": [
+    "https://thanhnien.vn/noi-tung-la-co-so-san-xuat-vac-xin-lon-nhat-dong-duong-185240914202442191.htm",
+    "https://baolamdong.vn/vac-xin-tu-da-lat-289397.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Viện mở cửa đầu năm 1936 (1/1/1936; EFEO ghi khánh thành 8/1936 → chỉ nói 'năm 1936'; năm xây lệch → không nêu)",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Institut_Pasteur_Dalat.pdf",
+    "https://vi.wikipedia.org/wiki/C%C3%B4ng_ty_V%E1%BA%AFc_xin_Pasteur_%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://www.davac.com.vn/gioi-thieu/lich-su-hinh-thanh/"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Năm đầu hơn 3 triệu liều, phần lớn vắc xin tả",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Institut_Pasteur_Dalat.pdf",
+    "https://en.wikipedia.org/wiki/Institut_Pasteur_de_Dalat"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Nhà hai tầng gần đối xứng, chân dung Pasteur đắp nổi, dòng chữ 'Viện Pasteur Việt Nam - Chi nhánh Đà Lạt', biệt thự bác sĩ quanh viện",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/C%C3%B4ng_ty_V%E1%BA%AFc_xin_Pasteur_%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://www.davac.com.vn/gioi-thieu/lich-su-hinh-thanh/",
+    "https://thanhnien.vn/noi-tung-la-co-so-san-xuat-vac-xin-lon-nhat-dong-duong-185240914202442191.htm"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Nay vẫn làm vắc xin thương hàn",
+   "nguon": [
+    "https://baolamdong.vn/vac-xin-tu-da-lat-289397.html",
+    "https://www.davac.com.vn/gioi-thieu/lich-su-hinh-thanh/"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false
+}

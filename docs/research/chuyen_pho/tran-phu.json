@@ -1,0 +1,74 @@
+{
+ "slug": "tran-phu",
+ "ten": "Đường Trần Phú",
+ "ten_cu": "Đại lộ Yersin",
+ "tieu_de": "Hai khách sạn Pháp trên đại lộ Yersin",
+ "cau_mo": "Xe mình đang chạy trên đường Trần Phú, ngay bên hồ Xuân Hương. Hai tòa khách sạn kiểu Pháp hai bên đường là chuyện của trăm năm trước đó bà con.",
+ "bai_ke": "Bà con mình ơi, con đường mình đang đi là Trần Phú. Thời Pháp, nó mang tên đại lộ Yersin, theo tên ông bác sĩ đã tìm ra cao nguyên Lâm Viên. Sau giải phóng, đường mới đổi tên thành Trần Phú.\n\nTrên con đường này có hai khách sạn Pháp, một lớn một nhỏ, đứng gần nhau gần trăm năm.\n\nKhách sạn lớn là Palace, nằm trên đồi nhìn xuống hồ. Năm 1916, người ta khởi công xây, tới đầu những năm 1920 thì mở cửa. Lúc mới mở chỉ có ba mươi tám phòng, nhưng có dàn nhạc, rạp chiếu phim, sân quần vợt, phòng khiêu vũ.\n\nNghe kể, một tờ báo Pháp hồi đó còn chọc rằng khách sạn xây gần xong mới biết phòng quay ra phía sau. Khách muốn ngắm cảnh phải ra đứng ở cửa sổ phòng tắm, thế là lại phải sửa. Chuyện này chỉ một nguồn kể, mình nghe cho vui.\n\nKhách sạn nhỏ là Du Parc, nằm phía dưới. Nó được xây làm khách sạn phụ, giá vừa phải, để đón khách khi Palace hết phòng. Nghe nói có thời hai khách sạn do cùng một người quản lý. Tới giờ, Du Parc vẫn còn chiếc thang máy khung sắt kiểu xưa, đứng ngoài nhìn thấy được.\n\nÔng anh ở trên đồi, ông em ở phía dưới. Một bên cho khách sang, một bên cho khách vừa túi tiền. Hai khách sạn nhìn nhau qua con đường, mà vẫn còn mở cửa đón khách.\n\nVậy đó bà con. Đi trên Trần Phú là đi ngang hai chương đầu của nghề khách sạn Đà Lạt.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Thời Pháp tên đường Yersin, nay là Trần Phú; đổi sau 1975 (đợt 1976)",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://lamdong.gov.vn/sites/book/diachidalat/Phan4/c4-3.htm"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Khách sạn Palace khởi công 1916; năm mở cửa các nguồn lệch (1921/1922/1923) nên chỉ nói 'đầu những năm 1920'",
+   "nguon": [
+    "https://en.wikipedia.org/wiki/Dalat_Palace_Hotel",
+    "https://www.sggp.org.vn/dalat-palace-heritage-hotel-tram-nam-noi-qua-khu-va-hien-dai-hoa-tron-duoc-gin-giu-post858558.html",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Lúc mới mở có 38 phòng, có dàn nhạc, rạp chiếu phim, sân quần vợt, phòng khiêu vũ",
+   "nguon": [
+    "https://en.wikipedia.org/wiki/Dalat_Palace_Hotel"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Báo L'Éveil économique (9/7/1922) kể khách sạn xây xong mới biết phòng quay ra phía sau, phải sửa",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Hôtel du Parc xây làm khách sạn phụ, giá vừa phải, cho khách Palace hết chỗ (năm xây lệch 1932/1934 nên không nêu)",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf",
+    "https://www.fodors.com/world/asia/vietnam/the-south-central-coasts-and-highlands/hotels/reviews/du-parc-hotel-dalat-615069"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Từ 1934 hai khách sạn do cùng ông Édouard Féraudy quản lý",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Du Parc có thang máy khung sắt kiểu xưa, nhìn được từ bên ngoài",
+   "nguon": [
+    "https://mia.vn/cam-nang-du-lich/du-parc-hotel-dalat-review-19738"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Yersin là người tìm ra cao nguyên Lâm Viên (1893)",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/L%E1%BB%8Bch_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://en.wikipedia.org/wiki/Alexandre_Yersin"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false
+}

@@ -1,0 +1,43 @@
+{
+ "slug": "dinh-1",
+ "ten": "Dinh I",
+ "ten_cu": "Domaine Bourgery (chưa chắc)",
+ "tieu_de": "Biệt thự ông triệu phú, chuyện kể nhầm",
+ "cau_mo": "Trên đồi thông phía trước là Dinh I. Ngôi dinh này từng được kể sai cả chục năm, rồi mới được kể lại cho đúng.",
+ "bai_ke": "Bà con mình nghe chữ dinh, chắc nghĩ ngay tới vua chúa. Mà Dinh I ban đầu không phải nhà của vua đâu nha.\n\nKhoảng năm 1940, một ông triệu phú người Pháp tên Robert Clément Bourgery cho xây một ngôi biệt thự trên đồi thông này. Nhà kiểu Âu, chung quanh là rừng thông và vườn. Gần đó còn mấy căn nhà nhỏ cho người giúp việc ở.\n\nVề sau vua Bảo Đại mua lại cả khu. Mua năm nào thì sách báo ghi khác nhau, nên tụi em không nói năm.\n\nRồi tới chuyện vui. Nhiều năm trời, bảng thuyết minh trong dinh kể cho khách nghe rằng dinh xây sớm hơn cả chục năm. Còn hai căn nhà nhỏ thì được gắn tên là biệt thự Nam Phương, biệt thự Bảo Đại.\n\nTới năm 2018, mấy nhà nghiên cứu lên tiếng trên báo: không phải vậy đâu. Dinh xây khoảng năm 1940, không sớm hơn. Hai căn nhà nhỏ kia vốn là nhà của người giúp việc cho ông Bourgery. Nghe kể, vua Bảo Đại cũng ít khi lên Dinh I, mà thường nghỉ ở Dinh III. Bên quản lý dinh nhận là sai, gỡ mấy tấm bảng xuống.\n\nBà con thấy không, lịch sử đâu phải lúc nào cũng được kể đúng ngay từ đầu. Có khi phải có người chịu khó lục lại giấy tờ, chuyện mới được sửa cho thẳng.\n\nBây giờ Dinh I vẫn đứng đó giữa đồi thông. Và chuyện của nó giờ bắt đầu đúng chỗ: từ ngôi biệt thự của một ông triệu phú người Pháp.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Biệt thự xây khoảng 1940 cho Robert Clément Bourgery, triệu phú người Pháp",
+   "nguon": [
+    "https://tuoitre.vn/dinh-i-va-nhung-thong-tin-sai-lech-20180926103022948.htm",
+    "https://www.vietnamplus.vn/lam-dong-thao-go-vuong-mac-dua-dinh-1-da-lat-tro-lai-hoat-dong-post1131535.vnp",
+    "https://baophapluat.vn/giac-ngu-cua-dinh-1-post529034.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Bảo Đại mua lại khu dinh; năm lệch 1949 / cuối 1951 → không nêu năm",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/Dinh_I",
+    "https://tuoitre.vn/dinh-i-va-nhung-thong-tin-sai-lech-20180926103022948.htm"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Bảng thuyết minh cũ ghi năm xây 1929 (sai, trong chuyện chỉ nói 'sớm hơn cả chục năm' để giữ tối đa 2 mốc năm); hai căn 'biệt thự Nam Phương', 'biệt thự Bảo Đại' vốn là nhà người giúp việc của ông Bourgery; năm 2018 công ty quản lý nhận sai, gỡ bảng",
+   "nguon": [
+    "https://tuoitre.vn/dinh-i-va-nhung-thong-tin-sai-lech-20180926103022948.htm"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Bảo Đại ít khi lên Dinh I, thường nghỉ ở Dinh III (lời kể lại)",
+   "nguon": [
+    "https://tuoitre.vn/dinh-i-va-nhung-thong-tin-sai-lech-20180926103022948.htm"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false
+}

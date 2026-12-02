@@ -1,0 +1,64 @@
+{
+ "slug": "xua-cay-trai-dankia",
+ "ten": "Cây ăn trái xứ lạnh ở Đankia",
+ "ten_cu": null,
+ "loai": "chuyen_xua",
+ "tieu_de": "Một ngàn cây giống đi bốn tháng",
+ "cau_mo": "Mùa này mà thấy hồng chín đỏ cây, đào mận trổ bông, thì nhớ mấy cây trái xứ lạnh ấy từng đi một chặng đường rất xa mới lên tới núi.",
+ "bai_ke": "Bà con mình ơi, hồng, đào, mận xứ lạnh ở Đà Lạt từ đâu mà có? Một bài báo khoa học tiếng Pháp in hơn trăm năm trước kể lại một đoạn.\n\nTháng Giêng năm 1920, người ta để dành một ngàn không trăm hai mươi tám cây ăn trái, gửi lên trạm Đankia dưới chân núi Lang Biang. Ngặt nỗi đường xá hồi đó xa xôi, cây gửi đi bốn tháng mới tới nơi. Chỉ cứu được một phần. Sống khỏe nhất là mấy cây đào lai, đã ra trái, chín vào khoảng tháng Chín tới tháng Mười Một.\n\nCũng trong mấy năm đó, một trạm ở Trấn Ninh bên Lào, cũng là vùng núi cao, gửi sang Đankia cả trăm cây ghép: đào, mận, lê, mơ, táo tây, hạt dẻ Nhật, và bốn chục cây hồng Nhật. Kèm theo là mấy trăm cây đào Lào mọc từ hột.\n\nTác giả bài báo còn để ý một chuyện: trên cao nguyên Lang Biang có sẵn một loài táo dại. Ông đề nghị đem trồng dọc đường đi, vừa có trái vừa làm cảnh. Ông còn tin đồi thoai thoải quanh Đà Lạt mà chịu bón phân thì thành vườn cây trái, chở xuống Sài Gòn bán.\n\nNghe kể, cây hồng tới Đà Lạt bằng nhiều đường, mà một đường là vườn ươm của người Pháp ở Đankia. Còn bốn chục cây hồng Nhật năm ấy có phải là tổ tiên của vườn hồng bây giờ không, thì chưa có tài liệu nào nói chắc.\n\nVậy đó bà con. Ăn trái hồng Đà Lạt, nhớ có những cây giống từng đi bốn tháng đường mới lên tới núi.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Tháng 1/1920 dành 1.028 cây ăn trái cho trạm Đankia; cây tới nơi 4 tháng sau khi gửi; cứu được một phần, nhất là đào lai, đã có trái [Miéville, La culture des arbres fruitiers d'Europe sur les Hauts-Plateaux, Revue de botanique appliquée 1923, tr. 38]",
+   "nguon": [
+    "https://archive.org/details/revue-int-de-botanique-appliquee-et-agriculture-tropicale_1923-01-31_3"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Đào lai ở Đankia chín tháng 9–11 [Miéville 1923, tr. 38]",
+   "nguon": [
+    "https://archive.org/details/revue-int-de-botanique-appliquee-et-agriculture-tropicale_1923-01-31_3"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Trạm Trấn Ninh gửi Đankia cây ghép: 7 mơ, 95 đào, 35 lê, 11 táo tây, 77 mận, hạt dẻ Nhật, 40 hồng Nhật…; mấy trăm cây không ghép (325 đào Lào) [Miéville 1923, tr. 39]",
+   "nguon": [
+    "https://archive.org/details/revue-int-de-botanique-appliquee-et-agriculture-tropicale_1923-01-31_3"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Lang Biang có táo dại Malus doumeri, đề nghị trồng dọc đường lấy trái và làm cảnh [Miéville 1923, tr. 39]",
+   "nguon": [
+    "https://archive.org/details/revue-int-de-botanique-appliquee-et-agriculture-tropicale_1923-01-31_3"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Đồi thoải quanh Đà Lạt 1.400–1.500 m, đất chưa cày, bón phân thì thành vườn cây trái, gửi trái xuống Sài Gòn bán [Miéville 1923, tr. 38]",
+   "nguon": [
+    "https://archive.org/details/revue-int-de-botanique-appliquee-et-agriculture-tropicale_1923-01-31_3"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Rau và một số trái cây Âu – Mỹ trồng được ở Đà Lạt [Glimpses of a great tourist country, 1938, tr. 11]",
+   "nguon": [
+    "https://archive.org/details/ldpd_6345193_000"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Cây hồng đến Đà Lạt từ nhiều nguồn; người Pháp lập vườn ươm giống ở Dankia (vnbusiness; bài ghi 'cuối những năm 1880' — sai vì Yersin tới cao nguyên năm 1893 → không dùng năm). Nối 40 cây hồng Nhật 1920 với vườn hồng nay là suy ra → 'chưa có tài liệu nói chắc'",
+   "nguon": [
+    "https://vnbusiness.vn/ben-kia-thung-lung-mua-hong-vuong-chin-do.html"
+   ],
+   "do_chac": "chưa chắc"
+  }
+ ],
+ "lat": 12.0163,
+ "lon": 108.3982,
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false
+}

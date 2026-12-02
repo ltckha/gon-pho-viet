@@ -1,0 +1,66 @@
+{
+ "slug": "xua-tau-dem-giuong-nam",
+ "ten_noi": "Ga Đà Lạt",
+ "ten": "Tàu đêm Sài Gòn – Đà Lạt",
+ "ten_cu": null,
+ "loai": "chuyen_xua",
+ "tieu_de": "Ngủ một đêm trên tàu lên núi",
+ "cau_mo": "Ngôi ga ba mái nhọn này từng đón những chuyến tàu chạy suốt đêm từ Sài Gòn lên, khách ngủ trên giường tàu, sáng ra đã tới Đà Lạt.",
+ "bai_ke": "Bà con mình ơi, ngôi ga ba mái nhọn này từng đón những chuyến tàu chạy suốt đêm từ Sài Gòn lên.\n\nTrước khi có đường sắt tới tận nơi, khách Sài Gòn muốn lên Đà Lạt nghỉ cuối tuần thì tối thứ Sáu đi tàu tới Phan Rang. Xuống ga đã có ô tô chờ sẵn, chạy thêm chừng ba tiếng qua đồi thông mới tới.\n\nRồi người ta làm khúc đường sắt leo núi, có đoạn gắn răng cưa. Một luận án thời đó viết rõ: tuyến này làm ra chỉ để khách dễ lên khu nghỉ mát trên cao nguyên. Tới năm 1932 thì tàu chạy được tới Đà Lạt.\n\nMột cuốn sách du lịch Đông Dương in năm 1938 kể: tuyến Tháp Chàm – Đà Lạt có tàu đêm chạy hằng ngày, có giường nằm. Sách vạch luôn lịch đi cho khách: chín giờ tối lên tàu ở Sài Gòn, ngủ một giấc trên giường tàu, tám giờ ba mươi ba sáng hôm sau là tới Đà Lạt.\n\nThử tưởng tượng mà coi. Tối còn ở Sài Gòn nóng hầm hập, sáng mở mắt ra đã thấy rừng thông, sương mù, trời se lạnh.\n\nNghe kể hồi đó mỗi ngày có hai đôi tàu chạy giữa Đà Lạt và Sài Gòn, khách lúc nào cũng đông.\n\nRồi tuyến đường dài ấy ngưng chạy. Bây giờ ở ga Đà Lạt chỉ còn tàu ngắn xuống Trại Mát. Mới đây người ta mở lại chuyến tàu đêm, mà chỉ chạy chừng bảy cây số.\n\nVậy đó bà con. Có một thời, người ta lên Đà Lạt bằng một giấc ngủ trên tàu.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Khoảng 1923 có 'chuyến tàu cuối tuần' tối thứ Sáu từ Sài Gòn tới ga Phan Rang, ô tô chờ sẵn, chạy ~3 tiếng qua đồi thông tới Đà Lạt [Directory and Chronicle 1924, mục Indo-China, tờ quét 1184]",
+   "nguon": [
+    "https://archive.org/details/chinadirectory1924"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Tuyến Krông Pha – Đà Lạt nửa răng cưa nửa thường, làm ra để khách dễ lên khu nghỉ dưỡng Lang Biang [Lê Văn Kim, Les Travaux Publics en Indochine, 1926, tr. 67, 76]",
+   "nguon": [
+    "https://archive.org/details/IA41551810_0055"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Tuyến Tháp Chàm – Đà Lạt chính thức hoạt động năm 1932, dài 84 km, có 16 km răng cưa (vi.wikipedia); luận án 1932 ghi đường sắt Krông Pha – Đà Lạt 'gần xong' [Nguyen-Van Nguyen 1932, tờ quét 31]",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://archive.org/details/IA41547122_0020"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Năm 1938 có tàu đêm, có giường nằm, chạy hằng ngày Tháp Chàm – Đà Lạt [Glimpses 1938, tr. 23]",
+   "nguon": [
+    "https://archive.org/details/ldpd_6345193_000"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Lịch trình: lên tàu ở Sài Gòn 9 giờ tối, ngủ giường tàu, 8 giờ 33 sáng tới Đà Lạt [Glimpses 1938, tr. 46]; Tháp Chàm là ga rẽ nhánh lên Đà Lạt [tr. 52]",
+   "nguon": [
+    "https://archive.org/details/ldpd_6345193_000"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Xưa mỗi ngày hai đôi tàu Đà Lạt – Sài Gòn, khách luôn đông (chỉ vi.wikipedia) → 'nghe kể'",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Nay còn ~7 km Đà Lạt – Trại Mát; mở tàu đêm Đà Lạt – Trại Mát",
+   "nguon": [
+    "https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.9416,
+ "lon": 108.4544,
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false
+}

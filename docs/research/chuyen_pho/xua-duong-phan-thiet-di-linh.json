@@ -1,0 +1,71 @@
+{
+ "slug": "xua-duong-phan-thiet-di-linh",
+ "ten": "Đường lên Đà Lạt xưa qua Phan Thiết – Di Linh",
+ "ten_cu": "Route coloniale 20 (từ Sài Gòn)",
+ "loai": "chuyen_xua",
+ "tieu_de": "Ngả Di Linh, đường của ngựa và cáng",
+ "cau_mo": "Con đường từ Sài Gòn qua Di Linh lên Đà Lạt mình hay đi bây giờ, ngày xưa có lúc chưa chạy nổi ô tô.",
+ "bai_ke": "Bà con mình ơi, đường từ Sài Gòn lên Đà Lạt bây giờ đi ngang Di Linh, rồi qua đèo Prenn. Ngả này có chuyện xưa vui lắm.\n\nHồi đầu thế kỷ trước, người Sài Gòn khuyên nhau lên Di Linh, Lang Biang ngắm cảnh. Mà đi thì cực. Một cuốn sách du lịch năm 1914 viết: năm đó chắc ô tô mới chạy được từ Phan Thiết lên Di Linh, may ra tới Đà Lạt. Còn trước đó thì cưỡi ngựa, đi xe kéo, ngồi cáng.\n\nLúc làm đường Di Linh lên Đà Lạt, người ta đặt đường ray nhỏ cho xe goòng chở đồ. Một ông khách Pháp có nghe kể chuyện lạ: voi rừng kéo cả đoạn ray với xe goòng vô sâu trong rừng cả cây số. Chuyện này chưa ai kiểm chứng.\n\nGần tới Đà Lạt, đường men theo thác Đa Nhim cao chừng hai mươi tám mét. Qua sông thì ngồi đò kéo bằng dây cáp. Khúc cuối, đường ngược con suối Prenn chừng sáu cây số, rồi men theo sống đồi đá, có chỗ nhìn xuống vực sâu mấy trăm mét, hai bên toàn thông. Nghe là thấy bóng dáng đèo Prenn bây giờ.\n\nÍt năm sau, ngả này đi tàu rồi đi đường bộ, mất chừng một ngày rưỡi. Tới năm 1938, sách du lịch ghi đường số 20 từ Sài Gòn lên Đà Lạt dài ba trăm lẻ năm cây số, đi ô tô chừng sáu tiếng. Dọc đường ghé được thác Gougah sát bên lề.\n\nVậy đó bà con. Con đường mình chạy một buổi là tới, ngày xưa là chuyến đi mấy ngày trời.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Người Sài Gòn khuyên lên Di Linh và Lang Biang — vùng đẹp mà ít người tới [Rondet-Saint, Choses de l'Indochine contemporaine, 1916, tr. 147; chuyến đi khoảng 1910–1912]",
+   "nguon": [
+    "https://archive.org/details/bnf-bpt6k6101537h"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Sách dự đoán năm 1914 mới có thể đi ô tô Phan Thiết – Di Linh, có khi tới Đà Lạt; lúc viết chỉ có ngựa, xe kéo, cáng [Eberhardt 1914, tr. 33]",
+   "nguon": [
+    "https://archive.org/details/guidedelannam00eber"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Làm đường Di Linh – Đà Lạt dùng ray Decauville, xe goòng; giai thoại voi kéo ray, xe goòng vào rừng cả nghìn mét — tác giả kể lại [Rondet-Saint 1916, tr. 222] → giữ 'nghe kể', 'chưa ai kiểm chứng'",
+   "nguon": [
+    "https://archive.org/details/bnf-bpt6k6101537h"
+   ],
+   "do_chac": "chưa chắc"
+  },
+  {
+   "du_kien": "4 km trước Phi Nôm đường dọc thác Đa Nhim cao 28 m; trạm Đa Nhim qua sông bằng đò kéo dây cáp [Eberhardt 1914, tr. 32]",
+   "nguon": [
+    "https://archive.org/details/guidedelannam00eber"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Ngược suối Prenn 6 km, rồi 4 km đường mòn trên sống đồi đá, nhìn xuống vực sâu vài trăm mét, toàn thông [Eberhardt 1914, tr. 32]; 'tiền thân đèo Prenn' là suy ra → 'nghe là thấy hình bóng'",
+   "nguon": [
+    "https://archive.org/details/guidedelannam00eber"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Giữa thập niên 1910, Sài Gòn – Đà Lạt qua Phan Thiết – Djiring mất 1,5 ngày, đi tàu rồi đường bộ",
+   "nguon": [
+    "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Đầu thập niên 1920 ô tô đã lên Đà Lạt qua Phan Thiết – Di Linh [Sarraut, La mise en valeur des colonies françaises, 1923, tr. 494] (không đưa năm vào lời kể)",
+   "nguon": [
+    "https://archive.org/details/lamiseenvaleurde00sarr"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Đường thuộc địa số 20 Sài Gòn – Di Linh – Đà Lạt 305 km, ô tô khoảng 6 tiếng; thác Gougah ở cây số 38 sát đường [Glimpses 1938, tr. 67, 45, 38]",
+   "nguon": [
+    "https://archive.org/details/ldpd_6345193_000"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": null,
+ "lon": null,
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false
+}

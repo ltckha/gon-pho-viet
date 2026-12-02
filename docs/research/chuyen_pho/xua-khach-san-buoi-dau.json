@@ -1,0 +1,65 @@
+{
+ "slug": "xua-khach-san-buoi-dau",
+ "ten": "Khách sạn Đà Lạt buổi đầu",
+ "ten_cu": null,
+ "loai": "chuyen_xua",
+ "tieu_de": "Từ nhà trạm gỗ tới bốn khách sạn",
+ "cau_mo": "Mấy ngọn đồi quanh hồ bây giờ đầy khách sạn. Hồi đầu, khách lên Đà Lạt có khi chẳng biết ngủ chỗ nào cho đàng hoàng.",
+ "bai_ke": "Bà con mình ơi, Đà Lạt bây giờ khách sạn nhiều không đếm xuể. Mà hồi đầu, khách lên tới nơi có khi chẳng biết ngủ chỗ nào cho đàng hoàng.\n\nBuổi đầu, chỗ nghỉ cho khách là một căn nhà trạm lớn bằng gỗ, người ta gọi là sala, dùng làm khách sạn. Sách xưa kể, ông chủ khách sạn dưới Phan Rang kiêm luôn khách sạn trên Đà Lạt.\n\nMấy năm sau, một ông khách Pháp đi ngang còn viết: dưới Di Linh đang dựng một khách sạn nhỏ, còn trên Đà Lạt người ta đang cố mở thêm một cái. Nghĩa là Đà Lạt khi ấy vẫn chưa có khách sạn ra hồn.\n\nPhải tới năm 1922, sách ghi Đà Lạt mở hai khách sạn, cộng lại sáu chục phòng, để người ta đem cả nhà lên ở dài ngày.\n\nRồi biệt thự, khách sạn mọc lên nhanh lắm. Tới năm 1938, một cuốn sách du lịch liệt kê bốn khách sạn ở Đà Lạt. Lớn nhất là khách sạn Du Parc, bảy chục phòng. Rồi tới Langbian Palace ba mươi tám phòng, Grand Hôtel ba chục phòng, và Hôtel d'Annam nhỏ xíu, mười hai phòng. Dưới đèo, gần Dran, còn có khách sạn Bellevue chỉ bốn phòng cho khách đi đường.\n\nHơn hai chục năm sau nữa, sách du lịch còn nhắc những nhà trọ nhỏ kiểu Âu, như La Savoisienne chỉ mười hai phòng mà nấu ăn ngon theo kiểu vùng núi Savoie bên Pháp.\n\nVậy đó bà con. Từ một căn nhà trạm bằng gỗ, chưa tới bốn chục năm, Đà Lạt đã thành nơi khách sạn nằm khắp các ngọn đồi.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Năm 1901 Đà Lạt có một nhà gỗ lớn 'Sala' dùng làm khách sạn (EFEO); nhà trạm lớn (sala) sửa thành khách sạn [Eberhardt 1914, tr. 24]",
+   "nguon": [
+    "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf",
+    "https://archive.org/details/guidedelannam00eber"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Chủ khách sạn Phan Rang cũng trông khách sạn Đà Lạt, giới thiệu khách chỗ thuê xe [Eberhardt 1914, tr. 21]",
+   "nguon": [
+    "https://archive.org/details/guidedelannam00eber"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Khoảng 1910–1912: Di Linh đang dựng khách sạn nhỏ, Đà Lạt đang cố mở thêm một khách sạn [Rondet-Saint 1916, tr. 228]. (Báo Lâm Đồng / Wikipedia nói khách sạn đầu tiên Hôtel du Lac 1907 — vênh với lời này)",
+   "nguon": [
+    "https://archive.org/details/bnf-bpt6k6101537h"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Năm 1922 mở hai khách sạn tổng 60 phòng cho gia đình người Âu lên ở dài ngày [Sarraut 1923, tr. 494]",
+   "nguon": [
+    "https://archive.org/details/lamiseenvaleurde00sarr"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Trong vài năm mọc lên nhiều biệt thự xinh và khách sạn sang [Nguyen-Van Nguyen 1932, tờ quét 37]",
+   "nguon": [
+    "https://archive.org/details/IA41547122_0020"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Danh sách 1938: Langbian Palace 38 phòng, Hôtel d'Annam 12, Hôtel du Parc 70, Grand Hôtel de Dalat 30; Hôtel de Bellevue gần Dran 4 phòng [Glimpses 1938, tr. 64]",
+   "nguon": [
+    "https://archive.org/details/ldpd_6345193_000"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Năm 1961: nhà trọ La Savoisienne chỉ 12 phòng, nấu ăn theo kiểu vùng Savoie [Visit Fascinating Vietnam 1961, tr. 8 — bản quyền chưa rõ, chỉ diễn ý]",
+   "nguon": [
+    "https://archive.org/details/VisitFascinatingVietnam"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.9376,
+ "lon": 108.4404,
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false
+}

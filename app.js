@@ -1233,7 +1233,7 @@
         return '<figure><img loading="lazy" src="' + esc(a.tep) + '" alt="' + esc(a.thay_gi) + '"><figcaption>' + (a.khong_ro_cho ? 'Phố Đà Lạt xưa, không rõ chỗ. ' : '') + esc(a.thay_gi) +
           '<br><span>' + esc([a.nam, a.giay_phep].filter(Boolean).join(' · ')) + ' · <a href="' + esc(a.trang) + '" target="_blank" rel="noopener">Nguồn</a></span></figcaption></figure>';
       }).join('') + '</div>' : '';
-      cho.innerHTML = '<section class="phan ky-uc">' + anh + keHtml(n.chuyen_ke) + '</section>';
+      cho.innerHTML = '<section class="phan ky-uc">' + anh + keHtml(n.chuyen_ke) + (n.chuyen_them || []).map(keHtml).join('') + '</section>';
     });
   }
   function veKyUc(cho, k) {

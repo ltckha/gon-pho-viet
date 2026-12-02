@@ -1,0 +1,58 @@
+{
+ "slug": "xua-ben-suoi-cam-ly",
+ "ten": "Đà Lạt đầu tiên bên suối Cam Ly",
+ "ten_cu": null,
+ "loai": "chuyen_xua",
+ "tieu_de": "Phố đầu tiên mọc bên suối Cam Ly",
+ "cau_mo": "Con suối nhỏ chảy ngang thành phố này tên là Cam Ly. Hơn trăm năm trước, Đà Lạt bắt đầu ngay bên bờ suối đó.",
+ "bai_ke": "Bà con mình ơi, Đà Lạt buổi đầu không mọc quanh chợ, quanh hồ, mà mọc bên con suối Cam Ly.\n\nNăm 1914, có một cuốn sách du lịch tiếng Pháp tả Đà Lạt khá kỹ. Sách xưa kể: bên bờ trái suối Cam Ly có vài căn nhà gỗ kiểu nhà núi, một căn nhà trạm lớn cho khách nghỉ chân, rồi tới nhà bưu điện. Suối hẹp, muốn qua bờ bên kia thì đi trên một cây cầu gỗ.\n\nBờ bên phải là một xóm nhỏ của người Việt, mới tới dựng nhà chưa được bao lâu. Đó là một trong những xóm người Việt đầu tiên ở Đà Lạt. Còn xóm đó nay là chỗ nào thì chưa có tài liệu nói chắc.\n\nTừ bờ suối, một con đường rộng bằng đất sét đỏ leo lên một quả đồi. Trên đỉnh đồi là căn nhà gỗ lớn dành cho quan Toàn quyền mỗi khi lên nghỉ.\n\nMột bà khách đi ngang mấy năm trước đó cũng tả gần y vậy: nhà cửa thưa thớt, mỗi căn nằm trên sườn hay đỉnh một quả đồi riêng, mái nhà lấp lánh dưới nắng. Đồi trong lòng Đà Lạt hồi đó trống trơn, chỉ có cỏ thấp, chung quanh là một vành đồi thông. Sách còn kể hươu nai đi từng đàn, ăn cỏ ngay trên cao nguyên.\n\nMấy năm sau, người ta đắp đập chặn suối làm hồ, phố xá lan dần ra quanh hồ.\n\nVậy đó bà con. Lần sau đi ngang suối Cam Ly, nhớ là Đà Lạt từng bắt đầu bên một cây cầu gỗ bắc qua dòng nước này.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Bờ trái suối Cam Ly (Kamly): vài nhà gỗ (chalet), một nhà trạm lớn (sala) đã sửa thành khách sạn, rồi bưu điện; qua suối bằng cầu gỗ [Eberhardt, Guide de l'Annam, 1914, tr. 24]. EFEO (2014): năm 1901 Đà Lạt chỉ có vài nhà công sở, lán trại và một nhà gỗ 'Sala' dùng làm khách sạn; khu dân sự vẽ ở bờ tả suối Cam Ly",
+   "nguon": [
+    "https://archive.org/details/guidedelannam00eber",
+    "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Bờ phải suối có xóm người Việt mới tới ở chưa lâu [Eberhardt 1914, tr. 24]; xóm ấy nay là ấp nào thì chưa rõ",
+   "nguon": [
+    "https://archive.org/details/guidedelannam00eber"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Đường rộng bằng đất sét đỏ leo lên đồi có căn chalet lớn của Toàn quyền [Eberhardt 1914, tr. 24]; vị trí quả đồi nay chưa xác định",
+   "nguon": [
+    "https://archive.org/details/guidedelannam00eber"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Nhà gỗ nhỏ cách xa nhau, mỗi căn trên sườn hay đỉnh một quả đồi, mái lấp lánh nắng; đồi tròn không cây, phủ cỏ ngắn (Vassal tới khoảng 1906) [Vassal, On & Off Duty in Annam, 1910, tr. 212]",
+   "nguon": [
+    "https://archive.org/details/onoffdutyinannam00vassiala"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Lòng chảo có vành đai đồi thông bao quanh [Eberhardt 1914, tr. 24]; hươu nai từng đàn ăn cỏ trên cao nguyên [tr. 25]",
+   "nguon": [
+    "https://archive.org/details/guidedelannam00eber"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Sau đó đắp đập đầu tiên trên suối Cam Ly tạo hồ giữa phố (EFEO ghi 1919; không nêu năm trong lời kể)",
+   "nguon": [
+    "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.9392,
+ "lon": 108.4334,
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false
+}

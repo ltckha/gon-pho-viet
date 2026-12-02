@@ -524,7 +524,76 @@
     }
    ],
    "do_chac": "cao (ảnh có chú thích gốc NARA); toạ độ chỗ đứng chụp là ước",
-   "slug_pho": "ga-da-lat"
+   "slug_pho": "ga-da-lat",
+   "chuyen_them": [
+    {
+     "tieu_de": "Ngủ một đêm trên tàu lên núi",
+     "cau_mo": "Ngôi ga ba mái nhọn này từng đón những chuyến tàu chạy suốt đêm từ Sài Gòn lên, khách ngủ trên giường tàu, sáng ra đã tới Đà Lạt.",
+     "bai_ke": "Bà con mình ơi, ngôi ga ba mái nhọn này từng đón những chuyến tàu chạy suốt đêm từ Sài Gòn lên.\n\nTrước khi có đường sắt tới tận nơi, khách Sài Gòn muốn lên Đà Lạt nghỉ cuối tuần thì tối thứ Sáu đi tàu tới Phan Rang. Xuống ga đã có ô tô chờ sẵn, chạy thêm chừng ba tiếng qua đồi thông mới tới.\n\nRồi người ta làm khúc đường sắt leo núi, có đoạn gắn răng cưa. Một luận án thời đó viết rõ: tuyến này làm ra chỉ để khách dễ lên khu nghỉ mát trên cao nguyên. Tới năm 1932 thì tàu chạy được tới Đà Lạt.\n\nMột cuốn sách du lịch Đông Dương in năm 1938 kể: tuyến Tháp Chàm – Đà Lạt có tàu đêm chạy hằng ngày, có giường nằm. Sách vạch luôn lịch đi cho khách: chín giờ tối lên tàu ở Sài Gòn, ngủ một giấc trên giường tàu, tám giờ ba mươi ba sáng hôm sau là tới Đà Lạt.\n\nThử tưởng tượng mà coi. Tối còn ở Sài Gòn nóng hầm hập, sáng mở mắt ra đã thấy rừng thông, sương mù, trời se lạnh.\n\nNghe kể hồi đó mỗi ngày có hai đôi tàu chạy giữa Đà Lạt và Sài Gòn, khách lúc nào cũng đông.\n\nRồi tuyến đường dài ấy ngưng chạy. Bây giờ ở ga Đà Lạt chỉ còn tàu ngắn xuống Trại Mát. Mới đây người ta mở lại chuyến tàu đêm, mà chỉ chạy chừng bảy cây số.\n\nVậy đó bà con. Có một thời, người ta lên Đà Lạt bằng một giấc ngủ trên tàu.",
+     "nguon": [
+      "https://archive.org/details/chinadirectory1924",
+      "https://archive.org/details/IA41551810_0055",
+      "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t",
+      "https://archive.org/details/IA41547122_0020",
+      "https://archive.org/details/ldpd_6345193_000",
+      "https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Khoảng 1923 có 'chuyến tàu cuối tuần' tối thứ Sáu từ Sài Gòn tới ga Phan Rang, ô tô chờ sẵn, chạy ~3 tiếng qua đồi thông tới Đà Lạt [Directory and Chronicle 1924, mục Indo-China, tờ quét 1184]",
+       "nguon": [
+        "https://archive.org/details/chinadirectory1924"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Tuyến Krông Pha – Đà Lạt nửa răng cưa nửa thường, làm ra để khách dễ lên khu nghỉ dưỡng Lang Biang [Lê Văn Kim, Les Travaux Publics en Indochine, 1926, tr. 67, 76]",
+       "nguon": [
+        "https://archive.org/details/IA41551810_0055"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Tuyến Tháp Chàm – Đà Lạt chính thức hoạt động năm 1932, dài 84 km, có 16 km răng cưa (vi.wikipedia); luận án 1932 ghi đường sắt Krông Pha – Đà Lạt 'gần xong' [Nguyen-Van Nguyen 1932, tờ quét 31]",
+       "nguon": [
+        "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t",
+        "https://archive.org/details/IA41547122_0020"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Năm 1938 có tàu đêm, có giường nằm, chạy hằng ngày Tháp Chàm – Đà Lạt [Glimpses 1938, tr. 23]",
+       "nguon": [
+        "https://archive.org/details/ldpd_6345193_000"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Lịch trình: lên tàu ở Sài Gòn 9 giờ tối, ngủ giường tàu, 8 giờ 33 sáng tới Đà Lạt [Glimpses 1938, tr. 46]; Tháp Chàm là ga rẽ nhánh lên Đà Lạt [tr. 52]",
+       "nguon": [
+        "https://archive.org/details/ldpd_6345193_000"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Xưa mỗi ngày hai đôi tàu Đà Lạt – Sài Gòn, khách luôn đông (chỉ vi.wikipedia) → 'nghe kể'",
+       "nguon": [
+        "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Nay còn ~7 km Đà Lạt – Trại Mát; mở tàu đêm Đà Lạt – Trại Mát",
+       "nguon": [
+        "https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html"
+       ],
+       "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-02",
+     "chua_chac": false
+    }
+   ]
   },
   {
    "id": "nha_tho_chinh_toa_da_lat",
@@ -1558,7 +1627,7 @@
    "chuyen_ke": {
     "tieu_de": "Hai khách sạn Pháp trên đại lộ Yersin",
     "cau_mo": "Xe mình đang chạy trên đường Trần Phú, ngay bên hồ Xuân Hương. Hai tòa khách sạn kiểu Pháp hai bên đường là chuyện của trăm năm trước đó bà con.",
-    "bai_ke": "Bà con mình ơi, con đường mình đang đi là Trần Phú. Thời Pháp, nó mang tên đại lộ Yersin, theo tên ông bác sĩ đã tìm ra cao nguyên Lâm Viên. Sau giải phóng, đường mới đổi tên thành Trần Phú.\n\nTrên con đường này có hai khách sạn Pháp, một lớn một nhỏ, đứng gần nhau gần trăm năm.\n\nKhách sạn lớn là Palace, nằm trên đồi nhìn xuống hồ. Năm 1916, người ta khởi công xây, tới đầu những năm 1920 thì mở cửa. Lúc mới mở chỉ có ba mươi tám phòng, nhưng có dàn nhạc, rạp chiếu phim, sân quần vợt, phòng khiêu vũ.\n\nNghe kể, một tờ báo Pháp hồi đó còn chọc rằng khách sạn xây gần xong mới biết phòng quay ra phía sau. Khách muốn ngắm cảnh phải ra đứng ở cửa sổ phòng tắm, thế là lại phải sửa. Chuyện này chỉ một nguồn kể, mình nghe cho vui.\n\nKhách sạn nhỏ là Du Parc, nằm phía dưới. Nó được xây làm khách sạn phụ, giá vừa phải, để đón khách khi Palace hết phòng. Nghe nói có thời hai khách sạn do cùng một người quản lý. Tới giờ, Du Parc vẫn còn chiếc thang máy khung sắt kiểu xưa, đứng ngoài nhìn thấy được.\n\nÔng anh ở trên đồi, ông em ở phía dưới. Một bên cho khách sang, một bên cho khách vừa túi tiền. Hai khách sạn nhìn nhau qua con đường, mà vẫn còn mở cửa đón khách.\n\nVậy đó bà con. Đi trên Trần Phú là đi ngang hai chương đầu của nghề khách sạn Đà Lạt.",
+    "bai_ke": "Bà con mình ơi, con đường mình đang đi là Trần Phú. Thời Pháp, nó mang tên đại lộ Yersin, theo tên ông bác sĩ đã tìm ra cao nguyên Lâm Viên. Sau giải phóng, đường mới đổi tên thành Trần Phú.\n\nTrên con đường này có hai khách sạn Pháp, một lớn một nhỏ, đứng gần nhau gần trăm năm.\n\nKhách sạn lớn là Palace, nằm trên đồi nhìn xuống hồ. Năm 1916, người ta khởi công xây, tới đầu những năm 1920 thì mở cửa. Một cuốn sách du lịch năm 1938 ghi khách sạn có ba mươi tám phòng, mà có cả dàn nhạc, rạp chiếu phim, sân quần vợt, phòng khiêu vũ.\n\nNghe kể, một tờ báo Pháp hồi đó còn chọc rằng khách sạn xây gần xong mới biết phòng quay ra phía sau. Khách muốn ngắm cảnh phải ra đứng ở cửa sổ phòng tắm, thế là lại phải sửa. Chuyện này chỉ một nguồn kể, mình nghe cho vui.\n\nKhách sạn nhỏ là Du Parc, nằm phía dưới. Nó được xây làm khách sạn phụ, giá vừa phải, để đón khách khi Palace hết phòng. Nghe nói có thời hai khách sạn do cùng một người quản lý. Tới giờ, Du Parc vẫn còn chiếc thang máy khung sắt kiểu xưa, đứng ngoài nhìn thấy được.\n\nÔng anh ở trên đồi, ông em ở phía dưới. Một bên cho khách sang, một bên cho khách vừa túi tiền. Hai khách sạn nhìn nhau qua con đường, mà vẫn còn mở cửa đón khách.\n\nVậy đó bà con. Đi trên Trần Phú là đi ngang hai chương đầu của nghề khách sạn Đà Lạt.",
     "nguon": [
      "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
      "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
@@ -1566,6 +1635,7 @@
      "https://en.wikipedia.org/wiki/Dalat_Palace_Hotel",
      "https://www.sggp.org.vn/dalat-palace-heritage-hotel-tram-nam-noi-qua-khu-va-hien-dai-hoa-tron-duoc-gin-giu-post858558.html",
      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf",
+     "docs/research/tu_lieu_xua/glimpses_1938.json",
      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf",
      "https://www.fodors.com/world/asia/vietnam/the-south-central-coasts-and-highlands/hotels/reviews/du-parc-hotel-dalat-615069",
      "https://mia.vn/cam-nang-du-lich/du-parc-hotel-dalat-review-19738",
@@ -1592,9 +1662,10 @@
       "do_chac": "cao"
      },
      {
-      "du_kien": "Lúc mới mở có 38 phòng, có dàn nhạc, rạp chiếu phim, sân quần vợt, phòng khiêu vũ",
+      "du_kien": "Năm 1938 có 38 phòng (sách Glimpses of a great tourist country, tr. 64); có dàn nhạc, rạp chiếu phim, sân quần vợt, phòng khiêu vũ (Wikipedia). Sửa 02/12: trước ghi \"lúc mới mở\" nhưng sách xưa chỉ cho số phòng năm 1938; Sarraut (tr. 494) ghi năm 1922 hai khách sạn mở với tổng 60 phòng",
       "nguon": [
-       "https://en.wikipedia.org/wiki/Dalat_Palace_Hotel"
+       "https://en.wikipedia.org/wiki/Dalat_Palace_Hotel",
+       "docs/research/tu_lieu_xua/glimpses_1938.json"
       ],
       "do_chac": "vừa"
      },
@@ -5638,6 +5709,692 @@
    "chu_de": null,
    "duong": null,
    "slug_pho": "thai-phien"
+  },
+  {
+   "id": "xua_ben_suoi_cam_ly",
+   "ten_nay": "Đà Lạt đầu tiên bên suối Cam Ly",
+   "ten_cu": null,
+   "lat": 11.9392,
+   "lon": 108.4334,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Phố đầu tiên mọc bên suối Cam Ly",
+    "cau_mo": "Con suối nhỏ chảy ngang thành phố này tên là Cam Ly. Hơn trăm năm trước, Đà Lạt bắt đầu ngay bên bờ suối đó.",
+    "bai_ke": "Bà con mình ơi, Đà Lạt buổi đầu không mọc quanh chợ, quanh hồ, mà mọc bên con suối Cam Ly.\n\nNăm 1914, có một cuốn sách du lịch tiếng Pháp tả Đà Lạt khá kỹ. Sách xưa kể: bên bờ trái suối Cam Ly có vài căn nhà gỗ kiểu nhà núi, một căn nhà trạm lớn cho khách nghỉ chân, rồi tới nhà bưu điện. Suối hẹp, muốn qua bờ bên kia thì đi trên một cây cầu gỗ.\n\nBờ bên phải là một xóm nhỏ của người Việt, mới tới dựng nhà chưa được bao lâu. Đó là một trong những xóm người Việt đầu tiên ở Đà Lạt. Còn xóm đó nay là chỗ nào thì chưa có tài liệu nói chắc.\n\nTừ bờ suối, một con đường rộng bằng đất sét đỏ leo lên một quả đồi. Trên đỉnh đồi là căn nhà gỗ lớn dành cho quan Toàn quyền mỗi khi lên nghỉ.\n\nMột bà khách đi ngang mấy năm trước đó cũng tả gần y vậy: nhà cửa thưa thớt, mỗi căn nằm trên sườn hay đỉnh một quả đồi riêng, mái nhà lấp lánh dưới nắng. Đồi trong lòng Đà Lạt hồi đó trống trơn, chỉ có cỏ thấp, chung quanh là một vành đồi thông. Sách còn kể hươu nai đi từng đàn, ăn cỏ ngay trên cao nguyên.\n\nMấy năm sau, người ta đắp đập chặn suối làm hồ, phố xá lan dần ra quanh hồ.\n\nVậy đó bà con. Lần sau đi ngang suối Cam Ly, nhớ là Đà Lạt từng bắt đầu bên một cây cầu gỗ bắc qua dòng nước này.",
+    "nguon": [
+     "https://archive.org/details/guidedelannam00eber",
+     "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf",
+     "https://archive.org/details/onoffdutyinannam00vassiala"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Bờ trái suối Cam Ly (Kamly): vài nhà gỗ (chalet), một nhà trạm lớn (sala) đã sửa thành khách sạn, rồi bưu điện; qua suối bằng cầu gỗ [Eberhardt, Guide de l'Annam, 1914, tr. 24]. EFEO (2014): năm 1901 Đà Lạt chỉ có vài nhà công sở, lán trại và một nhà gỗ 'Sala' dùng làm khách sạn; khu dân sự vẽ ở bờ tả suối Cam Ly",
+      "nguon": [
+       "https://archive.org/details/guidedelannam00eber",
+       "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Bờ phải suối có xóm người Việt mới tới ở chưa lâu [Eberhardt 1914, tr. 24]; xóm ấy nay là ấp nào thì chưa rõ",
+      "nguon": [
+       "https://archive.org/details/guidedelannam00eber"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đường rộng bằng đất sét đỏ leo lên đồi có căn chalet lớn của Toàn quyền [Eberhardt 1914, tr. 24]; vị trí quả đồi nay chưa xác định",
+      "nguon": [
+       "https://archive.org/details/guidedelannam00eber"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Nhà gỗ nhỏ cách xa nhau, mỗi căn trên sườn hay đỉnh một quả đồi, mái lấp lánh nắng; đồi tròn không cây, phủ cỏ ngắn (Vassal tới khoảng 1906) [Vassal, On & Off Duty in Annam, 1910, tr. 212]",
+      "nguon": [
+       "https://archive.org/details/onoffdutyinannam00vassiala"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Lòng chảo có vành đai đồi thông bao quanh [Eberhardt 1914, tr. 24]; hươu nai từng đàn ăn cỏ trên cao nguyên [tr. 25]",
+      "nguon": [
+       "https://archive.org/details/guidedelannam00eber"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Sau đó đắp đập đầu tiên trên suối Cam Ly tạo hồ giữa phố (EFEO ghi 1919; không nêu năm trong lời kể)",
+      "nguon": [
+       "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": null,
+   "duong": null
+  },
+  {
+   "id": "xua_cay_trai_dankia",
+   "ten_nay": "Cây ăn trái xứ lạnh ở Đankia",
+   "ten_cu": null,
+   "lat": 12.0163,
+   "lon": 108.3982,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Một ngàn cây giống đi bốn tháng",
+    "cau_mo": "Mùa này mà thấy hồng chín đỏ cây, đào mận trổ bông, thì nhớ mấy cây trái xứ lạnh ấy từng đi một chặng đường rất xa mới lên tới núi.",
+    "bai_ke": "Bà con mình ơi, hồng, đào, mận xứ lạnh ở Đà Lạt từ đâu mà có? Một bài báo khoa học tiếng Pháp in hơn trăm năm trước kể lại một đoạn.\n\nTháng Giêng năm 1920, người ta để dành một ngàn không trăm hai mươi tám cây ăn trái, gửi lên trạm Đankia dưới chân núi Lang Biang. Ngặt nỗi đường xá hồi đó xa xôi, cây gửi đi bốn tháng mới tới nơi. Chỉ cứu được một phần. Sống khỏe nhất là mấy cây đào lai, đã ra trái, chín vào khoảng tháng Chín tới tháng Mười Một.\n\nCũng trong mấy năm đó, một trạm ở Trấn Ninh bên Lào, cũng là vùng núi cao, gửi sang Đankia cả trăm cây ghép: đào, mận, lê, mơ, táo tây, hạt dẻ Nhật, và bốn chục cây hồng Nhật. Kèm theo là mấy trăm cây đào Lào mọc từ hột.\n\nTác giả bài báo còn để ý một chuyện: trên cao nguyên Lang Biang có sẵn một loài táo dại. Ông đề nghị đem trồng dọc đường đi, vừa có trái vừa làm cảnh. Ông còn tin đồi thoai thoải quanh Đà Lạt mà chịu bón phân thì thành vườn cây trái, chở xuống Sài Gòn bán.\n\nNghe kể, cây hồng tới Đà Lạt bằng nhiều đường, mà một đường là vườn ươm của người Pháp ở Đankia. Còn bốn chục cây hồng Nhật năm ấy có phải là tổ tiên của vườn hồng bây giờ không, thì chưa có tài liệu nào nói chắc.\n\nVậy đó bà con. Ăn trái hồng Đà Lạt, nhớ có những cây giống từng đi bốn tháng đường mới lên tới núi.",
+    "nguon": [
+     "https://archive.org/details/revue-int-de-botanique-appliquee-et-agriculture-tropicale_1923-01-31_3",
+     "https://archive.org/details/ldpd_6345193_000",
+     "https://vnbusiness.vn/ben-kia-thung-lung-mua-hong-vuong-chin-do.html"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Tháng 1/1920 dành 1.028 cây ăn trái cho trạm Đankia; cây tới nơi 4 tháng sau khi gửi; cứu được một phần, nhất là đào lai, đã có trái [Miéville, La culture des arbres fruitiers d'Europe sur les Hauts-Plateaux, Revue de botanique appliquée 1923, tr. 38]",
+      "nguon": [
+       "https://archive.org/details/revue-int-de-botanique-appliquee-et-agriculture-tropicale_1923-01-31_3"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đào lai ở Đankia chín tháng 9–11 [Miéville 1923, tr. 38]",
+      "nguon": [
+       "https://archive.org/details/revue-int-de-botanique-appliquee-et-agriculture-tropicale_1923-01-31_3"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Trạm Trấn Ninh gửi Đankia cây ghép: 7 mơ, 95 đào, 35 lê, 11 táo tây, 77 mận, hạt dẻ Nhật, 40 hồng Nhật…; mấy trăm cây không ghép (325 đào Lào) [Miéville 1923, tr. 39]",
+      "nguon": [
+       "https://archive.org/details/revue-int-de-botanique-appliquee-et-agriculture-tropicale_1923-01-31_3"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Lang Biang có táo dại Malus doumeri, đề nghị trồng dọc đường lấy trái và làm cảnh [Miéville 1923, tr. 39]",
+      "nguon": [
+       "https://archive.org/details/revue-int-de-botanique-appliquee-et-agriculture-tropicale_1923-01-31_3"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đồi thoải quanh Đà Lạt 1.400–1.500 m, đất chưa cày, bón phân thì thành vườn cây trái, gửi trái xuống Sài Gòn bán [Miéville 1923, tr. 38]",
+      "nguon": [
+       "https://archive.org/details/revue-int-de-botanique-appliquee-et-agriculture-tropicale_1923-01-31_3"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Rau và một số trái cây Âu – Mỹ trồng được ở Đà Lạt [Glimpses of a great tourist country, 1938, tr. 11]",
+      "nguon": [
+       "https://archive.org/details/ldpd_6345193_000"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Cây hồng đến Đà Lạt từ nhiều nguồn; người Pháp lập vườn ươm giống ở Dankia (vnbusiness; bài ghi 'cuối những năm 1880' — sai vì Yersin tới cao nguyên năm 1893 → không dùng năm). Nối 40 cây hồng Nhật 1920 với vườn hồng nay là suy ra → 'chưa có tài liệu nói chắc'",
+      "nguon": [
+       "https://vnbusiness.vn/ben-kia-thung-lung-mua-hong-vuong-chin-do.html"
+      ],
+      "do_chac": "chưa chắc"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": null,
+   "duong": null
+  },
+  {
+   "id": "xua_da_lat_1961",
+   "ten_nay": "Đà Lạt năm 1961",
+   "ten_cu": null,
+   "lat": 11.9435,
+   "lon": 108.4372,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Đà Lạt trong sách du lịch 1961",
+    "cau_mo": "Hơn sáu chục năm trước, có một cuốn sách mời khách nước ngoài lên Đà Lạt. Đọc lại mới thấy phố núi hồi đó chơi gì, ăn gì, đi đâu.",
+    "bai_ke": "Bà con mình ơi, có một cuốn sách mỏng in năm 1961 ở Sài Gòn, viết bằng tiếng Anh để mời khách nước ngoài tới Việt Nam. Mấy trang về Đà Lạt đọc vui lắm.\n\nSách so Đà Lạt với Genève bên Thụy Sĩ: khách sạn, biệt thự rải trên các đồi quanh hồ. Đi máy bay từ Sài Gòn lên chỉ chừng năm mươi lăm phút. Đi ô tô thì chừng năm tiếng, qua đồi chè, đồi cà phê.\n\nLên tới nơi thì chơi gì? Sách kể: đánh gôn, đánh quần vợt, bơi thuyền trên hồ, cưỡi ngựa. Ở thác Prenn có vườn thú. Đi xa thì dã ngoại tới thác Pongour, thác Gougah. Sách khen hồ Than Thở thơ mộng, gọi Đà Lạt là chốn trăng mật.\n\nSách khen nhất là cái chợ mới giữa trung tâm. Người viết cho rằng chợ thuộc hàng đẹp nhất châu Á. Trái cây, bông hoa bày la liệt. Đi chợ còn gặp nhiều bà con dân tộc từ các buôn làng quanh vùng xuống.\n\nMuốn tới thăm buôn làng thì ghé Phòng du lịch Đà Lạt trên đường Yersin, họ lo cho. Vô làng, khách được mời rượu cần, cả nhóm uống chung một ché bằng cần trúc.\n\nCó một chi tiết dễ thương: Đà Lạt năm đó chỉ có đúng một hộp đêm, nằm trong một căn nhà gỗ sửa lại giữa khu biệt thự. Vì không có cái thứ hai nên người ta gọi gọn là Night Club.\n\nVậy đó bà con. Hơn sáu chục năm rồi, chợ vẫn đông, hồ vẫn đẹp. Còn hộp đêm kia ở chỗ nào thì sách không ghi.",
+    "nguon": [
+     "https://archive.org/details/VisitFascinatingVietnam",
+     "https://en.wikipedia.org/wiki/Lien_Khuong_International_Airport",
+     "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_%C4%90%C3%A0_L%E1%BA%A1t"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Sách 'Visit Fascinating Vietnam' (Vietnam Tourist Association, 1961) — bản quyền chưa rõ, chỉ diễn ý, không trích dài",
+      "nguon": [
+       "https://archive.org/details/VisitFascinatingVietnam"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "So Đà Lạt với Genève: khách sạn sang, biệt thự trên các đồi quanh hồ [Visit 1961, tr. 8]",
+      "nguon": [
+       "https://archive.org/details/VisitFascinatingVietnam"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Bay DC-3 từ Sài Gòn 55 phút; ô tô 5 tiếng qua đồi chè, cà phê [Visit 1961, tr. 8]; Air Vietnam bay Sài Gòn – Đà Lạt bằng DC-3 từ khoảng 1957 (en.wikipedia Liên Khương)",
+      "nguon": [
+       "https://archive.org/details/VisitFascinatingVietnam",
+       "https://en.wikipedia.org/wiki/Lien_Khuong_International_Airport"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Golf, quần vợt, bơi thuyền, cưỡi ngựa; vườn thú ở thác Prenn; dã ngoại thác Pongour, Gougah; hồ Than Thở; chốn trăng mật [Visit 1961, tr. 8]. (Ưu đãi vé máy bay cho cặp trăng mật có trong sách — bỏ, không nêu giá)",
+      "nguon": [
+       "https://archive.org/details/VisitFascinatingVietnam"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Chợ mới giữa trung tâm được khen đẹp nhất châu Á, trái cây hoa bày la liệt, nhiều người dân tộc ra chợ [Visit 1961, tr. 8]; chợ Đà Lạt mới khánh thành năm 1960 (vi.wikipedia)",
+      "nguon": [
+       "https://archive.org/details/VisitFascinatingVietnam",
+       "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_%C4%90%C3%A0_L%E1%BA%A1t"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Phòng Du lịch Đà Lạt ở số 12 đường Yersin (tên đường thời đó), nhận đặt chuyến thăm làng người Thượng; rượu cần uống chung qua cần trúc [Visit 1961, mục Tourist organizations; tr. 8]. Đường Yersin năm 1961 là đường nào nay → chưa đối chiếu",
+      "nguon": [
+       "https://archive.org/details/VisitFascinatingVietnam"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Chỉ một hộp đêm, trong một chalet sửa lại ở khu biệt thự, gọi là 'Night Club' [Visit 1961, tr. 9]; vị trí không ghi",
+      "nguon": [
+       "https://archive.org/details/VisitFascinatingVietnam"
+      ],
+      "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": null,
+   "duong": null
+  },
+  {
+   "id": "xua_duong_phan_rang_dran",
+   "ten_nay": "Đường lên Đà Lạt xưa qua Phan Rang – Dran",
+   "ten_cu": null,
+   "lat": null,
+   "lon": null,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Ngồi cáng lên Đà Lạt",
+    "cau_mo": "Con đường từ biển Phan Rang lên Đà Lạt bây giờ chạy xe vài tiếng. Hơn trăm năm trước, người ta đi đường này bằng ngựa, bằng cáng, nghỉ đêm giữa rừng.",
+    "bai_ke": "Bà con mình ơi, giờ đi xe lên Đà Lạt, mấy tiếng là tới. Hồi đầu thế kỷ trước, từ Sài Gòn mà đi ngả Phan Rang thì mất cả hai ngày, phần đường núi phải ngồi cáng.\n\nĐầu năm 1898, người ta mới vạch được con đường mòn đầu tiên từ cao nguyên xuống tới Phan Rang. Mấy năm sau, đoạn dưới đồng bằng xe đi được, còn đoạn leo núi vẫn chỉ là đường mòn cho ngựa, cho la.\n\nMột cuốn sách du lịch năm 1914 dặn khách thế này. Từ Phan Rang, đi xe ngựa tới chân núi, rồi đổi sang cáng, có người Thượng quanh vùng khiêng. Người nhẹ cân thì bốn người khiêng một cáng. Ai nặng hơn bảy mươi lăm ký thì phải tám người. Dọc đường có các trạm, tới trạm thì đổi người khiêng, đổi ngựa.\n\nTối nghỉ ở trạm Dran, bây giờ là vùng Đơn Dương. Sách dặn phải mặc ấm, vì đêm ở đó lạnh lắm. Sáng ra sương phủ trắng thung lũng, nghe tiếng vượn hú trong rừng.\n\nĐoạn từ Dran lên Đà Lạt đi xuyên rừng thông. Một bà khách kể, thông mọc thưa, cỏ thấp, đi như dạo trong công viên lớn, nhìn xuống thấy sông Đa Nhim giữa đồng cỏ xanh.\n\nRồi khoảng mười một giờ trưa, tới một khúc quanh, cây rừng mở ra. Cao nguyên Đà Lạt hiện ra với mấy căn nhà gỗ trên đồi. Sách xưa kể, người ta tưởng như bỗng đứng trước phong cảnh núi Alpes bên châu Âu.\n\nVậy đó bà con. Có thời con đường này người ta đi bằng vai người khiêng, nghỉ đêm giữa rừng thông.",
+    "nguon": [
+     "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf",
+     "https://archive.org/details/situationdelind00doumgoog",
+     "https://archive.org/details/guidedelannam00eber",
+     "https://archive.org/details/onoffdutyinannam00vassiala"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Giữa thập niên 1910, Sài Gòn – Đà Lạt qua ngả Phan Rang mất 2 ngày (qua Phan Thiết – Di Linh 1,5 ngày)",
+      "nguon": [
+       "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đầu năm 1898 vạch đường mòn đầu tiên Lang Biang – Phan Rang [Doumer 1902, tr. 113]",
+      "nguon": [
+       "https://archive.org/details/situationdelind00doumgoog"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Năm 1901: 50 km đường từ Phan Rang tới chân núi, 22 km đường mòn cho la ngựa leo núi, 28 km trên cao nguyên tới Đà Lạt – Đankia [Doumer 1902, tr. 221–222]",
+      "nguon": [
+       "https://archive.org/details/situationdelind00doumgoog"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Thuê xe ngựa ở Phan Rang tới chân núi Đa Bàn; người khiêng cáng là người Thượng, gọi trước lên Dran [Eberhardt 1914, tr. 21]. (Giá thuê người khiêng có trong sách — bỏ, theo luật không nêu giá)",
+      "nguon": [
+       "https://archive.org/details/guidedelannam00eber"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Người nhẹ cân 4 người khiêng một cáng; nặng hơn 75 kg phải 8 người [Eberhardt 1914, tr. 27]",
+      "nguon": [
+       "https://archive.org/details/guidedelannam00eber"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Dọc đường có 'trạm' đổi người khiêng và ngựa [Vassal 1910, tr. 199, chú thích]",
+      "nguon": [
+       "https://archive.org/details/onoffdutyinannam00vassiala"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Nghỉ đêm ở trạm Dran (~1.000 m), đêm rất lạnh; sáng sương phủ thung lũng, tiếng vượn hú [Eberhardt 1914, tr. 22]",
+      "nguon": [
+       "https://archive.org/details/guidedelannam00eber"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đoạn Dran – Đà Lạt qua rừng thông [Eberhardt 1914, tr. 22–23]; thông thưa, cỏ ngắn như công viên lớn, nhìn xuống thung lũng Đa Nhim [Vassal 1910, tr. 211]",
+      "nguon": [
+       "https://archive.org/details/guidedelannam00eber",
+       "https://archive.org/details/onoffdutyinannam00vassiala"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Khoảng 11 giờ trưa, ở một khúc quanh thấy cao nguyên Đà Lạt và các chalet, tưởng như cảnh núi Alpes [Eberhardt 1914, tr. 23]",
+      "nguon": [
+       "https://archive.org/details/guidedelannam00eber"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Ảnh EFEO 'Route Đăng Kia – Đà Lạt': ô tô gặp ghế do người Thượng khiêng (không ghi năm) — xác nhận lối đi bằng cáng/ghế khiêng",
+      "nguon": [
+       "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf"
+      ],
+      "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": null,
+   "duong": null
+  },
+  {
+   "id": "xua_duong_phan_thiet_di_linh",
+   "ten_nay": "Đường lên Đà Lạt xưa qua Phan Thiết – Di Linh",
+   "ten_cu": "Route coloniale 20 (từ Sài Gòn)",
+   "lat": null,
+   "lon": null,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Ngả Di Linh, đường của ngựa và cáng",
+    "cau_mo": "Con đường từ Sài Gòn qua Di Linh lên Đà Lạt mình hay đi bây giờ, ngày xưa có lúc chưa chạy nổi ô tô.",
+    "bai_ke": "Bà con mình ơi, đường từ Sài Gòn lên Đà Lạt bây giờ đi ngang Di Linh, rồi qua đèo Prenn. Ngả này có chuyện xưa vui lắm.\n\nHồi đầu thế kỷ trước, người Sài Gòn khuyên nhau lên Di Linh, Lang Biang ngắm cảnh. Mà đi thì cực. Một cuốn sách du lịch năm 1914 viết: năm đó chắc ô tô mới chạy được từ Phan Thiết lên Di Linh, may ra tới Đà Lạt. Còn trước đó thì cưỡi ngựa, đi xe kéo, ngồi cáng.\n\nLúc làm đường Di Linh lên Đà Lạt, người ta đặt đường ray nhỏ cho xe goòng chở đồ. Một ông khách Pháp có nghe kể chuyện lạ: voi rừng kéo cả đoạn ray với xe goòng vô sâu trong rừng cả cây số. Chuyện này chưa ai kiểm chứng.\n\nGần tới Đà Lạt, đường men theo thác Đa Nhim cao chừng hai mươi tám mét. Qua sông thì ngồi đò kéo bằng dây cáp. Khúc cuối, đường ngược con suối Prenn chừng sáu cây số, rồi men theo sống đồi đá, có chỗ nhìn xuống vực sâu mấy trăm mét, hai bên toàn thông. Nghe là thấy bóng dáng đèo Prenn bây giờ.\n\nÍt năm sau, ngả này đi tàu rồi đi đường bộ, mất chừng một ngày rưỡi. Tới năm 1938, sách du lịch ghi đường số 20 từ Sài Gòn lên Đà Lạt dài ba trăm lẻ năm cây số, đi ô tô chừng sáu tiếng. Dọc đường ghé được thác Gougah sát bên lề.\n\nVậy đó bà con. Con đường mình chạy một buổi là tới, ngày xưa là chuyến đi mấy ngày trời.",
+    "nguon": [
+     "https://archive.org/details/bnf-bpt6k6101537h",
+     "https://archive.org/details/guidedelannam00eber",
+     "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf",
+     "https://archive.org/details/lamiseenvaleurde00sarr",
+     "https://archive.org/details/ldpd_6345193_000"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Người Sài Gòn khuyên lên Di Linh và Lang Biang — vùng đẹp mà ít người tới [Rondet-Saint, Choses de l'Indochine contemporaine, 1916, tr. 147; chuyến đi khoảng 1910–1912]",
+      "nguon": [
+       "https://archive.org/details/bnf-bpt6k6101537h"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Sách dự đoán năm 1914 mới có thể đi ô tô Phan Thiết – Di Linh, có khi tới Đà Lạt; lúc viết chỉ có ngựa, xe kéo, cáng [Eberhardt 1914, tr. 33]",
+      "nguon": [
+       "https://archive.org/details/guidedelannam00eber"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Làm đường Di Linh – Đà Lạt dùng ray Decauville, xe goòng; giai thoại voi kéo ray, xe goòng vào rừng cả nghìn mét — tác giả kể lại [Rondet-Saint 1916, tr. 222] → giữ 'nghe kể', 'chưa ai kiểm chứng'",
+      "nguon": [
+       "https://archive.org/details/bnf-bpt6k6101537h"
+      ],
+      "do_chac": "chưa chắc"
+     },
+     {
+      "du_kien": "4 km trước Phi Nôm đường dọc thác Đa Nhim cao 28 m; trạm Đa Nhim qua sông bằng đò kéo dây cáp [Eberhardt 1914, tr. 32]",
+      "nguon": [
+       "https://archive.org/details/guidedelannam00eber"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Ngược suối Prenn 6 km, rồi 4 km đường mòn trên sống đồi đá, nhìn xuống vực sâu vài trăm mét, toàn thông [Eberhardt 1914, tr. 32]; 'tiền thân đèo Prenn' là suy ra → 'nghe là thấy hình bóng'",
+      "nguon": [
+       "https://archive.org/details/guidedelannam00eber"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Giữa thập niên 1910, Sài Gòn – Đà Lạt qua Phan Thiết – Djiring mất 1,5 ngày, đi tàu rồi đường bộ",
+      "nguon": [
+       "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đầu thập niên 1920 ô tô đã lên Đà Lạt qua Phan Thiết – Di Linh [Sarraut, La mise en valeur des colonies françaises, 1923, tr. 494] (không đưa năm vào lời kể)",
+      "nguon": [
+       "https://archive.org/details/lamiseenvaleurde00sarr"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đường thuộc địa số 20 Sài Gòn – Di Linh – Đà Lạt 305 km, ô tô khoảng 6 tiếng; thác Gougah ở cây số 38 sát đường [Glimpses 1938, tr. 67, 45, 38]",
+      "nguon": [
+       "https://archive.org/details/ldpd_6345193_000"
+      ],
+      "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": null,
+   "duong": null
+  },
+  {
+   "id": "xua_khach_san_buoi_dau",
+   "ten_nay": "Khách sạn Đà Lạt buổi đầu",
+   "ten_cu": null,
+   "lat": 11.9376,
+   "lon": 108.4404,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Từ nhà trạm gỗ tới bốn khách sạn",
+    "cau_mo": "Mấy ngọn đồi quanh hồ bây giờ đầy khách sạn. Hồi đầu, khách lên Đà Lạt có khi chẳng biết ngủ chỗ nào cho đàng hoàng.",
+    "bai_ke": "Bà con mình ơi, Đà Lạt bây giờ khách sạn nhiều không đếm xuể. Mà hồi đầu, khách lên tới nơi có khi chẳng biết ngủ chỗ nào cho đàng hoàng.\n\nBuổi đầu, chỗ nghỉ cho khách là một căn nhà trạm lớn bằng gỗ, người ta gọi là sala, dùng làm khách sạn. Sách xưa kể, ông chủ khách sạn dưới Phan Rang kiêm luôn khách sạn trên Đà Lạt.\n\nMấy năm sau, một ông khách Pháp đi ngang còn viết: dưới Di Linh đang dựng một khách sạn nhỏ, còn trên Đà Lạt người ta đang cố mở thêm một cái. Nghĩa là Đà Lạt khi ấy vẫn chưa có khách sạn ra hồn.\n\nPhải tới năm 1922, sách ghi Đà Lạt mở hai khách sạn, cộng lại sáu chục phòng, để người ta đem cả nhà lên ở dài ngày.\n\nRồi biệt thự, khách sạn mọc lên nhanh lắm. Tới năm 1938, một cuốn sách du lịch liệt kê bốn khách sạn ở Đà Lạt. Lớn nhất là khách sạn Du Parc, bảy chục phòng. Rồi tới Langbian Palace ba mươi tám phòng, Grand Hôtel ba chục phòng, và Hôtel d'Annam nhỏ xíu, mười hai phòng. Dưới đèo, gần Dran, còn có khách sạn Bellevue chỉ bốn phòng cho khách đi đường.\n\nHơn hai chục năm sau nữa, sách du lịch còn nhắc những nhà trọ nhỏ kiểu Âu, như La Savoisienne chỉ mười hai phòng mà nấu ăn ngon theo kiểu vùng núi Savoie bên Pháp.\n\nVậy đó bà con. Từ một căn nhà trạm bằng gỗ, chưa tới bốn chục năm, Đà Lạt đã thành nơi khách sạn nằm khắp các ngọn đồi.",
+    "nguon": [
+     "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf",
+     "https://archive.org/details/guidedelannam00eber",
+     "https://archive.org/details/bnf-bpt6k6101537h",
+     "https://archive.org/details/lamiseenvaleurde00sarr",
+     "https://archive.org/details/IA41547122_0020",
+     "https://archive.org/details/ldpd_6345193_000",
+     "https://archive.org/details/VisitFascinatingVietnam"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Năm 1901 Đà Lạt có một nhà gỗ lớn 'Sala' dùng làm khách sạn (EFEO); nhà trạm lớn (sala) sửa thành khách sạn [Eberhardt 1914, tr. 24]",
+      "nguon": [
+       "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf",
+       "https://archive.org/details/guidedelannam00eber"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Chủ khách sạn Phan Rang cũng trông khách sạn Đà Lạt, giới thiệu khách chỗ thuê xe [Eberhardt 1914, tr. 21]",
+      "nguon": [
+       "https://archive.org/details/guidedelannam00eber"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Khoảng 1910–1912: Di Linh đang dựng khách sạn nhỏ, Đà Lạt đang cố mở thêm một khách sạn [Rondet-Saint 1916, tr. 228]. (Báo Lâm Đồng / Wikipedia nói khách sạn đầu tiên Hôtel du Lac 1907 — vênh với lời này)",
+      "nguon": [
+       "https://archive.org/details/bnf-bpt6k6101537h"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Năm 1922 mở hai khách sạn tổng 60 phòng cho gia đình người Âu lên ở dài ngày [Sarraut 1923, tr. 494]",
+      "nguon": [
+       "https://archive.org/details/lamiseenvaleurde00sarr"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Trong vài năm mọc lên nhiều biệt thự xinh và khách sạn sang [Nguyen-Van Nguyen 1932, tờ quét 37]",
+      "nguon": [
+       "https://archive.org/details/IA41547122_0020"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Danh sách 1938: Langbian Palace 38 phòng, Hôtel d'Annam 12, Hôtel du Parc 70, Grand Hôtel de Dalat 30; Hôtel de Bellevue gần Dran 4 phòng [Glimpses 1938, tr. 64]",
+      "nguon": [
+       "https://archive.org/details/ldpd_6345193_000"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Năm 1961: nhà trọ La Savoisienne chỉ 12 phòng, nấu ăn theo kiểu vùng Savoie [Visit Fascinating Vietnam 1961, tr. 8 — bản quyền chưa rõ, chỉ diễn ý]",
+      "nguon": [
+       "https://archive.org/details/VisitFascinatingVietnam"
+      ],
+      "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": null,
+   "duong": null
+  },
+  {
+   "id": "xua_thanh_pho_dang_xay_1926",
+   "ten_nay": "Đà Lạt năm 1926",
+   "ten_cu": null,
+   "lat": 11.9402,
+   "lon": 108.4376,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Thành phố đang xây, con nít má đỏ",
+    "cau_mo": "Phố xá mình đang đi, đúng trăm năm trước còn ngổn ngang hố đất, lò gạch. Có một ông bác sĩ đã đi soi từng vũng nước ở đây.",
+    "bai_ke": "Bà con mình ơi, năm 1926 có một ông bác sĩ người Pháp lên Đà Lạt với một việc lạ: đi tìm lăng quăng, tìm muỗi, coi thành phố mới này có sợ bệnh sốt rét không. Nhờ vậy mình biết Đà Lạt năm ấy trông ra sao.\n\nÔng gọi Đà Lạt là một thành phố đang xây. Chỗ nào cũng đào đất, đắp đất, mở đường. Lò gạch có ở nhiều nơi. Thợ gạch đào đất làm gạch thành những cái hố rộng mà nông, mưa xuống là đọng nước. Đà Lạt cũng đã có nhà máy điện, nằm gần một con suối có bóng cây.\n\nNgười Âu ở hẳn trên này còn ít. Dân trong phố phần lớn là người Việt từ dưới xuôi lên. Có người lên làm thợ, rồi nông dân, người buôn bán tới ở luôn. Họ đi lại với miền biển, với Dran, Di Linh bằng xe khách, xe tải, đều đặn lắm.\n\nÔng thấy nhiều nhà trữ nước ăn trong lu có đậy nắp đàng hoàng. Ông ghé một ngôi trường có chừng sáu chục em nhỏ, sạch sẽ, quần áo tươm tất, má hồng hào. Ông viết, trẻ em Đà Lạt khỏe mạnh lạ thường, đi khắp Nam Trung Kỳ và Nam Kỳ chưa thấy ở đâu như vậy.\n\nCũng năm đó, có người đắp thêm một cái hồ mới cách phố chừng ba cây số về phía tây. Hồ đó nay là hồ nào thì chưa ai nói chắc.\n\nVậy đó bà con. Trăm năm trước, phố núi mình còn ngổn ngang gạch đất, mà đã nổi tiếng là nơi con nít mau lớn, má đỏ hây hây.",
+    "nguon": [
+     "https://archive.org/details/bulletin-de-la-societe-de-pathologie-exotique_1927_20_5",
+     "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf",
+     "https://archive.org/details/IA41547122_0020"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Bác sĩ M. Borel điều tra sốt rét ở Đà Lạt năm 1926 [Borel, Résultats d'une enquête malariologique à Dalat, Bull. Soc. Path. Exot. 1927, tr. 428–433]",
+      "nguon": [
+       "https://archive.org/details/bulletin-de-la-societe-de-pathologie-exotique_1927_20_5"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đà Lạt là 'thành phố đang xây': đào đắp đất, mở đường, nghề làm gạch; thợ gạch đào hố rộng, nông, đọng nước [Borel 1927, tr. 428, 433]",
+      "nguon": [
+       "https://archive.org/details/bulletin-de-la-societe-de-pathologie-exotique_1927_20_5"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Nhà máy điện gần một con suối có bóng cây [Borel 1927, tr. 429]; EFEO: thành phố có hệ thống đường và nhà máy điện trong khoảng 1919–1923",
+      "nguon": [
+       "https://archive.org/details/bulletin-de-la-societe-de-pathologie-exotique_1927_20_5",
+       "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Người Âu ở hẳn còn ít [Borel 1927, tr. 429]; dân phần lớn người Việt từ nơi khác tới: theo người Âu (công chức, người làm) hoặc lên làm thợ, rồi thợ thủ công, nông dân, buôn bán ở hẳn; đi lại với miền biển, Dran, Di Linh bằng xe khách, xe tải [tr. 430]. (Câu gốc có nhắc lính — lời kể bỏ)",
+      "nguon": [
+       "https://archive.org/details/bulletin-de-la-societe-de-pathologie-exotique_1927_20_5"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Nhiều nhà người Việt trữ nước trong lu, thùng có nắp đậy [Borel 1927, tr. 428]",
+      "nguon": [
+       "https://archive.org/details/bulletin-de-la-societe-de-pathologie-exotique_1927_20_5"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Thăm một trường chừng 60 em, sạch sẽ, áo quần tươm tất, má hồng [Borel 1927, tr. 431]; trẻ em khỏe lạ thường, chưa thấy ở đâu khác trong Nam Trung Kỳ và Nam Kỳ [tr. 433]",
+      "nguon": [
+       "https://archive.org/details/bulletin-de-la-societe-de-pathologie-exotique_1927_20_5"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Cuối 1926 tư nhân đắp hồ mới cách Đà Lạt ~3 km về phía tây (khu đất ông O'Neil) [Borel 1927, tr. 428]; hồ nào ngày nay chưa rõ",
+      "nguon": [
+       "https://archive.org/details/bulletin-de-la-societe-de-pathologie-exotique_1927_20_5"
+      ],
+      "do_chac": "chưa chắc"
+     },
+     {
+      "du_kien": "Kết luận: đắp hồ ở chỗ thoáng gió, bờ dốc, nước sâu thì không hại [Borel 1927, tr. 433]; luận án 1932 cũng ghi Đà Lạt không có sốt rét bản địa [Nguyen-Van Nguyen 1932, tờ quét 49]",
+      "nguon": [
+       "https://archive.org/details/bulletin-de-la-societe-de-pathologie-exotique_1927_20_5",
+       "https://archive.org/details/IA41547122_0020"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": null,
+   "duong": null
+  },
+  {
+   "id": "xua_tram_dankia",
+   "ten_nay": "Trạm nông nghiệp Đankia",
+   "ten_cu": "Station agricole de Dankia",
+   "lat": 12.0163,
+   "lon": 108.3982,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Vườn dâu tây dưới chân núi",
+    "cau_mo": "Phía chân núi Lang Biang có một vùng tên Đankia. Ở đó, hơn trăm năm trước, người ta trồng thử những luống rau, luống hoa xứ lạnh đầu tiên.",
+    "bai_ke": "Bà con mình ơi, dưới chân núi Lang Biang có một vùng tên Đankia. Có lúc người ta tính dựng khu nghỉ mát ngay ở đây. Sau chọn chỗ Đà Lạt bây giờ, còn Đankia thành trạm thử trồng trọt.\n\nTrạm lập từ cuối những năm 1890. Có một trạm đo mưa, đo nắng, và một vườn rau. Để thử coi cao nguyên trồng được gì, sau này nuôi cả khu nghỉ mát.\n\nChừng mười năm sau, có một bà khách ghé trạm rồi viết lại trong sách. Sách xưa kể: người trông trạm là một ông nhà nông từ miền Nam nước Pháp. Ruộng có yến mạch, lúa mạch, bắp cao gần đầu người, có cả mía. Vườn rau có đậu, cà rốt, xà lách, cà tím, mà trồng được quanh năm.\n\nLạ nhất là dâu tây. Bà khách ghi: chỗ khác ở Trung Kỳ nóng nực không có, vậy mà ở đây dâu tây mọc tốt, ngay trên sườn đồi trồng cả dứa với chuối.\n\nQuanh nhà thì trồng hoa hồng, cẩm chướng, thược dược, violet. Hoa xứ lạnh mọc ngay bên cây xứ nóng.\n\nÔng trưởng trạm còn đem bò cái, bò đực giống Bretagne từ Pháp sang, cho lai với bò ở đây. Chiều chiều, mấy đàn bò từ khắp các đồi kéo nhau về chuồng gần như cùng một lúc.\n\nMấy chục năm sau, rau, hoa, dâu tây thành cái tên của Đà Lạt. Mà nghe kể, việc trồng thử cây xứ lạnh trên cao nguyên đã bắt đầu từ cái trạm dưới chân núi này.\n\nVậy đó bà con. Vùng chân núi này từng là khu vườn thử của cả thành phố.",
+    "nguon": [
+     "https://en.wikipedia.org/wiki/Da_Lat",
+     "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf",
+     "https://archive.org/details/situationdelind00doumgoog",
+     "https://baophapluat.vn/nha-nong-o-pho-post98016.html",
+     "https://archive.org/details/onoffdutyinannam00vassiala",
+     "https://archive.org/details/chinadirectory1924",
+     "https://archive.org/details/IA41547122_0020"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Khu nghỉ dưỡng ban đầu định đặt ở Dankia, sau chọn chỗ Đà Lạt nay (Wikipedia: Tardif đề nghị; EFEO: chốt chọn Đà Lạt thay Đăng Kia năm 1901)",
+      "nguon": [
+       "https://en.wikipedia.org/wiki/Da_Lat",
+       "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Trạm thí nghiệm có trạm khí tượng và vườn rau trên cao nguyên. Năm lệch: Doumer ghi tháng 10/1897 [Doumer, Situation de l'Indo-Chine, 1902, tr. 113]; Báo Pháp Luật ghi 1898 ở Đăng Kia → kể 'cuối những năm 1890'",
+      "nguon": [
+       "https://archive.org/details/situationdelind00doumgoog",
+       "https://baophapluat.vn/nha-nong-o-pho-post98016.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Trạm lập để sau này cấp thịt, rau cho khu nghỉ dưỡng [Vassal 1910, tr. 234]",
+      "nguon": [
+       "https://archive.org/details/onoffdutyinannam00vassiala"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Người trông trạm là ông d'André, nhà nông từ miền Nam nước Pháp; ruộng yến mạch, lúa mạch, bắp cao ~6 feet, mía, kiều mạch [Vassal 1910, tr. 234]. (Báo Pháp Luật nêu kỹ sư M. Jacquet quản lý trạm năm 1898 → lời kể không nêu tên)",
+      "nguon": [
+       "https://archive.org/details/onoffdutyinannam00vassiala"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Vườn rau đậu, đậu Hà Lan, cà rốt, xà lách, cà tím, trồng quanh năm [Vassal 1910, tr. 234–235]",
+      "nguon": [
+       "https://archive.org/details/onoffdutyinannam00vassiala"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Dâu tây — chỗ khác ở Trung Kỳ không có — mọc tốt trên cùng sườn đồi với dứa, chuối [Vassal 1910, tr. 235]",
+      "nguon": [
+       "https://archive.org/details/onoffdutyinannam00vassiala"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Hoa hồng, cẩm chướng, thược dược, sen cạn, violet, bóng nước quanh nhà [Vassal 1910, tr. 234]",
+      "nguon": [
+       "https://archive.org/details/onoffdutyinannam00vassiala"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đem bò cái và bò đực giống Bretagne từ Pháp sang lai giống; chiều chiều các đàn bò về chuồng gần như cùng lúc [Vassal 1910, tr. 235]",
+      "nguon": [
+       "https://archive.org/details/onoffdutyinannam00vassiala"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Trạm còn hoạt động năm 1924 [Directory and Chronicle 1924, tr. 1144]; trạm khí tượng Đankia đo mưa 1898–1911 [Nguyen-Van Nguyen 1932, tờ quét 33] (không đưa vào lời kể)",
+      "nguon": [
+       "https://archive.org/details/chinadirectory1924",
+       "https://archive.org/details/IA41547122_0020"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Trạm khảo nghiệm Đăng Kia là cơ sở ban đầu cho nghiên cứu, thử nghiệm cây trồng ở Đà Lạt (Báo Pháp Luật) → giữ 'nghe kể'",
+      "nguon": [
+       "https://baophapluat.vn/nha-nong-o-pho-post98016.html"
+      ],
+      "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": null,
+   "duong": null
   }
  ],
  "anh_khong_dung": [

@@ -136,13 +136,16 @@ def main():
                  'the_1963': None, 'cau_ngan': [], 'chuyen_ke': None, 'anh': [], 'loai': c.get('loai'), 'chu_de': c.get('chu_de'), 'duong': c.get('duong')}
             noi.append(n); theo_ten[c['ten']] = n
         if c['slug'] in pho: n['slug_pho'] = c['slug']
-        if n['chuyen_ke']: continue                      # đã có chuyện của phiên Nghiên cứu ngoài
+        dich = 'chuyen_ke'
+        if n['chuyen_ke']: dich = 'chuyen_them'          # nơi đã có chuyện chính: chuyện thứ hai trở đi xếp vào chuyen_them
         url = []
         for d in c['nguon_du_kien']:
             for u in d['nguon']:
                 if u not in url: url.append(u)
-        n['chuyen_ke'] = {'tieu_de': c['tieu_de'], 'cau_mo': c['cau_mo'], 'bai_ke': c['bai_ke'], 'nguon': url, 'nguon_du_kien': c['nguon_du_kien'],
+        ck = {'tieu_de': c['tieu_de'], 'cau_mo': c['cau_mo'], 'bai_ke': c['bai_ke'], 'nguon': url, 'nguon_du_kien': c['nguon_du_kien'],
                           'ngay_kiem': c.get('ngay_kiem', ''), 'chua_chac': bool(c.get('chua_chac'))}
+        if dich == 'chuyen_ke': n['chuyen_ke'] = ck
+        else: n.setdefault('chuyen_them', []).append(ck)
     for n in noi:
         if n['chuyen_ke']: n['chuyen_ke'].setdefault('ngay_kiem', ke['ngay'])
     out = {'ngay': ke['ngay'], 'nguon': 'Ecosystem-Hub/docs/research/2026-12-02_dalat_* (phiên Nghiên cứu ngoài), bản chép: docs/research/chuyen_xua/',

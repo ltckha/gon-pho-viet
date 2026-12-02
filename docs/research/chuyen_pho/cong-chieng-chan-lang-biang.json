@@ -1,0 +1,60 @@
+{
+ "slug": "cong-chieng-chan-lang-biang",
+ "ten_noi": "Bon Đưng, chân núi Lang Biang",
+ "ten": "Cồng chiêng dưới chân Lang Biang",
+ "ten_cu": null,
+ "loai": "chuyen_xua",
+ "chu_de": "người Cơ Ho, Lạch",
+ "tieu_de": "Mỗi cái chiêng có một vị thần",
+ "cau_mo": "Mình đang tới vùng chân núi Lang Biang, nơi các bon làng người Cơ Ho. Tối tối ở đây hay vang tiếng cồng chiêng đó bà con.",
+ "bai_ke": "Bà con mình ơi, tới chân núi Lang Biang mà nghe tiếng cồng chiêng vọng ra từ một ngôi nhà dài, là mình đang nghe một thứ di sản của cả thế giới.\n\nNăm 2005, UNESCO công nhận Không gian văn hóa cồng chiêng Tây Nguyên là kiệt tác di sản truyền khẩu và phi vật thể của nhân loại. Lâm Đồng nằm trong không gian đó, và người Lạch, một nhóm của dân tộc Cơ Ho ở đây, cũng có tên trong số các dân tộc giữ di sản.\n\nVới đồng bào, cái chiêng không chỉ để đánh cho vui. Người ta tin mỗi cái chiêng có một vị thần ở trong. Chiêng càng xưa, thần càng mạnh.\n\nTiếng chiêng có mặt trong những dịp lớn của bon làng, của dòng họ. Lễ cầu mùa, lễ mừng lúa mới. Rồi trong nhà thì lúc dựng nhà dài, lúc đặt tên cho con, lúc cưới hỏi. Một đời người, đi tới đâu cũng có tiếng chiêng theo.\n\nỞ Bon Đưng dưới chân núi, có câu lạc bộ cồng chiêng lập từ năm 1998, ban đầu là mấy chục cặp vợ chồng trong một dòng họ. Họ tập trong ngôi nhà dài nép dưới tán thông. Người già dạy đánh chiêng, múa xoang, hát dân ca cho lớp trẻ, không cần sách vở gì hết, cứ nghe rồi nhớ.\n\nBây giờ vùng chân núi có hơn chục đội chiêng. Tối tối, bên đống lửa, các đội đánh chiêng cho khách phương xa nghe.\n\nVậy đó bà con. Tiếng chiêng ở chân núi Lang Biang là tiếng của những vị thần nhỏ, được truyền từ ông bà qua con cháu bằng chính đôi tai.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Ngày 25/11/2005 UNESCO công nhận Không gian văn hóa cồng chiêng Tây Nguyên là Kiệt tác di sản truyền khẩu và phi vật thể của nhân loại; Lâm Đồng nằm trong không gian này",
+   "nguon": [
+    "https://en.wikipedia.org/wiki/Space_of_gong_culture",
+    "https://baovanhoa.vn/dan-toc-ton-giao/cong-chieng-bau-vat-giua-dai-ngan-tay-nguyen-108331.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Wikipedia liệt kê người Lạch (Koho) trong các dân tộc của không gian cồng chiêng; mỗi chiêng chứa một vị thần, chiêng càng xưa thần càng mạnh",
+   "nguon": [
+    "https://en.wikipedia.org/wiki/Space_of_gong_culture"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Cồng chiêng có trong lễ cầu mùa, cầu mưa, mừng lúa mới và nghi lễ gia đình: dựng nhà dài, đặt tên con, cưới hỏi",
+   "nguon": [
+    "https://baovanhoa.vn/dan-toc-ton-giao/cong-chieng-bau-vat-giua-dai-ngan-tay-nguyen-108331.html"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Bon Đưng 1: CLB lập năm 1998, ban đầu khoảng 20 cặp vợ chồng trong dòng họ; sinh hoạt trong nhà dài dưới tán thông; người già truyền dạy chiêng, múa xoang, dân ca không qua sách vở; phường có hơn 10 CLB, đội cồng chiêng; biểu diễn đêm lửa trại (không nêu tên người còn sống)",
+   "nguon": [
+    "https://tienphong.vn/mach-nguon-van-hoa-duoi-chan-lang-biang-post1858380.tpo"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Các bản dưới chân Lang Biang 'đâu đâu cũng tập luyện cồng chiêng'; có biểu diễn, lửa trại cho du khách",
+   "nguon": [
+    "https://nhandan.vn/duoi-chan-nui-lang-biang-post355206.html"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Toạ độ: đường 'Bon Đưng' (Bon Đưng 2) trên OpenStreetMap qua Nominatim — điểm đại diện cho vùng bon Đưng",
+   "nguon": [
+    "https://nominatim.openstreetmap.org/search?q=Bon+%C4%90%C6%B0ng&countrycodes=vn&format=jsonv2"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 12.0136833,
+ "lon": 108.4252885,
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false
+}

@@ -1,0 +1,68 @@
+{
+ "slug": "lang-dankia-nguoi-lach",
+ "ten_noi": "Làng Đankia (chân núi Lang Biang)",
+ "ten": "Làng Đankia của người Lạch",
+ "ten_cu": "Đăng Ja",
+ "loai": "chuyen_xua",
+ "chu_de": "người Cơ Ho, Lạch",
+ "tieu_de": "Làng dưới chân núi, tiền công bằng muối",
+ "cau_mo": "Phía chân núi Lang Biang là vùng Đankia. Hơn trăm năm trước, ở đây có một làng của người Lạch mà khách lạ đã ghé thăm rồi viết lại đó bà con.",
+ "bai_ke": "Bà con mình ơi, vùng Đankia dưới chân núi Lang Biang bây giờ là đồng cỏ, là hồ. Mà hơn trăm năm trước, ở đây có một ngôi làng của người Lạch.\n\nSách hướng dẫn du lịch năm 1914 tả: phía xa là đỉnh Lang Biang, nép dưới chân núi là làng Đankia. Một bà khách người Anh ghé làng khoảng năm 1906 cũng ghi y vậy, và nói làng này dễ tới hơn các làng khác. Đi qua một dải đất bằng trồng lúa rẫy, trồng bắp là tới.\n\nBà khách tả: nhà trong làng là nhà dài, mái tranh xuống thấp gần chạm đất, đặt rải rác, có hàng rào bao quanh. Làng nuôi heo, nuôi trâu, nuôi dê. Con nít trong làng giã lúa bằng chày gỗ dài, cối là một khúc thân cây khoét rỗng, giã xong thì sàng cho bay trấu.\n\nCó một chi tiết dễ thương. Bà con trong làng đi làm thuê cho trạm trồng trọt gần đó, nhưng ít muốn nhận tiền. Họ thích được trả bằng diêm quẹt, bằng vải, và nhất là bằng muối.\n\nSách năm 1914 còn ghi người quanh vùng đeo vòng đồng ở tay, ở chân, thích hạt cườm, và căng dái tai bằng khoen gỗ. Tới mấy năm gần đây, báo Nhân Dân vẫn gặp vài cụ già ở chân núi còn giữ tục căng tai.\n\nCòn cái tên Đankia? Nhóm nghiên cứu Đại học Đà Lạt cho biết nó là tên người Pháp đọc trại từ tiếng Cơ Ho \"Đăng Ja\", nghĩa là đồi cỏ.\n\nVậy đó bà con. Dưới cái tên Tây nghe lạ tai, vẫn còn nguyên một ngọn đồi cỏ của người Lạch.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Làng Đankia (Dang-Kia) nằm ngay chân núi Lang Biang [Eberhardt 1914, tr. 24; Vassal 1910, tr. 212, 219]",
+   "nguon": [
+    "https://archive.org/details/guidedelannam00eber",
+    "https://archive.org/details/onoffdutyinannam00vassiala"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Bà Gabrielle Vassal (người Anh, vợ bác sĩ Viện Pasteur Nha Trang) ghé làng khoảng 1905–1908; làng dễ tới, qua dải đất bằng trồng lúa rẫy và bắp [tr. 219]",
+   "nguon": [
+    "https://archive.org/details/onoffdutyinannam00vassiala"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Nhà dài mái tranh gần chạm đất, đặt rải rác, có hàng rào; nuôi heo, trâu, dê; trẻ con giã lúa trong cối thân cây khoét rỗng [Vassal, tr. 219–220]",
+   "nguon": [
+    "https://archive.org/details/onoffdutyinannam00vassiala"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Công làm ở Trạm Đankia: người làng thích nhận bằng diêm, vải, nhất là muối [Vassal, tr. 238]",
+   "nguon": [
+    "https://archive.org/details/onoffdutyinannam00vassiala"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Người quanh Lang Biang đeo vòng đồng tay chân, thích hạt cườm, căng dái tai bằng khoen gỗ [Eberhardt 1914, tr. 25–26]; tục cà răng, căng tai còn ở một số người già bản Cù Lần (Nhân Dân)",
+   "nguon": [
+    "https://archive.org/details/guidedelannam00eber",
+    "https://nhandan.vn/duoi-chan-nui-lang-biang-post355206.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Đan Kia là tên người Pháp phiên âm từ tên Cơ Ho 'Đăng Ja' (đồi cỏ) [Võ Thị Thùy Dung và cộng sự, Tạp chí Khoa học ĐH Đà Lạt 14(4), 2024, tr. 84–85]",
+   "nguon": [
+    "https://www.vjol.info.vn/dhdl/en/article/download/146069/119519/264438"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Toạ độ: 'Đan Kia' (place=quarter) trên OpenStreetMap qua Nominatim",
+   "nguon": [
+    "https://nominatim.openstreetmap.org/search?q=%C4%90an+Kia&countrycodes=vn&format=jsonv2"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 12.016342,
+ "lon": 108.3981648,
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false
+}

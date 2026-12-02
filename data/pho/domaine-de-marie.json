@@ -280,7 +280,7 @@
   "https://thuviennhadat.vn/bang-gia-dat/lam-dong/thanh-pho-da-lat/thi-sach-phuong-6",
   "data/lam-dong/nq1671.json (mục 100: Phường 5, Phường 6 và xã Tà Nung → Cam Ly - Đà Lạt; mục 99: Phường 1… → Xuân Hương - Đà Lạt)",
   "data/lam-dong/phuong.json (kiểm điểm nằm trong phường)",
-  "data/lam-dong/da-lat/duong.json (tên đường: Ngô Quyền, Đồi Mai Anh, Mai Hắc Đế, Phạm Ngọc Thạch, Thi Sách, Yết Kiêu, Lê Lai, Nguyễn Khuyến, Lý Tự Trọng)",
+  "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (tên đường: Ngô Quyền, Đồi Mai Anh, Mai Hắc Đế, Phạm Ngọc Thạch, Thi Sách, Yết Kiêu, Lê Lai, Nguyễn Khuyến, Lý Tự Trọng)",
   "https://api.openstreetmap.org/api/0.6/map?bbox=108.422,11.941,108.438,11.958 (tải 25/11/2026, tìm điểm có tên quanh đồi Mai Anh)",
   "https://vnexpress.net/nha-tho-doc-dao-tren-doi-mai-anh-dao-da-lat-2964644.html",
   "https://thanhnien.vn/nha-tho-domaine-de-marie-lanh-dia-duc-ba-giua-long-da-lat-185260329222936747.htm",

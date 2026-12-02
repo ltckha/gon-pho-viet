@@ -196,7 +196,7 @@ def estimate(num, road, chains, anchors):
 
 
 def main(osm_dir):
-    duong = json.load(open(os.path.join(ROOT, 'data', 'lam-dong', 'da-lat', 'duong.json'), encoding='utf-8'))
+    duong = json.load(open(os.path.join(ROOT, 'ban_do_da_lat', 'hien_nay', 'du_lieu', 'map_layers_now.json'), encoding='utf-8'))
     roads = {}
     for d in duong['duong']:
         if 'ten' in d:

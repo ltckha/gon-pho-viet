@@ -108,7 +108,7 @@ def o_luoi(s):
 def chong(pdf, lon0, lat0, lon1, lat1, out, dpi=200):
     from PIL import Image, ImageDraw, ImageFont
     here = os.path.dirname(os.path.abspath(__file__))
-    duong = json.load(open(os.path.join(here, '..', 'data', 'lam-dong', 'da-lat', 'duong.json'), encoding='utf-8'))
+    duong = json.load(open(os.path.join(here, '..', 'ban_do_da_lat', 'hien_nay', 'du_lieu', 'map_layers_now.json'), encoding='utf-8'))
     pts = [wgs_to_px(lo, la, dpi) for lo in (lon0, lon1) for la in (lat0, lat1)]
     x0, x1 = int(min(p[0] for p in pts)), int(max(p[0] for p in pts))
     y0, y1 = int(min(p[1] for p in pts)), int(max(p[1] for p in pts))

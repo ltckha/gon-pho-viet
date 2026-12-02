@@ -203,7 +203,7 @@
   "https://doanhnhan.baophapluat.vn/lam-dong-dau-tu-3242-ty-xay-dung-khu-du-lich-sinh-thai-thac-datanla-1647.html",
   "data/lam-dong/nq1671.json (mục 99: Phường 1, 2, 3, 4, 10 → Xuân Hương - Đà Lạt)",
   "data/lam-dong/phuong.json (kiểm điểm nằm trong phường)",
-  "data/lam-dong/da-lat/duong.json (tên đường: Đèo Prenn, Quốc lộ 20, Trúc Lâm Yên Tử)",
+  "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (tên đường: Đèo Prenn, Quốc lộ 20, Trúc Lâm Yên Tử)",
   "https://api.openstreetmap.org/api/0.6/map?bbox=108.440,11.893,108.458,11.908 (tải 26/11/2026)",
   "https://nominatim.openstreetmap.org (Thác Datanla, Thác Prenn, Thiền Viện Trúc Lâm, Xe Truot Moi; 26/11/2026)",
   "https://vi.wikipedia.org/wiki/Th%C3%A1c_%C4%90atanla",

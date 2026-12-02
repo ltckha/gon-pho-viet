@@ -1,6 +1,6 @@
-"""Gom nghiên cứu "ký ức" Đà Lạt (docs/research/ky_uc/nhom_*.json) thành data/lam-dong/da-lat/ky_uc.json cho thẻ bản đồ 1963.
-Ảnh có giấy phép mở (dung=nhung): lưu bản thu nhỏ ở assets/ky_uc/<md5 12 ký tự của link thu nhỏ>.webp (anh Kha 28/11 chọn lưu vì
-trang xem thử chặn ảnh lấy từ trang khác), luôn kèm tác giả + giấy phép + link trang. Ảnh không có file trong assets/ky_uc thì không hiện. Ảnh có chủ (chi_link) chỉ là link.
+"""Gom nghiên cứu "ký ức" Đà Lạt (docs/research/ky_uc/nhom_*.json) thành ban_do_da_lat/1963/du_lieu/memories_1963.json cho thẻ bản đồ 1963.
+Ảnh có giấy phép mở (dung=nhung): lưu bản thu nhỏ ở ban_do_da_lat/1963/anh_that/<md5 12 ký tự của link thu nhỏ>.webp (anh Kha 28/11 chọn lưu vì
+trang xem thử chặn ảnh lấy từ trang khác), luôn kèm tác giả + giấy phép + link trang. Ảnh không có file trong ban_do_da_lat/1963/anh_that thì không hiện. Ảnh có chủ (chi_link) chỉ là link.
 Bỏ ảnh đánh dấu chưa chắc đúng nơi. Ghép: so_1963 (+ so_khac) → thẻ công trình; nơi không số → tên nhãn trên bản đồ 1963 (NHAN).
 Chạy: python3 tools/build_ky_uc.py"""
 import json, glob, re, os, hashlib, urllib.parse
@@ -21,8 +21,8 @@ for f in sorted(glob.glob('docs/research/ky_uc/nhom_*.json')):
         for a in p.get('anh', []):
             if a.get('dung') == 'nhung' and not a.get('chua_chac') and thu_nho(a.get('anh')):
                 h = hashlib.md5((thu_nho(a['anh']) + '\n').encode()).hexdigest()[:12]
-                if not os.path.exists('assets/ky_uc/%s.webp' % h): continue      # chưa lưu / đã loại (bản đồ, sơ đồ không phải ảnh ký ức)
-                anh.append({'src': 'assets/ky_uc/%s.webp' % h, 'goc': '', 'trang': a['trang'], 'nam': a.get('nam', ''), 'tac_gia': a.get('tac_gia', ''),
+                if not os.path.exists('ban_do_da_lat/1963/anh_that/%s.webp' % h): continue      # chưa lưu / đã loại (bản đồ, sơ đồ không phải ảnh ký ức)
+                anh.append({'src': 'ban_do_da_lat/1963/anh_that/%s.webp' % h, 'goc': '', 'trang': a['trang'], 'nam': a.get('nam', ''), 'tac_gia': a.get('tac_gia', ''),
                             'giay_phep': a.get('giay_phep', ''), 'mo_ta': a.get('mo_ta', '')})
             elif a.get('trang'):
                 if a.get('dung') == 'nhung': bo += 1
@@ -53,5 +53,5 @@ for t in json.load(open('docs/research/ky_uc/tranh_spark.json', encoding='utf-8'
     if e and os.path.exists(t['tep']) and all(b['src'] != t['tep'] for b in e['anh']):
         e['anh'].insert(0, {'src': t['tep'], 'goc': '', 'trang': '', 'nam': 'thập niên 1960', 'tac_gia': 'Tranh vẽ lại (Spark) theo tư liệu', 'giay_phep': '', 'mo_ta': t['mo_ta'], 've': 1})
 json.dump({'nguon': 'docs/research/ky_uc (nghiên cứu 28/11/2026)', 'so': so, 'nhan': nhan},
-          open('data/lam-dong/da-lat/ky_uc.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+          open('ban_do_da_lat/1963/du_lieu/memories_1963.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('thẻ số:', len(so), '· nhãn:', sorted(nhan), '· ảnh hiện:', sum(len(e['anh']) for e in list(so.values()) + list(nhan.values())), '· bỏ ảnh chưa chắc:', bo)

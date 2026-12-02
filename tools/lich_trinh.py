@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lịch trình đi bộ theo phố: data/lam-dong/da-lat/lich_trinh.json
+"""Lịch trình đi bộ theo phố: ban_do_da_lat/hien_nay/du_lieu/walking_routes_now.json
 
 Cách chạy:
   python3 tools/lich_trinh.py <thư mục .xml OSM (tools/tai_osm.py)>
@@ -45,8 +45,8 @@ def dist(a, b):
 
 
 def main(osm_dir):
-    duong = json.load(open(os.path.join(ROOT, 'data', 'lam-dong', 'da-lat', 'duong.json'), encoding='utf-8'))
-    pho = {p['slug']: p for p in json.load(open(os.path.join(ROOT, 'data', 'lam-dong', 'da-lat', 'pho.json'), encoding='utf-8'))['pho']}
+    duong = json.load(open(os.path.join(ROOT, 'ban_do_da_lat', 'hien_nay', 'du_lieu', 'map_layers_now.json'), encoding='utf-8'))
+    pho = {p['slug']: p for p in json.load(open(os.path.join(ROOT, 'ban_do_da_lat', 'hien_nay', 'du_lieu', 'places_now.json'), encoding='utf-8'))['pho']}
     # đồ thị đường đi bộ từ OSM gốc: nút = điểm OSM, cạnh = 2 điểm liền nhau trên cùng đường
     coords, G = {}, {}
     for f in glob.glob(os.path.join(osm_dir, '*.xml')):
@@ -106,7 +106,7 @@ def main(osm_dir):
         out.append({'ten': l['ten'], 'chang': steps, 'tong_m': int(round(tong / 10) * 10), 'tong_phut': int(math.ceil(tong / TOC_DO))})
         print(l['ten'], '|', int(tong), 'm', '|', ' → '.join('%s (%s)' % (s['ten_pho'], s.get('quang_duong_m', 0)) for s in steps))
     json.dump({'toc_do': '4 km/giờ (dốc)', 'nguon': '© OpenStreetMap contributors (đường đi)', 'lich': out},
-              open(os.path.join(ROOT, 'data', 'lam-dong', 'da-lat', 'lich_trinh.json'), 'w', encoding='utf-8'),
+              open(os.path.join(ROOT, 'ban_do_da_lat', 'hien_nay', 'du_lieu', 'walking_routes_now.json'), 'w', encoding='utf-8'),
               ensure_ascii=False, separators=(',', ':'))
 
 

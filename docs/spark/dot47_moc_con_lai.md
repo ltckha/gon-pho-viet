@@ -1,6 +1,6 @@
 # Spark đợt 47 (đánh số chung với game): hình cho các mốc lâu đời còn thiếu (26/11/2026) — ĐÃ GHÉP 26/11/2026
 
-Lấy từ `moc_lau_doi` trong `data/lam-dong/da-lat/pho.json`, bỏ mốc đã có hình (đợt 36, 41, 42, 44, 46) và bỏ quán ăn (quán dùng hình món đợt 45). Anh báo "xong 47" là em tự ghép: thêm dòng vào `MOC_HINH` trong `app.js`; Lang Biang thay `rung_thong` trên bản đồ tỉnh.
+Lấy từ `moc_lau_doi` trong `ban_do_da_lat/hien_nay/du_lieu/places_now.json`, bỏ mốc đã có hình (đợt 36, 41, 42, 44, 46) và bỏ quán ăn (quán dùng hình món đợt 45). Anh báo "xong 47" là em tự ghép: thêm dòng vào `MOC_HINH` trong `app.js`; Lang Biang thay `rung_thong` trên bản đồ tỉnh.
 
 ```
 Vẽ tiếp đợt 47 cho "Gọn Phố Việt" (bản đồ cùng nhà với game "Gọn Tiệm, Sạch Phố"), nét vẽ y hệt 20 mốc Đà Lạt đợt 46 bạn vừa vẽ.

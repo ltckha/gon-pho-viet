@@ -228,7 +228,7 @@
  "nguon_chung": [
   "https://thuviennhadat.vn/bang-gia-dat/lam-dong/thanh-pho-da-lat/khu-hoa-binh-phuong-1",
   "data/lam-dong/nq1671.json (mục 99)",
-  "data/lam-dong/da-lat/duong.json (4 đoạn 'Khu Hòa Bình', vòng một chiều khoảng 250 m)",
+  "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (4 đoạn 'Khu Hòa Bình', vòng một chiều khoảng 250 m)",
   "https://api.openstreetmap.org/api/0.6/map?bbox=108.4340,11.9418,108.4380,11.9452 (tải 25/11/2026)",
   "https://thanhnien.vn/da-lat-chuyen-khu-hoa-binh-tu-cho-cay-xua-den-rap-hoa-binh-nay-185839710.htm",
   "https://vnexpress.net/rap-hoa-binh-ky-uc-vang-son-giua-long-da-lat-5127901.html",

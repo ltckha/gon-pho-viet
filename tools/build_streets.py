@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tạo data/lam-dong/da-lat/duong.json: đường thật, mặt nước, mốc của 5 phường Đà Lạt.
+"""Tạo ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json: đường thật, mặt nước, mốc của 5 phường Đà Lạt.
 
 Cách chạy:
   python3 tools/build_streets.py <thư mục các file .xml tải từ OpenStreetMap> <thư mục json/geojson của vietnamese-provinces-database>
@@ -273,8 +273,8 @@ def main(osm_dir, vpd_dir):
         'moc': moc,
         'pho': pho,
     }
-    os.makedirs(os.path.join(ROOT, 'data', 'lam-dong', 'da-lat'), exist_ok=True)
-    path = os.path.join(ROOT, 'data', 'lam-dong', 'da-lat', 'duong.json')
+    os.makedirs(os.path.join(ROOT, 'ban_do_da_lat', 'hien_nay', 'du_lieu'), exist_ok=True)
+    path = os.path.join(ROOT, 'ban_do_da_lat', 'hien_nay', 'du_lieu', 'map_layers_now.json')
     with open(path, 'w', encoding='utf-8') as fh:
         json.dump(out, fh, ensure_ascii=False, separators=(',', ':'))
     print(path, os.path.getsize(path) // 1024, 'KB |', len(duong), 'đường,', len(nuoc), 'mặt nước,', len(moc), 'mốc')

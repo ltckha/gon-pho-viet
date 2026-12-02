@@ -215,7 +215,7 @@
   "https://thuviennhadat.vn/bang-gia-dat/lam-dong/thanh-pho-da-lat/huyen-tran-cong-chua-phuong-5",
   "data/lam-dong/nq1671.json (mục 99: Phường 1, 2, 3, 4, 10 → Xuân Hương - Đà Lạt; mục 100: Phường 5, 6, xã Tà Nung → Cam Ly - Đà Lạt)",
   "data/lam-dong/phuong.json (kiểm điểm nằm trong phường)",
-  "data/lam-dong/da-lat/duong.json (tên đường: Huỳnh Thúc Kháng, Lê Hồng Phong, Trần Phú, Huyền Trân Công Chúa)",
+  "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (tên đường: Huỳnh Thúc Kháng, Lê Hồng Phong, Trần Phú, Huyền Trân Công Chúa)",
   "https://api.openstreetmap.org/api/0.6/map?bbox=108.424,11.928,108.438,11.940",
   "https://api.openstreetmap.org/api/0.6/map?bbox=108.416,11.930,108.424,11.944"
  ],

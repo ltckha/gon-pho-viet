@@ -3,16 +3,16 @@
 Anh Kha chốt 26/11: vẽ lại kiểu "cách 2" (phẳng, gọn), mọi nét chỉ lấy từ bản đồ cũ, không ghép gì của hiện tại; trang riêng `#da-lat-1963`, nút "Xem Đà Lạt 1963" trên tầng đường Đà Lạt.
 
 - Nguồn: AMS L909 Đà Lạt 1:12.500, ấn bản 1963 — NARA NAID 74797741 (Unrestricted, bản quét 12.006×8.544), GeoPDF USGS `L909XDALAT_geo.pdf` (có toạ độ, hệ Indian 1960 → `tools/ban_do_1963.py` đổi sang WGS84 bằng 3 tham số ING-A 198/881/317. Phép tính khép kín sai < 1 m, nhưng SAI SỐ DATUM thật chưa kiểm thực địa: EPSG:1542 ghi ±25 m mỗi trục, tính cho 14–18°B (Antigravity 27/11). Đo trên dữ liệu: tâm đường dò từ bản 1963 so với OpenStreetMap lệch đều ~1 m (Đông −0,7, Bắc +0,7), trung vị 2 m — nhưng phép đo thiên vì máy tìm đường quanh OSM ±15 m, nên chỉ cho biết không có lệch lớn kiểu 20 m).
-- Tên đường: `docs/research/ams_1963_bang_duong.tsv` (103 tên in ở lề, dò từng số) → `tools/build_1963.py` → `data/lam-dong/da-lat/ten_1963.json`.
-- Tên ấp, khu, hồ, rừng: `docs/research/ams_1963_dia_danh.tsv` (chép tay, đúng chữ in).
-- Dựng: `python3 -I tools/dung_1963.py <L909XDALAT_geo.pdf> [thư mục ảnh soát]` → `data/lam-dong/da-lat/1963.json` (cần scikit-image).
+- Tên đường: `ban_do_da_lat/1963/du_lieu/nguon/street_index_1963.tsv` (103 tên in ở lề, dò từng số) → `tools/build_1963.py` → `ban_do_da_lat/1963/du_lieu/street_names_1963.json`.
+- Tên ấp, khu, hồ, rừng: `ban_do_da_lat/1963/du_lieu/nguon/place_names_1963.tsv` (chép tay, đúng chữ in).
+- Dựng: `python3 -I tools/dung_1963.py <L909XDALAT_geo.pdf> [thư mục ảnh soát]` → `ban_do_da_lat/1963/du_lieu/map_layers_1963.json` (cần scikit-image).
   - Đường (so 6 cách 26/11, xem Artifact "So sánh cách vẽ 1963"):
     - Còn tới nay — cách E "đo mặt cắt": dọc mỗi đường OpenStreetMap, ở mỗi điểm cắt ngang tìm hai nét in song song (liền hoặc đứt, ≥2/5 vị trí mỗi bên), giữa sáng, tâm lệch ≤ 15 m; cả con đường là một đơn vị (theo Uhl và cs. 2022), nối khoảng thiếu ≤ 200 m. Cấp 1 = lòng tô đỏ; còn lại theo bề rộng in.
     - Đường đất đã mất — "dò theo vết": hạt = cặp gạch xám song song (cách 4–11 điểm ảnh); từ hạt bước 5 điểm dọc hướng, rẽ ≤ 14°/bước, hai bên còn gạch, dừng khi chạm đường đã có (`duong_mat`, `dat: 1`). 290 vết, soát mẫu phần lớn đúng; còn vài vết nhầm ở khu chia lô nét đứt. (Cách "nối cặp gạch thành chuỗi" chỉ được 24 đoạn — bỏ.)
     - Bỏ: dò thuần khung xương ảnh (vụn), lấp nét rồi dò khe (vụn), đòi hai mép liền (sót đường đất).
   - Khu dân cư: gom nhà cách ≤ ~16 m thành mảng (`khu`); nhà riêng chỉ hiện khi phóng gần. Nét đường đổi theo mức phóng (`data-zm`).
   - Hồ, rừng: tách màu in. Nhà: khối đen đặc, nén số nguyên.
-- Công trình: `docs/research/ams_1963_cong_trinh.tsv` — 109 công trình đánh số in ở lề trái (tên Anh + tên Việt in trên bản đồ, ô lưới 100 m); số 52 Sân Cù bảng in trùng ô với số 76 nên neo theo vị trí số 52 trên bản đồ. Tìm kiếm trên trang tìm cả tên đường (1963 hoặc nay) và công trình; khớp từ đầu chữ, gõ có dấu thì so có dấu.
+- Công trình: `ban_do_da_lat/1963/du_lieu/nguon/buildings_index_1963.tsv` — 109 công trình đánh số in ở lề trái (tên Anh + tên Việt in trên bản đồ, ô lưới 100 m); số 52 Sân Cù bảng in trùng ô với số 76 nên neo theo vị trí số 52 trên bản đồ. Tìm kiếm trên trang tìm cả tên đường (1963 hoặc nay) và công trình; khớp từ đầu chữ, gõ có dấu thì so có dấu.
 - Đường đất đã mất: lọc vết ranh lô (≥ 2 vết song song sát bên) — soát mẫu khu sân cù, Lâm Sơn: phần lớn vết bám đúng nét đôi.
 - Còn thiếu (đã báo anh): đường còn đứt ở vài ngã ba và khu chợ đã xây lại; đường đất nét đứt bắt được một phần; đường quanh khu chợ cũ còn đứt (khu này nay xây khác, máy dò theo đường nay nên hụt).
 
@@ -26,9 +26,9 @@ Anh Kha chốt 26/11: vẽ lại kiểu "cách 2" (phẳng, gọn), mọi nét c
 - Đường mòn một nét: thêm `duong_mon` (chuỗi gạch đơn thẳng hàng; ít nhầm, chưa bắt hết).
 
 ## Tên đường theo vòng số in trên bản đồ (27/11/2026, anh Kha: "chỗ nào có số là phải kiếm để đưa tên đường vô")
-- `docs/research/ams_1963_vong_so.tsv`: 152 vòng số trên cả tờ — máy tìm vòng tròn, em đọc từng số bằng mắt; 18 số máy không thấy thì tìm tay quanh ô lưới; 1 điểm đầu mũi tên (vòng 11 chỉ vào đường đỏ).
+- `ban_do_da_lat/1963/du_lieu/nguon/number_circles_1963.tsv`: 152 vòng số trên cả tờ — máy tìm vòng tròn, em đọc từng số bằng mắt; 18 số máy không thấy thì tìm tay quanh ô lưới; 1 điểm đầu mũi tên (vòng 11 chỉ vào đường đỏ).
 - `tools/gan_ten_1963.py` (chạy sau `dung_1963.py`): vòng bám khúc đường 1963 gần nhất (≤ 45 m); khúc có nhiều số thì cắt giữa hai vòng; kéo tên sang khúc nối thẳng (≤ 35°, ≤ 500 m), không qua ngã ba rẽ. KHÔNG dùng tên đường nay để đặt chỗ nữa (bỏ cách cũ "kéo theo tên đường nay").
-- Thêm nét: đường tô ĐỎ trong khu phố (bản AMS không viền đen) — vd. Đại lộ Phan Đình Phùng, Minh Mạng; 4 đường vẽ tay theo nét in quanh vòng 39, 45, 76, 92 (`docs/research/ams_1963_duong_tay.json`).
+- Thêm nét: đường tô ĐỎ trong khu phố (bản AMS không viền đen) — vd. Đại lộ Phan Đình Phùng, Minh Mạng; 4 đường vẽ tay theo nét in quanh vòng 39, 45, 76, 92 (`ban_do_da_lat/1963/du_lieu/nguon/handdrawn_roads_1963.json`).
 - Kết quả: 99/99 tên đường có trên bản đồ (4 số còn lại là quảng trường, khu — điểm).
 - Còn nghi: vòng có mũi tên chỉ đường nhỏ trong khu chợ (46, 38, 61, 84) — bám khúc gần nhất, có thể lệch sang đường bên.
 
@@ -49,7 +49,7 @@ Anh Kha chốt 26/11: vẽ lại kiểu "cách 2" (phẳng, gọn), mọi nét c
 | Trên bản đồ | Nghĩa (chú thích in) | Trên trang | Cách lấy |
 |---|---|---|---|
 | Vòng nâu uốn lượn | Đường đồng mức, cách đều 5 m (mực biển trung bình Hà Tiên) | `dong_muc` — nét nâu mờ | màu nâu → khung xương → làm mềm (tools/dia_hinh_1963.py) |
-| Số lẻ "1508,4" cạnh chấm đen | Điểm cao độ (mét) | `do_cao` — "• 1508,4", hiện khi phóng gần | máy khoanh chữ số, em đọc bằng mắt 42 điểm (lượt 2: dò chấm đen + chữ số bên phải, thêm 7, có 1488,2 là điểm đo đạc ở Nhà thờ lớn): docs/research/ams_1963_do_cao.tsv (chưa đủ hết, số bị nét khác đè thì máy bỏ sót) |
+| Số lẻ "1508,4" cạnh chấm đen | Điểm cao độ (mét) | `do_cao` — "• 1508,4", hiện khi phóng gần | máy khoanh chữ số, em đọc bằng mắt 42 điểm (lượt 2: dò chấm đen + chữ số bên phải, thêm 7, có 1488,2 là điểm đo đạc ở Nhà thờ lớn): ban_do_da_lat/1963/du_lieu/nguon/spot_heights_1963.tsv (chưa đủ hết, số bị nét khác đè thì máy bỏ sót) |
 | Ô kẻ nét đứt, có chấm giữa | Vườn / vườn cây trái (Jardin, Verger) | `vuon` — nền vàng nhạt có chấm | chấm đen tròn đứng riêng mọc thành cụm, bỏ trong rừng, khu phố xám |
 | Nền xanh in đặc / chấm xanh lấm tấm | Rừng rậm / rừng thưa | `rung_ram` — xanh đậm hơn trên nền rừng | ô ≥ 60% điểm xanh là rậm (đo: rậm ~83%, thưa ~35%) |
 | Khối xám nhạt | Nhà gỗ hay nhà lá (nhà xây in đen) | `nha_go` — khối nâu nhạt, phóng gần thấy | khối xám gọn, bỏ trong nền xám khu phố (xám ≥ 30% ô 65 m) — 982 khối; khối mảnh < 3 điểm ảnh bị bỏ |
@@ -62,5 +62,5 @@ Anh Kha chốt 26/11: vẽ lại kiểu "cách 2" (phẳng, gọn), mọi nét c
 Chạy lại: `python3 -I tools/dung_1963.py <pdf>` → `python3 -I tools/gan_ten_1963.py` → `python3 -I tools/dia_hinh_1963.py <pdf>`.
 
 ## Khuôn viên và biểu tượng bật lại (27/11/2026)
-- Khung khuôn viên: tự động hỏng (nét đỏ đứt). Cách dùng: em chọn bằng mắt vùng có nét đỏ của 13 nơi lớn (chợ, Palace, Saint Paul, Dinh I, Dinh II, ga, Võ Bị, Đại học, 2 sân vận động, Bùi Thị Xuân, Yersin, Couvent des Oiseaux); máy bao nét đỏ trong vùng (lấp chỗ đứt tăng dần 14→45 điểm ảnh, không được thì bao lồi). Kết quả `docs/research/ams_1963_khuon_vien.json`. Nhà thờ lớn, Dinh III, Viện Pasteur không có khung đỏ rõ → không vẽ.
+- Khung khuôn viên: tự động hỏng (nét đỏ đứt). Cách dùng: em chọn bằng mắt vùng có nét đỏ của 13 nơi lớn (chợ, Palace, Saint Paul, Dinh I, Dinh II, ga, Võ Bị, Đại học, 2 sân vận động, Bùi Thị Xuân, Yersin, Couvent des Oiseaux); máy bao nét đỏ trong vùng (lấp chỗ đứt tăng dần 14→45 điểm ảnh, không được thì bao lồi). Kết quả `ban_do_da_lat/1963/du_lieu/nguon/compounds_1963.json`. Nhà thờ lớn, Dinh III, Viện Pasteur không có khung đỏ rõ → không vẽ.
 - Biểu tượng bật lại (`BIEU_TUONG_63 = true`), ghép Spark đợt 51 (6 hình dáng năm 1963).

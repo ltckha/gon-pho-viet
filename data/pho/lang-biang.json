@@ -398,7 +398,7 @@
   "https://thuviennhadat.vn/bang-gia-dat/lam-dong/huyen-lac-duong/duong-dt-726-doan-tu-giap-thanh-pho-da-lat-den-giap-huyen-lam-ha-xa-lat",
   "data/lam-dong/nq1671.json (mục 103: Phường 7, thị trấn Lạc Dương và xã Lát → phường Lang Biang - Đà Lạt)",
   "data/lam-dong/phuong.json (ranh giới phường Lang Biang - Đà Lạt, 322,66 km²)",
-  "data/lam-dong/da-lat/duong.json (24 đoạn 'Lang Biang', khoảng 8,9 km theo OSM, kể cả đường nhựa lên đồi Ra Đa)",
+  "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (24 đoạn 'Lang Biang', khoảng 8,9 km theo OSM, kể cả đường nhựa lên đồi Ra Đa)",
   "https://api.openstreetmap.org/api/0.6/map?bbox=108.405,12.000,108.445,12.050 và bbox=108.355,11.985,108.40,12.035 (tải 25/11/2026)",
   "https://nominatim.openstreetmap.org (tra tên Cù Lần, Ankroet, Thung Lũng Vàng, 25/11/2026)",
   "https://vi.wikipedia.org/wiki/Lang_Biang_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t"

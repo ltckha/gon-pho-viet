@@ -12,7 +12,7 @@ Gợi ý ban đầu "nhiều tiệm bánh, kem" **không đúng với nguồn t�
 | Từ Nguyễn Thái Học / hồ Xuân Hương đến hết nhà 226A (số cũ 50), ngã ba Thông Thiên Học | Phường 2 | **Xuân Hương - Đà Lạt** (NQ 1671 mục 99: gộp Phường 1, 2, 3, 4, 10) | [thuviennhadat – Bùi Thị Xuân Phường 2](https://thuviennhadat.vn/bang-gia-dat/lam-dong/thanh-pho-da-lat/bui-thi-xuan-phuong-2) (bảng giá đất QĐ 02/2020, sửa bởi QĐ 16/2021) | **chắc** |
 | Từ ngã ba Thông Thiên Học (nhà 79) đến cuối đường (ngã năm Đại học) | Phường 8 (bảng giá Phường 2 cũng ghi dòng "đoạn còn lại" cho đoạn này) | **Lâm Viên - Đà Lạt** (NQ 1671 mục 101: gộp Phường 8, 9, 12); có thể một bên đường vẫn thuộc Xuân Hương | [thuviennhadat – Bùi Thị Xuân Phường 8](https://thuviennhadat.vn/bang-gia-dat/lam-dong/thanh-pho-da-lat/bui-thi-xuan-phuong-8); bảng Phường 2 ở trên | **khá chắc** |
 | Đối chiếu ranh giới mới | — | `data/lam-dong/phuong.json`: điểm đường OSM trước Thông Thiên Học nằm trong Xuân Hương, khoảng 470 m cuối nằm trong Lâm Viên | ranh giới từ sapnhap.bando.com.vn | khớp |
-| Tên OSM | `Bùi Thị Xuân`: 2 đoạn (id 99660941, 1140683157) trong `data/lam-dong/da-lat/duong.json`, tổng ~1.670 m, ngã ba Thông Thiên Học ở khoảng mét 1.206 | | | khớp |
+| Tên OSM | `Bùi Thị Xuân`: 2 đoạn (id 99660941, 1140683157) trong `ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json`, tổng ~1.670 m, ngã ba Thông Thiên Học ở khoảng mét 1.206 | | | khớp |
 
 `ward` ghi **Xuân Hương - Đà Lạt** vì cả 8 nơi chính đều ở đoạn Phường 2 cũ (nguồn ghi "Phường 2" hoặc "phường Xuân Hương"). Chỉ Cà phê Tỏi Đen (318, mục cần kiểm) ở đoạn Phường 8 (mia ghi "phường 8").
 
@@ -77,7 +77,7 @@ Không đưa vào: Tròn Quán (hẻm 79/8, nằm trong hẻm); "Ngã 5 Đại h
 
 Ghi chú cho kho game: game ghi đã loại Bùi Thị Xuân vì "chủ yếu cà phê + quán ăn". Theo nguồn tìm được, quán cà phê nổi nhất (Woodstock) đã đóng, Tỏi Đen nghi đã dời → đường giờ nghiêng về lẩu, nem nướng, khách sạn. Không có gì game ghi sai cần sửa.
 
-Nguồn chung: `data/lam-dong/nq1671.json` (mục 99, 101); `data/lam-dong/da-lat/duong.json` (OSM); `ltckha/giang-ho-ai: docs/research/2026-11-24_pho_moi_da_lat.md`.
+Nguồn chung: `data/lam-dong/nq1671.json` (mục 99, 101); `ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json` (OSM); `ltckha/giang-ho-ai: docs/research/2026-11-24_pho_moi_da_lat.md`.
 
 ## Kiểm thêm 25/11/2026
 

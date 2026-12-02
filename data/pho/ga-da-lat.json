@@ -398,7 +398,7 @@
   "https://thuviennhadat.vn/bang-gia-dat/lam-dong/thanh-pho-da-lat/pham-hong-thai-phuong-10",
   "data/lam-dong/nq1671.json (mục 99: Phường 1, 2, 3, 4, 10 → Xuân Hương - Đà Lạt; mục 101: Phường 8, 9, 12 → Lâm Viên - Đà Lạt)",
   "data/lam-dong/phuong.json (kiểm điểm nằm trong phường)",
-  "data/lam-dong/da-lat/duong.json (tên đường: Quang Trung, Nguyễn Trãi, Hẻm 17 Nguyễn Trãi, Phạm Hồng Thái, Hùng Vương, Nguyễn Du)",
+  "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (tên đường: Quang Trung, Nguyễn Trãi, Hẻm 17 Nguyễn Trãi, Phạm Hồng Thái, Hùng Vương, Nguyễn Du)",
   "https://api.openstreetmap.org/api/0.6/map?bbox=108.447,11.935,108.462,11.948 (tải 25/11/2026, tìm điểm có tên quanh ga)",
   "https://vi.wikipedia.org/wiki/Ga_%C4%90%C3%A0_L%E1%BA%A1t",
   "https://nhandan.vn/doc-dao-kien-truc-ga-da-lat-post968689.html",

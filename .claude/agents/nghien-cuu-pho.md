@@ -10,7 +10,7 @@ Việc cần làm với một con đường/phố được giao:
 2. **Đặc trưng phố**: một câu giới thiệu ngắn kiểu "Phố lẩu bò Ba Toa: hơn 20 quán lẩu, sáng bán bánh mì xíu mại". Con số trong câu phải có nguồn.
 3. **Địa điểm tiêu biểu** (5–15 nơi): tên, loại, đặc trưng, địa chỉ số nhà nếu có. **Mỗi nơi ≥ 2 nguồn độc lập** (báo, trang nhà nước, Foody, blog, OpenStreetMap — KHÔNG lấy dữ liệu hay toạ độ từ Google Maps: điều khoản Google cấm chép sang bản đồ khác). Chỉ 1 nguồn thì để vào mục "cần kiểm thêm", không đưa vào danh sách chính.
 4. **Lịch sử chỉ của chính nơi đó**: tên xưa, mốc năm, chuyện kể phải nói về đúng con đường/điểm được giao. Không chép tên cũ hay chuyện của đường bên cạnh, khu bên cạnh, chợ gần đó (ghi vào `ghi_chu` nếu cần làm tư liệu). Đợt đổi tên đường Đà Lạt sau giải phóng là năm 1976 (Niên biểu Đà Lạt), đợt chuyển tên Pháp sang tên Việt là 1953.
-5. Đối chiếu tên đường với OpenStreetMap trong `data/lam-dong/da-lat/duong.json` (trường `ten`) để chắc tên viết giống bản đồ.
+5. Đối chiếu tên đường với OpenStreetMap trong `ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json` (trường `ten`) để chắc tên viết giống bản đồ.
 
 Đọc mẫu sẵn có trước khi viết: kho game `ltckha/giang-ho-ai` (chỉ đọc) có `content/streets/*.json` và `docs/research/2026-11-2*_*.md` — giữ cùng kiểu ghi nguồn và độ tin cậy.
 

@@ -144,7 +144,7 @@
   "https://www.openstreetmap.org/way/1305208733",
   "data/lam-dong/nq1671.json (mục 99: Phường 1, 2, 3, 4, 10 → Xuân Hương - Đà Lạt)",
   "data/lam-dong/phuong.json (điểm OSM nằm trong Xuân Hương - Đà Lạt)",
-  "data/lam-dong/da-lat/duong.json (tên đường: Lê Hồng Phong, Pasteur)"
+  "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (tên đường: Lê Hồng Phong, Pasteur)"
  ],
  "cap_nhat": "2026-11-26"
 }

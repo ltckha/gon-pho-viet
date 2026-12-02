@@ -2,13 +2,13 @@
 
 Đọc theo bảng chú thích in ở góc phải dưới tờ AMS L909 (xem docs/research/ban_do_1963.md, mục "Ký hiệu"):
   - Vòng nâu = đường đồng mức, cách đều 5 m (mặt chuẩn: mực biển trung bình Hà Tiên)      → dong_muc (đường gấp khúc)
-  - Số lẻ "1508,4" cạnh chấm đen = điểm cao độ (mét)                                         → do_cao (docs/research/ams_1963_do_cao.tsv, đọc bằng mắt)
+  - Số lẻ "1508,4" cạnh chấm đen = điểm cao độ (mét)                                         → do_cao (ban_do_da_lat/1963/du_lieu/nguon/spot_heights_1963.tsv, đọc bằng mắt)
   - Ô kẻ đứt có chấm giữa = Vườn / vườn cây trái ("Jardin, Verger")                          → vuon (vùng)
-  - Khung viền ĐỎ mảnh quanh số đỏ = khuôn viên công trình đánh số                           → khuon_vien: 13 nơi lớn, chọn tay + máy bao (docs/research/ams_1963_khuon_vien.json)
+  - Khung viền ĐỎ mảnh quanh số đỏ = khuôn viên công trình đánh số                           → khuon_vien: 13 nơi lớn, chọn tay + máy bao (ban_do_da_lat/1963/du_lieu/nguon/compounds_1963.json)
   - Nền xanh in đặc = rừng rậm; chấm xanh lấm tấm = rừng thưa                             → rung_ram (vùng)
   - Khối xám nhạt = nhà gỗ hay nhà lá (nhà xây in đen, đã có ở 'nha')                    → nha_go (nén như 'nha')
   - Búi cỏ xanh dương = đầm lầy, đất ngập ven suối                                          → dam (vùng)
-Ghi thêm dong_muc, do_cao, vuon, dam, rung_ram vào data/lam-dong/da-lat/1963.json. Chạy SAU tools/dung_1963.py và tools/gan_ten_1963.py.
+Ghi thêm dong_muc, do_cao, vuon, dam, rung_ram vào ban_do_da_lat/1963/du_lieu/map_layers_1963.json. Chạy SAU tools/dung_1963.py và tools/gan_ten_1963.py.
 
 Chạy: python3 -I tools/dia_hinh_1963.py <L909XDALAT_geo.pdf> [thư_mục_ảnh_soát]
 """
@@ -172,11 +172,11 @@ def main(pdf, soat=None):
     vuon = polys(m, sc, 1.2)
     print('chấm vườn:', len(P), '→ trong cụm', len(K), ' vùng vườn:', len(vuon))
 
-    # khung khuôn viên: em chọn bằng mắt vùng nét đỏ từng nơi, máy bao lại (docs/research/ams_1963_khuon_vien.json)
-    khuon_vien_tay = json.load(open(os.path.join(ROOT, 'docs/research/ams_1963_khuon_vien.json'), encoding='utf-8'))['khuon_vien']
+    # khung khuôn viên: em chọn bằng mắt vùng nét đỏ từng nơi, máy bao lại (ban_do_da_lat/1963/du_lieu/nguon/compounds_1963.json)
+    khuon_vien_tay = json.load(open(os.path.join(ROOT, 'ban_do_da_lat/1963/du_lieu/nguon/compounds_1963.json'), encoding='utf-8'))['khuon_vien']
     # (khung đỏ khuôn viên công trình — tự động: thử 3 cách 27/11 — loang vùng, lấp lỗ mạng nét đỏ, gom nét đỏ bao quanh — đều hỏng vì
     #  nét đỏ mảnh bị nhà, mép đường in đè mất từng đoạn dài 50–80 điểm ảnh; để vẽ tay sau, khi bật lại biểu tượng.)
-    t63 = json.load(open(os.path.join(ROOT, 'data/lam-dong/da-lat/1963.json'), encoding='utf-8'))
+    t63 = json.load(open(os.path.join(ROOT, 'ban_do_da_lat/1963/du_lieu/map_layers_1963.json'), encoding='utf-8'))
     khuon_vien = [{'so': k['so'], 'pts': k['pts']} for k in khuon_vien_tay]
     print('khuôn viên (chọn tay):', len(khuon_vien))
 
@@ -241,7 +241,7 @@ def main(pdf, soat=None):
 
     # ---------- 5) điểm cao độ (đọc bằng mắt) ----------
     do_cao = []
-    for l in open(os.path.join(ROOT, 'docs/research/ams_1963_do_cao.tsv'), encoding='utf-8').read().split('\n')[1:]:
+    for l in open(os.path.join(ROOT, 'ban_do_da_lat/1963/du_lieu/nguon/spot_heights_1963.tsv'), encoding='utf-8').read().split('\n')[1:]:
         c = l.split('\t')
         if len(c) >= 3:
             do_cao.append({'m': c[0], 'lon': float(c[1]), 'lat': float(c[2])})
@@ -267,7 +267,7 @@ def main(pdf, soat=None):
     t63['nha_hcn'] = nha_hcn; t63['nha_go_hcn'] = go_hcn
     t63['nha_hcn_cach_ghi'] = 'chữ nhật: [cx, cy] đơn vị 1e-6 độ tính từ khung[0], khung[1]; dài, rộng (dm); góc cạnh dài so với hướng Đông (0,1°)'
     t63.update({'khuon_vien': khuon_vien, 'nha_go': nen_go, 'rung_ram': rung_ram, 'dong_muc': dong_muc, 'do_cao': do_cao, 'vuon': vuon, 'dam': dam})
-    p = os.path.join(ROOT, 'data/lam-dong/da-lat/1963.json')
+    p = os.path.join(ROOT, 'ban_do_da_lat/1963/du_lieu/map_layers_1963.json')
     json.dump(t63, open(p, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(p, os.path.getsize(p) // 1024, 'KB')
 

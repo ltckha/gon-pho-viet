@@ -1,5 +1,5 @@
 """Gom nghiên cứu "năm 1963 là gì → nay là gì → qua các năm" của các công trình đánh số trên bản đồ Đà Lạt 1963
-thành data/lam-dong/da-lat/1963_dia_diem.json, gắn hình Spark có sẵn (assets/vn/moc_*.webp).
+thành ban_do_da_lat/1963/du_lieu/places_1963.json, gắn hình Spark có sẵn (assets/vn/moc_*.webp).
 
 Đầu vào: các file JSON kết quả nghiên cứu (mảng; mỗi phần tử: so, ten_1963, nay{ten, mo_ta, nguon}, cung_cho,
 cung_cho_ghi_chu, moc[{nam, su_kien, nguon, chua_chac}], trang). Kết quả gốc lưu ở docs/research/1963_dia_diem/.
@@ -44,9 +44,10 @@ def nguon(lst):
 
 
 def main(files):
-    t63 = json.load(open(os.path.join(ROOT, 'data/lam-dong/da-lat/1963.json'), encoding='utf-8'))
+    t63 = json.load(open(os.path.join(ROOT, 'ban_do_da_lat/1963/du_lieu/map_layers_1963.json'), encoding='utf-8'))
     ct = {c['so']: c for c in t63['cong_trinh']}
     have = set(os.listdir(os.path.join(ROOT, 'assets/vn')))
+    have |= {'moc_' + n[5:] for n in os.listdir(os.path.join(ROOT, 'ban_do_da_lat/1963/tranh_ai')) if n.startswith('icon_')}   # mốc dáng 1963
     out, bo = [], []
     # file bổ sung (phần tử có "moc_them"): gộp vào bản gốc cùng số — thêm mốc, thay "nay" nếu có "nay_moi"
     goc, them = [], {}
@@ -163,7 +164,7 @@ def main(files):
     for x in out:
         x['moc'] = [m for m in x['moc'] if (x['so'], m['nam']) not in BO_MOC]
     out.sort(key=lambda x: x['so'])
-    p = os.path.join(ROOT, 'data/lam-dong/da-lat/1963_dia_diem.json')
+    p = os.path.join(ROOT, 'ban_do_da_lat/1963/du_lieu/places_1963.json')
     json.dump({'nguon': 'Nghiên cứu 27/11/2026 (mỗi mốc ≥ 2 nguồn ở 2 trang khác nhau; 1 nguồn thì ghi chưa chắc). Kết quả gốc: docs/research/1963_dia_diem/',
                'dia_diem': out}, open(p, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print('%d nơi (%d có hình Spark, %d có trang, %d chắc cùng chỗ), %d mốc; bỏ %d' % (

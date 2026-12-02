@@ -167,7 +167,7 @@
   "https://en.wikipedia.org/wiki/Linh_Ph%C6%B0%E1%BB%9Bc_Temple",
   "data/lam-dong/nq1671.json (mục 102: Phường 11 + Xuân Thọ, Xuân Trường, Trạm Hành → Xuân Trường - Đà Lạt)",
   "data/lam-dong/phuong.json (kiểm điểm nằm trong phường, mã 24805)",
-  "data/lam-dong/da-lat/duong.json (tên đường: Tự Phước, Lương Định Của)",
+  "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (tên đường: Tự Phước, Lương Định Của)",
   "https://api.openstreetmap.org/api/0.6/map?bbox=108.4965,11.9420,108.5025,11.9465 (tải 26/11/2026)",
   "https://nominatim.openstreetmap.org (Chùa Linh Phước way/1048566814, tháp way/522159670; 26/11/2026)"
  ],

@@ -305,7 +305,7 @@
   "https://thuviennhadat.vn/bang-gia-dat/lam-dong/thanh-pho-da-lat/hem-vao-chua-linh-phuoc-phuong-11",
   "data/lam-dong/nq1671.json (mục 102: Phường 11, xã Xuân Thọ, Xuân Trường, Trạm Hành → Xuân Trường - Đà Lạt)",
   "data/lam-dong/phuong.json (kiểm điểm nằm trong phường)",
-  "data/lam-dong/da-lat/duong.json ('Huỳnh Tấn Phát' 3 đoạn, khoảng 6,4 km; 'Tự Phước' khoảng 2,9 km; 'Bùng binh Trại Mát'; mốc ga 'Trại Mát')",
+  "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json ('Huỳnh Tấn Phát' 3 đoạn, khoảng 6,4 km; 'Tự Phước' khoảng 2,9 km; 'Bùng binh Trại Mát'; mốc ga 'Trại Mát')",
   "https://api.openstreetmap.org/api/0.6/map?bbox=108.486,11.940,108.506,11.952 (tải 25/11/2026, tìm điểm có tên quanh Trại Mát)",
   "https://www.foody.vn/lam-dong/khu-vuc-trai-mat"
  ],

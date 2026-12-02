@@ -11,7 +11,7 @@ Ngày nghiên cứu: 25/11/2026. File dữ liệu: `data/pho/nguyen-van-troi.jso
 | Phường cũ | Phường 2 (Đà Lạt) | [VietNamNet 15/11/2022](https://vietnamnet.vn/da-lat-lanh-14-do-c-khach-van-xuyt-xoa-xep-hang-o-pho-kem-bo-2080453.html) "đường một chiều Nguyễn Văn Trỗi ở phường 2"; foody, mia ghi "P. 2" | |
 | Phường mới | **Xuân Hương - Đà Lạt** | `data/lam-dong/nq1671.json` mục 99: gộp Phường 1, 2, 3, 4, 10 | **chắc** |
 | Ghi chú | vietnamairlines ghi số 46 thuộc "Phường 1"; Phường 1 cũng vào Xuân Hương nên phường mới không đổi | | |
-| Tên OSM | `Nguyễn Văn Trỗi` — 6 đoạn trong `data/lam-dong/da-lat/duong.json`, 3 đoạn một chiều | | khớp |
+| Tên OSM | `Nguyễn Văn Trỗi` — 6 đoạn trong `ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json`, 3 đoạn một chiều | | khớp |
 
 ## Câu giới thiệu
 

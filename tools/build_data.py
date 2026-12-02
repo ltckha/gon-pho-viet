@@ -200,8 +200,8 @@ def main(src):
 
 # ---------- tầng Lâm Đồng ----------
 DA_LAT = ['Xuân Hương - Đà Lạt', 'Cam Ly - Đà Lạt', 'Lâm Viên - Đà Lạt', 'Xuân Trường - Đà Lạt', 'Lang Biang - Đà Lạt']
-# số phố đã nghiên cứu mỗi phường: đếm thẳng từ data/lam-dong/da-lat/pho.json (build_pho.py cũng tự cập nhật phuong.json)
-_PHO = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data', 'lam-dong', 'da-lat', 'pho.json')
+# số phố đã nghiên cứu mỗi phường: đếm thẳng từ ban_do_da_lat/hien_nay/du_lieu/places_now.json (build_pho.py cũng tự cập nhật phuong.json)
+_PHO = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'ban_do_da_lat', 'hien_nay', 'du_lieu', 'places_now.json')
 CO_PHO = {}
 if os.path.exists(_PHO):
     for _p in json.load(open(_PHO, encoding='utf-8'))['pho']:

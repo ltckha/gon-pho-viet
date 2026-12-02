@@ -169,7 +169,7 @@
   "https://thuviennhadat.vn/bang-gia-dat/lam-dong/thanh-pho-da-lat/ho-xuan-huong-phuong-12",
   "data/lam-dong/nq1671.json (mục 101: Phường 8, 9, 12 → Lâm Viên - Đà Lạt; mục 102: Phường 11 và các xã Xuân Thọ, Xuân Trường, Trạm Hành → Xuân Trường - Đà Lạt)",
   "data/lam-dong/phuong.json (kiểm điểm nằm trong phường)",
-  "data/lam-dong/da-lat/duong.json (tên đường: Hồ Xuân Hương, Nam Hồ, Lữ Gia, Chi Lăng, Mê Linh)",
+  "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (tên đường: Hồ Xuân Hương, Nam Hồ, Lữ Gia, Chi Lăng, Mê Linh)",
   "https://api.openstreetmap.org/api/0.6/map?bbox=108.472,11.950,108.486,11.964 và 108.458,11.950,108.472,11.964 (tải 25/11/2026)",
   "https://nhandan.vn/ton-vinh-nhung-xin-dung-nguy-tao-post893116.html",
   "https://vi.wikipedia.org/wiki/H%E1%BB%93_Than_Th%E1%BB%9F",

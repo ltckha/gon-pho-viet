@@ -391,7 +391,7 @@
   "https://thuviennhadat.vn/bang-gia-dat/lam-dong/thanh-pho-da-lat/tran-nhan-tong-phuong-8",
   "data/lam-dong/nq1671.json (mục 99: Phường 1, 2, 3, 4, 10 → Xuân Hương - Đà Lạt; mục 101: Phường 8, 9, 12 → Lâm Viên - Đà Lạt)",
   "data/lam-dong/phuong.json (kiểm điểm nằm trong phường)",
-  "data/lam-dong/da-lat/duong.json ('Trần Quốc Toản' 8 đoạn, tổng khoảng 4,9 km, ôm gần trọn hồ; 'Hồ Tùng Mậu'; 'Trần Nhân Tông'; mặt nước 'Hồ Xuân Hương'; mốc 'Vườn hoa thành phố Đà Lạt')",
+  "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json ('Trần Quốc Toản' 8 đoạn, tổng khoảng 4,9 km, ôm gần trọn hồ; 'Hồ Tùng Mậu'; 'Trần Nhân Tông'; mặt nước 'Hồ Xuân Hương'; mốc 'Vườn hoa thành phố Đà Lạt')",
   "https://api.openstreetmap.org/api/0.6/map?bbox=108.437,11.937,108.454,11.952 (tải 25/11/2026 theo 4 ô, tìm điểm có tên quanh hồ)",
   "https://www.foody.vn/lam-dong/khu-vuc-ho-xuan-huong"
  ],

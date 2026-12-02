@@ -1,6 +1,6 @@
-"""Dựng data/lam-dong/da-lat/ten_1963.json — tên đường Đà Lạt năm 1963 gắn lên đường OpenStreetMap hôm nay.
+"""Dựng ban_do_da_lat/1963/du_lieu/street_names_1963.json — tên đường Đà Lạt năm 1963 gắn lên đường OpenStreetMap hôm nay.
 
-Đầu vào: docs/research/ams_1963_bang_duong.tsv (bảng chỉ dẫn đường phố của bản đồ AMS L909 Đà Lạt 1:12.500,
+Đầu vào: ban_do_da_lat/1963/du_lieu/nguon/street_index_1963.tsv (bảng chỉ dẫn đường phố của bản đồ AMS L909 Đà Lạt 1:12.500,
 đã chép tay và dò từng số bằng ảnh chồng — tools/ban_do_1963.py). Cột ten_nay '-' = để trống (không chắc).
 
 Mỗi tên 1963 chỉ gắn cho ĐOẠN đường quanh vị trí số trên bản đồ (tối đa ~600 m mỗi phía), không gắn cả con đường:
@@ -24,8 +24,8 @@ def xy(p, lat0):
 
 
 def main():
-    duong = json.load(open(os.path.join(ROOT, 'data/lam-dong/da-lat/duong.json'), encoding='utf-8'))
-    rows = [l.rstrip('\n').split('\t') for l in open(os.path.join(ROOT, 'docs/research/ams_1963_bang_duong.tsv'), encoding='utf-8')]
+    duong = json.load(open(os.path.join(ROOT, 'ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json'), encoding='utf-8'))
+    rows = [l.rstrip('\n').split('\t') for l in open(os.path.join(ROOT, 'ban_do_da_lat/1963/du_lieu/nguon/street_index_1963.tsv'), encoding='utf-8')]
     head, rows = rows[0], [dict(zip(rows[0], r + [''] * (len(rows[0]) - len(r)))) for r in rows[1:]]
     lat0 = 11.94
     pieces = {}
@@ -119,7 +119,7 @@ def main():
         'diem': out_diem,
         'de_trong': trong,
     }
-    p = os.path.join(ROOT, 'data/lam-dong/da-lat/ten_1963.json')
+    p = os.path.join(ROOT, 'ban_do_da_lat/1963/du_lieu/street_names_1963.json')
     json.dump(data, open(p, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print('%s: %d đoạn (%d tên), %d điểm, %d để trống' % (p, len(out_duong), len({d['so'] for d in out_duong}), len(out_diem), len(trong)))
 

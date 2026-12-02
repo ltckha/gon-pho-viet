@@ -189,7 +189,7 @@
  "nguon_chung": [
   "https://thuviennhadat.vn/bang-gia-dat/lam-dong/thanh-pho-da-lat/thai-phien-phuong-12",
   "data/lam-dong/nq1671.json (mục 101)",
-  "data/lam-dong/da-lat/duong.json (3 đoạn 'Thái Phiên', tổng khoảng 3,5 km theo OSM, từ ngã ba Ngô Gia Tự qua đập tới đầu phía bắc)",
+  "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (3 đoạn 'Thái Phiên', tổng khoảng 3,5 km theo OSM, từ ngã ba Ngô Gia Tự qua đập tới đầu phía bắc)",
   "https://api.openstreetmap.org/api/0.6/map?bbox=108.474,11.964,108.492,11.992 (tải 25/11/2026 theo 3 ô; chỉ có chợ, trường, hồ, 1 chùa chưa tên, cây xăng)",
   "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/thai-phien.aspx",
   "http://www.dfa.com.vn/content-c/tin-tuc/lang-nghe-truyen-thong-lang-hoa-thai-phien-phuong-12-thanh-pho-da-lat.html",

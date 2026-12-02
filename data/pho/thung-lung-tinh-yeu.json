@@ -372,7 +372,7 @@
   "https://thuviennhadat.vn/bang-gia-dat/lam-dong/thanh-pho-da-lat/phu-dong-thien-vuong-phuong-8",
   "https://thuviennhadat.vn/bang-gia-dat/lam-dong/thanh-pho-da-lat/mai-anh-dao-phuong-8",
   "data/lam-dong/nq1671.json (mục 101)",
-  "data/lam-dong/da-lat/duong.json ('Phù Đổng Thiên Vương' 4 đoạn khoảng 2,5 km; 'Mai Anh Đào' đoạn chính khoảng 1,35 km)",
+  "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json ('Phù Đổng Thiên Vương' 4 đoạn khoảng 2,5 km; 'Mai Anh Đào' đoạn chính khoảng 1,35 km)",
   "https://api.openstreetmap.org/api/0.6/map?bbox=108.437,11.952,108.457,11.986 (tải 25/11/2026, 2 ô)"
  ],
  "cap_nhat": "2026-11-25"

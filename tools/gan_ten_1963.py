@@ -1,9 +1,9 @@
 """Gắn tên đường năm 1963 theo VÒNG SỐ in trên chính bản đồ (anh Kha 27/11: "chỗ nào có số là phải kiếm để đưa tên đường vô").
 
 Đầu vào:
-  data/lam-dong/da-lat/1963.json         — nét đường dò từ bản 1963 (tools/dung_1963.py): duong, duong_mat, duong_mon
-  docs/research/ams_1963_vong_so.tsv      — 151 vòng số trên bản đồ (máy tìm vòng tròn, em đọc từng số bằng mắt; 18 số tìm tay)
-  docs/research/ams_1963_bang_duong.tsv   — bảng chỉ dẫn 103 tên in ở lề (số → tên 1963, tên nay nếu biết)
+  ban_do_da_lat/1963/du_lieu/map_layers_1963.json         — nét đường dò từ bản 1963 (tools/dung_1963.py): duong, duong_mat, duong_mon
+  ban_do_da_lat/1963/du_lieu/nguon/number_circles_1963.tsv      — 151 vòng số trên bản đồ (máy tìm vòng tròn, em đọc từng số bằng mắt; 18 số tìm tay)
+  ban_do_da_lat/1963/du_lieu/nguon/street_index_1963.tsv   — bảng chỉ dẫn 103 tên in ở lề (số → tên 1963, tên nay nếu biết)
 Cách gắn:
   1. Mỗi vòng số bám vào khúc đường 1963 gần nhất (≤ 45 m — vòng in trong lòng đường hoặc sát bên, có khi kèm mũi tên).
   2. Khúc có vòng của MỘT số → cả khúc mang tên đó; có vòng của nhiều số → cắt ở giữa hai vòng khác số.
@@ -69,16 +69,16 @@ def huong(P, dau):
 
 
 def main():
-    p63 = os.path.join(ROOT, 'data/lam-dong/da-lat/1963.json')
+    p63 = os.path.join(ROOT, 'ban_do_da_lat/1963/du_lieu/map_layers_1963.json')
     d = json.load(open(p63, encoding='utf-8'))
     bang = {}
-    for l in open(os.path.join(ROOT, 'docs/research/ams_1963_bang_duong.tsv'), encoding='utf-8').read().split('\n')[1:]:
+    for l in open(os.path.join(ROOT, 'ban_do_da_lat/1963/du_lieu/nguon/street_index_1963.tsv'), encoding='utf-8').read().split('\n')[1:]:
         c = l.split('\t')
         if len(c) >= 3 and c[0].isdigit():
             nay = c[3] if len(c) > 3 and c[3] not in ('', '-') and not c[3].startswith('diem:') else ''
             bang[int(c[0])] = (c[2], nay, len(c) > 3 and c[3].startswith('diem:'))
     vong = []
-    for l in open(os.path.join(ROOT, 'docs/research/ams_1963_vong_so.tsv'), encoding='utf-8').read().split('\n')[1:]:
+    for l in open(os.path.join(ROOT, 'ban_do_da_lat/1963/du_lieu/nguon/number_circles_1963.tsv'), encoding='utf-8').read().split('\n')[1:]:
         c = l.split('\t')
         if len(c) >= 3:
             vong.append((int(c[0]), xy((float(c[1]), float(c[2])))))

@@ -5,7 +5,7 @@ Ngày nghiên cứu: 25/11/2026. Kết quả máy đọc được: `data/pho/hoa
 **Kết luận:** có 6 nơi đạt ≥ 2 nguồn ở 2 trang khác nhau (2 quán lẩu bò, 3 quán bánh mì xíu mại, 1 quán cơm gà). Còn 8 nơi cần kiểm thêm.
 
 - **Phường:** Phường 5 cũ → **Cam Ly - Đà Lạt** (NQ 1671 mục 100: "Phường 5, Phường 6 và xã Tà Nung"). Độ chắc: **chắc** (đã kiểm ở phiên trước, lần này không kiểm lại).
-- **Tên trên OSM:** `Hoàng Diệu`, có trong `data/lam-dong/da-lat/duong.json`, viết giống hệt.
+- **Tên trên OSM:** `Hoàng Diệu`, có trong `ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json`, viết giống hệt.
 - **Câu giới thiệu:** "Phố lẩu bò Ba Toa: hơn 20 quán lẩu bò trên đoạn dưới 300 m (cùng Nguyễn Thị Định, Tô Ngọc Vân), sáng bán bánh mì xíu mại".
   - "hơn 20 quán", "dưới 300 m", ba đường: [Tuổi Trẻ News (13/06/2026)](https://news.tuoitre.vn/over-20-ba-toa-beef-hotpot-restaurants-line-this-300m-street-in-vietnams-da-lat-10326061223565753.htm) ghi "more than 20 beef hotpot restaurants… less than 300 meters long spanning Nguyen Thi Dinh, Hoang Dieu, and To Ngoc Van Streets". Lưu ý: con số này tính cho **cả khu 3 đường**, không riêng Hoàng Diệu.
   - Bánh mì xíu mại buổi sáng: [mia.vn (12/11/2025)](https://mia.vn/cam-nang-du-lich/top-quan-banh-mi-xiu-mai-hoang-dieu-19607).

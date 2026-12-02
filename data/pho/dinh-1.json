@@ -146,7 +146,7 @@
   "https://thuviennhadat.vn/bang-gia-dat/lam-dong/thanh-pho-da-lat/hung-vuong-phuong-10",
   "data/lam-dong/nq1671.json (mục 99: Phường 1, 2, 3, 4, 10 → Xuân Hương - Đà Lạt; mục 101: Phường 8, 9, 12 → Lâm Viên - Đà Lạt)",
   "data/lam-dong/phuong.json (kiểm điểm nằm trong phường)",
-  "data/lam-dong/da-lat/duong.json (tên đường: Trần Quang Diệu, Vòng Dinh, Trần Thái Tông, Hùng Vương, Hồ Xuân Hương)",
+  "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (tên đường: Trần Quang Diệu, Vòng Dinh, Trần Thái Tông, Hùng Vương, Hồ Xuân Hương)",
   "https://api.openstreetmap.org/api/0.6/map?bbox=108.462,11.938,108.476,11.950 (tải 25/11/2026, tìm điểm có tên quanh dinh)",
   "https://tuoitre.vn/dinh-i-va-nhung-thong-tin-sai-lech-20180926103022948.htm",
   "https://vi.wikipedia.org/wiki/Dinh_I",

@@ -335,7 +335,7 @@
   "https://baolamdong.vn/thu-hoi-duong-day-tru-dien-noi-tren-tuyen-duong-bui-thi-xuan-402489.html",
   "https://www.vietnambooking.com/khach-san/tin-tuc-khach-san/khach-san-da-lat-tren-duong-bui-thi-xuan.html (blog 25/12/2019: 'cung đường tập trung nhiều cơ sở lưu trú nhất' — ý kiến người viết, không phải số liệu)",
   "data/lam-dong/nq1671.json (mục 99: Xuân Hương - Đà Lạt gộp Phường 1, 2, 3, 4, 10; mục 101: Lâm Viên - Đà Lạt gộp Phường 8, 9, 12)",
-  "data/lam-dong/da-lat/duong.json (OSM: 2 đoạn tên 'Bùi Thị Xuân', id 99660941 và 1140683157, tổng ~1.670 m)",
+  "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (OSM: 2 đoạn tên 'Bùi Thị Xuân', id 99660941 và 1140683157, tổng ~1.670 m)",
   "ltckha/giang-ho-ai: docs/research/2026-11-24_pho_moi_da_lat.md (game đã loại Bùi Thị Xuân; ghi chú chi nhánh Liên Hoa có thể đã đóng)"
  ],
  "cap_nhat": "2026-11-25"

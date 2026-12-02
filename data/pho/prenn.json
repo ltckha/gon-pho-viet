@@ -262,7 +262,7 @@
   "https://thuviennhadat.vn/bang-gia-dat/lam-dong/thanh-pho-da-lat/mimosa-phuong-10",
   "data/lam-dong/nq1671.json (mục 99: Phường 1, 2, 3, 4, 10 → Xuân Hương - Đà Lạt; mục 6: Hiệp An, Liên Hiệp, Hiệp Thạnh → xã Hiệp Thạnh)",
   "data/lam-dong/phuong.json (kiểm điểm nằm trong phường)",
-  "data/lam-dong/da-lat/duong.json (tên OSM: 'Đèo Prenn', 'Quốc lộ 20', 'Đèo Mimosa'; mốc 'Thác Prenn' 108.4701, 11.87652)",
+  "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (tên OSM: 'Đèo Prenn', 'Quốc lộ 20', 'Đèo Mimosa'; mốc 'Thác Prenn' 108.4701, 11.87652)",
   "https://vi.wikipedia.org/wiki/Th%C3%A1c_Prenn",
   "https://vi.wikipedia.org/wiki/%C4%90%C3%A8o_Prenn",
   "https://www.sggp.org.vn/doi-thay-o-khu-du-lich-thac-prenn-post875448.html"

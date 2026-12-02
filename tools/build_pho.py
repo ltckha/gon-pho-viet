@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tạo data/lam-dong/da-lat/pho.json (trang phố) từ nghiên cứu phố của game Gọn Phố, và chép tranh đầu phố.
+"""Tạo ban_do_da_lat/hien_nay/du_lieu/places_now.json (trang phố) từ nghiên cứu phố của game Gọn Phố, và chép tranh đầu phố.
 
 Cách chạy:
   python3 tools/build_pho.py <thư mục kho giang-ho-ai (chỉ đọc)>
@@ -30,7 +30,7 @@ ANH = {  # id phố → tranh đầu phố (Spark, của anh Kha) trong kho game
 
 
 def main(game):
-    duong = json.load(open(os.path.join(ROOT, 'data', 'lam-dong', 'da-lat', 'duong.json'), encoding='utf-8'))
+    duong = json.load(open(os.path.join(ROOT, 'ban_do_da_lat', 'hien_nay', 'du_lieu', 'map_layers_now.json'), encoding='utf-8'))
     names = {d['ten'] for d in duong['duong'] if 'ten' in d}
     os.makedirs(os.path.join(ROOT, 'assets', 'dau_pho'), exist_ok=True)
     out = []
@@ -230,7 +230,7 @@ def write(out):
                   {'ten': 'Tranh đầu phố: Spark vẽ cho anh Kha (đợt 35)', 'link': GAME_URL + 'art/ban_do'}],
         'pho': out,
     }
-    path = os.path.join(ROOT, 'data', 'lam-dong', 'da-lat', 'pho.json')
+    path = os.path.join(ROOT, 'ban_do_da_lat', 'hien_nay', 'du_lieu', 'places_now.json')
     json.dump(res, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(path)
     for o in out:

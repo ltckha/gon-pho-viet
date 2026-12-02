@@ -12,7 +12,7 @@ Ngày nghiên cứu: 25/11/2026. File dữ liệu: `data/pho/pho-ca-phe.json`.
 |---|---|---|---|
 | Phường cũ | Phường 1 (cả 2 đường) | mia.vn, toplist, foody, vietnamairlines đều ghi "Phường 1" cho số nhà trên 2 đường | |
 | Phường mới | **Xuân Hương - Đà Lạt** | `data/lam-dong/nq1671.json` mục 99 (gộp Phường 1, 2, 3, 4, 10); phela.vn, vinwonders, wanderlog ghi "Xuân Hương - Đà Lạt" | **chắc** (đã kiểm ở phiên trước) |
-| Tên OSM | `Nguyễn Chí Thanh`, `Lê Đại Hành`, `Khu Hòa Bình` — có đúng như vậy trong `data/lam-dong/da-lat/duong.json` | | khớp |
+| Tên OSM | `Nguyễn Chí Thanh`, `Lê Đại Hành`, `Khu Hòa Bình` — có đúng như vậy trong `ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json` | | khớp |
 
 ## Câu giới thiệu
 

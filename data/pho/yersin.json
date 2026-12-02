@@ -316,7 +316,7 @@
   "https://thuviennhadat.vn/bang-gia-dat/lam-dong/thanh-pho-da-lat/yersin-thong-nhat-cu-phuong-10",
   "https://thuviennhadat.vn/bang-gia-dat/lam-dong/thanh-pho-da-lat/yersin-thong-nhat-cu-phuong-9",
   "data/lam-dong/nq1671.json (mục 99, 101)",
-  "data/lam-dong/da-lat/duong.json (10 đoạn 'Yersin', tổng khoảng 2,8 km theo OSM, kể cả đoạn nhánh)",
+  "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (10 đoạn 'Yersin', tổng khoảng 2,8 km theo OSM, kể cả đoạn nhánh)",
   "https://api.openstreetmap.org/api/0.6/map?bbox=108.4465,11.9375,108.4580,11.9515 (tải 25/11/2026, tìm quán có addr:street=Yersin)",
   "https://vi.wikipedia.org/wiki/Ga_%C4%90%C3%A0_L%E1%BA%A1t (ga ở đường Quang Trung, không ở Yersin)"
  ],

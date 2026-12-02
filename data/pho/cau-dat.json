@@ -304,7 +304,7 @@
   "https://thuviennhadat.vn/bang-gia-dat/lam-dong/thanh-pho-da-lat/hung-vuong-quoc-lo-20-phuong-11",
   "data/lam-dong/nq1671.json (mục 102: Phường 11, xã Xuân Thọ, Xuân Trường, Trạm Hành → Xuân Trường - Đà Lạt)",
   "data/lam-dong/phuong.json (kiểm điểm nằm trong phường)",
-  "data/lam-dong/da-lat/duong.json ('Quốc lộ 20' khoảng 20,6 km; đường nhánh quanh đồi chè không có tên)",
+  "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json ('Quốc lộ 20' khoảng 20,6 km; đường nhánh quanh đồi chè không có tên)",
   "https://api.openstreetmap.org/api/0.6/map?bbox=108.53,11.86,108.59,11.92 (4 ô, tải 25/11/2026, tìm điểm có tên quanh Cầu Đất)",
   "https://vi.wikipedia.org/wiki/Xu%C3%A2n_Tr%C6%B0%E1%BB%9Dng_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t"
  ],

@@ -158,7 +158,7 @@
   "https://thuviennhadat.vn/bang-gia-dat/lam-dong/thanh-pho-da-lat/phu-dong-thien-vuong-phuong-8",
   "data/lam-dong/nq1671.json (mục 101: Phường 8, 9, 12 → Lâm Viên - Đà Lạt)",
   "data/lam-dong/phuong.json (kiểm điểm nằm trong phường)",
-  "data/lam-dong/da-lat/duong.json (tên đường: Phù Đổng Thiên Vương, Võ Trường Toản, Đinh Tiên Hoàng)",
+  "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (tên đường: Phù Đổng Thiên Vương, Võ Trường Toản, Đinh Tiên Hoàng)",
   "https://api.openstreetmap.org/api/0.6/map?bbox=108.438,11.950,108.452,11.963 (tải 26/11/2026)",
   "https://nominatim.openstreetmap.org (lookup W969458761, W542490161, W543357227 — 26/11/2026)",
   "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_%C4%90%C3%A0_L%E1%BA%A1t",

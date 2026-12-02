@@ -96,18 +96,18 @@
       card: cardPhuong
     },
     'da-lat': {
-      kind: 'duong', file: 'data/lam-dong/da-lat/duong.json', prec: 4,
+      kind: 'duong', file: 'ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json', prec: 4,
       crumb: [['Việt Nam', ''], ['Lâm Đồng', 'lam-dong'], ['Đà Lạt', 'da-lat']],
       context: { layer: 'lam-dong' },
-      extra: { key: 'pho', file: 'data/lam-dong/da-lat/pho.json' },
+      extra: { key: 'pho', file: 'ban_do_da_lat/hien_nay/du_lieu/places_now.json' },
       sang: ['Xem Đà Lạt 1963', 'da-lat-1963'],        // nút sang bản đồ 1963
       legend: [['pin', 'Phố đã nghiên cứu'], ['road', 'Đường thật (OpenStreetMap)'], ['water', 'Hồ']],
       card: cardPho
     },
     // Đà Lạt 1963: vẽ lại hoàn toàn từ bản đồ AMS L909 Đà Lạt 1:12.500 (tools/dung_1963.py) — không hiện gì của hiện tại
     'da-lat-1963': {
-      kind: 'duong', y1963: true, file: 'data/lam-dong/da-lat/1963.json', prec: 5,
-      extra: { key: 'dd63', file: 'data/lam-dong/da-lat/1963_dia_diem.json' },   // năm 1963 là gì → nay → qua các năm
+      kind: 'duong', y1963: true, file: 'ban_do_da_lat/1963/du_lieu/map_layers_1963.json', prec: 5,
+      extra: { key: 'dd63', file: 'ban_do_da_lat/1963/du_lieu/places_1963.json' },   // năm 1963 là gì → nay → qua các năm
       crumb: [['Đà Lạt', 'da-lat'], ['Năm 1963', 'da-lat-1963']],
       sang: ['Hôm nay', 'da-lat'],
       legend: [['road63', 'Đường năm 1963'], ['dat63', 'Đường đất nay đã mất'], ['mon63', 'Đường mòn'], ['nha63', 'Khu nhà'], ['nhago63', 'Nhà gỗ, nhà lá (phóng gần thấy)'], ['vuon63', 'Vườn'], ['rung63', 'Rừng thưa'], ['ram63', 'Rừng rậm'], ['dam63', 'Đầm lầy'], ['water', 'Hồ'], ['kv63', 'Khuôn viên công trình'], ['dm63', 'Vòng cao độ, cách nhau 5 m'], ['cao63', 'Độ cao đỉnh (mét)']],
@@ -727,7 +727,7 @@
       inner._thu = THU.indexOf(c.so) < 0 ? 99 : THU.indexOf(c.so);
       inner._r = x.hinh ? 15 : 8; inner._hinh = !!x.hinh;
       if (x.hinh) {
-        inner.appendChild(el('image', { href: 'assets/vn/moc_' + x.hinh + '.webp', x: -15, y: -27, width: 30, height: 26.4, 'class': 'dd63-hinh', 'data-ct': c.so }));
+        inner.appendChild(el('image', { href: hinhMoc63(x.hinh), x: -15, y: -27, width: 30, height: 26.4, 'class': 'dd63-hinh', 'data-ct': c.so }));
       } else {
         inner.appendChild(el('circle', { cx: 0, cy: -8, r: 7, 'class': 'dd63-tron n-' + c.nhom, 'data-ct': c.so }));
         inner.appendChild(el('text', { x: 0, y: -8, 'class': 'dd63-dau', 'data-ct': c.so }, DAU[c.nhom]));
@@ -1178,7 +1178,7 @@
         return '<a href="' + esc(n.link) + '" target="_blank" rel="noopener">' + esc(n.trang) + '</a>';
       }).join(' · ') + '</span>';
     }
-    var h = the(x.hinh ? 'assets/vn/moc_' + x.hinh + '.webp' : '', x.ten_1963, 'Số ' + x.so + ' trên bản đồ năm 1963');
+    var h = the(x.hinh ? hinhMoc63(x.hinh) : '', x.ten_1963, 'Số ' + x.so + ' trên bản đồ năm 1963');
     h += '<div class="ky-uc-cho" data-so="' + x.so + '"></div>';
     h += '<section class="phan"><h3>📍 Nay</h3>';
     if (x.nay && x.nay.ten) {
@@ -1207,11 +1207,13 @@
   }
 
   // ---------- Ký ức (anh Kha 28/11: "tái hiện kí ức… nhìn vô địa điểm người xem có thể hồi tưởng lại") ----------
-  // data/lam-dong/da-lat/ky_uc.json (tools/build_ky_uc.py). Ảnh xưa có giấy phép mở: gọi thẳng ảnh thu nhỏ từ trang gốc,
+  // ban_do_da_lat/1963/du_lieu/memories_1963.json (tools/build_ky_uc.py). Ảnh xưa có giấy phép mở: gọi thẳng ảnh thu nhỏ từ trang gốc,
   // luôn ghi tác giả + giấy phép + link; ảnh có chủ chỉ là link. Không lưu ảnh nào vào kho.
   var KY_UC = {}, KY_UC_NHAN = {};
   var P_KY_UC = null;
-  function napKyUc() { return P_KY_UC || (P_KY_UC = loadJSON('data/lam-dong/da-lat/ky_uc.json').then(function (d) { KY_UC = d; KY_UC_NHAN = d.nhan || {}; }).catch(function () {})); }
+  // hình mốc dáng năm 1963 (Spark đợt 51) nằm ở ban_do_da_lat/1963/tranh_ai/, mốc khác dùng chung assets/vn/
+  function hinhMoc63(h) { return /_1963$/.test(h) ? 'ban_do_da_lat/1963/tranh_ai/icon_' + h + '.webp' : 'assets/vn/moc_' + h + '.webp'; }
+  function napKyUc() { return P_KY_UC || (P_KY_UC = loadJSON('ban_do_da_lat/1963/du_lieu/memories_1963.json').then(function (d) { KY_UC = d; KY_UC_NHAN = d.nhan || {}; }).catch(function () {})); }
   function veKyUc(cho, k) {
     if (!cho || !k) return;
     var h = '<section class="phan ky-uc"><h3>💭 Ký ức</h3>';
@@ -1278,7 +1280,7 @@
     if (p.da_lat) h += '<button class="go lon" type="button" data-go="da-lat">Xem đường phố Đà Lạt →</button>';
     h += '<p class="note">Nghị quyết 1671/NQ-UBTVQH15, Điều 1 khoản ' + p.muc_nq + '.</p>';
     if (p.so_pho) setTimeout(function () {   // danh sách nơi đã có trang trong phường: hình đầu phố nhỏ, bấm là mở
-      (cache.pho ? Promise.resolve(cache.pho) : loadJSON('data/lam-dong/da-lat/pho.json')).then(function (d) {
+      (cache.pho ? Promise.resolve(cache.pho) : loadJSON('ban_do_da_lat/hien_nay/du_lieu/places_now.json')).then(function (d) {
         cache.pho = cache.pho || d;
         var box = document.getElementById('phoTrongPhuong'); if (!box) return;
         box.innerHTML = d.pho.filter(function (x) { return x.ward === p.ten; }).map(function (x) {
@@ -1539,7 +1541,7 @@
 
   function renderSoDo(ph) {
     var host = document.getElementById('soDo');
-    (banDo ? Promise.resolve(banDo) : loadJSON('data/lam-dong/da-lat/ban_do.json')).then(function (all) {
+    (banDo ? Promise.resolve(banDo) : loadJSON('ban_do_da_lat/hien_nay/du_lieu/illustrated_map_frames_now.json')).then(function (all) {
       banDo = all;
       var bd = all.vung.filter(function (v) { return v.pho.indexOf(ph.slug) >= 0; })[0] || all.vung[0];   // tấm bản đồ của khu chứa phố
       if (!document.getElementById('soDo')) return;
@@ -1711,7 +1713,7 @@
   /* ---------- lịch trình đi bộ theo phố ---------- */
   var lich = null;
   function moLich() {
-    (lich ? Promise.resolve(lich) : loadJSON('data/lam-dong/da-lat/lich_trinh.json')).then(function (L) {
+    (lich ? Promise.resolve(lich) : loadJSON('ban_do_da_lat/hien_nay/du_lieu/walking_routes_now.json')).then(function (L) {
       lich = L;
       var h = '<h2>Đi bộ theo phố</h2><p class="note">Quãng đường đo trên đường thật (OpenStreetMap). Thời gian tính đi bộ 4 km/giờ vì Đà Lạt nhiều dốc.</p>';
       L.lich.forEach(function (l, li) {

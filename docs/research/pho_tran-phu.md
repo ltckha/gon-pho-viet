@@ -12,7 +12,7 @@ Tên quán dưới đây là **tên thật** lấy từ bài nguồn, không l�
 | Trần Phú | Phường 3 | Xuân Hương - Đà Lạt | chắc (đã kiểm trước) |
 | Ba Tháng Hai | Phường 1, Phường 4 | Xuân Hương - Đà Lạt | chắc (đã kiểm trước) |
 
-Tên trên OpenStreetMap (`data/lam-dong/da-lat/duong.json`, trường `ten`): **"Trần Phú"** và **"Ba Tháng Hai"**. Báo và trang rao hay viết "3 Tháng 2", "3/2". Có thêm các hẻm "Hẻm 17/19/21/23 Trần Phú".
+Tên trên OpenStreetMap (`ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json`, trường `ten`): **"Trần Phú"** và **"Ba Tháng Hai"**. Báo và trang rao hay viết "3 Tháng 2", "3/2". Có thêm các hẻm "Hẻm 17/19/21/23 Trần Phú".
 
 ## Câu giới thiệu
 

@@ -4,7 +4,7 @@ Không hiện gì của hiện tại. Đường OpenStreetMap hôm nay chỉ dù
 in trên bản cũ rồi lấy tâm giữa hai mép làm nét vẽ; đoạn nào bản cũ không có thì bỏ. Hồ, rừng, nhà lấy từ màu in.
 
 Chạy: python3 -I tools/dung_1963.py <L909XDALAT_geo.pdf> [thư_mục_ảnh_soát]
-Ra:   data/lam-dong/da-lat/1963.json  {khung, duong, ten_duong, nuoc, rung, nha, nguon}
+Ra:   ban_do_da_lat/1963/du_lieu/map_layers_1963.json  {khung, duong, ten_duong, nuoc, rung, nha, nguon}
 PDF:  https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf (cùng tờ với bản quét Lưu trữ quốc gia Mỹ
       NAID 74797741, ghi "Unrestricted"; tài liệu chính phủ Mỹ, phạm vi công cộng).
 """
@@ -34,8 +34,8 @@ def neatline(pdf):
 
 
 def dia_danh():
-    """Tên ấp, khu, hồ chép tay từ bản đồ (docs/research/ams_1963_dia_danh.tsv; toạ độ điểm ảnh của bản in 110 dpi trong khung)."""
-    rows = [l.rstrip('\n').split('\t') for l in open(os.path.join(ROOT, 'docs/research/ams_1963_dia_danh.tsv'), encoding='utf-8')][1:]
+    """Tên ấp, khu, hồ chép tay từ bản đồ (ban_do_da_lat/1963/du_lieu/nguon/place_names_1963.tsv; toạ độ điểm ảnh của bản in 110 dpi trong khung)."""
+    rows = [l.rstrip('\n').split('\t') for l in open(os.path.join(ROOT, 'ban_do_da_lat/1963/du_lieu/nguon/place_names_1963.tsv'), encoding='utf-8')][1:]
     out = []
     for r in rows:
         if len(r) < 4:
@@ -47,8 +47,8 @@ def dia_danh():
 
 
 def cong_trinh():
-    """109 công trình đánh số in ở lề trái bản đồ (docs/research/ams_1963_cong_trinh.tsv): tâm ô lưới 100 m, hoặc mốc UTM ghi riêng."""
-    rows = [l.rstrip('\n').split('\t') for l in open(os.path.join(ROOT, 'docs/research/ams_1963_cong_trinh.tsv'), encoding='utf-8')]
+    """109 công trình đánh số in ở lề trái bản đồ (ban_do_da_lat/1963/du_lieu/nguon/buildings_index_1963.tsv): tâm ô lưới 100 m, hoặc mốc UTM ghi riêng."""
+    rows = [l.rstrip('\n').split('\t') for l in open(os.path.join(ROOT, 'ban_do_da_lat/1963/du_lieu/nguon/buildings_index_1963.tsv'), encoding='utf-8')]
     head = rows[0]; out = []
     for r in rows[1:]:
         d = dict(zip(head, r + [''] * (len(head) - len(r))))
@@ -111,9 +111,9 @@ def main(pdf, soat=None):
 
     # ---------- nhà: khối đen đặc, gần chữ nhật ----------
     solid = binary_opening(dark, np.ones((3, 3), bool))
-    # vùng vòng số in (đọc từ docs/research/ams_1963_vong_so.tsv): chữ số trong vòng không phải nhà
+    # vùng vòng số in (đọc từ ban_do_da_lat/1963/du_lieu/nguon/number_circles_1963.tsv): chữ số trong vòng không phải nhà
     vong_nha = np.zeros((H, W), bool)
-    for l in open(os.path.join(ROOT, 'docs/research/ams_1963_vong_so.tsv'), encoding='utf-8').read().split('\n')[1:]:
+    for l in open(os.path.join(ROOT, 'ban_do_da_lat/1963/du_lieu/nguon/number_circles_1963.tsv'), encoding='utf-8').read().split('\n')[1:]:
         c = l.split('\t')
         if len(c) > 2:
             vx, vy = to_px(float(c[1]), float(c[2])); vx, vy = int(vx), int(vy)
@@ -171,7 +171,7 @@ def main(pdf, soat=None):
     used_img = Image.new('L', (W, H), 0); used_dr = __import__('PIL.ImageDraw', fromlist=['x']).Draw(used_img)
 
     # 2) đường còn tới nay: dọc mốc OSM, tìm tâm khe trên bản cũ trong ±9 điểm ảnh (~15 m)
-    osm = json.load(open(os.path.join(ROOT, 'data/lam-dong/da-lat/duong.json'), encoding='utf-8'))
+    osm = json.load(open(os.path.join(ROOT, 'ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json'), encoding='utf-8'))
     duong, used = [], np.zeros((H, W), bool)
     for r in osm['duong']:
         P = [to_px(lo, la) for lo, la in r['pts']]
@@ -445,8 +445,8 @@ def main(pdf, soat=None):
     print('đoạn đường dò được:', len(duong), ' dài', round(sum(
         sum(math.hypot((b[0] - a_[0]) * 108900, (b[1] - a_[1]) * 110574) for a_, b in zip(d['pts'], d['pts'][1:])) for d in duong) / 1000, 1), 'km')
 
-    # ---------- tên năm 1963: gắn đoạn dò được nằm dọc đoạn tên (data/lam-dong/da-lat/ten_1963.json) ----------
-    t63 = json.load(open(os.path.join(ROOT, 'data/lam-dong/da-lat/ten_1963.json'), encoding='utf-8'))
+    # ---------- tên năm 1963: gắn đoạn dò được nằm dọc đoạn tên (ban_do_da_lat/1963/du_lieu/street_names_1963.json) ----------
+    t63 = json.load(open(os.path.join(ROOT, 'ban_do_da_lat/1963/du_lieu/street_names_1963.json'), encoding='utf-8'))
 
     def dseg(p, a_, b):
         ax, ay = (a_[0] - p[0]) * 108900, (a_[1] - p[1]) * 110574
@@ -566,8 +566,8 @@ def main(pdf, soat=None):
         them_rung += 1
     print('đường trong rừng thêm:', them_rung)
 
-    # 6) đường vẽ tay theo nét in (docs/research/ams_1963_duong_tay.json) — chỗ có vòng số mà máy không dò ra
-    tay_p = os.path.join(ROOT, 'docs/research/ams_1963_duong_tay.json')
+    # 6) đường vẽ tay theo nét in (ban_do_da_lat/1963/du_lieu/nguon/handdrawn_roads_1963.json) — chỗ có vòng số mà máy không dò ra
+    tay_p = os.path.join(ROOT, 'ban_do_da_lat/1963/du_lieu/nguon/handdrawn_roads_1963.json')
     if os.path.exists(tay_p):
         for t in json.load(open(tay_p, encoding='utf-8')):
             duong.append({'loai': 3, 'tay': 1, 'pts': t['pts']})
@@ -656,7 +656,7 @@ def main(pdf, soat=None):
             nen.append(f)
     data['nha'] = nen
     data['nha_cach_ghi'] = 'mỗi khối: [x0, y0, dx, dy, ...] đơn vị 1e-5 độ tính từ khung[0], khung[1]'
-    p = os.environ.get('RA') or os.path.join(ROOT, 'data/lam-dong/da-lat/1963.json')
+    p = os.environ.get('RA') or os.path.join(ROOT, 'ban_do_da_lat/1963/du_lieu/map_layers_1963.json')
     json.dump(data, open(p, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(p, os.path.getsize(p) // 1024, 'KB')
 

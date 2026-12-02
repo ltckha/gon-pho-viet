@@ -1,0 +1,69 @@
+# Bản đồ Đà Lạt: năm 1963 và hiện nay
+
+Mọi file bản đồ Đà Lạt của Gọn Phố Việt nằm ở đây. Mỗi năm có 2 loại:
+- `du_lieu/`: dữ liệu thật, có toạ độ (đường, hồ, nhà, tên phố, công trình).
+- `tranh_ai/`: tranh vẽ bằng AI (Spark, tức Gemini). Đây **không phải ảnh thật**, chỉ dùng để minh hoạ.
+
+Tên file viết tiếng Anh, có đuôi `_1963` hoặc `_now`.
+
+**Ghi công bắt buộc** khi dùng bất kỳ file nào có đường lấy từ OpenStreetMap (gồm cả bản 1963, vì đường 1963 được dò theo đường OpenStreetMap):
+> © OpenStreetMap contributors
+
+Hệ toạ độ: **WGS84 (giống GPS), kinh độ/vĩ độ tính bằng độ**. Mọi điểm đều ghi theo thứ tự `[kinh độ, vĩ độ]`.
+
+## 1963/
+
+Nguồn: bản đồ Đà Lạt tỉ lệ 1:12.500 của Army Map Service (quân đội Mỹ), loạt L909, ấn bản 1963.
+- Lưu trữ Quốc gia Mỹ (NARA), mã 74797741, ghi "không hạn chế" (phạm vi công cộng): https://catalog.archives.gov/id/74797741. Ảnh quét gốc 12.006 × 8.544 điểm ảnh, không lưu trong kho.
+- Bản có toạ độ: file GeoPDF `L909XDALAT_geo.pdf` của USGS: https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf
+
+Đây là bản **vẽ lại thành nét** (dạng vector), không phải ảnh quét.
+- Cách đổi toạ độ: hệ Indian 1960 → WGS84 theo chuẩn EPSG:1542, rồi dịch thêm Đông −4,8 m, Bắc +6,4 m (code ở `tools/ban_do_1963.py`).
+- Sai số đã đo:
+  - So 104 mắt lưới in trên bản đồ: lệch trung vị 2,4 m.
+  - Sau khi dịch, so với OpenStreetMap: gần như trùng (bước đo 1,6 m).
+  - Chưa ai đo ngoài thực địa. Riêng phần đổi hệ toạ độ, tài liệu chuẩn ghi sai số tới ±25 m mỗi chiều.
+- Phạm vi: kinh độ 108,40608–108,48305, vĩ độ 11,92111–11,97847 (khoảng 8,4 × 6,4 km). Gồm trung tâm, chợ, hồ Xuân Hương, ga Đà Lạt, các Dinh, Võ bị, Cam Ly, hồ Than Thở. Ga Trại Mát nằm ngoài phạm vi.
+
+| File | Là gì |
+|---|---|
+| `du_lieu/map_layers_1963.json` | Các lớp bản đồ: đường (`duong`), đường đất đã mất, đường mòn, nhà, khu dân cư, hồ, rừng, vườn, đầm, đường đồng mức cách 5 m, điểm cao độ, khuôn viên. Khung bản đồ ở trường `khung`. Riêng nhà được nén, cách đọc ghi trong trường `nha_cach_ghi`. |
+| `du_lieu/street_names_1963.json` | 121 tên đường năm 1963, kèm tên hiện nay. |
+| `du_lieu/places_1963.json` | 109 công trình đánh số in trên bản đồ (số, tên năm 1963, tên nay, toạ độ, mốc lịch sử có nguồn). |
+| `du_lieu/memories_1963.json` | Thẻ "Ký ức" của từng nơi: tranh, ảnh, câu chuyện, nguồn. |
+| `du_lieu/nguon/*` | Bảng chép tay từ tờ bản đồ, dùng để dựng các file trên: bảng tên đường, công trình, địa danh, cao độ, vòng số, đường vẽ tay, khuôn viên. |
+| `anh_that/*.webp` | 32 ảnh xưa thật có giấy phép mở. Tác giả, giấy phép và link của từng ảnh ghi trong `memories_1963.json`. |
+| `tranh_ai/memory_*_1963.webp` | 45 tranh ký ức vẽ bằng AI (Spark), rộng 900 điểm ảnh. |
+| `tranh_ai/icon_*_1963.webp` | 6 hình mốc vẽ bằng AI theo dáng năm 1963 (chợ, ga, nhà thờ lớn, rạp Hoà Bình, sân vận động, Lãnh địa Đức Bà), 150 × 132 điểm ảnh. |
+
+## hien_nay/
+
+Nguồn: OpenStreetMap, tải ngày 25/11/2026, giấy phép ODbL. Ranh giới phường lấy từ vietnamese-provinces-database (giấy phép MIT).
+- Sai số: toạ độ gốc của OpenStreetMap, thường vài mét. Em không tự đo.
+- Phạm vi dữ liệu đường: kinh độ 108,295–108,582, vĩ độ 11,846–12,179 (cả Trại Mát, Lang Biang, Cầu Đất).
+
+| File | Là gì |
+|---|---|
+| `du_lieu/map_layers_now.json` | 2.600 đoạn đường (`duong`: loại, tên, `pts` = [kinh độ, vĩ độ]), tên đường, mặt nước, mốc, phường. |
+| `du_lieu/places_now.json` | 36 nơi đáng biết (đường hoặc điểm tham quan): toạ độ, lịch sử, "nay có gì". |
+| `du_lieu/walking_routes_now.json` | Lịch trình đi bộ theo phố, đi theo đường OpenStreetMap. |
+| `du_lieu/illustrated_map_frames_now.json` | Toạ độ của từng tranh bản đồ minh hoạ, đổi được ra điểm ảnh: x = (kinh độ − lon0) × kx × M × px_per_m, y = (lat1 − vĩ độ) × M × px_per_m. |
+| `tranh_ai/illustrated_map_*_now.webp` | 8 tranh bản đồ minh hoạ, tỉ lệ khoảng 0,4 điểm ảnh/mét (bảng dưới). Code vẽ từ đường OpenStreetMap, thêm hình mốc Spark. Đường trong tranh vẫn cần ghi "© OpenStreetMap contributors". |
+
+| Tranh | Điểm ảnh | Kinh độ | Vĩ độ |
+|---|---|---|---|
+| dalat (trung tâm) | 3495 × 2921 | 108,4036–108,4838 | 11,9165–11,9821 |
+| trai_mat | 2200 × 1516 | 108,4655–108,5201 | 11,9356–11,9724 |
+| hoang_hoa_tham | 1741 × 2200 | 108,4541–108,4954 | 11,9181–11,9691 |
+| truc_lam | 2200 × 1588 | 108,4101–108,4655 | 11,8865–11,9256 |
+| lang_biang | 2200 × 1739 | 108,3468–108,4360 | 11,9809–12,0498 |
+| cau_dat | 1647 × 2046 | 108,5368–108,5746 | 11,8514–11,8973 |
+| thai_phien | 959 × 1271 | 108,4711–108,4932 | 11,9646–11,9932 |
+| van_thanh | 1688 × 976 | 108,3948–108,4335 | 11,9344–11,9564 |
+
+## Không nằm ở đây
+- Hình mốc dùng chung cho cả bản đồ Việt Nam và Lâm Đồng (hồ, dinh, chợ hiện nay…): `assets/vn/moc_*.webp`. Cũng là tranh AI.
+- Tranh đầu phố, hình món ăn của trang phố: `assets/dau_pho/`, `assets/bt/`.
+- Code vẽ các bản đồ: `app.js`.
+- Công cụ dựng dữ liệu: `tools/dung_1963.py`, `gan_ten_1963.py`, `dia_hinh_1963.py`, `build_streets.py`, `ve_ban_do_dalat.py`.
+- Ghi chép chi tiết cách dựng bản 1963: `docs/research/ban_do_1963.md`.

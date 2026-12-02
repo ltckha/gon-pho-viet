@@ -5,8 +5,8 @@ Cách chạy:
   python3 tools/ve_ban_do_dalat.py /home/user/ltckha/giang-ho-ai
 (đọc hình Spark trong kho game — chỉ đọc; dựa trên tools/level-maker/make_big_map.py của game)
 
-Đọc: data/lam-dong/da-lat/duong.json (đường, hồ thật OSM), data/lam-dong/da-lat/pho.json (khung phủ hết các phố)
-Ra:  assets/ban_do_dalat.webp + data/lam-dong/da-lat/ban_do.json (khung toạ độ để trang web đặt phố, quán lên đúng chỗ)
+Đọc: ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (đường, hồ thật OSM), ban_do_da_lat/hien_nay/du_lieu/places_now.json (khung phủ hết các phố)
+Ra:  ban_do_da_lat/hien_nay/tranh_ai/illustrated_map_dalat_now.webp + ban_do_da_lat/hien_nay/du_lieu/illustrated_map_frames_now.json (khung toạ độ để trang web đặt phố, quán lên đúng chỗ)
 """
 import json
 import math
@@ -36,8 +36,8 @@ MOC_TEN = {'moc_cho_da_lat': 'Chợ Đà Lạt', 'moc_nha_tho_con_ga': 'Nhà th�
 def main(game):
     """Gom các phố thành từng khu (trung tâm, Trại Mát, Lang Biang…): phố cách nhau > 2,5 km thì khác khu.
     Mỗi khu một tấm bản đồ riêng, cùng nét, cùng tỉ lệ 0,4 điểm/mét."""
-    duong = json.load(open(os.path.join(ROOT, 'data', 'lam-dong', 'da-lat', 'duong.json'), encoding='utf-8'))
-    pho = json.load(open(os.path.join(ROOT, 'data', 'lam-dong', 'da-lat', 'pho.json'), encoding='utf-8'))
+    duong = json.load(open(os.path.join(ROOT, 'ban_do_da_lat', 'hien_nay', 'du_lieu', 'map_layers_now.json'), encoding='utf-8'))
+    pho = json.load(open(os.path.join(ROOT, 'ban_do_da_lat', 'hien_nay', 'du_lieu', 'places_now.json'), encoding='utf-8'))
     cho = (108.43721, 11.94342)
     def m(p, q):
         return math.hypot((p[0] - q[0]) * 108900, (p[1] - q[1]) * 110540)
@@ -52,10 +52,10 @@ def main(game):
             khu.append([p])
     vung = []
     for i, k in enumerate(khu):
-        key = 'ban_do_dalat' if i == 0 else 'ban_do_' + k[0]['slug']
+        key = 'illustrated_map_%s_now' % ('dalat' if i == 0 else k[0]['slug'].replace('-', '_'))
         vung.append(draw_area(game, duong, k, key, with_center=(i == 0)))
     json.dump({'vung': vung, 'nguon': '© OpenStreetMap contributors · hình Spark của game Gọn Phố'},
-              open(os.path.join(ROOT, 'data', 'lam-dong', 'da-lat', 'ban_do.json'), 'w', encoding='utf-8'), ensure_ascii=False)
+              open(os.path.join(ROOT, 'ban_do_da_lat', 'hien_nay', 'du_lieu', 'illustrated_map_frames_now.json'), 'w', encoding='utf-8'), ensure_ascii=False)
 
 
 def draw_area(game, duong, phos, key, with_center):
@@ -205,7 +205,7 @@ def draw_area(game, duong, phos, key, with_center):
     d.rounded_rectangle([W - tw - 26, H - 34, W - 6, H - 8], 8, fill=INK)
     d.text((W - tw - 16, H - 31), txt, fill=(250, 244, 226), font=small)
 
-    out = os.path.join(ROOT, 'assets', key + '.webp')
+    out = os.path.join(ROOT, 'ban_do_da_lat', 'hien_nay', 'tranh_ai', key + '.webp')
     # tấm vùng ven rộng (Lang Biang ~10 km) cả khung hiện một lần trên điện thoại ~1.100 điểm ảnh → thu về tối đa 2.200,
     # tấm trung tâm giữ nguyên độ nét (mỗi phố chỉ hiện một góc nhỏ) nhưng nén mạnh hơn
     f = 1.0 if with_center else min(1.0, 2200 / max(W, H))
@@ -216,7 +216,7 @@ def draw_area(game, duong, phos, key, with_center):
         ppm = PX_PER_M * f
     im.convert('RGB').save(out, 'WEBP', quality=64 if with_center else 70, method=6)
     print(out, W, 'x', H, os.path.getsize(out) // 1024, 'KB', [p['slug'] for p in phos])
-    return {'anh': 'assets/' + key + '.webp', 'w': W, 'h': H, 'lon0': lon0, 'lat1': lat1, 'kx': kx, 'px_per_m': ppm, 'M': M,
+    return {'anh': 'ban_do_da_lat/hien_nay/tranh_ai/' + key + '.webp', 'w': W, 'h': H, 'lon0': lon0, 'lat1': lat1, 'kx': kx, 'px_per_m': ppm, 'M': M,
             'pho': [p['slug'] for p in phos],
             'moc': [{'ten': MOC_TEN[n], 'lon': lo, 'lat': la} for n, la, lo, _ in LMS]}
 

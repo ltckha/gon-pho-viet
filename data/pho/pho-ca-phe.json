@@ -6,7 +6,7 @@
  ],
  "ward": "Xuân Hương - Đà Lạt",
  "ward_check": "chắc",
- "ward_ghi_chu": "Cả 2 đường thuộc Phường 1 cũ → Xuân Hương - Đà Lạt (nq1671 mục 99, đã kiểm ở phiên trước). Các nguồn cũ ghi 'Phường 1' (mia.vn, toplist, foody, vietnamairlines); nguồn mới ghi 'phường Xuân Hương – Đà Lạt' (phela.vn, vinwonders, wanderlog). Tên OSM 'Nguyễn Chí Thanh', 'Lê Đại Hành' (và 'Khu Hòa Bình') có đúng như vậy trong data/lam-dong/da-lat/duong.json.",
+ "ward_ghi_chu": "Cả 2 đường thuộc Phường 1 cũ → Xuân Hương - Đà Lạt (nq1671 mục 99, đã kiểm ở phiên trước). Các nguồn cũ ghi 'Phường 1' (mia.vn, toplist, foody, vietnamairlines); nguồn mới ghi 'phường Xuân Hương – Đà Lạt' (phela.vn, vinwonders, wanderlog). Tên OSM 'Nguyễn Chí Thanh', 'Lê Đại Hành' (và 'Khu Hòa Bình') có đúng như vậy trong ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json.",
  "ten_pho": "Phố Cà Phê",
  "gioi_thieu": "Phố Cà Phê: con dốc Nguyễn Chí Thanh lên Khu Hòa Bình, có Café Nga mở từ 5 giờ sáng đã hơn 20 năm, bên cạnh tiệm trà chuỗi mới Phê La.",
  "gioi_thieu_nguon": [
@@ -196,7 +196,7 @@
   "https://mytour.vn/vi/blog/bai-viet/hoi-uc-ve-thanh-pho-hoa-gui-den-tung-da-lat.html",
   "https://znews.vn/dien-mao-moi-cua-ca-phe-khu-hoa-binh-da-lat-post1596644.html",
   "data/lam-dong/nq1671.json",
-  "data/lam-dong/da-lat/duong.json"
+  "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json"
  ],
  "ngay_nghien_cuu": "2026-11-25"
 }

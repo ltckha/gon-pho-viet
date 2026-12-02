@@ -179,7 +179,7 @@
   "https://thuviennhadat.vn/bang-gia-dat/lam-dong/thanh-pho-da-lat/tran-phu-phuong-3",
   "data/lam-dong/nq1671.json (mục 99: Phường 1, 2, 3, 4, 10 → Xuân Hương - Đà Lạt)",
   "data/lam-dong/phuong.json (kiểm điểm nằm trong phường)",
-  "data/lam-dong/da-lat/duong.json (tên đường: Trần Phú, Nhà Chung, Lê Đại Hành)",
+  "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (tên đường: Trần Phú, Nhà Chung, Lê Đại Hành)",
   "https://api.openstreetmap.org/api/0.6/map?bbox=108.4365,11.9350,108.4390,11.9372 (tải 26/11/2026)",
   "https://nominatim.openstreetmap.org/lookup?osm_ids=W452519411 (26/11/2026)",
   "https://vi.wikipedia.org/wiki/Nh%C3%A0_th%E1%BB%9D_ch%C3%ADnh_t%C3%B2a_%C4%90%C3%A0_L%E1%BA%A1t",

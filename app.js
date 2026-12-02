@@ -1231,7 +1231,7 @@
       // ảnh mọi thời kỳ của nơi này (phạm vi công cộng / CC), xưa trước nay sau; ảnh "không rõ chỗ" ghi rõ
       var anh = n.anh.length ? '<div class="ku-anh">' + n.anh.map(function (a) {
         return '<figure><img loading="lazy" src="' + esc(a.tep) + '" alt="' + esc(a.thay_gi) + '"><figcaption>' + (a.khong_ro_cho ? 'Phố Đà Lạt xưa, không rõ chỗ. ' : '') + esc(a.thay_gi) +
-          '<br><span>' + esc([a.nam, a.giay_phep].filter(Boolean).join(' · ')) + ' · <a href="' + esc(a.trang) + '" target="_blank" rel="noopener">Nguồn</a></span></figcaption></figure>';
+          '<br><span>' + esc([a.nam, a.tac_gia, a.giay_phep].filter(Boolean).join(' · ')) + ' · <a href="' + esc(a.trang) + '" target="_blank" rel="noopener">Nguồn</a></span></figcaption></figure>';
       }).join('') + '</div>' : '';
       cho.innerHTML = '<section class="phan ky-uc">' + anh + keHtml(n.chuyen_ke) + (n.chuyen_them || []).map(keHtml).join('') + '</section>';
     });

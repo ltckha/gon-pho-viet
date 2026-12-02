@@ -65,7 +65,7 @@ for n in (json.load(open(_cx, encoding='utf-8'))['noi'] if os.path.exists(_cx) e
     co = {_ten_file(b['trang']) for b in e['anh'] if b.get('trang')}
     for x in n['anh']:
         if _ten_file(x['trang']) in co: continue                     # ảnh này thẻ đã có
-        a = {'src': x['tep'], 'goc': '', 'trang': x['trang'], 'nam': x['nam'], 'tac_gia': '', 'giay_phep': x['giay_phep'],
+        a = {'src': x['tep'], 'goc': '', 'trang': x['trang'], 'nam': x['nam'], 'tac_gia': x.get('tac_gia', ''), 'giay_phep': x['giay_phep'],
              'mo_ta': ('Phố Đà Lạt xưa (không rõ chỗ). ' if x.get('khong_ro_cho') else '') + x['thay_gi']}
         if x['nam_so'] > '1963': e['anh'].append(a)
         else:

@@ -148,6 +148,19 @@ def main():
         else: n.setdefault('chuyen_them', []).append(ck)
     for n in noi:
         if n['chuyen_ke']: n['chuyen_ke'].setdefault('ngay_kiem', ke['ngay'])
+    # ảnh xưa đã cắt từ kho khác (Hum@zur… — docs/research/*/anh_da_cat.json): gắn theo trang nơi (slug_pho) hoặc số thẻ 1963
+    for f in sorted(__import__('glob').glob(os.path.join(ROOT, 'docs', 'research', '*', 'anh_da_cat.json'))):
+        for x in json.load(open(f, encoding='utf-8')):
+            if x.get('khong_ro_cho') or not os.path.exists(os.path.join(ROOT, x['tep'])): continue
+            n = next((m for m in noi if x.get('slug_pho') and m.get('slug_pho') == x['slug_pho']), None) or \
+                next((m for m in noi if x.get('the_1963') and (m.get('the_1963') or {}).get('so') == str(x['the_1963'])), None)
+            if not n: print('  ảnh chưa có nơi để gắn:', x['tep']); continue
+            if any(a['tep'] == x['tep'] for a in n['anh']): continue
+            w, h = Image.open(os.path.join(ROOT, x['tep'])).size
+            n['anh'].append({'tep': x['tep'], 'nam': str(x.get('nam', '')), 'nam_so': (re.search(r'\d{4}', str(x.get('nam', ''))) or re.search('', '')).group(0) or '0000',
+                             'thay_gi': x.get('thay_gi', ''), 'goc_chup': '', 'giay_phep': x.get('giay_phep', ''), 'trang': x.get('trang', ''),
+                             'tac_gia': x.get('tac_gia', ''), 'co': '%d×%d' % (w, h), 'loai': x.get('loai', 'anh'), 'khong_ro_cho': False})
+        for n in noi: n['anh'].sort(key=lambda a: a['nam_so'])
     out = {'ngay': ke['ngay'], 'nguon': 'Ecosystem-Hub/docs/research/2026-12-02_dalat_* (phiên Nghiên cứu ngoài), bản chép: docs/research/chuyen_xua/',
            'cach_dung': facts['cach_dung'] + ke['cach_dung'] + ["anh[].khong_ro_cho = true: ảnh phố Đà Lạt xưa, KHÔNG nói là ảnh của nơi này"],
            'he_toa_do': 'WGS84 (GPS), lat/lon độ', 'ban_do_1947': ke.get('ban_do_nen'), 'noi': noi, 'anh_khong_dung': bo}

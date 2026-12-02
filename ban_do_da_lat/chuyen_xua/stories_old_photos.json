@@ -1680,6 +1680,19 @@
      "khong_ro_cho": false
     },
     {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_vien_pasteur_2012_vien_pasteur_phuong_huy_1.webp",
+     "nam": "01/2012",
+     "nam_so": "2012",
+     "thay_gi": "Viện Pasteur Đà Lạt, ảnh ghép toàn cảnh",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:Vien_Pasteur_-_Phuong_Huy_1.jpg",
+     "tac_gia": "Trần Huy Phương",
+     "co": "1280×648",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_vien_pasteur_2015_y_khoa_pasteur_dalat_22614419008.webp",
      "nam": "11/2015",
      "nam_so": "2015",
@@ -2103,6 +2116,32 @@
      "do_phan_giai_goc": "3072×2304",
      "co": "1280×960",
      "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_tran_hung_dao_2011_tran_hung_dao_street_da_lat_02.webp",
+     "nam": "2011",
+     "nam_so": "2011",
+     "thay_gi": "Đường Trần Hưng Đạo (ảnh khác cùng bộ với ảnh _01 đã có)",
+     "goc_chup": "",
+     "giay_phep": "Public domain (PD-self)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Tran_Hung_Dao_Street,_Da_Lat_02.jpg",
+     "tac_gia": "Diane Selwyn",
+     "co": "1280×681",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_tran_hung_dao_2011_crossroads_ho_tung_mau_tran_phu_tran_hung_dao_da_lat.webp",
+     "nam": "12/2011",
+     "nam_so": "2011",
+     "thay_gi": "Ngã ba Hồ Tùng Mậu – Trần Phú – Trần Hưng Đạo",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:Crossroads,_Ho_Tung_Mau_-_Tran_Phu_-_Tran_Hung_Dao,_Da_Lat.jpg",
+     "tac_gia": "Diane Selwyn",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
     }
    ],
    "do_chac": "cao (ảnh nay)",
@@ -2301,6 +2340,19 @@
      "trang": "https://commons.wikimedia.org/wiki/File:Tran_Phu_Street,_Da_Lat.jpg",
      "tac_gia": "Diane Selwyn",
      "co": "1280×1008",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_tran_phu_2011_tran_phu_street_da_lat_01.webp",
+     "nam": "2011",
+     "nam_so": "2011",
+     "thay_gi": "Đường Trần Phú, đoạn có Le Café de la Poste",
+     "goc_chup": "",
+     "giay_phep": "Public domain (PD-self)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Tran_Phu_Street,_Da_Lat_01.JPG",
+     "tac_gia": "Diane Selwyn",
+     "co": "1280×960",
      "loai": "anh",
      "khong_ro_cho": false
     }
@@ -3154,6 +3206,19 @@
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29853",
      "tac_gia": "Hesbay",
      "co": "1273×1280",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_yersin_2011_yersinh_street_da_lat.webp",
+     "nam": "12/2011",
+     "nam_so": "2011",
+     "thay_gi": "Đường Yersin",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:Yersinh_Street,_Da_Lat.JPG",
+     "tac_gia": "Diane Selwyn",
+     "co": "1280×960",
      "loai": "anh",
      "khong_ro_cho": false
     }
@@ -4695,6 +4760,19 @@
      "khong_ro_cho": false
     },
     {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_thung_lung_tinh_yeu_2010_thung_lung_tinh_yeu_da_lat.webp",
+     "nam": "01/2010",
+     "nam_so": "2010",
+     "thay_gi": "Thung lũng Tình Yêu",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:Thung_lũng_Tình_Yêu,_Đà_Lạt.jpg",
+     "tac_gia": "Original uploader was Dongson.vmvn at vi.wikipedia",
+     "co": "960×720",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_thung_lung_tinh_yeu_2012_thung_lung_tinh_yeu.webp",
      "nam": "06/2012",
      "nam_so": "2012",
@@ -4987,6 +5065,19 @@
      "trang": "https://commons.wikimedia.org/wiki/File:DalatTraimatRailline1.jpg",
      "tac_gia": "Kelisi",
      "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_trai_mat_2012_ga_traimat_vietnam_jan_2012_7053751441.webp",
+     "nam": "01/2012",
+     "nam_so": "2012",
+     "thay_gi": "Ga Trại Mát",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 2.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:GA_TRAIMAT_VIETNAM_JAN_2012_(7053751441).jpg",
+     "tac_gia": "calflier001",
+     "co": "1280×961",
      "loai": "anh",
      "khong_ro_cho": false
     }
@@ -7019,6 +7110,19 @@
      "goc_chup": "",
      "giay_phep": "CC BY-SA 3.0",
      "trang": "https://commons.wikimedia.org/wiki/File:Hoang_Dieu_Street,_Da_Lat_2.JPG",
+     "tac_gia": "Diane Selwyn",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_hoang_dieu_2011_hoang_dieu_street_da_lat_1.webp",
+     "nam": "2011",
+     "nam_so": "2011",
+     "thay_gi": "Đường Hoàng Diệu",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:Hoang_Dieu_Street,_Da_Lat_1.JPG",
      "tac_gia": "Diane Selwyn",
      "co": "1280×960",
      "loai": "anh",

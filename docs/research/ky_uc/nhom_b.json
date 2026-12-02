@@ -242,7 +242,11 @@
    {
     "dong": "Khai giảng chính thức 26/10/1936 với 110 học sinh; về sau lên tới 370 em nội trú.",
     "nguon": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Ph%E1%BB%95_th%C3%B4ng_D%C3%A2n_t%E1%BB%99c_N%E1%BB%99i_tr%C3%BA_L%C3%A2m_%C4%90%E1%BB%93ng",
-    "chua_chac": false
+    "chua_chac": false,
+    "ghi_chu": "Nguồn lệch: bài Paul Munier 'Dalat' (Indochine số 28, 1941, Hum@zur) ghi trường mở năm 1935; tin L'Avenir du Tonkin 10/1935 (entreprises-coloniales.fr) nói nữ tu mới đến, sắp xây, khai giảng dự định 1936; Wikipedia ghi khai giảng 26/10/1936. Giữ 1936, ghi 1935 là bản lệch.",
+    "nguon_them": [
+     "https://humazur.univ-cotedazur.fr/s/humazur/item/29570"
+    ]
    },
    {
     "dong": "Giáng sinh 1937, một chuyến tàu riêng chở nữ sinh nội trú về Sài Gòn, vào ga lúc 6 giờ 58 sáng.",

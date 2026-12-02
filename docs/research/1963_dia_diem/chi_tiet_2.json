@@ -817,14 +817,26 @@
  },
  {
   "so": 78,
+  "nam": "1937",
+  "chi_tiet": "Tháng 9/1937 Tràng An báo đưa tin tang lễ Long Mỹ Quận công Nguyễn Hữu Hào: lễ ở nhà thờ Sài Gòn, rồi linh cữu đưa lên Đà Lạt. Sáng hôm an táng có độ 5.000 người đứng xem quanh nhà thờ và dọc đường Docteur Yersin; xong lễ, linh cữu được \"rước lên hòn núi phía trên Camly mà an táng\" — chính là ngọn đồi của lăng ngày nay. Tạp chí Indochine năm 1941 ghi lễ khánh thành lăng 10/9/1941 đúng giỗ thứ tư của ông, khớp năm mất 1937. Wikipedia ghi ông mất 13/9/1939: lệch với báo xưa.",
+  "nguon": [
+   "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370928.2.13",
+   "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19371001.2.12",
+   "https://humazur.univ-cotedazur.fr/s/humazur/item/29649"
+  ],
+  "chua_chac": false,
+  "khong_them": false
+ },
+ {
+  "so": 78,
   "nam": "1939",
-  "chi_tiet": "Ngày 13/9/1939 (mùa thu năm Kỷ Mão), Long Mỹ Quận công Nguyễn Hữu Hào, cha của Nam Phương Hoàng hậu, qua đời và được an táng theo nghi thức tước quận công. Cuối năm đó, Nam Phương Hoàng hậu cho xây lăng cho cha trên một ngọn đồi thông phía tây nam Đà Lạt, cách thác Cam Ly khoảng 150 m. Lăng là nơi yên nghỉ của ông và vợ là bà Lê Thị Bình.",
+  "chi_tiet": "Theo Wikipedia, ngày 13/9/1939 (mùa thu năm Kỷ Mão), Long Mỹ Quận công Nguyễn Hữu Hào, cha của Nam Phương Hoàng hậu, qua đời và được an táng theo nghi thức tước quận công. Cuối năm đó, Nam Phương Hoàng hậu cho xây lăng cho cha trên một ngọn đồi thông phía tây nam Đà Lạt, cách thác Cam Ly khoảng 150 m. Lăng là nơi yên nghỉ của ông và vợ là bà Lê Thị Bình. Báo xưa lại cho thấy ông mất năm 1937 (xem mốc 1937) — hai nguồn lệch.",
   "nguon": [
    "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BB%AFu_H%C3%A0o_(%C4%91i%E1%BB%81n_ch%E1%BB%A7)",
    "https://mytour.vn/vi/blog/bai-viet/lang-nguyen-huu-hao.html",
    "https://kienthuc.net.vn/kho-tri-thuc/loat-dia-diem-mang-dau-an-hoang-hau-nam-phuong-o-da-lat-1909010.html"
   ],
-  "chua_chac": false,
+  "chua_chac": true,
   "khong_them": false
  },
  {

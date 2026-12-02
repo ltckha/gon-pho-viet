@@ -703,6 +703,17 @@
   "cung_cho_ghi_chu": "OSM 'Lăng Nguyễn Hữu Hào' cách toạ độ ~25 m; Nguyễn Hữu Hào là Long Mỹ Quận công.",
   "moc": [
    {
+    "nam": "1937",
+    "su_kien": "Tháng 9: Long Mỹ Quận công Nguyễn Hữu Hào mất; sau lễ ở Sài Gòn, linh cữu đưa lên Đà Lạt, an táng trên ngọn đồi phía trên Cam Ly.",
+    "nguon": [
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370928.2.13",
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19371001.2.12",
+     "https://humazur.univ-cotedazur.fr/s/humazur/item/29649"
+    ],
+    "chua_chac": false,
+    "ghi_chu": "Theo báo xưa (đã xem ảnh trang Tràng An báo). Wikipedia ghi ông mất 13/9/1939 — lệch."
+   },
+   {
     "nam": "1939",
     "su_kien": "Ngày 13/9 Long Mỹ Quận công Nguyễn Hữu Hào mất; cuối năm Nam Phương Hoàng hậu cho xây lăng.",
     "nguon": [
@@ -710,8 +721,8 @@
      "https://mytour.vn/vi/blog/bai-viet/lang-nguyen-huu-hao.html",
      "https://kienthuc.net.vn/kho-tri-thuc/loat-dia-diem-mang-dau-an-hoang-hau-nam-phuong-o-da-lat-1909010.html"
     ],
-    "chua_chac": false,
-    "ghi_chu": "mia (bài 5012) kể năm 1937 ông bệnh nặng, muốn được chôn ở Đà Lạt."
+    "chua_chac": true,
+    "ghi_chu": "mia (bài 5012) kể năm 1937 ông bệnh nặng, muốn được chôn ở Đà Lạt. Báo xưa lệch: Tràng An báo số 259 (28/9/1937) và 260 (1/10/1937) đưa tin tang lễ, an táng ông trên đồi phía trên Cam Ly tháng 9/1937; Indochine 1941 ghi lễ khánh thành lăng 10/9/1941 là giỗ thứ tư → mất 1937 (xem mốc 1937). Năm mất 1939 ở đây là theo Wikipedia."
    },
    {
     "nam": "1941",

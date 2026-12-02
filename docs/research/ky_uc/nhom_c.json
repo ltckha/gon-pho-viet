@@ -287,9 +287,15 @@
   "ghi_chu_anh": "Chưa tìm được ảnh xưa (trước 1980) của lăng.",
   "ky_uc": [
    {
-    "dong": "Ngày 13/9/1939 Long Mỹ Quận công mất; cuối năm ấy Nam Phương Hoàng hậu cho xây lăng cha trên đồi thông.",
-    "nguon": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BB%AFu_H%C3%A0o_(%C4%91i%E1%BB%81n_ch%E1%BB%A7)",
-    "chua_chac": false
+    "dong": "Tháng 9/1937 Long Mỹ Quận công mất; linh cữu đưa từ Sài Gòn lên, an táng trên ngọn đồi phía trên Cam Ly (Wikipedia ghi mất 13/9/1939, lệch với báo xưa).",
+    "nguon": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19371001.2.12",
+    "chua_chac": false,
+    "nguon_them": [
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370928.2.13",
+     "https://humazur.univ-cotedazur.fr/s/humazur/item/29649",
+     "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BB%AFu_H%C3%A0o_(%C4%91i%E1%BB%81n_ch%E1%BB%A7)"
+    ],
+    "ghi_chu": "Sửa 02/12/2026 theo báo xưa (đã xem ảnh trang): Tràng An báo số 259 (28/9/1937, tr. 3) đưa tin tang lễ; số 260 (1/10/1937, tr. 3) tả lễ an táng, linh cữu 'rước lên hòn núi phía trên Camly'. Indochine số 58 (1941, Hum@zur) ghi lễ khánh thành lăng 10/9/1941 trùng giỗ thứ tư → khớp năm mất 1937. Wikipedia ghi mất 13/9/1939 và xây lăng cuối năm ấy: lệch, giữ lại để đối chiếu."
    },
    {
     "dong": "Lăng dựng trên đồi thông phía tây nam Đà Lạt, cách thác Cam Ly chừng 150 m.",

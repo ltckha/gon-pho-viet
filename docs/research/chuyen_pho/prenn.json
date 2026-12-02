@@ -4,7 +4,7 @@
  "ten_cu": "Prềnh (tên K'Ho, chưa chắc)",
  "tieu_de": "Hai con đèo cùng một tên",
  "cau_mo": "Xe mình đang đi đèo Prenn, cửa ngõ phía nam vô Đà Lạt. Bà con có biết con đèo này mượn tên của một con thác ngay dưới chân không?",
- "bai_ke": "Bà con mình ơi, cái tên Prenn vốn là của một con thác, sau mới thành tên đèo.\n\nPrenn nghĩa là gì thì nghe kể có mấy cách giải thích. Các già làng người K'Ho kể thác tên là Prềnh, tức là cây cà đắng, một loài cà dại mọc nhiều ở đầu nguồn suối. Người sau đọc trại đi, thành Prenn. Lại có người cho rằng chữ này gốc tiếng Chăm. Tới giờ chưa ai dám nói chắc cách nào đúng.\n\nThuở trước, đường lên Đà Lạt đi ngang con thác này rồi chạy thẳng vô phố. Tới tháng hai năm 1943, người Pháp bắt đầu làm một con đèo mới, uốn lượn qua rừng thông. Đó chính là đèo Prenn mình đang đi đây.\n\nCó đèo mới rồi thì con đường cũ bị bỏ. Phải tới đầu những năm 2000, đường cũ mới được sửa lại, đặt tên mới là đèo Mimosa. Có người còn gọi vui là \"Prenn 2\". Vậy là cùng một chữ Prenn mà sinh ra tới hai con đèo chạy song song.\n\nCòn con thác thì vẫn ở đó, nước đổ trắng xóa giữa rừng. Thác Prenn được công nhận là thắng cảnh quốc gia. Trên ngọn đồi cạnh thác có đền thờ dựng theo mẫu Đền Hùng ở Phú Thọ. Mỗi dịp giỗ Tổ, nơi đây có lễ rước, dâng hương.\n\nVậy đó bà con. Con đường vô phố núi hôm nay mang tên của một con thác nhỏ giữa rừng, và có khi là tên của một loài cà dại mọc bên suối.",
+ "bai_ke": "Bà con mình ơi, cái tên Prenn vốn là của một con thác, sau mới thành tên đèo.\n\nPrenn nghĩa là gì thì nghe kể có mấy cách giải thích. Các già làng người K'Ho kể thác tên là Prềnh, tức là cây cà đắng, một loài cà dại mọc nhiều ở đầu nguồn suối. Người sau đọc trại đi, thành Prenn. Lại có người cho rằng chữ này gốc tiếng Chăm. Tới giờ chưa ai dám nói chắc cách nào đúng.\n\nThuở trước, đường lên Đà Lạt đi ngang con thác này rồi chạy thẳng vô phố. Khoảng năm 1942–1943, người Pháp bắt đầu làm một con đèo mới, uốn lượn qua rừng thông. Sách nay ghi khởi công tháng hai năm 1943, còn báo Sài Gòn tháng Sáu năm 1942 đã kể việc đo tuyến tiến khá xa, làm xong vài việc đầu tiên. Đó chính là đèo Prenn mình đang đi đây.\n\nCó đèo mới rồi thì con đường cũ bị bỏ. Phải tới đầu những năm 2000, đường cũ mới được sửa lại, đặt tên mới là đèo Mimosa. Có người còn gọi vui là \"Prenn 2\". Vậy là cùng một chữ Prenn mà sinh ra tới hai con đèo chạy song song.\n\nCòn con thác thì vẫn ở đó, nước đổ trắng xóa giữa rừng. Thác Prenn được công nhận là thắng cảnh quốc gia. Trên ngọn đồi cạnh thác có đền thờ dựng theo mẫu Đền Hùng ở Phú Thọ. Mỗi dịp giỗ Tổ, nơi đây có lễ rước, dâng hương.\n\nVậy đó bà con. Con đường vô phố núi hôm nay mang tên của một con thác nhỏ giữa rừng, và có khi là tên của một loài cà dại mọc bên suối.",
  "nguon_du_kien": [
   {
    "du_kien": "Già làng K'Ho kể tên Prềnh nghĩa là cà đắng; có thuyết gốc tiếng Chăm → kể là 'nghe kể', không khẳng định",
@@ -16,13 +16,15 @@
    "do_chac": "chưa chắc"
   },
   {
-   "du_kien": "Đường cũ lên Đà Lạt đi từ thác Prenn vào trung tâm; tháng 2/1943 người Pháp khởi công đèo Prenn hiện nay",
+   "du_kien": "Đường cũ lên Đà Lạt đi từ thác Prenn vào trung tâm; tháng 2/1943 người Pháp khởi công đèo Prenn hiện nay (Wikipedia, mia, Thanh Niên). Báo xưa lệch: ngày 25/6/1942 Toàn quyền Decoux đi xem tuyến mới, việc nghiên cứu \"đã tiến bộ khá nhiều\", đã làm được vài công việc cốt yếu ban đầu [Sài Gòn, số 15095, 27/6/1942, tr. 1; đã xem ảnh trang] → kể là 'khoảng 1942–1943', nêu cả hai",
    "nguon": [
     "https://vi.wikipedia.org/wiki/%C4%90%C3%A8o_Prenn",
     "https://mia.vn/cam-nang-du-lich/chinh-phuc-cung-duong-deo-prenn-ngoan-canh-da-lat-mong-mo-1400",
-    "https://thanhnien.vn/ky-thu-nhung-cung-deo-giai-ma-ten-goi-deo-prenn-185261124202911093.htm"
+    "https://thanhnien.vn/ky-thu-nhung-cung-deo-giai-ma-ten-goi-deo-prenn-185261124202911093.htm",
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19420627.1.1",
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19420627.2.14"
    ],
-   "do_chac": "cao"
+   "do_chac": "vừa"
   },
   {
    "du_kien": "Đường cũ khôi phục đầu những năm 2000 thành đèo Mimosa, có người gọi 'Prenn 2'",

@@ -50,7 +50,7 @@ Kiểm ngày 02/12/2026. Nguồn: **Thư viện báo chí số – Thư viện Q
 5. **Thác và suối Cam Ly**: Léon Garnier đóng trại đầu tiên ở đây (1898). Lũ 1932 cuốn xóm dưới thác. Có trại chăn nuôi Cam Ly – Đankia làm phô mai cho khách xem (đóng cửa 1938). Người ở đây ăn nấm ngo. Lăng Nguyễn Hữu Hào nằm "trên hòn núi phía trên Camly" (9/1937).
 6. **Lycée Yersin**: nghị định 10/5/1935 đặt tên. Lễ đón Yersin ngày 28/6/1935 (Viện Pasteur, Langbian Palace). Học sinh từ khoảng 150 lên 270 em (1935).
 7. **Đồi chè Cầu Đất**: Bảo Đại thăm đồn điền chè có máy mới (1933). 1.600 phu (1938). Rạp hát của sở chè khánh thành 23/4/1939. Giám đốc Lortholary.
-8. **Đèo Prenn**: đường Prenn mới dài 8 km thay đường cũ 12 km, xem tuyến 25/6/1942, còn thi công năm 1944. Dự định nối với sân bay Liên Khàng (nay Liên Khương).
+8. **Đèo Prenn**: đường Prenn mới dài 8 km thay đường cũ 12 km, xem tuyến 25/6/1942, còn thi công năm 1944. Dự định nối với sân bay "Liên-khanh" (báo ghi vậy; nay Liên Khương).
 9. **Dinh III, Dinh I, Dinh II**: Bảo Đại chưa có biệt thự riêng nên định xây (7/1935), rồi tạm dừng (8/1935). Tiệc trà ở đồn điền Bourgery (1935, nơi nay là Dinh I). Đắp phù điêu thạch cao ở biệt thự Toàn quyền (1938, nơi nay là Dinh II).
 10. **Tên đường, tên xóm cũ** (rất có ích cho bản đồ 1963): lộ trình chạy bộ ngày 8/5/1938 đi qua bờ hồ, Kho bạc, phố Yersin, phố Champoudry, Suối Cát Nam Thiên sau Petit Lycée, xóm Lò Gạch, Nhà thương, đường Cầu Quẹo, dốc nhà giảng Tin Lành, phố chợ, cầu Ông Đạo. Các xóm năm 1936: Cầu Quẹo, Trại Hầm, Suối Cát. Ấp Đa Lợi (1938). Đường Docteur Yersin có Hôtel du Parc (1935). Rue des Roses (1939).
 
@@ -65,9 +65,9 @@ Nơi khác có 1–2 chuyện: Langbian Palace, Hôtel du Parc, Hôtel d'Annam (
 5. **"Phố chợ gỗ bị đuổi"**: dãy nhà gỗ cất 1927–28, lệnh phá năm 1935, biệt thự Faraut cháy năm 1935, bạn hàng bãi thị năm 1939, thuế chợ tăng năm 1937. Chuyện cho Khu Hoà Bình. Nguồn: `dien_tin_1935.json`, `ha_thanh_ngo_bao_1935.json`, `sao_mai_1939.json`, `trang_an_1937.json`.
 6. **"Chạy một vòng Đà Lạt năm 1938"**: dựng lại bản đồ tên xóm, tên đường theo lộ trình chạy bộ 8/5/1938, ghép với các xóm năm 1936 và ấp Đa Lợi. Hợp làm lớp "tên xưa" cho bản đồ. Nguồn: `trang_an_1938.json`, `trang_an_1936.json`.
 7. **"Hội người Việt giữa thành phố Tây"**: Cercle Annamite có sân bóng ở bờ hồ, giải bóng bàn, bán vé số xây hội quán, hội quán xong năm 1940. Nguồn: `cong_luan_1938.json`, `dien_tin_1938.json`, `sao_mai_1939.json`, `nuoc_nam_1940.json`, `trang_an_1936.json`.
-8. **"Rau Dalat mà trồng ở Dran"**: sạp "Rau Dalat" ở chợ Bến Thành (1933), cửa hàng "Comptoirs de Dalat" (1933), báo 1932 nói rau phần lớn trồng ở Dran, thêm trại bò Đankia làm phô mai. Nguồn: `trung_lap_1933.json`, `sai_gon_1933.json`, `ha_thanh_ngo_bao_1932.json`, `sai_gon_1938.json`.
+8. **"Rau Dalat mà trồng ở Dran"**: sạp "Rau Dalat" ở chợ Bến Thành (1933), cửa hàng "Produits de Dalat" ở 144 rue d'Espagne bán rau và hoa tươi Đà Lạt (1933; ảnh trang ghi "Produits", OCR đọc nhầm "Comptoirs"), báo 1932 nói rau phần lớn trồng ở Dran, thêm trại bò Đankia làm phô mai. Nguồn: `trung_lap_1933.json`, `sai_gon_1933.json`, `ha_thanh_ngo_bao_1932.json`, `sai_gon_1938.json`.
 9. **"Lăng trên đồi Cam Ly"**: Nguyễn Hữu Hào được phong Long Mỹ hầu tại Đà Lạt năm 1935, mất năm 1937, khoảng 5.000 người xem đám tang, lễ ở "nhà thờ mới", chôn trên đồi phía trên Cam Ly. Nguồn: `trang_an_1935.json`, `trang_an_1937.json`.
-10. **"Đường Prenn thẳng hơn 4 cây số"**: Decoux xem tuyến năm 1942, đường làm cùng lúc với đập Ankroët và đường Ankroët mới, dự định nối sân bay Liên Khàng. Nguồn: `sai_gon_1942.json`, `trang_an_1942.json`, `sai_gon_1944.json`.
+10. **"Đường Prenn thẳng hơn 4 cây số"**: Decoux xem tuyến năm 1942, đường làm cùng lúc với đập Ankroët và đường Ankroët mới, dự định nối sân bay "Liên-khanh" (nay Liên Khương). Nguồn: `sai_gon_1942.json`, `trang_an_1942.json`, `sai_gon_1944.json`.
 
 Thêm (ngắn): **"Ngày đầu tiên gọi điện về Sài Gòn"** (28/2/1930). **"Bốn độ, không kém gì bên Pháp"** (lạnh 1932, băng mỏng 1934). **"Vua Bảo Đại lái Lincoln, săn nai cho nhà thương"** (1935).
 

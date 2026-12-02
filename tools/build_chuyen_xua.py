@@ -136,6 +136,7 @@ def main():
                  'the_1963': None, 'cau_ngan': [], 'chuyen_ke': None, 'anh': [], 'loai': c.get('loai'), 'chu_de': c.get('chu_de'), 'duong': c.get('duong')}
             noi.append(n); theo_ten[c['ten']] = n
         if c['slug'] in pho: n['slug_pho'] = c['slug']
+        if c.get('the_1963') and not n.get('the_1963'): n['the_1963'] = {'so': str(c['the_1963'])}   # chuyện viết cho thẻ công trình bản đồ 1963
         dich = 'chuyen_ke'
         if n['chuyen_ke']: dich = 'chuyen_them'          # nơi đã có chuyện chính: chuyện thứ hai trở đi xếp vào chuyen_them
         url = []

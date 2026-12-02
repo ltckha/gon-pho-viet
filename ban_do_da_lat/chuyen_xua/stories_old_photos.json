@@ -6480,6 +6480,182 @@
    "duong": null
   },
   {
+   "id": "chua_linh_phong",
+   "ten_nay": "Chùa Linh Phong",
+   "ten_cu": "Chùa Sư Nữ (tên trên bản đồ 1963)",
+   "lat": 11.93013,
+   "lon": 108.4655,
+   "sai_so_m": 300,
+   "the_1963": {
+    "so": "67"
+   },
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Mười sáu năm dựng ngôi chùa ni",
+    "cau_mo": "Trên đồi cao đường Hoàng Hoa Thám là chùa Linh Phong. Bản đồ xưa ghi là Chùa Sư Nữ, vì đây là ngôi chùa đầu tiên của Đà Lạt dành cho các sư cô đó bà con.",
+    "bai_ke": "Bà con mình ơi, trên bản đồ Đà Lạt xưa, chỗ này chỉ ghi gọn ba chữ: Chùa Sư Nữ. Đó là chùa Linh Phong, ngôi chùa ni đầu tiên của thành phố.\n\nChùa khởi đầu chỉ là một am tranh nhỏ trên đồi, vùng Trại Hầm, Đa Lợi. Một vị hòa thượng dựng am làm chỗ niệm Phật cho bà con miền Trung vô đây lập nghiệp. Am có từ năm nào thì mỗi nguồn ghi một kiểu.\n\nRồi có một sư cô từ Phan Rang lên, mong lập một ngôi chùa cho ni giới. Đó là sư cô Từ Hương. Vị hòa thượng vui lòng giao lại cái am, rồi về trụ trì chùa Linh Sơn.\n\nTừ đó, sư cô bắt đầu một việc dài hơi. Sửa lại cổng tam quan bằng đá mà bà con đã chẻ đá xây từ trước, vì cổng nằm sát mép núi. Tạc tượng Phật A Di Đà cao gần hai thước. Đúc chuông, để sáng chiều tiếng chuông ngân cho xóm núi nghe.\n\nCái am cũ thì hư dần, có năm còn bị gió lốc tốc mái. Sư cô làm đơn xin xây, tự vẽ họa đồ, khai núi, phá rừng, lập vườn quanh chùa. Ròng rã mười sáu năm, tới năm 1962 ngôi chùa mới xây xong. Đó là ngôi chùa thứ ba của Đà Lạt, sau Linh Quang và Linh Sơn.\n\nVề sau, Linh Phong thành tổ đình của ni giới cả tỉnh Lâm Đồng. Trong vườn chùa, sư cô còn mở một nhà giữ trẻ cho con nhà nghèo trong xóm.\n\nVậy đó bà con. Một cái am tranh trên đồi gió, nhờ đôi tay một sư cô, thành ngôi chùa ni đầu tiên của phố núi.",
+    "nguon": [
+     "https://kienthuc.net.vn/kho-tri-thuc/trung-hop-la-ky-cua-ba-ngoi-chua-thieng-noi-tieng-da-lat-1177306.html",
+     "https://tapchinghiencuuphathoc.vn/ni-truong-tu-huong-nguoi-mo-duong-cho-ni-gioi-phat-giao-lam-dong.html",
+     "https://www.anphat.org/tieng-viet/chua-viet/mien-trung/lam-dong/chua-linh-phong/",
+     "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
+     "https://www.openstreetmap.org/node/11277754062"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Chùa Linh Phong (tên đầy đủ: chùa sư nữ Linh Phong) là chùa đầu tiên dành cho sư cô ở Đà Lạt, trên đồi cao 72C Hoàng Hoa Thám",
+      "nguon": [
+       "https://kienthuc.net.vn/kho-tri-thuc/trung-hop-la-ky-cua-ba-ngoi-chua-thieng-noi-tieng-da-lat-1177306.html",
+       "https://tapchinghiencuuphathoc.vn/ni-truong-tu-huong-nguoi-mo-duong-cho-ni-gioi-phat-giao-lam-dong.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Khởi đầu từ thảo am/niệm Phật đường của Hòa thượng Bích Nguyên ở Trại Hầm – Đa Lợi cho bà con miền Trung; năm lệch nhau (Kiến Thức ghi chùa hình thành 1940, tạp chí Phật học và An Phật ghi am dựng 1944) → bài không nêu năm",
+      "nguon": [
+       "https://tapchinghiencuuphathoc.vn/ni-truong-tu-huong-nguoi-mo-duong-cho-ni-gioi-phat-giao-lam-dong.html",
+       "https://www.anphat.org/tieng-viet/chua-viet/mien-trung/lam-dong/chua-linh-phong/",
+       "https://kienthuc.net.vn/kho-tri-thuc/trung-hop-la-ky-cua-ba-ngoi-chua-thieng-noi-tieng-da-lat-1177306.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Sư cô (Ni trưởng) Từ Hương từ Phan Rang lên, Hòa thượng Bích Nguyên giao lại am rồi về trụ trì chùa Linh Sơn (năm tới lệch: 1946/1947/1948 → không nêu năm)",
+      "nguon": [
+       "https://tapchinghiencuuphathoc.vn/ni-truong-tu-huong-nguoi-mo-duong-cho-ni-gioi-phat-giao-lam-dong.html",
+       "https://www.anphat.org/tieng-viet/chua-viet/mien-trung/lam-dong/chua-linh-phong/"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Sửa cổng tam quan đá sát mép núi; tượng A Di Đà cao 1,8 m; đúc đại hồng chung; niệm Phật đường bị lốc tốc mái; xin phép, vẽ họa đồ, khai núi phá rừng lập vườn; '16 năm ròng rã', xong năm 1962; chùa thứ ba sau Linh Quang, Linh Sơn; tổ đình ni giới Lâm Đồng",
+      "nguon": [
+       "https://tapchinghiencuuphathoc.vn/ni-truong-tu-huong-nguoi-mo-duong-cho-ni-gioi-phat-giao-lam-dong.html",
+       "https://www.anphat.org/tieng-viet/chua-viet/mien-trung/lam-dong/chua-linh-phong/",
+       "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Ký nhi viện Huệ Viên trong vườn chùa giữ trẻ con nhà nghèo trong xóm (một nguồn)",
+      "nguon": [
+       "https://tapchinghiencuuphathoc.vn/ni-truong-tu-huong-nguoi-mo-duong-cho-ni-gioi-phat-giao-lam-dong.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Toạ độ: thẻ 1963 số 67; OSM 'Chùa Linh Phong' node/11277754062 cách ~84 m",
+      "nguon": [
+       "https://www.openstreetmap.org/node/11277754062"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "chùa",
+   "duong": null
+  },
+  {
+   "id": "chua_linh_son",
+   "ten_nay": "Chùa Linh Sơn",
+   "ten_cu": null,
+   "lat": 11.94974,
+   "lon": 108.43687,
+   "sai_so_m": 300,
+   "the_1963": {
+    "so": "57"
+   },
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Quả chuông trộm khiêng không nổi",
+    "cau_mo": "Trên ngọn đồi thấp bên đường Nguyễn Văn Trỗi là chùa Linh Sơn. Trong chánh điện có một quả chuông lớn, kèm theo một lời đồn vui đó bà con.",
+    "bai_ke": "Bà con mình ơi, ngôi chùa trên ngọn đồi thấp này là chùa Linh Sơn, một trong mấy ngôi chùa lâu đời nhất Đà Lạt.\n\nChuyện bắt đầu từ một lời đề nghị. Nghe kể bà Từ Cung, mẹ vua Bảo Đại, sau một lần lên Đà Lạt rồi về lại Huế, đã đề nghị dựng một ngôi chùa ở thành phố mới này. Năm 1938, Hội Phật học Trung phần cùng bà con Phật tử khởi công. Tiền xây do nhiều người góp, góp nhiều nhất là hai cư sĩ Võ Đình Dung và Nguyễn Văn Tiến. Năm 1940 chùa xây xong.\n\nTên chùa lấy theo một ngọn núi thiêng bên Ấn Độ. Trên mái chùa đắp rồng uốn lượn. Ngoài sân có bảo tháp ba tầng hình tám cạnh, có hồ nước nhỏ, có hàng thông cao vút.\n\nTrong chánh điện có pho tượng Phật Thích Ca bằng đồng, nặng hơn một tấn hai. Còn quả đại hồng chung cũng bằng đồng, nặng chừng bảy trăm ký.\n\nMà quả chuông này có lời đồn. Nghe nói chuông đúc có pha vàng, nặng tới mức kẻ trộm có nhắm cũng khiêng không nổi. Chuyện pha vàng chỉ là lời đồn, chưa có giấy tờ nào nói chắc.\n\nNgay từ những năm đầu, Linh Sơn đã là chùa tỉnh hội, nơi lo các việc lớn của Phật giáo cả vùng. Tới bây giờ văn phòng Ban Trị sự Phật giáo tỉnh vẫn đặt ở đây. Người ở xóm dốc phía dưới kể, hồi xưa sáng nào cũng nghe tiếng chuông chùa vọng xuống.\n\nVậy đó bà con. Một ngôi chùa sinh ra từ lời đề nghị của một bà hoàng, và một quả chuông mà trộm cũng phải chào thua.",
+    "nguon": [
+     "https://www.tapchinghiencuuphathoc.vn/giai-doan-dau-trong-qua-trinh-dinh-hinh-va-on-dinh-phat-giao-lam-dong.html",
+     "https://en.wikipedia.org/wiki/Linh_S%C6%A1n_Temple",
+     "https://kienthuc.net.vn/kho-tri-thuc/dieu-dac-biet-cua-chua-linh-son-noi-tieng-nhat-da-lat-1175727.html",
+     "https://vinwonders.com/vi/wonderpedia/news/chua-linh-son/",
+     "https://www.muctimsonden.com/2019/08/domaine-de-marie-alat.html",
+     "https://www.openstreetmap.org/way/361851927"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Hội Phật học Trung phần cùng Phật tử khởi công năm 1938 theo đề nghị của bà Từ Cung; xong năm 1940; góp tiền nhiều nhất là cư sĩ Võ Đình Dung và Nguyễn Văn Tiến",
+      "nguon": [
+       "https://www.tapchinghiencuuphathoc.vn/giai-doan-dau-trong-qua-trinh-dinh-hinh-va-on-dinh-phat-giao-lam-dong.html",
+       "https://en.wikipedia.org/wiki/Linh_S%C6%A1n_Temple",
+       "https://kienthuc.net.vn/kho-tri-thuc/dieu-dac-biet-cua-chua-linh-son-noi-tieng-nhat-da-lat-1175727.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Bà Từ Cung đề nghị sau một lần từ Đà Lạt về Huế (chỉ báo Kiến Thức kể → 'nghe kể'); VinWonders ghi đề nghị năm 1936",
+      "nguon": [
+       "https://kienthuc.net.vn/kho-tri-thuc/dieu-dac-biet-cua-chua-linh-son-noi-tieng-nhat-da-lat-1175727.html",
+       "https://vinwonders.com/vi/wonderpedia/news/chua-linh-son/"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Tên Linh Sơn lấy theo một ngọn núi thiêng ở Ấn Độ; mái đắp rồng; bảo tháp ba tầng bát giác; hồ nước, hàng thông",
+      "nguon": [
+       "https://kienthuc.net.vn/kho-tri-thuc/dieu-dac-biet-cua-chua-linh-son-noi-tieng-nhat-da-lat-1175727.html",
+       "https://vinwonders.com/vi/wonderpedia/news/chua-linh-son/",
+       "https://en.wikipedia.org/wiki/Linh_S%C6%A1n_Temple"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Tượng Thích Ca bằng đồng nặng 1.250 kg; đại hồng chung bằng đồng nặng 700 kg",
+      "nguon": [
+       "https://kienthuc.net.vn/kho-tri-thuc/dieu-dac-biet-cua-chua-linh-son-noi-tieng-nhat-da-lat-1175727.html",
+       "https://en.wikipedia.org/wiki/Linh_S%C6%A1n_Temple"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Lời đồn chuông pha vàng, nặng tới mức trộm không khiêng nổi (Wikipedia tiếng Anh ghi 'reputed' → giữ là lời đồn)",
+      "nguon": [
+       "https://en.wikipedia.org/wiki/Linh_S%C6%A1n_Temple"
+      ],
+      "do_chac": "chưa chắc"
+     },
+     {
+      "du_kien": "Từ 1941 là chùa tỉnh hội, trung tâm Phật giáo cả vùng; nay văn phòng Ban Trị sự Phật giáo tỉnh đặt tại chùa",
+      "nguon": [
+       "https://www.tapchinghiencuuphathoc.vn/giai-doan-dau-trong-qua-trinh-dinh-hinh-va-on-dinh-phat-giao-lam-dong.html",
+       "https://en.wikipedia.org/wiki/Linh_S%C6%A1n_Temple"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Người xóm dốc Hàm Nghi nhớ những buổi sáng nghe tiếng chuông chùa Linh Sơn vọng xuống (hồi ức, blog)",
+      "nguon": [
+       "https://www.muctimsonden.com/2019/08/domaine-de-marie-alat.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Toạ độ: thẻ 1963 số 57 (map_layers_1963.json, cong_trinh); OSM 'Chùa Linh Sơn' way/361851927 cách ~65 m",
+      "nguon": [
+       "https://www.openstreetmap.org/way/361851927"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "chùa",
+   "duong": null
+  },
+  {
    "id": "cong_chieng_chan_lang_biang",
    "ten_nay": "Cồng chiêng dưới chân Lang Biang",
    "ten_cu": null,
@@ -6550,6 +6726,116 @@
    "anh": [],
    "loai": "chuyen_xua",
    "chu_de": "người Cơ Ho, Lạch",
+   "duong": null
+  },
+  {
+   "id": "couvent_des_oiseaux",
+   "ten_nay": "Trường Couvent des Oiseaux",
+   "ten_cu": "Notre-Dame du Langbian (Đức Bà Lâm Viên)",
+   "lat": 11.93877,
+   "lon": 108.42229,
+   "sai_so_m": 300,
+   "the_1963": {
+    "so": "86"
+   },
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Mười hai bà sơ và Tu viện Chim",
+    "cau_mo": "Trên đồi thông đường Huyền Trân Công Chúa là ngôi trường người Đà Lạt xưa gọi là Couvent des Oiseaux. Dịch ra nghe lạ lắm: Tu viện Chim đó bà con.",
+    "bai_ke": "Bà con mình ơi, ngôi trường trên đồi thông này có một cái tên rất lạ: Couvent des Oiseaux, dịch sát chữ là Tu viện Chim. Đó là tên người ta quen gọi dòng nữ tu mở trường. Tên chính thức của trường là Notre-Dame du Langbian, tức Đức Bà Lâm Viên.\n\nChuyện bắt đầu năm 1935. Một tờ báo Pháp thời đó đưa tin: theo chuyến tàu biển, có mười hai bà sơ của dòng này tới, và việc xây trường cho chừng một trăm học trò bắt đầu ngay. Nghe kể trường mở theo mong muốn của Hoàng hậu Nam Phương, vốn là học trò cũ của dòng này bên Paris.\n\nNăm sau trường khai giảng với hơn một trăm nữ sinh. Về sau lên tới mấy trăm em ở nội trú. Học trò là con gái các gia đình công chức Pháp và gia đình Việt khá giả. Mọi môn đều học bằng tiếng Pháp.\n\nBáo xưa còn ghi mấy chuyện vui. Cuối năm có hẳn một chuyến tàu hỏa riêng chở nữ sinh nội trú về Sài Gòn ăn lễ. Một cựu nữ sinh kể, trời lạnh nên má ai cũng hồng, mấy sơ tưởng học trò đánh phấn đi học nên rầy.\n\nBây giờ tòa nhà chính là Trường Phổ thông Dân tộc Nội trú của tỉnh. Học trò các dân tộc vẫn học trong tòa nhà xây từ hồi đó. Còn nhà nguyện của các sơ, mái nhọn, có lầu chuông nhỏ, vẫn đứng ngay bên cạnh.\n\nVậy đó bà con. Ngôi trường xưa dạy con nhà khá giả, nay thành mái nhà của học trò các dân tộc, mà cái tên Tu viện Chim thì người Đà Lạt vẫn nhớ.",
+    "nguon": [
+     "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Ph%E1%BB%95_th%C3%B4ng_D%C3%A2n_t%E1%BB%99c_N%E1%BB%99i_tr%C3%BA_L%C3%A2m_%C4%90%E1%BB%93ng",
+     "https://www.cuucshuehn.net/Bai-viet/couvent-des-oiseaux-chiec-long-son-tren-doi-thong-da-lat-va-cuoc-hoan-chuyen-lang-tham-cua-lich-su-14206.html",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf",
+     "https://vietnamnet.vn/en/a-historic-monastery-in-dalat-E159672.html",
+     "https://www.muctimsonden.com/2026/05/tim-lai-moi-tinh-toa-nang-yersin-lat-xua.html",
+     "https://www.openstreetmap.org/way/542486117"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Trường nữ Notre-Dame du Langbian, thường gọi Couvent des Oiseaux ('Tu viện Chim') theo tên quen gọi của dòng nữ tu",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Ph%E1%BB%95_th%C3%B4ng_D%C3%A2n_t%E1%BB%99c_N%E1%BB%99i_tr%C3%BA_L%C3%A2m_%C4%90%E1%BB%93ng",
+       "https://www.cuucshuehn.net/Bai-viet/couvent-des-oiseaux-chiec-long-son-tren-doi-thong-da-lat-va-cuoc-hoan-chuyen-lang-tham-cua-lich-su-14206.html",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Tháng 10/1935, 12 nữ tu đến theo tàu Maréchal-Joffre, xây ngay trường cho khoảng 100 học sinh (L'Avenir du Tonkin 5/10/1935); Wikipedia ghi đoàn nữ tu tới 3/10/1935",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf",
+       "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Ph%E1%BB%95_th%C3%B4ng_D%C3%A2n_t%E1%BB%99c_N%E1%BB%99i_tr%C3%BA_L%C3%A2m_%C4%90%E1%BB%93ng"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Mở theo mong muốn/lời mời của Hoàng hậu Nam Phương, cựu học sinh của dòng ở Paris (Wikipedia, VietNamNet ghi 'reportedly' → giữ 'nghe kể')",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Ph%E1%BB%95_th%C3%B4ng_D%C3%A2n_t%E1%BB%99c_N%E1%BB%99i_tr%C3%BA_L%C3%A2m_%C4%90%E1%BB%93ng",
+       "https://vietnamnet.vn/en/a-historic-monastery-in-dalat-E159672.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Khai giảng 26/10/1936 với 110 nữ sinh, sau lên tới 370 nữ sinh nội trú; con gái gia đình công chức Pháp và gia đình Việt khá giả; dạy bằng tiếng Pháp",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Ph%E1%BB%95_th%C3%B4ng_D%C3%A2n_t%E1%BB%99c_N%E1%BB%99i_tr%C3%BA_L%C3%A2m_%C4%90%E1%BB%93ng",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Tàu riêng chở nữ sinh nội trú về Sài Gòn dịp lễ cuối năm 1937 (Le Populaire d'Indochine)",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Cựu nữ sinh kể má hồng vì lạnh, bị các sơ rầy tưởng đánh phấn (hồi ức, blog)",
+      "nguon": [
+       "https://www.muctimsonden.com/2026/05/tim-lai-moi-tinh-toa-nang-yersin-lat-xua.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Toà nhà chính nay là Trường PT Dân tộc Nội trú Lâm Đồng (lập 24/12/1988); nhà nguyện Đức Bà Lâm Viên kiểu ogival, có lầu chuông nhỏ, vẫn còn bên cạnh",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Ph%E1%BB%95_th%C3%B4ng_D%C3%A2n_t%E1%BB%99c_N%E1%BB%99i_tr%C3%BA_L%C3%A2m_%C4%90%E1%BB%93ng",
+       "https://www.cuucshuehn.net/Bai-viet/couvent-des-oiseaux-chiec-long-son-tren-doi-thong-da-lat-va-cuoc-hoan-chuyen-lang-tham-cua-lich-su-14206.html",
+       "https://vietnamnet.vn/en/a-historic-monastery-in-dalat-E159672.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Toạ độ: thẻ 1963 số 86; OSM nhà nguyện 'Couvent des Oiseaux' way/542486117 cách ~35 m",
+      "nguon": [
+       "https://www.openstreetmap.org/way/542486117"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_couvent_des_oiseaux_1942_humazur_29789.webp",
+     "nam": "1942",
+     "nam_so": "1942",
+     "thay_gi": "Bìa Indochine n°119 (10/12/1942): nữ hướng đạo sinh cắm trại dưới tán thông, cờ treo trên cây, chậu rửa trên giá gỗ. Chủ yếu là người, không thấy toà nhà trường.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29789",
+     "tac_gia": null,
+     "co": "932×1280",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
+   "loai": "chuyen_xua",
+   "chu_de": "trường học xưa",
    "duong": null
   },
   {
@@ -6663,6 +6949,170 @@
    "chu_de": null,
    "duong": null,
    "slug_pho": "dai-hoc-da-lat"
+  },
+  {
+   "id": "dinh_da_lat",
+   "ten_nay": "Đình Đà Lạt (Đình Đa Lạc)",
+   "ten_cu": "Đình Đa Lạc; 'Miếu' trên bản đồ 1963",
+   "lat": 11.93978,
+   "lon": 108.43421,
+   "sai_so_m": 300,
+   "the_1963": {
+    "so": "63"
+   },
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Tấm biển Hảo nghĩa khả gia",
+    "cau_mo": "Trên bản đồ năm 1963, chỗ này chỉ ghi một chữ Miếu. Quanh đây là đình Đà Lạt và đền thờ Mẫu bên cạnh, chỗ thờ tự xưa của người Việt trên phố núi đó bà con.",
+    "bai_ke": "Bà con mình ơi, hồi Đà Lạt mới thành phố, người Việt lên đây làm ăn, lập làng. Một trong những làng đầu tiên tên là Đa Lạc. Mà có làng thì phải có đình.\n\nTheo nhà nghiên cứu Phùng Thị Vải, đình Đa Lạc, cũng gọi là đình Đà Lạt, là ngôi đình xây sớm nhất ở thành phố này, khoảng năm 1920. Biên niên sử Đà Lạt cũng ghi năm đó xây đình Đa Lạc.\n\nĐình còn giữ một bức hoành phi bằng gỗ quý, khảm xà cừ. Nghe kể đó là tấm sắc tứ vua Khải Định ban cho đình. Trên đó khắc bốn chữ Hán: Hảo nghĩa khả gia. Ý là nhà vua khen việc nghĩa, muốn khuyến khích bà con làm thêm nhiều việc tốt.\n\nMười mấy năm sau, đình được sửa lớn. Ngay gian chính điện còn bức hoành phi đề ba chữ Đa Lạc Đình, có ghi niên hiệu lúc trùng tu. Kiến trúc lần sửa đó giữ tới bây giờ.\n\nSát bên đình là đền thờ Thánh Mẫu Thiên Ya Na. Mấy cụ theo nghề hát văn lâu năm kể, xây đình xong ít năm thì bà con dựng luôn đền thờ Mẫu sát bên cho tiện cúng lễ. Người trong nghề gọi đây là Đền số 1, ngôi đền thờ Mẫu riêng đầu tiên ở Đà Lạt.\n\nBản đồ xưa chỉ ghi một chữ Miếu, nên tụi em chưa rõ chữ đó chỉ ngôi đình hay ngôi đền. Mà đình với đền đứng sát nhau, ghé một lần là thăm được cả hai.\n\nVậy đó bà con. Một ngôi đình của làng người Việt buổi đầu, với tấm biển khuyên người ta làm việc nghĩa.",
+    "nguon": [
+     "https://journal.hcmue.edu.vn/index.php/hcmuejos/article/viewFile/2447/2408",
+     "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
+     "https://ssh.vnuhcmjournal.com.vn/index.php/stdjssh/article/download/508/886",
+     "https://www.openstreetmap.org/way/1427339834"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Đình Đa Lạc (Đình Đà Lạt) là đình xây sớm nhất Đà Lạt, năm 1920, gắn với làng Đa Lạc (Phùng Thị Vải, Địa chí Đà Lạt, dẫn trong bài của Bùi Thị Thoa 2019); Biên niên sử Đà Lạt ghi 1920 xây đình Đa Lạc",
+      "nguon": [
+       "https://journal.hcmue.edu.vn/index.php/hcmuejos/article/viewFile/2447/2408",
+       "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Hoành phi sắc tứ gỗ khảm xà cừ khắc 'Hảo nghĩa khả gia', tháng 6 năm Khải Định thứ tư, khuyến khích làm việc tốt (trích Phùng Thị Vải → 'nghe kể')",
+      "nguon": [
+       "https://journal.hcmue.edu.vn/index.php/hcmuejos/article/viewFile/2447/2408"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Hoành phi 'Đa Lạc Đình' đề Bảo Đại năm 11 (1936); đình đại trùng tu năm 1936, kiến trúc giữ đến nay",
+      "nguon": [
+       "https://journal.hcmue.edu.vn/index.php/hcmuejos/article/viewFile/2447/2408"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đền Thánh Mẫu Thiên Ya Na dựng ngay bên cạnh đình vài năm sau, gọi 'Đền số 1', đền thờ Mẫu độc lập đầu tiên ở Đà Lạt (phỏng vấn thanh đồng, cung văn)",
+      "nguon": [
+       "https://journal.hcmue.edu.vn/index.php/hcmuejos/article/viewFile/2447/2408",
+       "https://ssh.vnuhcmjournal.com.vn/index.php/stdjssh/article/download/508/886"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Bản đồ 1963 ghi 'Miếu' (Minor Pagoda); chưa phân biệt được là đình hay đền → bài nói rõ",
+      "nguon": [
+       "https://www.openstreetmap.org/way/1427339834"
+      ],
+      "do_chac": "chưa chắc"
+     },
+     {
+      "du_kien": "Toạ độ: thẻ 1963 số 63; OSM Đình Đà Lạt way/1427339834 cách ~58 m",
+      "nguon": [
+       "https://www.openstreetmap.org/way/1427339834"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "đình, đền",
+   "duong": null
+  },
+  {
+   "id": "dinh_tinh_truong",
+   "ten_nay": "Dinh Tỉnh trưởng",
+   "ten_cu": "Dinh Thị Trưởng (tên trên bản đồ 1963)",
+   "lat": 11.94614,
+   "lon": 108.43782,
+   "sai_so_m": 300,
+   "the_1963": {
+    "so": "18"
+   },
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Tòa dinh có cửa nhìn bốn hướng",
+    "cau_mo": "Trên ngọn đồi cuối đường Lý Tự Trọng, giữa rừng cây cổ thụ, là Dinh Tỉnh trưởng. Bản đồ năm 1963 ghi là Dinh Thị Trưởng đó bà con.",
+    "bai_ke": "Bà con mình ơi, tòa nhà tường vàng nhạt trên đồi cao này là một trong những công trình lâu đời nhất Đà Lạt. Người Pháp dựng nó từ trước năm 1910, làm nơi ở và làm việc của người đứng đầu ở đây.\n\nDinh có hai tầng, mặt bằng vuông vức, xây theo lối cổ điển châu Âu. Cửa chính có bậc thang đi lên từ hai bên. Cái hay nhất là tầng trên có cửa sổ mở ra bốn hướng, mỗi hướng một cảnh. Ngó về phía bắc thấy núi Lang Biang. Ngó về phía đông thấy hồ. Ngó về phía nam thấy chợ và xóm người Việt. Ngó về phía tây thấy đồi ấp Mỹ Lộc. Đứng một chỗ mà nhìn được gần hết thành phố.\n\nQuanh dinh là rừng cây cổ thụ cả trăm năm tuổi. Thời đó, thị trưởng Đà Lạt kiêm luôn tỉnh trưởng Tuyên Đức ở trong dinh này, nên người Đà Lạt quen gọi là Dinh Tỉnh trưởng. Một người Đà Lạt cũ kể, hồi nhỏ ông chưa bao giờ được bước chân vô dinh.\n\nBây giờ thì ai cũng vô được. Trong dinh bày hơn một ngàn kỷ vật của Đà Lạt xưa, nhiều món do chính các gia đình người Đà Lạt đem tới. Có hình mấy bà, mấy chị bán hàng rong mà vẫn mặc áo dài. Có chiếc xe đạp nhỏ gắn thùng sắt phía sau, kèm tấm hình ông già bán đậu phộng rang.\n\nNgoài sân, cây cổ thụ với bậc thang rêu phong thành chỗ quen của người mê chụp ảnh, chụp ảnh cưới.\n\nVậy đó bà con. Tòa dinh xưa có cửa nhìn ra bốn phía thành phố, giờ giữ lại ký ức của người Đà Lạt bốn phương.",
+    "nguon": [
+     "https://vtcnews.vn/anh-ve-dep-reu-phong-cua-dinh-tinh-truong-hon-100-tuoi-giua-long-da-lat-ar691440.html",
+     "https://tuoitre.vn/plo/nuoi-tiec-cong-trinh-kien-truc-dinh-tinh-truong-o-da-lat-se-bi-di-doi-post760283.html",
+     "https://mia.vn/cam-nang-du-lich/dinh-tinh-truong-da-lat-18451",
+     "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
+     "https://www.muctimsonden.com/2021/11/dinh-tinh-truong-lat.html",
+     "https://www.sggp.org.vn/dau-an-nhung-ky-vat-post646688.html",
+     "https://www.openstreetmap.org/way/618049072"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Người Pháp xây dinh trước năm 1910 trên đồi cao hơn 1.500 m, làm nơi ở và làm việc của người đứng đầu; một trong những công trình lâu đời nhất Đà Lạt",
+      "nguon": [
+       "https://vtcnews.vn/anh-ve-dep-reu-phong-cua-dinh-tinh-truong-hon-100-tuoi-giua-long-da-lat-ar691440.html",
+       "https://tuoitre.vn/plo/nuoi-tiec-cong-trinh-kien-truc-dinh-tinh-truong-o-da-lat-se-bi-di-doi-post760283.html",
+       "https://mia.vn/cam-nang-du-lich/dinh-tinh-truong-da-lat-18451"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Dinh hai tầng, mặt bằng vuông, bậc thang lên hai bên; cửa sổ tầng trên mở bốn hướng: bắc núi Lang Biang, đông hồ, nam chợ và khu người Việt, tây đồi ấp Mỹ Lộc; tường vàng nhạt",
+      "nguon": [
+       "https://vtcnews.vn/anh-ve-dep-reu-phong-cua-dinh-tinh-truong-hon-100-tuoi-giua-long-da-lat-ar691440.html",
+       "https://mia.vn/cam-nang-du-lich/dinh-tinh-truong-da-lat-18451"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Thị trưởng Đà Lạt kiêm tỉnh trưởng Tuyên Đức ở dinh nên gọi Dinh Tỉnh trưởng",
+      "nguon": [
+       "https://vtcnews.vn/anh-ve-dep-reu-phong-cua-dinh-tinh-truong-hon-100-tuoi-giua-long-da-lat-ar691440.html",
+       "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Một người Đà Lạt cũ kể chưa bao giờ được bước chân vào dinh (hồi ức, blog)",
+      "nguon": [
+       "https://www.muctimsonden.com/2021/11/dinh-tinh-truong-lat.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Nay trưng bày hơn 1.000 kỷ vật Đà Lạt xưa, sưu tầm trong cộng đồng; hình người bán hàng rong mặc áo dài, xe đạp mini thùng kim loại, chân dung 'ông già bán đậu phụng rang'",
+      "nguon": [
+       "https://www.sggp.org.vn/dau-an-nhung-ky-vat-post646688.html",
+       "https://mia.vn/cam-nang-du-lich/dinh-tinh-truong-da-lat-18451"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Cây cổ thụ trăm năm, chỗ chụp ảnh cưới",
+      "nguon": [
+       "https://tuoitre.vn/plo/nuoi-tiec-cong-trinh-kien-truc-dinh-tinh-truong-o-da-lat-se-bi-di-doi-post760283.html",
+       "https://mia.vn/cam-nang-du-lich/dinh-tinh-truong-da-lat-18451"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Toạ độ: thẻ 1963 số 18; OSM 'Dinh Tỉnh Trưởng' way/618049072 cách ~65 m",
+      "nguon": [
+       "https://www.openstreetmap.org/way/618049072"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "công trình công cộng",
+   "duong": null
   },
   {
    "id": "duong_ham_dat_set",
@@ -7347,6 +7797,95 @@
    "anh": [],
    "loai": "chuyen_xua",
    "chu_de": "người Cơ Ho, Lạch",
+   "duong": null
+  },
+  {
+   "id": "lo_phan_ung_da_lat",
+   "ten_nay": "Lò phản ứng hạt nhân Đà Lạt",
+   "ten_cu": "Trung tâm Nguyên tử lực Việt Nam (tên trên bản đồ 1963)",
+   "lat": 11.95621,
+   "lon": 108.45241,
+   "sai_so_m": 300,
+   "the_1963": {
+    "so": "39"
+   },
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Cái lò có hai lớp thùng",
+    "cau_mo": "Trên đường Nguyên Tử Lực có một khu nhà lạ mắt giữa đồi thông. Trong đó là lò phản ứng hạt nhân đầu tiên của cả vùng Đông Nam Á đó bà con.",
+    "bai_ke": "Bà con mình ơi, cái tên đường Nguyên Tử Lực nghe như trong sách khoa học. Mà đúng vậy, ở đây là Viện Nghiên cứu Hạt nhân Đà Lạt.\n\nTrên bản đồ năm 1963, chỗ này ghi Trung tâm Nguyên tử lực. Khu nhà xây trên một khoảnh đất rộng chừng hai mươi mốt héc ta, do kiến trúc sư Ngô Viết Thụ vẽ.\n\nĐầu năm 1963, lò phản ứng ở đây chạy lần đầu. Đó là lò phản ứng hạt nhân đầu tiên của Đông Nam Á. Lò dùng để nghiên cứu, để dạy người làm nghề, và để làm ra chất phóng xạ.\n\nRồi lò phải ngưng một thời gian dài. Tới lúc sửa lại thì gặp chuyện khó. Lò cũ do một hãng của Mỹ làm, nay các chuyên gia Liên Xô sang giúp sửa, mà thùng lò cũ lại bị nghiêng, hư nhiều chỗ. Họ nghĩ ra một cách: treo thêm một cái thùng nhôm nhỏ, không có đáy, vô bên trong thùng lò cũ. Nhờ vậy phần lõi lò vẫn đứng thẳng. Vì thế lò Đà Lạt có tới hai lớp thùng, gần như không nơi nào có.\n\nNăm 1984, lò chạy lại, mạnh gấp đôi lò cũ. Cũng từ đó, viện bắt đầu làm thuốc phóng xạ cho ngành y. Mấy thứ thuốc này dùng để chụp chiếu, tìm bệnh và chữa bệnh. Bây giờ thuốc làm ở Đà Lạt đi tới hơn hai chục bệnh viện khắp nước, giúp cho mấy trăm ngàn lượt người bệnh mỗi năm.\n\nVậy đó bà con. Giữa đồi thông phố núi có một cái lò hạt nhân hai lớp thùng, ngày ngày làm thuốc cho người bệnh.",
+    "nguon": [
+     "https://vi.wikipedia.org/wiki/Vi%E1%BB%87n_Nghi%C3%AAn_c%E1%BB%A9u_H%E1%BA%A1t_nh%C3%A2n_%C4%90%C3%A0_L%E1%BA%A1t",
+     "https://www.sggp.org.vn/tiep-noi-giac-mo-ngon-lua-xanh-post853651.html",
+     "https://baonghean.vn/en/quoc-gia-dau-tien-o-dong-nam-a-co-lo-phan-ung-hat-nhan-10293553.html",
+     "https://nhandan.vn/ocop/20-nam-van-hanh-lo-phan-ung-hat-nhan-da-lat-post464687.html",
+     "https://nominatim.openstreetmap.org/search?q=Vi%E1%BB%87n+Nghi%C3%AAn+C%E1%BB%A9u+H%E1%BA%A1t+Nh%C3%A2n+%C4%90%C3%A0+L%E1%BA%A1t&countrycodes=vn&format=jsonv2"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Trung tâm Nghiên cứu Nguyên tử Đà Lạt xây 4/1961–12/1962 trên khu đất 21 ha; KTS Ngô Viết Thụ thiết kế",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Vi%E1%BB%87n_Nghi%C3%AAn_c%E1%BB%A9u_H%E1%BA%A1t_nh%C3%A2n_%C4%90%C3%A0_L%E1%BA%A1t",
+       "https://www.sggp.org.vn/tiep-noi-giac-mo-ngon-lua-xanh-post853651.html",
+       "https://baonghean.vn/en/quoc-gia-dau-tien-o-dong-nam-a-co-lo-phan-ung-hat-nhan-10293553.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Lò TRIGA Mark II 250 kW (hãng General Atomic, Mỹ) tới hạn 26/2/1963, chạy chính thức 3/1963; lò hạt nhân đầu tiên ở Đông Nam Á; để nghiên cứu, huấn luyện, sản xuất đồng vị phóng xạ",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Vi%E1%BB%87n_Nghi%C3%AAn_c%E1%BB%A9u_H%E1%BA%A1t_nh%C3%A2n_%C4%90%C3%A0_L%E1%BA%A1t",
+       "https://www.sggp.org.vn/tiep-noi-giac-mo-ngon-lua-xanh-post853651.html",
+       "https://nhandan.vn/ocop/20-nam-van-hanh-lo-phan-ung-hat-nhan-da-lat-post464687.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Lò dừng hoạt động một thời gian dài (bài bỏ chi tiết chiến tranh)",
+      "nguon": [
+       "https://www.sggp.org.vn/tiep-noi-giac-mo-ngon-lua-xanh-post853651.html",
+       "https://vi.wikipedia.org/wiki/Vi%E1%BB%87n_Nghi%C3%AAn_c%E1%BB%A9u_H%E1%BA%A1t_nh%C3%A2n_%C4%90%C3%A0_L%E1%BA%A1t"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Liên Xô giúp khôi phục; thùng lò cũ nghiêng, hỏng → treo thêm thùng nhôm nhỏ không đáy bên trong; lò Đà Lạt có 2 lớp thùng lò, gần như không nơi nào có",
+      "nguon": [
+       "https://www.sggp.org.vn/tiep-noi-giac-mo-ngon-lua-xanh-post853651.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Ngày 20/3/1984 lò chạy lại, công suất 500 kW (gấp đôi lò cũ); từ 1984 sản xuất đồng vị, dược chất phóng xạ cho y tế",
+      "nguon": [
+       "https://www.sggp.org.vn/tiep-noi-giac-mo-ngon-lua-xanh-post853651.html",
+       "https://nhandan.vn/ocop/20-nam-van-hanh-lo-phan-ung-hat-nhan-da-lat-post464687.html",
+       "https://vi.wikipedia.org/wiki/Vi%E1%BB%87n_Nghi%C3%AAn_c%E1%BB%A9u_H%E1%BA%A1t_nh%C3%A2n_%C4%90%C3%A0_L%E1%BA%A1t"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Dược chất phóng xạ phục vụ 22–23 bệnh viện/khoa y học hạt nhân, 300–500 nghìn lượt bệnh nhân mỗi năm",
+      "nguon": [
+       "https://www.sggp.org.vn/tiep-noi-giac-mo-ngon-lua-xanh-post853651.html",
+       "https://nhandan.vn/ocop/20-nam-van-hanh-lo-phan-ung-hat-nhan-da-lat-post464687.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Toạ độ: thẻ 1963 số 39; OSM 'Viện Nghiên Cứu Hạt Nhân' cách ~50 m",
+      "nguon": [
+       "https://nominatim.openstreetmap.org/search?q=Vi%E1%BB%87n+Nghi%C3%AAn+C%E1%BB%A9u+H%E1%BA%A1t+Nh%C3%A2n+%C4%90%C3%A0+L%E1%BA%A1t&countrycodes=vn&format=jsonv2"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "công trình khoa học",
    "duong": null
   },
   {
@@ -8661,6 +9200,342 @@
    "slug_pho": "nguyen-van-troi"
   },
   {
+   "id": "nha_nguyen_bien_duc",
+   "ten_nay": "Nhà nguyện Biển Đức (tu viện Franciscaines)",
+   "ten_cu": "Đan viện Biển Đức; tu viện dòng Franciscaines",
+   "lat": 11.94369,
+   "lon": 108.46629,
+   "sai_so_m": 300,
+   "the_1963": {
+    "so": "45"
+   },
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Nhà nguyện Gothic qua ba lớp chủ",
+    "cau_mo": "Giữa đường Trần Quang Diệu và Hùng Vương có một nhà nguyện mái nhọn kiểu Gothic trên đồi thông. Đây là chỗ ghi dấu chân đầu tiên của các đan sĩ dòng Biển Đức ở Việt Nam đó bà con.",
+    "bai_ke": "Bà con mình ơi, trên khu đồi thông rộng chừng bảy héc ta này có một nhà nguyện cổ, mái vòm nhọn, cửa sổ kính cao, đúng kiểu nhà thờ Gothic bên trời Tây.\n\nTheo nhà biên khảo Nguyễn Vĩnh Nguyên, đây là nơi ghi dấu chân đầu tiên của các đan sĩ dòng Biển Đức từ phương Tây tới Việt Nam. Nhà nguyện và đan viện do hai kiến trúc sư Alexandre Léonard và Paul Veysseyre vẽ, xây vào khoảng cuối những năm ba mươi, đầu những năm bốn mươi.\n\nNăm 1954, các đan sĩ dời ra Huế, lập đan viện Thiên An. Nhà nguyện ở Đà Lạt được nhượng lại cho các nữ tu dòng Phanxicô Thừa sai Đức Mẹ, người Pháp gọi là Franciscaines. Các sơ mở nhà tập cho người đi tu, rồi xây thêm dãy lớp học phía sau. Bản vẽ khu trường do kiến trúc sư Phạm Khánh Chù làm. Về sau trường chuyên dạy kế toán, thư ký, mang tên Trường Thương mại Việt Nữ.\n\nSau này các sơ rời đi, khu tu viện bỏ trống nhiều năm, có lúc hơn hai chục hộ vô ở nhờ. Nhà nguyện không ai chăm nên cỏ mọc, tường mốc, kính vỡ.\n\nGiờ khu đồi thuộc Trường Đại học Kiến trúc Thành phố Hồ Chí Minh. Trường trùng tu, giữ lại năm khối nhà cũ, không phá khối nào, và tính dùng nhà nguyện làm thư viện, làm chỗ hội thảo kiến trúc, mỹ thuật.\n\nVậy đó bà con. Một nhà nguyện qua tay các đan sĩ, các sơ, rồi tới sinh viên kiến trúc, mà dáng Gothic vẫn đứng trên đồi thông.",
+    "nguon": [
+     "https://tuoitre.vn/so-phan-nao-cho-tu-vien-co-cua-da-lat-20210303084826729.htm",
+     "https://thanhnien.vn/thuc-hu-chuyen-truong-dai-hoc-kien-truc-thao-do-tu-vien-co-o-da-lat-1851253420.htm",
+     "https://tienphong.vn/tu-vien-co-bi-don-ma-am-o-da-lat-dang-trung-tu-post1318169.tpo",
+     "https://tuoitre.vn/nld/dia-phuong/bi-an-tu-vien-bo-hoang-hut-khach-tai-da-lat-20170529173149286.htm",
+     "https://www.openstreetmap.org/way/1303825521"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Nhà nguyện và đan viện Biển Đức (Benedict) ghi dấu chân đầu tiên của đan sĩ Biển Đức từ phương Tây vào Việt Nam; KTS Alexandre Léonard và Paul Veysseyre thiết kế; xây cuối thập niên 1930 – đầu 1940 (theo Nguyễn Vĩnh Nguyên, Nguyễn Hữu Tranh)",
+      "nguon": [
+       "https://tuoitre.vn/so-phan-nao-cho-tu-vien-co-cua-da-lat-20210303084826729.htm",
+       "https://thanhnien.vn/thuc-hu-chuyen-truong-dai-hoc-kien-truc-thao-do-tu-vien-co-o-da-lat-1851253420.htm",
+       "https://tienphong.vn/tu-vien-co-bi-don-ma-am-o-da-lat-dang-trung-tu-post1318169.tpo"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Năm 1954 đan sĩ chuyển ra Huế lập Đan viện Thiên An; nhượng cho nữ tu dòng Franciscaines; xây thêm dãy lớp học, bản vẽ KTS Phạm Khánh Chù (1961)",
+      "nguon": [
+       "https://tuoitre.vn/so-phan-nao-cho-tu-vien-co-cua-da-lat-20210303084826729.htm",
+       "https://thanhnien.vn/thuc-hu-chuyen-truong-dai-hoc-kien-truc-thao-do-tu-vien-co-o-da-lat-1851253420.htm"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Dòng FMM mở tập viện ở Đà Lạt (1958); trường chuyên kế toán, thư ký, thành Trường Thương mại Việt Nữ (1969)",
+      "nguon": [
+       "https://tuoitre.vn/nld/dia-phuong/bi-an-tu-vien-bo-hoang-hut-khach-tai-da-lat-20170529173149286.htm",
+       "https://tuoitre.vn/so-phan-nao-cho-tu-vien-co-cua-da-lat-20210303084826729.htm"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Sau khi các nữ tu rời đi, bỏ hoang; hơn 20 hộ ở nhờ; xuống cấp; giới kiến trúc, bạn trẻ tìm tới chụp ảnh",
+      "nguon": [
+       "https://tuoitre.vn/so-phan-nao-cho-tu-vien-co-cua-da-lat-20210303084826729.htm",
+       "https://tienphong.vn/tu-vien-co-bi-don-ma-am-o-da-lat-dang-trung-tu-post1318169.tpo"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Từ 2014 khuôn viên 7 ha giao Trường ĐH Kiến trúc TP.HCM; trùng tu giữ nguyên 5 khối công trình; nhà nguyện dự kiến thành thư viện, nơi hội thảo kiến trúc, mỹ thuật",
+      "nguon": [
+       "https://thanhnien.vn/thuc-hu-chuyen-truong-dai-hoc-kien-truc-thao-do-tu-vien-co-o-da-lat-1851253420.htm",
+       "https://tienphong.vn/tu-vien-co-bi-don-ma-am-o-da-lat-dang-trung-tu-post1318169.tpo",
+       "https://tuoitre.vn/so-phan-nao-cho-tu-vien-co-cua-da-lat-20210303084826729.htm"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Toạ độ: thẻ 1963 số 45; OSM nhà nguyện way/1303825521 cách ~23 m",
+      "nguon": [
+       "https://www.openstreetmap.org/way/1303825521"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "nhà nguyện, tu viện",
+   "duong": null
+  },
+  {
+   "id": "nha_tho_tin_lanh_da_lat",
+   "ten_nay": "Nhà thờ Tin Lành Đà Lạt",
+   "ten_cu": null,
+   "lat": 11.94703,
+   "lon": 108.43598,
+   "sai_so_m": 300,
+   "the_1963": {
+    "so": "69"
+   },
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Nhà thờ trên đồi và chữ K'Ho",
+    "cau_mo": "Trên ngọn đồi ở đường Nguyễn Văn Trỗi là nhà thờ Tin Lành Đà Lạt. Ngôi nhà thờ này gắn với một chuyện ít ai biết: những con chữ đầu tiên của tiếng K'Ho đó bà con.",
+    "bai_ke": "Bà con mình ơi, ngôi nhà thờ mái nhọn trên đồi này là nhà thờ Tin Lành đầu tiên của Đà Lạt.\n\nChuyện bắt đầu từ một căn nhà nhỏ. Những tín hữu Tin Lành đầu tiên ở Đà Lạt nhóm nhau trong một căn nhà trên đường Minh Mạng, nay là đường Trương Công Định. Có vợ chồng giáo sĩ Jackson cùng mục sư Lê Văn Quế lo việc giảng đạo.\n\nRồi tới một chuyện ít ai biết. Có một người K'Ho tên K'Sol, biết ba thứ tiếng: K'Ho, Pháp và Việt. Ông cùng giáo sĩ Jackson và mục sư Nguyễn Văn Tầm ngồi làm chữ viết cho tiếng K'Ho, rồi dịch Kinh Thánh, dịch Thánh ca. Báo Thanh Niên kể, trước khi nhà thờ xây xong, Đà Lạt đã có một trường Kinh Thánh cho người K'Ho.\n\nNăm 1942, nhà thờ khánh thành trên ngọn đồi cạnh đường Hàm Nghi, nay là Nguyễn Văn Trỗi. Ảnh cũ cho thấy đó là một nhà nguyện nhỏ, mái dốc, cổng và cửa sổ vòm nhọn.\n\nMấy chục năm sau, ngôi nhà cũ được thay bằng nhà thờ mới, mái chữ A dựng cao, cửa sổ mái lớn, nhìn gợi dáng nhà rông Tây Nguyên. Nhiều người tưởng đây vẫn là ngôi nhà năm 1942, nhưng Hội Thánh nói rõ đây là nhà thờ xây mới. Bên trong không có tượng thánh, chỉ có một cây thập tự.\n\nCòn mấy trang chữ K'Ho thì đã thành sách. Tới cuối những năm 1960, người K'Ho đã đọc được Tân Ước bằng chính tiếng của mình, in ra năm ngàn cuốn.\n\nVậy đó bà con. Một ngọn đồi, một ngôi nhà thờ, và những con chữ đầu tiên cho tiếng nói của người K'Ho.",
+    "nguon": [
+     "https://thanhnien.vn/nha-tho-tin-lanh-dau-tien-o-da-lat-va-5000-tan-uoc-kho-18526101022112103.htm",
+     "https://lamdong360.net/post/nha-tho-hoi-thanh-tin-lanh-da-lat",
+     "https://httlvn.org/le-cung-hien-nha-tho-tin-lanh-da-lat.html",
+     "https://www.openstreetmap.org/way/618049068"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Tín hữu Tin Lành đầu tiên nhóm trong căn nhà nhỏ đường Minh Mạng (nay Trương Công Định); giáo sĩ Jackson (vợ chồng) và mục sư Lê Văn Quế giảng đạo",
+      "nguon": [
+       "https://thanhnien.vn/nha-tho-tin-lanh-dau-tien-o-da-lat-va-5000-tan-uoc-kho-18526101022112103.htm",
+       "https://lamdong360.net/post/nha-tho-hoi-thanh-tin-lanh-da-lat"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "K'Sol (người K'Ho biết tiếng K'Ho, Pháp, Việt) cùng giáo sĩ Herbert Jackson và mục sư Nguyễn Văn Tầm làm chữ viết, dịch Kinh Thánh, Thánh ca sang tiếng K'Ho; trường Kinh Thánh cho người Thượng có trước khi nhà thờ khánh thành; năm 1967 in 5.000 cuốn Tân Ước tiếng K'Ho (một nguồn báo)",
+      "nguon": [
+       "https://thanhnien.vn/nha-tho-tin-lanh-dau-tien-o-da-lat-va-5000-tan-uoc-kho-18526101022112103.htm"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Năm 1942 khánh thành nhà thờ Tin Lành đầu tiên trên đồi cạnh đường Hàm Nghi, nay 72 Nguyễn Văn Trỗi; ảnh cũ: nhà nguyện nhỏ, mái dốc, cổng và cửa sổ vòm nhọn",
+      "nguon": [
+       "https://thanhnien.vn/nha-tho-tin-lanh-dau-tien-o-da-lat-va-5000-tan-uoc-kho-18526101022112103.htm",
+       "https://lamdong360.net/post/nha-tho-hoi-thanh-tin-lanh-da-lat",
+       "https://httlvn.org/le-cung-hien-nha-tho-tin-lanh-da-lat.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Nhà thờ hiện nay xây mới (khởi công 6/2011, cung hiến 10/2/2012), không phải ngôi 1942; mái chữ A dốc cao, cửa sổ mái gợi nhà rông; bên trong không tượng thánh, chỉ có thập tự",
+      "nguon": [
+       "https://httlvn.org/le-cung-hien-nha-tho-tin-lanh-da-lat.html",
+       "https://thanhnien.vn/nha-tho-tin-lanh-dau-tien-o-da-lat-va-5000-tan-uoc-kho-18526101022112103.htm"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Toạ độ: thẻ 1963 số 69; OSM nhà thờ Tin Lành way/618049068 (72 Nguyễn Văn Trỗi) cách ~41 m",
+      "nguon": [
+       "https://www.openstreetmap.org/way/618049068"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "nhà thờ",
+   "duong": null
+  },
+  {
+   "id": "nha_thuong_da_lat",
+   "ten_nay": "Nhà thương Đà Lạt (Dân Y Viện)",
+   "ten_cu": "Dân Y Viện; nhà thương Đà Lạt",
+   "lat": 11.94607,
+   "lon": 108.43048,
+   "sai_so_m": 300,
+   "the_1963": {
+    "so": "41"
+   },
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Nhà thương các bà mẹ tìm tới",
+    "cau_mo": "Bệnh viện Đa khoa tỉnh Lâm Đồng trên đường Phạm Ngọc Thạch, bản đồ năm 1963 ghi là Dân Y Viện. Người Đà Lạt xưa thì gọi gọn là nhà thương đó bà con.",
+    "bai_ke": "Bà con mình ơi, chữ Dân Y Viện trên bản đồ năm 1963 nghĩa là bệnh viện dân sự, chỗ khám chữa bệnh cho người dân. Người Đà Lạt xưa thì quen miệng gọi là nhà thương.\n\nĐà Lạt có nhà thương từ rất sớm. Một bài điều tra của một bác sĩ Pháp, in năm 1927, có nhắc tới bệnh viện Đà Lạt mấy năm trước đó. Lạ là đàn bà vào viện phần lớn không phải vì bệnh, mà là để sinh con. Trong một năm, bài ghi tám mươi tám ca sinh. Có điều nhà thương thời đó có nằm đúng chỗ này hay không thì tụi em chưa tìm được giấy tờ.\n\nÍt năm sau, một luận án y khoa của một bác sĩ người Việt ghi: Đà Lạt đang xây một bệnh viện lớn. Báo Tràng An cũng đưa tin mở thầu làm thêm một nhà phát thuốc ở nhà thương Đà Lạt. Có lần hội người Việt tổ chức chạy bộ một vòng thành phố, đường chạy đi ngang nhà thương, như một cái mốc ai cũng biết.\n\nCác trang giới thiệu bệnh viện bây giờ kể, từ thời Pháp Dân Y Viện Đà Lạt đã khám chữa bệnh cho bà con các dân tộc quanh vùng. Về sau bệnh viện xây thêm khoa sản, khu mổ, phòng chụp X-quang.\n\nKhi tỉnh Lâm Đồng mới được lập, nhà thương của Đà Lạt thành bệnh viện của cả tỉnh. Bây giờ là Bệnh viện Đa khoa tỉnh Lâm Đồng, chừng tám trăm giường, lo cho người bệnh khắp tỉnh.\n\nVậy đó bà con. Từ cái nhà thương mà các bà mẹ phố núi buổi đầu tìm tới để sinh con, giờ thành bệnh viện lớn của cả tỉnh.",
+    "nguon": [
+     "https://hellobacsi.com/care/benh-vien/benh-vien-da-khoa-tinh-lam-dong-2247/",
+     "https://nhathuoclongchau.com.vn/bai-viet/gioi-thieu-tong-quan-ve-benh-vien-da-khoa-lam-dong.html",
+     "https://archive.org/details/bulletin-de-la-societe-de-pathologie-exotique_1927_20_5",
+     "https://archive.org/details/IA41547122_0020",
+     "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361114.2.10",
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380506.2.17",
+     "https://thuonghieucongluan.com.vn/lam-dong-xay-dung-benh-vien-da-khoa-lam-dong-tro-thanh-benh-vien-cap-chuyen-sau-giai-doan-2026-2030-a306740.html",
+     "https://baolamdong.vn/nang-cao-nang-luc-y-te-de-giu-tron-thoi-gian-vang-455237.html",
+     "https://www.openstreetmap.org/way/473556887"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Dân Y Viện Đà Lạt (thập niên 1930) là tiền thân Bệnh viện Đa khoa tỉnh Lâm Đồng; phục vụ nhân dân các dân tộc; năm 1976 thành bệnh viện tỉnh khi nhập tỉnh",
+      "nguon": [
+       "https://hellobacsi.com/care/benh-vien/benh-vien-da-khoa-tinh-lam-dong-2247/",
+       "https://nhathuoclongchau.com.vn/bai-viet/gioi-thieu-tong-quan-ve-benh-vien-da-khoa-lam-dong.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Bài điều tra sốt rét của bác sĩ Borel (Bulletin de la Société de Pathologie Exotique, 1927): phụ nữ vào bệnh viện Đà Lạt phần lớn để sinh; 12/1925–12/1926 có 88 ca sinh. Chưa rõ bệnh viện khi ấy có đúng chỗ nay không",
+      "nguon": [
+       "https://archive.org/details/bulletin-de-la-societe-de-pathologie-exotique_1927_20_5"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Khoảng 1931 một bệnh viện lớn đang được xây ở Đà Lạt (luận án François Nguyen-Van Nguyen, 1932); Wikipedia ghi 1922 khởi công Bệnh viện Đà Lạt — năm lệch, bài không nêu năm",
+      "nguon": [
+       "https://archive.org/details/IA41547122_0020",
+       "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Tràng An báo 14/11/1936: mở thầu làm một nhà phát thuốc ở nhà thương Đà Lạt; Tràng An 6/5/1938: đường chạy bộ của hội Cercle Annamite đi ngang 'Nhà thương'",
+      "nguon": [
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361114.2.10",
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380506.2.17"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "1962–1964 xây thêm khoa sản, khu mổ, khoa X-quang (một nguồn)",
+      "nguon": [
+       "https://nhathuoclongchau.com.vn/bai-viet/gioi-thieu-tong-quan-ve-benh-vien-da-khoa-lam-dong.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Năm 2026 bệnh viện có khoảng 800 giường, 30 khoa",
+      "nguon": [
+       "https://thuonghieucongluan.com.vn/lam-dong-xay-dung-benh-vien-da-khoa-lam-dong-tro-thanh-benh-vien-cap-chuyen-sau-giai-doan-2026-2030-a306740.html",
+       "https://baolamdong.vn/nang-cao-nang-luc-y-te-de-giu-tron-thoi-gian-vang-455237.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Toạ độ: thẻ 1963 số 41; OSM 'Bệnh viện Đa khoa tỉnh Lâm Đồng' way/473556887 cách ~30 m",
+      "nguon": [
+       "https://www.openstreetmap.org/way/473556887"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "bệnh viện",
+   "duong": null
+  },
+  {
+   "id": "petit_lycee",
+   "ten_nay": "Petit Lycée (Trường Tiểu học Yersin)",
+   "ten_cu": "Petit Lycée de Dalat",
+   "lat": 11.93882,
+   "lon": 108.4278,
+   "sai_so_m": 300,
+   "the_1963": {
+    "so": "103"
+   },
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Bốn học trò ngày khai giảng",
+    "cau_mo": "Trên đồi thông đường Hoàng Văn Thụ, xưa có ngôi trường Pháp đầu tiên của Đà Lạt, gọi là Petit Lycée. Ngày khai trường, cả trường chỉ có bốn đứa học trò đó bà con.",
+    "bai_ke": "Bà con mình ơi, trên bản đồ năm 1963, chỗ này ghi Trường Tiểu học Yersin. Người Pháp gọi là Petit Lycée, tức trường nhỏ, phần tiểu học của trường Lycée Đà Lạt. Đây là ngôi trường Pháp đầu tiên của thành phố. Báo Người Đô Thị ghi trường nằm trên khu đồi thông đầu đường Jean O'Neil, nay là đường Hoàng Văn Thụ.\n\nTrường lập theo nghị định của ông Toàn quyền, khai giảng giữa tháng 9 năm 1927. Lúc đầu chưa có nhà riêng. Báo xưa kể, nhà nước mua lại khách sạn của ông Courrèges cùng mười lăm héc ta đất bên cạnh, sửa lại cho học trò học.\n\nNgày khai giảng, theo một cuốn sách của Nha Học chính thời đó, trường chỉ có bốn học trò, đều là học trò đi về trong ngày. Vậy mà tới cuối năm học đã gần năm chục em, phân nửa ở nội trú.\n\nCuốn sách đó còn kể đời học trò trên đồi. Sáng nào giám thị cũng soát áo len, áo khoác trước khi cho ra khỏi phòng ngủ, vì trưa có khi nóng mà sáng tối lúc nào cũng lạnh. Thứ Năm, Chủ nhật được uống sô-cô-la sữa thay cà phê sữa. Sáng thứ Năm cả trường ngồi viết thư về nhà, thư đi luôn chuyến tàu đêm xuống Sài Gòn.\n\nHồi trường lớn bên kia thành phố chưa xong, các lớp trung học cũng phải ở nhờ trường nhỏ này. Về sau mỗi trường một đầu thành phố, có xe buýt chở học trò qua lại.\n\nBây giờ trên đồi là một cơ sở của Trường Cao đẳng Đà Lạt.\n\nVậy đó bà con. Ngôi trường Pháp đầu tiên của Đà Lạt bắt đầu bằng đúng bốn học trò.",
+    "nguon": [
+     "https://nguoidothi.net.vn/ngoi-truong-phap-dau-tien-tai-da-lat-30463.html",
+     "https://en.wikipedia.org/wiki/Lyc%C3%A9e_Yersin",
+     "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf",
+     "https://humazur.univ-cotedazur.fr/s/humazur/item/29570",
+     "https://cddl.edu.vn/pages/gioi-thieu-truong.html",
+     "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Cao_%C4%91%E1%BA%B3ng_%C4%90%C3%A0_L%E1%BA%A1t",
+     "https://www.openstreetmap.org/way/1086020940"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Petit Lycée (phân hiệu tiểu học Lycée de Dalat) lập theo nghị định 16/7/1927 của Toàn quyền Varenne, khai giảng giữa tháng 9/1927 (Người Đô Thị trích nghị định ghi 15/9, Wikipedia tiếng Anh ghi 16/9 → bài ghi 'giữa tháng 9'); trường Pháp đầu tiên ở Đà Lạt",
+      "nguon": [
+       "https://nguoidothi.net.vn/ngoi-truong-phap-dau-tien-tai-da-lat-30463.html",
+       "https://en.wikipedia.org/wiki/Lyc%C3%A9e_Yersin",
+       "https://humazur.univ-cotedazur.fr/s/humazur/item/1572"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Trường trên đồi thông đầu đường Jean O'Neil, nay Hoàng Văn Thụ (một nguồn báo; chưa nguồn nào nói thẳng cơ sở 01 Hoàng Văn Thụ chính là trường 1963)",
+      "nguon": [
+       "https://nguoidothi.net.vn/ngoi-truong-phap-dau-tien-tai-da-lat-30463.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Nhà nước mua nhà (khách sạn) Courrèges cùng 15 ha đất làm bước đầu cho Lycée Đà Lạt (L'Avenir du Tonkin 8/8/1927, tập trích báo)",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Khai giảng chỉ 4 học trò ngoại trú; cuối năm học 49 em, 25 nội trú; giám thị soát áo len; sô-cô-la sữa thứ Năm, Chủ nhật; viết thư sáng thứ Năm gửi tàu đêm (sách 'Le petit lycée de Dalat' 1930, Hum@zur, phạm vi công cộng)",
+      "nguon": [
+       "https://humazur.univ-cotedazur.fr/s/humazur/item/1572"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Từ 1928 tạm cho các lớp trung học ở nhờ chờ Grand Lycée; 8/1931 nhà Grand Lycée xong nhưng còn ẩm nên năm học đó học tạm ở Petit Lycée",
+      "nguon": [
+       "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Petit Lycée và Grand Lycée ở hai đầu thành phố, có xe buýt đưa đón học trò (Indochine n°28, 1941)",
+      "nguon": [
+       "https://humazur.univ-cotedazur.fr/s/humazur/item/29570"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Nay khu 01 Hoàng Văn Thụ là một địa điểm đào tạo của Trường Cao đẳng Đà Lạt",
+      "nguon": [
+       "https://cddl.edu.vn/pages/gioi-thieu-truong.html",
+       "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Cao_%C4%91%E1%BA%B3ng_%C4%90%C3%A0_L%E1%BA%A1t"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Toạ độ: thẻ 1963 số 103; OSM Trường Cao đẳng Đà Lạt (Hoàng Văn Thụ) way/1086020940 cách ~70 m",
+      "nguon": [
+       "https://www.openstreetmap.org/way/1086020940"
+      ],
+      "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "trường học xưa",
+   "duong": null
+  },
+  {
    "id": "phan_boi_chau",
    "ten_nay": "Đường Phan Bội Châu",
    "ten_cu": "Van Vollenhoven (chưa chắc)",
@@ -9323,6 +10198,387 @@
    "chu_de": null,
    "duong": null,
    "slug_pho": "thai-phien"
+  },
+  {
+   "id": "thu_vien_da_lat",
+   "ten_nay": "Thư viện Đà Lạt",
+   "ten_cu": "Thư viện thành phố Đà Lạt",
+   "lat": 11.93708,
+   "lon": 108.43515,
+   "sai_so_m": 300,
+   "the_1963": {
+    "so": "54"
+   },
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Chiếc bàn dài có dàn đèn",
+    "cau_mo": "Đoạn đường Trần Phú gần nhà thờ Con Gà có thư viện của tỉnh. Hồi xưa đường này tên Yersin, và thư viện thành phố mở cửa trong một tòa biệt thự đó bà con.",
+    "bai_ke": "Bà con mình ơi, trên bản đồ năm 1963, chỗ này ghi hai chữ: Thư Viện.\n\nBáo Doanh Nhân Plus kể, sáng ngày 15 tháng 8 năm 1958, Đà Lạt làm lễ khánh thành Thư viện thành phố. Địa chí Đà Lạt cũng ghi tên Thư viện Đà Lạt, năm 1958. Thư viện đặt trong một tòa biệt thự trên đường Yersin, nay là đường Trần Phú. Biệt thự đó có đúng là chỗ thư viện tỉnh bây giờ không thì tụi em chưa thấy giấy tờ nói chắc, chỉ biết bản đồ xưa ghi Thư Viện ngay chỗ này.\n\nThư viện có sáu phòng, riêng phòng đọc đặt một trăm rưỡi ghế. Ngoài sân có bãi cỏ, cây tùng, ghế đá, đọc mỏi mắt thì ra ngoài đi dạo. Phía sau là rừng thông.\n\nTrong phòng đọc, phía trước kê bàn tròn, giữa đặt quả địa cầu, quanh đó là báo, tạp chí mới cho ai thích đọc tin. Phía sau là mấy dãy bàn dài. Có một cái bàn dài ngăn đôi bằng một dàn đèn đọc sách. Học trò, sinh viên mê cái bàn này lắm, ngày nào cũng kín chỗ.\n\nTrước khi mở cửa, người ta còn mời mấy người hiểu biết trong thành phố góp ý chọn sách. Người giữ thư viện là ông Huỳnh Quan Lâm, người gốc Hoa, đọc rộng, tánh hòa nhã, quý bạn đọc trẻ lắm.\n\nCó một cậu học trò kể, lần đầu được bạn dẫn vô thư viện mượn sách, mà nhớ hoài con đường Yersin.\n\nVậy đó bà con. Ở một thành phố nhiều trường học, cái bàn có dàn đèn trong thư viện từng là chỗ ngồi học trò giành nhau.",
+    "nguon": [
+     "https://doanhnhanplus.vn/thanh-pho-thu-vien-625391.html",
+     "https://dalatarchi-tranconghoakts.blogspot.com/2012/12/ia-chi-lat_9.html",
+     "https://www.openstreetmap.org/#map=19/11.93708/108.43515",
+     "https://www.muctimsonden.com/2020/09/uong-yersin-alat-xua.html"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Thư viện thành phố Đà Lạt khánh thành sáng 15/8/1958 (Doanh Nhân Plus); Địa chí Đà Lạt liệt kê 'Thư viện Đà Lạt (1958)'",
+      "nguon": [
+       "https://doanhnhanplus.vn/thanh-pho-thu-vien-625391.html",
+       "https://dalatarchi-tranconghoakts.blogspot.com/2012/12/ia-chi-lat_9.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Thư viện trong biệt thự số 22 Yersin (nay Trần Phú), bãi cỏ, cây tùng, ghế đá, thông phía sau; 6 phòng, phòng đọc 150 ghế; bàn tròn có quả địa cầu, báo, tạp chí; bàn dài ngăn đôi bằng dàn đèn đọc sách, học sinh sinh viên thích, ngày nào cũng kín chỗ; mời nhân sĩ trí thức góp ý chọn sách; quản thủ Huỳnh Quan Lâm (gốc Hoa) hiểu rộng, hòa nhã, nhiệt tình với độc giả trẻ (một nguồn báo)",
+      "nguon": [
+       "https://doanhnhanplus.vn/thanh-pho-thu-vien-625391.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Chưa có nguồn nói số 22 Yersin cũ chính là 14 Trần Phú (Thư viện tỉnh nay); bản đồ 1963 ghi 'Thư Viện' đúng chỗ này → bài nói rõ chưa chắc",
+      "nguon": [
+       "https://www.openstreetmap.org/#map=19/11.93708/108.43515"
+      ],
+      "do_chac": "chưa chắc"
+     },
+     {
+      "du_kien": "Một cựu học trò nhớ lần đầu được bạn dẫn vào thư viện mượn sách trên đường Yersin (hồi ức, blog)",
+      "nguon": [
+       "https://www.muctimsonden.com/2020/09/uong-yersin-alat-xua.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Toạ độ: thẻ 1963 số 54; OpenStreetMap 'Lam Dong Public Library' cách ~28 m",
+      "nguon": [
+       "https://www.openstreetmap.org/#map=19/11.93708/108.43515"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "công trình công cộng",
+   "duong": null
+  },
+  {
+   "id": "thuy_ta",
+   "ten_nay": "Nhà Thủy Tạ",
+   "ten_cu": "La Grenouillère (Đầm Ếch)",
+   "lat": 11.93986,
+   "lon": 108.44247,
+   "sai_so_m": 300,
+   "the_1963": {
+    "so": "66"
+   },
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Đầm Ếch giữa hồ Xuân Hương",
+    "cau_mo": "Sát bờ hồ Xuân Hương có một cái đảo nhỏ tròn, trên là nhà Thủy Tạ. Người Pháp năm xưa gọi chỗ này bằng một cái tên lạ hoắc: Đầm Ếch đó bà con.",
+    "bai_ke": "Bà con mình ơi, nhà Thủy Tạ nằm trên một cái đảo tròn nhỏ sát bờ hồ, có cây cầu bắc vô. Mà cái đảo đó không phải tự nhiên mà có.\n\nNgười ta kể, sau trận lũ năm 1932 làm vỡ đập, người Pháp làm lại hồ, đào quanh một khoảnh đất ven bờ thành cái đảo tròn, bắc cầu gỗ đi qua. Trên đảo, họ dựng một câu lạc bộ thể thao dưới nước. Nhà đặt trên những cây cột cắm xuống lòng hồ, dưới sàn để thuyền. Bên ngoài có cầu nhảy cho người ta thi bơi, thi nhảy xuống nước.\n\nNgười Pháp gọi chỗ này là La Grenouillère, nghĩa là Đầm Ếch. Báo Lâm Đồng kể, cái tên lấy theo một chỗ vui chơi nổi tiếng bên bờ sông Seine, ngoại ô Paris. Chỗ đó cũng có một hòn đảo nhỏ tròn, cuối tuần người Paris kéo ra bơi lội, chèo thuyền. Một người viết blog đoán, chắc người Pháp ở Đà Lạt làm cái đảo này cho đỡ nhớ quê. Còn người Việt mình thì gọi là Thủy Tạ, nghĩa là ngôi nhà trên mặt nước.\n\nBáo Tràng An năm 1938 còn in chương trình mấy ngày hội ở Đà Lạt, có mục tám giờ tối thắp đèn điện ở Grenouillère.\n\nHồi đó đây là câu lạc bộ riêng của người Pháp. Về sau Thủy Tạ thành chỗ giải khát, nhà hàng cho mọi người. Vì nằm trong danh thắng hồ Xuân Hương, tới giờ cái tên Thủy Tạ vẫn được giữ, không ai được đổi.\n\nVậy đó bà con. Một cái đảo đắp tay giữa hồ, mang tên Đầm Ếch theo kiểu Paris, mà người Đà Lạt chỉ gọi giản dị là Thủy Tạ.",
+    "nguon": [
+     "https://www.muctimsonden.com/2023/04/thuy-ta-lat.html",
+     "https://baolamdong.vn/print/388586.html",
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381202.2.11",
+     "https://tuoitre.vn/khong-duoc-doi-ten-thuy-ta-o-ho-xuan-huong-nguoi-trung-thau-bo-coc-rut-lui-20231123100938959.htm",
+     "https://tuoitre.vn/saigontimes/chuan-bi-dau-gia-nhieu-cong-trinh-noi-tieng-tai-da-lat-106906242.htm",
+     "https://www.openstreetmap.org/node/1150940211"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Đầu thập niên 1930, sau trận lũ 1932 phá đập, người Pháp đào quanh khoảnh đất ven hồ tạo ốc đảo tròn có cầu gỗ; dựng câu lạc bộ thể thao nước trên cột cắm xuống hồ, dưới sàn để thuyền, có cầu nhảy; câu lạc bộ riêng cho người Pháp",
+      "nguon": [
+       "https://www.muctimsonden.com/2023/04/thuy-ta-lat.html",
+       "https://baolamdong.vn/print/388586.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Người Pháp gọi La Grenouillère ('Đầm Ếch'), blog giải thích theo chỗ vui chơi trên sông Seine ngoại ô Paris có đảo tròn 'Camembert' (Báo Lâm Đồng cũng ghi tên gợi nhớ chỗ giải trí cùng tên ở ngoại ô Paris); người Việt gọi Thủy Tạ (nhà trên mặt nước)",
+      "nguon": [
+       "https://www.muctimsonden.com/2023/04/thuy-ta-lat.html",
+       "https://baolamdong.vn/print/388586.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Tràng An báo 2/12/1938: chương trình lễ mừng đầy tháng công chúa Phương Liên có '8 giờ tối — Thắp đèn điện ở Grenouillère'",
+      "nguon": [
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381202.2.11"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Thủy Tạ nằm trong danh thắng hồ Xuân Hương, không được đổi tên (người trúng đấu giá 2023 xin đổi tên không được chấp thuận)",
+      "nguon": [
+       "https://tuoitre.vn/khong-duoc-doi-ten-thuy-ta-o-ho-xuan-huong-nguoi-trung-thau-bo-coc-rut-lui-20231123100938959.htm",
+       "https://tuoitre.vn/saigontimes/chuan-bi-dau-gia-nhieu-cong-trinh-noi-tieng-tai-da-lat-106906242.htm"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Toạ độ: thẻ 1963 số 66; OSM 'Nhà hàng Thủy Tạ' node/1150940211 cách ~50 m",
+      "nguon": [
+       "https://www.openstreetmap.org/node/1150940211"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "công trình bên hồ",
+   "duong": null
+  },
+  {
+   "id": "truong_adran",
+   "ten_nay": "Trường Adran",
+   "ten_cu": "Lasan Adran",
+   "lat": 11.93173,
+   "lon": 108.44254,
+   "sai_so_m": 300,
+   "the_1963": {
+    "so": "79"
+   },
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Trường Adran và căn hầm bóng bàn",
+    "cau_mo": "Chỗ này, bên khu rừng thông mà người xưa gọi là rừng Ái Ân, từng có trường Adran của các sư huynh dòng La San đó bà con.",
+    "bai_ke": "Bà con mình ơi, chỗ này trên bản đồ năm 1963 ghi: Trường Adran. Người Đà Lạt xưa gọi thân là trường Lasan Adran.\n\nNăm 1941, các sư huynh dòng La San mở trường bên khu rừng Ái Ân cũ. Sư huynh Emilien là người lập trường và làm hiệu trưởng đầu tiên. Lúc đầu trường dạy tiểu học, sau dạy lên tới trung học. Vốn là trường con trai, mãi sau này mới nhận thêm nữ sinh.\n\nCái tên Adran nghe lạ tai. Nó lấy từ chức của Giám mục Bá Đa Lộc, người Pháp. Ông được phong làm giám mục hiệu tòa Adran. Ở Sài Gòn cũng có một trường Adran của dòng La San.\n\nHọc trò ở xa thì ở nội trú, phòng ngủ chứa gần một trăm em. Một trang ghi chép của cựu học trò kể, có năm trường chừng trăm học trò mà hơn bảy chục em ở nội trú. Hoàng tử Bảo Long, con vua Bảo Đại, cũng từng học ở đây.\n\nMà dưới phòng ngủ nội trú là chỗ chơi. Có phòng bóng bàn, có hầm tập nhu đạo. Ngoài sân thì có bóng rổ, bóng chuyền, sân banh. Một cựu học trò kể, đội bóng bàn của trường hồi đó có mấy tay đánh khá nhất Đà Lạt.\n\nCòn ngôi trường cũ bây giờ dùng vào việc gì thì các nguồn ghi chưa khớp nhau. Có nguồn nói là trường tiểu học Lê Quý Đôn, có nguồn nói là trụ sở Sở Giáo dục.\n\nVậy đó bà con. Một ngôi trường nhỏ bên rừng thông, mang tên một chức giám mục xa xôi, mà tiếng bóng bàn dưới hầm thì học trò cũ nhớ hoài.",
+    "nguon": [
+     "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_d'Adran_%C4%90%C3%A0_L%E1%BA%A1t",
+     "https://www.muctimsonden.com/2020/12/truong-lasan-adran-alat.html",
+     "https://www.muctimsonden.com/2026/02/giao-duc-trai-gai-khac-nhau-tai-hoc-uong.html",
+     "https://www.openstreetmap.org/way/1427440047"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Năm 1941 các sư huynh dòng La San lập trường Adran bên rừng Ái Ân cũ; còn gọi Lasan Adran; dạy tiểu học rồi lên trung học",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_d'Adran_%C4%90%C3%A0_L%E1%BA%A1t",
+       "https://www.muctimsonden.com/2020/12/truong-lasan-adran-alat.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Sư huynh Emilien lập trường, hiệu trưởng đầu tiên; năm học 1945–1946 có 102 học trò, 71 nội trú (theo blog chép lược sử cựu học sinh); vốn trường nam, sau mới nhận nữ sinh",
+      "nguon": [
+       "https://www.muctimsonden.com/2020/12/truong-lasan-adran-alat.html",
+       "https://www.muctimsonden.com/2026/02/giao-duc-trai-gai-khac-nhau-tai-hoc-uong.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Tên trường theo chức Giám mục hiệu toà Adran của Bá Đa Lộc (Pigneau de Behaine); Sài Gòn cũng có trường d'Adran của dòng La San",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_d'Adran_%C4%90%C3%A0_L%E1%BA%A1t"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Phòng nội trú chứa gần 100 học sinh; dưới phòng ngủ là phòng tập thể dục, bóng bàn, judo; sân bóng rổ, bóng chuyền, sân banh; đội bóng bàn có tay đánh khá nhất Đà Lạt",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_d'Adran_%C4%90%C3%A0_L%E1%BA%A1t",
+       "https://www.muctimsonden.com/2020/12/truong-lasan-adran-alat.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Hoàng tử Bảo Long từng học ở đây",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_d'Adran_%C4%90%C3%A0_L%E1%BA%A1t",
+       "https://www.muctimsonden.com/2020/12/truong-lasan-adran-alat.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Nay: OpenStreetMap và blog ghi Trường Tiểu học Lê Quý Đôn; Wikipedia ghi trụ sở Sở Giáo dục và Đào tạo Lâm Đồng — hai nguồn lệch, bài nói rõ",
+      "nguon": [
+       "https://www.openstreetmap.org/way/1427440047",
+       "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_d'Adran_%C4%90%C3%A0_L%E1%BA%A1t"
+      ],
+      "do_chac": "chưa chắc"
+     },
+     {
+      "du_kien": "Toạ độ: thẻ 1963 số 79 (map_layers_1963.json)",
+      "nguon": [
+       "https://www.openstreetmap.org/way/1427440047"
+      ],
+      "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "trường học xưa",
+   "duong": null
+  },
+  {
+   "id": "truong_bui_thi_xuan",
+   "ten_nay": "Trường Bùi Thị Xuân",
+   "ten_cu": "Trung học Việt Nam; Phương Mai; Quang Trung",
+   "lat": 11.95159,
+   "lon": 108.44052,
+   "sai_so_m": 300,
+   "the_1963": {
+    "so": "80"
+   },
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Ngôi trường qua bốn cái tên",
+    "cau_mo": "Trên đường Bùi Thị Xuân có ngôi trường mấy dãy nhà sơn màu hồng. Đây từng là trường nữ trung học công lập đầu tiên của cả vùng Tây Nguyên đó bà con.",
+    "bai_ke": "Bà con mình ơi, trường Bùi Thị Xuân là một trong những ngôi trường lâu đời và đông học trò nhất Đà Lạt. Mà ít ai biết, trường đổi tên mấy lần mới có cái tên hôm nay.\n\nHồi đầu, năm 1952, trường có tên là Trung học Việt Nam. Cả trường chỉ có đúng một lớp Đệ thất, tức lớp sáu bây giờ, lại phải học nhờ ở trường Tây Hồ. Năm sau trường dời qua mượn chỗ trường tiểu học bổ túc, nay là trường Đoàn Thị Điểm.\n\nRồi trường dọn về đúng chỗ này, khi đó vừa xây xong, chỉ có một dãy nhà gồm mười phòng học. Trường mang tên Phương Mai, tên một nàng công chúa con vua Bảo Đại. Học trò kéo về đông, trường phải mở thêm lớp.\n\nChẳng bao lâu, trường đổi qua tên Quang Trung. Tới năm 1957 thì mang tên Bùi Thị Xuân, tên nữ tướng nhà Tây Sơn. Cũng năm đó, nam sinh được chuyển hết qua trường Trần Hưng Đạo. Thế là Bùi Thị Xuân thành trường nữ trung học công lập đầu tiên của Đà Lạt và cả Tây Nguyên.\n\nHọc trò trường nữ đâu chỉ biết học. Các cô làm báo trường, thi hùng biện, lên diễn văn nghệ ở rạp Hòa Bình, rạp Ngọc Hiệp. Một nam sinh trường bạn kể, nữ sinh Bùi Thị Xuân vừa đông vừa \"dữ\", tan học đi ngang cũng phải e dè.\n\nBây giờ ba dãy nhà học xếp hình chữ U ôm lấy sân trường, sơn một màu hồng dễ nhận ra.\n\nVậy đó bà con. Từ một lớp học nhờ, qua bốn cái tên, ngôi trường màu hồng này đã thành chỗ ăn học của bao lớp người Đà Lạt.",
+    "nguon": [
+     "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Trung_h%E1%BB%8Dc_ph%E1%BB%95_th%C3%B4ng_B%C3%B9i_Th%E1%BB%8B_Xu%C3%A2n_-_%C4%90%C3%A0_L%E1%BA%A1t",
+     "https://petruskyaus.net/nhin-lai-cac-truong-nu-trung-hoc-noi-tieng-cua-mien-nam-truoc-1975/",
+     "https://www.muctimsonden.com/2026/11/nhung-bong-hong-van-hoc-lat.html",
+     "https://www.openstreetmap.org/way/1421359908"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Tháng 9/1952 lập trường Trung học Việt Nam (Lycée Vietnamien), một lớp Đệ thất, học nhờ trường Tây Hồ; 1953 mượn trường tiểu học bổ túc (nay Đoàn Thị Điểm)",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Trung_h%E1%BB%8Dc_ph%E1%BB%95_th%C3%B4ng_B%C3%B9i_Th%E1%BB%8B_Xu%C3%A2n_-_%C4%90%C3%A0_L%E1%BA%A1t",
+       "https://petruskyaus.net/nhin-lai-cac-truong-nu-trung-hoc-noi-tieng-cua-mien-nam-truoc-1975/"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Năm 1954 dọn về chỗ hiện nay vừa xây xong, tên Phương Mai (con gái Bảo Đại), một dãy nhà A 10 phòng; học sinh tăng, mở thêm lớp",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Trung_h%E1%BB%8Dc_ph%E1%BB%95_th%C3%B4ng_B%C3%B9i_Th%E1%BB%8B_Xu%C3%A2n_-_%C4%90%C3%A0_L%E1%BA%A1t",
+       "https://petruskyaus.net/nhin-lai-cac-truong-nu-trung-hoc-noi-tieng-cua-mien-nam-truoc-1975/"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Đổi tên Quang Trung (1955); năm 1957 đổi tên Bùi Thị Xuân, nam sinh chuyển sang Trần Hưng Đạo; trường nữ trung học công lập đầu tiên Tây Nguyên",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Trung_h%E1%BB%8Dc_ph%E1%BB%95_th%C3%B4ng_B%C3%B9i_Th%E1%BB%8B_Xu%C3%A2n_-_%C4%90%C3%A0_L%E1%BA%A1t",
+       "https://petruskyaus.net/nhin-lai-cac-truong-nu-trung-hoc-noi-tieng-cua-mien-nam-truoc-1975/"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Học sinh làm báo trường, hùng biện, diễn văn nghệ ở rạp Hòa Bình, Ngọc Hiệp (Wikipedia; bài chỉ giữ phần sinh hoạt, bỏ phần chính trị)",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Trung_h%E1%BB%8Dc_ph%E1%BB%95_th%C3%B4ng_B%C3%B9i_Th%E1%BB%8B_Xu%C3%A2n_-_%C4%90%C3%A0_L%E1%BA%A1t"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Nam sinh trường bạn kể nữ sinh Bùi Thị Xuân đông và 'dữ' (hồi ức, blog)",
+      "nguon": [
+       "https://www.muctimsonden.com/2026/11/nhung-bong-hong-van-hoc-lat.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Ba dãy nhà học A, B, C hình chữ U bao sân trường, sơn màu hồng",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Trung_h%E1%BB%8Dc_ph%E1%BB%95_th%C3%B4ng_B%C3%B9i_Th%E1%BB%8B_Xu%C3%A2n_-_%C4%90%C3%A0_L%E1%BA%A1t"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Toạ độ: thẻ 1963 số 80; OSM Trường THPT Bùi Thị Xuân way/1421359908 cách ~65 m",
+      "nguon": [
+       "https://www.openstreetmap.org/way/1421359908"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "trường học xưa",
+   "duong": null
+  },
+  {
+   "id": "tu_vien_chua_cuu_the",
+   "ten_nay": "Tu viện Dòng Chúa Cứu Thế (Viện sinh học Đà Lạt)",
+   "ten_cu": "Tu viện Dòng Chúa Cứu Thế",
+   "lat": 11.97129,
+   "lon": 108.42198,
+   "sai_so_m": 300,
+   "the_1963": {
+    "so": "70"
+   },
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Tu viện đá trên đồi Tùng Lâm",
+    "cau_mo": "Trên đồi Tùng Lâm, cách trung tâm chừng bảy cây số, có một tòa nhà bằng đá giữa rừng thông. Đó là tu viện Dòng Chúa Cứu Thế năm xưa, nay là viện nghiên cứu sinh học đó bà con.",
+    "bai_ke": "Bà con mình ơi, đường lên đồi Tùng Lâm men theo triền dốc, hai bên hàng thông thẳng tắp. Trên đỉnh là một tòa nhà bằng đá, nhìn như tu viện bên trời Âu.\n\nMà đó đúng là tu viện thiệt. Dòng Chúa Cứu Thế xây nơi này làm chỗ tu học. Năm khởi công thì mỗi nguồn ghi một kiểu, khoảng cuối những năm bốn mươi, đầu những năm năm mươi, xây chừng ba năm thì xong. Tòa nhà làm bằng đá. Khi xây xong, người ta coi đây là công trình đá lớn thứ hai ở Việt Nam, chỉ sau nhà thờ đá Phát Diệm.\n\nNhà cao năm tầng, một tầng hầm, bốn tầng nổi, chừng một trăm hai chục phòng lớn nhỏ. Giữa mặt tiền có cây thánh giá và một hàng chữ La tinh: Copiosa apud eum redemptio. Dịch ra là: ơn cứu độ chan chứa nơi Người. Hàng chữ đó tới giờ vẫn còn.\n\nSau năm 1975, tòa nhà được dùng vào việc chung, rồi giao cho ngành khoa học. Năm 1985, nơi này thành Phân viện Sinh học Đà Lạt. Mấy tầng trên nghiên cứu cây cỏ, nuôi cấy lan, trồng nấm. Còn tầng hai thành bảo tàng, có bảy gian trưng bày động vật, thực vật Tây Nguyên. Có xương, có sừng, có mô hình bò tót, vượn đen má trắng, sói đỏ, báo, voi.\n\nBây giờ nhiều bạn trẻ lên đây chụp hình, vì tòa nhà đá giữa rừng thông nhìn vừa cổ vừa lạ.\n\nVậy đó bà con. Một tu viện đá trên đồi thông, nay giữ trong mình cả một kho cây cỏ, thú rừng của núi rừng Tây Nguyên.",
+    "nguon": [
+     "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
+     "https://vnexpress.net/bao-tang-trong-tu-vien-co-giua-rung-thong-o-da-lat-3895805.html",
+     "https://thanhnien.vn/goc-ky-hoa-phan-vien-sinh-hoc-da-lat-185231014194100197.htm",
+     "https://www.yeudalat.com/vien-sinh-hoc-tay-nguyen/",
+     "https://vi.wikipedia.org/wiki/Vi%E1%BB%87n_Nghi%C3%AAn_c%E1%BB%A9u_Khoa_h%E1%BB%8Dc_T%C3%A2y_Nguy%C3%AAn",
+     "https://www.openstreetmap.org/way/473088090"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Tu viện Dòng Chúa Cứu Thế trên đồi Tùng Lâm, cách trung tâm ~7 km; năm khởi công lệch (Wikipedia 1948, VnExpress 1949, Thanh Niên/Yêu Đà Lạt 1950) → bài không nêu năm; xây khoảng ba năm",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
+       "https://vnexpress.net/bao-tang-trong-tu-vien-co-giua-rung-thong-o-da-lat-3895805.html",
+       "https://thanhnien.vn/goc-ky-hoa-phan-vien-sinh-hoc-da-lat-185231014194100197.htm"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Khi xây là công trình đá kiên cố/lớn thứ hai Việt Nam sau nhà thờ Phát Diệm",
+      "nguon": [
+       "https://vnexpress.net/bao-tang-trong-tu-vien-co-giua-rung-thong-o-da-lat-3895805.html",
+       "https://thanhnien.vn/goc-ky-hoa-phan-vien-sinh-hoc-da-lat-185231014194100197.htm"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "5 tầng (1 hầm, 4 nổi), khoảng 120 phòng; thánh giá và chữ Latin 'Copiosa Apud Eum Redemptio' ở mặt tiền",
+      "nguon": [
+       "https://vnexpress.net/bao-tang-trong-tu-vien-co-giua-rung-thong-o-da-lat-3895805.html",
+       "https://www.yeudalat.com/vien-sinh-hoc-tay-nguyen/",
+       "https://thanhnien.vn/goc-ky-hoa-phan-vien-sinh-hoc-da-lat-185231014194100197.htm"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Sau 1975 dùng vào việc chung rồi cho nghiên cứu; năm 1985 thành Phân viện Sinh học Đà Lạt; tầng 2 bảo tàng 7 gian trưng bày, 6 phòng lưu trữ, mô hình bò tót, vượn đen má trắng, sói đỏ, báo, voi; tầng trên nghiên cứu lan, nấm",
+      "nguon": [
+       "https://thanhnien.vn/goc-ky-hoa-phan-vien-sinh-hoc-da-lat-185231014194100197.htm",
+       "https://vnexpress.net/bao-tang-trong-tu-vien-co-giua-rung-thong-o-da-lat-3895805.html",
+       "https://vi.wikipedia.org/wiki/Vi%E1%BB%87n_Nghi%C3%AAn_c%E1%BB%A9u_Khoa_h%E1%BB%8Dc_T%C3%A2y_Nguy%C3%AAn"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Toạ độ: thẻ 1963 số 70; OSM way/473088090 cách ~27 m",
+      "nguon": [
+       "https://www.openstreetmap.org/way/473088090"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "tu viện",
+   "duong": null
   },
   {
    "id": "xua_ben_suoi_cam_ly",

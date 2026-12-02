@@ -1,0 +1,78 @@
+{
+ "slug": "petit-lycee",
+ "the_1963": "103",
+ "ten_noi": "Petit Lycée (Trường Tiểu học Yersin) — đồi thông đầu đường Jean O'Neil, nay Hoàng Văn Thụ; nay một cơ sở của Trường Cao đẳng Đà Lạt",
+ "ten": "Petit Lycée (Trường Tiểu học Yersin)",
+ "ten_cu": "Petit Lycée de Dalat",
+ "loai": "chuyen_xua",
+ "chu_de": "trường học xưa",
+ "tieu_de": "Bốn học trò ngày khai giảng",
+ "cau_mo": "Trên đồi thông đường Hoàng Văn Thụ, xưa có ngôi trường Pháp đầu tiên của Đà Lạt, gọi là Petit Lycée. Ngày khai trường, cả trường chỉ có bốn đứa học trò đó bà con.",
+ "bai_ke": "Bà con mình ơi, trên bản đồ năm 1963, chỗ này ghi Trường Tiểu học Yersin. Người Pháp gọi là Petit Lycée, tức trường nhỏ, phần tiểu học của trường Lycée Đà Lạt. Đây là ngôi trường Pháp đầu tiên của thành phố. Báo Người Đô Thị ghi trường nằm trên khu đồi thông đầu đường Jean O'Neil, nay là đường Hoàng Văn Thụ.\n\nTrường lập theo nghị định của ông Toàn quyền, khai giảng giữa tháng 9 năm 1927. Lúc đầu chưa có nhà riêng. Báo xưa kể, nhà nước mua lại khách sạn của ông Courrèges cùng mười lăm héc ta đất bên cạnh, sửa lại cho học trò học.\n\nNgày khai giảng, theo một cuốn sách của Nha Học chính thời đó, trường chỉ có bốn học trò, đều là học trò đi về trong ngày. Vậy mà tới cuối năm học đã gần năm chục em, phân nửa ở nội trú.\n\nCuốn sách đó còn kể đời học trò trên đồi. Sáng nào giám thị cũng soát áo len, áo khoác trước khi cho ra khỏi phòng ngủ, vì trưa có khi nóng mà sáng tối lúc nào cũng lạnh. Thứ Năm, Chủ nhật được uống sô-cô-la sữa thay cà phê sữa. Sáng thứ Năm cả trường ngồi viết thư về nhà, thư đi luôn chuyến tàu đêm xuống Sài Gòn.\n\nHồi trường lớn bên kia thành phố chưa xong, các lớp trung học cũng phải ở nhờ trường nhỏ này. Về sau mỗi trường một đầu thành phố, có xe buýt chở học trò qua lại.\n\nBây giờ trên đồi là một cơ sở của Trường Cao đẳng Đà Lạt.\n\nVậy đó bà con. Ngôi trường Pháp đầu tiên của Đà Lạt bắt đầu bằng đúng bốn học trò.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Petit Lycée (phân hiệu tiểu học Lycée de Dalat) lập theo nghị định 16/7/1927 của Toàn quyền Varenne, khai giảng giữa tháng 9/1927 (Người Đô Thị trích nghị định ghi 15/9, Wikipedia tiếng Anh ghi 16/9 → bài ghi 'giữa tháng 9'); trường Pháp đầu tiên ở Đà Lạt",
+   "nguon": [
+    "https://nguoidothi.net.vn/ngoi-truong-phap-dau-tien-tai-da-lat-30463.html",
+    "https://en.wikipedia.org/wiki/Lyc%C3%A9e_Yersin",
+    "https://humazur.univ-cotedazur.fr/s/humazur/item/1572"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Trường trên đồi thông đầu đường Jean O'Neil, nay Hoàng Văn Thụ (một nguồn báo; chưa nguồn nào nói thẳng cơ sở 01 Hoàng Văn Thụ chính là trường 1963)",
+   "nguon": [
+    "https://nguoidothi.net.vn/ngoi-truong-phap-dau-tien-tai-da-lat-30463.html"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Nhà nước mua nhà (khách sạn) Courrèges cùng 15 ha đất làm bước đầu cho Lycée Đà Lạt (L'Avenir du Tonkin 8/8/1927, tập trích báo)",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Khai giảng chỉ 4 học trò ngoại trú; cuối năm học 49 em, 25 nội trú; giám thị soát áo len; sô-cô-la sữa thứ Năm, Chủ nhật; viết thư sáng thứ Năm gửi tàu đêm (sách 'Le petit lycée de Dalat' 1930, Hum@zur, phạm vi công cộng)",
+   "nguon": [
+    "https://humazur.univ-cotedazur.fr/s/humazur/item/1572"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Từ 1928 tạm cho các lớp trung học ở nhờ chờ Grand Lycée; 8/1931 nhà Grand Lycée xong nhưng còn ẩm nên năm học đó học tạm ở Petit Lycée",
+   "nguon": [
+    "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Petit Lycée và Grand Lycée ở hai đầu thành phố, có xe buýt đưa đón học trò (Indochine n°28, 1941)",
+   "nguon": [
+    "https://humazur.univ-cotedazur.fr/s/humazur/item/29570"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Nay khu 01 Hoàng Văn Thụ là một địa điểm đào tạo của Trường Cao đẳng Đà Lạt",
+   "nguon": [
+    "https://cddl.edu.vn/pages/gioi-thieu-truong.html",
+    "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Cao_%C4%91%E1%BA%B3ng_%C4%90%C3%A0_L%E1%BA%A1t"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Toạ độ: thẻ 1963 số 103; OSM Trường Cao đẳng Đà Lạt (Hoàng Văn Thụ) way/1086020940 cách ~70 m",
+   "nguon": [
+    "https://www.openstreetmap.org/way/1086020940"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.93882,
+ "lon": 108.4278,
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false
+}

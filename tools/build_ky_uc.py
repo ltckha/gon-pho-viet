@@ -59,6 +59,8 @@ def _ten_file(u):
 _cx = 'ban_do_da_lat/chuyen_xua/stories_old_photos.json'
 for n in (json.load(open(_cx, encoding='utf-8'))['noi'] if os.path.exists(_cx) else []):
     t = n.get('the_1963') or {}
+    if t.get('so') and t['so'] not in so and n['chuyen_ke']:   # thẻ chưa có ký ức, nay có chuyện kể (viết 02/12) → tạo thẻ chỉ có chuyện + ảnh
+        so[t['so']] = {'ten': n['ten_nay'], 'anh': [], 'link': [], 'dong': [], 'tu_lieu': []}
     e = so.get(t['so']) if t.get('so') else nhan.get(t.get('nhan'))
     if not e or not (n['chuyen_ke'] or n['anh']): continue
     if n['chuyen_ke']: e['ke'] = n['chuyen_ke']

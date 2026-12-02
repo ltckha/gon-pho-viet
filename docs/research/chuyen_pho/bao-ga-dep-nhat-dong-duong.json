@@ -1,0 +1,54 @@
+{
+ "slug": "bao-ga-dep-nhat-dong-duong",
+ "ten_noi": "Ga Đà Lạt",
+ "ten": "Ga Đà Lạt",
+ "ten_cu": "Gare de Dalat",
+ "loai": "chuyen_xua",
+ "tieu_de": "Ga đẹp nhất Đông Dương",
+ "cau_mo": "Ngôi ga ba mái nhọn phía trước, hồi vừa xây xong, báo xưa đã gọi là ga đẹp nhất Đông Dương.",
+ "bai_ke": "Bà con mình ơi, tàu lên tới Đà Lạt từ đầu thập niên 1930, mà ngôi ga ba mái nhọn mình thấy hôm nay thì có sau đó mấy năm. Báo xưa còn ghi lại từng bước.\n\nTháng Mười Một năm 1936, Tràng An báo đăng một tin ngắn: sáng thứ Bảy 21 tháng 11, có hội đồng đấu giá \"làm nhà gare Dalat\". Giá dự tính chín mươi chín ngàn đồng bạc. Cùng phiên đó còn thầu một nhà phát thuốc cho nhà thương Đà Lạt, mười ba ngàn đồng. \n\nHai năm sau, cuối tháng 11 năm 1938, cũng tờ báo ấy viết: \"Nhà Ga Dalat vừa mới cất xong là một cái Ga đẹp nhất trong cõi Đông-dương\". Báo ghi thêm: kiểu nhà do kiến trúc sư Revéron \"chính tay\" vẽ lấy.\n\nMười ngày sau, báo đưa tin: trong hạ tuần tháng 11, quan Khâm sứ đã khánh thành nhà ga, cùng hai cây cầu trên đường lên Đà Lạt là cầu Đa Nhim và cầu Krông Pha gần Bellevue.\n\nDịp đó nhiều người có công trong các công trình được thưởng huy chương. Trong danh sách có ông Moncet, chánh sở Kiến trúc ở Đà Lạt, kiến trúc sư Phạm Khánh Chu, và ông Võ Đình Dung, nhà thầu ở Đà Lạt. Nghe kể ông Dung chính là người thi công nhà ga.\n\nVậy đó bà con. Lần sau ghé ga, mình thử nhớ con số chín mươi chín ngàn đồng, và cái tên \"ga đẹp nhất Đông Dương\" báo xưa đã đặt cho nó.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Thứ Bảy 21/11/1936, 8 giờ sáng, tại phòng giấy quan Chánh kỹ sư Công chánh, hội đồng đấu giá \"làm nhà gare Dalat: 99.000$ và làm một cái nhà cho thuốc tại nhà thương Dalat: 13.000$\" [Tràng An báo, số 173, 14/11/1936, tr. 3; đã xem ảnh trang]",
+   "nguon": [
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361114.1.3",
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361114.2.10"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "\"Nhà Ga Dalat vừa mới cất xong là một cái Ga đẹp nhất trong cõi Đông-dương\"; \"Kiểu nhà chính tay ông Kiến trúc Sư Revéron vẽ lấy\" [Tràng An báo, số 376, 29/11/1938, tr. 2; đã xem ảnh trang]",
+   "nguon": [
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381129.1.2",
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381129.2.12"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Hạ tuần tháng 11/1938 Khâm sứ Graffeuil khánh thành nhà ga Đà Lạt, cầu Đa Nhim và cầu Krông Pha gần Bellevue; báo gọi là \"nhà ga đẹp nhứt Đông dương\"; danh sách huy chương có Moncet (chánh sở Kiến trúc ở Dalat), Phạm Khánh Chu (kiến trúc sư), Võ Đình Dung (nhà lãnh hành ở Dalat) [Tràng An báo, số 379, 9/12/1938, tr. 2]",
+   "nguon": [
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381209.1.2",
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381209.2.8"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Võ Đình Dung là nhà thầu thi công nhà ga (theo Địa chí Đà Lạt, dẫn trong kho data/chuyen/ga-da-lat.json) → kể là \"nghe kể\"",
+   "nguon": [
+    "https://nhandan.vn/doc-dao-kien-truc-ga-da-lat-post968689.html"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Tàu lên tới Đà Lạt đầu thập niên 1930 (từ 1/12/1932 chạy thẳng tới Đà Lạt) [Công luận báo, số 2514, 18/10/1932, tr. 1]",
+   "nguon": [
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfY19321018.1.1"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.9415998,
+ "lon": 108.4544331,
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false
+}

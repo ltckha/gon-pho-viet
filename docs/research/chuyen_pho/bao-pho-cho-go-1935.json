@@ -1,0 +1,47 @@
+{
+ "slug": "bao-pho-cho-go-1935",
+ "ten_noi": "Rạp Hòa Bình (khu Hòa Bình)",
+ "ten": "Dãy phố gỗ quanh chợ Đà Lạt cũ",
+ "ten_cu": "Chợ Dalat (chợ cũ trên đồi, nay khu Hòa Bình)",
+ "loai": "chuyen_xua",
+ "tieu_de": "Lá thư của dãy phố gỗ quanh chợ",
+ "cau_mo": "Khu Hòa Bình phía trước, hồi xưa quanh ngôi chợ cũ trên đồi là cả một dãy nhà gỗ của bạn hàng. Báo xưa còn giữ tiếng than của họ đó bà con.",
+ "bai_ke": "Bà con mình ơi, khu Hòa Bình bây giờ là nhà gạch, nhà lầu. Mà hồi xưa, quanh ngôi chợ cũ trên đồi này là cả một dãy nhà gỗ của người buôn bán.\n\nNăm 1935, báo Điễn tín ở Sài Gòn nhận được nhiều lá thư kêu ca của những người trong dãy phố đó. Chuyện là ngày 20 tháng 6 năm ấy, Ủy ban Vệ sinh của thành phố quyết định phải phá \"dảy nhà cất bằng cây gồm đến mấy chục nóc, ở quanh chợ Dalat\", để xây nhà mới rộng rãi, đẹp hơn.\n\nBáo khen làm đẹp phố, nhưng xin nghĩ tới người ở. Phần đông họ lên đây từ hồi Đà Lạt còn hẻo lánh, ít ai chịu tới. Họ bỏ tiền cất nhà chừng bảy, tám năm trước, vì tin mình sẽ ở lâu dài. Tiền vốn bỏ ra, nghe nói mới thu về chừng một phần ba. Báo lo phá thình lình như vậy thì sau này ai còn dám lên chốn \"Tiểu Ba-lê\" này làm ăn.\n\nCó năm thuế chợ tăng gắt, mấy người bán thịt viết thư lên báo xin quan Đốc lý giảm bớt. Tới năm 1939, có một buổi sáng cả chợ Đà Lạt nghỉ bán, vì không chịu nổi cách cư xử khắt khe của người coi vệ sinh chợ. Ông Đốc lý la rầy người này, sáng hôm sau chợ họp lại như thường.\n\nVậy đó bà con. Khu chợ trên đồi đã đổi nhiều lần. Mà trong mấy trang báo cũ vẫn còn giọng của những người buôn bán đầu tiên, lo giữ cái nhà, giữ chén cơm.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Phiên nhóm 20/6/1935 Ủy ban Vệ sinh quyết định \"phải hủy-phá dảy nhà cất bằng cây gồm đến mấy chục nóc, ở quanh chợ Dalat\" để xây nhà mới; chủ nhà phần nhiều đến \"từ khi Đà-lạt đương còn là một nơi hẻo-lánh\"; cất nhà \"vào khoảng 1927-1928\"; không hề được báo trước kỳ hạn; vốn mới thu lại \"chừng một phần ba\"; lo không ai dám đến chốn \"Tiểu-Ba-lê\" làm ăn [Điễn tín, số 207, 21/9/1935, tr. 1, bài \"Mong nhà cầm quyền nghĩ lại việc hủy phá những nhà cũ ở chợ Dalat\"; đã xem ảnh trang] → một nguồn, giữ \"nghe nói\" cho con số một phần ba",
+   "nguon": [
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19350921.1.1",
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19350921.2.1"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Giữa năm 1937 thuế chợ Dalat bị viên thu thuế mới tăng gắt, bạn hàng kêu ca; thư của bạn hàng bán thịt xin quan Đốc lý giảm thuế [Tràng An báo, số 235, 6/7/1937, tr. 3]",
+   "nguon": [
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370706.1.3",
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370706.2.13"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Sáng 7/6/1939 toàn thể bạn hàng chợ Dalat nghỉ bán phản đối cách cư xử \"cay-nghiệt\" của người coi vệ sinh chợ; Đốc lý la rầy ông này nên sáng 8/6 chợ họp lại [Sao mai, số 278, 23/6/1939, tr. 2]",
+   "nguon": [
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJIl19390623.1.2",
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJIl19390623.2.7"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Chợ Dalat thời 1929–1960 (Chợ Cây, rồi chợ gạch) nằm trên đồi nay là khu Hòa Bình (kho: data/chuyen/khu-hoa-binh.json). Báo 1935 không ghi rõ vị trí dãy nhà; nhà cất 1927–28, trước khi chợ dời lên đồi năm 1929 theo kho → vị trí dãy phố gỗ \"chưa chắc\"",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_%C4%90%C3%A0_L%E1%BA%A1t"
+   ],
+   "do_chac": "chưa chắc"
+  }
+ ],
+ "lat": 11.9435283,
+ "lon": 108.4359691,
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": false
+}

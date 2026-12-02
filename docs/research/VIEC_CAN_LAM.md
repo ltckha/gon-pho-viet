@@ -12,14 +12,14 @@ Cập nhật: 02/12/2026. ☑ xong · ◐ đang làm · ☐ chưa.
 - ☑ 19 nơi còn thiếu chuyện (Cầu Ông Đạo, Du Parc, Đồi Cù, thác Cam Ly, Dốc Nhà Bò, làng hoa Hà Đông, đồi Robin, các đường trung tâm…)
 - ☑ Trương Công Định thời "phố Tây"
 - ☑ Các "phố theo món / chủ đề" (báo không gọi phố bánh căn, nem, lẩu gà…; viết được phố đi bộ Hòa Bình, cung đường nghệ thuật Lý Tự Trọng, góc đồ len): bánh căn, bánh tráng nướng, nem nướng, lẩu gà lá é, áo len, hoa… (đã có: cà phê, bánh ướt lòng gà, lẩu bò Ba Toa, kem bơ, chợ đêm)
-- ☐ Chuyện các ấp, làng xưa (Đa Thiện, Hà Đông, Trại Hầm, Ánh Sáng…) và người Cơ Ho / Lạch
-- ☐ Chuyện nghề Đà Lạt: rau, hoa, cà phê, dâu, atisô, đồ len, nhiếp ảnh
+- ☑ Chuyện các ấp, làng xưa (Ánh Sáng, Đa Thiện, Đa Lợi – Trại Hầm, Nghệ Tĩnh) và người Lạch (tên Đà Lạt, Đankia, cồng chiêng, Cù Lần) — thiếu nguồn: Xuân Sơn, Đa Phú, Đạ Sar
+- ☑ Chuyện nghề Đà Lạt: rau, atisô, hồng sấy, dâu tây, chụp ảnh (hoa, cà phê, len đã có)
 - ☐ Chuyện các trường xưa, nhà thờ, chùa trên bản đồ 1963 chưa có chuyện (35 thẻ)
 - ☐ Chuyện "nay": điểm mới nổi (đồi chè, săn mây, quán cà phê view đồi…) có nguồn
 
 ## Ảnh
 - ☑ 17 ảnh mọi thời kỳ cho 6 nơi (nghiên cứu 02/12) + 32 ảnh xưa trên thẻ 1963
-- ◐ Ảnh mọi thời kỳ cho 36 nơi có trang riêng
+- ☑ Ảnh mọi thời kỳ cho 36 nơi có trang riêng: 67 ảnh đã soát hình (`docs/research/anh_pho/`); Commons gần như hết ảnh xưa mở. Còn 13 ảnh bị chặn tải (429), 4 nơi chưa có ảnh: Dốc Nguyễn Chí Thanh, Hoàng Hoa Thám, Nguyễn Công Trứ, Thái Phiên
 - ☐ Ảnh cho 59 địa danh trong file chung, ảnh các phố theo món
 
 ## Điểm hiện tại

@@ -1,0 +1,51 @@
+{
+ "ten_bao": "Hà Thành ngọ báo",
+ "nam_bao": 1930,
+ "nguon": "Thư viện báo chí số – Thư viện Quốc gia Việt Nam (baochi.nlv.gov.vn)",
+ "ngay_kiem": "2026-12-02",
+ "ghi_chu": "Trích theo bản OCR của thư viện, em đã sửa lỗi nhận dạng chữ rõ ràng nhưng giữ chính tả gốc (Quốc ngữ cũ). Chỗ OCR hỏng hoặc chưa rõ vị trí ngày nay thì do_chac = \"chưa chắc\".",
+ "so_bao": [
+  {
+   "ngay": "1930-02-06",
+   "so_bao": "Số 748",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Rhc19300206",
+   "facts": [
+    {
+     "noi": "Đà Lạt (chung) – khách quý",
+     "nam": 1930,
+     "ten_bao": "Hà Thành ngọ báo",
+     "so_bao": "Số 748",
+     "ngay": "1930-02-06",
+     "trang": 1,
+     "tieu_de_bai": "Vua Xiêm thăm Đông Dương",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Rhc19300206.2.2",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Rhc19300206.1.1",
+     "trich": "Vua Xiêm thăm Nam-kỳ, Cao-miên rồi đi đường bộ lên Dalat. Nơi mà ngài thích nhất là thành-phố Dalat.",
+     "dien_giai": "Tháng 4/1930 vua Xiêm (Thái Lan) thăm Đông Dương, đi đường bộ lên Đà Lạt; báo nói đây là nơi ông thích nhất.",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ngay": "1930-02-12",
+   "so_bao": "Số 753",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Rhc19300212",
+   "facts": [
+    {
+     "noi": "Đà Lạt (chung) – bưu điện",
+     "nam": 1930,
+     "ten_bao": "Hà Thành ngọ báo",
+     "so_bao": "Số 753",
+     "ngay": "1930-02-12",
+     "trang": 1,
+     "tieu_de_bai": "Tin tức nhanh chóng, đường điện thoại Đà Lạt - Sài Gòn",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Rhc19300212.2.11",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Rhc19300212.1.1",
+     "trich": "Hiện bây giờ mới thông tin được từ Dalat đến Tour-cham. Ước độ đến thượng-tuần tháng Mars thì may ra người ở Dalat có thể nói chuyện được với Saigon",
+     "dien_giai": "Đầu năm 1930 đường dây điện thoại Đà Lạt – Sài Gòn đang mắc, mới nối được tới Tháp Chàm; dự tính đầu tháng 3/1930 thì gọi được Sài Gòn.",
+     "do_chac": "cao"
+    }
+   ]
+  }
+ ]
+}

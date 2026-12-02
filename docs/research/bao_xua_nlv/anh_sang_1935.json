@@ -1,0 +1,72 @@
+{
+ "ten_bao": "Ánh sáng",
+ "nam_bao": 1935,
+ "nguon": "Thư viện báo chí số – Thư viện Quốc gia Việt Nam (baochi.nlv.gov.vn)",
+ "ngay_kiem": "2026-12-02",
+ "ghi_chu": "Trích theo bản OCR của thư viện, em đã sửa lỗi nhận dạng chữ rõ ràng nhưng giữ chính tả gốc (Quốc ngữ cũ). Chỗ OCR hỏng hoặc chưa rõ vị trí ngày nay thì do_chac = \"chưa chắc\".",
+ "so_bao": [
+  {
+   "ngay": "1935-09-21",
+   "so_bao": "Số 42",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMW19350921",
+   "facts": [
+    {
+     "noi": "Khách sạn Hôtel du Parc – đường Docteur Yersin",
+     "nam": 1935,
+     "ten_bao": "Ánh sáng",
+     "so_bao": "Số 42",
+     "ngay": "1935-09-21",
+     "trang": 7,
+     "tieu_de_bai": "Tin trong nước",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMW19350921.2.22",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMW19350921.1.7",
+     "trich": "vừa đậu xe hơi dựa lề đàng Docteur Yersin, trước Hôtel du Parc, để bước xuống đi qua đàng cái để vô hãng Boy-Landry",
+     "dien_giai": "Năm 1935 khách sạn Hôtel du Parc nằm trên đường Docteur Yersin; gần đó có hãng Boy-Landry và garage Ballansard, đường Paul Doumer chạy tới.",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ngay": "1935-09-24",
+   "so_bao": "Số 43",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMW19350924",
+   "facts": [
+    {
+     "noi": "Trường Lycée Yersin (nay Trường Cao đẳng Đà Lạt)",
+     "nam": 1935,
+     "ten_bao": "Ánh sáng",
+     "so_bao": "Số 43",
+     "ngay": "1935-09-24",
+     "trang": 2,
+     "tieu_de_bai": "Tin trong nước",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMW19350924.2.7",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMW19350924.1.2",
+     "trich": "Năm ngoái chỉ có lối 150 trò, mà … có thêm được 120 trò mới xin vào nữa. Vậy là tất cả đã tới số 270 trò rồi",
+     "dien_giai": "Niên học 1935–1936 trường Yersin từ khoảng 150 lên 270 học sinh (trong 120 em mới có gần 30 em người Việt, phần nhiều người Nam Kỳ); mở thêm ban Triết, khai giảng 1/10/1935.",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ngay": "1935-10-03",
+   "so_bao": "Số 47",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMW19351003",
+   "facts": [
+    {
+     "noi": "Đà Lạt (chung) – nhà nghỉ mát công chức",
+     "nam": 1935,
+     "ten_bao": "Ánh sáng",
+     "so_bao": "Số 47",
+     "ngay": "1935-10-03",
+     "trang": 2,
+     "tieu_de_bai": "Tin trong nước",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMW19351003.2.6",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMW19351003.1.2",
+     "trich": "Chính phủ Nam kỳ định xuất 3.000 đồng bạc, để mua bốn sở đất tại Đalat — hai sở có nhà sẵn rồi",
+     "dien_giai": "Năm 1935 chính quyền Nam Kỳ chi 3.000 đồng mua bốn lô đất ở Đà Lạt (hai lô đã có nhà) làm nhà nghỉ cho quan chức Pháp, Việt.",
+     "do_chac": "cao"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "ten_bao": "Sài Gòn",
+ "nam_bao": 1932,
+ "nguon": "Thư viện báo chí số – Thư viện Quốc gia Việt Nam (baochi.nlv.gov.vn)",
+ "ngay_kiem": "2026-12-02",
+ "ghi_chu": "Trích theo bản OCR của thư viện, em đã sửa lỗi nhận dạng chữ rõ ràng nhưng giữ chính tả gốc (Quốc ngữ cũ). Chỗ OCR hỏng hoặc chưa rõ vị trí ngày nay thì do_chac = \"chưa chắc\".",
+ "so_bao": [
+  {
+   "ngay": "1932-05-07",
+   "so_bao": "Số 55",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19320507",
+   "facts": [
+    {
+     "noi": "Hồ Xuân Hương (hồ mới – hồ cũ) và suối Cam Ly",
+     "nam": 1932,
+     "ten_bao": "Sài Gòn",
+     "so_bao": "Số 55",
+     "ngay": "1932-05-07",
+     "trang": 1,
+     "tieu_de_bai": "Cảnh chiến trường trước mắt ta: Một trận bảo lớn ở phía nam Trung Kỳ",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19320507.2.7",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19320507.1.1",
+     "trich": "Nước sông Camly ở Dalat dưng lên mau quá, sóng đập bể mất bờ đê chắn ngang hồ mới và hồ cũ, rồi lôi cuốn nhà cửa, trâu bò ở miệt đó hết thảy.",
+     "dien_giai": "Trận bão đầu tháng 5/1932 làm suối Cam Ly dâng nhanh, vỡ con đê chắn giữa 'hồ mới' và 'hồ cũ' của Đà Lạt (hồ nay là Hồ Xuân Hương), cuốn nhà cửa, trâu bò; lò gạch cạnh trường Trung học sập; nhiều vườn rau tan hoang; báo ghi khoảng 80 người chết, phần đông là người dân tộc.",
+     "do_chac": "cao"
+    },
+    {
+     "noi": "Thác Cam Ly – vườn cây và chuồng cọp",
+     "nam": 1932,
+     "ten_bao": "Sài Gòn",
+     "so_bao": "Số 55",
+     "ngay": "1932-05-07",
+     "trang": 1,
+     "tieu_de_bai": "Cảnh chiến trường trước mắt ta: Một trận bảo lớn ở phía nam Trung Kỳ",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19320507.2.7",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19320507.1.1",
+     "trich": "Nhiều sở trồng rau, đều tan hoang cả, cho đến sở trồng cây ở Camly và chuồng nuôi cọp cũng không còn gì hết.",
+     "dien_giai": "Lụt 5/1932 phá sạch vườn ươm cây ở Cam Ly và chuồng nuôi cọp (nơi du khách thường ghé xem) cùng nhiều vườn rau.",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ngay": "1932-05-10",
+   "so_bao": "Số 57",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19320510",
+   "facts": [
+    {
+     "noi": "Dran (nay thị trấn Đơn Dương)",
+     "nam": 1932,
+     "ten_bao": "Sài Gòn",
+     "so_bao": "Số 57",
+     "ngay": "1932-05-10",
+     "trang": 1,
+     "tieu_de_bai": "Tin thêm về nạn bảo tố ở miền Nam Trung Kỳ",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19320510.2.6",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19320510.1.1",
+     "trich": "cầu bằng béton armé bị trôi mất, quan hệ nhứt là cầu Danh-mi … Cả làng Dran đều tan nát hết, nghe đâu 65 người Annam và 2 người Pháp bị thiệt mạng.",
+     "dien_giai": "Bão đầu tháng 5/1932 cuốn mất nhiều cầu bê tông trên đường về Đà Lạt, quan trọng nhất là cầu Đa Nhim; làng Dran tan nát, nghe nói 65 người Việt và 2 người Pháp chết.",
+     "do_chac": "cao"
+    }
+   ]
+  }
+ ]
+}

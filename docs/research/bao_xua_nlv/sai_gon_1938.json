@@ -1,0 +1,30 @@
+{
+ "ten_bao": "Sài Gòn",
+ "nam_bao": 1938,
+ "nguon": "Thư viện báo chí số – Thư viện Quốc gia Việt Nam (baochi.nlv.gov.vn)",
+ "ngay_kiem": "2026-12-02",
+ "ghi_chu": "Trích theo bản OCR của thư viện, em đã sửa lỗi nhận dạng chữ rõ ràng nhưng giữ chính tả gốc (Quốc ngữ cũ). Chỗ OCR hỏng hoặc chưa rõ vị trí ngày nay thì do_chac = \"chưa chắc\".",
+ "so_bao": [
+  {
+   "ngay": "1938-04-27",
+   "so_bao": "Số 1374",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19380427",
+   "facts": [
+    {
+     "noi": "Trại chăn nuôi Cam Ly và Đankia",
+     "nam": 1938,
+     "ten_bao": "Sài Gòn",
+     "so_bao": "Số 1374",
+     "ngay": "1938-04-27",
+     "trang": 3,
+     "tieu_de_bai": "Việc nước nhà",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19380427.2.13",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19380427.1.3",
+     "trich": "Đã đến Dalat, thì hai tiếng Cam-ly và Dankia, không bao giờ rời ra khỏi óc tưởng-tượng của du-khách. Ai ai cũng muốn đến hai sở nầy để coi cho biết các giống bò, giống trừu",
+     "dien_giai": "Trước 1938 du khách lên Đà Lạt hay ghé hai trại chăn nuôi Cam Ly và Đankia xem bò, cừu giống tốt, cách vắt sữa, làm phô mai; lễ Phục sinh 1938 hai trại không cho khách vào nữa. Người viết cũng than khách đông, thiếu chỗ ngủ.",
+     "do_chac": "cao"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "ten_bao": "Tiếng dân",
+ "nam_bao": 1938,
+ "nguon": "Thư viện báo chí số – Thư viện Quốc gia Việt Nam (baochi.nlv.gov.vn)",
+ "ngay_kiem": "2026-12-02",
+ "ghi_chu": "Trích theo bản OCR của thư viện, em đã sửa lỗi nhận dạng chữ rõ ràng nhưng giữ chính tả gốc (Quốc ngữ cũ). Chỗ OCR hỏng hoặc chưa rõ vị trí ngày nay thì do_chac = \"chưa chắc\".",
+ "so_bao": [
+  {
+   "ngay": "1938-09-10",
+   "so_bao": "Số 1254",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RcT19380910",
+   "facts": [
+    {
+     "noi": "Đồi chè Cầu Đất (sở chè Entrerays)",
+     "nam": 1938,
+     "ten_bao": "Tiếng dân",
+     "so_bao": "Số 1254",
+     "ngay": "1938-09-10",
+     "trang": 1,
+     "tieu_de_bai": "1.600 cu li ở sở chè tại Dalat làm reo",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RcT19380910.2.5",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RcT19380910.1.1",
+     "trich": "gần 1.600 người cu-li ở hãng chè Entrerays (Société des Plantations de thé à Entrerays) ở cách Dalat 22 cây số",
+     "dien_giai": "Năm 1938 sở chè Entrerays (Cầu Đất), cách Đà Lạt 22 km, có khoảng 1.600 phu; ngày 3/9/1938 họ nghỉ việc đòi tăng lương theo giá sinh hoạt đắt đỏ ở Đà Lạt.",
+     "do_chac": "cao"
+    }
+   ]
+  }
+ ]
+}

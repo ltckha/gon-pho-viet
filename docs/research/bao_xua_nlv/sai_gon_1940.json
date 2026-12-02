@@ -1,0 +1,65 @@
+{
+ "ten_bao": "Sài Gòn",
+ "nam_bao": 1940,
+ "nguon": "Thư viện báo chí số – Thư viện Quốc gia Việt Nam (baochi.nlv.gov.vn)",
+ "ngay_kiem": "2026-12-02",
+ "ghi_chu": "Trích theo bản OCR của thư viện, em đã sửa lỗi nhận dạng chữ rõ ràng nhưng giữ chính tả gốc (Quốc ngữ cũ). Chỗ OCR hỏng hoặc chưa rõ vị trí ngày nay thì do_chac = \"chưa chắc\".",
+ "so_bao": [
+  {
+   "ngay": "1940-04-04",
+   "so_bao": "Số 14341",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19400404",
+   "facts": [
+    {
+     "noi": "Hồ Xuân Hương – lễ Phục sinh",
+     "nam": 1940,
+     "ten_bao": "Sài Gòn",
+     "so_bao": "Số 14341",
+     "ngay": "1940-04-04",
+     "trang": 2,
+     "tieu_de_bai": "Việc nước nhà",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19400404.2.8",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19400404.1.2",
+     "trich": "Lễ Pâques năm nay các cuộc chơi như đua thuyền, xe máy, leo cột, thả vịt đều giảm … hồ Dalat thường hay quyến rũ khách tu mi hai năm một lần, từ mười năm trước.",
+     "dien_giai": "Mùa Phục sinh ở Đà Lạt có đua thuyền, đua xe máy, leo cột, thả vịt trên hồ. Năm 1940 bớt trò chơi vì dân đồn 'hồ hai năm bắt một người': từ 1929 đã 5 người chết dịp Phục sinh (người giữ cống bị nước hút, người chèo ghe bắt vịt, người lính đua thuyền…).",
+     "do_chac": "cao"
+    },
+    {
+     "noi": "Hồ Xuân Hương – cống xả nước",
+     "nam": 1929,
+     "ten_bao": "Sài Gòn",
+     "so_bao": "Số 14341",
+     "ngay": "1940-04-04",
+     "trang": 2,
+     "tieu_de_bai": "Việc nước nhà",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19400404.2.8",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19400404.1.2",
+     "trich": "vào năm 1929, một người giữ cống muốn xả cho mực nước thấp xuống bị trợt chân nên nước rút ngay vào lỗ cống",
+     "dien_giai": "Năm 1929 hồ Đà Lạt đã có cống xả điều chỉnh mực nước, có người giữ cống; mùa Phục sinh năm ấy người giữ cống trượt chân chết đuối.",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ngay": "1940-08-28",
+   "so_bao": "Số 14463",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19400828",
+   "facts": [
+    {
+     "noi": "Đà Lạt (chung) – điện ảnh",
+     "nam": 1940,
+     "ten_bao": "Sài Gòn",
+     "so_bao": "Số 14463",
+     "ngay": "1940-08-28",
+     "trang": 3,
+     "tieu_de_bai": "Đà Lạt... kinh đô chiếu bóng tương lai của Đông Dương (Tiếp theo và hết)",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19400828.2.16",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19400828.1.3",
+     "trich": "Vậy thì trong xứ Đông dương chỗ nào người ta có thể sản phim được ? Đalat.",
+     "dien_giai": "Năm 1940 một cây bút báo Sài Gòn đề nghị lấy Đà Lạt làm 'kinh đô điện ảnh' Đông Dương vì khí hậu mát giữ được phim, đồi rộng hàng ngàn mẫu, có núi Lang Biang cao ~2.200 m làm cảnh.",
+     "do_chac": "cao"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "ten_bao": "Lao Động",
+ "nam_bao": 1979,
+ "nguon": "Thư viện báo chí số – Thư viện Quốc gia Việt Nam (baochi.nlv.gov.vn)",
+ "ngay_kiem": "2026-12-02",
+ "ghi_chu": "Trích theo bản OCR của thư viện, em đã sửa lỗi nhận dạng chữ rõ ràng nhưng giữ chính tả gốc (Quốc ngữ cũ). Chỗ OCR hỏng hoặc chưa rõ vị trí ngày nay thì do_chac = \"chưa chắc\".",
+ "so_bao": [
+  {
+   "ngay": "1979-01-25",
+   "so_bao": "Số 2958",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qio19790125",
+   "facts": [
+    {
+     "noi": "Đà Lạt (chung) – địa chất",
+     "nam": 1979,
+     "ten_bao": "Lao Động",
+     "so_bao": "Số 2958",
+     "ngay": "1979-01-25",
+     "trang": 7,
+     "tieu_de_bai": "Cúc đá Đà Lạt",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qio19790125.2.9",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qio19790125.1.7",
+     "trich": "Với việc phát hiện « cúc đá » vùng Đà Lạt được định tuổi chính xác là Trung Sinh đại (Jura).",
+     "dien_giai": "Năm 1979 đoàn địa chất 500 (Nguyễn Xuân Bao, đội của kỹ sư Tạ Hoàng Trinh) tìm được hoá thạch 'cúc đá' (cúc đá là động vật, không phải hoa) trong đá vùng Đà Lạt, xác định đất đá ở đây thuộc kỷ Jura chứ không cổ như bản đồ Pháp ghi.",
+     "do_chac": "cao"
+    },
+    {
+     "noi": "Đà Lạt (chung) – hoa",
+     "nam": 1979,
+     "ten_bao": "Lao Động",
+     "so_bao": "Số 2958",
+     "ngay": "1979-01-25",
+     "trang": 7,
+     "tieu_de_bai": "Cúc đá Đà Lạt",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qio19790125.2.9",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qio19790125.1.7",
+     "trich": "Vào dịp Tết này hoa Đà Lạt thường lên ô tô, máy bay về Sài Gòn, ra Huế, ra Hà Nội",
+     "dien_giai": "Cuối thập niên 1970 hoa Đà Lạt (hồng hàng chục thứ, lay-ơn nhiều màu, phong lan) đã được chở bằng ô tô, máy bay đi Sài Gòn, Huế, Hà Nội dịp Tết.",
+     "do_chac": "cao"
+    }
+   ]
+  }
+ ]
+}

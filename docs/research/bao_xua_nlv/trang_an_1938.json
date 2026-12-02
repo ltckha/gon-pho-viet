@@ -1,0 +1,275 @@
+{
+ "ten_bao": "Tràng An báo",
+ "nam_bao": 1938,
+ "nguon": "Thư viện báo chí số – Thư viện Quốc gia Việt Nam (baochi.nlv.gov.vn)",
+ "ngay_kiem": "2026-12-02",
+ "ghi_chu": "Trích theo bản OCR của thư viện, em đã sửa lỗi nhận dạng chữ rõ ràng nhưng giữ chính tả gốc (Quốc ngữ cũ). Chỗ OCR hỏng hoặc chưa rõ vị trí ngày nay thì do_chac = \"chưa chắc\".",
+ "so_bao": [
+  {
+   "ngay": "1938-05-06",
+   "so_bao": "Số 318",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380506",
+   "facts": [
+    {
+     "noi": "Đà Lạt (chung) – lộ trình chạy bộ 1938",
+     "nam": 1938,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 318",
+     "ngay": "1938-05-06",
+     "trang": 3,
+     "tieu_de_bai": "Việc trong nước",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380506.2.17",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380506.1.3",
+     "trich": "Sân vận động của hội Sẹc Annam (ở bờ hồ). Sở Kho bạc. Phố Yersin, Phố Champoudry. Suối-cát Nam-thiên, sau Petit Lycée. Xóm Lò-gạch … Rẽ ngang đường cầu-quẹo",
+     "dien_giai": "Ngày 8/5/1938 hội Cercle Annamite tổ chức 'Giải quán quân Đà Lạt' chạy bộ 7 km. Lộ trình cho thấy tên gọi dân gian lúc ấy: sân vận động hội người Việt ở bờ hồ, Kho bạc, phố Yersin, phố Champoudry, Suối Cát Nam Thiên sau Petit Lycée, xóm Lò Gạch (rẽ từ đường lên Cam Ly), Nhà thương, đường Cầu Quẹo, dốc nhà giảng Tin Lành, phố chợ, cầu Ông Đạo, hội quán Tây.",
+     "do_chac": "cao"
+    },
+    {
+     "noi": "Cầu Ông Đạo",
+     "nam": 1938,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 318",
+     "ngay": "1938-05-06",
+     "trang": 3,
+     "tieu_de_bai": "Việc trong nước",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380506.2.17",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380506.1.3",
+     "trich": "Qua phố chợ. Qua cầu ông Đạo. Qua nhà Sẹc tây.",
+     "dien_giai": "Năm 1938 tên 'cầu Ông Đạo' đã được dùng (cầu gần chợ, trên lộ trình từ phố chợ về phía bờ hồ).",
+     "do_chac": "cao"
+    },
+    {
+     "noi": "Dốc Nhà Làng / dốc nhà giảng Tin Lành",
+     "nam": 1938,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 318",
+     "ngay": "1938-05-06",
+     "trang": 3,
+     "tieu_de_bai": "Việc trong nước",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380506.2.17",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380506.1.3",
+     "trich": "Rẽ ngang đường cầu-quẹo, Leo lên dốc nhà giảng Tin-lành",
+     "dien_giai": "Năm 1938 có 'dốc nhà giảng Tin Lành' (nhà thờ Tin Lành Đà Lạt) nối từ đường Cầu Quẹo lên trước khi tới phố chợ.",
+     "do_chac": "chưa chắc"
+    }
+   ]
+  },
+  {
+   "ngay": "1938-05-20",
+   "so_bao": "Số 322",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380520",
+   "facts": [
+    {
+     "noi": "Dinh II (Dinh Toàn quyền)",
+     "nam": 1938,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 322",
+     "ngay": "1938-05-20",
+     "trang": 2,
+     "tieu_de_bai": "Tin kinh đô",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380520.2.11",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380520.1.2",
+     "trich": "được sở công chánh cử vào Dalat để đắp những bức bằng thạch cao ở biệt thự quan Toàn quyền tại đấy",
+     "dien_giai": "Tháng 5/1938 ông Lê Tiến Phúc (tốt nghiệp ban điêu khắc trường Mỹ thuật) đang được sở Công chánh cử vào Đà Lạt đắp phù điêu thạch cao ở biệt thự Toàn quyền (nay Dinh II); ông mất trong tai nạn tàu hoả gần Đà Lạt.",
+     "do_chac": "chưa chắc"
+    },
+    {
+     "noi": "Ga Đà Lạt",
+     "nam": 1938,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 322",
+     "ngay": "1938-05-20",
+     "trang": 1,
+     "tieu_de_bai": "Tường thuật: Tai nạn xe lửa rất ghê gớm ở Đà Lạt",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380520.2.6",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380520.1.1",
+     "trich": "đúng 7 giờ 35 mỗi bữa có một chuyến xe lửa chạy ở Dalat về Tourcham để đưa bộ hành sang xe về Saigon hoặc ra Bắc",
+     "dien_giai": "Năm 1938 mỗi tối 7 giờ 35 có chuyến tàu từ Đà Lạt xuống Tháp Chàm nối với tàu đi Sài Gòn hoặc ra Bắc; nhiều khách là người Nam Kỳ lên lập nghiệp ở Đà Lạt.",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ngay": "1938-06-10",
+   "so_bao": "Số 328",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380610",
+   "facts": [
+    {
+     "noi": "Đà Lạt (chung) – Đốc lý Auger 1934–1938",
+     "nam": 1938,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 328",
+     "ngay": "1938-06-10",
+     "trang": 3,
+     "tieu_de_bai": "Việc trong nước",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380610.2.16",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380610.1.3",
+     "trich": "mở mang thành phố Dalat, làm Chợ, làm nhà Ga, mở thêm nhiều đường sá … xin cho xe lửa chạy hàng ngày lên Dalat, mở thêm làng xã và làm nhà thương",
+     "dien_giai": "Tháng 6/1938 quan lại người Việt ở Đà Lạt tiễn Đốc lý Auger (nhậm chức từ 7/1934) tại rạp Eden-Cinéma, kể công: mở mang thành phố, làm chợ, làm nhà ga, mở đường (có đường Đà Lạt – Ban Mê Thuột), xin tàu chạy hằng ngày, lập thêm làng, làm nhà thương. Người Pháp tiễn ông tại khách sạn Hôtel du Parc với hơn 150 người.",
+     "do_chac": "cao"
+    },
+    {
+     "noi": "Rạp Eden-Cinéma Đà Lạt",
+     "nam": 1938,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 328",
+     "ngay": "1938-06-10",
+     "trang": 3,
+     "tieu_de_bai": "Việc trong nước",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380610.2.16",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380610.1.3",
+     "trich": "cùng nhau thiết tiệc rất long trọng để đãi … tại Eden-Cinéma de Dalat chiều ngày thứ bảy 4 vừa rồi",
+     "dien_giai": "Năm 1938 Đà Lạt đã có rạp Eden-Cinéma, nơi đủ rộng để đặt tiệc lớn.",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ngay": "1938-10-14",
+   "so_bao": "Số 364",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381014",
+   "facts": [
+    {
+     "noi": "Làng hoa Hà Đông (nay khu Vạn Thành – Hà Đông)",
+     "nam": 1938,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 364",
+     "ngay": "1938-10-14",
+     "trang": 1,
+     "tieu_de_bai": "Đức hoàng hậu ngự lãm nơi trồng hoa ở Đà Lạt",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381014.2.4",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381014.1.1",
+     "trich": "Quê quán họ ở Hà Đông, quan võ Hiển Hoàng-trọng-Phu đã đem họ vào đây để chuyên lo về việc trồng trỉa các thứ hoa quí.",
+     "dien_giai": "Năm 1938 Nam Phương hoàng hậu đến xem nơi trồng hoa ở Đà Lạt của những người thợ hoa quê Hà Đông (từng trồng hoa ở Yên Phụ, Hà Nội), do Tổng đốc Hoàng Trọng Phu đưa vào. Bà khen và thưởng tiền; báo đoán nghề trồng hoa sẽ thành nghề mới. Hiệu hoa Vạn Hoa Bình ở Huế đã bán hoa Đà Lạt.",
+     "do_chac": "cao"
+    },
+    {
+     "noi": "Làng hoa Hà Đông (nay khu Vạn Thành – Hà Đông)",
+     "nam": 1938,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 364",
+     "ngay": "1938-10-14",
+     "trang": 1,
+     "tieu_de_bai": "Đức hoàng hậu ngự lãm nơi trồng hoa ở Đà Lạt",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381014.2.4",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381014.1.1",
+     "trich": "người ta tin chắc rằng nghề trồng hoa sẽ là một kỷ nghệ mới của nước nhà. Vạn Hoa Bình, nhà bán hoa ở Huế, cũng đã thấy bán một đôi thứ hoa có ở Dalat.",
+     "dien_giai": "Ngay từ 1938 hoa Đà Lạt đã được chở ra bán ở Huế (hiệu Vạn Hoa Bình).",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ngay": "1938-10-18",
+   "so_bao": "Số 365",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381018",
+   "facts": [
+    {
+     "noi": "Làng hoa Hà Đông (nay khu Vạn Thành – Hà Đông)",
+     "nam": 1938,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 365",
+     "ngay": "1938-10-18",
+     "trang": 1,
+     "tieu_de_bai": "Ngài Nam Phương hoàng hậu đối với dân Bắc Kỳ di cư vào Đà Lạt",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381018.2.6",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381018.1.1",
+     "trich": "đi thăm viếng một bọn dân Bắc-kỳ, Hà đông, làng Nghi tàm, mới di-cư lên ở Dalat được ít tháng nay để tìm cách sinh nhai bằng nghề trồng bông và trồng rau",
+     "dien_giai": "Chiều rằm tháng Tám (8/10/1938) Nam Phương hoàng hậu đến thăm nhóm dân Bắc Kỳ gốc làng Nghi Tàm (Hà Đông) mới lên Đà Lạt vài tháng để trồng hoa, trồng rau. Xe đi qua dinh quản đạo, qua phía chợ, rẽ xuống 'làng Bắc Kỳ mới lập'; bà lội bùn qua các vườn mới khai phá, vào nhà tranh vách đất, cho tiền ăn Tết Trung thu.",
+     "do_chac": "cao"
+    },
+    {
+     "noi": "Làng hoa Hà Đông (nay khu Vạn Thành – Hà Đông)",
+     "nam": 1938,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 365",
+     "ngay": "1938-10-18",
+     "trang": 1,
+     "tieu_de_bai": "Ngài Nam Phương hoàng hậu đối với dân Bắc Kỳ di cư vào Đà Lạt",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381018.2.6",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381018.1.1",
+     "trich": "Nghe nói bọn dân này do quan võ hiển Hoàng-trọng-Phu cho tiền và gửi với quan Quản đạo và sau này sẽ có dân Hà đông vào Dalat nhiều nữa",
+     "dien_giai": "Nhóm dân Hà Đông đầu tiên lên Đà Lạt năm 1938 do Tổng đốc Hoàng Trọng Phu cấp tiền, gửi gắm quản đạo; báo dự đoán sẽ còn nhiều người Hà Đông vào nữa.",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ngay": "1938-11-29",
+   "so_bao": "Số 376",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381129",
+   "facts": [
+    {
+     "noi": "Ga Đà Lạt",
+     "nam": 1938,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 376",
+     "ngay": "1938-11-29",
+     "trang": 2,
+     "tieu_de_bai": "Chuyện đó đây",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381129.2.12",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381129.1.2",
+     "trich": "Nhà Ga Dalat vừa mới cất xong là một cái Ga đẹp nhất trong cõi Đông-dương … Kiểu nhà chính tay ông Kiến trúc Sư Revéron vẽ lấy.",
+     "dien_giai": "Cuối tháng 11/1938 nhà ga Đà Lạt vừa xây xong, báo gọi là ga đẹp nhất Đông Dương, do kiến trúc sư Revéron vẽ; ngày khánh thành dự kiến do vua Bảo Đại và Toàn quyền Brévié chủ trì.",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ngay": "1938-12-02",
+   "so_bao": "Số 377",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381202",
+   "facts": [
+    {
+     "noi": "Hồ Xuân Hương – Thuỷ Tạ (La Grenouillère)",
+     "nam": 1938,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 377",
+     "ngay": "1938-12-02",
+     "trang": 2,
+     "tieu_de_bai": "Lễ khắm tháng công chúa Phương Liên và lễ trường hy khánh tiết tại Dalat",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381202.2.11",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381202.1.2",
+     "trich": "8 giờ tối — Thắp đèn điện ở Grenouillère — Thả đèn ngũ sắc ở hồ Dalat … 4 giờ chiều — Đua ngựa vòng xung quanh bờ hồ",
+     "dien_giai": "Lễ mừng đầy tháng công chúa Phương Liên (2–5/12/1938) ở Đà Lạt: đua xe máy ba vòng bờ hồ, thắp đèn điện ở nhà hàng Grenouillère (nay Thuỷ Tạ), thả đèn ngũ sắc trên hồ, chạy bộ và đua ngựa quanh bờ hồ.",
+     "do_chac": "cao"
+    },
+    {
+     "noi": "Ấp Đa Lợi (xóm người Việt ở Đà Lạt)",
+     "nam": 1938,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 377",
+     "ngay": "1938-12-02",
+     "trang": 2,
+     "tieu_de_bai": "Lễ khắm tháng công chúa Phương Liên và lễ trường hy khánh tiết tại Dalat",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381202.2.11",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381202.1.2",
+     "trich": "Đi từ ấp Đa lợi tới garage Martinèche, Vườn lầu Ngài Ngự và trở về Đa lợi … Các cuộc chơi ấp Đa lợi: Bài chòi, Trèo cột, Bắt vịt, Đánh đu, Đá gà",
+     "dien_giai": "Tháng 12/1938 ấp Đa Lợi là nơi tổ chức trò chơi dân gian (bài chòi, trèo cột, bắt vịt, đánh đu, đá gà) và rước đèn, người dân tộc rước đuốc từ ấp tới garage Martinèche, vườn lầu vua (biệt điện) rồi về lại ấp. Vị trí ấp Đa Lợi ngày nay cần dò thêm.",
+     "do_chac": "chưa chắc"
+    }
+   ]
+  },
+  {
+   "ngay": "1938-12-09",
+   "so_bao": "Số 379",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381209",
+   "facts": [
+    {
+     "noi": "Ga Đà Lạt",
+     "nam": 1938,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 379",
+     "ngay": "1938-12-09",
+     "trang": 2,
+     "tieu_de_bai": "Tin kinh đô",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381209.2.8",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381209.1.2",
+     "trich": "quan Khâm sứ Graffeuil đã chủ tọa các lễ khánh thành … nhà ga Dalat, cầu Danhim và cầu Krong-pha gần Bellevue. Nhà ga Dalat là … một nhà ga đẹp nhứt Đông dương",
+     "dien_giai": "Hạ tuần tháng 11/1938 Khâm sứ Graffeuil khánh thành nhà ga Đà Lạt (báo gọi là 'nhà ga đẹp nhất Đông Dương'), cùng cầu Đa Nhim và cầu Krongpha gần Bellevue trên đường lên Đà Lạt. Dịp này nhiều người được thưởng huy chương, trong đó có ông Moncet (chánh sở Kiến trúc Đà Lạt), kiến trúc sư Phạm Khánh Chu, nhà thầu Võ Đình Dung.",
+     "do_chac": "cao"
+    }
+   ]
+  }
+ ]
+}

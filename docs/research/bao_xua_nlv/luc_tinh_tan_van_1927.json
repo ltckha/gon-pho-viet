@@ -1,0 +1,30 @@
+{
+ "ten_bao": "Lục Tỉnh Tân Văn",
+ "nam_bao": 1927,
+ "nguon": "Thư viện báo chí số – Thư viện Quốc gia Việt Nam (baochi.nlv.gov.vn)",
+ "ngay_kiem": "2026-12-02",
+ "ghi_chu": "Trích theo bản OCR của thư viện, em đã sửa lỗi nhận dạng chữ rõ ràng nhưng giữ chính tả gốc (Quốc ngữ cũ). Chỗ OCR hỏng hoặc chưa rõ vị trí ngày nay thì do_chac = \"chưa chắc\".",
+ "so_bao": [
+  {
+   "ngay": "1927-01-22",
+   "so_bao": "Số 2530",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RcX19270122",
+   "facts": [
+    {
+     "noi": "Đường sắt răng cưa Phan Rang – Đà Lạt (đoạn Krongpha – Bellevue, nay đèo Ngoạn Mục)",
+     "nam": 1927,
+     "ten_bao": "Lục Tỉnh Tân Văn",
+     "so_bao": "Số 2530",
+     "ngay": "1927-01-22",
+     "trang": 1,
+     "tieu_de_bai": "Lễ Khánh-thành Đường xe lửa lên núi Đà-Lạt",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RcX19270122.2.10",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RcX19270122.1.1",
+     "trich": "Ngày 19 janvier đây mới làm lễ Khánh-thành cái quãng đường thiết-lộ từ Krompha lên Bellevue",
+     "dien_giai": "Ngày 19/1/1927 khánh thành đoạn đường sắt từ Krongpha lên Bellevue, đoạn leo núi khó nhất trên tuyến lên Đà Lạt (đoạn có răng cưa).",
+     "do_chac": "cao"
+    }
+   ]
+  }
+ ]
+}

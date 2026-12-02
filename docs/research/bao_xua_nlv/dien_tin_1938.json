@@ -1,0 +1,51 @@
+{
+ "ten_bao": "Điễn tín",
+ "nam_bao": 1938,
+ "nguon": "Thư viện báo chí số – Thư viện Quốc gia Việt Nam (baochi.nlv.gov.vn)",
+ "ngay_kiem": "2026-12-02",
+ "ghi_chu": "Trích theo bản OCR của thư viện, em đã sửa lỗi nhận dạng chữ rõ ràng nhưng giữ chính tả gốc (Quốc ngữ cũ). Chỗ OCR hỏng hoặc chưa rõ vị trí ngày nay thì do_chac = \"chưa chắc\".",
+ "so_bao": [
+  {
+   "ngay": "1938-04-26",
+   "so_bao": "Số 974",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19380426",
+   "facts": [
+    {
+     "noi": "Thác Cam Ly; thác Pongour và Gougah",
+     "nam": 1938,
+     "ten_bao": "Điễn tín",
+     "so_bao": "Số 974",
+     "ngay": "1938-04-26",
+     "trang": 4,
+     "tieu_de_bai": "Cuộc du-lịch ở Dalat trong dịp lễ Pâques của các giáo viên",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19380426.2.18",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19380426.1.4",
+     "trich": "Ngày sau đi bộ viếng thác Camly, chụp ảnh … định đi xem thác Bongour và Gougah bằng xe hơi",
+     "dien_giai": "Lễ Phục sinh 1938 đoàn 60 giáo viên Nam Kỳ đi tàu lên Đà Lạt (đi tối thứ Bảy, tới 3 giờ rưỡi chiều Chủ nhật, có toa riêng), ngủ ở trường, đi bộ xem thác Cam Ly, cưỡi ngựa vòng 'tour de chasse' qua rừng thông, đi xe xem thác Pongour, Gougah.",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ngay": "1938-07-22",
+   "so_bao": "Số 1050",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19380722",
+   "facts": [
+    {
+     "noi": "Hội quán Cercle Annamite Dalat (hội người Việt ở Đà Lạt)",
+     "nam": 1938,
+     "ten_bao": "Điễn tín",
+     "so_bao": "Số 1050",
+     "ngay": "1938-07-22",
+     "trang": 7,
+     "tieu_de_bai": "Sự hoạt động của Cercle Annamite Dalat",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19380722.2.32",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19380722.1.7",
+     "trich": "Nhân lễ 14 juillet hội Cercle Annamite Dalat có tổ chức một giải quán quân ping-pong … Cái Coupe bằng đồng xanh … do hiệu « Dalat-photo » tặng",
+     "dien_giai": "Năm 1938 hội Cercle Annamite Dalat (câu lạc bộ người Việt) tổ chức giải bóng bàn 23 đấu thủ, cúp do hiệu ảnh 'Dalat-photo' tặng; tối 18/7 mời ông Nguyễn Xuân Lữ nói chuyện về giáo dục, gia đình cho hơn 200 người nghe tại hội quán tạm.",
+     "do_chac": "cao"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "ten_bao": "Tràng An báo",
+ "nam_bao": 1942,
+ "nguon": "Thư viện báo chí số – Thư viện Quốc gia Việt Nam (baochi.nlv.gov.vn)",
+ "ngay_kiem": "2026-12-02",
+ "ghi_chu": "Trích theo bản OCR của thư viện, em đã sửa lỗi nhận dạng chữ rõ ràng nhưng giữ chính tả gốc (Quốc ngữ cũ). Chỗ OCR hỏng hoặc chưa rõ vị trí ngày nay thì do_chac = \"chưa chắc\".",
+ "so_bao": [
+  {
+   "ngay": "1942-04-28",
+   "so_bao": "Số 9",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19420428",
+   "facts": [
+    {
+     "noi": "Chợ Đà Lạt cũ (nay Khu Hoà Bình) – đời sống",
+     "nam": 1942,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 9",
+     "ngay": "1942-04-28",
+     "trang": 2,
+     "tieu_de_bai": "Vấn đề gạo ở Đà lạt",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19420428.2.12",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19420428.1.2",
+     "trich": "thợ mộc, thợ nề, cu li, thợ đất, lũ lượt về thăm xứ sở … thấy đâu đâu gạo cũng mắc hơn Dalat mà lại rất khó mua",
+     "dien_giai": "Đầu năm 1942 Đà Lạt đang xây nhiều biệt thự nên thợ mộc, thợ nề, phu đất dễ kiếm việc; tin đồn 'sống dễ ở Đà Lạt' kéo nhiều người lên, cộng thiếu toa tàu chở gạo nên sau Tết gạo khan, chính quyền phải chia gạo bán theo đầu người.",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ngay": "1942-07-25",
+   "so_bao": "Số 40",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19420725",
+   "facts": [
+    {
+     "noi": "Hồ Ankroët – đường Đà Lạt – Ankroët",
+     "nam": 1942,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 40",
+     "ngay": "1942-07-25",
+     "trang": 2,
+     "tieu_de_bai": "Tin Đông Dương",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19420725.2.9",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19420725.1.2",
+     "trich": "con đường mới nầy rút ngắn con đường cũ Ankroet 8 cây số và sẽ làm dễ dàng sự chuyên chở vật liệu để xây cái đập và nhà máy thủy điện Ankroet",
+     "dien_giai": "Ngày 23/7/1942 Toàn quyền Decoux xem con đường mới Đà Lạt – Ankroët, ngắn hơn đường cũ 8 km, mở để chở vật liệu xây đập và nhà máy thuỷ điện Ankroët. Cùng ngày ông tiếp ông Abadie, hội trưởng hội Golf Dalat.",
+     "do_chac": "cao"
+    },
+    {
+     "noi": "Sân golf Đà Lạt (Dalat Palace Golf)",
+     "nam": 1942,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 40",
+     "ngay": "1942-07-25",
+     "trang": 2,
+     "tieu_de_bai": "Tin Đông Dương",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19420725.2.9",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19420725.1.2",
+     "trich": "quan Thủy-sư Đô-đốc DECOUX đã tiếp kiến ông Abadie, hội-trưởng hội Golf Dalat",
+     "dien_giai": "Năm 1942 Đà Lạt đã có hội Golf Dalat (hội trưởng Abadie).",
+     "do_chac": "cao"
+    }
+   ]
+  }
+ ]
+}

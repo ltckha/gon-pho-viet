@@ -1,0 +1,149 @@
+{
+ "ten_bao": "Tràng An báo",
+ "nam_bao": 1936,
+ "nguon": "Thư viện báo chí số – Thư viện Quốc gia Việt Nam (baochi.nlv.gov.vn)",
+ "ngay_kiem": "2026-12-02",
+ "ghi_chu": "Trích theo bản OCR của thư viện, em đã sửa lỗi nhận dạng chữ rõ ràng nhưng giữ chính tả gốc (Quốc ngữ cũ). Chỗ OCR hỏng hoặc chưa rõ vị trí ngày nay thì do_chac = \"chưa chắc\".",
+ "so_bao": [
+  {
+   "ngay": "1936-10-27",
+   "so_bao": "Số 168",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361027",
+   "facts": [
+    {
+     "noi": "Trường Sơ học Pháp – Việt Đà Lạt",
+     "nam": 1936,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 168",
+     "ngay": "1936-10-27",
+     "trang": 1,
+     "tieu_de_bai": "Hoàng Hậu Nam Phương ngự viếng trường Mọi M'Lon (Haut-Donnai)",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361027.2.2",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361027.1.1",
+     "trich": "Sau khi ngự viếng trường Sơ học Pháp-việt Dalat, ngày thứ bảy 17 octobre 1936 Hoàng-hậu Nam-Phương cũng không quên trường Mọi M'Lon.",
+     "dien_giai": "Ngày 17/10/1936 Nam Phương hoàng hậu thăm trường Sơ học Pháp – Việt Đà Lạt, rồi xuống trường nội trú cho trẻ dân tộc ở M'Lon (cách Đà Lạt 40 km trên đường đi Phan Rang, mở hơn 10 năm), xem múa, thăm nhà thương dân tộc gần đó.",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ngay": "1936-11-10",
+   "so_bao": "Số 172",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361110",
+   "facts": [
+    {
+     "noi": "Núi Lang Biang – rừng Manline, Khang Yang, Trạm Hành",
+     "nam": 1936,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 172",
+     "ngay": "1936-11-10",
+     "trang": 3,
+     "tieu_de_bai": "Việc trong nước",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361110.2.13",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361110.1.3",
+     "trich": "có hội-đồng đấu giá bán 16 khu rừng cấm về miền núi Langbian ở Manline, Khang-Yang và Trambo",
+     "dien_giai": "Ngày 4/12/1936 toà sứ Đà Lạt đấu giá khai thác 16 khu rừng cấm vùng núi Lang Biang ở Manline, Khang Yang và Trambo (Trạm Hành).",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ngay": "1936-11-14",
+   "so_bao": "Số 173",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361114",
+   "facts": [
+    {
+     "noi": "Ga Đà Lạt",
+     "nam": 1936,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 173",
+     "ngay": "1936-11-14",
+     "trang": 3,
+     "tieu_de_bai": "Việc trong nước",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361114.2.10",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361114.1.3",
+     "trich": "có hội đồng đấu giá làm nhà gare Dalat: 99.000$ và làm một cái nhà cho thuốc tại nhà thương Dalat: 13.000$",
+     "dien_giai": "Sáng 21/11/1936 sở Công chánh mở thầu xây nhà ga Đà Lạt, giá dự tính 99.000 đồng, cùng một nhà phát thuốc ở nhà thương Đà Lạt 13.000 đồng.",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ngay": "1936-11-20",
+   "so_bao": "Số 175",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361120",
+   "facts": [
+    {
+     "noi": "Hội Thể dục người Việt Lang Biang",
+     "nam": 1936,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 175",
+     "ngay": "1936-11-20",
+     "trang": 3,
+     "tieu_de_bai": "Việc trong nước",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361120.2.11",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361120.1.3",
+     "trich": "tại hội Thể dục Annam (Association Sportive des Annamites du Langbian) có tổ chức một buổi diễn thuyết",
+     "dien_giai": "Tối 10/11/1936 hội Thể dục người Việt ở Lang Biang (Association Sportive des Annamites du Langbian, hội trưởng Nguyễn Xuân Cán) tổ chức nói chuyện về lợi ích thể dục.",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ngay": "1936-12-08",
+   "so_bao": "Số 180",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361208",
+   "facts": [
+    {
+     "noi": "Trường Sơ học Pháp – Việt Đà Lạt",
+     "nam": 1936,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 180",
+     "ngay": "1936-12-08",
+     "trang": 3,
+     "tieu_de_bai": "Việc trong nước",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361208.2.14",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361208.1.3",
+     "trich": "Tại Dalat có bốn cái trường học cho người Pháp rất lớn … còn trường cho người Annam thì chỉ vỏn vẹn có 1 cái, chia ra làm 6 lớp rất chật hẹp",
+     "dien_giai": "Cuối năm 1936 Đà Lạt có bốn trường lớn cho người Pháp (Lycée Yersin – Grand Lycée, Petit Lycée, Pensionnat Notre-Dame du Langbian, Institution Nazareth) nhưng chỉ một trường cho người Việt, 6 lớp, gần 400 học trò; Đốc lý hứa làm thêm lớp và nếu có tiền sẽ xây trường nữ.",
+     "do_chac": "cao"
+    },
+    {
+     "noi": "Pensionnat Notre-Dame du Langbian (Couvent des Oiseaux) và Institution Nazareth",
+     "nam": 1936,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 180",
+     "ngay": "1936-12-08",
+     "trang": 3,
+     "tieu_de_bai": "Việc trong nước",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361208.2.14",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361208.1.3",
+     "trich": "Lycée Yersin (Grand Lycée), Lycée Yersin (Petit Lycée), Pensionnat Notre Dame du Langbian, Institution Nazareth",
+     "dien_giai": "Năm 1936 hai trường dòng ở Đà Lạt đã hoạt động: Pensionnat Notre-Dame du Langbian (tức trường Couvent des Oiseaux) và Institution Nazareth.",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ngay": "1936-12-15",
+   "so_bao": "Số 182",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361215",
+   "facts": [
+    {
+     "noi": "Đà Lạt (chung) – các xóm Cầu Quẹo, Trại Hầm, Suối Cát",
+     "nam": 1936,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 182",
+     "ngay": "1936-12-15",
+     "trang": 3,
+     "tieu_de_bai": "Việc trong nước",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361215.2.9",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361215.1.3",
+     "trich": "một người gác tại Chợ và một người gác cái sens-unique trước nhà Thờ. Các xóm khác trong thành phố như Cầu quẹo, Trại-Hầm, Suối-cát, thời không đời nào có người lính nào léo hánh tới",
+     "dien_giai": "Cuối năm 1936 cảnh sát Đà Lạt chỉ đủ người canh ở chợ và đoạn đường một chiều trước nhà thờ; các xóm Cầu Quẹo, Trại Hầm, Suối Cát không có lính tuần. (Ghi nhận tên các xóm người Việt lúc ấy.)",
+     "do_chac": "cao"
+    }
+   ]
+  }
+ ]
+}

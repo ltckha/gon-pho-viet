@@ -1,0 +1,44 @@
+{
+ "ten_bao": "Đông Pháp",
+ "nam_bao": 1931,
+ "nguon": "Thư viện báo chí số – Thư viện Quốc gia Việt Nam (baochi.nlv.gov.vn)",
+ "ngay_kiem": "2026-12-02",
+ "ghi_chu": "Trích theo bản OCR của thư viện, em đã sửa lỗi nhận dạng chữ rõ ràng nhưng giữ chính tả gốc (Quốc ngữ cũ). Chỗ OCR hỏng hoặc chưa rõ vị trí ngày nay thì do_chac = \"chưa chắc\".",
+ "so_bao": [
+  {
+   "ngay": "1931-04-09",
+   "so_bao": "Số 1356",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfT19310409",
+   "facts": [
+    {
+     "noi": "Đà Lạt (chung) – sa bàn 1931",
+     "nam": 1931,
+     "ten_bao": "Đông Pháp",
+     "so_bao": "Số 1356",
+     "ngay": "1931-04-09",
+     "trang": 3,
+     "tieu_de_bai": "Tại cuộc đấu-xảo thuộc-địa: Một bản đồ chạm nổi hình dung thành-phố Đa-lạt",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfT19310409.2.23",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfT19310409.1.3",
+     "trich": "Dùng 1 mặt váng thật mỏng hình chữ nhật, bề ngang 2m, bề dài 2m25 mà thâu phục nguyên hình thành phố Đa-lạt, bề ngang 5km, bề dài 5km500.",
+     "dien_giai": "Năm 1931 nhà đo đạc Malandain làm sa bàn nổi thành phố Đà Lạt (2 m × 2,25 m, thu cả vùng 5 × 5,5 km) bằng mạt cưa trộn xi măng, tô màu (núi đỏ nhạt, sông xanh, đường trắng, rừng thông xanh lục) để chở sang Hội chợ Thuộc địa Paris 1931.",
+     "do_chac": "cao"
+    },
+    {
+     "noi": "Đà Lạt (chung) – các công trình năm 1931",
+     "nam": 1931,
+     "ten_bao": "Đông Pháp",
+     "so_bao": "Số 1356",
+     "ngay": "1931-04-09",
+     "trang": 3,
+     "tieu_de_bai": "Tại cuộc đấu-xảo thuộc-địa: Một bản đồ chạm nổi hình dung thành-phố Đa-lạt",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfT19310409.2.23",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfT19310409.1.3",
+     "trich": "đại khách-sạn Langbian-Palace, đại khách-sạn Desanti, trường học Petit-Lycée, nhà-mát quan Toàn-quyền, tòa thị-sảnh (mairie), hồ nước Đa-lạt, thác Camly",
+     "dien_giai": "Danh sách công trình tiêu biểu Đà Lạt năm 1931 trên sa bàn: khách sạn Langbian Palace, khách sạn Desanti, trường Petit Lycée, nhà nghỉ của Toàn quyền, toà thị chính, hồ Đà Lạt, thác Cam Ly, trường Grand Lycée, nhà ga, và đường vòng đi săn (tour de chasse) quanh thành phố.",
+     "do_chac": "cao"
+    }
+   ]
+  }
+ ]
+}

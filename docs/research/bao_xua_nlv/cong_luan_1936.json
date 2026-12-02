@@ -1,0 +1,30 @@
+{
+ "ten_bao": "Công luận báo",
+ "nam_bao": 1936,
+ "nguon": "Thư viện báo chí số – Thư viện Quốc gia Việt Nam (baochi.nlv.gov.vn)",
+ "ngay_kiem": "2026-12-02",
+ "ghi_chu": "Trích theo bản OCR của thư viện, em đã sửa lỗi nhận dạng chữ rõ ràng nhưng giữ chính tả gốc (Quốc ngữ cũ). Chỗ OCR hỏng hoặc chưa rõ vị trí ngày nay thì do_chac = \"chưa chắc\".",
+ "so_bao": [
+  {
+   "ngay": "1936-11-17",
+   "so_bao": "Số 7278",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfY19361117",
+   "facts": [
+    {
+     "noi": "Khách sạn Hôtel d'Annam (Đà Lạt)",
+     "nam": 1936,
+     "ten_bao": "Công luận báo",
+     "so_bao": "Số 7278",
+     "ngay": "1936-11-17",
+     "trang": 4,
+     "tieu_de_bai": "Page 4 Advertisements Column 1",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfY19361117.2.19.1",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfY19361117.1.4",
+     "trich": "Ở Dalat chỉ có một mình Hôtel d'Annam của người Nam-kỳ chủ trương … Mỗi chuyến xe lửa có xe của Hôtel d'Annam đến tận Gare rước",
+     "dien_giai": "Năm 1936 Hôtel d'Annam (giám đốc François Sự, điện thoại số 86) quảng cáo là khách sạn duy nhất ở Đà Lạt do người Nam Kỳ làm chủ, nấu cả món Tây lẫn món ta, có xe ra ga đón mỗi chuyến tàu.",
+     "do_chac": "cao"
+    }
+   ]
+  }
+ ]
+}

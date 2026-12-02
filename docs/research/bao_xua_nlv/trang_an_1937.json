@@ -1,0 +1,226 @@
+{
+ "ten_bao": "Tràng An báo",
+ "nam_bao": 1937,
+ "nguon": "Thư viện báo chí số – Thư viện Quốc gia Việt Nam (baochi.nlv.gov.vn)",
+ "ngay_kiem": "2026-12-02",
+ "ghi_chu": "Trích theo bản OCR của thư viện, em đã sửa lỗi nhận dạng chữ rõ ràng nhưng giữ chính tả gốc (Quốc ngữ cũ). Chỗ OCR hỏng hoặc chưa rõ vị trí ngày nay thì do_chac = \"chưa chắc\".",
+ "so_bao": [
+  {
+   "ngay": "1937-01-02",
+   "so_bao": "Số 187",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370102",
+   "facts": [
+    {
+     "noi": "Đà Lạt (chung) – xe kéo, ngựa thuê",
+     "nam": 1937,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 187",
+     "ngay": "1937-01-02",
+     "trang": 3,
+     "tieu_de_bai": "Việc trong nước",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370102.2.13",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370102.1.3",
+     "trich": "Ai lên Dalat cũng phiền về nỗi ở Dalat nhà nước chưa định giá … lên xe kéo đi không hỏi giá trước thì chúng đòi tới giá 0$30",
+     "dien_giai": "Đầu năm 1937 khách lên Đà Lạt hay đi xe kéo và thuê ngựa cưỡi dạo; báo xin thành phố niêm yết giá vì xe kéo không hỏi trước thì bị đòi tới 3 hào.",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ngay": "1937-06-15",
+   "so_bao": "Số 229",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370615",
+   "facts": [
+    {
+     "noi": "Bellevue (đèo Ngoạn Mục) – ranh giới Phan Rang / Đà Lạt",
+     "nam": 1937,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 229",
+     "ngay": "1937-06-15",
+     "trang": 3,
+     "tieu_de_bai": "Việc trong nước",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370615.2.13",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370615.1.3",
+     "trich": "Quan Đốc-lý thành-phố Dalat và quan Quản-đạo có đi đón Ngài tại Bellevue, (địa giới giữa hai tỉnh Phan rang và Dalat)",
+     "dien_giai": "Năm 1937 Bellevue (đèo Ngoạn Mục) là ranh giới giữa tỉnh Phan Rang và Đà Lạt; quan chức Đà Lạt ra đó đón khách quý (Toàn quyền Brévié tới Đà Lạt 12 giờ 10 ngày 8/6/1937).",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ngay": "1937-07-06",
+   "so_bao": "Số 235",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370706",
+   "facts": [
+    {
+     "noi": "Chợ Đà Lạt cũ (nay Khu Hoà Bình)",
+     "nam": 1937,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 235",
+     "ngay": "1937-07-06",
+     "trang": 3,
+     "tieu_de_bai": "Việc trong nước",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370706.2.13",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370706.1.3",
+     "trich": "từ khi viên cò mới đổi tới đây thì giá thuế chợ lại bị tăng lên một cách gắt gao. Bạn hàng ai nấy cũng đều kêu rêu",
+     "dien_giai": "Giữa năm 1937 thuế chợ Đà Lạt bị viên thu thuế mới tăng gắt, tiểu thương kêu ca và định bỏ chợ ít lâu để phản đối.",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ngay": "1937-07-28",
+   "so_bao": "Số 143",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370728",
+   "facts": [
+    {
+     "noi": "Suối Cam Ly",
+     "nam": 1898,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 143",
+     "ngay": "1937-07-28",
+     "trang": 2,
+     "tieu_de_bai": "Đà Lạt, một tính \"ôn đới\" dưới vùng nhiệt đới",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370728.2.9",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370728.1.2",
+     "trich": "Tôi đóng « trại » ở suối Cam-ly. Có hai lều « tăng » một cái cho tôi và một cái cho các phu.",
+     "dien_giai": "Báo 1937 dẫn lời Léon Garnier, người trong phái bộ tìm đất lập Đà Lạt: trại đầu tiên dựng bên suối Cam Ly, chỉ hai lều vải, đêm lạnh, thú dữ rình quanh.",
+     "do_chac": "cao"
+    },
+    {
+     "noi": "Đà Lạt (chung)",
+     "nam": 1898,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 143",
+     "ngay": "1937-07-28",
+     "trang": 2,
+     "tieu_de_bai": "Đà Lạt, một tính \"ôn đới\" dưới vùng nhiệt đới",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370728.2.9",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370728.1.2",
+     "trich": "Ngày 1er novembre 1898, ông Canivey đưa số lính đó lên cho tôi.",
+     "dien_giai": "Theo lời Léon Garnier: ngày 1/11/1898 ông Canivey đưa lên 50 lính để dựng nhà; gạo phải thuê phu cõng từ đồng bằng lên, bảy ngày mới tới nơi.",
+     "do_chac": "cao"
+    },
+    {
+     "noi": "Đankia",
+     "nam": 1898,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 143",
+     "ngay": "1937-07-28",
+     "trang": 2,
+     "tieu_de_bai": "Đà Lạt, một tính \"ôn đới\" dưới vùng nhiệt đới",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370728.2.9",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370728.1.2",
+     "trich": "Từ Phanrang lên đến Dankia đi mất 5 ngày đường vất vả cực nhọc. Dankia vì lọt vào giữa một dãy núi cao hơn nên thường có sương mù buổi sáng",
+     "dien_giai": "Đi từ Phan Rang lên Đankia mất 5 ngày. Đankia hay có sương mù buổi sáng vì nằm lọt giữa núi, nên Đà Lạt (cao hơn) được chọn thay.",
+     "do_chac": "cao"
+    },
+    {
+     "noi": "Đường sắt răng cưa – các ga Bellevue, L'Arbre Broyé, Entrerays, Le Bosquet",
+     "nam": 1937,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 143",
+     "ngay": "1937-07-28",
+     "trang": 2,
+     "tieu_de_bai": "Đà Lạt, một tính \"ôn đới\" dưới vùng nhiệt đới",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370728.2.9",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370728.1.2",
+     "trich": "Đi qua « L'arbre Broyé », « Entrerays », « Le Bosquet » rồi, đến Dalat. … « L'arbre Broyé » là để kỷ-niệm một cái cây to",
+     "dien_giai": "Trên đường Phan Rang – Đà Lạt năm 1937: từ Krongpha lên Bellevue 23 km phải leo khoảng 700 m, có đường ray răng cưa; sau đó qua các ga L'Arbre Broyé (tên nhớ một cây to phải cưa từng khúc mới hạ được), Entrerays (Cầu Đất), Le Bosquet (Trại Mát) rồi tới Đà Lạt.",
+     "do_chac": "chưa chắc"
+    },
+    {
+     "noi": "Đà Lạt (chung)",
+     "nam": 1937,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 143",
+     "ngay": "1937-07-28",
+     "trang": 2,
+     "tieu_de_bai": "Đà Lạt, một tính \"ôn đới\" dưới vùng nhiệt đới",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370728.2.9",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370728.1.2",
+     "trich": "Nhờ ở sự kiên nhẫn của các ông Garnier, Outrey, Canivey, Guynet, Cunhac, ta mới có tỉnh Dalat xinh xắn đẹp đẽ ngày nay.",
+     "dien_giai": "Báo 1937 kể những người Pháp đầu tiên dựng Đà Lạt: Garnier, Outrey, Canivey, Guynet, Cunhac (Cunhac là công sứ đầu tiên, 1916).",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ngay": "1937-09-28",
+   "so_bao": "Số 259",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370928",
+   "facts": [
+    {
+     "noi": "Lăng Nguyễn Hữu Hào",
+     "nam": 1937,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 259",
+     "ngay": "1937-09-28",
+     "trang": 3,
+     "tieu_de_bai": "Tang lễ cụ Long mỹ quận công",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370928.2.13",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370928.1.3",
+     "trich": "Chiều hôm ấy đã đưa Linh-cữu ra Dalat an-táng. Hôm thứ hai vừa rồi, tại Dalat cử hành tang-lễ rất long-trọng. Đức Giám-mục Drapier … làm lễ cầu hồn tại Nhà-thờ.",
+     "dien_giai": "Tháng 9/1937 ông Nguyễn Hữu Hào (Long Mỹ quận công, cha Nam Phương hoàng hậu) mất; sau lễ ở nhà thờ Sài Gòn, linh cữu đưa lên Đà Lạt an táng; lễ cầu hồn ở nhà thờ Đà Lạt do Khâm sứ Toà Thánh Drapier cử hành, có Phạm Quỳnh và nhiều quan chức dự. Đây là gốc của lăng Nguyễn Hữu Hào ở Đà Lạt.",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ngay": "1937-10-01",
+   "so_bao": "Số 260",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19371001",
+   "facts": [
+    {
+     "noi": "Lăng Nguyễn Hữu Hào",
+     "nam": 1937,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 260",
+     "ngay": "1937-10-01",
+     "trang": 3,
+     "tieu_de_bai": "Việc trong nước",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19371001.2.12",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19371001.1.3",
+     "trich": "linh cữu đưa ra long xa để rước lên hòn núi phía trên Camly mà an táng",
+     "dien_giai": "Lễ an táng ông Nguyễn Hữu Hào (9/1937) ở Đà Lạt: khoảng 5.000 người đứng xem quanh nhà thờ, Place Saint-Nicolas và dọc đường Docteur Yersin; lễ ở 'nhà thờ mới', rồi linh cữu được đưa lên ngọn đồi phía trên Cam Ly an táng – chính là chỗ lăng Nguyễn Hữu Hào ngày nay.",
+     "do_chac": "cao"
+    },
+    {
+     "noi": "Nhà thờ Con Gà (Nhà thờ chánh toà Đà Lạt)",
+     "nam": 1937,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 260",
+     "ngay": "1937-10-01",
+     "trang": 3,
+     "tieu_de_bai": "Việc trong nước",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19371001.2.12",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19371001.1.3",
+     "trich": "lính khố xanh đồn Dalat rước quan tài ra để đưa qua nhà thờ mới làm lễ",
+     "dien_giai": "Tháng 9/1937 báo gọi là 'nhà thờ mới' (nhà thờ lớn đang xây 1931–1942), lễ cầu hồn ông Nguyễn Hữu Hào cử hành ở đây; quanh nhà thờ có quảng trường Saint-Nicolas.",
+     "do_chac": "chưa chắc"
+    }
+   ]
+  },
+  {
+   "ngay": "1937-12-07",
+   "so_bao": "Số 279",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19371207",
+   "facts": [
+    {
+     "noi": "Đồi chè Cầu Đất (Plantations Indochinoises de Thé, Arbre Broyé)",
+     "nam": 1937,
+     "ten_bao": "Tràng An báo",
+     "so_bao": "Số 279",
+     "ngay": "1937-12-07",
+     "trang": 3,
+     "tieu_de_bai": "Việc trong nước",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19371207.2.15",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19371207.1.3",
+     "trich": "MM. Lortholary Directeur P. I. T. Arbre Broyé 20$00 … Besson Commissaire de Police Entre-Rays",
+     "dien_giai": "Năm 1937 ông Lortholary là giám đốc công ty Plantations Indochinoises de Thé ở Arbre Broyé (vùng chè Cầu Đất); ở Entrerays có cả cò cảnh sát riêng – cho thấy vùng chè lúc ấy đông dân.",
+     "do_chac": "cao"
+    }
+   ]
+  }
+ ]
+}

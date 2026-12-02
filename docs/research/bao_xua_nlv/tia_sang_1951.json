@@ -1,0 +1,30 @@
+{
+ "ten_bao": "Tia Sáng",
+ "nam_bao": 1951,
+ "nguon": "Thư viện báo chí số – Thư viện Quốc gia Việt Nam (baochi.nlv.gov.vn)",
+ "ngay_kiem": "2026-12-02",
+ "ghi_chu": "Trích theo bản OCR của thư viện, em đã sửa lỗi nhận dạng chữ rõ ràng nhưng giữ chính tả gốc (Quốc ngữ cũ). Chỗ OCR hỏng hoặc chưa rõ vị trí ngày nay thì do_chac = \"chưa chắc\".",
+ "so_bao": [
+  {
+   "ngay": "1951-07-25",
+   "so_bao": "Số 955",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WOIt19510725",
+   "facts": [
+    {
+     "noi": "Đài phát thanh Đà Lạt",
+     "nam": 1951,
+     "ten_bao": "Tia Sáng",
+     "so_bao": "Số 955",
+     "ngay": "1951-07-25",
+     "trang": 2,
+     "tieu_de_bai": "Chương trình hàng tuần đài phát thanh Đà Lạt",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WOIt19510725.2.19",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WOIt19510725.1.2",
+     "trich": "Sáng Chủ nhật … dành riêng cho đồng bào dân tộc thiểu số ở các vùng Cao Nguyên.",
+     "dien_giai": "Năm 1951 Đài phát thanh Đà Lạt phát trên sóng ngắn 41 m, có bản tin riêng về Đà Lạt, nhạc cổ điển ba miền, giờ tiếng Pháp mỗi tối và chương trình sáng Chủ nhật bằng tiếng các dân tộc Cao nguyên.",
+     "do_chac": "chưa chắc"
+    }
+   ]
+  }
+ ]
+}

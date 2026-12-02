@@ -1,0 +1,44 @@
+{
+ "ten_bao": "Điễn tín",
+ "nam_bao": 1935,
+ "nguon": "Thư viện báo chí số – Thư viện Quốc gia Việt Nam (baochi.nlv.gov.vn)",
+ "ngay_kiem": "2026-12-02",
+ "ghi_chu": "Trích theo bản OCR của thư viện, em đã sửa lỗi nhận dạng chữ rõ ràng nhưng giữ chính tả gốc (Quốc ngữ cũ). Chỗ OCR hỏng hoặc chưa rõ vị trí ngày nay thì do_chac = \"chưa chắc\".",
+ "so_bao": [
+  {
+   "ngay": "1935-09-21",
+   "so_bao": "Số 207",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19350921",
+   "facts": [
+    {
+     "noi": "Chợ Đà Lạt cũ (nay Khu Hoà Bình)",
+     "nam": 1935,
+     "ten_bao": "Điễn tín",
+     "so_bao": "Số 207",
+     "ngay": "1935-09-21",
+     "trang": 1,
+     "tieu_de_bai": "Mong nhà cầm quyền nghĩ lại: Việc hủy phá những nhà cũ ở chợ Đà Lạt",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19350921.2.1",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19350921.1.1",
+     "trich": "Ủy-ban Vệ-sanh đã quyết định rằng phải hủy-phá dãy nhà cất bằng cây gồm đến mấy chục nóc, ở quanh chợ Dalat.",
+     "dien_giai": "Phiên họp 20/6/1935 của Uỷ ban Vệ sinh quyết định phá dãy nhà gỗ mấy chục nóc quanh chợ Đà Lạt để xây nhà mới. Báo bênh các chủ nhà: họ đến từ khi Đà Lạt còn hẻo lánh và mới cất nhà khoảng 1927–1928.",
+     "do_chac": "cao"
+    },
+    {
+     "noi": "Chợ Đà Lạt cũ (nay Khu Hoà Bình)",
+     "nam": 1927,
+     "ten_bao": "Điễn tín",
+     "so_bao": "Số 207",
+     "ngay": "1935-09-21",
+     "trang": 1,
+     "tieu_de_bai": "Mong nhà cầm quyền nghĩ lại: Việc hủy phá những nhà cũ ở chợ Đà Lạt",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19350921.2.1",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19350921.1.1",
+     "trich": "vào khoảng 1927-1928 khi bỏ tiền ra cất dựng những nhà gỗ ấy",
+     "dien_giai": "Dãy phố gỗ quanh chợ Đà Lạt cũ được dân buôn cất khoảng năm 1927–1928.",
+     "do_chac": "cao"
+    }
+   ]
+  }
+ ]
+}

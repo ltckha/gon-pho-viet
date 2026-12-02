@@ -1,0 +1,30 @@
+{
+ "ten_bao": "Sài Gòn",
+ "nam_bao": 1939,
+ "nguon": "Thư viện báo chí số – Thư viện Quốc gia Việt Nam (baochi.nlv.gov.vn)",
+ "ngay_kiem": "2026-12-02",
+ "ghi_chu": "Trích theo bản OCR của thư viện, em đã sửa lỗi nhận dạng chữ rõ ràng nhưng giữ chính tả gốc (Quốc ngữ cũ). Chỗ OCR hỏng hoặc chưa rõ vị trí ngày nay thì do_chac = \"chưa chắc\".",
+ "so_bao": [
+  {
+   "ngay": "1939-05-01",
+   "so_bao": "Số 141163",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19390501",
+   "facts": [
+    {
+     "noi": "Đồi chè Cầu Đất – rạp hát của sở chè",
+     "nam": 1939,
+     "ten_bao": "Sài Gòn",
+     "so_bao": "Số 141163",
+     "ngay": "1939-05-01",
+     "trang": 3,
+     "tieu_de_bai": "Việc nước nhà",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19390501.2.13",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19390501.1.3",
+     "trich": "Ngày 23 Avril vừa rồi, ông Quản-Đạo tỉnh Đồng-nai-thượng, ông Công-sứ đã hiệp cùng ông chủ sở Chè Cầu-Đất Lortholary … làm lễ khánh-thành rạp hát mới cất tại sở.",
+     "dien_giai": "Ngày 23/4/1939 khánh thành rạp hát mới cất cho công nhân trong sở chè Cầu Đất (chủ sở: Lortholary), có quản đạo Đồng Nai Thượng và công sứ Đà Lạt dự; hôm đó có thi bóng bàn, bóng đá.",
+     "do_chac": "cao"
+    }
+   ]
+  }
+ ]
+}

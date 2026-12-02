@@ -1,0 +1,30 @@
+{
+ "ten_bao": "Sài Gòn",
+ "nam_bao": 1936,
+ "nguon": "Thư viện báo chí số – Thư viện Quốc gia Việt Nam (baochi.nlv.gov.vn)",
+ "ngay_kiem": "2026-12-02",
+ "ghi_chu": "Trích theo bản OCR của thư viện, em đã sửa lỗi nhận dạng chữ rõ ràng nhưng giữ chính tả gốc (Quốc ngữ cũ). Chỗ OCR hỏng hoặc chưa rõ vị trí ngày nay thì do_chac = \"chưa chắc\".",
+ "so_bao": [
+  {
+   "ngay": "1936-07-11",
+   "so_bao": "Số 877",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19360711",
+   "facts": [
+    {
+     "noi": "Ga Đà Lạt",
+     "nam": 1936,
+     "ten_bao": "Sài Gòn",
+     "so_bao": "Số 877",
+     "ngay": "1936-07-11",
+     "trang": 2,
+     "tieu_de_bai": "Lời bố cáo của sở Hỏa xa",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19360711.2.10",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19360711.1.2",
+     "trich": "Khởi sự chạy tại Saigon ngày thứ bảy 11 Juillet đúng 9 giờ tối. Tới Dalat ngày chúa nhựt 12 Juillet đúng 7 giờ 15.",
+     "dien_giai": "Dịp 14/7/1936 sở Hoả xa chạy chuyến riêng giá rẻ Sài Gòn – Đà Lạt: đi 9 giờ tối, tới 7 giờ 15 sáng; vé khứ hồi có giường nằm hạng nhất 22$50, hạng nhì 15$; không đủ 25 khách thì huỷ chuyến.",
+     "do_chac": "cao"
+    }
+   ]
+  }
+ ]
+}

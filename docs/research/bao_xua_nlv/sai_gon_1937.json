@@ -1,0 +1,51 @@
+{
+ "ten_bao": "Sài Gòn",
+ "nam_bao": 1937,
+ "nguon": "Thư viện báo chí số – Thư viện Quốc gia Việt Nam (baochi.nlv.gov.vn)",
+ "ngay_kiem": "2026-12-02",
+ "ghi_chu": "Trích theo bản OCR của thư viện, em đã sửa lỗi nhận dạng chữ rõ ràng nhưng giữ chính tả gốc (Quốc ngữ cũ). Chỗ OCR hỏng hoặc chưa rõ vị trí ngày nay thì do_chac = \"chưa chắc\".",
+ "so_bao": [
+  {
+   "ngay": "1937-02-20",
+   "so_bao": "Số 1037",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19370220",
+   "facts": [
+    {
+     "noi": "Đà Lạt (chung)",
+     "nam": 1937,
+     "ten_bao": "Sài Gòn",
+     "so_bao": "Số 1037",
+     "ngay": "1937-02-20",
+     "trang": 1,
+     "tieu_de_bai": "Dalat sẽ là kinh đô của Đông Dương chăng?",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19370220.2.4",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19370220.1.1",
+     "trich": "một tờ báo Pháp lại bắn ra một tin đồn rằng chánh-phủ đã định dời phủ Toàn-quyền và các sở cai-trị quan-hệ ở Hanoi lên Dalat",
+     "dien_giai": "Đầu năm 1937 báo Pháp ở Sài Gòn cổ động dời thủ phủ Đông Dương từ Hà Nội lên Đà Lạt; báo Sài Gòn dè dặt chờ tin chính thức.",
+     "do_chac": "cao"
+    }
+   ]
+  },
+  {
+   "ngay": "1937-04-29",
+   "so_bao": "Số 1092",
+   "link_so": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19370429",
+   "facts": [
+    {
+     "noi": "Đà Lạt (chung) – nhà nghỉ mát",
+     "nam": 1937,
+     "ten_bao": "Sài Gòn",
+     "so_bao": "Số 1092",
+     "ngay": "1937-04-29",
+     "trang": 1,
+     "tieu_de_bai": "Hội lập nhà nghĩ mát cho quan lại Annam ở Dalat",
+     "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19370429.2.3",
+     "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19370429.1.1",
+     "trich": "Anh em quan-lại vì muốn nhượng 7 cái nhà mát của chánh-phủ cất tại Dalat cho thương-gia, kỹ-nghệ gia, nên lập ra hội nầy",
+     "dien_giai": "Năm 1937 công chức người Việt ở Nam Kỳ lập hội góp tiền (đã quyên 5.000 đồng, mở xổ số tombola) để cất nhà nghỉ mát riêng ở Đà Lạt, vì 7 nhà nghỉ của chính phủ ở đây phải nhường cho giới buôn bán.",
+     "do_chac": "cao"
+    }
+   ]
+  }
+ ]
+}

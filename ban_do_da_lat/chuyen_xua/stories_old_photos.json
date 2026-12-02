@@ -104,6 +104,18 @@
      "do_phan_giai_goc": "1900×1175",
      "co": "1280×792",
      "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ho_xuan_huong_2009_the_dalat_lake_3599592258.webp",
+     "nam": "2009 (ảnh nay)",
+     "nam_so": "2009",
+     "thay_gi": "Hồ Xuân Hương ngày nay",
+     "goc_chup": "chưa ghi",
+     "giay_phep": "CC BY-SA 2.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:The_Dalat_Lake_(3599592258).jpg",
+     "do_phan_giai_goc": "4368×2912",
+     "co": "1280×853",
+     "khong_ro_cho": false
     }
    ],
    "do_chac": "cao (ảnh đúng hồ); toạ độ chỗ đứng chụp là ước",
@@ -344,6 +356,18 @@
      "trang": "https://commons.wikimedia.org/wiki/File:474_Vietnam_Bahnhof_Dalat.jpg",
      "do_phan_giai_goc": "2468×1586",
      "co": "1280×823",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ga_da_lat_2007_dalat_bf_1.webp",
+     "nam": "2007",
+     "nam_so": "2007",
+     "thay_gi": "Nhà ga (ảnh nay, dự phòng)",
+     "goc_chup": "chưa ghi",
+     "giay_phep": "Public domain",
+     "trang": "https://commons.wikimedia.org/wiki/File:Dalat_Bf_1.jpg",
+     "do_phan_giai_goc": "3153×2095",
+     "co": "1280×850",
      "khong_ro_cho": false
     }
    ],
@@ -4000,9 +4024,7 @@
   }
  ],
  "anh_khong_dung": [
-  "https://commons.wikimedia.org/wiki/File:The_Dalat_Lake_(3599592258).jpg",
   "https://commons.wikimedia.org/wiki/File:Vegetable_vendors_bring_their_goods_to_Dalat_train_station_for_loading_and_shipment_to_Phan_Rang_Air_Base.jpg",
-  "https://commons.wikimedia.org/wiki/File:Dalat_Bf_1.jpg",
   "https://commons.wikimedia.org/wiki/Category:Cathedral_of_Da_Lat",
   "https://commons.wikimedia.org/wiki/File:Cochinchina_Governor%27s_Palace_ca._1925.jpg",
   "https://commons.wikimedia.org/wiki/File:Cochinchina_Governor%27s_Palace_ca._1925_(2).jpg"

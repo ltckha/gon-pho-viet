@@ -123,13 +123,13 @@ def main():
     for f in sorted(os.listdir(os.path.join(ROOT, 'docs', 'research', 'chuyen_pho'))):
         if not f.endswith('.json'): continue
         c = json.load(open(os.path.join(ROOT, 'docs', 'research', 'chuyen_pho', f), encoding='utf-8'))
-        n = theo_ten.get(PHO_NOI.get(c['slug'], ''))
+        n = theo_ten.get(PHO_NOI.get(c['slug'], '')) or theo_ten.get(c.get('ten_noi', ''))   # ten_noi: nơi không có trang riêng, chỉ có trong file câu ngắn
         if not n:
             p = pho[c['slug']]
             n = {'id': c['slug'].replace('-', '_'), 'ten_nay': c['ten'], 'ten_cu': c.get('ten_cu'), 'lat': p['lat'], 'lon': p['lon'], 'sai_so_m': 300,
                  'the_1963': None, 'cau_ngan': [], 'chuyen_ke': None, 'anh': []}
             noi.append(n); theo_ten[c['ten']] = n
-        n['slug_pho'] = c['slug']
+        if c['slug'] in pho: n['slug_pho'] = c['slug']
         if n['chuyen_ke']: continue                      # đã có chuyện của phiên Nghiên cứu ngoài
         url = []
         for d in c['nguon_du_kien']:

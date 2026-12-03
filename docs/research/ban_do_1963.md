@@ -64,3 +64,7 @@ Chạy lại: `python3 -I tools/dung_1963.py <pdf>` → `python3 -I tools/gan_te
 ## Khuôn viên và biểu tượng bật lại (27/11/2026)
 - Khung khuôn viên: tự động hỏng (nét đỏ đứt). Cách dùng: em chọn bằng mắt vùng có nét đỏ của 13 nơi lớn (chợ, Palace, Saint Paul, Dinh I, Dinh II, ga, Võ Bị, Đại học, 2 sân vận động, Bùi Thị Xuân, Yersin, Couvent des Oiseaux); máy bao nét đỏ trong vùng (lấp chỗ đứt tăng dần 14→45 điểm ảnh, không được thì bao lồi). Kết quả `ban_do_da_lat/1963/du_lieu/nguon/compounds_1963.json`. Nhà thờ lớn, Dinh III, Viện Pasteur không có khung đỏ rõ → không vẽ.
 - Biểu tượng bật lại (`BIEU_TUONG_63 = true`), ghép Spark đợt 51 (6 hình dáng năm 1963).
+
+## Soát tên cũ đường (03/12/2026, `docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json`)
+- Số 5 "Đại lộ Hùng Vương": cột `nay` = tên OpenStreetMap của khúc đường quanh số 5 (nay thuộc Trần Phú) — đúng cho khúc đó. Nhưng cả đại lộ Hùng Vương 1953–1976 nay là **Hoàng Văn Thụ** (Wikipedia Đà Lạt, Báo Lâm Đồng 2013, bảng tên đường xưa – nay, trang đường phố của tỉnh). Khi kể chuyện đừng nói "Hùng Vương nay là Trần Phú".
+- Số 83 "Phố Ngô Đình Khôi" → Nguyễn Viết Xuân: chưa chắc. Trang tỉnh và bảng tên đường xưa – nay ghi Nguyễn Viết Xuân từng tên Ngô Đình Huân, còn Ngô Đình Khôi là tên cũ của Huỳnh Thúc Kháng nay (số 76). Cần soát lại bản quét.

@@ -7,7 +7,8 @@
   "ban_quyen": "Có chủ (trang nhà nước) — chỉ trích ngắn, ghi nguồn.",
   "ngay_kiem": "2026-12-03",
   "cach_doc": "KHÔNG mở được trang gốc: ngày 03/12/2026 mọi trang /sites/duongpho/ trả '404 – Không tìm thấy trang' (cổng tỉnh đã chuyển sang VNPT Portal); bản lưu web.archive.org và archive.ph bị chặn từ máy này. Dữ kiện dưới đây lấy từ đoạn trích mà máy tìm kiếm (WebSearch) còn giữ của từng trang. Chỗ có 'trich_goc' là câu nguyên văn máy tìm kiếm trả về; chỗ 'trich_goc' = null là lời tóm tắt của máy tìm kiếm, không có câu gốc. Tất cả để 'chưa chắc' cho tới khi có người mở bản lưu Wayback (11/2022) bằng trình duyệt để soát.",
-  "ghi_chu": "Mẫu chung của các trang: 'Lúc đầu, đường mang tên X, (từ) năm 1953 đổi là Y' rồi 'từ năm 1976 đổi là Z' — năm đổi tên sau giải phóng là 1976, khớp Niên biểu; không trang nào ghi 1975. 'trang' = link trang gốc (nay 404). Khu phố / phường ghi theo cách chia trước 7/2025. Một trang (Nam Kỳ Khởi Nghĩa / Nguyễn Viết Xuân) trong chỉ mục máy tìm kiếm có chữ lạ 'attackerprobe' — bỏ qua."
+  "ghi_chu": "Mẫu chung của các trang: 'Lúc đầu, đường mang tên X, (từ) năm 1953 đổi là Y' rồi 'từ năm 1976 đổi là Z' — năm đổi tên sau giải phóng là 1976, khớp Niên biểu; không trang nào ghi 1975. 'trang' = link trang gốc (nay 404). Khu phố / phường ghi theo cách chia trước 7/2025. Một trang (Nam Kỳ Khởi Nghĩa / Nguyễn Viết Xuân) trong chỉ mục máy tìm kiếm có chữ lạ 'attackerprobe' — bỏ qua.",
+  "soat_nguon_them": "03/12/2026: đối chiếu từng dữ kiện với nguồn mở được — bảng 'Tên đường Đà Lạt xưa và nay' (2 blog đăng lại cùng một bảng, tính là 1 nguồn), Báo Lâm Đồng 2013 'Đà Lạt – những con đường, ấp cũ, phố xưa', Wikipedia 'Đà Lạt' (mục Giao thông, danh sách tên đường trước 1975) và 'Biên niên sử Đà Lạt', bản đồ AMS 1963 trong kho, Báo Pháp Luật, Báo Đầu tư. Trang tinbds.com chép lại gần nguyên văn lời trang tỉnh → dùng để đọc lại câu gốc, KHÔNG tính là nguồn thứ hai. Chỉ đổi do_chac thành 'chắc' khi có ít nhất một nguồn ngoài trang tỉnh khớp. Kết quả: 38 đủ 2 nguồn, 7 còn 1 nguồn, 6 nguồn khác ghi khác."
  },
  "du_kien": [
   {
@@ -16,7 +17,14 @@
    "trich_goc": null,
    "dien_giai": "Lúc đầu đoạn từ đường Trần Quốc Toản tới trường Cao đẳng Sư phạm mang tên Toàn quyền Albert Sarraut.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/yersin.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+    "https://tinbds.com/lam-dong/da-lat/duong-yersin (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng tên đường xưa (blog, 2 trang đăng cùng một bảng: 'Albert Sarraut → Thống Nhất, Yersin') và Báo Lâm Đồng 2013 ('Albert Sarraut - Yersin'). Chi tiết 'đoạn từ Trần Quốc Toản tới Cao đẳng Sư phạm' chỉ có trang tỉnh."
   },
   {
    "noi": "Đường Yersin",
@@ -24,7 +32,14 @@
    "trich_goc": null,
    "dien_giai": "Năm 1953 đổi tên là Thống Nhất, thuộc khu phố I.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/yersin.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát; Khớp bảng 1963 (số 14 'Đại lộ Thống Nhất' → Yersin)"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho; bản đồ AMS 1963 https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf)",
+    "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://tinbds.com/lam-dong/da-lat/duong-yersin (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bản đồ 1963 số 14 'Đại lộ Thống Nhất' và Wikipedia 'Đà Lạt' (mục Giao thông: 'Đại lộ Thống Nhất và Trần Quốc Toản nay là đường Yersin'); bảng blog cũng ghi. Ý 'khu phố I' chỉ có trang tỉnh."
   },
   {
    "noi": "Đường Yersin",
@@ -32,7 +47,14 @@
    "trich_goc": null,
    "dien_giai": "Năm 1993, nhân 100 năm Đà Lạt hình thành, đường được đặt tên Yersin. Trang không cho biết tên trong khoảng 1976–1993.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/yersin.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát; năm 1993 là năm đặt tên Yersin theo trang tỉnh, không phải năm 1976"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://tinbds.com/lam-dong/da-lat/duong-yersin (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)",
+    "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog ghi chú (5) 'đổi tên từ năm 1993' cho Thống Nhất → Yersin; bản chép trang tỉnh: 'Từ năm 1993, kỷ niệm 100 năm Đà Lạt… đổi tên thành Yersin'. Biên niên sử Đà Lạt (Wikipedia) ghi 1993 có lễ 100 năm (không nói tên đường)."
   },
   {
    "noi": "Đường Yersin",
@@ -40,7 +62,11 @@
    "trich_goc": null,
    "dien_giai": "Từ năm 2002 đường được nối dài tới đường Nguyễn Đình Chiểu.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/yersin.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát"
+   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát",
+   "nguon_them": [
+    "https://tinbds.com/lam-dong/da-lat/duong-yersin (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "1 nguồn — chỉ trang tỉnh (đọc lại qua bản chép: 'Từ năm 2002, đường Yersin có thêm một đoạn từ trường Cao đẳng Sư phạm Đà Lạt đến đường Nguyễn Đình Chiểu'). Biên niên sử chỉ ghi 2002 HĐND tỉnh ra quyết định đặt tên đường mới, không nói đường nào."
   },
   {
    "noi": "Đường Hùng Vương",
@@ -48,7 +74,16 @@
    "trich_goc": "Lúc đầu, đường mang tên Khâm sứ, Toàn quyền Graffeuil, năm 1953 đổi là Lê Thái Tổ",
    "dien_giai": "Thời Pháp đường mang tên Khâm sứ Trung Kỳ, Toàn quyền Graffeuil; năm 1953 đổi là Lê Thái Tổ.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/hung-vuong.aspx",
-   "do_chac": "chưa chắc — chỉ đọc được qua đoạn trích của máy tìm kiếm (trang gốc 404); Khớp bảng 1963 (số 6 'Đại lộ Lê Thái Tổ' → Hùng Vương)"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho; bản đồ AMS 1963 https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf)",
+    "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://tinbds.com/lam-dong/da-lat/duong-hung-vuong (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — Graffeuil: bảng blog ('Graffeuil → Lê Thái Tổ, Hùng Vương') + Báo Lâm Đồng ('Glaffeuil - Hùng Vương'); Lê Thái Tổ: bản đồ 1963 số 6 + Wikipedia ('Đại lộ Lê Thái Tổ nay là đường Hùng Vương')."
   },
   {
    "noi": "Đường Hùng Vương",
@@ -56,7 +91,14 @@
    "trich_goc": null,
    "dien_giai": "Từ năm 1976 mang tên Hùng Vương.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/hung-vuong.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://tinbds.com/lam-dong/da-lat/duong-hung-vuong (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — tên Hùng Vương sau 1975: bảng blog + Wikipedia. Năm: bảng blog ghi chung 'đổi tên từ năm 1975'; Biên niên sử Đà Lạt ghi năm 1976 'Đổi tên 22 đường phố' — khớp 1976 của trang tỉnh."
   },
   {
    "noi": "Đường Lê Thị Hồng Gấm",
@@ -64,7 +106,15 @@
    "trich_goc": "Lúc đầu, đường được gọi là Rue de la Milice (đường Cảnh binh), năm 1953 đổi là Phan Thanh Giản",
    "dien_giai": "Thời Pháp gọi là đường Cảnh binh (Rue de la Milice); năm 1953 đổi là Phan Thanh Giản.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/le-thi-hong-gam.aspx",
-   "do_chac": "chưa chắc — chỉ đọc được qua đoạn trích của máy tìm kiếm (trang gốc 404); bảng 1963 không có tên Phan Thanh Giản — chưa đối chiếu được"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+    "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://tinbds.com/lam-dong/da-lat/duong-le-thi-hong-gam (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog ('Milice (cảnh binh) → Phan Thanh Giản, …Hồng Gấm'), Báo Lâm Đồng ('Milice - Lê Thị Hồng Gấm'), Wikipedia ('Phố Phan Thanh Giản nay là đường Lê Thị Hồng Gấm')."
   },
   {
    "noi": "Đường Lê Thị Hồng Gấm",
@@ -72,7 +122,14 @@
    "trich_goc": null,
    "dien_giai": "Năm 1976 đổi tên là Lê Thị Hồng Gấm.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/le-thi-hong-gam.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://tinbds.com/lam-dong/da-lat/duong-le-thi-hong-gam (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog + Wikipedia; năm 1976 theo trang tỉnh và Biên niên sử (1976 đổi tên 22 đường); bảng blog ghi chung 1975. (Bảng blog viết nhầm 'Nguyễn Thị Hồng Gấm'.)"
   },
   {
    "noi": "Đường Lê Hồng Phong",
@@ -80,7 +137,16 @@
    "trich_goc": "Lúc đầu, đường mang tên Toàn quyền Roume, năm 1953 đổi là Pasteur",
    "dien_giai": "Thời Pháp mang tên Toàn quyền Roume; năm 1953 đổi là Pasteur.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/le-hong-phong.aspx",
-   "do_chac": "chưa chắc — chỉ đọc được qua đoạn trích của máy tìm kiếm (trang gốc 404); Khớp bảng 1963 (số 9 'Đại lộ Pasteur' → Lê Hồng Phong)"
+   "do_chac": "chưa chắc — chỉ đọc được qua đoạn trích của máy tìm kiếm (trang gốc 404); Khớp bảng 1963 (số 9 'Đại lộ Pasteur' → Lê Hồng Phong)",
+   "nguon_them": [
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho; bản đồ AMS 1963 https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf)",
+    "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+    "https://tinbds.com/lam-dong/da-lat/duong-le-hong-phong (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "nguồn khác ghi khác: tên Pasteur 1953 trên đường này đủ 2 nguồn (bản đồ 1963 số 9 'Đại lộ Pasteur' → Lê Hồng Phong; Wikipedia 'Đại lộ Pasteur nay là đường Lê Hồng Phong'). Tên thời Pháp 'Roume': bảng blog khớp trang tỉnh ('Roume → Pasteur, Lê Hồng Phong'), nhưng Báo Lâm Đồng 2013 lại ghép 'Rounie (Roume) - Pasteur' và 'Chamboudry - Lê Hồng Phong'. Trang tỉnh (trang Pasteur) ghi Champoudry là tên đầu của đường Pasteur nay → Báo Lâm Đồng có lẽ ghép theo tên nay sau 2002; vẫn để 'chưa chắc' cho tên Roume."
   },
   {
    "noi": "Đường Lê Hồng Phong",
@@ -88,7 +154,16 @@
    "trich_goc": null,
    "dien_giai": "Trang ghi năm 1976 hai đường Pasteur và Phạm Phú Thứ nhập lại thành Lê Hồng Phong; nhưng một đoạn khác cùng trang lại ghi từ 2002 đường Pasteur cũ mới mang tên Lê Hồng Phong, còn Phạm Phú Thứ đổi thành Pasteur.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/le-hong-phong.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát; LỆCH ngay trong trang (1976 hay 2002). Bảng 1963 số 90 'Phố Phạm Phú Thứ' → Pasteur nay: hợp với bản 2002"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://tinbds.com/lam-dong/da-lat/duong-le-hong-phong (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)",
+    "https://tinbds.com/lam-dong/da-lat/duong-pasteur (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)",
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho; bản đồ AMS 1963 https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf)",
+    "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t"
+   ],
+   "xac_nhan": "đủ 2 nguồn — KHÔNG lệch: hai câu nói hai việc. 1976: Pasteur + Phạm Phú Thứ nhập thành Lê Hồng Phong (trang tỉnh, trang Lê Hồng Phong; bảng blog: cả Roume và Champoudry → '…, Lê Hồng Phong'). 2002: đoạn Phạm Phú Thứ cũ tách ra mang tên Pasteur (trang tỉnh, trang Pasteur: 'Lúc đầu… Champoudry, năm 1953 đổi thành Phạm Phú Thứ… Từ năm 1976 là một đoạn của đường Lê Hồng Phong, từ năm 2002 đường được đặt tên Pasteur'); bản đồ 1963 số 90 + Wikipedia ('Phố Phạm Phú Thứ nay là đường Pasteur'); Biên niên sử: 2002 HĐND tỉnh ra quyết định đặt tên đường mới."
   },
   {
    "noi": "Đường Nam Kỳ Khởi Nghĩa",
@@ -96,7 +171,15 @@
    "trich_goc": "Lúc đầu, đường mang tên Pétrus Ký, năm 1953 đổi là Trương Vĩnh Ký",
    "dien_giai": "Thời Pháp mang tên Pétrus Ký; năm 1953 đổi là Trương Vĩnh Ký (cùng một người, viết theo tiếng Việt).",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/nam-ky-khoi-nghia.aspx",
-   "do_chac": "chưa chắc — chỉ đọc được qua đoạn trích của máy tìm kiếm (trang gốc 404); bảng 1963 không có tên Trương Vĩnh Ký — chưa đối chiếu được"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+    "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://tinbds.com/lam-dong/da-lat/duong-nam-ky-khoi-nghia (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog ('Pétrus Ký → Trương Vĩnh Ký, Nam Kỳ Khởi nghĩa'), Báo Lâm Đồng ('Pétrus - Ký - Nam Kỳ Khởi Nghĩa'), Wikipedia ('Phố Trương Vĩnh Ký nay là đường Nam Kỳ Khởi Nghĩa')."
   },
   {
    "noi": "Đường Nam Kỳ Khởi Nghĩa",
@@ -104,7 +187,14 @@
    "trich_goc": null,
    "dien_giai": "Từ năm 1976 mang tên Nam Kỳ Khởi Nghĩa.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/nam-ky-khoi-nghia.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://tinbds.com/lam-dong/da-lat/duong-nam-ky-khoi-nghia (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog + Wikipedia; năm 1976 theo trang tỉnh và Biên niên sử (bảng blog ghi chung 1975)."
   },
   {
    "noi": "Đường Phan Đình Phùng",
@@ -112,7 +202,14 @@
    "trich_goc": null,
    "dien_giai": "Thuở đầu gọi là đường Cầu Quẹo, vì gần khúc quanh (chỗ rẽ đường Trương Công Định) có một cây cầu gỗ.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/phan-dinh-phung.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+    "https://tinbds.com/lam-dong/da-lat/duong-phan-dinh-phung (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — tên 'Cầu Quẹo' có trong bảng blog và Báo Lâm Đồng ('Cầu Quẹo - Phan Đình Phùng'). Chi tiết cây cầu gỗ ở khúc quanh chỉ có trang tỉnh."
   },
   {
    "noi": "Đường Phan Đình Phùng",
@@ -120,7 +217,14 @@
    "trich_goc": "từ năm 1953 đổi là Phan Đình Phùng",
    "dien_giai": "Năm 1953 đổi tên là Phan Đình Phùng, thuộc khu phố I.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/phan-dinh-phung.aspx",
-   "do_chac": "chưa chắc — chỉ đọc được qua đoạn trích của máy tìm kiếm (trang gốc 404); Khớp bảng 1963 (số 11)"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho; bản đồ AMS 1963 https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf)",
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+    "https://tinbds.com/lam-dong/da-lat/duong-phan-dinh-phung (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bản đồ 1963 số 11 'Đại lộ Phan Đình Phùng'; bảng blog xếp Cầu Quẹo vào cột 'tên cũ (trước năm 1953)'. Ý 'khu phố I' chỉ có trang tỉnh."
   },
   {
    "noi": "Đường Phan Đình Phùng",
@@ -128,7 +232,11 @@
    "trich_goc": "Hiện nay, đường ở trong địa phận phường I và phường II.",
    "dien_giai": "Đường nằm trên đất phường 1 và phường 2 (cách chia phường trước 7/2025).",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/phan-dinh-phung.aspx",
-   "do_chac": "chưa chắc — chỉ đọc được qua đoạn trích của máy tìm kiếm (trang gốc 404)"
+   "do_chac": "chưa chắc — chỉ đọc được qua đoạn trích của máy tìm kiếm (trang gốc 404)",
+   "nguon_them": [
+    "https://tinbds.com/lam-dong/da-lat/duong-phan-dinh-phung (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "1 nguồn — chỉ trang tỉnh (đọc lại qua bản chép: 'đường ở trong địa phận phường I và phường II')."
   },
   {
    "noi": "Đường Hoàng Diệu",
@@ -136,7 +244,14 @@
    "trich_goc": null,
    "dien_giai": "Tên cũ là đường Lò Gạch, gắn với những người đầu tiên đốt gạch để xây thành phố.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/hoang-dieu.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát; hợp với Borel 1927 (lò gạch ở Đà Lạt)"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+    "https://tinbds.com/lam-dong/da-lat/duong-hoang-dieu (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog ('Lò Gạch → Hoàng Diệu') và Báo Lâm Đồng ('Lò Gạch - Hoàng Diệu'). Chuyện người đốt gạch đầu thập niên 1930 chỉ có trang tỉnh."
   },
   {
    "noi": "Đường Hoàng Diệu",
@@ -144,7 +259,13 @@
    "trich_goc": null,
    "dien_giai": "Năm 1953 đổi tên là Hoàng Diệu; nay thuộc phường V (cách chia cũ).",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/hoang-dieu.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát; Khớp bảng 1963 (số 75 'Phố Hoàng Diệu')"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho; bản đồ AMS 1963 https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf)",
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://tinbds.com/lam-dong/da-lat/duong-hoang-dieu (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bản đồ 1963 số 75 'Phố Hoàng Diệu' và bảng blog (tên cũ trước 1953 là Lò Gạch). Ý 'phường V' chỉ có trang tỉnh."
   },
   {
    "noi": "Đường Lý Tự Trọng",
@@ -152,7 +273,14 @@
    "trich_goc": null,
    "dien_giai": "Thời Pháp gọi là Rue de France (đường Pháp Quốc).",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/ly-tu-trong.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+    "https://tinbds.com/lam-dong/da-lat/duong-ly-tu-trong (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog ('France → Pháp Quốc, Cộng Hoà, Lý Tự Trọng') và Báo Lâm Đồng ('France - Lý Tự Trọng')."
   },
   {
    "noi": "Đường Lý Tự Trọng",
@@ -160,7 +288,14 @@
    "trich_goc": null,
    "dien_giai": "Năm 1953 đổi là Pháp Quốc; sau 1955 đổi là Cộng Hòa.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/ly-tu-trong.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát; Khớp bảng 1963 (số 26 'Đường Cộng Hòa' → Lý Tự Trọng)"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho; bản đồ AMS 1963 https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf)",
+    "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://tinbds.com/lam-dong/da-lat/duong-ly-tu-trong (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog (Pháp Quốc rồi Cộng Hoà), bản đồ 1963 số 26 'Đường Cộng Hòa', Wikipedia ('Đường Cộng Hòa nay là đường Lý Tự Trọng'). Năm 1953 / sau 1955 chỉ trang tỉnh ghi."
   },
   {
    "noi": "Đường Lý Tự Trọng",
@@ -168,7 +303,14 @@
    "trich_goc": null,
    "dien_giai": "Từ năm 1976 mang tên Lý Tự Trọng.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/ly-tu-trong.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://tinbds.com/lam-dong/da-lat/duong-ly-tu-trong (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog + Wikipedia; năm 1976 theo trang tỉnh và Biên niên sử (bảng blog ghi chung 1975)."
   },
   {
    "noi": "Đường Nguyễn Viết Xuân",
@@ -176,7 +318,15 @@
    "trich_goc": null,
    "dien_giai": "Thời Pháp gọi là Rue des Glaïeuls (đường Hoa Lay-ơn).",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/nguyen-viet-xuan.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+    "https://baophapluat.vn/nhan-sac-cua-thoi-gian-post74747.html",
+    "https://tinbds.com/lam-dong/da-lat/duong-nguyen-viet-xuan (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog ('Glaieuls → Hoa Glaieul (lay-ơn), …, Nguyễn Viết Xuân'), Báo Lâm Đồng ('Glaieula - Nguyễn Viết Xuân'), Báo Pháp Luật ('Rue des Glaïeuls' nay Nguyễn Viết Xuân)."
   },
   {
    "noi": "Đường Nguyễn Viết Xuân",
@@ -184,7 +334,16 @@
    "trich_goc": null,
    "dien_giai": "Trước 1976 từng mang tên Ngô Đình Huân rồi Phạm Phú Quốc; từ 1976 là Nguyễn Viết Xuân.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/nguyen-viet-xuan.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát; LỆCH: bảng 1963 số 83 ghi 'Phố Ngô Đình Khôi' → Nguyễn Viết Xuân; máy tìm kiếm tóm tắt là 'Ngô Đình Huân' — có thể máy chép sai, cần mở trang soát"
+   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát; LỆCH: bảng 1963 số 83 ghi 'Phố Ngô Đình Khôi' → Nguyễn Viết Xuân; máy tìm kiếm tóm tắt là 'Ngô Đình Huân' — có thể máy chép sai, cần mở trang soát",
+   "nguon_them": [
+    "https://tinbds.com/lam-dong/da-lat/duong-nguyen-viet-xuan (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)",
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho; bản đồ AMS 1963 https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf)",
+    "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://tinbds.com/lam-dong/da-lat/duong-huynh-thuc-khang (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "nguồn khác ghi khác: trang tỉnh (bản chép: 'đường hoa Glaïeuls (năm 1953), Ngô Đình Huân (sau năm 1956), Phạm Phú Quốc (sau năm 1966), Nguyễn Viết Xuân (từ năm 1976)') và bảng blog ('Hoa Glaieul, Ngô Đình Huân, Phạm Phú Quốc, Nguyễn Viết Xuân') cùng ghi NGÔ ĐÌNH HUÂN — máy tìm kiếm không chép sai. Nhưng bản đồ 1963 số 83 và Wikipedia ('Phố Ngô Đình Khôi nay là đường Nguyễn Viết Xuân') ghi Ngô Đình Khôi. Trang tỉnh lại đặt tên Ngô Đình Khôi cho đường Huỳnh Thúc Kháng nay (Rue des Roses → Hoa Hồng 1953 → Ngô Đình Khôi sau 1955 → Nguyễn Tường Tam sau 1963 → Huỳnh Thúc Kháng sau 1965), trong khi bản đồ 1963 đã có 'Phố Huỳnh Thúc Kháng' (số 76) ở đường Huỳnh Thúc Kháng nay. Hai đường song song, cách ~130 m: chưa phân xử được, cần nhìn lại số 76/83 trên bản quét 1963."
   },
   {
    "noi": "Đường Ba Tháng Tư",
@@ -192,7 +351,13 @@
    "trich_goc": null,
    "dien_giai": "Thuở đầu là một phần của đường Prenn.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/ba-thang-tu.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog ('Prenn → Nguyễn Tri Phương + Đặng Thái Thân + Trần Nhân Tôn') và Báo Lâm Đồng ('Prenn - Ba Tháng Tư')."
   },
   {
    "noi": "Đường Ba Tháng Tư",
@@ -200,7 +365,13 @@
    "trich_goc": null,
    "dien_giai": "Năm 1953 đổi là Nguyễn Tri Phương; từ 1976 là đường 3 tháng 4.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/ba-thang-tu.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát; Khớp bảng 1963 (số 49 'Đường Nguyễn Tri Phương')"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho; bản đồ AMS 1963 https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf)",
+    "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bản đồ 1963 số 49 'Đường Nguyễn Tri Phương'; Wikipedia ('Đường Nguyễn Tri Phương và Đặng Thái Thân nay là đường 3 tháng 4'); bảng blog chú (6) 'đường Nguyễn Tri Phương đổi thành đường 3 tháng 4' (ghi năm 1975; trang tỉnh ghi 1976)."
   },
   {
    "noi": "Đường Lê Đại Hành",
@@ -208,7 +379,14 @@
    "trich_goc": null,
    "dien_giai": "Thời Pháp mang tên vua Gia Long.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/le-dai-hanh.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+    "https://tinbds.com/lam-dong/da-lat/duong-le-dai-hanh (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog ('Gia Long → Lê Đại Hành') và Báo Lâm Đồng ('Gia Long - Lê Đại Hành')."
   },
   {
    "noi": "Đường Lê Đại Hành",
@@ -216,7 +394,13 @@
    "trich_goc": null,
    "dien_giai": "Từ năm 1953 mang tên Lê Đại Hành.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/le-dai-hanh.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát; Khớp bảng 1963 (số 77)"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho; bản đồ AMS 1963 https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf)",
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://tinbds.com/lam-dong/da-lat/duong-le-dai-hanh (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bản đồ 1963 số 77 'Phố Lê Đại Hành' và bảng blog (Gia Long là tên trước 1953)."
   },
   {
    "noi": "Đường Nguyễn Thái Học",
@@ -224,7 +408,14 @@
    "trich_goc": "Lúc đầu, đường mang tên phi công Lacaze, từ năm 1953 đổi là Nguyễn Thái Học",
    "dien_giai": "Thời Pháp mang tên phi công Lacaze; năm 1953 đổi là Nguyễn Thái Học.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/nguyen-thai-hoc.aspx",
-   "do_chac": "chưa chắc — chỉ đọc được qua đoạn trích của máy tìm kiếm (trang gốc 404); bảng 1963 không có số cho đường này"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho; bản đồ AMS 1963 https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog ('Lacaze → Nguyễn Thái Học') và Báo Lâm Đồng ('Lacaze - Thái Học'); bảng chú dẫn bản đồ 1963 có 'Đường Nguyễn Thái Học' (số 48, chưa dò được vị trí)."
   },
   {
    "noi": "Đường Phạm Ngũ Lão",
@@ -232,7 +423,15 @@
    "trich_goc": "Lúc đầu, đường-gọi là Rue basse du Camly (Cam Ly hạ), từ năm 1953 đổi là Phạm Ngũ Lão",
    "dien_giai": "Thời Pháp gọi là đường Cam Ly hạ (Rue basse du Camly); năm 1953 đổi là Phạm Ngũ Lão.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/pham-ngu-lao.aspx",
-   "do_chac": "chưa chắc — chỉ đọc được qua đoạn trích của máy tìm kiếm (trang gốc 404); Khớp bảng 1963 (số 50)"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho; bản đồ AMS 1963 https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf)",
+    "https://tinbds.com/lam-dong/da-lat/duong-pham-ngu-lao (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog ('Basse du Camly (Cam Ly Hạ) → Phạm Ngũ Lão'), Báo Lâm Đồng ('Basse du Camly - Phạm Ngũ Lão'), bản đồ 1963 số 50."
   },
   {
    "noi": "Đường Nguyễn Du",
@@ -240,7 +439,15 @@
    "trich_goc": "Lúc đầu, đường mang tên trung uý Babey, từ năm 1953 đổi là Nguyễn Du",
    "dien_giai": "Thời Pháp mang tên trung uý Babey; năm 1953 đổi là Nguyễn Du.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/nguyen-du.aspx",
-   "do_chac": "chưa chắc — chỉ đọc được qua đoạn trích của máy tìm kiếm (trang gốc 404); Khớp bảng 1963 (số 85)"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho; bản đồ AMS 1963 https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf)",
+    "https://tinbds.com/lam-dong/da-lat/duong-nguyen-du (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog ('Babey → Nguyễn Du'), Báo Lâm Đồng ('Babey - Nguyễn Du'), bản đồ 1963 số 85 'Phố Nguyễn Du'."
   },
   {
    "noi": "Đường Hà Huy Tập",
@@ -248,7 +455,15 @@
    "trich_goc": "Lúc đầu, đường mang tên Giám mục Adran, từ năm 1953 đổi là Bá Đa Lộc",
    "dien_giai": "Thời Pháp mang tên Giám mục Adran (Pigneau de Béhaine); năm 1953 đổi là Bá Đa Lộc — tên Việt của cùng người.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/ha-huy-tap.aspx",
-   "do_chac": "chưa chắc — chỉ đọc được qua đoạn trích của máy tìm kiếm (trang gốc 404); Khớp bảng 1963 (số 63 'Phố Bá Đa Lộc' → Hà Huy Tập)"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho; bản đồ AMS 1963 https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf)",
+    "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog ('Adran → Bá Đa Lộc, Hà Huy Tập'), Báo Lâm Đồng ('Adran - Hà Huy Tập'), bản đồ 1963 số 63 'Phố Bá Đa Lộc', Wikipedia ('Phố Bá Đa Lộc nay là đường Hà Huy Tập')."
   },
   {
    "noi": "Đường Hà Huy Tập",
@@ -256,7 +471,13 @@
    "trich_goc": null,
    "dien_giai": "Từ năm 1976 mang tên Hà Huy Tập.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/ha-huy-tap.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog + Wikipedia; năm 1976 theo trang tỉnh và Biên niên sử (bảng blog ghi chung 1975)."
   },
   {
    "noi": "Đường Ánh Sáng",
@@ -264,7 +485,11 @@
    "trich_goc": "Trước năm 1975, đường thuộc ấp Ánh Sáng.",
    "dien_giai": "Trước 1975 con đường nằm trong ấp Ánh Sáng; trang không ghi tên cũ của đường.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/anh-sang.aspx",
-   "do_chac": "chưa chắc — chỉ đọc được qua đoạn trích của máy tìm kiếm (trang gốc 404)"
+   "do_chac": "chưa chắc — chỉ đọc được qua đoạn trích của máy tìm kiếm (trang gốc 404)",
+   "nguon_them": [
+    "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t"
+   ],
+   "xac_nhan": "1 nguồn — chỉ trang tỉnh nói con đường nằm trong ấp Ánh Sáng. Biên niên sử Đà Lạt chỉ xác nhận ấp Ánh Sáng lập năm 1952, không nói về con đường."
   },
   {
    "noi": "Đường Trần Hưng Đạo",
@@ -272,7 +497,16 @@
    "trich_goc": "Lúc đầu, đường mang tên Toàn quyền Paul Doumer, từ năm 1953 đổi là Trần Hưng Đạo",
    "dien_giai": "Thời Pháp mang tên Toàn quyền Paul Doumer; năm 1953 đổi là Trần Hưng Đạo. Nay nằm trên phường III và X (cách chia cũ).",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/tran-hung-dao.aspx",
-   "do_chac": "chưa chắc — chỉ đọc được qua đoạn trích của máy tìm kiếm (trang gốc 404); Khớp bảng 1963 (số 15)"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+    "https://baophapluat.vn/nhan-sac-cua-thoi-gian-post74747.html",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho; bản đồ AMS 1963 https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf)",
+    "https://tinbds.com/lam-dong/da-lat/duong-tran-hung-dao (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog ('Paul Doumer → Trần Hưng Đạo'), Báo Lâm Đồng, Báo Pháp Luật (Paul Doumer nay Trần Hưng Đạo), bản đồ 1963 số 15 'Đại lộ Trần Hưng Đạo'. Ý 'phường III và X' chỉ trang tỉnh."
   },
   {
    "noi": "Đường Nguyễn Văn Trỗi",
@@ -280,7 +514,16 @@
    "trich_goc": "Lúc đầu, đường mang tên An Nam (Trung Kỳ), năm 1953 đổi là Hàm Nghi",
    "dien_giai": "Thời Pháp gọi là đường An Nam (Trung Kỳ); năm 1953 đổi là Hàm Nghi.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/nguyen-van-troi.aspx",
-   "do_chac": "chưa chắc — chỉ đọc được qua đoạn trích của máy tìm kiếm (trang gốc 404); Khớp bảng 1963 (số 73 'Phố Hàm Nghi' → Nguyễn Văn Trỗi)"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho; bản đồ AMS 1963 https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf)",
+    "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://tinbds.com/lam-dong/da-lat/duong-nguyen-van-troi (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog ('Annam → Hàm Nghi, Nguyễn Văn Trỗi'), Báo Lâm Đồng ('Annam - Nguyễn Văn Trỗi'), bản đồ 1963 số 73 'Phố Hàm Nghi', Wikipedia."
   },
   {
    "noi": "Đường Nguyễn Văn Trỗi",
@@ -288,7 +531,14 @@
    "trich_goc": null,
    "dien_giai": "Từ năm 1976 mang tên Nguyễn Văn Trỗi.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/nguyen-van-troi.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://tinbds.com/lam-dong/da-lat/duong-nguyen-van-troi (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog + Wikipedia; năm 1976 theo trang tỉnh và Biên niên sử (bảng blog ghi chung 1975)."
   },
   {
    "noi": "Đường Xô Viết Nghệ Tĩnh",
@@ -296,7 +546,14 @@
    "trich_goc": "Lúc đầu, đường gồm 2 đoạn được gọi là Rue des Jardins (đường Vườn) và Route de Dankia (đường Đan Kia)",
    "dien_giai": "Thời Pháp đường có hai đoạn: đường Vườn (Rue des Jardins) và đường Đankia (Route de Dankia).",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/xo-viet-nghe-tinh.aspx",
-   "do_chac": "chưa chắc — chỉ đọc được qua đoạn trích của máy tìm kiếm (trang gốc 404)"
+   "do_chac": "chưa chắc — chỉ đọc được qua đoạn trích của máy tìm kiếm (trang gốc 404)",
+   "nguon_them": [
+    "https://tinbds.com/lam-dong/da-lat/duong-xo-viet-nghe-tinh (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)",
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/"
+   ],
+   "xac_nhan": "nguồn khác ghi khác: đoạn 'Route de Dankia' khớp bảng blog ('Dankir → … Tôn Thất Thuyết + Nguyễn Hoàng … + Dankir'); nhưng bảng blog và Báo Lâm Đồng đều ghép 'Jardins (vườn rau) → La Sơn Phu Tử', không phải Xô Viết Nghệ Tĩnh. Tên 'Rue des Jardins' cho đoạn Tôn Thất Thuyết mới chỉ trang tỉnh ghi."
   },
   {
    "noi": "Đường Xô Viết Nghệ Tĩnh",
@@ -304,7 +561,15 @@
    "trich_goc": null,
    "dien_giai": "Năm 1953 hai đoạn đổi tên là Tôn Thất Thuyết và Nguyễn Hoàng; từ 1976 gộp thành Xô Viết Nghệ Tĩnh.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/xo-viet-nghe-tinh.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát; Khớp bảng 1963 phần Nguyễn Hoàng (số 43); bảng 1963 không có Tôn Thất Thuyết"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho; bản đồ AMS 1963 https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf)",
+    "https://tinbds.com/lam-dong/da-lat/duong-xo-viet-nghe-tinh (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog chú (4) 'đường Tôn Thất Thuyết và Nguyễn Hoàng đổi thành Xô Viết Nghệ Tĩnh' (ghi năm 1975); Wikipedia ('Đường Nguyễn Hoàng, Nguyễn Siêu, Tôn Thất Thuyết và một phần đường Dankia nay là đường Xô Viết Nghệ Tĩnh' — có thêm Nguyễn Siêu, lạ vì đường Nguyễn Siêu nay vẫn còn); bản đồ 1963 số 43 Nguyễn Hoàng, số 56 Tôn Thất Thuyết."
   },
   {
    "noi": "Đường Xô Viết Nghệ Tĩnh",
@@ -312,7 +577,11 @@
    "trich_goc": null,
    "dien_giai": "Dài khoảng 3,4 km, lộ giới 20 m, từ đường Phan Đình Phùng tới đường Ankroët.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/xo-viet-nghe-tinh.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát"
+   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát",
+   "nguon_them": [
+    "https://tinbds.com/lam-dong/da-lat/duong-xo-viet-nghe-tinh (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "1 nguồn — số đo 3,4 km, lộ giới 20 m chỉ trang tỉnh (bản chép ghi 'dài khoảng 3,4km', lòng đường 9 m, hè 3 m)."
   },
   {
    "noi": "Đường Yết Kiêu",
@@ -320,7 +589,15 @@
    "trich_goc": null,
    "dien_giai": "Thời Pháp mang tên Henri Maître (nhà nghiên cứu dân tộc học người Pháp); năm 1953 đổi là Yết Kiêu; nay thuộc phường V (cách chia cũ).",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/yet-kieu.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát; Khớp bảng 1963 (số 103)"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho; bản đồ AMS 1963 https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf)",
+    "https://tinbds.com/lam-dong/da-lat/duong-yet-kieu (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog ('Henri Maitre → Yết Kiêu'), Báo Lâm Đồng ('Henri Maitre - Yết Kiêu'), bản đồ 1963 số 103. Ý 'phường V' chỉ trang tỉnh."
   },
   {
    "noi": "Đường Hai Bà Trưng",
@@ -328,7 +605,15 @@
    "trich_goc": null,
    "dien_giai": "Thời Pháp mang tên Pasteur; năm 1953 đổi là Hai Bà Trưng; nay thuộc phường VI (cách chia cũ).",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/hai-ba-trung.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát; Khớp bảng 1963 (số 4 'Đại lộ Hai Bà Trưng'). Lưu ý: tên Pasteur thời Pháp ở đường này, tên Pasteur 1953–1976 lại ở đường Lê Hồng Phong nay"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho; bản đồ AMS 1963 https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf)",
+    "https://tinbds.com/lam-dong/da-lat/pho-hai-ba-trung (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog ('Pasteur → Hai Bà Trưng'), Báo Lâm Đồng ('Pasteur - Hai Bà Trưng'), bản đồ 1963 số 4 'Đại lộ Hai Bà Trưng'. Ý 'phường VI' chỉ trang tỉnh."
   },
   {
    "noi": "Đường Mê Linh",
@@ -336,7 +621,13 @@
    "trich_goc": null,
    "dien_giai": "Tên Mê Linh có từ năm 1953; đường dài khoảng 1.650 m, thuộc khu phố I.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/me-linh.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát; Khớp bảng 1963 (số 41)"
+   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát; Khớp bảng 1963 (số 41)",
+   "nguon_them": [
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho; bản đồ AMS 1963 https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf)",
+    "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://tinbds.com/lam-dong/da-lat/duong-me-linh (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "1 nguồn — năm 1953 chỉ trang tỉnh ghi; bản đồ 1963 số 41 và Wikipedia chỉ xác nhận tên Mê Linh có trước 1975. Độ dài cũng lệch: bản chép trang tỉnh ghi 'khoảng 1,4km' (không phải 1.650 m)."
   },
   {
    "noi": "Hồ Mê Linh (đã lấp)",
@@ -344,7 +635,11 @@
    "trich_goc": null,
    "dien_giai": "Một đoạn đường chạy dọc hồ Mê Linh — hồ này thời Pháp gọi là hồ Saint-Benoît — nay hồ đã bị lấp.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/me-linh.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát"
+   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát",
+   "nguon_them": [
+    "https://baodautu.vn/da-lat-trinh-quy-hoach-chi-tiet-khu-dich-vu-du-lich-canh-quan-ho-me-linh-d211874.html"
+   ],
+   "xac_nhan": "nguồn khác ghi khác: Báo Đầu tư 01/04/2024 nói hồ Mê Linh (phường 9) vẫn còn, đang 'tiếp tục nạo vét lòng hồ, tôn tạo cảnh quan hồ Mê Linh' — trái với 'hồ đã bị lấp'. Tên hồ Saint-Benoît chưa thấy nguồn thứ hai (Báo Lâm Đồng 2013 có 'Saint Benoit - Chi Lăng' nhưng là tên đường)."
   },
   {
    "noi": "Đường Trần Quang Diệu",
@@ -352,7 +647,14 @@
    "trich_goc": null,
    "dien_giai": "Thời Pháp mang tên Bourgery.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/tran-quang-dieu.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+    "https://tinbds.com/lam-dong/da-lat/duong-tran-quang-dieu (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog ('Bourgery → Lý Thái Tổ, Gia Long, Trần Quang Diệu') và Báo Lâm Đồng ('Bourgery - Trần Quang Diệu')."
   },
   {
    "noi": "Đường Trần Quang Diệu",
@@ -360,7 +662,14 @@
    "trich_goc": null,
    "dien_giai": "Năm 1953 đổi là Lý Thái Tổ; sau 1955 đổi là Gia Long; từ 1976 là Trần Quang Diệu; nay thuộc phường X (cách chia cũ).",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/tran-quang-dieu.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát; Khớp bảng 1963 (số 3 'Đại lộ Gia Long' → Trần Quang Diệu)"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho; bản đồ AMS 1963 https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf)",
+    "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://tinbds.com/lam-dong/da-lat/duong-tran-quang-dieu (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog (Lý Thái Tổ, Gia Long, Trần Quang Diệu), bản đồ 1963 số 3 'Đại lộ Gia Long', Wikipedia ('Đại lộ Gia Long nay là đường Trần Quang Diệu'). Ý 'phường X' chỉ trang tỉnh."
   },
   {
    "noi": "Đường Nguyễn Siêu",
@@ -368,7 +677,12 @@
    "trich_goc": null,
    "dien_giai": "Thời Pháp gọi là Đệ nhị lộ Đa Thành (con đường thứ hai của khu Đa Thành); năm 1953 đổi là Nguyễn Siêu. Dài khoảng 630 m, từ Xô Viết Nghệ Tĩnh tới Cao Thắng.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/nguyen-sieu.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát; bảng 1963 không có số cho đường này"
+   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát; bảng 1963 không có số cho đường này",
+   "nguon_them": [
+    "https://tinbds.com/lam-dong/da-lat/pho-nguyen-sieu (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho; bản đồ AMS 1963 https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf)"
+   ],
+   "xac_nhan": "1 nguồn — tên 'Đệ nhị lộ Đa Thành' chỉ trang tỉnh ghi (bản chép: 'Lúc đầu, đường có tên gọi là Đệ nhị lộ Đa Thành (2ème route de Đa Thành), từ năm 1953 đổi là Nguyễn Siêu'); bảng chú dẫn bản đồ 1963 có 'Đường Nguyễn Siêu' (số 47). Độ dài: bản chép ghi khoảng 650 m."
   },
   {
    "noi": "Đường Bạch Đằng",
@@ -376,7 +690,12 @@
    "trich_goc": null,
    "dien_giai": "Thời Pháp gọi là Đệ tứ lộ Đa Thành (4ème route de Đa Thành); năm 1953 đổi là Bạch Đằng.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/bach-dang.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát; Khớp bảng 1963 (số 20)"
+   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát; Khớp bảng 1963 (số 20)",
+   "nguon_them": [
+    "https://tinbds.com/lam-dong/da-lat/duong-bach-dang (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho; bản đồ AMS 1963 https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf)"
+   ],
+   "xac_nhan": "1 nguồn — tên 'Đệ tứ lộ Đa Thành' chỉ trang tỉnh ghi; bản đồ 1963 số 20 xác nhận tên Bạch Đằng có trước 1975."
   },
   {
    "noi": "Đường Nguyễn Văn Cừ",
@@ -384,7 +703,16 @@
    "trich_goc": null,
    "dien_giai": "Thời Pháp mang tên vua Khải Định; năm 1953 đổi là Cường Để; từ 1976 là Nguyễn Văn Cừ.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/nguyen-van-cu.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát; Khớp bảng 1963 (số 67 'Phố Cường Để')"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho; bản đồ AMS 1963 https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf)",
+    "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://tinbds.com/lam-dong/da-lat/duong-nguyen-van-cu (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog ('Khải Định → Cường Để, Nguyễn Văn Cừ'), Báo Lâm Đồng ('Khải Định - Nguyễn Văn Cừ'), bản đồ 1963 số 67 'Phố Cường Để', Wikipedia."
   },
   {
    "noi": "Đường Hoàng Văn Thụ",
@@ -392,7 +720,14 @@
    "trich_goc": null,
    "dien_giai": "Thời Pháp mang tên Jean O'Neill, chủ một trại lớn.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/hoang-van-thu.aspx",
-   "do_chac": "chưa chắc — máy tìm kiếm chỉ tóm tắt, không có câu nguyên văn; trang gốc 404, cần mở lại để soát; hợp với Borel 1927 nhắc 'hồ mới của ông O'Neil'"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+    "https://tinbds.com/lam-dong/da-lat/duong-hoang-van-thu (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — bảng blog ('Jean O'Neil → Hùng Vương, Hoàng Văn Thụ') và Báo Lâm Đồng ('Jean O'Neill - Hoàng Văn Thụ')."
   },
   {
    "noi": "Đường Hoàng Văn Thụ",
@@ -400,7 +735,16 @@
    "trich_goc": "Từ năm 1953, đường được đổi tên là Hùng Vương",
    "dien_giai": "Năm 1953 đổi là Hùng Vương; năm 1976 đường Hùng Vương này đổi là Hoàng Văn Thụ (còn tên Hùng Vương chuyển sang đường Lê Thái Tổ cũ).",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/hoang-van-thu.aspx",
-   "do_chac": "chưa chắc — chỉ đọc được qua đoạn trích của máy tìm kiếm (trang gốc 404); LỆCH: bảng 1963 số 5 'Đại lộ Hùng Vương' ghi nay là Trần Phú — theo trang tỉnh thì Đại lộ Hùng Vương 1963 là Hoàng Văn Thụ nay; nên soát lại vị trí số 5 (đoạn dò ở 108.429–108.432, 11.936–11.939, gần chỗ Trần Phú gặp Hoàng Văn Thụ)"
+   "do_chac": "chắc — đủ 2 nguồn khớp ở 2 trang khác nhau (xem nguon_them), soát 03/12/2026",
+   "nguon_them": [
+    "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+    "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://tinbds.com/lam-dong/da-lat/duong-hoang-van-thu (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho; bản đồ AMS 1963 https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf)"
+   ],
+   "xac_nhan": "đủ 2 nguồn — Đại lộ Hùng Vương (1953–1976) = Hoàng Văn Thụ nay: Wikipedia ('Đại lộ Hùng Vương nay là đường Hoàng Văn Thụ'), bảng blog, Báo Lâm Đồng, trang tỉnh (bản chép: 'từ năm 1953… đổi tên là Hùng Vương… đường Hùng Vương mang tên Hoàng Văn Thụ'). Bảng 1963 số 5 ghi 'nay Trần Phú' là vì số 5 nằm trên khúc ngắn từ ngã năm (Lê Hồng Phong – Pasteur) tới ngã ba Hoàng Văn Thụ – Ba Tháng Hai, khúc này nay thuộc Trần Phú; còn con đại lộ thì nay là Hoàng Văn Thụ."
   },
   {
    "noi": "Đường Thái Phiên",
@@ -408,7 +752,11 @@
    "trich_goc": "Đường Thái Phiên dài 1.830m, lộ giới: 20m, từ đường Ngô Gia Tự đến đập Thái Phiên",
    "dien_giai": "Đường dài 1.830 m, từ đường Ngô Gia Tự tới đập Thái Phiên; trang không ghi tên cũ.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/thai-phien.aspx",
-   "do_chac": "chưa chắc — chỉ đọc được qua đoạn trích của máy tìm kiếm (trang gốc 404)"
+   "do_chac": "chưa chắc — chỉ đọc được qua đoạn trích của máy tìm kiếm (trang gốc 404)",
+   "nguon_them": [
+    "https://tinbds.com/lam-dong/da-lat/duong-thai-phien (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "nguồn khác ghi khác: bản chép trang tỉnh ghi 'dài khoảng 3.5km… điểm cuối giao với đường Huỳnh Tấn Phát' (không phải 1.830 m tới đập Thái Phiên) — có thể trang đã sửa sau khi đường nối dài; chưa có nguồn thứ hai."
   },
   {
    "noi": "Đường Hồ Xuân Hương",
@@ -416,7 +764,11 @@
    "trich_goc": "Đường Hồ Xuân Hương dài 2,05km, lộ giới: 20m, từ đường Phan Chu Trinh đến đường Thái Phiên",
    "dien_giai": "Đường dài 2,05 km, từ đường Phan Chu Trinh tới đường Thái Phiên.",
    "trang": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/ho-xuan-huong.aspx",
-   "do_chac": "chưa chắc — chỉ đọc được qua đoạn trích của máy tìm kiếm (trang gốc 404); Khớp bảng 1963 (số 33)"
+   "do_chac": "chưa chắc — chỉ đọc được qua đoạn trích của máy tìm kiếm (trang gốc 404); Khớp bảng 1963 (số 33)",
+   "nguon_them": [
+    "https://tinbds.com/lam-dong/da-lat/duong-ho-xuan-huong (chép lại lời trang tỉnh — chỉ để đọc lại câu gốc, không tính là nguồn riêng)"
+   ],
+   "xac_nhan": "nguồn khác ghi khác: bản chép trang tỉnh ghi 'dài khoảng 2,5km… điểm cuối giao đường Ngô Gia Tự' (không phải 2,05 km tới Thái Phiên); chưa có nguồn thứ hai."
   }
  ]
 }

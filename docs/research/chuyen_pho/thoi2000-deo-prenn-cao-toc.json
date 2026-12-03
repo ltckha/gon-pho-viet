@@ -1,0 +1,49 @@
+{
+ "slug": "thoi2000-deo-prenn-cao-toc",
+ "ten": "Đèo Prenn",
+ "ten_cu": null,
+ "ten_noi": "Đèo Prenn",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt 2000–2009",
+ "tieu_de": "Đường cao tốc tới chân đèo",
+ "cau_mo": "Xuống tới chân đèo Prenn là gặp con đường cao tốc bốn làn chạy về phía sân bay. Con đường đó mới thông xe mùa hè năm 2008.",
+ "bai_ke": "Bà con mình ơi, ai từ sân bay Liên Khương lên Đà Lạt thì chạy một mạch đường cao tốc rồi mới vô đèo Prenn. Đoạn đường đó mới có từ năm 2008.\n\nNăm 2004, đường cao tốc nối sân bay Liên Khương với chân đèo Prenn được khởi công, ở dưới chân núi Voi, xã Hiệp An. Báo Tuổi Trẻ kể theo thiết kế, hai bên đường có dải trồng hoa.\n\nLàm hơn bốn năm. Ngày 29 tháng 6 năm 2008, đường được khánh thành. Báo VnExpress gọi đây là đường cao tốc đầu tiên của Đà Lạt: bốn làn xe, dài gần hai chục cây số, chạy từ sân bay Liên Khương tới chân đèo Prenn. Nó là đoạn cuối của tuyến cao tốc Dầu Giây – Đà Lạt.\n\nVì sao cần con đường này? Cũng bài báo đó kể, năm 2008 Đà Lạt dự kiến đón chừng hai triệu lượt khách, mà phần lớn khách lên bằng đường bộ.\n\nHai tờ báo ghi ngày khởi công với chiều dài hơi khác nhau, nên ở đây chỉ nói năm 2004 và gần hai chục cây số cho chắc.\n\nVậy đó bà con. Lần tới xuống tới chân đèo Prenn mà thấy đường rộng thênh thang chạy về phía sân bay, nhớ là con đường đó mới gần hai chục năm tuổi.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Khởi công đường cao tốc nối sân bay Liên Khương với chân đèo Prenn, dưới chân núi Voi, xã Hiệp An (Đức Trọng); hai bên thiết kế dải trồng hoa [Tuổi Trẻ 31/1/2004]. Ngày khởi công lệch: 30/1/2004 (Tuổi Trẻ) ↔ 30/4/2004 (VnExpress) → chỉ nói \"năm 2004\". Không nêu đơn vị thi công",
+   "nguon": [
+    "https://tuoitre.vn/khoi-cong-duong-cao-toc-lien-khuong---prenn-18068.htm",
+    "https://vnexpress.net/thong-xe-duong-cao-toc-dau-tien-cua-da-lat-2107258.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "29/6/2008 khánh thành đường cao tốc đầu tiên của Đà Lạt, 4 làn, từ sân bay Liên Khương tới chân đèo Prenn, phân đoạn cuối của cao tốc Dầu Giây – Đà Lạt [VnExpress 30/6/2008]; Wikipedia Biên niên sử: 29/6/2008 khánh thành",
+   "nguon": [
+    "https://vnexpress.net/thong-xe-duong-cao-toc-dau-tien-cua-da-lat-2107258.html",
+    "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_2000"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Chiều dài lệch: gần 18 km (Tuổi Trẻ) ↔ 19,2 km (VnExpress) → kể \"gần hai chục cây số\"",
+   "nguon": [
+    "https://tuoitre.vn/khoi-cong-duong-cao-toc-lien-khuong---prenn-18068.htm",
+    "https://vnexpress.net/thong-xe-duong-cao-toc-dau-tien-cua-da-lat-2107258.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Năm 2008 Đà Lạt dự kiến đón khoảng 2 triệu lượt khách, phần lớn bằng đường bộ [VnExpress 30/6/2008, đoạn 3]",
+   "nguon": [
+    "https://vnexpress.net/thong-xe-duong-cao-toc-dau-tien-cua-da-lat-2107258.html"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.9054,
+ "lon": 108.4481,
+ "ngay_kiem": "2026-12-03",
+ "chua_chac": false,
+ "ghi_chu": "Toạ độ: nơi \"Đèo Prenn\" trong 2026-12-02_dalat_history_facts.json (cũng có trong points_now.json). Đường 723 Đà Lạt – Nha Trang (2007) không qua đèo Prenn → không kể ở đây. Nhà ga Liên Khương 2009 thuộc Đức Trọng → không kể."
+}

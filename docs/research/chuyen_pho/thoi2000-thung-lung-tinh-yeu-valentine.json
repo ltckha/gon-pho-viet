@@ -1,0 +1,48 @@
+{
+ "slug": "thoi2000-thung-lung-tinh-yeu-valentine",
+ "ten": "Thung lũng Tình Yêu",
+ "ten_cu": null,
+ "ten_noi": "Thung lũng Tình Yêu",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt 2000–2009",
+ "tieu_de": "Ngày Valentine đầu tiên ở thung lũng",
+ "cau_mo": "Tới Thung lũng Tình Yêu, bà con thấy từng đôi dắt tay nhau. Mà lễ hội đúng ngày Valentine ở đây mới có từ năm 2008.",
+ "bai_ke": "Bà con mình ơi, ở Thung lũng Tình Yêu, lễ hội đúng ngày Valentine mới có từ năm 2008.\n\nNăm 2002, bản quy hoạch chung của Đà Lạt đã ghi Thung lũng Tình Yêu, ở phường 8, là một trong mấy khu du lịch mới cần làm.\n\nRồi ngày 14 tháng 2 năm 2008, khu du lịch tổ chức lễ hội Tình nhân lần đầu tiên. Báo Sài Gòn Giải Phóng kể hàng trăm cặp tình nhân cùng hàng ngàn du khách kéo về. Có trò chơi cho từng đôi, có đua xe đạp đôi, và có cả màn thi hôn lâu để lập \"kỷ lục\".\n\nHai tờ báo ghi cái kỷ lục nụ hôn năm đó dài ngắn khác nhau. Nên mình chỉ biết là có, còn bao nhiêu phút thì chưa chắc.\n\nNăm sau, ngày 14 tháng 2 năm 2009, lễ hội làm lần thứ hai. Báo VnExpress kể hàng ngàn người tới. Các đôi đua thuyền đạp nước trên hồ Đa Thiện trong thung lũng, rồi nhảy cha-cha-cha. Tối thì có ca nhạc về tình yêu.\n\nVậy đó bà con. Từ cuối thập niên 2000, ngày 14 tháng 2 có thêm một chỗ hẹn cho các đôi: Thung lũng Tình Yêu. Lần tới đạp vịt trên hồ, nhớ là hồi năm 2009 có người đua nhau đạp ở đây đó.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Quy hoạch chung 2002 (QĐ 409/2002/QĐ-TTg) định làm khu du lịch mới, trong đó Thung lũng Tình Yêu ở phường 8 [Điều 1, mục khu du lịch nghỉ dưỡng]",
+   "nguon": [
+    "https://hethongphapluat.vn/decision-no-409-2002-qd-ttg-of-may-27-2002-ratifying-the-readjusted-general-planning-of-da-lat-city-lam-dong-province-and-its-adjacent-areas-to-2020.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "14/2/2008 lễ hội Tình nhân (Valentine) lần đầu ở Thung lũng Tình Yêu: hàng trăm cặp, hàng ngàn khách; trò chơi đôi, đua xe đạp đôi, lập \"kỷ lục\" nụ hôn [SGGP 15/2/2008]; VnExpress 14/2/2009 ghi 2009 là lần thứ hai — khớp",
+   "nguon": [
+    "https://www.sggp.org.vn/ngot-ngao-nhung-nu-hon-post281038.html",
+    "https://vnexpress.net/hang-nghin-nguoi-den-le-hoi-tinh-yeu-da-lat-2127237.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Độ dài \"kỷ lục\" nụ hôn 2008 lệch: 8 phút (SGGP) ↔ 10 phút 52 giây (VnExpress) → không nêu số",
+   "nguon": [
+    "https://www.sggp.org.vn/ngot-ngao-nhung-nu-hon-post281038.html",
+    "https://vnexpress.net/hang-nghin-nguoi-den-le-hoi-tinh-yeu-da-lat-2127237.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "14/2/2009 lần 2: hàng nghìn người, đua thuyền đạp nước trên hồ, nhảy cha-cha-cha, đêm ca nhạc tình yêu [VnExpress 14/2/2009]",
+   "nguon": [
+    "https://vnexpress.net/hang-nghin-nguoi-den-le-hoi-tinh-yeu-da-lat-2127237.html"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.97819,
+ "lon": 108.44992,
+ "ngay_kiem": "2026-12-03",
+ "chua_chac": false,
+ "ghi_chu": "Toạ độ: trang thung-lung-tinh-yeu trong places_now.json. Không kể số người dự (trên 7.000, chỉ một nguồn). Vụ đào thiếc lậu 2006 (vụ phạm pháp) đã bỏ từ khâu tư liệu."
+}

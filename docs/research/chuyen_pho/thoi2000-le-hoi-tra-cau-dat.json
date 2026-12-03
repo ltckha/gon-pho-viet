@@ -1,0 +1,34 @@
+{
+ "slug": "thoi2000-le-hoi-tra-cau-dat",
+ "ten": "Đồi chè Cầu Đất",
+ "ten_cu": null,
+ "ten_noi": "Đồi chè Cầu Đất",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt 2000–2009",
+ "tieu_de": "Mùa đông năm 2006, đồi chè đón khách",
+ "cau_mo": "Đồi chè Cầu Đất bây giờ khách lên đông. Mà có một mốc đáng nhớ: dịp lễ hội trà cuối năm 2006, Sở trà mở cửa đón khách.",
+ "bai_ke": "Bà con mình ơi, đồi chè Cầu Đất có từ thời người Pháp. Báo VnExpress năm 2006 viết Sở trà Cầu Đất là nơi hơn tám chục năm trước, mấy nhà khoa học Pháp gieo những mầm trà đầu tiên ở Lâm Đồng.\n\nCuối năm 2006, tỉnh Lâm Đồng lần đầu tiên làm Lễ hội văn hóa trà, từ ngày 21 tới ngày 24 tháng 12. Báo Thanh Niên gọi đây là lễ hội văn hóa trà đầu tiên ở Việt Nam. Lễ hội trải dọc quốc lộ 20, từ Bảo Lộc lên tới Đà Lạt, có ba mươi sáu thương hiệu trà góp mặt.\n\nDịp đó, Sở trà Cầu Đất mở cửa đón khách. Tức là khách được vô tận đồi chè, coi nơi trà được gieo trồng từ mấy chục năm trước.\n\nLễ hội còn có diễu hành các thương hiệu trà, có triển lãm địa lan, và hội chợ Đà Lạt mùa đông.\n\nVậy đó bà con. Mấy hàng chè gieo từ thời người Pháp, tới mùa đông năm 2006 thì thành chỗ khách lễ hội ghé thăm. Lần tới đứng giữa đồi chè Cầu Đất, nhớ là cái lễ hội trà đầu tiên của cả nước có ghé ngang đây.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Sở trà Cầu Đất: hơn 80 năm trước các nhà khoa học Pháp gieo những mầm trà đầu tiên tại Lâm Đồng; dịp Lễ hội trà 12/2006 Sở trà mở cửa đón khách; lễ hội có diễu hành thương hiệu trà, triển lãm địa lan, hội chợ Đà Lạt mùa đông [VnExpress 10/10/2006, đoạn 3–5]",
+   "nguon": [
+    "https://vnexpress.net/le-hoi-van-hoa-tra-vn-lan-dau-to-chuc-tai-da-lat-1890350.html"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "21–24/12/2006 Lễ hội văn hóa trà đầu tiên ở Việt Nam, dọc quốc lộ 20 từ Bảo Lộc lên Đà Lạt; 36 thương hiệu trà [Thanh Niên 3/12/2006]; VnExpress 2006 và Wikipedia Biên niên sử cũng ghi lễ hội trà 2006. Số ngày lệch (4 ↔ 5) → chỉ nêu ngày bắt đầu, kết thúc theo Thanh Niên",
+   "nguon": [
+    "https://thanhnien.vn/le-hoi-van-hoa-tra-dau-tien-o-viet-nam-185105025.htm",
+    "https://vnexpress.net/le-hoi-van-hoa-tra-vn-lan-dau-to-chuc-tai-da-lat-1890350.html",
+    "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_2000"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.88225,
+ "lon": 108.55748,
+ "ngay_kiem": "2026-12-03",
+ "chua_chac": false,
+ "ghi_chu": "Toạ độ: trang cau-dat trong places_now.json. Không nêu tên công ty trà. Đã có cau-dat.json (chuyện chính) — bài này kể dịp lễ hội trà 2006."
+}

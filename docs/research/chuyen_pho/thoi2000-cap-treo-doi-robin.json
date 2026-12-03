@@ -1,0 +1,63 @@
+{
+ "slug": "thoi2000-cap-treo-doi-robin",
+ "ten": "Đồi Robin – cáp treo Đà Lạt",
+ "ten_cu": null,
+ "ten_noi": "Đồi Robin – cáp treo Đà Lạt",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt 2000–2009",
+ "tieu_de": "Sợi cáp băng qua rừng thông",
+ "cau_mo": "Ngước lên đồi Robin, thấy mấy cái ca-bin nhiều màu đi qua rừng thông. Sợi cáp đó mới chở khách từ đầu năm 2003.",
+ "bai_ke": "Bà con mình ơi, ngước lên đồi Robin, thấy mấy cái ca-bin nhiều màu đi qua rừng thông. Sợi cáp đó mới có ở Đà Lạt chừng hơn hai chục năm.\n\nNgày 3 tháng 2 năm 2002, cáp treo được khởi công. Chừng một năm sau, ngày 1 tháng 2 năm 2003, cáp treo chính thức chở khách.\n\nĐường cáp đi từ đỉnh đồi Robin, băng qua rừng thông, xuống tới Thiền viện Trúc Lâm bên hồ Tuyền Lâm. Dài hơn hai cây số. Báo Tuổi Trẻ kể có năm chục ca-bin, nhiều màu.\n\nLàm cáp treo trên núi thì phải lo cả chuyện cúp điện. Báo Thanh Niên kể hệ thống có máy phát điện dự phòng, lại có thêm một động cơ chạy dầu để kéo ca-bin về ga khi mất điện.\n\nMùa hè năm 2004, từ ngày 6 tháng 8, ở đây có thêm một trò mới, tên nghe vui lắm: \"cà phê cảm giác trên cáp về đêm\". Tức là ngồi ca-bin chạy trong đêm, giữa rừng thông.\n\nVậy đó bà con. Từ đầu năm 2003, ngọn đồi này thành chỗ bắt đầu một chuyến đi trên không, băng qua rừng thông xuống tới hồ. Lần tới đứng trên đồi Robin nhìn sợi cáp, nhớ là nó mới hơn hai chục tuổi.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Khởi công 3/2/2002 [Tuổi Trẻ 5/8/2009, mục 5]; Wikipedia Biên niên sử: năm 2002 khởi công cáp treo",
+   "nguon": [
+    "https://tuoitre.vn/nhung-cong-trinh-cap-treo-noi-tieng-viet-nam-330228.htm",
+    "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_2000"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Chính thức hoạt động 1/2/2003 [Tuổi Trẻ 5/8/2009; Thanh Niên 21/2/2010]",
+   "nguon": [
+    "https://tuoitre.vn/nhung-cong-trinh-cap-treo-noi-tieng-viet-nam-330228.htm",
+    "https://thanhnien.vn/hoi-hop-cap-treo-185359004.htm"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Đi từ đỉnh đồi Robin tới Thiền viện Trúc Lâm – hồ Tuyền Lâm; dài 2.300 m (Tuổi Trẻ) ↔ 2.267 m (Thanh Niên) → kể \"hơn hai cây số\"",
+   "nguon": [
+    "https://tuoitre.vn/nhung-cong-trinh-cap-treo-noi-tieng-viet-nam-330228.htm",
+    "https://thanhnien.vn/hoi-hop-cap-treo-185359004.htm"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "50 ca-bin nhiều màu [Tuổi Trẻ 5/8/2009, mục 5]",
+   "nguon": [
+    "https://tuoitre.vn/nhung-cong-trinh-cap-treo-noi-tieng-viet-nam-330228.htm"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Có máy phát dự phòng và động cơ diesel kéo ca-bin về ga khi mất điện [Thanh Niên 21/2/2010, khung Cáp treo Đà Lạt]",
+   "nguon": [
+    "https://thanhnien.vn/hoi-hop-cap-treo-185359004.htm"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Từ 6/8/2004 có chương trình \"Cà phê cảm giác trên cáp về đêm\"; ga đi trên đồi Robin, ga đến phía Trúc Lâm [Tuổi Trẻ 5/8/2009, mục 5]. Không nêu tên, món của nhà hàng ở hai ga",
+   "nguon": [
+    "https://tuoitre.vn/nhung-cong-trinh-cap-treo-noi-tieng-viet-nam-330228.htm"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.928,
+ "lon": 108.438,
+ "ngay_kiem": "2026-12-03",
+ "chua_chac": false,
+ "ghi_chu": "Toạ độ: nơi \"Đồi Robin – cáp treo Đà Lạt\" trong docs/research/chuyen_xua/2026-12-02_dalat_history_facts.json (cũng có trong points_now.json); ten_noi trùng tên nơi đó để chuyện gắn vào cùng chấm. Đã có doi-robin.json (chuyện chính) — bài này kể thời 2002–2004."
+}

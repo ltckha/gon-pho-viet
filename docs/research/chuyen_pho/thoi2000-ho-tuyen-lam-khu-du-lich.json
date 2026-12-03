@@ -1,0 +1,47 @@
+{
+ "slug": "thoi2000-ho-tuyen-lam-khu-du-lich",
+ "ten": "Hồ Tuyền Lâm",
+ "ten_cu": null,
+ "ten_noi": "Hồ Tuyền Lâm",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt 2000–2009",
+ "tieu_de": "Ngày đầu năm 2004 của hồ Tuyền Lâm",
+ "cau_mo": "Hồ Tuyền Lâm bây giờ là khu du lịch lớn. Mà nó bắt đầu làm du lịch từ đúng ngày đầu năm 2004.",
+ "bai_ke": "Bà con mình ơi, hồ Tuyền Lâm nằm cách trung tâm Đà Lạt chừng sáu cây số về phía nam. Mặt hồ rộng chừng ba trăm năm chục héc ta.\n\nNăm 2002, bản quy hoạch chung của Đà Lạt ghi rõ: làm một khu du lịch mới ở Tuyền Lâm, thuộc phường 3 và phường 4.\n\nHai năm sau, ngày 1 tháng 1 năm 2004, khu du lịch hồ Tuyền Lâm bắt đầu hoạt động.\n\nHồi đó tỉnh tính lớn. Báo Thanh Niên kể tỉnh mong tới năm 2010, quanh hồ sẽ có sáu ngàn tám trăm phòng nghỉ cao cấp. Mà làm du lịch giữa rừng thông đâu có dễ. Tới năm 2012, tức là sau tám năm, mới có hai dự án đi vào hoạt động.\n\nCó một chuyện cần nói cho rõ: hồi thập niên 2000, Tuyền Lâm chưa phải khu du lịch quốc gia. Phải tới năm 2017, hồ mới được công nhận khu du lịch quốc gia. Còn năm 2004 chỉ là lúc khu du lịch mới bắt đầu.\n\nVậy đó bà con. Cái hồ giữa rừng thông này, đầu năm 2004 mới mở cửa làm du lịch, rồi đi từng bước chậm, hơn chục năm sau mới thành khu du lịch quốc gia. Lần tới ngồi bên bờ hồ Tuyền Lâm, nhớ là nó mới làm du lịch chừng hai chục năm.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Hồ rộng 350 ha, cách trung tâm khoảng 6 km về phía nam; khu du lịch bắt đầu hoạt động 1/1/2004; tới 2017 mới được công nhận khu du lịch quốc gia [Tuổi Trẻ 16/2/2017, đoạn 6–8; Báo Lâm Đồng 2017 cùng câu — theo ghi chú tư liệu]",
+   "nguon": [
+    "https://tuoitre.vn/du-lich/ho-tuyen-lam-duoc-cong-nhan-khu-du-lich-quoc-gia-1265773.htm"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Quy hoạch chung 2002 định làm khu du lịch mới Tuyền Lâm ở phường 3, 4 [QĐ 409/2002/QĐ-TTg, Điều 1]",
+   "nguon": [
+    "https://hethongphapluat.vn/decision-no-409-2002-qd-ttg-of-may-27-2002-ratifying-the-readjusted-general-planning-of-da-lat-city-lam-dong-province-and-its-adjacent-areas-to-2020.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Khu du lịch lập khoảng 2004; tỉnh tính tới 2010 có 6.800 phòng cao cấp, nhưng sau 8 năm (2012) mới 2 dự án đi vào hoạt động [Thanh Niên 17/6/2012, đoạn 1–2]",
+   "nguon": [
+    "https://thanhnien.vn/du-an-khu-du-lich-rua-18562376.htm"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Năm 2004 khu du lịch bắt đầu (Tuổi Trẻ 2017) ↔ khu lập khoảng 2004 (Thanh Niên 2012) — hai nguồn khớp",
+   "nguon": [
+    "https://tuoitre.vn/du-lich/ho-tuyen-lam-duoc-cong-nhan-khu-du-lich-quoc-gia-1265773.htm",
+    "https://thanhnien.vn/du-an-khu-du-lich-rua-18562376.htm"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.8997,
+ "lon": 108.4323,
+ "ngay_kiem": "2026-12-03",
+ "chua_chac": false,
+ "ghi_chu": "Toạ độ: nơi \"Hồ Tuyền Lâm\" trong 2026-12-02_dalat_history_facts.json (cùng thoi-ho-tuyen-lam-thuy-loi.json). Sửa theo nguồn: khu du lịch quốc gia là 2017, không phải thập niên 2000. Đã có thoi-ho-tuyen-lam-thuy-loi.json (1980s) và nay-ho-tuyen-lam-khu-du-lich.json (2017) — bài này là khúc giữa 2002–2012."
+}

@@ -1,0 +1,49 @@
+{
+ "slug": "ty-buu-dien-da-lat",
+ "the_1963": "23",
+ "ten_noi": "Ty Bưu Điện (bản đồ 1963) — đường Trần Phú gần nhà thờ Con Gà; nay khu Bưu điện – Viễn thông (VNPT) cạnh tháp ăng-ten, vị trí đúng toà nhà chưa chắc",
+ "ten": "Ty Bưu điện Đà Lạt",
+ "ten_cu": "Ty Bưu Điện",
+ "loai": "chuyen_xua",
+ "chu_de": "bưu điện",
+ "tieu_de": "Ra bưu điện để nói chuyện xa",
+ "cau_mo": "Trên đường Trần Phú, gần nhà thờ Con Gà, bản đồ năm 1963 ghi Ty Bưu Điện. Hồi đó muốn nói chuyện với người ở xa, người Đà Lạt phải ra đây đó bà con.",
+ "bai_ke": "Bà con mình ơi, bây giờ ai cũng cầm điện thoại trong tay. Chứ hồi xưa, muốn nghe tiếng người ở xa là chuyện lớn lắm.\n\nĐầu năm 1930, báo Hà Thành ngọ báo đưa tin đường dây điện thoại Đà Lạt – Sài Gòn đang mắc, mới nối tới Tháp Chàm. Chừng một tháng sau, Thực nghiệp dân báo kể cuộc gọi đầu tiên từ Sài Gòn lên Đà Lạt đã nói được. Từ đó Đà Lạt trên núi mới nghe được tiếng dưới đồng bằng.\n\nTới thời bản đồ này, ty bưu điện Đà Lạt nằm đối diện nhà thờ Con Gà. Một người Đà Lạt cũ kể, cả thành phố chỉ có vài trăm số điện thoại, nhà khá giả với công sở mới có máy. Ai cần gọi thì ra bưu điện.\n\nNgười đó kể lần gọi qua tận Canada. Trả tiền ở quầy trước. Nhân viên gọi tổng đài Sài Gòn, tổng đài nối đi nước ngoài. Đầu bên kia bắt máy rồi, người gọi mới được vô một buồng nhỏ có cửa xếp, cầm ống nghe mà nói.\n\nNgày nay khu bưu điện, viễn thông trên đường Trần Phú có thêm cây tháp ăng-ten bằng thép cao chừng bảy chục mét, gồm mười bảy đoạn, nặng gần một trăm năm chục tấn. Dáng nó chóp nhọn nên người ta gọi vui là tháp Eiffel Đà Lạt. Từ mùa hè 2025, tháp được thắp đèn vào buổi tối.\n\nVậy đó bà con. Ngày xưa phải ra bưu điện, chờ tổng đài nối dây. Giờ cây tháp sát bên lo cho tiếng nói của cả phố đi xa.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Hà Thành ngọ báo 12/2/1930: đường điện thoại Đà Lạt – Sài Gòn mới thông tới Tour-cham (Tháp Chàm), dự tính đầu tháng 3 gọi được Sài Gòn; Thực nghiệp dân báo 3/3/1930: ngày 28/2/1930 Thống đốc Nam Kỳ thông tin bằng điện thoại lần thứ nhất (Sài Gòn – Đà Lạt). Đây là chuyện đường dây của ngành bưu điện Đà Lạt, chưa có nguồn nói cuộc gọi qua đúng toà nhà này",
+   "nguon": [
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Rhc19300212.2.11",
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Nt19300303.2.14"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Ty bưu điện nằm đối diện nhà thờ Con Gà; thời đó Đà Lạt chỉ vài trăm số điện thoại, nhà giàu và công sở mới có; năm 1974 gọi đi Canada: trả tiền ở quầy, nhân viên gọi tổng đài Sài Gòn nối, vào buồng nhỏ cửa xếp (hồi ức một người, một blog) → 'kể'",
+   "nguon": [
+    "https://www.muctimsonden.com/2022/09/buu-ien-lat.html"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Tháp ăng-ten thép ở số 6 Trần Phú, cao ~70 m, 17 đoạn, ~149 tấn, gọi 'tháp Eiffel Đà Lạt'; từ hè 2025 VNPT Lâm Đồng thắp đèn LED. Năm LỆCH: Nhân Dân ghi dựng 1994, Biên niên sử Đà Lạt ghi khánh thành tháp bưu điện 12/8/1996 → bài không nêu năm dựng",
+   "nguon": [
+    "https://nhandan.vn/thap-eiffel-da-lat-bieu-tuong-sinh-dong-tren-xu-ngan-hoa-post956498.html",
+    "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Toạ độ: thẻ 1963 số 23; OSM điểm bưu điện – viễn thông node/1152319272 cách ~20 m, 'Bưu Điện Thành Phố Đà Lạt Đường Trần Phú' cách ~155 m; thẻ 23 và thẻ 34 (Tòa Thị Chánh) chỉ cách ~100 m. Chưa có nguồn nói bưu điện 1963 chính là toà nhà nào hiện nay → chua_chac",
+   "nguon": [
+    "https://www.openstreetmap.org/node/1152319272",
+    "https://www.openstreetmap.org/node/12832750937"
+   ],
+   "do_chac": "chưa chắc"
+  }
+ ],
+ "lat": 11.93711,
+ "lon": 108.43791,
+ "ngay_kiem": "2026-12-02",
+ "chua_chac": true
+}

@@ -9200,6 +9200,84 @@
    "slug_pho": "nguyen-van-troi"
   },
   {
+   "id": "nha_may_nuoc_than_tho",
+   "ten_nay": "Nhà máy nước hồ Than Thở",
+   "ten_cu": "Nhà máy nước cũ",
+   "lat": 11.95372,
+   "lon": 108.47721,
+   "sai_so_m": 300,
+   "the_1963": {
+    "so": "108"
+   },
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Nước hồ lên đồi rồi chảy về phố",
+    "cau_mo": "Gần bờ nam hồ Than Thở, bản đồ năm 1963 ghi ba chữ Nhà Máy Nước. Đây là chỗ lọc nước cho cả Đà Lạt hồi xưa đó bà con.",
+    "bai_ke": "Bà con mình ơi, hồi Đà Lạt còn nhỏ, nhà máy nước đầu tiên chỉ là một cái trạm nhỏ quanh Hồ Lớn, đủ cho mấy nhà người ở thưa thớt. Trạm đó về sau tháo dỡ, giấy tờ cũng không còn.\n\nPhố đông dần, người Pháp lấy hồ Than Thở làm hồ chứa nước cho thành phố. Năm 1938, nhà máy nước hồ Than Thở được xây. Địa chí Đà Lạt và báo Tuổi Trẻ đều ghi năm này.\n\nCách làm thì vầy. Nước hồ chảy theo một cái ống gang vô nhà máy. Ở đây nước được để lắng cho đất cát chìm xuống, rồi chảy qua tám bể lọc cát lộ thiên, rồi khử trùng, chứa vô bể nước sạch.\n\nCái hay là Đà Lạt không xây tháp nước. Phố nhiều đồi, nên người ta bơm nước sạch lên mấy bể chứa đặt trên đỉnh đồi. Một bể ở dinh Toàn quyền, một bể gần dinh Thị trưởng, một bể trong khu Viện Pasteur. Từ trên đồi, nước tự chảy xuống các nhà bên dưới.\n\nVề sau có thêm nhà máy bên hồ Xuân Hương, rồi nhà máy Suối Vàng lớn hơn nhiều. Sách gọi nhà máy bên hồ Than Thở là nhà máy nước cũ. Hồ Than Thở bồi cạn dần, nên theo Địa chí, từ năm 1981 nhà máy chuyển qua lấy nước hồ Chiến Thắng. Sách vẫn kể nó là một trong ba nhà máy cấp nước cho thành phố.\n\nBây giờ nhà máy còn chạy hay không, tụi em chưa tìm được tin chắc.\n\nVậy đó bà con. Ly nước sạch của người Đà Lạt xưa đi một vòng: từ hồ, qua bể lọc, lên đỉnh đồi, rồi mới chảy về phố.",
+    "nguon": [
+     "https://dalatarchi-tranconghoakts.blogspot.com/2012/12/ia-chi-lat_9.html",
+     "https://tuoitre.vn/nguoi-da-lat-giu-nuoc-dau-nguon-20191019212924314.htm",
+     "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
+     "https://www.openstreetmap.org/#map=17/11.95372/108.47721"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Nhà máy nước đầu tiên ghi nhận hoạt động từ 1920, công suất nhỏ, cho dân cư quanh Hồ Lớn; đã tháo dỡ, không còn tài liệu",
+      "nguon": [
+       "https://dalatarchi-tranconghoakts.blogspot.com/2012/12/ia-chi-lat_9.html",
+       "https://tuoitre.vn/nguoi-da-lat-giu-nuoc-dau-nguon-20191019212924314.htm"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Năm 1938 xây nhà máy nước hồ Than Thở. Năm làm hồ thì LỆCH (Địa chí, Tuổi Trẻ: 1937; chuyện hồ Than Thở trong kho: đắp đập 1917) → bài không nêu năm làm hồ",
+      "nguon": [
+       "https://dalatarchi-tranconghoakts.blogspot.com/2012/12/ia-chi-lat_9.html",
+       "https://tuoitre.vn/nguoi-da-lat-giu-nuoc-dau-nguon-20191019212924314.htm",
+       "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Nước hồ vào nhà máy bằng ống gang Ø300; lắng, lọc, khử trùng, chứa bể nước sạch 300 m³; nhà máy có bể kết cợn, 2 bể lắng, 8 bể lọc cát hở; nước sạch bơm lên 3 bể chứa thông nhau (dinh Toàn quyền, gần dinh Thị trưởng – Resimaire, khu Viện Pasteur – Calypso). Công suất LỆCH ngay trong Địa chí (4.300 và 8.400 m³/ngày) → bài không nêu",
+      "nguon": [
+       "https://dalatarchi-tranconghoakts.blogspot.com/2012/12/ia-chi-lat_9.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đà Lạt đồi núi nên không xây thủy tháp, chỉ xây hồ chứa trên cao điểm các ngọn đồi",
+      "nguon": [
+       "https://tuoitre.vn/nguoi-da-lat-giu-nuoc-dau-nguon-20191019212924314.htm",
+       "https://dalatarchi-tranconghoakts.blogspot.com/2012/12/ia-chi-lat_9.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Nhà máy hồ Xuân Hương xây 1949; Suối Vàng sau 1975; nhà máy hồ Than Thở 'còn được gọi là nhà máy nước cũ'; sau 1981 lấy nước thô từ hồ Chiến Thắng; Địa chí kể là một trong ba nhà máy cấp nước (năm 2007 vẫn sản xuất)",
+      "nguon": [
+       "https://dalatarchi-tranconghoakts.blogspot.com/2012/12/ia-chi-lat_9.html",
+       "https://tuoitre.vn/nguoi-da-lat-giu-nuoc-dau-nguon-20191019212924314.htm"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Toạ độ: thẻ 1963 số 108, cách mép nam hồ Than Thở ~120–250 m. OpenStreetMap không vẽ nhà máy nước ở đây (tải dữ liệu OSM ô quanh điểm 03/12: chỉ nhà dân), không tìm được địa chỉ, hiện trạng nhà máy → nhận diện 'gần chắc', hiện trạng chưa rõ",
+      "nguon": [
+       "https://www.openstreetmap.org/#map=17/11.95372/108.47721"
+      ],
+      "do_chac": "chưa chắc"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": true
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "công trình cấp nước",
+   "duong": null
+  },
+  {
    "id": "nha_nguyen_bien_duc",
    "ten_nay": "Nhà nguyện Biển Đức (tu viện Franciscaines)",
    "ten_cu": "Đan viện Biển Đức; tu viện dòng Franciscaines",
@@ -9910,6 +9988,82 @@
    ]
   },
   {
+   "id": "san_van_dong_bo_ho",
+   "ten_nay": "Sân vận động Đà Lạt (bên hồ Xuân Hương)",
+   "ten_cu": "Sân vận động; sân banh bờ hồ",
+   "lat": 11.93898,
+   "lon": 108.44523,
+   "sai_so_m": 300,
+   "the_1963": {
+    "so": "76"
+   },
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Sân banh bên mặt hồ",
+    "cau_mo": "Chỗ Quảng trường Lâm Viên bây giờ, hồi xưa là sân vận động của Đà Lạt. Bản đồ năm 1963 vẽ cái sân ngay sát bờ nam hồ Xuân Hương đó bà con.",
+    "bai_ke": "Bà con mình ơi, ít thành phố nào có cái sân banh nằm ngay sát mặt hồ như Đà Lạt xưa. Đá banh mà ngó qua là thấy nước, thấy rặng thông bên kia bờ.\n\nTừ cuối thập niên ba mươi, báo Công luận đã kể hội của người Việt ở Đà Lạt thuê được một miếng đất gần hồ, sửa làm sân banh tròn, ai coi cũng khen. Báo Tràng An cùng thời gọi đó là sân vận động của hội, ở bờ hồ. Có phải đúng chỗ sân trên bản đồ năm 1963 hay không thì tụi em chưa dám chắc.\n\nCòn cái sân trên bản đồ thì người Đà Lạt cũ còn nhớ nhiều. Nghe kể, ban đầu sân chỉ có hàng rào và cổng bằng gỗ. Về sau mới xây tường gạch chạy dọc con đường bờ hồ, có cổng bán vé. Khán đài danh dự ở một bên. Còn bà con bình dân thì đứng trên mấy triền đất mà coi.\n\nMột người kể hồi nhỏ được cha dắt đi bộ ra sân coi trận đội Việt Nam A đá với đội B. Bọn con nít không tiền mua vé thì đá banh ở bãi đất cạnh sân, mỏi chân thì ngồi ngó hồ. Học trò các trường cũng kéo nhau ra đây diễn hành mỗi lần có đại hội thể thao.\n\nSát bên sân, từ giữa thập niên năm mươi có thêm Thao trường Lâm Viên, nhà thi đấu để dạy võ, đánh bóng bàn.\n\nNăm 2009, cả khu sân và thao trường được dọn đi để làm Quảng trường Lâm Viên, bên dưới là siêu thị.\n\nVậy đó bà con. Bông dã quỳ bằng kính bây giờ mọc lên đúng chỗ mấy đứa nhỏ năm xưa đá banh bên mặt hồ.",
+    "nguon": [
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfY19380303.1.2",
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380506.2.17",
+     "https://www.muctimsonden.com/2021/09/san-van-ong-alat-xua.html",
+     "https://www.muctimsonden.com/2025/01/xec-lat-xua.html",
+     "https://lifestyle.zingnews.vn/quang-truong-lon-o-trung-tam-da-lat-co-ten-la-gi-post1078115.html",
+     "https://vi.wikipedia.org/wiki/Qu%E1%BA%A3ng_tr%C6%B0%E1%BB%9Dng_L%C3%A2m_Vi%C3%AAn",
+     "https://tuoitre.vn/xay-quang-truong-lam-vien-da-lat-xong-du-111-ti-983047.htm",
+     "https://www.openstreetmap.org/way/1303837487"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Công luận báo 3/3/1938: hội Cercle Annamite thuê của thành phố miếng đất gần hồ Dalat, sửa làm sân banh tròn tốt đẹp, dự trù vòng chạy 400 thước; Tràng An báo 6/5/1938 gọi 'Sân vận động của hội Sẹc Annam (ở bờ hồ)'. Chưa có nguồn nói sân này đúng là sân trên bản đồ 1963 → bài ghi 'chưa dám chắc'",
+      "nguon": [
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfY19380303.1.2",
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380506.2.17"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Hồi ức: thời Bảo Đại sân chỉ có hàng rào, cổng gỗ; sau xây tường, cổng bằng gạch (hắc-lô) dọc đường bờ hồ, có cổng thu tiền; khán đài danh dự, khán giả bình dân đứng trên triền đất; trận Việt Nam A – B; trẻ con đá banh bãi đất cạnh sân ngồi ngắm hồ; học sinh diễn hành đại hội thể thao (một blog, hai bài) → 'nghe kể'",
+      "nguon": [
+       "https://www.muctimsonden.com/2021/09/san-van-ong-alat-xua.html",
+       "https://www.muctimsonden.com/2025/01/xec-lat-xua.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Từ giữa thập niên 1950 có Thao trường Lâm Viên (nhà thi đấu thể thao) ở bờ nam hồ, chỗ quảng trường nay; thao trường dạy võ, bóng bàn (blog)",
+      "nguon": [
+       "https://lifestyle.zingnews.vn/quang-truong-lon-o-trung-tam-da-lat-co-ten-la-gi-post1078115.html",
+       "https://vi.wikipedia.org/wiki/Qu%E1%BA%A3ng_tr%C6%B0%E1%BB%9Dng_L%C3%A2m_Vi%C3%AAn",
+       "https://www.muctimsonden.com/2025/01/xec-lat-xua.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Tháng 8/2009 khởi công Quảng trường Lâm Viên trên khu đất; sân cũ bị phá, nay là quảng trường, dưới là siêu thị (trước Big C, nay GO!)",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Qu%E1%BA%A3ng_tr%C6%B0%E1%BB%9Dng_L%C3%A2m_Vi%C3%AAn",
+       "https://tuoitre.vn/xay-quang-truong-lam-vien-da-lat-xong-du-111-ti-983047.htm",
+       "https://www.muctimsonden.com/2021/09/san-van-ong-alat-xua.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Toạ độ: thẻ 1963 số 76; cách đường bao Quảng trường Lâm Viên (OSM way/1303837487) ~60 m",
+      "nguon": [
+       "https://www.openstreetmap.org/way/1303837487"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "sân thể thao",
+   "duong": null
+  },
+  {
    "id": "tang_bat_ho",
    "ten_nay": "Đường Tăng Bạt Hổ",
    "ten_cu": null,
@@ -10338,6 +10492,84 @@
    "duong": null
   },
   {
+   "id": "toa_hanh_chanh_tuyen_duc",
+   "ten_nay": "Tòa Hành chánh tỉnh Tuyên Đức",
+   "ten_cu": "Tòa Hành chánh tỉnh Tuyên Đức",
+   "lat": 11.93624,
+   "lon": 108.4425,
+   "sai_so_m": 300,
+   "the_1963": {
+    "so": "37"
+   },
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Tòa nhà trên đồi, ba lần đổi việc",
+    "cau_mo": "Trên đồi đường Trần Hưng Đạo, ngó xuống hồ Xuân Hương, là trụ sở Ủy ban tỉnh Lâm Đồng. Bản đồ năm 1963 ghi chỗ này là Tòa Hành Chánh Tỉnh Tuyên Đức đó bà con.",
+    "bai_ke": "Bà con mình ơi, tòa nhà này có mặt trên đồi từ thời Pháp. Một tấm ảnh chụp Đà Lạt cuối thập niên ba mươi của bà Lucienne Delmas cho thấy nó nằm ở chỗ cao nhất trong hình. Báo Người Đô Thị chú thích rằng hồi đó đây là biệt thự nghỉ mát của ông Thống đốc Nam Kỳ. Tụi em mới thấy chú thích này ở một chỗ, nên bà con nghe cho biết.\n\nTới năm 1958, tỉnh Tuyên Đức được lập, Đà Lạt làm tỉnh lỵ. Căn biệt thự trên đồi thành Tòa Hành chánh tỉnh, chỗ làm giấy tờ, việc công của cả tỉnh. Bản đồ năm 1963 ghi đúng cái tên đó.\n\nHồi ấy chuyện chia nhà làm việc cũng lắm phen. Theo Biên niên sử Đà Lạt, tòa thị chính của thành phố có lúc tách khỏi tòa hành chánh tỉnh, có lúc nhập lại làm một, rồi lại tách ra.\n\nKhi hai tỉnh Lâm Đồng, Tuyên Đức và thành phố Đà Lạt nhập lại thành tỉnh Lâm Đồng, tòa nhà trên đồi thành trụ sở Ủy ban nhân dân tỉnh. Địa chỉ số 4 Trần Hưng Đạo từ đó quen thuộc với người đi làm giấy tờ khắp tỉnh.\n\nGiữa năm 2025, Lâm Đồng nhập thêm Bình Thuận và Đắk Nông, thành một tỉnh lớn trải từ núi xuống biển. Theo phương án sắp xếp trụ sở, khu số 4 Trần Hưng Đạo vẫn là chỗ làm việc của Ủy ban tỉnh mới.\n\nVậy đó bà con. Từ căn nhà nghỉ mát trên đồi, tới tòa hành chánh của một tỉnh nhỏ, giờ thành trụ sở của một tỉnh trải từ Đà Lạt xuống tận biển.",
+    "nguon": [
+     "https://nguoidothi.net.vn/da-lat-tram-nam-tram-dieu-duong-tren-cao-nguyen-35505.html",
+     "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
+     "https://cafef.vn/phuong-an-sap-xep-cac-tru-so-lam-viec-cua-tinh-lam-dong-moi-188250615144549459.chn",
+     "https://baolamdong.vn/chuan-bi-tru-so-lam-viec-va-cho-o-cho-can-bo-cong-chuc-den-da-lat-lam-viec-tu-ngay-1-7-270634.html",
+     "https://www.openstreetmap.org/way/542486101"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Chú thích ảnh Lucienne Delmas 'Đà Lạt những năm 1937–1938': trên cao nhất là biệt thự nghỉ mát của Thống đốc Nam Kỳ; trước 1975 là tòa Hành chánh tỉnh Tuyên Đức, nay là UBND tỉnh Lâm Đồng (trích sách Eric T. Jennings, bản dịch). Chưa tìm được nguồn thứ hai về chuyện biệt thự Thống đốc Nam Kỳ → bài ghi 'nghe cho biết'",
+      "nguon": [
+       "https://nguoidothi.net.vn/da-lat-tram-nam-tram-dieu-duong-tren-cao-nguyen-35505.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "19/5/1958 lập tỉnh Tuyên Đức, Đà Lạt là tỉnh lỵ; tòa nhà là tòa Hành chánh tỉnh Tuyên Đức trước 1975",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
+       "https://nguoidothi.net.vn/da-lat-tram-nam-tram-dieu-duong-tren-cao-nguyen-35505.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Tòa thị chính Đà Lạt tách khỏi Tòa hành chính Tuyên Đức (1961), sáp nhập (1964), lại tách (1966)",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "14/3/1976 hợp nhất Lâm Đồng, Tuyên Đức và Đà Lạt thành tỉnh Lâm Đồng; tòa nhà thành trụ sở UBND tỉnh Lâm Đồng, 4 Trần Hưng Đạo",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
+       "https://nguoidothi.net.vn/da-lat-tram-nam-tram-dieu-duong-tren-cao-nguyen-35505.html",
+       "https://cafef.vn/phuong-an-sap-xep-cac-tru-so-lam-viec-cua-tinh-lam-dong-moi-188250615144549459.chn"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Từ 1/7/2025 Lâm Đồng, Bình Thuận, Đắk Nông nhập thành tỉnh Lâm Đồng mới; phương án tháng 6/2025 giữ 04 Trần Hưng Đạo làm trụ sở Văn phòng UBND tỉnh (bài báo ghi hai con số diện tích khác nhau nên bài kể không nêu diện tích)",
+      "nguon": [
+       "https://cafef.vn/phuong-an-sap-xep-cac-tru-so-lam-viec-cua-tinh-lam-dong-moi-188250615144549459.chn",
+       "https://baolamdong.vn/chuan-bi-tru-so-lam-viec-va-cho-o-cho-can-bo-cong-chuc-den-da-lat-lam-viec-tu-ngay-1-7-270634.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Toạ độ: thẻ 1963 số 37; OSM 'Uỷ ban nhân dân tỉnh Lâm Đồng' way/542486101 cách ~45 m",
+      "nguon": [
+       "https://www.openstreetmap.org/way/542486101"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "công sở",
+   "duong": null
+  },
+  {
    "id": "truong_adran",
    "ten_nay": "Trường Adran",
    "ten_cu": "Lasan Adran",
@@ -10506,6 +10738,207 @@
    "duong": null
   },
   {
+   "id": "truong_doan_thi_diem",
+   "ten_nay": "Trường Tiểu học Đoàn Thị Điểm",
+   "ten_cu": "École communale de Dalat; trường tiểu học bổ túc Đà Lạt; trường Sơ học Pháp – Việt Đà Lạt (?)",
+   "lat": 11.9425,
+   "lon": 108.4351,
+   "sai_so_m": 300,
+   "the_1963": {
+    "so": "89"
+   },
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Ngôi trường đầu tiên của con nít Việt",
+    "cau_mo": "Sau lưng Khu Hòa Bình, trên đường Nam Kỳ Khởi Nghĩa, có trường tiểu học Đoàn Thị Điểm. Bản đồ năm 1963 chỉ ghi gọn hai chữ Trường Học, mà ngôi trường này có một cái gốc rất đặc biệt đó bà con.",
+    "bai_ke": "Bà con mình ơi, hồi Đà Lạt mới lên phố, trường học trước tiên là trường dành cho con nít người Pháp. Con nít người Việt muốn học chữ thì phải học lớp tư. Nghe kể, ba lớp đầu tiên cho học trò Việt học trong một căn nhà gỗ sau rạp chiếu bóng Eden.\n\nRồi thành phố mở một trường công dành riêng cho học trò Việt. Tên tiếng Pháp ghi trong sách là École communale de Dalat, có chỗ gọi là trường tiểu học bổ túc Đà Lạt. Mấy nguồn ghi năm mở trường lệch nhau, nên tụi em không nêu năm. Có điều nguồn nào cũng nói chung một ý: đây là tiền thân của trường Đoàn Thị Điểm bây giờ.\n\nCuối năm 1936, báo Tràng An than: Đà Lạt có bốn trường lớn cho người Pháp, mà trường cho người Việt chỉ có một cái, sáu lớp chật chội, gần bốn trăm học trò. Cũng năm đó, hoàng hậu Nam Phương ghé thăm trường sơ học Pháp – Việt Đà Lạt. Nhiều khả năng đó chính là ngôi trường này.\n\nVề sau trường còn cho mượn chỗ. Khi trường trung học mới mở, sau này là trường Bùi Thị Xuân, học trò lớn từng học nhờ ở đây một thời gian.\n\nMột người Đà Lạt cũ nhìn ảnh xưa thì nhận ra: trước năm 1960, trường đã đứng trên đường Trương Vĩnh Ký, sát Khu Hòa Bình, đúng chỗ bản đồ ghi Trường Học. Sau này trường dạy cả cấp một, cấp hai, rồi mới tách ra thành trường tiểu học như bây giờ.\n\nVậy đó bà con. Ngôi trường tiểu học giữa phố này là chỗ mà mấy thế hệ con nít Việt ở Đà Lạt lần đầu cắp sách tới trường công.",
+    "nguon": [
+     "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+     "http://laiweb.blogspot.com/2014/05/nhung-ngoi-truong-o-alat-truoc-1975.html",
+     "https://toplist.vn/top-list/truong-tieu-hoc-tot-nhat-da-lat-64870.htm",
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361208.2.14",
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361027.2.2",
+     "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Trung_h%E1%BB%8Dc_ph%E1%BB%95_th%C3%B4ng_B%C3%B9i_Th%E1%BB%8B_Xu%C3%A2n_-_%C4%90%C3%A0_L%E1%BA%A1t",
+     "https://www.muctimsonden.com/2019/11/khu-hoa-binh-alat-xua-tam-anh-nay-1.html",
+     "https://www.openstreetmap.org/way/1580407668"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Trường đầu tiên ở Đà Lạt (École française, 1919) chỉ dành cho học sinh Pháp; trường đầu tiên cho học sinh Việt là trường tư (1927); trường công cho học sinh Việt mang tên École communale de Dalat, nay là Trường Tiểu học Đoàn Thị Điểm (Wikipedia trích Trần Sỹ Thứ 2008)",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Ba lớp người Việt đầu tiên do cụ Bùi Thúc Bàng mở trong nhà gỗ sau rạp Eden, học trò sau chuyển sang trường tiểu học bổ túc Đà Lạt (École Primaire complémentaire de Dalat), tiền thân Đoàn Thị Điểm. Bài kể giữ chữ 'nghe kể', không nêu tên người",
+      "nguon": [
+       "http://laiweb.blogspot.com/2014/05/nhung-ngoi-truong-o-alat-truoc-1975.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Hai nguồn khác trang cùng nói trường công đầu tiên cho học sinh Việt là tiền thân Đoàn Thị Điểm. Năm mở LỆCH: Wikipedia 1928, Laiweb 1930, Toplist 'thành lập 1937' → bài không nêu năm",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
+       "http://laiweb.blogspot.com/2014/05/nhung-ngoi-truong-o-alat-truoc-1975.html",
+       "https://toplist.vn/top-list/truong-tieu-hoc-tot-nhat-da-lat-64870.htm"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Tràng An báo 8/12/1936: Đà Lạt có bốn trường lớn cho người Pháp, trường cho người Annam chỉ một cái, 6 lớp rất chật hẹp (gần 400 học trò)",
+      "nguon": [
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361208.2.14"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Tràng An báo 27/10/1936: ngày 17/10/1936 hoàng hậu Nam Phương ngự viếng trường Sơ học Pháp – Việt Dalat. Việc đây chính là trường tiền thân Đoàn Thị Điểm là suy luận (trường duy nhất cho người Việt lúc đó) → bài ghi 'nhiều khả năng'",
+      "nguon": [
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361027.2.2"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Năm 1953 trường trung học (sau là Bùi Thị Xuân) mượn tạm địa điểm trường tiểu học bổ túc Đà Lạt, nay là Đoàn Thị Điểm",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Trung_h%E1%BB%8Dc_ph%E1%BB%95_th%C3%B4ng_B%C3%B9i_Th%E1%BB%8B_Xu%C3%A2n_-_%C4%90%C3%A0_L%E1%BA%A1t"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Ảnh xưa cho thấy trường tiểu học Đoàn Thị Điểm đã xây trước 1960 trên đường Trương Vĩnh Ký, sau dãy phố Khu Hòa Bình",
+      "nguon": [
+       "https://www.muctimsonden.com/2019/11/khu-hoa-binh-alat-xua-tam-anh-nay-1.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Sau 1975 trường dạy cả cấp I và cấp II; năm học 1986 tách cấp II, thành trường tiểu học",
+      "nguon": [
+       "https://toplist.vn/top-list/truong-tieu-hoc-tot-nhat-da-lat-64870.htm"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Toạ độ: thẻ 1963 số 89 (lớp cong_trinh, map_layers_1963.json); OSM 'Trường Tiểu học Đoàn Thị Điểm' way/1580407668 cách ~35 m",
+      "nguon": [
+       "https://www.openstreetmap.org/way/1580407668"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "trường học",
+   "duong": null
+  },
+  {
+   "id": "truong_tran_hung_dao",
+   "ten_nay": "Trường Trung học Trần Hưng Đạo",
+   "ten_cu": "Lycée Bảo Long; Nam Trung học Trần Hưng Đạo",
+   "lat": 11.96419,
+   "lon": 108.43582,
+   "sai_so_m": 300,
+   "the_1963": {
+    "so": "101"
+   },
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Trường nam sinh trong mấy căn nhà nghỉ",
+    "cau_mo": "Khuôn viên Trường Đại học Yersin trên đường Tôn Thất Tùng, bản đồ năm 1963 ghi là Trường Trung Học Trần Hưng Đạo. Hồi đó đây là trường của nam sinh Đà Lạt đó bà con.",
+    "bai_ke": "Bà con mình ơi, ngôi trường này bắt đầu từ đầu thập niên năm mươi, với cái tên Bảo Long, tên một vị hoàng tử con vua Bảo Đại. Wikipedia cũng ghi trường Bảo Long là tiền thân của trường Trần Hưng Đạo.\n\nTrường không xây mới từ đầu. Nghe kể, lớp học đầu tiên nằm trong mười căn nhà nghỉ mát người Pháp để lại. Năm căn làm lớp, ba căn cho học trò ở nội trú, hai căn cho thầy cô ở.\n\nTới giữa thập niên năm mươi, trường đổi qua tên Trần Hưng Đạo. Năm 1957, nam sinh bên trường Bùi Thị Xuân được chuyển hết qua đây. Từ đó Trần Hưng Đạo thành trường nam trung học công lập lớn nhất Đà Lạt. Người ta còn kể, có năm trường Bùi Thị Xuân chưa mở lớp mười hai, nên mấy chị nữ sinh lớp cuối phải qua đây học nhờ.\n\nĐồi trường dốc. Dãy lớp A ở trên cao, dãy B ở thấp hơn, nối nhau bằng mấy bậc thang lộ thiên. Học trò nghịch thì bị phạt cấm túc chiều thứ Tư. Mà nghe kể nhiều cậu lại khoái, vì chiều đó vốn được nghỉ, ở lại một chút rồi đi coi phim rẻ ở rạp Hòa Bình. Học trò trường bạn thì nghe nói đội banh Trần Hưng Đạo mạnh lắm.\n\nVề sau trường không còn mang tên cũ. Năm 2004, Trường Đại học Dân lập Yersin Đà Lạt được lập, và khu trường xưa trên đồi thành trường đại học.\n\nVậy đó bà con. Từ mấy căn nhà nghỉ mát, khu đồi này đã qua ba cái tên, mà lúc nào cũng rộn tiếng học trò.",
+    "nguon": [
+     "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Trung_h%E1%BB%8Dc_ph%E1%BB%95_th%C3%B4ng_B%C3%B9i_Th%E1%BB%8B_Xu%C3%A2n_-_%C4%90%C3%A0_L%E1%BA%A1t",
+     "http://dalatarchi-tranconghoakts.blogspot.com/2014/08/truong-tran-hung-ao.html",
+     "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
+     "https://www.muctimsonden.com/2026/11/nhung-bong-hong-van-hoc-lat.html",
+     "https://hethongphapluat.com/quyet-dinh-175-2004-qd-cp-ve-viec-thanh-lap-truong-dai-hoc-dan-lap-yersin-da-lat-do-thu-tuong-chinh-phu-ban-hanh.html",
+     "https://www.openstreetmap.org/way/521598340"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Lycée Bảo Long (tên hoàng tử Bảo Long, con vua Bảo Đại) là tiền thân trường nam trung học Trần Hưng Đạo; nay là Trường Đại học Yersin",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Trung_h%E1%BB%8Dc_ph%E1%BB%95_th%C3%B4ng_B%C3%B9i_Th%E1%BB%8B_Xu%C3%A2n_-_%C4%90%C3%A0_L%E1%BA%A1t",
+       "http://dalatarchi-tranconghoakts.blogspot.com/2014/08/truong-tran-hung-ao.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Năm lập và năm đổi tên LỆCH: blog Trần Công Hoà ghi lập 1951, 'sau 1955' đổi tên; Biên niên sử Đà Lạt (Wikipedia) ghi 1956 khai giảng Nam Trung học Trần Hưng Đạo → bài chỉ nói 'đầu thập niên năm mươi', 'giữa thập niên năm mươi'",
+      "nguon": [
+       "http://dalatarchi-tranconghoakts.blogspot.com/2014/08/truong-tran-hung-ao.html",
+       "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Cơ sở ban đầu là mười căn nhà nghỉ mát người Pháp để lại (blog ghi của quân đội Pháp, khu B): 5 căn làm lớp, 3 căn nội trú, 2 căn cư xá giáo chức",
+      "nguon": [
+       "http://dalatarchi-tranconghoakts.blogspot.com/2014/08/truong-tran-hung-ao.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Năm 1957 nam sinh trường Bùi Thị Xuân chuyển sang Trần Hưng Đạo; trường thành trường nam trung học công lập lớn nhất Đà Lạt",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Trung_h%E1%BB%8Dc_ph%E1%BB%95_th%C3%B4ng_B%C3%B9i_Th%E1%BB%8B_Xu%C3%A2n_-_%C4%90%C3%A0_L%E1%BA%A1t",
+       "http://dalatarchi-tranconghoakts.blogspot.com/2014/08/truong-tran-hung-ao.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Năm 1959 nữ sinh lớp 12 Bùi Thị Xuân sang học ở Trần Hưng Đạo vì Bùi Thị Xuân chưa mở lớp này; dãy A cao, dãy B thấp nối bằng bậc thang lộ thiên; cấm túc chiều thứ Tư, học trò đi xem phim rẻ ở rạp Hòa Bình",
+      "nguon": [
+       "http://dalatarchi-tranconghoakts.blogspot.com/2014/08/truong-tran-hung-ao.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Cựu học sinh trường bạn nhớ đội banh Trần Hưng Đạo rất mạnh (hồi ức, một nguồn)",
+      "nguon": [
+       "https://www.muctimsonden.com/2026/11/nhung-bong-hong-van-hoc-lat.html"
+      ],
+      "do_chac": "chưa chắc"
+     },
+     {
+      "du_kien": "Sau 1975 trường không còn mang tên Trần Hưng Đạo; khu trường cũ nay là Đại học Yersin (ảnh 2013)",
+      "nguon": [
+       "http://dalatarchi-tranconghoakts.blogspot.com/2014/08/truong-tran-hung-ao.html",
+       "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Trung_h%E1%BB%8Dc_ph%E1%BB%95_th%C3%B4ng_B%C3%B9i_Th%E1%BB%8B_Xu%C3%A2n_-_%C4%90%C3%A0_L%E1%BA%A1t"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Năm 2004 lập Trường Đại học Dân lập Yersin Đà Lạt (QĐ 175/2004/QĐ-TTg)",
+      "nguon": [
+       "https://hethongphapluat.com/quyet-dinh-175-2004-qd-cp-ve-viec-thanh-lap-truong-dai-hoc-dan-lap-yersin-da-lat-do-thu-tuong-chinh-phu-ban-hanh.html",
+       "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Toạ độ: thẻ 1963 số 101; OSM 'Trường Đại học Yersin Đà Lạt' way/521598340 cách ~80 m",
+      "nguon": [
+       "https://www.openstreetmap.org/way/521598340"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "trường học",
+   "duong": null
+  },
+  {
    "id": "tu_vien_chua_cuu_the",
    "ten_nay": "Tu viện Dòng Chúa Cứu Thế (Viện sinh học Đà Lạt)",
    "ten_cu": "Tu viện Dòng Chúa Cứu Thế",
@@ -10578,6 +11011,71 @@
    "anh": [],
    "loai": "chuyen_xua",
    "chu_de": "tu viện",
+   "duong": null
+  },
+  {
+   "id": "ty_buu_dien_da_lat",
+   "ten_nay": "Ty Bưu điện Đà Lạt",
+   "ten_cu": "Ty Bưu Điện",
+   "lat": 11.93711,
+   "lon": 108.43791,
+   "sai_so_m": 300,
+   "the_1963": {
+    "so": "23"
+   },
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Ra bưu điện để nói chuyện xa",
+    "cau_mo": "Trên đường Trần Phú, gần nhà thờ Con Gà, bản đồ năm 1963 ghi Ty Bưu Điện. Hồi đó muốn nói chuyện với người ở xa, người Đà Lạt phải ra đây đó bà con.",
+    "bai_ke": "Bà con mình ơi, bây giờ ai cũng cầm điện thoại trong tay. Chứ hồi xưa, muốn nghe tiếng người ở xa là chuyện lớn lắm.\n\nĐầu năm 1930, báo Hà Thành ngọ báo đưa tin đường dây điện thoại Đà Lạt – Sài Gòn đang mắc, mới nối tới Tháp Chàm. Chừng một tháng sau, Thực nghiệp dân báo kể cuộc gọi đầu tiên từ Sài Gòn lên Đà Lạt đã nói được. Từ đó Đà Lạt trên núi mới nghe được tiếng dưới đồng bằng.\n\nTới thời bản đồ này, ty bưu điện Đà Lạt nằm đối diện nhà thờ Con Gà. Một người Đà Lạt cũ kể, cả thành phố chỉ có vài trăm số điện thoại, nhà khá giả với công sở mới có máy. Ai cần gọi thì ra bưu điện.\n\nNgười đó kể lần gọi qua tận Canada. Trả tiền ở quầy trước. Nhân viên gọi tổng đài Sài Gòn, tổng đài nối đi nước ngoài. Đầu bên kia bắt máy rồi, người gọi mới được vô một buồng nhỏ có cửa xếp, cầm ống nghe mà nói.\n\nNgày nay khu bưu điện, viễn thông trên đường Trần Phú có thêm cây tháp ăng-ten bằng thép cao chừng bảy chục mét, gồm mười bảy đoạn, nặng gần một trăm năm chục tấn. Dáng nó chóp nhọn nên người ta gọi vui là tháp Eiffel Đà Lạt. Từ mùa hè 2025, tháp được thắp đèn vào buổi tối.\n\nVậy đó bà con. Ngày xưa phải ra bưu điện, chờ tổng đài nối dây. Giờ cây tháp sát bên lo cho tiếng nói của cả phố đi xa.",
+    "nguon": [
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Rhc19300212.2.11",
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Nt19300303.2.14",
+     "https://www.muctimsonden.com/2022/09/buu-ien-lat.html",
+     "https://nhandan.vn/thap-eiffel-da-lat-bieu-tuong-sinh-dong-tren-xu-ngan-hoa-post956498.html",
+     "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
+     "https://www.openstreetmap.org/node/1152319272",
+     "https://www.openstreetmap.org/node/12832750937"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Hà Thành ngọ báo 12/2/1930: đường điện thoại Đà Lạt – Sài Gòn mới thông tới Tour-cham (Tháp Chàm), dự tính đầu tháng 3 gọi được Sài Gòn; Thực nghiệp dân báo 3/3/1930: ngày 28/2/1930 Thống đốc Nam Kỳ thông tin bằng điện thoại lần thứ nhất (Sài Gòn – Đà Lạt). Đây là chuyện đường dây của ngành bưu điện Đà Lạt, chưa có nguồn nói cuộc gọi qua đúng toà nhà này",
+      "nguon": [
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Rhc19300212.2.11",
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Nt19300303.2.14"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Ty bưu điện nằm đối diện nhà thờ Con Gà; thời đó Đà Lạt chỉ vài trăm số điện thoại, nhà giàu và công sở mới có; năm 1974 gọi đi Canada: trả tiền ở quầy, nhân viên gọi tổng đài Sài Gòn nối, vào buồng nhỏ cửa xếp (hồi ức một người, một blog) → 'kể'",
+      "nguon": [
+       "https://www.muctimsonden.com/2022/09/buu-ien-lat.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Tháp ăng-ten thép ở số 6 Trần Phú, cao ~70 m, 17 đoạn, ~149 tấn, gọi 'tháp Eiffel Đà Lạt'; từ hè 2025 VNPT Lâm Đồng thắp đèn LED. Năm LỆCH: Nhân Dân ghi dựng 1994, Biên niên sử Đà Lạt ghi khánh thành tháp bưu điện 12/8/1996 → bài không nêu năm dựng",
+      "nguon": [
+       "https://nhandan.vn/thap-eiffel-da-lat-bieu-tuong-sinh-dong-tren-xu-ngan-hoa-post956498.html",
+       "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Toạ độ: thẻ 1963 số 23; OSM điểm bưu điện – viễn thông node/1152319272 cách ~20 m, 'Bưu Điện Thành Phố Đà Lạt Đường Trần Phú' cách ~155 m; thẻ 23 và thẻ 34 (Tòa Thị Chánh) chỉ cách ~100 m. Chưa có nguồn nói bưu điện 1963 chính là toà nhà nào hiện nay → chua_chac",
+      "nguon": [
+       "https://www.openstreetmap.org/node/1152319272",
+       "https://www.openstreetmap.org/node/12832750937"
+      ],
+      "do_chac": "chưa chắc"
+     }
+    ],
+    "ngay_kiem": "2026-12-02",
+    "chua_chac": true
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "bưu điện",
    "duong": null
   },
   {

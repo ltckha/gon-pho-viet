@@ -105,7 +105,7 @@
       context: { layer: 'lam-dong' },
       extra: { key: 'pho', file: 'ban_do_da_lat/hien_nay/du_lieu/places_now.json' },
       sang: ['Xem Đà Lạt 1963', 'da-lat-1963'],        // nút sang bản đồ 1963
-      legend: [['pin', 'Phố đã nghiên cứu'], ['road', 'Đường thật (OpenStreetMap)'], ['water', 'Hồ'], ['diemnay', 'Phóng gần: 🏞 chơi · 🍜 ăn · 📖 chuyện']],
+      legend: [['pin', 'Phố đã nghiên cứu'], ['road', 'Đường thật (OpenStreetMap)'], ['water', 'Hồ'], ['diemnay', 'Phóng gần: 🏞 chơi 🍜 ăn 🛍 mua 📖 kể']],
       card: cardPho
     },
     // Đà Lạt 1963: vẽ lại hoàn toàn từ bản đồ AMS L909 Đà Lạt 1:12.500 (tools/dung_1963.py) — không hiện gì của hiện tại
@@ -393,7 +393,7 @@
     'vien-pasteur': 2, 'dai-hoc-da-lat': 2, 'thai-phien': 2, 'van-thanh': 2, 'pho-ca-phe': 2 };
   var GHIM_TRAN = [[0, 8], [1.8, 14], [3.5, 24], [6, 999]];   // [mức phóng từ, số ghim tối đa trên màn hình]
   var DIEM_NAY = true, DIEM_NAY_Z = 5, diemNay = [], P_DIEM = null;
-  var DIEM_HINH = { tq: '🏞', an: '🍜', ke: '📖' };
+  var DIEM_HINH = { tq: '🏞', an: '🍜', ke: '📖', mua: '🛍' };
   function veDiemNay() {
     diemNay = [];
     if (!DIEM_NAY) return;
@@ -417,7 +417,7 @@
   function layoutDiemNay(r, z, free, boxes) {
     diemNay.forEach(function (g) {
       var sx = g._x * view.s + view.x, sy = g._y * view.s + view.y, b = { x0: sx - 13, x1: sx + 13, y0: sy - 13, y1: sy + 13 };
-      var ok = z >= DIEM_NAY_Z && sx > -20 && sy > -20 && sx < r.width + 20 && sy < r.height + 20 && free(b);
+      var ok = z >= DIEM_NAY_Z && sx > -20 && sy > -20 && sx < r.width + 20 && sy < r.height + 20 && (g._p.t === 'mua' || free(b));   // 2 tiệm nhà: luôn hiện khi phóng gần
       if (ok) boxes.push(b);
       g.parentNode.classList.toggle('an', !ok); g._an = !ok;
     });
@@ -428,9 +428,10 @@
     if (p.t === 'ke') {
       h += p.ids.map(function () { return '<div class="ke-cho"></div>'; }).join('');
     } else {
-      h += '<p class="note">' + (p.t === 'tq' ? 'Điểm tham quan' : 'Ăn uống') + (p.dac_trung ? ' · ' + esc(p.dac_trung) : '') + '</p>';
+      h += '<p class="note">' + ({ tq: 'Điểm tham quan', an: 'Ăn uống', mua: 'Mua sắm' })[p.t] + (p.dac_trung ? ' · ' + esc(p.dac_trung) : '') + '</p>';
       if (p.khu) h += '<p>📍 ' + esc(p.khu) + '</p>';
       if (p.nam) h += '<p>🕰️ ' + esc(p.nam) + '</p>';
+      if (p.web) h += '<p><a class="go" href="' + esc(p.web) + '" target="_blank" rel="noopener">Xem web của tiệm →</a></p>';
       if (p.mo === null || p.mo === undefined || (p.chac && p.chac !== 'cao')) h += '<p class="note"><i class="chua-chac">?</i> Chưa chắc còn mở / mới ít nguồn — đi thì hỏi lại.</p>';
       h += '<p class="src">Nguồn: ' + p.nguon.map(function (u) {
         return '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(u.replace(/^https?:\/\/(www\.)?/, '').split('/')[0]) + '</a>';

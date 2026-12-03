@@ -511,3 +511,4 @@ details.mau-chuyen { padding: 2px 10px; border-radius: 10px; background: #fbf1dc
 .dn-hinh { font-size: 13px; text-anchor: middle; pointer-events: none; }
 .sw.diemnay { background: #fffaf0; border-color: #6b8f71; border-radius: 50%; }
 .pin.an { display: none; }
+.dn-nen.dn-mua { stroke: #b0466e; }

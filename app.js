@@ -289,10 +289,18 @@
       pins.forEach(function (g) { g._daHien = !g._an; });
     }
     // ghim trước (quan trọng nhất): chỗ của mọi ghim, rồi mới tới chữ.
-    if (!layer.y1963) pins.forEach(function (g) {
-      var sx = g._x * view.s + view.x, sy = g._y * view.s + view.y;
-      boxes.push({ x0: sx - 11, x1: sx + 11, y0: sy - 28, y1: sy });
-    });
+    // Bản đồ Đà Lạt (anh Kha 03/12 "nhiều đánh dấu quá"): nhìn xa chỉ hiện ghim nơi nổi tiếng, phóng gần hiện thêm.
+    // Trần theo mức phóng (GHIM_TRAN), hạng ở HANG_GHIM; ghim chồng lên ghim hạng cao hơn thì ẩn.
+    if (!layer.y1963) {
+      var tranG = GHIM_TRAN.filter(function (m) { return z >= m[0]; }).pop()[1], demG = 0;
+      pins.slice().sort(function (a, b) { return a._hang - b._hang || a._thu - b._thu; }).forEach(function (g) {
+        var sx = g._x * view.s + view.x, sy = g._y * view.s + view.y, bx = { x0: sx - 11, x1: sx + 11, y0: sy - 28, y1: sy };
+        var trong = sx > -20 && sy > -20 && sx < r.width + 20 && sy < r.height + 20;
+        var ok = trong && demG < tranG && free(bx);
+        g._an = !ok; g.parentNode.classList.toggle('an', !ok);
+        if (ok) { boxes.push(bx); demG++; }
+      });
+    }
     // chữ cạnh ghim. 1963: hình Spark thử DƯỚI chân hình → phải → trái → trên; chấm nhỏ thử phải → trái → dưới → trên
     function nhanGhim(ds) { ds.forEach(function (g) {
       if (g._fixed || g._an) return;
@@ -378,7 +386,13 @@
   /* Chấm "nay có gì" (anh Kha 03/12 "làm"): điểm tham quan 🏞, quán / món lâu năm 🍜, chuyện kể chưa có trang riêng 📖.
      Dữ liệu: ban_do_da_lat/hien_nay/du_lieu/points_now.json (tools/build_diem_nay.py). Chỉ hiện khi phóng gần (DIEM_NAY_Z),
      đặt SAU tên đường, ghim, mốc — vướng thì ẩn, không che tên đường. Chạm chấm → thẻ: tên, đặc trưng, nguồn, ngày kiểm. */
-  var DIEM_NAY = true, DIEM_NAY_Z = 3, diemNay = [], P_DIEM = null;
+  // hạng ghim nơi trên bản đồ Đà Lạt: 1 = ai cũng biết (hiện từ xa), 2 = điểm tham quan, còn lại (các con đường) = 3
+  var HANG_GHIM = { 'ho-xuan-huong': 1, 'khu-hoa-binh': 1, 'ga-da-lat': 1, 'nha-tho-con-ga': 1, 'lang-biang': 1, 'truc-lam': 1,
+    'thung-lung-tinh-yeu': 1, 'datanla': 1, 'trieu-viet-vuong': 1, 'nguyen-thi-minh-khai': 1, 'cau-dat': 1, 'hang-nga': 1,
+    'chua-linh-phuoc': 2, 'domaine-de-marie': 2, 'dinh-1': 2, 'ho-than-tho': 2, 'prenn': 2, 'trai-mat': 2, 'duong-ham-dat-set': 2,
+    'vien-pasteur': 2, 'dai-hoc-da-lat': 2, 'thai-phien': 2, 'van-thanh': 2, 'pho-ca-phe': 2 };
+  var GHIM_TRAN = [[0, 8], [1.8, 14], [3.5, 24], [6, 999]];   // [mức phóng từ, số ghim tối đa trên màn hình]
+  var DIEM_NAY = true, DIEM_NAY_Z = 5, diemNay = [], P_DIEM = null;
   var DIEM_HINH = { tq: '🏞', an: '🍜', ke: '📖' };
   function veDiemNay() {
     diemNay = [];
@@ -503,6 +517,7 @@
       var g = el('g', { 'class': 'pin', transform: 'translate(' + px(p.lon).toFixed(4) + ' ' + py(p.lat).toFixed(4) + ')' });
       var inner = el('g', { 'data-i': i });
       inner._x = px(p.lon); inner._y = py(p.lat); inner._n = (p.ten_ngan || p.ten_hien || p.ten_pho).length;
+      inner._hang = HANG_GHIM[p.slug] || 3; inner._thu = i;
       inner.appendChild(el('path', { d: 'M0 0 C-4 -7 -10 -10 -10 -17 A10 10 0 1 1 10 -17 C10 -10 4 -7 0 0Z', 'class': 'pin-body', 'data-i': i }));
       inner.appendChild(el('circle', { cx: 0, cy: -17, r: 4, 'class': 'pin-dot', 'data-i': i }));
       inner.appendChild(el('text', { x: 14, y: -14, 'class': 'pin-label', 'data-i': i }, p.ten_ngan || p.ten_hien || p.ten_pho));

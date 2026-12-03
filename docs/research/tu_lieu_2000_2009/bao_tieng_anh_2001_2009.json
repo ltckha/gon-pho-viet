@@ -1,0 +1,143 @@
+{
+ "tai_lieu": {
+  "ten": "Báo du lịch tiếng Anh 2001–2009: TravelNewsAsia (asiatraveltips.com), TravelMole, The Honolulu Advertiser, DTiNews",
+  "tac_gia": "nhiều báo — xem 'bai' từng dòng",
+  "nam": "2001–2009",
+  "link": "https://www.asiatraveltips.com",
+  "ban_quyen": "Có chủ — chỉ trích ngắn.",
+  "ghi_chu": "Phần lớn là thông cáo của khách sạn (Sofitel Dalat Palace, Ana Mandara/Evason, Mercure) — kể đúng ngày tháng nhưng giọng quảng cáo; Honolulu Advertiser là bút ký du lịch 2008.",
+  "ngay_kiem": "2026-12-03"
+ },
+ "du_kien": [
+  {
+   "noi": "Dalat Palace, Du Parc (Novotel), 16 biệt thự, sân golf",
+   "nam": 1995,
+   "trich_goc": "The contract called for the renovation of the Dalat Palace Hotel, the Dalat Du Parc Hotel (presently Novotel Dalat), 16 villas and an additional nine holes to the golf course",
+   "dien_giai": "Hợp đồng liên doanh cho sửa Dalat Palace, Du Parc (lúc 2001 là Novotel), 16 biệt thự, thêm 9 lỗ golf; Sofitel Dalat Palace mở lại 1995.",
+   "trang": "đoạn 4–5",
+   "do_chac": "chắc",
+   "link": "https://www.asiatraveltips.com/travelnews2001/14November2001Dalat.htm",
+   "bai": "Sofitel Dalat Palace celebrates 80 glorious years (14/11/2001)"
+  },
+  {
+   "noi": "Khách sạn Sofitel Dalat Palace",
+   "nam": 2002,
+   "trich_goc": "The Sofitel Dalat Palace will celebrate its 80th anniversary in 2002",
+   "dien_giai": "Năm 2002 khách sạn Dalat Palace mừng 80 năm (mở 1922): thực đơn kiểu xưa ở nhà hàng Le Rabelais, hoà nhạc, giải golf.",
+   "trang": "đoạn 1–2",
+   "do_chac": "chắc",
+   "link": "https://www.asiatraveltips.com/travelnews2001/14November2001Dalat.htm",
+   "bai": "Sofitel Dalat Palace celebrates 80 glorious years (14/11/2001)"
+  },
+  {
+   "noi": "Ana Mandara Villas Dalat (đồi biệt thự đường Lê Lai)",
+   "nam": 2003,
+   "trich_goc": "Ana Mandara Villas at Dalat includes the renovation and re-development of fifteen classic French colonial villas in Dalat.",
+   "dien_giai": "27/6/2003 ký dự án sửa 15 biệt thự Pháp thành khu nghỉ Ana Mandara Villas Dalat (thương hiệu Evason).",
+   "trang": "đoạn 1, 4",
+   "do_chac": "chắc",
+   "link": "https://www.asiatraveltips.com/travelnews03/17Evason.shtml",
+   "bai": "Ana Mandara extends Evason brand (6/2003)"
+  },
+  {
+   "noi": "Ana Mandara Villas Dalat",
+   "nam": 2005,
+   "trich_goc": "The property which is scheduled to open in early 2006 will be operated under the Evason Resort brand.",
+   "dien_giai": "Giữa 2005 khu biệt thự còn đang sửa, dự kiến mở đầu 2006; một biệt thự sẽ thành spa.",
+   "trang": "đoạn giữa",
+   "do_chac": "chắc",
+   "link": "https://www.asiatraveltips.com/news05/206-Vietnam.shtml",
+   "bai": "Evason offers a trilogy of unique guest experiences in Vietnam (6/2005)"
+  },
+  {
+   "noi": "Ana Mandara Villas Dalat (biệt thự Pháp)",
+   "nam": "2006–2007",
+   "trich_goc": "Comprising nineteen French colonial-style villas, most of which were built early in the 20th century, the resort overlooks the picturesque Vietnam highland city of Dalat",
+   "dien_giai": "Giai đoạn 1 (cuối 2006 – đầu 2007) mở 5 biệt thự sau 3 năm trùng tu; có xe Citroën thập niên 1930 chở khách dạo phố, xe ngựa picnic.",
+   "trang": "đoạn 1–2, 6",
+   "do_chac": "chắc",
+   "link": "https://www.travelmole.com/news/evason-opens-unique-resort",
+   "bai": "Evason opens unique resort (TravelMole, 19/1/2007)"
+  },
+  {
+   "noi": "Ana Mandara Villas Dalat",
+   "nam": 2007,
+   "trich_goc": "with phase three on line at the beginning of June 2007, Evason Ana Mandara Villas at Dalat will comprise 70 accommodations.",
+   "dien_giai": "Dự kiến tới tháng 6/2007 đủ 70 phòng trong các biệt thự cũ.",
+   "trang": "đoạn 7",
+   "do_chac": "chắc (dự kiến)",
+   "link": "https://www.travelmole.com/news/evason-opens-unique-resort",
+   "bai": "Evason opens unique resort (TravelMole, 19/1/2007)"
+  },
+  {
+   "noi": "Stop and Go Café (2 Lý Tự Trọng)",
+   "nam": 2008,
+   "trich_goc": "Have coffee at the garden villa of the Stop and Go Café — a hangout for local and expatriate artists and writers",
+   "dien_giai": "Năm 2008 quán Stop and Go trong biệt thự vườn lan ở 2 Lý Tự Trọng là chỗ tụ của hoạ sĩ, nhà thơ Đà Lạt và khách nước ngoài; mời trà atisô.",
+   "trang": "khung thông tin; đoạn 1–2",
+   "do_chac": "chắc",
+   "link": "https://honoluluadvertiser.com/article/2008/Oct/05/tr/hawaii810050332.html",
+   "bai": "Artistic types flock to lakeside haven (The Honolulu Advertiser, 5/10/2008)"
+  },
+  {
+   "noi": "Chợ Đà Lạt (người bán súp lơ)",
+   "nam": 2008,
+   "trich_goc": "The scent of cauliflower permeates the air in Dalat as vendors adorn themselves with their goods.",
+   "dien_giai": "Năm 2008 khách nước ngoài thấy mùi súp lơ khắp phố, xe máy chở súp lơ về chợ.",
+   "trang": "chú thích ảnh",
+   "do_chac": "chắc",
+   "link": "https://honoluluadvertiser.com/article/2008/Oct/05/tr/hawaii810050332.html",
+   "bai": "Artistic types flock to lakeside haven (The Honolulu Advertiser, 5/10/2008)"
+  },
+  {
+   "noi": "Hồ Xuân Hương (quán cà phê trên cọc, đường đi bộ 3 km)",
+   "nam": 2008,
+   "trich_goc": "Xuan Huoang Lake is circled by footpaths, making for an easy hike or bike ride. Lakeside cafes built on stilts right over the lake are noted more for their views than their food.",
+   "dien_giai": "Năm 2008 quanh hồ có đường đi bộ ~3 km; quán cà phê dựng trên cọc trên mặt hồ.",
+   "trang": "đoạn 6",
+   "do_chac": "chắc",
+   "link": "https://honoluluadvertiser.com/article/2008/Oct/05/tr/hawaii810050332.html",
+   "bai": "Artistic types flock to lakeside haven (The Honolulu Advertiser, 5/10/2008)"
+  },
+  {
+   "noi": "Vườn hoa Đà Lạt (cạnh hồ Xuân Hương)",
+   "nam": 2008,
+   "trich_goc": "Set next to Xuan Huong Lake, the Dalat Flower Gardens are continually being refined.",
+   "dien_giai": "Năm 2008 vườn hoa có lan, cẩm tú cầu, dương xỉ; có mấy con khỉ hay ném đồ vào khách; bên kia đường là vườn ươm bonsai.",
+   "trang": "đoạn 7",
+   "do_chac": "chắc",
+   "link": "https://honoluluadvertiser.com/article/2008/Oct/05/tr/hawaii810050332.html",
+   "bai": "Artistic types flock to lakeside haven (The Honolulu Advertiser, 5/10/2008)"
+  },
+  {
+   "noi": "Biệt thự Hằng Nga (Crazy House) – phòng Hổ, phòng Kangaroo",
+   "nam": 2008,
+   "trich_goc": "Part sightseeing spot and part hotel, the Hang Nha House captivates you with its menagerie of rooms.",
+   "dien_giai": "Năm 2008 biệt thự Hằng Nga vừa là điểm tham quan vừa cho thuê phòng (phòng Hổ, phòng Kangaroo…).",
+   "trang": "đoạn 4",
+   "do_chac": "chắc (SGGP 2006 cũng kể phòng Kangaroo)",
+   "link": "https://honoluluadvertiser.com/article/2008/Oct/05/tr/hawaii810050332.html",
+   "bai": "Artistic types flock to lakeside haven (The Honolulu Advertiser, 5/10/2008)"
+  },
+  {
+   "noi": "Sân bay Liên Khương",
+   "nam": 2008,
+   "trich_goc": "Vietnam Airlines’ daily flights to Dalat from Ho Chi Minh City take 50 minutes. The airport now serving Dalat is one hour from town.",
+   "dien_giai": "Năm 2008 mỗi ngày có chuyến bay Sài Gòn – Đà Lạt 50 phút; sân bay cách phố một giờ xe.",
+   "trang": "khung thông tin",
+   "do_chac": "chắc",
+   "link": "https://honoluluadvertiser.com/article/2008/Oct/05/tr/hawaii810050332.html",
+   "bai": "Artistic types flock to lakeside haven (The Honolulu Advertiser, 5/10/2008)"
+  },
+  {
+   "noi": "Khách sạn Du Parc (Novotel → Mercure Dalat)",
+   "nam": 2009,
+   "trich_goc": "announced today the rebranding of Novotel Dalat to Mercure Dalat to enable the distinctive character and style of this historical hotel formally known as the Hotel Du Parc to be expressed.",
+   "dien_giai": "Tháng 12/2009 Accor đổi Novotel Dalat (Hôtel du Parc xây 1932, 144 phòng) thành Mercure Dalat; quán Café de la Poste kiểu brasserie 1950s đối diện nhà thờ, bưu điện.",
+   "trang": "đoạn 1–2, 5–7",
+   "do_chac": "chắc",
+   "link": "https://dtinews.dantri.com.vn/news/novotel-dalat-to-be-renamed-mercure-dalat-20091217200917000.htm",
+   "bai": "Novotel Dalat to be renamed Mercure Dalat (17/12/2009)"
+  }
+ ]
+}

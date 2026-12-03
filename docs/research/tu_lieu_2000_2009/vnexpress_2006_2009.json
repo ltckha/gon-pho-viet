@@ -1,0 +1,63 @@
+{
+ "tai_lieu": {
+  "ten": "VnExpress — các bài về Đà Lạt 2006–2009",
+  "tac_gia": "Báo VnExpress",
+  "nam": "2006–2009",
+  "link": "https://vnexpress.net",
+  "ban_quyen": "Có chủ — chỉ trích ngắn; ảnh chỉ link.",
+  "ghi_chu": "",
+  "ngay_kiem": "2026-12-03"
+ },
+ "du_kien": [
+  {
+   "noi": "Sở trà Cầu Đất",
+   "nam": 2006,
+   "trich_goc": "Sở trà Cầu Đất, nơi cách đây hơn 80 năm những nhà khoa học Pháp đã gieo những mầm trà đầu tiên tại Lâm Đồng",
+   "dien_giai": "Dịp Lễ hội trà 12/2006 Sở trà Cầu Đất mở cửa đón khách; lễ hội có diễu hành thương hiệu trà, triển lãm địa lan, hội chợ Đà Lạt mùa đông.",
+   "trang": "đoạn 3–5",
+   "do_chac": "chắc",
+   "link": "https://vnexpress.net/le-hoi-van-hoa-tra-vn-lan-dau-to-chuc-tai-da-lat-1890350.html",
+   "bai": "'Lễ hội văn hóa Trà VN' lần đầu tổ chức tại Đà Lạt (10/10/2006)"
+  },
+  {
+   "noi": "Đường cao tốc Liên Khương – Prenn",
+   "nam": 2008,
+   "trich_goc": "Khánh thành sáng 29/6, đường cao tốc Liên Khương là phân đoạn cuối của đường cao tốc Dầu Giây (Đồng Nai) - Đà Lạt",
+   "dien_giai": "29/6/2008 khánh thành đường cao tốc đầu tiên của Đà Lạt: 19,2 km, 4 làn, từ sân bay Liên Khương tới chân đèo Prenn.",
+   "trang": "đoạn 1–2",
+   "do_chac": "chắc (khớp Wikipedia 29/6/2008)",
+   "link": "https://vnexpress.net/thong-xe-duong-cao-toc-dau-tien-cua-da-lat-2107258.html",
+   "bai": "Thông xe đường cao tốc đầu tiên của Đà Lạt (30/6/2008)"
+  },
+  {
+   "noi": "Đà Lạt (khách du lịch)",
+   "nam": 2008,
+   "trich_goc": "năm 2008 dự kiến Đà Lạt sẽ đón khoảng 2 triệu lượt khách du lịch và phần lớn khách đến Đà Lạt bằng đường bộ.",
+   "dien_giai": "Năm 2008 Đà Lạt dự kiến đón khoảng 2 triệu lượt khách, phần lớn đi đường bộ qua quốc lộ 20.",
+   "trang": "đoạn 3",
+   "do_chac": "chắc (con số dự kiến của tỉnh)",
+   "link": "https://vnexpress.net/thong-xe-duong-cao-toc-dau-tien-cua-da-lat-2107258.html",
+   "bai": "Thông xe đường cao tốc đầu tiên của Đà Lạt (30/6/2008)"
+  },
+  {
+   "noi": "Biệt thự Hằng Nga (Crazy house)",
+   "nam": 2008,
+   "trich_goc": "sau 18 năm đứng trước nguy cơ bị tháo dỡ, vừa được UBND tỉnh Lâm Đồng cấp cho chủ nhân quyền sở hữu công trình.",
+   "dien_giai": "Đầu 2008 \"Ngôi nhà điên\" (biệt thự Hằng Nga) được tỉnh công nhận quyền sở hữu, coi là tác phẩm kiến trúc thử nghiệm.",
+   "trang": "đoạn 1–2",
+   "do_chac": "chắc",
+   "link": "https://vnexpress.net/cong-nhan-nha-dien-tai-da-lat-2100046.html",
+   "bai": "Công nhận 'Nhà điên' tại Đà Lạt (13/2/2008)"
+  },
+  {
+   "noi": "Thung lũng Tình Yêu (hồ Đa Thiện)",
+   "nam": 2009,
+   "trich_goc": "Đây là lần thứ hai khu du lịch trên tổ chức lễ hội Valentine. Thời điểm này năm trước, kỷ lục nụ hôn dài đến 10 phút 52 giây cũng đã được xác lập.",
+   "dien_giai": "14/2/2009 lễ hội Valentine lần 2: đua thuyền đạp nước trên hồ, nhảy cha-cha-cha; đêm có ca nhạc tình yêu.",
+   "trang": "đoạn 2–5",
+   "do_chac": "chắc (con số kỷ lục 2008 lệch với SGGP: 8 phút)",
+   "link": "https://vnexpress.net/hang-nghin-nguoi-den-le-hoi-tinh-yeu-da-lat-2127237.html",
+   "bai": "Hàng nghìn người đến lễ hội tình yêu Đà Lạt (14/2/2009)"
+  }
+ ]
+}

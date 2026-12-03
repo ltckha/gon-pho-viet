@@ -1,0 +1,67 @@
+{
+ "tai_lieu": {
+  "ten": "Le Sacré-Cœur, Dalat – pensionnat des Frères des Écoles chrétiennes (trích báo 1941–1946; nay gọi trường Adran)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1941–1946",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Sacre-Coeur-Dalat.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1899–1953 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-03",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-03; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết, giá tiền."
+ },
+ "du_kien": [
+  {
+   "noi": "Trường Adran (Sacré-Cœur)",
+   "nam": 1941,
+   "trich_goc": "Dans les derniers jours de Septembre, me répondit le Frère Émilien",
+   "dien_giai": "Tháng 7/1941 sư huynh Émilien dẫn nhà báo đi xem công trường; trường khai giảng cuối tháng 9/1941 với tiểu học và lớp 6, nhận cả học trò Âu lẫn Đông Dương.",
+   "trang": "PDF tr. 1 · La Dépêche d'Indochine, 29/7/1941",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Sacre-Coeur-Dalat.pdf#page=1"
+  },
+  {
+   "noi": "Trường Adran (Sacré-Cœur)",
+   "nam": 1941,
+   "trich_goc": "Environ cinq cents pensionnaires et autant d'externes.",
+   "dien_giai": "Dự tính khi xong hết: khoảng 500 học trò nội trú và 500 ngoại trú; phần đã xây mới bằng 1/5 tổng thể; năm đầu nhận 150–200 em.",
+   "trang": "PDF tr. 1 · La Dépêche d'Indochine, 29/7/1941",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Sacre-Coeur-Dalat.pdf#page=1"
+  },
+  {
+   "noi": "Trường Adran (Sacré-Cœur)",
+   "nam": 1941,
+   "trich_goc": "Le « Sacré Cœur » domine la vallée du Suoi-Cat, face à la villa royale",
+   "dien_giai": "Trường nằm trên cao nhìn xuống thung lũng suối Cát, đối diện biệt thự của vua và ngọn mà người Đà Lạt xưa gọi 'pic Aïouti' hay 'carrière' (mỏ đá); rừng thông bạt ngàn.",
+   "trang": "PDF tr. 2 · La Dépêche d'Indochine, 29/7/1941",
+   "do_chac": "chắc cho lời báo; 'villa royale' có lẽ là Dinh III — suy ra",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Sacre-Coeur-Dalat.pdf#page=2"
+  },
+  {
+   "noi": "Trường Adran (Sacré-Cœur)",
+   "nam": 1941,
+   "trich_goc": "des treize hectares mis à sa disposition",
+   "dien_giai": "Khu trường rộng 13 ha, do kỹ sư Louis Chauchon (hãng SIDEC) thiết kế, nhà nằm theo thế đất; có sân thể thao rộng, sân chơi viền thông.",
+   "trang": "PDF tr. 2 · La Dépêche d'Indochine, 29/7/1941",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Sacre-Coeur-Dalat.pdf#page=2"
+  },
+  {
+   "noi": "Trường Adran (Sacré-Cœur)",
+   "nam": 1941,
+   "trich_goc": "Nous avions d'abord songé à « Collège d'Adran », en souvenir de notre premier établissement.",
+   "dien_giai": "Chuyện cái tên: đầu tiên định gọi 'Collège d'Adran', rồi 'Val d'Adran', cuối cùng chọn 'Sacré-Cœur' vì hai cánh nhà dang ra như tượng Thánh Tâm ở Montmartre, nhà nguyện ở giữa. Sửa/bổ sung: tên đầu tiên của trường là Sacré-Cœur.",
+   "trang": "PDF tr. 3 · La Dépêche d'Indochine, 29/7/1941",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Sacre-Coeur-Dalat.pdf#page=3"
+  },
+  {
+   "noi": "Trường Adran (Sacré-Cœur)",
+   "nam": 1946,
+   "trich_goc": "Reprise des cours à l'Ecole d'Adran (Le Sacré Cœur), Dalat",
+   "dien_giai": "Đến 1946 báo đã gọi 'École d'Adran (Le Sacré Cœur)' — tên Adran có từ khoảng đây.",
+   "trang": "PDF tr. 9 · Le Journal de Saïgon, 18/3/1946",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Sacre-Coeur-Dalat.pdf#page=9"
+  }
+ ]
+}

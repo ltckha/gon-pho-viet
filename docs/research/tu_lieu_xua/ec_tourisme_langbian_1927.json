@@ -1,0 +1,40 @@
+{
+ "tai_lieu": {
+  "ten": "Société de tourisme au Langbian (trích báo 1927)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1927",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Tourisme_au_Langbian.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1899–1953 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-03",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-03; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết, giá tiền. Bài chính là bài châm biếm của báo L'Écho annamite; chỉ lấy dữ kiện, bỏ phần bôi nhọ, chuyện tự tử."
+ },
+ "du_kien": [
+  {
+   "noi": "Khách sạn Palace",
+   "nam": 1927,
+   "trich_goc": "MM. Féraudy et Frasseto ont créé la Société de tourisme au Langbian",
+   "dien_giai": "Năm 1927 lập 'Công ty du lịch Lang Biang', trụ sở ở Đà Lạt, để tổ chức du lịch, một câu lạc bộ cho khách ngoại quốc, hội hè.",
+   "trang": "PDF tr. 3 · L'Indochine : revue économique d'Extrême-Orient, 20/6/1927",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Tourisme_au_Langbian.pdf#page=3"
+  },
+  {
+   "noi": "Khách sạn Palace",
+   "nam": 1927,
+   "trich_goc": "toute cette immense partie du bâtiment fut métamorphosée en salles de jeux.",
+   "dien_giai": "Năm 1927 một cánh lớn của Palace (lẽ ra làm phòng ngủ) được sửa thành phòng chơi bài cho 'Cercle des Étrangers'. Báo phê phán việc này.",
+   "trang": "PDF tr. 2 · L'Écho annamite, 30/5/1927",
+   "do_chac": "vừa (bài châm biếm)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Tourisme_au_Langbian.pdf#page=2"
+  },
+  {
+   "noi": "Khách sạn Palace",
+   "nam": 1927,
+   "trich_goc": "Elle a été jusqu'à créer à son usage vacherie modèle et grand potager.",
+   "dien_giai": "Nhà nước còn lập trại bò sữa kiểu mẫu và vườn rau lớn để cung cấp sữa, rau cho Palace.",
+   "trang": "PDF tr. 3 · L'Écho annamite, 30/5/1927",
+   "do_chac": "vừa (bài châm biếm; trại có thể là trạm Đankia)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Tourisme_au_Langbian.pdf#page=3"
+  }
+ ]
+}

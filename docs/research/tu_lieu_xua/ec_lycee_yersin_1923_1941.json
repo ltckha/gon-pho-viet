@@ -1,0 +1,121 @@
+{
+ "tai_lieu": {
+  "ten": "Lycée Yersin, Dalat (tập trích báo 1923–1948 về trường Lycée Đà Lạt / Lycée Yersin, nay Cao đẳng Đà Lạt)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1923–1941",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1899–1953 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-03",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-03; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết, giá tiền. Bỏ các đoạn về cái chết, vụ tàu 1942, việc chuyển lớp vì bom 1943, các diễn văn chính trị."
+ },
+ "du_kien": [
+  {
+   "noi": "Petit Lycée (nhà Courrèges)",
+   "nam": 1923,
+   "trich_goc": "L'administration envisage l'acquisition de l'hôtel du sympathique M. Courège qu'elle transformerait en lycée.",
+   "dien_giai": "Năm 1923 đã có ý lập trường trung học ở Đà Lạt, tính mua khách sạn của ông Courrèges làm trường.",
+   "trang": "PDF tr. 1 · Les Annales coloniales, 1/6/1923",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=1"
+  },
+  {
+   "noi": "Petit Lycée",
+   "nam": 1927,
+   "trich_goc": "l'Administration acheta l'immeuble Courrèges, complété par un terrain de quinze hectares",
+   "dien_giai": "Năm 1927 nhà nước mua nhà Courrèges và 15 ha đất; Petit Lycée (tiểu học, từ mẫu giáo) đặt trong nhà Courrèges sửa lại; dự tính trường nội trú, nam nữ học chung, ký túc xá riêng.",
+   "trang": "PDF tr. 1 · L'Avenir du Tonkin, 8/8/1927",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=1"
+  },
+  {
+   "noi": "Lycée Yersin (Grand Lycée)",
+   "nam": 1931,
+   "trich_goc": "le grand Lycée sera construit sur le terrain primitivement choisi.",
+   "dien_giai": "Đầu 1931 Grand Lycée được giao thầu cho Société française d'entreprises de dragages et de travaux publics, xây trên khu đất chọn từ đầu.",
+   "trang": "PDF tr. 3 · La Dépêche d'Indochine, 6/2/1931",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=3"
+  },
+  {
+   "noi": "Lycée Yersin (Grand Lycée)",
+   "nam": 1931,
+   "trich_goc": "les bâtiments du Grand Lycée sont terminés, mais […] ils sont trop « frais »",
+   "dien_giai": "Tháng 8/1931 nhà Grand Lycée xong nhưng tường còn ẩm, chưa cho học trò ở; năm học đó lớp lớn học tạm ở Petit Lycée.",
+   "trang": "PDF tr. 4 · L'Avenir du Tonkin, 6/8/1931",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=4"
+  },
+  {
+   "noi": "Lycée Yersin",
+   "nam": 1935,
+   "trich_goc": "attribuer au Lycée de Dalat la dénomination de « Lycée Yersin ».",
+   "dien_giai": "Nghị định 10/5/1935 đặt tên Lycée Đà Lạt là 'Lycée Yersin'.",
+   "trang": "PDF tr. 8 · L'Avenir du Tonkin, 11/5/1935",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=8"
+  },
+  {
+   "noi": "Đankia / Đà Lạt buổi đầu",
+   "nam": 1935,
+   "trich_goc": "le garde principal Canivey et 50 gardes indigènes servant d'ouvriers, sont installés par Garnier à Dankia",
+   "dien_giai": "Diễn văn 1935 kể: ngày 1/11/1898 giám binh Canivey cùng 50 lính khố xanh làm thợ được ông Garnier đưa tới Đankia, bắt đầu dựng một trung tâm.",
+   "trang": "PDF tr. 10 · Diễn văn Toàn quyền Robin, lễ phát thưởng 28/6/1935 (La Tribune indochinoise 1/7/1935)",
+   "do_chac": "vừa (diễn văn, chưa đối chiếu)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=10"
+  },
+  {
+   "noi": "Đường Dran – Lang Biang",
+   "nam": 1900,
+   "trich_goc": "En juillet 1900, on commence les travaux de construction de la route directe DranLang-Bian",
+   "dien_giai": "Tháng 7/1900 bắt đầu làm đường thẳng Dran – Lang Biang do ông Cunhac chỉ huy; Ernest Outrey làm Công sứ tỉnh Đồng Nai Thượng (tỉnh lỵ Di Linh).",
+   "trang": "PDF tr. 10 · Diễn văn Toàn quyền Robin, 28/6/1935",
+   "do_chac": "vừa (diễn văn)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=10"
+  },
+  {
+   "noi": "Lycée Yersin",
+   "nam": 1937,
+   "trich_goc": "la première colonie de vacances est partie pour Dalat",
+   "dien_giai": "Hè 1937 khoảng 40 trẻ con nhà lính, công chức lương thấp ở Sài Gòn lên Đà Lạt nghỉ hè, ở nhờ Lycée Yersin.",
+   "trang": "PDF tr. 15 · L'Avenir du Tonkin, 21/7/1937",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=15"
+  },
+  {
+   "noi": "Lycée Yersin",
+   "nam": 1938,
+   "trich_goc": "L'établissement était tout d'abord construit près de la chute de Camly. Rebâti ensuite sur un mamelon à l'est du lac",
+   "dien_giai": "Trường lúc đầu ở gần thác Cam Ly, sau dựng lại trên đồi phía đông hồ; 1933 hơn 150 học trò, 1937 hơn 380, sắp tới hơn 450.",
+   "trang": "PDF tr. 19 · Les Annales coloniales, 29/8/1938",
+   "do_chac": "chắc (kho đã dùng ở truong-cao-dang-da-lat)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=19"
+  },
+  {
+   "noi": "Lycée Yersin",
+   "nam": 1938,
+   "trich_goc": "deux internats : un pour jeunes gens, un pour jeunes filles ; ils sont établis sur deux versants du même mamelon",
+   "dien_giai": "Hai khu nội trú nam, nữ nằm hai sườn cùng một ngọn đồi, ở giữa là lớp học, nhà ăn, phòng thí nghiệm, phòng thể dục; công viên thông 15 ha.",
+   "trang": "PDF tr. 19 · Les Annales coloniales, 29/8/1938",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=19"
+  },
+  {
+   "noi": "Lycée Yersin",
+   "nam": 1940,
+   "trich_goc": "Le R.P. Dom Wandrille, de l'ordre des bénédictins, en résidence à Dalat",
+   "dien_giai": "Năm 1940 tu sĩ dòng Biển Đức Dom Wandrille (ở Đà Lạt) làm tuyên uý của trường.",
+   "trang": "PDF tr. 24 · L'Avenir du Tonkin, 16/5/1940",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=24"
+  },
+  {
+   "noi": "Lycée Yersin",
+   "nam": 1941,
+   "trich_goc": "les nouveaux bâtiments en cours d'achèvement",
+   "dien_giai": "Giữa 1941 các toà nhà mới của trường (kiến trúc sư Moncet) sắp xong.",
+   "trang": "PDF tr. 26 · La Dépêche d'Indochine, 18/6/1941",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=26"
+  }
+ ]
+}

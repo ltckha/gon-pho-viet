@@ -1,0 +1,49 @@
+{
+ "tai_lieu": {
+  "ten": "École d'architecture de Dalat (trích báo 1947–1948)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1947–1948",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Ecole_d_architecture-Dalat.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1899–1953 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-03",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-03; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết, giá tiền. Bỏ tin vụ tấn công đoàn xe 3/1948. Báo không nói trường đặt ở toà nhà nào."
+ },
+ "du_kien": [
+  {
+   "noi": "Trường Kiến trúc Đà Lạt",
+   "nam": 1947,
+   "trich_goc": "l'école d'architecture […] a repris ses enseignements à Dalat.",
+   "dien_giai": "Tháng 4/1947 trường Kiến trúc dạy lại ở Đà Lạt, theo quy chế như trường Mỹ thuật quốc gia Paris, nhận người có tú tài.",
+   "trang": "PDF tr. 1 · Le Journal de Saïgon, 26/4/1947",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ecole_d_architecture-Dalat.pdf#page=1"
+  },
+  {
+   "noi": "Trường Kiến trúc Đà Lạt",
+   "nam": 1948,
+   "trich_goc": "L'école d'architecture de Dalat, fondée en 1930, à ce jour section de l'École des Beaux Arts de l'Indochine",
+   "dien_giai": "Trường lập năm 1930 (là một phân ban của trường Mỹ thuật Đông Dương), năm 1948 được gắn vào trường Mỹ thuật quốc gia Paris.",
+   "trang": "PDF tr. 8 · Combat, 2/11/1948",
+   "do_chac": "vừa (báo khác nói 'lập khoảng 15 năm trước')",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ecole_d_architecture-Dalat.pdf#page=8"
+  },
+  {
+   "noi": "Trường Kiến trúc Đà Lạt",
+   "nam": 1948,
+   "trich_goc": "Dalat est maintenant, avec Alger, la seule école d'architecture régionale installée outre mer.",
+   "dien_giai": "Năm 1948 Đà Lạt cùng Alger là hai trường kiến trúc 'vùng' duy nhất của Pháp ở ngoài nước Pháp; cấp bằng kiến trúc sư DPLG, bài chấm ở Paris. Giám đốc: Arthur Kruze.",
+   "trang": "PDF tr. 7 · Le Populaire d'Indochine, 14/9/1948",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ecole_d_architecture-Dalat.pdf#page=7"
+  },
+  {
+   "noi": "Trường Kiến trúc Đà Lạt",
+   "nam": 1948,
+   "trich_goc": "L'École, avant les événements, comptait un tiers d'élèves français et deux tiers d'élèves viêtnamiens.",
+   "dien_giai": "Trước chiến tranh, 2/3 học trò là người Việt; năm học 1948–49 có 25 học trò gồm người Pháp, Việt, 4 người Hoa, 1 người Lào.",
+   "trang": "PDF tr. 7 · Le Populaire d'Indochine, 14/9/1948",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ecole_d_architecture-Dalat.pdf#page=7"
+  }
+ ]
+}

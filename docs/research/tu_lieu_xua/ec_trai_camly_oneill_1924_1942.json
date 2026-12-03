@@ -1,0 +1,130 @@
+{
+ "tai_lieu": {
+  "ten": "Jean O'Neill, domaine de Camly, à Dalat (tập trích báo 1904–1942 về trại kiểu mẫu Cam Ly)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1924–1942",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1899–1953 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-03",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-03; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết, giá tiền. Bỏ các đoạn về cái chết, đám tang, vụ xe rơi xuống suối 1928, vụ kiện bắn người hái trộm 1932. Chỗ trại Cam Ly ngày nay chưa xác định chắc."
+ },
+ "du_kien": [
+  {
+   "noi": "Suối Cam Ly / trại Cam Ly",
+   "nam": 1924,
+   "trich_goc": "la prise d'eau que M. Jean O'Neill est autorisé à faire dans la rivière du Camly",
+   "dien_giai": "Năm 1924 ông Jean O'Neill (cựu sĩ quan hải quân) được phép đắp đập đất, lấy nước suối Cam Ly tưới khu đất được cấp tạm từ 11/1922; giấy phép 99 năm.",
+   "trang": "PDF tr. 2 · Bulletin administratif de l'Annam, 1924 (nghị định 18/4/1924)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=2"
+  },
+  {
+   "noi": "Đập Cam Ly (trại O'Neill)",
+   "nam": 1925,
+   "trich_goc": "M. O'Neill construit, en aval du centre urbain et de la chute, un barrage du Camly",
+   "dien_giai": "Năm 1925 ông O'Neill xây đập trên suối Cam Ly, phía dưới khu phố và dưới thác, để tưới một trại rau lớn — đây là 'hồ mới của ông O'Neil' bác sĩ Borel nhắc năm 1926.",
+   "trang": "PDF tr. 5 · L'Éveil économique de l'Indochine, 10/5/1925",
+   "do_chac": "chắc cho lời báo; nối với Borel là suy ra",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=5"
+  },
+  {
+   "noi": "Trại Cam Ly",
+   "nam": 1925,
+   "trich_goc": "d'une superficie de cinq cents hectares, située sur le plateau du Langbian",
+   "dien_giai": "Cuối 1925 ông O'Neill được cấp hẳn 500 ha trên cao nguyên Lang Biang (năm 1929 báo ghi 750 ha, rao bán ~900 ha).",
+   "trang": "PDF tr. 6 · Bulletin administratif de l'Annam, 12/1925 (nghị định 2/12/1925)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=6"
+  },
+  {
+   "noi": "Trại Cam Ly",
+   "nam": 1926,
+   "trich_goc": "On vient d'importer de France 52 jeunes vaches laitières destinées à une ferme de Dalat.",
+   "dien_giai": "Năm 1926 nhập từ Pháp 52 bò sữa tơ cho một trại ở Đà Lạt (nhiều khả năng trại O'Neill).",
+   "trang": "PDF tr. 8 · L'Indochine : revue économique d'Extrême-Orient, 20/8/1926",
+   "do_chac": "vừa (báo không ghi tên trại)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=8"
+  },
+  {
+   "noi": "Trạm nông nghiệp Đankia",
+   "nam": 1927,
+   "trich_goc": "un carré est réservé à la culture des œillets, dahlias et glaïeuls",
+   "dien_giai": "Năm 1927 trạm Đankia trồng hoa cẩm chướng, thược dược, lay ơn để bán; lối đi viền hồng, cẩm tú cầu xen xà lách; 2/3 ha dâu tây; ruộng cải xoong.",
+   "trang": "PDF tr. 9 · Saïgon républicain, 16/6/1927",
+   "do_chac": "chắc (lời giám đốc trạm Dulac)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=9"
+  },
+  {
+   "noi": "Trạm nông nghiệp Đankia",
+   "nam": 1927,
+   "trich_goc": "un bélier hydraulique refoule l'eau à 30 mètres d'élévation",
+   "dien_giai": "Trạm Đankia có máy 'búa nước' đẩy nước lên cao 30 m không tốn nhiên liệu; mỗi thửa có mương bê tông, bể chứa để tưới mùa khô.",
+   "trang": "PDF tr. 9 · Saïgon républicain, 16/6/1927",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=9"
+  },
+  {
+   "noi": "Trạm nông nghiệp Đankia",
+   "nam": 1927,
+   "trich_goc": "Bovidés bretons 54",
+   "dien_giai": "Đàn vật nuôi ở Đankia năm 1927: ~500 bò ta, 95 bò lai, 54 bò Bretagne, 26 bò Sind, 261 cừu, 2 ngựa — phân bón cho ruộng rau.",
+   "trang": "PDF tr. 10 · Saïgon républicain, 16/6/1927",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=10"
+  },
+  {
+   "noi": "Trại Cam Ly",
+   "nam": 1928,
+   "trich_goc": "La ferme du Camly est située à trois kilomètres de Dalat sur un plateau de terres routes [sic : rouges].",
+   "dien_giai": "Trại kiểu mẫu Cam Ly cách Đà Lạt 3 km, trên cao nguyên đất đỏ: trồng rau (~10 ha), nuôi bò sữa, làm bơ, phô mai, trồng hoa; rau hoa cho khách sạn Đà Lạt và gửi Sài Gòn mỗi tuần.",
+   "trang": "PDF tr. 13 · Le Merle mandarin, 15/6/1928",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=13"
+  },
+  {
+   "noi": "Trại Cam Ly (nhà máy thuỷ lực)",
+   "nam": 1928,
+   "trich_goc": "une usine à glace qui alimente les hôtels de Dalat.",
+   "dien_giai": "Đập Cam Ly dẫn nước tới nhà máy thuỷ lực 260 mã lực: bơm nước lên bể cao 70 m, chạy điện cho xưởng sửa chữa, xưởng cưa, đèn, máy làm bơ và một máy làm nước đá cho khách sạn Đà Lạt.",
+   "trang": "PDF tr. 14 · Le Merle mandarin, 15/6/1928",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=14"
+  },
+  {
+   "noi": "Trại Cam Ly",
+   "nam": 1929,
+   "trich_goc": "Elles sont au nombre de 68.",
+   "dien_giai": "Năm 1929 trại Cam Ly (~750 ha) có 68 bò sữa giống Ayr nhập từ Úc, 300 bò ta; năm 1928 bắt đầu trồng cà phê; tua-bin 450 mã lực, thác 18 m, máy đá 200 kg/ngày.",
+   "trang": "PDF tr. 19 · La Dépêche d'Indochine, 7/10/1929",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=19"
+  },
+  {
+   "noi": "Bờ hồ Xuân Hương (hội chợ rau)",
+   "nam": 1931,
+   "trich_goc": "M. Darles avait organisé une foire aux légumes dans le cadre merveilleux du lac.",
+   "dien_giai": "Lễ Phục Sinh 1931 Thị trưởng Darles mở hội chợ rau bên hồ; nông dân người Việt mang rau đẹp tới bày, trại Cam Ly có gian riêng.",
+   "trang": "PDF tr. 20 · La Dépêche d'Indochine, 17/4/1931",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=20"
+  },
+  {
+   "noi": "Đập Cam Ly",
+   "nam": 1934,
+   "trich_goc": "Une crue terrible a détruit l'effort si méritoire du lieutenant de vaisseau O'Neill",
+   "dien_giai": "Một trận lũ (sau bão 5/1932) phá đập tưới của trại Cam Ly; đồng cỏ hết tốt, bò từ 20 lít sữa còn 8 lít/ngày.",
+   "trang": "PDF tr. 24 · Les Annales coloniales, 4/4/1934",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=24"
+  },
+  {
+   "noi": "Trại Cam Ly (cà phê)",
+   "nam": 1938,
+   "trich_goc": "CAFÉ EXTRA DU CAMLY",
+   "dien_giai": "Năm 1938 'Café extra du Camly' — cà phê trồng ở trại Cam Ly Đà Lạt — được giải ở San José (Costa Rica) và Le Havre, bán ở Sài Gòn. Cà phê Đà Lạt có từ thời này.",
+   "trang": "PDF tr. 28 · La Dépêche d'Indochine, 10/3–9/7/1938 (tin ngắn quảng cáo)",
+   "do_chac": "vừa (quảng cáo)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=28"
+  }
+ ]
+}

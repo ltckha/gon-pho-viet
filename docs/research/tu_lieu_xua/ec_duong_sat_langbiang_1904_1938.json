@@ -1,0 +1,193 @@
+{
+ "tai_lieu": {
+  "ten": "Le chemin de fer du Langbiang (Krongpha–Dalat) – tập trích báo 1899–1943 về đường sắt răng cưa Tháp Chàm – Đà Lạt",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1899–1943",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1899–1953 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-03",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-03; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết, giá tiền. Tệp 65 trang; đã đọc phần 1899–1938, bỏ các bài về tai nạn tàu (1938, 1942) và tranh luận quân sự 1938."
+ },
+ "du_kien": [
+  {
+   "noi": "Đường sắt Tháp Chàm – Đà Lạt",
+   "nam": 1904,
+   "trich_goc": "on se décida pour la direction Phanrang, Dohan et Dran.",
+   "dien_giai": "Năm 1904 bỏ dự án nhánh 200 km từ Tánh Linh qua Di Linh (vùng nghèo, sốt rét), chọn hướng Phan Rang – Đò Hàn – Dran: ngắn bằng nửa, rẻ hơn.",
+   "trang": "PDF tr. 2 · La Dépêche coloniale, 12/11/1904",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=2"
+  },
+  {
+   "noi": "Đơn Dương (cao nguyên Dran / Đa Nhim)",
+   "nam": 1904,
+   "trich_goc": "un plateau intermédiaire, celui de Dan-Hin, d'une altitude de 1.000 mètres",
+   "dien_giai": "Toàn quyền Beau khi ấy tính đặt nhà nghỉ dưỡng ở bậc giữa, cao nguyên Đa Nhim (~1.000 m), chứ không phải trên Đà Lạt.",
+   "trang": "PDF tr. 2 · La Dépêche coloniale, 12/11/1904",
+   "do_chac": "vừa (ý định, không thành)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=2"
+  },
+  {
+   "noi": "Đường sắt Tháp Chàm – Xóm Gòn",
+   "nam": 1912,
+   "trich_goc": "la ligne construite de Tourcham à Xom-gom",
+   "dien_giai": "Năm 1912 nền đường sắt Tháp Chàm – Xóm Gòn (~38–48 km) đã đắp xong, cầu sắt xong, đá ba-lát chất sẵn, chỉ thiếu ray — vậy mà Hạ viện Pháp suýt cho bỏ, biến thành đường bộ.",
+   "trang": "PDF tr. 5 · La Dépêche coloniale, 4/10/1912",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=5"
+  },
+  {
+   "noi": "Đường sắt Tháp Chàm – Xóm Gòn",
+   "nam": 1932,
+   "trich_goc": "Le premier tronçon, d'une longueur de 40 kilomètres, a été terminé en juillet 1914",
+   "dien_giai": "Đoạn đầu 40 km (tới chân núi) xong tháng 7/1914; công trình làm lại từ 1922–1925. Sửa mốc '1908 khởi công' đang ghi ở trang Ga Đà Lạt: nền đoạn đầu có từ đầu những năm 1900.",
+   "trang": "PDF tr. 45 · Les Annales coloniales, 8/12/1932",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=45"
+  },
+  {
+   "noi": "Đường sắt răng cưa",
+   "nam": 1922,
+   "trich_goc": "l'ingénieur suisse Salsberg [sic : Salvisberg], spécialiste des chemins de fer à crémaillère",
+   "dien_giai": "Năm 1922 Công ty Entreprises asiatiques (Paris) nhận làm tuyến răng cưa, có kỹ sư Thuỵ Sĩ Salvisberg chuyên răng cưa; dốc tới 12%.",
+   "trang": "PDF tr. 10 · L'Éveil économique de l'Indochine, 9/7/1922",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=10"
+  },
+  {
+   "noi": "Đường sắt răng cưa",
+   "nam": 1922,
+   "trich_goc": "elle atteindra 32 km à l'heure en palier et 8 km à l'heure dans les pentes de 12 %.",
+   "dien_giai": "Đầu máy răng cưa đẩy (không kéo) toa lên dốc: đường bằng 32 km/giờ, dốc 12% chỉ 8 km/giờ. Hệ răng cưa Abt (báo in sai 'Dr Apt'), hai thanh răng giữa đường ray.",
+   "trang": "PDF tr. 12 · L'Éveil économique de l'Indochine, 20/8/1922",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=12"
+  },
+  {
+   "noi": "Ga Đà Lạt (dự kiến)",
+   "nam": 1922,
+   "trich_goc": "de là en palier jusqu'à Dalat (près de la villa Grammont).",
+   "dien_giai": "Năm 1922 tuyến dự kiến: Krongpha → đèo Bellevue (1.000 m) → thung lũng Đa Nhim → thung lũng Da Sha → Le Bosquet → Đà Lạt gần biệt thự Grammont; khi ấy chưa chốt chỗ đặt ga.",
+   "trang": "PDF tr. 13 · L'Éveil économique de l'Indochine, 20/8/1922",
+   "do_chac": "vừa (tuyến dự kiến)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=13"
+  },
+  {
+   "noi": "Đường sắt răng cưa",
+   "nam": 1922,
+   "trich_goc": "Annamites, Tjames [Chams] et Moïs viennent volontiers",
+   "dien_giai": "Kỹ sư kể không thiếu người làm: người Việt, người Chăm và người Thượng tới làm; người Chăm, người Thượng chỉ muốn không bị cai người Việt chỉ huy.",
+   "trang": "PDF tr. 13 · L'Éveil économique de l'Indochine, 20/8/1922",
+   "do_chac": "vừa (lời kỹ sư nhà thầu)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=13"
+  },
+  {
+   "noi": "Đường sắt Sài Gòn – Đà Lạt",
+   "nam": 1926,
+   "trich_goc": "Les trains hebdomadaires qui relient Saïgon à Dalat (avec correspondance automobile depuis Krongpha)",
+   "dien_giai": "Năm 1926 mỗi tuần một chuyến tàu Sài Gòn – Đà Lạt: tàu tới Krongpha rồi đổi sang ô tô; đi thứ Sáu tới thứ Bảy, về Chủ nhật.",
+   "trang": "PDF tr. 19 · L'Écho annamite, 9/7/1926",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=19"
+  },
+  {
+   "noi": "Bellevue (đèo Ngoạn Mục)",
+   "nam": 1926,
+   "trich_goc": "M. Hoàng-Pho, médecin des chantiers de chemins de fer à Bellevue",
+   "dien_giai": "Năm 1926 y sĩ Hoàng Phổ, cháu cụ Hoàng Diệu, chữa bệnh cho phu làm đường sắt ở Bellevue và in sách quốc ngữ dạy phòng dịch tả.",
+   "trang": "PDF tr. 20 · La Tribune indochinoise, 24/9/1926",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=20"
+  },
+  {
+   "noi": "Đường sắt răng cưa Krongpha – Bellevue",
+   "nam": 1927,
+   "trich_goc": "on s'engage dans un tunnel de 160 mètres de long creusé dans la roche.",
+   "dien_giai": "Ngày khánh thành đoạn Krongpha – Bellevue (1/1927): cách Krongpha 3 km có hầm 160 m trong đá, thêm một hầm 60 m; tàu leo khoảng một giờ thì tới Bellevue.",
+   "trang": "PDF tr. 22 · Saïgon républicain, 20/1/1927",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=22"
+  },
+  {
+   "noi": "Ga Kabeu (đèo Ngoạn Mục)",
+   "nam": 1927,
+   "trich_goc": "une gare sur un pont enchâssé entre les deux parois d'une gorge : c'est Kabeu.",
+   "dien_giai": "Trên dốc răng cưa có ga Kabeu nằm trên một cây cầu giữa hai vách hẻm núi — chỗ đầu máy lấy nước.",
+   "trang": "PDF tr. 31 · L'Éveil économique de l'Indochine, 20/2/1927",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=31"
+  },
+  {
+   "noi": "Arbre-Broyé (gần Trạm Hành)",
+   "nam": 1928,
+   "trich_goc": "jusqu'à l'Arbre-Broyé où une gare provisoire en planches a été construite.",
+   "dien_giai": "Tháng 8/1928 thông đoạn Dran (1.010 m) – Arbre-Broyé (1.503 m): dài 5.351 m, dốc trung bình 9,21%; ở Arbre-Broyé dựng ga tạm bằng ván.",
+   "trang": "PDF tr. 32 · L'Éveil économique de l'Indochine, 2/9/1928",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=32"
+  },
+  {
+   "noi": "Cầu Đa Nhim (đường sắt)",
+   "nam": 1928,
+   "trich_goc": "le plus remarquable est le pont sur le Danhim.",
+   "dien_giai": "Đoạn Bellevue – Dran do nhà thầu Oggeri làm, công trình đáng kể nhất là cầu qua sông Đa Nhim (báo 1926 ghi cầu dài ~200 m).",
+   "trang": "PDF tr. 32 · La Dépêche d'Indochine, 21/11/1928",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=32"
+  },
+  {
+   "noi": "Dran (Đơn Dương)",
+   "nam": 1930,
+   "trich_goc": "Saïgon s'approvisionne en grande partie de légumes d'Europe à Dran",
+   "dien_giai": "Năm 1930 khoảng bảy tháng mỗi năm Sài Gòn ăn rau Âu từ Dran; rau đi tàu trong toa sơn đen đóng kín, tới nơi nóng ~50°C. Thư của Thị trưởng Đà Lạt Darles.",
+   "trang": "PDF tr. 38 · Thư Thị trưởng Đà Lạt gửi Khâm sứ Trung Kỳ, 9/8/1930 (Lưu trữ QG IV, Đà Lạt)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=38"
+  },
+  {
+   "noi": "Hầm đường sắt gần Trạm Hành (Entrerays)",
+   "nam": 1931,
+   "trich_goc": "la jonction des galeries était faite à 315 mètres de part et d'autre des entrées",
+   "dien_giai": "Chiều 24/12/1931 hai mũi đào gặp nhau trong hầm số 1 (dài ~630 m) đoạn Arbre-Broyé – Le Bosquet, cách đồn điền Entrerays 2 km; hầm đào hơn 3 năm.",
+   "trang": "PDF tr. 42 · La Dépêche d'Indochine, 28/12/1931",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=42"
+  },
+  {
+   "noi": "Các ga dọc tuyến",
+   "nam": 1931,
+   "trich_goc": "aller passer la journée soit au Bosquet, soit à Entrerays, soit à Dran, soit enfin à Bellevue",
+   "dien_giai": "Báo gợi ý: khi tàu tới Đà Lạt, khách không có xe có thể đi tàu sáng ra Le Bosquet, Entrerays, Dran, Bellevue chơi rồi về chuyến chiều; Dran và Bellevue có quán trọ ăn trưa.",
+   "trang": "PDF tr. 43 · La Dépêche d'Indochine, 28/12/1931",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=43"
+  },
+  {
+   "noi": "Ga Đà Lạt / đường sắt",
+   "nam": 1932,
+   "trich_goc": "Le tronçon Arbre Broyé-Dalat a été en effet ouvert au trafic le 1er décembre.",
+   "dien_giai": "Ngày 1/12/1932 thông đoạn cuối Arbre-Broyé – Đà Lạt; toàn tuyến Tháp Chàm – Đà Lạt 84 km, từ Sài Gòn lên Đà Lạt không phải đổi xe. Khớp với báo Công luận kho đã dẫn.",
+   "trang": "PDF tr. 45 · Les Annales coloniales, 8/12/1932",
+   "do_chac": "chắc (2 nguồn)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=45"
+  },
+  {
+   "noi": "Ga Đà Lạt",
+   "nam": 1936,
+   "trich_goc": "M. Robin put examiner la maquette de la future gare de Dalat",
+   "dien_giai": "Tháng 8–9/1936 đã có mô hình nhà ga Đà Lạt tương lai — khớp với việc mở thầu xây ga cuối 1936.",
+   "trang": "PDF tr. 46 · L'Avenir du Tonkin, 4/9/1936",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=46"
+  },
+  {
+   "noi": "Ga Đà Lạt",
+   "nam": 1938,
+   "trich_goc": "rappelant, toutes proportions gardées, la gare de Deauville",
+   "dien_giai": "Cuối 11/1938 Khâm sứ Graffeuil khánh thành ga Đà Lạt: mái ngói đỏ, gợi nhớ ga Deauville (Pháp); kiến trúc sư Công chánh Revéron và Moncet; sân ga có mái che bê tông.",
+   "trang": "PDF tr. 55 · L'Avenir du Tonkin, 2/12/1938",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=55"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "tai_lieu": {
+  "ten": "Le sanatorium du Lang-Bian (Annales de géographie, t. 8, n°42, 1899, tr. 476)",
+  "tac_gia": "Không ký tên (mục tin tức của tạp chí; dẫn Bulletin économique de l'Indo-Chine 9/1899)",
+  "nam": 1899,
+  "link": "https://www.persee.fr/doc/geo_0003-4010_1899_num_8_42_6166",
+  "ban_quyen": "Persée đọc tự do. Tải PDF bị chặn bằng kiểm tra chống máy (altcha); chỉ đọc được chữ OCR của TRANG ĐẦU in sẵn trong trang web bài.",
+  "ngay_kiem": "2026-12-03",
+  "ghi_chu": "Trang = số trang in trong tạp chí. Tin dài một trang (tr. 476), đọc trọn qua chữ OCR trên trang web Persée; OCR mất dấu, mất chữ, bảng số bị xô — con số chỉ coi là gần đúng."
+ },
+ "du_kien": [
+  {
+   "noi": "Cao nguyên Lang Biang",
+   "nam": 1899,
+   "trich_goc": "un embranchement de la grande voie Trans-Indo-Chinoise destiné à relier Saigon au plateau du Lang-bian où on projette un sanatorium",
+   "dien_giai": "Năm 1899: luật vay tiền làm đường sắt (1898) có một nhánh nối Sài Gòn lên cao nguyên Lang Biang, nơi dự tính đặt nhà nghỉ dưỡng.",
+   "trang": "476",
+   "do_chac": "chắc (OCR làm mất chữ 'à', đã bù)"
+  },
+  {
+   "noi": "Cao nguyên Lang Biang",
+   "nam": 1899,
+   "trich_goc": "un sol assez pauvre mais pouvant permettre cependant des cultures maraîchères et fruitières",
+   "dien_giai": "Cao nguyên đồi tròn trọc cây, đất khá nghèo nhưng trồng được rau và cây ăn trái; nhiều suối, mạch nước.",
+   "trang": "476",
+   "do_chac": "chắc (OCR đã sửa dấu)"
+  },
+  {
+   "noi": "Trạm khí tượng Đankia",
+   "nam": 1899,
+   "trich_goc": "Un observatoire météorologique fonctionne depuis dix-huit mois à Dang-hia",
+   "dien_giai": "Một trạm khí tượng ở 'Dang-hia' (Đankia) chạy được 18 tháng (tức từ khoảng đầu 1898); số đo cho thấy Lang Biang gần bằng các nơi nghỉ núi của Ấn Độ như Simla, Darjeeling; bảng ghi Đankia ~1.450 m, nhiệt độ trung bình ~18°C (Nha Trang ~26°C).",
+   "trang": "476",
+   "do_chac": "vừa (bảng số OCR bị xô, độ cao/nhiệt độ đọc gần đúng)"
+  }
+ ]
+}

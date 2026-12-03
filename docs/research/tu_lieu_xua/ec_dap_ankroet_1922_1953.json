@@ -1,0 +1,94 @@
+{
+ "tai_lieu": {
+  "ten": "Barrage d'Ankroët – alimentation de Dalat en électricité (trích báo 1922–1953; nay thuỷ điện Ankroët, Suối Vàng)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1922–1953",
+  "link": "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1899–1953 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-03",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-03; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết, giá tiền."
+ },
+ "du_kien": [
+  {
+   "noi": "Thác Ankroët",
+   "nam": 1922,
+   "trich_goc": "La chute d'Ankroet, non loin de Dalat, donnerait 2.700 chx.",
+   "dien_giai": "Năm 1922 người ta đã tính thác Ankroët gần Đà Lạt có thể cho 2.700 mã lực.",
+   "trang": "PDF tr. 1 · L'Éveil économique de l'Indochine, 9/7/1922",
+   "do_chac": "chắc",
+   "link_trang": "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=1"
+  },
+  {
+   "noi": "Điện Đà Lạt",
+   "nam": 1925,
+   "trich_goc": "L'électricité éclaire le quartier européen et certaines rues de la ville indigène.",
+   "dien_giai": "Năm 1925 điện mới thắp khu người Âu và vài phố khu người Việt; nhiều góc tối om, cột điện còn bằng gỗ.",
+   "trang": "PDF tr. 1 · L'Écho annamite, 11/12/1925",
+   "do_chac": "chắc",
+   "link_trang": "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=1"
+  },
+  {
+   "noi": "Đập Ankroët",
+   "nam": 1942,
+   "trich_goc": "l'emplacement du barrage qui mesurera 150 mètres de long et 10 mètres de haut.",
+   "dien_giai": "Dự án 1942: đập dài 150 m, cao 10 m; hồ nhân tạo dâng tới mấy nhà đầu tiên của làng Ankroët; nước qua hầm 600 m đổ về suối 'Ha Dung' dưới thác, nhà máy ở cuối hầm; đường dây 11 km về Đà Lạt.",
+   "trang": "PDF tr. 2 · La Dépêche d'Indochine, 30/5/1942",
+   "do_chac": "chắc",
+   "link_trang": "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=2"
+  },
+  {
+   "noi": "Đập Ankroët",
+   "nam": 1943,
+   "trich_goc": "Une nouvelle route d'accès qui réduira de vingt à onze km la distance à Dalat.",
+   "dien_giai": "Năm 1943 công trình gồm đập, ống áp lực xuyên núi, nhà máy 800 mã lực và một đường mới rút đường từ Đà Lạt tới Ankroët từ 20 còn 11 km. Nhà máy cũ chạy dầu chỉ được 400 kW.",
+   "trang": "PDF tr. 3 · La Volonté indochinoise, 6/1/1943",
+   "do_chac": "chắc",
+   "link_trang": "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=3"
+  },
+  {
+   "noi": "Đập Ankroët",
+   "nam": 1943,
+   "trich_goc": "la première réalisation entreprise par l'Administration pour l'utilisation de la houille blanche en Indochine.",
+   "dien_giai": "Ankroët là công trình thuỷ điện đầu tiên do nhà nước làm ở Đông Dương.",
+   "trang": "PDF tr. 3 · La Volonté indochinoise, 17/5/1943",
+   "do_chac": "vừa (lời báo chính quyền; trước đó có đập thuỷ điện tư nhân)",
+   "link_trang": "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=3"
+  },
+  {
+   "noi": "Đập Ankroët",
+   "nam": 1944,
+   "trich_goc": "Des turbines ? Des alternateurs ? Puisqu'on ne pouvait pas en faire venir de l'extérieur, il fallait bien en trouver sur place.",
+   "dien_giai": "Năm 1944 đập và hầm cho 700 kW; vì thời chiến không nhập được máy, tua-bin và máy phát phải tìm ngay ở Bắc Kỳ.",
+   "trang": "PDF tr. 5 · Indochine, hebdomadaire illustré, 20/7/1944",
+   "do_chac": "chắc",
+   "link_trang": "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=5"
+  },
+  {
+   "noi": "Đập Ankroët",
+   "nam": 1944,
+   "trich_goc": "Construit en pierres de taille extraites à proximité et avec un minimum de béton",
+   "dien_giai": "Đập xây bằng đá đẽo lấy ngay gần đó, ít bê tông, vì thiếu vật liệu và khó chở.",
+   "trang": "PDF tr. 6 · chú thích ảnh (ảnh ANOM) của entreprises-coloniales.fr",
+   "do_chac": "vừa (chú thích của trang)",
+   "link_trang": "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=6"
+  },
+  {
+   "noi": "Hồ Đankia (Suối Vàng)",
+   "nam": 1948,
+   "trich_goc": "par la création du réservoir supplémentaire de Dankia dont les travaux viennent de commencer.",
+   "dien_giai": "Cuối 1948 bắt đầu làm hồ chứa phụ Đankia để nâng công suất Ankroët (từ 500 lên 1.000 kW, báo khác ghi 3.000 kW) — gốc của hồ Đankia – Suối Vàng.",
+   "trang": "PDF tr. 8 · Climats, 5/1/1949 (bài phát biểu tại hội nghị kinh tế Đà Lạt)",
+   "do_chac": "chắc (con số công suất lệch giữa 2 bài)",
+   "link_trang": "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=8"
+  },
+  {
+   "noi": "Thuỷ điện Ankroët",
+   "nam": 1960,
+   "trich_goc": "La capacité a été portée de 600 à 3.100 kW en 1960, puis à 4.400 kW.",
+   "dien_giai": "Năm 1960 nâng công suất từ 600 lên 3.100 kW, sau lên 4.400 kW.",
+   "trang": "PDF tr. 10 · chú thích của entreprises-coloniales.fr",
+   "do_chac": "vừa (chú thích của trang)",
+   "link_trang": "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=10"
+  }
+ ]
+}

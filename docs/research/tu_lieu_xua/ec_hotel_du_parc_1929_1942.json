@@ -1,0 +1,94 @@
+{
+ "tai_lieu": {
+  "ten": "Dalat – Hôtel du Parc (tập trích báo 1929–1942 về khách sạn Du Parc)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1929–1942",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1899–1953 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-03",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-03; link thêm #page=N mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết, giá tiền. Kho đã dùng tập này cho chuyện khach-san-du-parc; ở đây ghi lại từng dữ kiện có trang."
+ },
+ "du_kien": [
+  {
+   "noi": "Khách sạn Du Parc",
+   "nam": 1929,
+   "trich_goc": "la construction d'un hôtel annexe du Langbian-Palace, de prix modérés, est en cours",
+   "dien_giai": "Cuối 1929 đang xây một khách sạn phụ của Langbian Palace cho khách vừa túi tiền — chính là Du Parc.",
+   "trang": "PDF tr. 1 · L'Éveil économique de l'Indochine, 22/12/1929",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf#page=1",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Khách sạn Du Parc",
+   "nam": 1931,
+   "trich_goc": "L'hôtel du Parc est sur le point d'être terminé. Ce bel immeuble comprend 70 chambres",
+   "dien_giai": "Tháng 2/1931 Du Parc sắp xong, 70 phòng. Tháng 3/1931 Toàn quyền Robin tới xem, giục làm xong nội thất.",
+   "trang": "PDF tr. 1 · La Dépêche d'Indochine, 6/2/1931; L'Avenir du Tonkin 19/3/1931",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf#page=1",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Khách sạn Du Parc",
+   "nam": 1933,
+   "trich_goc": "Il y a quatre hôtels à Dalat",
+   "dien_giai": "Năm 1933: Langbian Palace (30 phòng có buồng tắm), Du Parc (70 phòng), khách sạn Desanti (các nhà nhỏ riêng bên bờ hồ), Hôtel d'Annam (25 phòng) và nhà trọ gia đình Mostini.",
+   "trang": "PDF tr. 3 · L'Avenir du Tonkin, 22/6/1933",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf#page=3",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Khách sạn Du Parc",
+   "nam": 1934,
+   "trich_goc": "ouvrir le 1er étage de l'Hotel du Parc le 1er avril 1934",
+   "dien_giai": "Giao kèo 24/11/1933: mở tầng 1 ngày 1/4/1934, cần thì mở tầng 2 năm 1935, tầng 3 năm 1936. Thực tế mở một phần 4–5/1934, mở lại 20/12/1934.",
+   "trang": "PDF tr. 4 · La Populaire d'Indochine, 12/4/1937; niên biểu của trang",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf#page=4",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Khách sạn Du Parc",
+   "nam": 1938,
+   "trich_goc": "L'exposition en aura lieu dans la salle de lecture de l'Hôtel du Parc (au rez-de-chaussée).",
+   "dien_giai": "Lễ Phục Sinh 1938, Hội khuyến khích du lịch Đà Lạt thi ảnh vùng cao; ảnh treo ở phòng đọc tầng trệt Du Parc; khách xem tự bỏ phiếu.",
+   "trang": "PDF tr. 4 · La Dépêche d'Indochine, 11/2/1938",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf#page=4",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Khách sạn Du Parc",
+   "nam": 1939,
+   "trich_goc": "L' « HOTEL DU PARC » restera entièrement ouvert",
+   "dien_giai": "Mùa đông 1939 Palace đóng cửa sửa (15/9–15/12/1939), Du Parc vẫn mở trọn với nhà ăn, phòng khách, quầy rượu; có khiêu vũ chiều thứ Năm, Bảy, Chủ nhật.",
+   "trang": "PDF tr. 6 · La Dépêche d'Indochine, 19/8/1939",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf#page=6",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Khách sạn Du Parc",
+   "nam": 1940,
+   "trich_goc": "L'artiste peintre bien connu Pham Khanh expose […] à l'Hôtel du Parc à Dalat",
+   "dien_giai": "Tháng 5/1940 hoạ sĩ Phạm Khánh bày tranh phong cảnh và các dân tộc Đông Dương tại Du Parc.",
+   "trang": "PDF tr. 7 · La Populaire d'Indochine, 16/5/1940",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf#page=7",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Khách sạn Du Parc",
+   "nam": 1941,
+   "trich_goc": "un concert a été organisé […] vaste salle de l'Hôtel du Parc",
+   "dien_giai": "Những năm 1940–1942 Du Parc là chỗ hoà nhạc, đêm văn nghệ, buổi diễn cho thiếu nhi của Đà Lạt (phòng lớn tầng dưới).",
+   "trang": "PDF tr. 9 · La Dépêche d'Indochine, 19/7/1941 và 18/8/1941",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf#page=9",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Khách sạn Du Parc",
+   "nam": 1997,
+   "trich_goc": "1997 : réouverture sous l'enseigne Novotel",
+   "dien_giai": "1997 mở lại tên Novotel; 2010–2011 lấy lại tên Hôtel du Parc.",
+   "trang": "PDF tr. 12 · ghi chú niên biểu của entreprises-coloniales.fr",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf#page=12",
+   "do_chac": "vừa (ghi chú của trang)"
+  }
+ ]
+}

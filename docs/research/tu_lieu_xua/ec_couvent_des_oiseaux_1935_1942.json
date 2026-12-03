@@ -1,0 +1,85 @@
+{
+ "tai_lieu": {
+  "ten": "Pensionnat Notre-Dame du Lang-Bian « Couvent des Oiseaux », Dalat (trích báo 1935–1949)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1935–1942",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1899–1953 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-03",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-03; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết, giá tiền. Bỏ các tin tai nạn xe, vụ kiện nuôi con, chuyện 1945."
+ },
+ "du_kien": [
+  {
+   "noi": "Couvent des Oiseaux",
+   "nam": 1935,
+   "trich_goc": "le choix des deux émissaires s'est porté sur Dalat.",
+   "dien_giai": "Đầu 1935 dòng Nữ kinh sĩ Thánh Augustin gửi hai nữ tu sang tìm chỗ mở trường trung học cho nữ sinh Pháp và Việt; họ chọn Đà Lạt. Báo nhắc Hoàng hậu từng học trường của dòng.",
+   "trang": "PDF tr. 2 · L'Avenir du Tonkin, 28/1/1935; Le Populaire d'Indochine 22/1/1935",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=2"
+  },
+  {
+   "noi": "Couvent des Oiseaux",
+   "nam": 1935,
+   "trich_goc": "Par le Maréchal-Joffre sont arrivées 12 sœurs du couvent des Oiseaux.",
+   "dien_giai": "Tháng 10/1935, 12 nữ tu tới; xây ngay trường cho 100 học trò, mở năm học 1936.",
+   "trang": "PDF tr. 2 · L'Avenir du Tonkin, 5/10/1935",
+   "do_chac": "chắc (kho đã dùng)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=2"
+  },
+  {
+   "noi": "Couvent des Oiseaux",
+   "nam": 1937,
+   "trich_goc": "la rentrée se fera avec 100 élèves dont TRENTE JEUNES FILLES ANNAMITES",
+   "dien_giai": "Năm học 1937–38 trường có 100 nữ sinh, trong đó 30 em người Việt; số đơn bị từ chối gần bằng số được nhận.",
+   "trang": "PDF tr. 4 · L'Avenir du Tonkin, 12/10/1937",
+   "do_chac": "chắc (lệch với con số '110 nữ sinh khai giảng 1936' kho đang ghi)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=4"
+  },
+  {
+   "noi": "Couvent des Oiseaux (nguồn nước)",
+   "nam": 1937,
+   "trich_goc": "une prise d'eau sur la source qui coule au nord-ouest de sa propriété",
+   "dien_giai": "Nghị định 9/8/1937 cho trường lấy nước mạch suối phía tây bắc khu đất; phía dưới có một vòi nước công cộng.",
+   "trang": "PDF tr. 5 · Bulletin administratif de l'Annam, 2/12/1937",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=5"
+  },
+  {
+   "noi": "Couvent des Oiseaux",
+   "nam": 1937,
+   "trich_goc": "une petite colonie de vacances annamite réunissant 12 participantes",
+   "dien_giai": "Tháng 8/1937 cô giáo Louise Chauvet đưa 12 nữ sinh trường Nữ học Sài Gòn lên Đà Lạt nghỉ hè, ở nhờ Couvent des Oiseaux, tự nấu ăn.",
+   "trang": "PDF tr. 3 · La Vérité (Phnom Penh), 8/10/1937",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=3"
+  },
+  {
+   "noi": "Couvent des Oiseaux",
+   "nam": 1938,
+   "trich_goc": "dénommé « Pensionnat Notre-Dame du Lang-bian »",
+   "dien_giai": "Tên chính thức trên giấy tờ 1938: 'Pensionnat Notre-Dame du Lang-bian' (Ký túc xá Đức Bà Lâm Viên).",
+   "trang": "PDF tr. 6 · L'Avenir du Tonkin, 22/8/1938",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=6"
+  },
+  {
+   "noi": "Couvent des Oiseaux",
+   "nam": 1939,
+   "trich_goc": "Pensionnat de Notre-Dame du Langbian, ouvert en 1936 et agrandi en 37",
+   "dien_giai": "Trường mở 1936, mở rộng 1937; cùng với Lycée Yersin làm số học trò ở Đà Lạt tăng gấp đôi.",
+   "trang": "PDF tr. 6 · L'Avenir du Tonkin, 16/5/1939",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=6"
+  },
+  {
+   "noi": "Couvent des Oiseaux",
+   "nam": 1942,
+   "trich_goc": "les deux cent quarante élèves de l'institution",
+   "dien_giai": "Tháng 6/1942 trường có 240 nữ sinh, có lớp Triết; tính mở thêm lớp nữ công gia chánh.",
+   "trang": "PDF tr. 10 · La Volonté indochinoise, 11/6/1942",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=10"
+  }
+ ]
+}

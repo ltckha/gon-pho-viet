@@ -1,0 +1,103 @@
+{
+ "tai_lieu": {
+  "ten": "Grand Hôtel (Marc Desanti) – tập trích báo 1920–1939 về khách sạn lâu đời nhất Đà Lạt",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1920–1939",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1899–1953 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-03",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-03; link thêm #page=N mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết, giá tiền. Bỏ đoạn về cái chết của ông Desanti và người quản lý."
+ },
+ "du_kien": [
+  {
+   "noi": "Khách sạn Desanti (khách sạn đầu tiên)",
+   "nam": 1920,
+   "trich_goc": "l'agréable petit hôtel que dirige l'aimable M. de Santi [Desanti] est archibondé",
+   "dien_giai": "Năm 1920 khách sạn nhỏ của ông Desanti chật cứng; ai lên Đà Lạt không giữ phòng trước dễ không có chỗ ngủ khi xuống xe khách.",
+   "trang": "PDF tr. 1 · L'Impartial, 30/4/1920",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=1",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Khách sạn Desanti",
+   "nam": 1925,
+   "trich_goc": "Après vingt années d'existence, on exigea sa destruction, car il gênait la vue des clients du Palace.",
+   "dien_giai": "Khách sạn gỗ của Desanti tồn tại khoảng 20 năm (tức từ ~1905), tới 6/1925 bị bắt dỡ vì che tầm nhìn của khách Palace.",
+   "trang": "PDF tr. 4 · L'Impartial, 13/6/1925",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=4",
+   "do_chac": "vừa (bài bênh Desanti) — gợi ý khách sạn có từ ~1905, sớm hơn 'Hôtel du Lac 1907' báo nay ghi"
+  },
+  {
+   "noi": "Khách sạn Desanti",
+   "nam": 1925,
+   "trich_goc": "ce petit chalet tout en long devant lequel l'autocar venait s'arrêter",
+   "dien_giai": "Tả khách sạn gỗ cũ: chalet dài, xe khách đỗ ngay trước; trước cửa vườn hoa hồng, cẩm chướng, violet; ông chủ đứng trên ban công gỗ chào khách.",
+   "trang": "PDF tr. 4 · L'Impartial, 13/6/1925",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=4",
+   "do_chac": "chắc cho lời kể"
+  },
+  {
+   "noi": "Khách sạn Desanti",
+   "nam": 1925,
+   "trich_goc": "il vous gavait d'artichauts, de fraises, de primeurs de toutes sortes.",
+   "dien_giai": "Bữa ăn ở Desanti có súp rau đặc, atisô, dâu tây, rau sớm mùa; sáng có sữa tươi nguyên kem — rau trái Đà Lạt đã lên mâm khách sạn từ đầu những năm 1920.",
+   "trang": "PDF tr. 4 · L'Impartial, 13/6/1925",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=4",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Khách sạn cho người Việt",
+   "nam": 1928,
+   "trich_goc": "dans un hôtel annamite qu'au Langbian Palace ou à l'Hôtel Desanti",
+   "dien_giai": "Đầu 1928 đã có một 'khách sạn An Nam' ở Đà Lạt; người Việt lên nghỉ thấy thoải mái ở đó hơn ở Palace hay Desanti.",
+   "trang": "PDF tr. 6 · L'Écho annamite, 2/2/1928",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=6",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Khách sạn Desanti",
+   "nam": 1929,
+   "trich_goc": "Desanti est le plus ancien citoyen de Dalat.",
+   "dien_giai": "Năm 1929 ông Desanti là người ở Đà Lạt lâu nhất; khách sạn ông chỉ 20 phòng mà lúc nào cũng kín khách.",
+   "trang": "PDF tr. 7 · L'Indochine : revue économique d'Extrême-Orient, 5/7/1929",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=7",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Khách sạn mới đối diện Palace",
+   "nam": 1929,
+   "trich_goc": "Un grand hôtel de 60 chambres enfonce ses assises en face des dépendances du Langbian Palace.",
+   "dien_giai": "Giữa 1929 bắt đầu xây một khách sạn 60 phòng đối diện nhà phụ của Palace (đây là Du Parc sau này); Desanti tính xây thêm hai nhà, 8 phòng.",
+   "trang": "PDF tr. 7 · L'Éveil économique de l'Indochine, 9/6/1929",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=7",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Hồ Xuân Hương, sân golf, rạp",
+   "nam": 1933,
+   "trich_goc": "La réouverture de la Grenouillère constituait un événement",
+   "dien_giai": "Tết 1933: mở lại 'la Grenouillère' (chỗ bơi, nhảy cầu), 4 sân quần vợt của Dalat-Sports, sân golf tập được, khánh thành rạp chiếu phim có tiếng, hội đèn trên hồ.",
+   "trang": "PDF tr. 10 · Les Annales coloniales, 16/2/1933",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=10",
+   "do_chac": "chắc (chưa rõ 'la Grenouillère' ở chỗ nào trên hồ)"
+  },
+  {
+   "noi": "Khách sạn Desanti",
+   "nam": 1934,
+   "trich_goc": "Où donc est la longue maison en planches noirâtres […] qui fut l'hôtel Desanti ?",
+   "dien_giai": "Năm 1934 nhà gỗ dài sẫm màu của Desanti đã thay bằng chalet thanh lịch; quảng cáo cùng năm: khách ở các nhà riêng, có nước máy, rau tươi.",
+   "trang": "PDF tr. 10 · Les Annales coloniales, 4/4/1934; Europe Asia 6/1934",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=10",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Khách sạn Desanti",
+   "nam": 1939,
+   "trich_goc": "pendant près de quarante ans, géra un bungalow, puis le premier hôtel installé à Dalat",
+   "dien_giai": "Báo 1939 ghi ông Desanti gần 40 năm giữ nhà trạm rồi khách sạn đầu tiên của Đà Lạt; sau 1939 người cháu Lucien Iphate quản lý 'Hôtel Desanti'.",
+   "trang": "PDF tr. 12 · L'Avenir du Tonkin, 11/5/1939 và 11/8/1939",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=12",
+   "do_chac": "vừa ('gần 40 năm' là con số tròn)"
+  }
+ ]
+}

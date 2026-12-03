@@ -1,0 +1,202 @@
+{
+ "tai_lieu": {
+  "ten": "Dalat – Langbiang Palace (tập trích báo 1917–1945 về khách sạn Langbian Palace, nay Dalat Palace)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn; trích nhiều báo Pháp ở Đông Dương)",
+  "nam": "1917–1943",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1899–1953 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-03",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-03; link thêm #page=N mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết, giá tiền. Phần lớn bài 1918–1925 do một nhà báo (Henri Cucherousset, nhiều bút danh) viết giọng chế giễu — chi tiết vui nhưng coi là một nguồn."
+ },
+ "du_kien": [
+  {
+   "noi": "Khách sạn Palace (Dalat Palace)",
+   "nam": 1917,
+   "trich_goc": "Le sanatorium du Lang Biang va enfin être installé à Dalat.",
+   "dien_giai": "Năm 1917 báo Pháp đưa tin dự án 'nhà nghỉ dưỡng' Lang Biang sẽ đặt ở Đà Lạt; nhà cửa sẽ xây theo bản vẽ của ông Cunhac và ông Barthe; đường Xóm Gòn – Đa Bàn – Bellevue – Đà Lạt sửa cho xe tải chở vật liệu.",
+   "trang": "PDF tr. 1 · Les Annales coloniales, 24/3/1917",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=1",
+   "do_chac": "chắc cho lời báo"
+  },
+  {
+   "noi": "Khách sạn Palace",
+   "nam": 1922,
+   "trich_goc": "M. Roume en décida la création en 1915.",
+   "dien_giai": "Theo báo 1922, Toàn quyền Roume quyết định xây khách sạn lớn ở Đà Lạt năm 1915 (kho đang ghi 'khởi công 1916' — có thể quyết năm 1915, bản vẽ đầu tháng 6/1916).",
+   "trang": "PDF tr. 5 · L'Éveil économique de l'Indochine, 9/7/1922",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=5",
+   "do_chac": "vừa (một nhà báo)"
+  },
+  {
+   "noi": "Khách sạn Palace",
+   "nam": 1922,
+   "trich_goc": "En juin 1916 […] le Service des bâtiments civils de Huê présente un projet mirobolant.",
+   "dien_giai": "Bản vẽ đầu tiên (6/1916) của sở Công chính Huế bắt chước khách sạn Lutetia ở Paris; bị bác vì là khách sạn thành phố, không hợp nơi nghỉ núi. Lần hai làm kiểu Java: nhà chính một tầng, phòng ngủ ở các chalet quanh.",
+   "trang": "PDF tr. 8 · L'Éveil économique de l'Indochine, 19/11/1922",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=8",
+   "do_chac": "vừa (một nhà báo)"
+  },
+  {
+   "noi": "Khách sạn Palace",
+   "nam": 1922,
+   "trich_goc": "On fit d'abord un hôtel à un étage, puis on en rajouta un second.",
+   "dien_giai": "Đang xây thì đổi ý: thêm tầng, rồi phải gia cố tường vì tường xây cho một tầng. Báo kể bản vẽ bị đảo lộn ít nhất ba lần trong ba năm.",
+   "trang": "PDF tr. 5 · L'Éveil économique de l'Indochine, 9/7/1922 (và L'Impartial 6/4/1920)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=5",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Khách sạn Palace",
+   "nam": 1920,
+   "trich_goc": "on avait orienté l'hôtel de travers, face à la forêt au lieu d'être face au panorama.",
+   "dien_giai": "Chuyện phòng quay lưng ra cảnh: tháng 6/1920 Toàn quyền Long phát hiện khách sạn quay mặt vào rừng; ra lệnh đổi mặt sau thành mặt tiền chính. Xác nhận chuyện kho đã kể ở Trần Phú, thêm tháng năm.",
+   "trang": "PDF tr. 9 · L'Éveil économique de l'Indochine, 19/11/1922",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=9",
+   "do_chac": "vừa (cùng một nhà báo viết 2 bài)"
+  },
+  {
+   "noi": "Khách sạn Palace",
+   "nam": 1922,
+   "trich_goc": "L'hôtel fut inauguré l'an dernier en fin de saison.",
+   "dien_giai": "Bài tháng 7/1922 nói khách sạn khánh thành cuối mùa năm trước (tức 1921), rồi phải đóng cửa sửa lớn từ 1/6 đến 15/11/1922 vì ống thoát nước nhà vệ sinh rỉ qua tường.",
+   "trang": "PDF tr. 6 · L'Éveil économique de l'Indochine, 9/7/1922",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=6",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Khách sạn Palace",
+   "nam": 1923,
+   "trich_goc": "Le « Langbian-Palace » a ouvert ses portes le 1er février, sous la direction de MM. Frasseto et Sicé, du Continental.",
+   "dien_giai": "Ngày 1/2/1923 Langbian Palace mở cửa (lại) dưới quyền quản lý chủ khách sạn Continental Sài Gòn; mỗi năm mở từ 1/1 đến cuối tháng 6. Giải thích vì sao các nguồn nay ghi 1921, 1922 hay 1923.",
+   "trang": "PDF tr. 12 · Les Annales coloniales, 23/3/1923",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=12",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Khách sạn Palace",
+   "nam": 1922,
+   "trich_goc": "L'hôtel, colossal d'aspect, n'a encore que 32 chambres",
+   "dien_giai": "Năm 1922 khách sạn trông đồ sộ mà chỉ có 32 phòng ngủ (bài khác cùng năm ghi 35), toàn phòng sang. Kiến trúc sư Hébrard khuyên xây thêm hai cánh hai bên.",
+   "trang": "PDF tr. 6 · L'Éveil économique de l'Indochine, 9/7/1922",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=6",
+   "do_chac": "vừa (số phòng mỗi nguồn một khác: 32, 35; 1933 ghi 30; 1938 ghi 38)"
+  },
+  {
+   "noi": "Khách sạn Palace / khách sạn Desanti",
+   "nam": 1922,
+   "trich_goc": "M. Desanti qui résilia son contrat et reprit le vieil hôtel et les cinq chalets annexes.",
+   "dien_giai": "Ông Desanti từ chối quản lý Palace, quay về khách sạn cũ cùng năm chalet: một chalet làm nhà ăn, phòng khách; bốn chalet mỗi cái 4 phòng — tổng 20 phòng.",
+   "trang": "PDF tr. 6 · L'Éveil économique de l'Indochine, 9/7/1922",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=6",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Khách sạn Pavillon Henri IV (dự án)",
+   "nam": 1922,
+   "trich_goc": "Me Courrèges, de Saïgon, est en train de construire un petit hôtel, le Pavillon Henri IV",
+   "dien_giai": "Năm 1922 luật sư Courrèges (Sài Gòn) đang xây khách sạn nhỏ 'Pavillon Henri IV' gồm nhà giữa và hai dãy 6 phòng; bà Duguet chờ biết chỗ đặt ga để xây 'Grand Hôtel de la Gare'. (Nhà Courrèges sau thành Petit Lycée.)",
+   "trang": "PDF tr. 6 · L'Éveil économique de l'Indochine, 9/7/1922",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=6",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Hồ Xuân Hương",
+   "nam": 1922,
+   "trich_goc": "on n'avait pas encore eu l'idée d'enfler le Camly pour lui donner l'aspect d'un fleuve",
+   "dien_giai": "Câu đùa năm 1922 cho thấy hồ lớn giữa phố là suối Cam Ly bị 'làm phình ra' — hồ được tạo bằng đắp đập trên suối Cam Ly.",
+   "trang": "PDF tr. 8 · L'Éveil économique de l'Indochine, 19/11/1922",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=8",
+   "do_chac": "chắc (hồ do đắp đập suối Cam Ly là điều các nguồn khác cũng ghi)"
+  },
+  {
+   "noi": "Khách sạn Palace",
+   "nam": 1924,
+   "trich_goc": "Au début de juin, il n'y avait, paraît-il, plus aucune place disponible.",
+   "dien_giai": "Mùa 1924 Langbian Palace đông chưa từng thấy, đầu tháng 6 hết phòng.",
+   "trang": "PDF tr. 14 · Les Annales coloniales, 17/10/1924",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=14",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Khách sạn Palace",
+   "nam": 1928,
+   "trich_goc": "Le Langbian-Palace avait-il organisé un bal masqué.",
+   "dien_giai": "Lễ Phục Sinh 1928 Palace tổ chức dạ hội hoá trang; phòng ăn chật vì đông khách ăn tối. Báo gọi Đà Lạt là 'nơi nghỉ thượng lưu của Viễn Đông'. Hoa cẩm chướng trang trí mọc ngay trong vườn khách sạn.",
+   "trang": "PDF tr. 20 · La Dépêche d'Indochine, 10/4/1928; Saïgon républicain 10/4/1928",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=20",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Khách sạn Palace",
+   "nam": 1928,
+   "trich_goc": "Deauville a sa Potinière : Dalat, reine des stations indochinoises, devait avoir la sienne.",
+   "dien_giai": "Palace có quán trà 'La Potinière' (bánh ngọt, trà) theo kiểu khu nghỉ Deauville; năm 1928 người ta than cái loa phóng thanh mới ồn quá.",
+   "trang": "PDF tr. 22 · La Dépêche d'Indochine, 16/5/1928",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=22",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Khách sạn Palace",
+   "nam": 1934,
+   "trich_goc": "Cinéma parlant, dancing, concert, tennis, etc.",
+   "dien_giai": "Quảng cáo 1934: Langbian Palace có phòng có bồn tắm, chiếu phim có tiếng, khiêu vũ, hoà nhạc, quần vợt (người quản lý: Féraudy).",
+   "trang": "PDF tr. 32 · Europe Asia, guide touristique et commercial, 6/1934, tr. 34",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=32",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Khách sạn Palace & Du Parc",
+   "nam": 1934,
+   "trich_goc": "l'exploitation des hôtels connus sous les noms de « LANGBIAN PALACE » et « HÔTEL DU PARC »",
+   "dien_giai": "Tháng 1/1934 ông Édouard Féraudy lập công ty cổ phần 'Société fermière des Hôtels du Langbian', trụ sở ở Langbian Palace, để khai thác cả Palace và Du Parc. Xác nhận 'cùng một người quản lý'.",
+   "trang": "PDF tr. 29 · La Dépêche d'Indochine, 31/1/1934",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=29",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Hồ Xuân Hương",
+   "nam": 1934,
+   "trich_goc": "Un lac superbe fait le centre d'un pâté de jolies villas. Il y a club nautique, golf, tennis",
+   "dien_giai": "Năm 1934 một du khách tả: hồ đẹp ở giữa cụm biệt thự, có câu lạc bộ thuyền, golf, quần vợt; đèn đường 'có hoa' dọc các đại lộ rộng.",
+   "trang": "PDF tr. 30 · Les Annales coloniales, 4/4/1934",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=30",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Khách sạn Palace",
+   "nam": 1942,
+   "trich_goc": "Les façades débarrassées d'ornements démodés.",
+   "dien_giai": "Năm 1942 có dự án sửa Palace: thêm hiên kính cho phòng tiếp khách, phòng ăn; bỏ trang trí cũ ở mặt tiền; tăng 50% số phòng. Kiến trúc sư Lagisquet (lo quy hoạch Đà Lạt) và Kruze.",
+   "trang": "PDF tr. 38 · L'Écho annamite, 1/7/1942; La Dépêche d'Indochine 28/7/1942",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=38",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Khách sạn Palace",
+   "nam": 1943,
+   "trich_goc": "the Lang Bian Palace's rococo facade was replaced by a starker exterior",
+   "dien_giai": "Năm 1943 mặt tiền kiểu rococo (nhiều hoa văn) của Palace bị thay bằng mặt tiền giản dị — đó là dáng khách sạn còn tới nay. Theo nhà sử học Eric Jennings (ĐH Toronto).",
+   "trang": "PDF tr. 41 · Eric T. Jennings, 'From Indochine to Indochic' (bài nghiên cứu, trích lại)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=41",
+   "do_chac": "chắc (nghiên cứu học thuật)"
+  },
+  {
+   "noi": "Cửa hàng giữa Palace và Du Parc",
+   "nam": 1932,
+   "trich_goc": "faillite des Grands magasins de Dalat (Courtinat), boutique de luxe située entre le Langbian Palace et l'Hôtel du Parc.",
+   "dien_giai": "Giữa Palace và Du Parc từng có 'Grands magasins de Dalat' (cửa hàng sang của ông Courtinat), đóng cửa tháng 1/1932.",
+   "trang": "PDF tr. 28 · ghi chú niên biểu của entreprises-coloniales.fr",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=28",
+   "do_chac": "vừa (ghi chú của trang, không thấy bài báo gốc)"
+  },
+  {
+   "noi": "Khách sạn Palace",
+   "nam": 1995,
+   "trich_goc": "1995 : réouverture sous les couleurs de Sofitel (Accor)",
+   "dien_giai": "Khách sạn sửa lại 1993, mở lại 1995 dưới thương hiệu Sofitel; từ 1/2011 thành Dalat Palace Luxury Hotel.",
+   "trang": "PDF tr. 44 · ghi chú niên biểu của entreprises-coloniales.fr",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=44",
+   "do_chac": "vừa (ghi chú của trang)"
+  }
+ ]
+}

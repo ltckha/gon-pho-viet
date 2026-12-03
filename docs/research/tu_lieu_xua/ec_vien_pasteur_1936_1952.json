@@ -1,0 +1,67 @@
+{
+ "tai_lieu": {
+  "ten": "Institut Pasteur, Dalat (trích báo 1936–1952)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1936–1952",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Institut_Pasteur_Dalat.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1899–1953 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-03",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-03; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết, giá tiền."
+ },
+ "du_kien": [
+  {
+   "noi": "Viện Pasteur Đà Lạt",
+   "nam": 1936,
+   "trich_goc": "construit […] au cours des années 1933-1934, aménagé intérieurement en 1935 et a ouvert ses portes le 1er janvier 1936.",
+   "dien_giai": "Theo bác sĩ giám đốc Souchard: viện xây 1933–1934 bằng tiền trợ cấp của Phủ Toàn quyền, làm nội thất 1935, mở cửa 1/1/1936. Giải quyết chỗ 'năm xây lệch' của trang Viện Pasteur.",
+   "trang": "PDF tr. 2 · L'Avenir du Tonkin, 21/9/1936",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Institut_Pasteur_Dalat.pdf#page=2"
+  },
+  {
+   "noi": "Viện Pasteur Đà Lạt",
+   "nam": 1936,
+   "trich_goc": "a été transféré au début de cette année à Dalat, où les conditions atmosphériques ont été jugées plus favorables",
+   "dien_giai": "Phòng vắc xin của Viện Pasteur Sài Gòn dời lên Đà Lạt đầu 1936 vì khí trời hợp hơn để làm và giữ vắc xin. Khớp chuyện kho đã kể.",
+   "trang": "PDF tr. 2 · L'Avenir du Tonkin, 21/9/1936",
+   "do_chac": "chắc (2 nguồn)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Institut_Pasteur_Dalat.pdf#page=2"
+  },
+  {
+   "noi": "Viện Pasteur Đà Lạt",
+   "nam": 1936,
+   "trich_goc": "Production totale en 1936 3.018.060",
+   "dien_giai": "Năm 1936 viện làm 3.018.060 liều, trong đó 2.446.170 liều vắc xin tả; còn làm vắc xin dịch hạch, thương hàn…",
+   "trang": "PDF tr. 2 · Báo cáo trước Đại hội đồng kinh tế – tài chính Đông Dương, 1937",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Institut_Pasteur_Dalat.pdf#page=2"
+  },
+  {
+   "noi": "Viện Pasteur Đà Lạt",
+   "nam": 1937,
+   "trich_goc": "il est chargé aussi du contrôle de l'épuration de l'eau de la ville.",
+   "dien_giai": "Phòng xét nghiệm của viện làm xét nghiệm cho dân Đà Lạt và Đồng Nai Thượng, kiêm kiểm tra việc lọc nước máy thành phố.",
+   "trang": "PDF tr. 3 · Báo cáo 1937",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Institut_Pasteur_Dalat.pdf#page=3"
+  },
+  {
+   "noi": "Đồi Samson (?)",
+   "nam": 1937,
+   "trich_goc": "Le Service des Travaux publics, sur les données de l'Institut Pasteur, a déjà drainé la colline",
+   "dien_giai": "Năm 1937 sở Công chánh, theo số liệu của Viện Pasteur, tháo nước đọng trên đồi 'Samson' — nơi từng mang tiếng ổ sốt rét — khi mở một con đường mới.",
+   "trang": "PDF tr. 3 · L'Avenir du Tonkin, 18/5/1937",
+   "do_chac": "chưa chắc ('Samson' chưa rõ là đồi nào ở Đà Lạt)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Institut_Pasteur_Dalat.pdf#page=3"
+  },
+  {
+   "noi": "Viện Pasteur Đà Lạt",
+   "nam": 1936,
+   "trich_goc": "Paul Veysseyre et un confrère viêtnamien, architectes",
+   "dien_giai": "Chú thích ảnh: viện do kiến trúc sư Paul Veysseyre và một đồng nghiệp người Việt thiết kế.",
+   "trang": "PDF tr. 1 · chú thích ảnh của entreprises-coloniales.fr (Hội nghiên cứu Trung Việt)",
+   "do_chac": "vừa (không nêu tên KTS người Việt)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Institut_Pasteur_Dalat.pdf#page=1"
+  }
+ ]
+}

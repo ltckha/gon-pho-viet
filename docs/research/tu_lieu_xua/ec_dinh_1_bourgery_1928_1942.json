@@ -1,0 +1,85 @@
+{
+ "tai_lieu": {
+  "ten": "Domaine Bourgery, Dalat – reprise partielle du domaine O'Neill (trích báo 1928–1959; nay Dinh I)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1928–1942",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1899–1953 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-03",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-03; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết, giá tiền. Bỏ các tin về cái chết, việc dùng mìn, đời tư gia đình."
+ },
+ "du_kien": [
+  {
+   "noi": "Dinh I (khu Bourgery)",
+   "nam": 1928,
+   "trich_goc": "Il s'intéresse à Dalat en 1928 pour son repos et celui de son personnel européen",
+   "dien_giai": "Ông Clément Bourgery (sinh 1872, kỹ sư, sáng lập công ty điện Thiên Tân – Trung Quốc) để ý Đà Lạt từ 1928, nhận lại một phần đất trại Cam Ly của O'Neill, dựng biệt thự lớn. Sửa: kho đang ghi tên 'Robert Clément Bourgery'.",
+   "trang": "PDF tr. 1 · tiểu sử do entreprises-coloniales.fr soạn",
+   "do_chac": "vừa (tiểu sử của trang)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=1"
+  },
+  {
+   "noi": "Dinh I (khu Bourgery)",
+   "nam": 1931,
+   "trich_goc": "la visite du domaine Bourguerie [Bourgery], créé par feu M. O'Neill",
+   "dien_giai": "Tháng 3/1931 Toàn quyền Robin thăm 'khu Bourgery, do ông O'Neill gây dựng' — xác nhận khu Dinh I vốn là một phần trại O'Neill.",
+   "trang": "PDF tr. 4 · L'Éveil économique de l'Indochine, 17/5/1931",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=4"
+  },
+  {
+   "noi": "Dinh I (khu Bourgery)",
+   "nam": 1931,
+   "trich_goc": "M. Bourgery aurait trouvé, dans son superbe domaine, une source d'eau chaude.",
+   "dien_giai": "Đầu 1931 nghe nói ông Bourgery tìm được mạch nước nóng trong khu đất; đang xây hồ bơi và quán rượu.",
+   "trang": "PDF tr. 4 · La Dépêche d'Indochine, 7/3/1931",
+   "do_chac": "chưa chắc (báo ghi 'nghe nói')",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=4"
+  },
+  {
+   "noi": "Đường Trần Quang Diệu (xưa avenue Bourgery)",
+   "nam": 1931,
+   "trich_goc": "Route qui conduit chez M. Bourgery : Avenue Bourgery",
+   "dien_giai": "Nghị định đặt tên đường 11/1931: con đường dẫn tới nhà ông Bourgery mang tên Avenue Bourgery (phía nam đường thuộc địa).",
+   "trang": "PDF tr. 5 · Bulletin administratif de l'Annam, 23/11/1931",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=5"
+  },
+  {
+   "noi": "Sân bay Cam Ly",
+   "nam": 1933,
+   "trich_goc": "ce sera le meilleur terrain d'atterrissage du Langbian.",
+   "dien_giai": "Cuối 1933 trại Cam Ly đổi cao nguyên đẹp trong khu đất của mình lấy đất khác, để làm bãi đáp máy bay tốt nhất Lang Biang.",
+   "trang": "PDF tr. 6 · La Dépêche d'Indochine, 12/12/1933",
+   "do_chac": "chắc cho lời báo; đây là sân bay Cam Ly là suy ra",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=6"
+  },
+  {
+   "noi": "Dinh I (khu Bourgery)",
+   "nam": 1942,
+   "trich_goc": "Une vingtaine de kilomètres de routes sillonnent dans tous les sens la propriété systématiquement reboisée",
+   "dien_giai": "Năm 1942 khu Bourgery có ~20 km đường trong vườn, trồng lại rừng nhiều loại cây, đồng cỏ trồng; đàn bò Úc cung cấp một phần sữa cho Đà Lạt; ông chủ bỏ 10 năm gây dựng.",
+   "trang": "PDF tr. 8 · La Dépêche d'Indochine, 11/6/1942",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=8"
+  },
+  {
+   "noi": "Dinh I",
+   "nam": 1937,
+   "trich_goc": "La villa aurait été construite de 1933 à 1937 sur les plans de Léonard, Veysseyre et Kruze",
+   "dien_giai": "Trang này ghi biệt thự có lẽ xây 1933–1937 theo bản vẽ của Léonard, Veysseyre và Kruze; khu rộng 18 ha. Lệch với 'khoảng 1940' kho đang ghi.",
+   "trang": "PDF tr. 10 · ghi chú của entreprises-coloniales.fr (theo Sunny Le Galloudec)",
+   "do_chac": "chưa chắc (trang dùng 'aurait')",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=10"
+  },
+  {
+   "noi": "Đường Trần Quang Diệu",
+   "nam": 1975,
+   "trich_goc": "l'avenue Bourgery, elle est devenue Lý Thái Tổ, puis Gia Long, et, après 1975, Trần Quang Diệu",
+   "dien_giai": "Đường Bourgery về sau thành Lý Thái Tổ, rồi Gia Long, sau 1975 là Trần Quang Diệu; dinh ở số 1.",
+   "trang": "PDF tr. 10 · ghi chú của entreprises-coloniales.fr",
+   "do_chac": "vừa",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=10"
+  }
+ ]
+}

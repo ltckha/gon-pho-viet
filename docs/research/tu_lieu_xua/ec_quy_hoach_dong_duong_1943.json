@@ -1,0 +1,31 @@
+{
+ "tai_lieu": {
+  "ten": "Urbanisme et architecture en Indochine (L'Écho annamite 10 & 19/11/1943, chép lời tựa số đặc biệt tạp chí Indochine)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1943",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Urbanisme_Indochine-1943.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1899–1953 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-03",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-03; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết, giá tiền. Bài chủ yếu là lời ca ngợi chính quyền Vichy (chính trị) — chỉ lấy hai dữ kiện về quy hoạch Đà Lạt."
+ },
+ "du_kien": [
+  {
+   "noi": "Quy hoạch Đà Lạt ('Plus Grand Dalat')",
+   "nam": 1943,
+   "trich_goc": "MM. Moncet et Lagisquet, auxquels nous devons la remarquable étude du Plus Grand Dalat et ses premières réalisations pratiques.",
+   "dien_giai": "Năm 1943 kiến trúc sư Moncet và Lagisquet đã làm xong nghiên cứu quy hoạch 'Đà Lạt mở rộng' và bắt đầu thực hiện vài phần.",
+   "trang": "PDF tr. 3 · L'Écho annamite, 19/11/1943",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Urbanisme_Indochine-1943.pdf#page=3"
+  },
+  {
+   "noi": "Quy hoạch Đà Lạt",
+   "nam": 1940,
+   "trich_goc": "fut fondé en décembre 1940 […] le Service central d'urbanisme et d'architecture",
+   "dien_giai": "Sở Quy hoạch – Kiến trúc trung ương Đông Dương lập 12/1940 (KTS Cerutti-Maori đứng đầu); Moncet, Lagisquet thuộc sở này khi làm quy hoạch Đà Lạt.",
+   "trang": "PDF tr. 3 · L'Écho annamite, 19/11/1943",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Urbanisme_Indochine-1943.pdf#page=3"
+  }
+ ]
+}

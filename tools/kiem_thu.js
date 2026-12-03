@@ -50,14 +50,14 @@ const URL = process.env.URL || 'http://localhost:8765/';
   const nPin = await p.locator('.pin-body').count();
   if (nPin < 6) fail(`Tầng đường có ${nPin} ghim phố, phải ≥ 6`);
   await shot('5_da_lat');
-  await zoomOn(p.locator('.pin-body').first(), 10);
+  await zoomOn(p.locator('.pin:not(.an)', { hasText: /Xuân Hương|Hoà Bình|Con Gà|Ga Đà Lạt|Chợ đêm/ }).first().locator('.pin-body'), 10);
   await p.waitForTimeout(300);
   await shot('6_da_lat_gan');
   const nName = await p.locator('text.road-name:not([hidden])').count();
   if (nName < 5) fail(`Phóng gần mà chỉ hiện ${nName} tên đường`);
   // 4. Trang phố
   // ghim chồng nhau thì lần bấm đầu chỉ phóng to cho tách ra; bấm lại tới khi trang phố mở (tối đa 6 lần)
-  for (let k = 0; k < 6 && !(await p.isVisible('#sheet.full')); k++) await tapEl(p.locator('.pin-body').nth(2));
+  for (let k = 0; k < 6 && !(await p.isVisible('#sheet.full')); k++) await tapEl(p.locator('.pin:not(.an) .pin-body').first());
   if (!(await p.isVisible('#sheet.full'))) fail('Bấm ghim phố không ra trang phố');
   if (!/^#pho-/.test(await p.evaluate(() => location.hash))) fail('Trang phố không có địa chỉ riêng (#pho-…)');
   const phan = await p.locator('.phan > h3').allTextContents();

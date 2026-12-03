@@ -1,0 +1,68 @@
+{
+ "slug": "xua-den-dien-cot-go",
+ "ten_noi": "Đà Lạt (chuyện chung về điện thành phố; chỗ các nhà máy điện xưa chưa xác định — không gắn thẻ 1963 số 106 'Nhà Máy Điện' vì không nguồn nào nối hai nơi; điểm ghim là nút 'Đà Lạt' trên OpenStreetMap, 369486906)",
+ "ten": "Điện Đà Lạt những năm đầu",
+ "ten_cu": "",
+ "loai": "chuyen_xua",
+ "tieu_de": "Đèn điện trên cột gỗ",
+ "cau_mo": "Đà Lạt bây giờ đêm nào cũng sáng đèn khắp các ngả. Gần trăm năm trước, có điện rồi mà nhiều góc phố vẫn còn tối om.",
+ "bai_ke": "Bà con mình ơi, đèn đường Đà Lạt bây giờ sáng khắp. Mà hồi đầu, có điện rồi cũng chưa sáng được hết phố đâu.\n\nNăm 1925, một tờ báo ở Sài Gòn tả: điện mới thắp sáng khu người Âu với vài con phố bên khu người Việt. Nhiều góc phố còn tối om. Cột điện hồi đó còn làm bằng gỗ.\n\nChừng một năm sau, có ông bác sĩ lên Đà Lạt ghi lại: thành phố đã có nhà máy điện, nằm gần một con suối có bóng cây.\n\nÍt lâu sau, Hà Thành ngọ báo đưa tin nhà nước vừa đặt ở Đà Lạt một nhà máy điện mới, có hai động cơ, để phát điện khắp tỉnh thành.\n\nTới đầu những năm 1930, một cuốn sách về xứ Trung Kỳ kể Đà Lạt là một trong mấy đô thị đã có điện, dùng để thắp đèn, chạy quạt, làm nước đá. Cũng cuốn đó ghi Đà Lạt là một trong ba đô thị Trung Kỳ có nước máy. Cuối những năm 1930, sách du lịch đã khoe Đà Lạt có đại lộ trải nhựa, có điện ban đêm, trông như một thành phố lớn.\n\nCó điều, điện hồi ấy chạy bằng máy dầu. Phố lớn nhanh, máy theo không kịp. Đầu những năm 1940, báo kể nhà máy cũ chạy dầu chỉ được chừng bốn trăm ki-lô-oát. Người ta phải tính tới chuyện lấy sức nước thác Ankroët để làm điện.\n\nVậy đó bà con. Ánh đèn vàng của phố núi bây giờ bắt đầu từ mấy ngọn đèn trên cột gỗ, giữa những con phố còn nhiều góc tối.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Năm 1925 điện mới thắp khu người Âu và vài phố khu người Việt; nhiều góc tối, cột điện bằng gỗ (L'Écho annamite, Sài Gòn, 11/12/1925 — tập trích Ankroët PDF tr. 1) — 1 nguồn → 'một tờ báo ở Sài Gòn tả'",
+   "nguon": [
+    "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=1"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Năm 1926 Đà Lạt đã có nhà máy điện gần một con suối có bóng cây (Borel 1927, tr. 429)",
+   "nguon": [
+    "https://archive.org/details/bulletin-de-la-societe-de-pathologie-exotique_1927_20_5"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Nhà máy điện mới hai động cơ phát điện khắp tỉnh thành (Hà Thành ngọ báo 5/10/1928); Biên niên sử Đà Lạt (Wikipedia, theo ghi chú thẻ 106 trong places_1963.json) ghi 1928 khánh thành nhà máy điện — chưa mở trang Wikipedia đối chiếu lại nên để 'vừa'",
+   "nguon": [
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Rhc19281005.2.19"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Đầu những năm 1930 Đà Lạt có điện để thắp sáng, quạt, làm nước đá; là một trong ba đô thị Trung Kỳ có nước máy (Huế, Đà Lạt, Hà Tĩnh) (BAVH 1931, số 'L'Annam', tr. 226). Câu về quạt, nước đá có thể là nói chung cho các đô thị được kê → lời kể nói 'một trong mấy đô thị'",
+   "nguon": [
+    "https://archive.org/download/40BAVH/31_12BVH.PDF#page=254"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Năm 1938 Đà Lạt có đại lộ rộng trải nhựa, có điện đêm, trông như thành phố lớn (Glimpses of a great tourist country, 1938, tr. 11)",
+   "nguon": [
+    "https://archive.org/details/ldpd_6345193_000"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Nhà máy cũ chạy dầu chỉ ~400 kW, nên làm thuỷ điện Ankroët (La Volonté indochinoise 6/1/1943, PDF tr. 3); Humazur (Volonté 6/1/1943) chép cùng bài",
+   "nguon": [
+    "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=3"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Mạch chuyện (điện có từ giữa thập niên 1920, nhà máy mới cuối thập niên 1920, chạy máy dầu tới đầu 1940) ghép từ 5 tài liệu khác nhau, mỗi chi tiết 1 nguồn nên đều ghi rõ người kể trong lời kể",
+   "nguon": [
+    "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf",
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Rhc19281005.2.19",
+    "https://archive.org/download/40BAVH/31_12BVH.PDF#page=254",
+    "https://archive.org/details/ldpd_6345193_000"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.9402416,
+ "lon": 108.4375758,
+ "ngay_kiem": "2026-12-03",
+ "chua_chac": false
+}

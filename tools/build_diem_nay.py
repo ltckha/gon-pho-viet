@@ -13,9 +13,14 @@ for f, t in (('attractions_now.json', 'tq'), ('food_drink_now.json', 'an')):
         out.append({'t': t, 'ten': m['ten'], 'lat': round(td['lat'], 5), 'lon': round(td['lon'], 5), 'dac_trung': m.get('mon_hoac_dac_trung') or '',
                     'khu': m.get('khu_vuc') or '', 'nam': m.get('nam_bat_dau') or '', 'nguon': m.get('nguon') or [], 'ngay': m.get('ngay_kiem') or '',
                     'chac': m.get('do_chac') or '', 'mo': m.get('con_hoat_dong')})
+# chuyện cùng một toạ độ (vd. chuyện chung về cả Đà Lạt ghim ở tâm thành phố) gộp thành MỘT chấm, chạm mở đủ các chuyện
+cho = {}
 for n in json.load(open(os.path.join(ROOT, 'ban_do_da_lat', 'chuyen_xua', 'stories_old_photos.json'), encoding='utf-8'))['noi']:
     if n.get('slug_pho') or not n.get('chuyen_ke') or n.get('lat') is None: continue
-    out.append({'t': 'ke', 'ten': n['ten_nay'], 'lat': round(n['lat'], 5), 'lon': round(n['lon'], 5), 'id': n['id'], 'tieu_de': n['chuyen_ke']['tieu_de']})
+    k = (round(n['lat'], 4), round(n['lon'], 4))
+    if k in cho: cho[k]['ids'].append(n['id']); cho[k]['ten'] = '%d chuyện quanh đây' % len(cho[k]['ids']); continue
+    cho[k] = {'t': 'ke', 'ten': n['ten_nay'], 'lat': round(n['lat'], 5), 'lon': round(n['lon'], 5), 'ids': [n['id']]}
+    out.append(cho[k])
 json.dump({'nguon': 'tools/build_diem_nay.py — toạ độ © OpenStreetMap contributors', 'diem': out},
           open(os.path.join(HN, 'points_now.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('chấm:', len(out), {k: sum(1 for x in out if x['t'] == k) for k in ('tq', 'an', 'ke')})

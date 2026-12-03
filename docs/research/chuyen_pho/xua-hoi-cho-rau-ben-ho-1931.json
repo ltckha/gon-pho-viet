@@ -1,0 +1,51 @@
+{
+ "slug": "xua-hoi-cho-rau-ben-ho-1931",
+ "ten_noi": "Bờ hồ Xuân Hương (hội chợ rau Phục Sinh 1931 'trong khung cảnh hồ'; hội thi nông nghiệp 12/1930 chưa rõ chỗ) — điểm ghim hồ Xuân Hương trên OpenStreetMap (relation 2390139)",
+ "ten": "Hội thi nhà nông và hội chợ rau bên hồ",
+ "ten_cu": "Concours agricole (12/1930) · Foire aux légumes (Pâques 1931)",
+ "loai": "chuyen_xua",
+ "tieu_de": "Bò Úc dự thi, rau bày bên hồ",
+ "cau_mo": "Bờ hồ này, hơn chín chục năm trước, có lần thành một cái chợ rau. Nhà vườn mang rau đẹp nhất của mình tới bày.",
+ "bai_ke": "Bà con mình ơi, hồi Đà Lạt còn là thành phố mới, người ta đã bày ra những ngày hội cho nhà nông.\n\nCuối tháng Mười hai năm 1930, một tờ báo ở Hà Nội đưa tin Đà Lạt mở hội thi nông nghiệp ba ngày. Người nuôi bò khắp miền Nam Trung Kỳ, miền Đồng Nai Thượng mang bò tới dự. Trại kiểu mẫu Cam Ly đem chủ yếu là bò đực giống Úc. Trạm Đankia mang tới mấy con bò rất đẹp, nhưng đứng ngoài, không tranh giải. Có phần thưởng cho người nuôi bò, mà cũng có cho người trồng rau.\n\nMấy tháng sau, tới lễ Phục sinh năm 1931, Đà Lạt mở một hội chợ rau ngay bên hồ. Báo xưa kể: bà con nông dân trong vùng mang tới bày toàn rau đẹp. Gian hàng của trại Cam Ly được nhiều người để ý. Một ông chủ trại người Pháp, mới khai thêm mấy miếng đất, cũng mang hàng tới.\n\nThử hình dung: mặt hồ xanh, đồi cỏ chung quanh, dưới bờ là mấy gian bày rau mới cắt, người trong phố đi coi, đi lựa.\n\nMấy năm sau, khách Sài Gòn lên Đà Lạt còn rủ nhau ghé hai trại Cam Ly và Đankia, coi bò, coi cừu, coi người ta vắt sữa, làm phô mai. Báo Sài Gòn viết: đã lên Đà Lạt thì hai cái tên Cam Ly, Đankia không bao giờ rời khỏi trí tưởng tượng của du khách.\n\nVậy đó bà con. Rau Đà Lạt đã được đem ra khoe bên bờ hồ từ hơn chín chục năm trước, trước cả khi có ngôi chợ Đà Lạt như bây giờ.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Hội thi nông nghiệp ở Đà Lạt 26–28/12/1930: bò của người nuôi miền Nam Trung Kỳ, Đồng Nai Thượng và trại kiểu mẫu Cam Ly (chủ yếu bò đực Úc); trạm Đankia trưng bày ngoài thi; có thưởng cho người nuôi và người trồng rau (L'Avenir du Tonkin, Hà Nội, 26/12/1930 — tập trích O'Neill PDF tr. 20) — 1 nguồn → 'một tờ báo ở Hà Nội đưa tin'; bỏ chi tiết tiền thưởng, đấu giá bò",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=20"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Lễ Phục Sinh 1931 hội chợ rau 'dans le cadre merveilleux du lac'; nông dân bản xứ ('cultivateurs indigènes' — không rõ người Việt hay người Thượng nên kể 'bà con nông dân trong vùng') mang rau đẹp tới; gian trại Cam Ly được chú ý; ông Faraut mới khai đất ở Datria cũng có mặt (La Dépêche d'Indochine 17/4/1931 — tập trích O'Neill PDF tr. 20). Bài khác với tin hội thi 12/1930 nhưng cùng tập trích; mỗi việc chỉ 1 bài → 'báo xưa kể'. Người tổ chức là ông Darles (báo ghi) — lời kể không nêu tên",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=20"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Câu 'thử hình dung' là cảnh gợi tả, không phải dữ kiện; chỉ dựa trên chữ 'khung cảnh hồ' của báo",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=20"
+   ],
+   "do_chac": "chưa chắc"
+  },
+  {
+   "du_kien": "Trước 1938 du khách hay ghé hai trại chăn nuôi Cam Ly và Đankia xem bò, cừu giống, vắt sữa, làm phô mai; 'hai tiếng Cam-ly và Dankia không bao giờ rời ra khỏi óc tưởng-tượng của du-khách' (báo Sài Gòn 27/4/1938)",
+   "nguon": [
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19380427.2.13"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Chợ Đà Lạt hiện nay (Chợ Mới) xây 1958–1960 (thẻ 1963 số 6, memories_1963.json) — sau hội chợ 1931",
+   "nguon": [
+    "ban_do_da_lat/1963/du_lieu/memories_1963.json"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.9450803,
+ "lon": 108.4487222,
+ "ngay_kiem": "2026-12-03",
+ "chua_chac": false
+}

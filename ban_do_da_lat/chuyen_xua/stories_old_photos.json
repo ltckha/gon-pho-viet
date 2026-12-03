@@ -12203,6 +12203,213 @@
    "duong": null
   },
   {
+   "id": "xua_dap_ankroet",
+   "ten_nay": "Đập thuỷ điện Ankroët",
+   "ten_cu": "Barrage d'Ankroët",
+   "lat": 11.9922735,
+   "lon": 108.3708109,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Con đập đá đẽo trên thác Ankroët",
+    "cau_mo": "Phía tây bắc Đà Lạt có thác Ankroët. Ngay phía trên thác là con đập đá xây từ thời ông bà mình, để làm ra điện cho phố núi.",
+    "bai_ke": "Bà con mình ơi, thác Ankroët là chỗ đi chơi của khách Đà Lạt từ rất sớm. Sách du lịch năm 1914 đã chỉ đường ra thác, cách phố chừng mười sáu cây số.\n\nNgười ta cũng sớm để ý sức nước ở đây. Đầu những năm 1920, báo Pháp đã tính con thác này làm ra được mấy ngàn mã lực.\n\nMà phải gần hai chục năm sau mới làm thật. Báo xưa kể điện Đà Lạt hồi đó chạy bằng máy dầu, không đủ cho thành phố đang lớn. Cuối năm 1942 công trình khởi công. Người ta đắp một con đập dài chừng trăm rưỡi mét ngay phía trên thác, nâng mặt nước lên cao thêm chừng mười mét. Nước chui qua một đường hầm khoét trong núi dài mấy trăm mét, rồi đổ xuống nhà máy phía dưới.\n\nNghe kể, đập xây bằng đá đẽo lấy ngay quanh đó, dùng rất ít xi măng, vì vật liệu hồi đó thiếu, chở lên núi lại khó. Báo năm ấy kể máy móc cũng không đặt được từ bên Tây, nên tua-bin với máy phát phải đi tìm ngay trong xứ, ngoài Bắc.\n\nĐể chở đá, chở máy, người ta mở luôn một con đường mới từ Đà Lạt ra Ankroët, ngắn hơn đường cũ gần chục cây số. Có tờ báo còn gọi đây là công trình thuỷ điện đầu tiên do nhà nước làm ở Đông Dương.\n\nÍt năm sau, để nhà máy có thêm nước, người ta làm thêm một hồ chứa phía trên. Đó là gốc của hồ Đankia, mà nhiều người quen gọi là Suối Vàng.\n\nVậy đó bà con. Ánh đèn phố núi có một phần đi ra từ con thác mà hồi đầu người ta chỉ ghé ngắm cảnh.",
+    "nguon": [
+     "https://archive.org/details/guidedelannam00eber",
+     "https://humazur.univ-cotedazur.fr/s/humazur/item/26822",
+     "https://archive.org/download/40BAVH/31_12BVH.PDF#page=76",
+     "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=1",
+     "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=3",
+     "https://humazur.univ-cotedazur.fr/s/humazur/item/29874",
+     "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=2",
+     "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=6",
+     "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=5",
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19420725.2.9",
+     "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=8",
+     "https://www.openstreetmap.org/node/11918260737",
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19440306.2.1"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Thác Ankroët cách Đà Lạt 16 km là điểm đi chơi được sách du lịch 1914 giới thiệu (Eberhardt, Guide de l'Annam, tr. 24; bản rút gọn trên Humazur); năm 1931 tập san BAVH kể cảnh đẹp quanh Đà Lạt trước tiên là thác Ankroët và thác Cam Ly (tr. 67)",
+      "nguon": [
+       "https://archive.org/details/guidedelannam00eber",
+       "https://humazur.univ-cotedazur.fr/s/humazur/item/26822",
+       "https://archive.org/download/40BAVH/31_12BVH.PDF#page=76"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Năm 1922 báo tính thác Ankroët cho được 2.700 mã lực (L'Éveil économique de l'Indochine 9/7/1922, PDF tr. 1) — 1 nguồn, kể chung 'mấy ngàn mã lực'",
+      "nguon": [
+       "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=1"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Nhà máy điện cũ của Đà Lạt chạy dầu, chỉ ~400 kW (La Volonté indochinoise 6/1/1943, PDF tr. 3) — 1 nguồn → 'báo xưa kể'",
+      "nguon": [
+       "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=3"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Khởi công 10/1942 (R. Planté, Indochine n°138, 22/4/1943, Humazur); đập dài 150 m (Dépêche d'Indochine 30/5/1942: dài 150 m, cao 10 m; Planté 1943: đập vòm 150 m); nâng mặt nước 10 m phía trên thác (Volonté indochinoise 6/1/1943)",
+      "nguon": [
+       "https://humazur.univ-cotedazur.fr/s/humazur/item/29874",
+       "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=2",
+       "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=3"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Hầm dẫn nước: 600 m (Dépêche 1942) hay 510 m (Planté 1943) — số lệch → kể 'mấy trăm mét'; nhà máy ở cuối hầm, dưới thác",
+      "nguon": [
+       "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=2",
+       "https://humazur.univ-cotedazur.fr/s/humazur/item/29874"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Đập xây bằng đá đẽo lấy gần đó, ít bê tông vì thiếu vật liệu, khó chở — chú thích ảnh ANOM của entreprises-coloniales.fr (PDF tr. 6), 1 nguồn → 'nghe kể'",
+      "nguon": [
+       "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=6"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Không nhập được máy từ ngoài, tua-bin và máy phát phải tìm ngay ở Bắc Kỳ (Indochine, hebdomadaire illustré 20/7/1944, PDF tr. 5) — 1 nguồn → 'báo năm ấy kể'; bỏ chữ 'thời chiến' cho khỏi chuyện quân sự",
+      "nguon": [
+       "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=5"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đường mới Đà Lạt – Ankroët để chở vật liệu xây đập, nhà máy: ngắn hơn đường cũ 8 km (Tràng An báo 25/7/1942), 20 km còn 11 km (Volonté 1943), còn 12 km (Planté 1943) → kể 'ngắn hơn gần chục cây số'",
+      "nguon": [
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19420725.2.9",
+       "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=3",
+       "https://humazur.univ-cotedazur.fr/s/humazur/item/29874"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "'Công trình đầu tiên do nhà nước làm để dùng than trắng (thuỷ điện) ở Đông Dương' (La Volonté indochinoise 17/5/1943) — 1 bài → 'có tờ báo còn gọi'",
+      "nguon": [
+       "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=3"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Cuối 1948 bắt đầu làm hồ chứa phụ Đankia để nâng công suất Ankroët (Climats 5/1/1949, PDF tr. 8) — gốc của hồ Đankia – Suối Vàng; tên Suối Vàng của hồ là cách gọi nay (OpenStreetMap có công viên 'Suối vàng' cạnh đập)",
+      "nguon": [
+       "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=8",
+       "https://www.openstreetmap.org/node/11918260737"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Năm 1944 báo Sài Gòn đưa tin nhà máy điện chạy bằng sức nước ở Ankroët đang làm (Sài Gòn 6/3/1944) — khớp tiến độ, không đưa vào lời kể (tin đi kèm chuyến thăm của Toàn quyền)",
+      "nguon": [
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19440306.2.1"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-03",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": null,
+   "duong": null
+  },
+  {
+   "id": "xua_den_dien_cot_go",
+   "ten_nay": "Điện Đà Lạt những năm đầu",
+   "ten_cu": "",
+   "lat": 11.9402416,
+   "lon": 108.4375758,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Đèn điện trên cột gỗ",
+    "cau_mo": "Đà Lạt bây giờ đêm nào cũng sáng đèn khắp các ngả. Gần trăm năm trước, có điện rồi mà nhiều góc phố vẫn còn tối om.",
+    "bai_ke": "Bà con mình ơi, đèn đường Đà Lạt bây giờ sáng khắp. Mà hồi đầu, có điện rồi cũng chưa sáng được hết phố đâu.\n\nNăm 1925, một tờ báo ở Sài Gòn tả: điện mới thắp sáng khu người Âu với vài con phố bên khu người Việt. Nhiều góc phố còn tối om. Cột điện hồi đó còn làm bằng gỗ.\n\nChừng một năm sau, có ông bác sĩ lên Đà Lạt ghi lại: thành phố đã có nhà máy điện, nằm gần một con suối có bóng cây.\n\nÍt lâu sau, Hà Thành ngọ báo đưa tin nhà nước vừa đặt ở Đà Lạt một nhà máy điện mới, có hai động cơ, để phát điện khắp tỉnh thành.\n\nTới đầu những năm 1930, một cuốn sách về xứ Trung Kỳ kể Đà Lạt là một trong mấy đô thị đã có điện, dùng để thắp đèn, chạy quạt, làm nước đá. Cũng cuốn đó ghi Đà Lạt là một trong ba đô thị Trung Kỳ có nước máy. Cuối những năm 1930, sách du lịch đã khoe Đà Lạt có đại lộ trải nhựa, có điện ban đêm, trông như một thành phố lớn.\n\nCó điều, điện hồi ấy chạy bằng máy dầu. Phố lớn nhanh, máy theo không kịp. Đầu những năm 1940, báo kể nhà máy cũ chạy dầu chỉ được chừng bốn trăm ki-lô-oát. Người ta phải tính tới chuyện lấy sức nước thác Ankroët để làm điện.\n\nVậy đó bà con. Ánh đèn vàng của phố núi bây giờ bắt đầu từ mấy ngọn đèn trên cột gỗ, giữa những con phố còn nhiều góc tối.",
+    "nguon": [
+     "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=1",
+     "https://archive.org/details/bulletin-de-la-societe-de-pathologie-exotique_1927_20_5",
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Rhc19281005.2.19",
+     "https://archive.org/download/40BAVH/31_12BVH.PDF#page=254",
+     "https://archive.org/details/ldpd_6345193_000",
+     "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=3",
+     "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Năm 1925 điện mới thắp khu người Âu và vài phố khu người Việt; nhiều góc tối, cột điện bằng gỗ (L'Écho annamite, Sài Gòn, 11/12/1925 — tập trích Ankroët PDF tr. 1) — 1 nguồn → 'một tờ báo ở Sài Gòn tả'",
+      "nguon": [
+       "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=1"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Năm 1926 Đà Lạt đã có nhà máy điện gần một con suối có bóng cây (Borel 1927, tr. 429)",
+      "nguon": [
+       "https://archive.org/details/bulletin-de-la-societe-de-pathologie-exotique_1927_20_5"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Nhà máy điện mới hai động cơ phát điện khắp tỉnh thành (Hà Thành ngọ báo 5/10/1928); Biên niên sử Đà Lạt (Wikipedia, theo ghi chú thẻ 106 trong places_1963.json) ghi 1928 khánh thành nhà máy điện — chưa mở trang Wikipedia đối chiếu lại nên để 'vừa'",
+      "nguon": [
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Rhc19281005.2.19"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đầu những năm 1930 Đà Lạt có điện để thắp sáng, quạt, làm nước đá; là một trong ba đô thị Trung Kỳ có nước máy (Huế, Đà Lạt, Hà Tĩnh) (BAVH 1931, số 'L'Annam', tr. 226). Câu về quạt, nước đá có thể là nói chung cho các đô thị được kê → lời kể nói 'một trong mấy đô thị'",
+      "nguon": [
+       "https://archive.org/download/40BAVH/31_12BVH.PDF#page=254"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Năm 1938 Đà Lạt có đại lộ rộng trải nhựa, có điện đêm, trông như thành phố lớn (Glimpses of a great tourist country, 1938, tr. 11)",
+      "nguon": [
+       "https://archive.org/details/ldpd_6345193_000"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Nhà máy cũ chạy dầu chỉ ~400 kW, nên làm thuỷ điện Ankroët (La Volonté indochinoise 6/1/1943, PDF tr. 3); Humazur (Volonté 6/1/1943) chép cùng bài",
+      "nguon": [
+       "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=3"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Mạch chuyện (điện có từ giữa thập niên 1920, nhà máy mới cuối thập niên 1920, chạy máy dầu tới đầu 1940) ghép từ 5 tài liệu khác nhau, mỗi chi tiết 1 nguồn nên đều ghi rõ người kể trong lời kể",
+      "nguon": [
+       "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf",
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Rhc19281005.2.19",
+       "https://archive.org/download/40BAVH/31_12BVH.PDF#page=254",
+       "https://archive.org/details/ldpd_6345193_000"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-03",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": null,
+   "duong": null
+  },
+  {
    "id": "xua_duong_phan_rang_dran",
    "ten_nay": "Đường lên Đà Lạt xưa qua Phan Rang – Dran",
    "ten_cu": null,
@@ -12403,6 +12610,165 @@
    "duong": null
   },
   {
+   "id": "xua_duong_so_11_hai_con_doc",
+   "ten_nay": "Đường thuộc địa số 11 (Phan Rang – Đơn Dương – Đà Lạt)",
+   "ten_cu": "Route coloniale n° 11 — dốc Bellevue, dốc Arbre-Broyé",
+   "lat": 11.8605813,
+   "lon": 108.5639774,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Hai con dốc của đường số 11",
+    "cau_mo": "Gần trăm năm trước, xe hơi từ biển Phan Rang lên Đà Lạt phải leo hai con dốc lớn. Con dốc sau có một cái tên Tây nghe rất lạ: Arbre-Broyé.",
+    "bai_ke": "Bà con mình ơi, thời ông bà mình, từ biển Phan Rang lên Đà Lạt đã có đường cho xe hơi chạy. Người Pháp gọi là đường thuộc địa số 11.\n\nMột cuốn sách năm 1931 tả con đường này khá kỹ. Đường dài một trăm lẻ bảy cây số, từ Phan Rang qua Dran, tức Đơn Dương bây giờ, rồi lên Đà Lạt. Cả tuyến rải đá, sách gọi là con đường du lịch lên cao nguyên.\n\nKhó nhất là hai con dốc. Dốc thứ nhất là dốc Bellevue ở vùng Sông Pha, nay là đèo Ngoạn Mục, leo lên cao nguyên Đơn Dương. Dốc thứ hai là dốc Arbre-Broyé, leo tiếp từ Đơn Dương lên Đà Lạt.\n\nArbre-Broyé, tiếng Pháp, nghĩa là cái cây bị nghiền nát. Báo xưa kể cái tên ấy để nhớ một cây cổ thụ to tới mức phải cưa từng khúc mới hạ được. Thực hư ra sao thì chưa có giấy tờ nào nói chắc.\n\nHồi đó đường sắt răng cưa còn làm dở, tàu mới chạy tới Arbre-Broyé là hết. Khách phải xuống, sang xe hơi đi nốt. Sách kể khúc đường bộ từ Arbre-Broyé lên Đà Lạt xe tải từ Tháp Chàm chạy nườm nượp.\n\nĐường xa thì phải có chỗ nghỉ chân. Báo kể ở Dran và ở Bellevue có quán trọ cho khách ghé ăn trưa. Một cuốn sách du lịch năm 1938 còn ghi một khách sạn nhỏ tên Bellevue, chỉ có bốn phòng.\n\nBáo xưa cũng kể đỉnh dốc Bellevue là chỗ giáp ranh giữa tỉnh Phan Rang và Đà Lạt. Có khách quý lên, người Đà Lạt ra tận đó đón.\n\nVậy đó bà con. Lần sau xe mình leo dốc lên phố núi, thử nhớ hai cái tên xưa: Bellevue và Arbre-Broyé.",
+    "nguon": [
+     "https://archive.org/download/40BAVH/31_12BVH.PDF#page=242",
+     "https://archive.org/details/lamiseenvaleurde00sarr",
+     "https://archive.org/details/IA41547122_0020",
+     "https://archive.org/download/40BAVH/31_12BVH.PDF#page=76",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=32",
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RcX19270122.2.10",
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370728.2.9",
+     "https://archive.org/download/40BAVH/31_12BVH.PDF#page=243",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf",
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfY19321018.2.3",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=43",
+     "https://archive.org/details/ldpd_6345193_000",
+     "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=20",
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370615.2.13"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Năm 1931 đường thuộc địa số 11 Phan Rang – Dran – Đà Lạt dài 107 km, rải đá cả tuyến, là 'đường du lịch' (BAVH 1931, số 'L'Annam', tr. 216); Sarraut 1923 (tr. 494) và luận án Nguyen-Van Nguyen 1932 (tờ quét 30–31) cũng kể đường ô tô Phan Rang – Krông Pha – Bellevue – Dran lên Đà Lạt",
+      "nguon": [
+       "https://archive.org/download/40BAVH/31_12BVH.PDF#page=242",
+       "https://archive.org/details/lamiseenvaleurde00sarr",
+       "https://archive.org/details/IA41547122_0020"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Hai dốc lớn: dốc Bellevue lên cao nguyên Dran, dốc Arbre-Broyé lên Đà Lạt (BAVH 1931 tr. 216); bài khác cùng tập (tr. 67) kể đường Tháp Chàm – Krông Pha – Bellevue – Dran lên cao nguyên; đoạn Dran (1.010 m) – Arbre-Broyé (1.503 m) leo gần 500 m (L'Éveil économique 2/9/1928, tập trích đường sắt PDF tr. 32)",
+      "nguon": [
+       "https://archive.org/download/40BAVH/31_12BVH.PDF#page=242",
+       "https://archive.org/download/40BAVH/31_12BVH.PDF#page=76",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=32"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Bellevue = đèo Ngoạn Mục nay (Lục tỉnh tân văn 22/1/1927, theo chú giải của kho; chuyện xua-tau-dem-giuong-nam đã dùng)",
+      "nguon": [
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RcX19270122.2.10"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Tên L'Arbre Broyé 'để kỷ niệm một cái cây to' phải cưa từng khúc (Tràng An báo 28/7/1937) — 1 nguồn, kho ghi 'chưa chắc' → lời kể nói rõ 'thực hư chưa ai nói chắc'",
+      "nguon": [
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370728.2.9"
+      ],
+      "do_chac": "chưa chắc"
+     },
+     {
+      "du_kien": "Năm 1931 tàu răng cưa mới tới Arbre-Broyé; đoạn đường bộ Arbre-Broyé – Đà Lạt rất đông xe tải từ Tháp Chàm (BAVH 1931 tr. 217); Les Annales coloniales 23/1/1932: tàu mới chạy tới Arbre-Broyé (Humazur, tập trích đường sắt); Công luận báo 18/10/1932: trước 1/12/1932 khách phải xuống giữa đường sang xe hơi",
+      "nguon": [
+       "https://archive.org/download/40BAVH/31_12BVH.PDF#page=243",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf",
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfY19321018.2.3"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Dran và Bellevue có quán trọ ăn trưa (La Dépêche d'Indochine 28/12/1931, tập trích đường sắt PDF tr. 43); 'khách sạn Bellevue' 4 phòng trên đường Đà Lạt – Phan Rang (Glimpses 1938, tr. 64); 'hôtel de Bellevue' có tiệc năm 1930 (Dépêche 12/11/1930, tập trích O'Neill PDF tr. 20)",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=43",
+       "https://archive.org/details/ldpd_6345193_000",
+       "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=20"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Bellevue là địa giới giữa tỉnh Phan Rang và Đà Lạt; quan chức Đà Lạt ra đó đón khách (Tràng An báo 15/6/1937) — 1 nguồn → 'báo xưa cũng kể'; không nêu tên quan khách",
+      "nguon": [
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370615.2.13"
+      ],
+      "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-03",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": null,
+   "duong": null
+  },
+  {
+   "id": "xua_hoi_cho_rau_ben_ho_1931",
+   "ten_nay": "Hội thi nhà nông và hội chợ rau bên hồ",
+   "ten_cu": "Concours agricole (12/1930) · Foire aux légumes (Pâques 1931)",
+   "lat": 11.9450803,
+   "lon": 108.4487222,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Bò Úc dự thi, rau bày bên hồ",
+    "cau_mo": "Bờ hồ này, hơn chín chục năm trước, có lần thành một cái chợ rau. Nhà vườn mang rau đẹp nhất của mình tới bày.",
+    "bai_ke": "Bà con mình ơi, hồi Đà Lạt còn là thành phố mới, người ta đã bày ra những ngày hội cho nhà nông.\n\nCuối tháng Mười hai năm 1930, một tờ báo ở Hà Nội đưa tin Đà Lạt mở hội thi nông nghiệp ba ngày. Người nuôi bò khắp miền Nam Trung Kỳ, miền Đồng Nai Thượng mang bò tới dự. Trại kiểu mẫu Cam Ly đem chủ yếu là bò đực giống Úc. Trạm Đankia mang tới mấy con bò rất đẹp, nhưng đứng ngoài, không tranh giải. Có phần thưởng cho người nuôi bò, mà cũng có cho người trồng rau.\n\nMấy tháng sau, tới lễ Phục sinh năm 1931, Đà Lạt mở một hội chợ rau ngay bên hồ. Báo xưa kể: bà con nông dân trong vùng mang tới bày toàn rau đẹp. Gian hàng của trại Cam Ly được nhiều người để ý. Một ông chủ trại người Pháp, mới khai thêm mấy miếng đất, cũng mang hàng tới.\n\nThử hình dung: mặt hồ xanh, đồi cỏ chung quanh, dưới bờ là mấy gian bày rau mới cắt, người trong phố đi coi, đi lựa.\n\nMấy năm sau, khách Sài Gòn lên Đà Lạt còn rủ nhau ghé hai trại Cam Ly và Đankia, coi bò, coi cừu, coi người ta vắt sữa, làm phô mai. Báo Sài Gòn viết: đã lên Đà Lạt thì hai cái tên Cam Ly, Đankia không bao giờ rời khỏi trí tưởng tượng của du khách.\n\nVậy đó bà con. Rau Đà Lạt đã được đem ra khoe bên bờ hồ từ hơn chín chục năm trước, trước cả khi có ngôi chợ Đà Lạt như bây giờ.",
+    "nguon": [
+     "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=20",
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19380427.2.13",
+     "ban_do_da_lat/1963/du_lieu/memories_1963.json"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Hội thi nông nghiệp ở Đà Lạt 26–28/12/1930: bò của người nuôi miền Nam Trung Kỳ, Đồng Nai Thượng và trại kiểu mẫu Cam Ly (chủ yếu bò đực Úc); trạm Đankia trưng bày ngoài thi; có thưởng cho người nuôi và người trồng rau (L'Avenir du Tonkin, Hà Nội, 26/12/1930 — tập trích O'Neill PDF tr. 20) — 1 nguồn → 'một tờ báo ở Hà Nội đưa tin'; bỏ chi tiết tiền thưởng, đấu giá bò",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=20"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Lễ Phục Sinh 1931 hội chợ rau 'dans le cadre merveilleux du lac'; nông dân bản xứ ('cultivateurs indigènes' — không rõ người Việt hay người Thượng nên kể 'bà con nông dân trong vùng') mang rau đẹp tới; gian trại Cam Ly được chú ý; ông Faraut mới khai đất ở Datria cũng có mặt (La Dépêche d'Indochine 17/4/1931 — tập trích O'Neill PDF tr. 20). Bài khác với tin hội thi 12/1930 nhưng cùng tập trích; mỗi việc chỉ 1 bài → 'báo xưa kể'. Người tổ chức là ông Darles (báo ghi) — lời kể không nêu tên",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=20"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Câu 'thử hình dung' là cảnh gợi tả, không phải dữ kiện; chỉ dựa trên chữ 'khung cảnh hồ' của báo",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=20"
+      ],
+      "do_chac": "chưa chắc"
+     },
+     {
+      "du_kien": "Trước 1938 du khách hay ghé hai trại chăn nuôi Cam Ly và Đankia xem bò, cừu giống, vắt sữa, làm phô mai; 'hai tiếng Cam-ly và Dankia không bao giờ rời ra khỏi óc tưởng-tượng của du-khách' (báo Sài Gòn 27/4/1938)",
+      "nguon": [
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19380427.2.13"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Chợ Đà Lạt hiện nay (Chợ Mới) xây 1958–1960 (thẻ 1963 số 6, memories_1963.json) — sau hội chợ 1931",
+      "nguon": [
+       "ban_do_da_lat/1963/du_lieu/memories_1963.json"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-03",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": null,
+   "duong": null
+  },
+  {
    "id": "xua_khach_san_buoi_dau",
    "ten_nay": "Khách sạn Đà Lạt buổi đầu",
    "ten_cu": null,
@@ -12485,6 +12851,316 @@
       "du_kien": "Năm 1961: nhà trọ La Savoisienne chỉ 12 phòng, nấu ăn theo kiểu vùng Savoie [Visit Fascinating Vietnam 1961, tr. 8 — bản quyền chưa rõ, chỉ diễn ý]. Từ 03/12 không còn kể trong bài (giữ độ dài), giữ làm tư liệu",
       "nguon": [
        "https://archive.org/details/VisitFascinatingVietnam"
+      ],
+      "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-03",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": null,
+   "duong": null
+  },
+  {
+   "id": "xua_khi_hau_so_do",
+   "ten_nay": "Khí hậu Đà Lạt qua sổ đo xưa",
+   "ten_cu": "Station météorologique de Dankia",
+   "lat": 11.9402416,
+   "lon": 108.4375758,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Mùa xuân quanh năm có sổ đo",
+    "cau_mo": "Người ta hay nói Đà Lạt mùa xuân quanh năm. Câu đó không chỉ là lời khen: hơn trăm năm trước đã có người cầm nhiệt kế đo từng ngày.",
+    "bai_ke": "Bà con mình ơi, trước khi có phố, người Pháp đã đặt nhiệt kế, đặt thùng đo mưa trên cao nguyên này. Trạm đo đặt ở Đankia, dưới chân núi Lang Biang, chạy từ khoảng đầu năm 1898.\n\nMới đo được hơn một năm, một tạp chí địa lý bên Pháp đã đem số đo ra so: cao nguyên Lang Biang mát gần bằng mấy nơi nghỉ mát trên núi ở Ấn Độ, như Simla, Darjeeling. Nhiệt độ trung bình chừng mười tám độ, trong khi dưới Nha Trang chừng hai mươi sáu độ. Một bản báo cáo khác, viết sau mấy năm đo, kết luận: khí hậu trên này gần như miền Nam châu Âu.\n\nTrạm Đankia đo mưa liền hơn chục năm. Một luận án y khoa sau này tính ra: mỗi năm có chừng một trăm bốn mươi ngày mưa. Tháng Chín mưa nhiều nhất, còn tháng Chạp, tháng Giêng gần như khô ráo. Gió cũng theo mùa: nửa năm gió tây, mấy tháng cuối năm gió đông.\n\nLạnh nhất thì sao? Một cuốn sách về xứ Trung Kỳ ghi: có một ngày giữa tháng Giêng, nhiệt kế ở Đà Lạt xuống còn sáu độ. Còn nóng thì hiếm khi quá hai mươi lăm độ.\n\nCái mát ấy thành ra thước đo. Có ông kiểm lâm lên núi Bà Nà ngoài Đà Nẵng, gặp trời lạnh, viết rằng lạnh y như ở Lang Biang.\n\nVậy đó bà con. Câu mùa xuân quanh năm của Đà Lạt có từ những cuốn sổ đo nắng đo mưa hơn trăm năm trước.",
+    "nguon": [
+     "https://www.persee.fr/doc/geo_0003-4010_1899_num_8_42_6166",
+     "https://archive.org/details/situationdelind00doumgoog",
+     "https://archive.org/details/IA41547122_0020",
+     "https://archive.org/download/40BAVH/31_12BVH.PDF#page=46",
+     "https://archive.org/download/40BAVH/24_4BAVH.PDF#page=63"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Trạm khí tượng 'Dang-hia' (Đankia) chạy được 18 tháng tính tới 1899, tức từ khoảng đầu 1898 (Annales de géographie 1899, tr. 476); Doumer 1902 (tr. 113): trạm thí nghiệm lập 10/1897 có trạm đo thời tiết; luận án Nguyen-Van Nguyen 1932 dùng số đo mưa Đankia 1898–1911",
+      "nguon": [
+       "https://www.persee.fr/doc/geo_0003-4010_1899_num_8_42_6166",
+       "https://archive.org/details/situationdelind00doumgoog",
+       "https://archive.org/details/IA41547122_0020"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Số đo cho thấy Lang Biang gần bằng Simla, Darjeeling; bảng ghi Đankia ~18°C, Nha Trang ~26°C (Annales de géographie 1899) — bảng OCR bị xô, số đọc gần đúng; luận án 1932 ghi trung bình năm 18,32° (số đo 1898–1911) khớp 'chừng mười tám độ'",
+      "nguon": [
+       "https://www.persee.fr/doc/geo_0003-4010_1899_num_8_42_6166",
+       "https://archive.org/details/IA41547122_0020"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Bốn năm đo (nhiệt kế, khí áp kế, vũ lượng kế) cho thấy khí hậu Lang Biang gần như miền Nam châu Âu (Doumer 1902, tr. 113)",
+      "nguon": [
+       "https://archive.org/details/situationdelind00doumgoog"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Mưa Đankia 1898–1911: ~143 ngày mưa/năm; tháng 9 nhiều nhất, tháng 12–1 gần như khô (luận án 1932, tờ quét 33); gió tây tháng 5–10, gió đông tháng 11–2 (tờ quét 35) — 1 nguồn",
+      "nguon": [
+       "https://archive.org/details/IA41547122_0020"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Ở Đà Lạt nhiệt độ từng xuống 6°C ngày 15/1/1918, hiếm khi quá 25°C (BAVH 1931, tr. 43) — 1 nguồn; lời kể không nêu năm. (Luận án 1932 còn ghi thấp nhất −2° tháng Hai — lệch xa, không dùng)",
+      "nguon": [
+       "https://archive.org/download/40BAVH/31_12BVH.PDF#page=46"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Một kiểm lâm lên Bà Nà thấy lạnh 'như ở Lang Biang' (BAVH 1924, tr. 352)",
+      "nguon": [
+       "https://archive.org/download/40BAVH/24_4BAVH.PDF#page=63"
+      ],
+      "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-03",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": null,
+   "duong": null
+  },
+  {
+   "id": "xua_rung_thong_canh_lua",
+   "ten_nay": "Rừng thông Lang Biang",
+   "ten_cu": "Réserves en forêts de Pins du Lang-Bian",
+   "lat": 11.9402416,
+   "lon": 108.4375758,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Giữ rừng thông, canh lửa đồi",
+    "cau_mo": "Hai bên đường toàn là thông. Rừng thông này còn tới giờ không phải tự nhiên mà có: hơn trăm năm trước đã có người lo giữ rừng, lo canh lửa.",
+    "bai_ke": "Bà con mình ơi, nhắc Đà Lạt là nhắc rừng thông. Ngay từ hồi đầu, sách xưa đã tả: từ Đơn Dương lên Đà Lạt gần như đi suốt trong rừng thông. Còn lòng chảo Đà Lạt có một vành đồi thông vây quanh.\n\nMột ông làm nghề rừng về sau kể lại: đầu năm 1914, trên cao nguyên Lang Biang đã lập những khu rừng thông bảo tồn đầu tiên. Rừng có hai thứ thông, thông ba lá và thông hai lá. Ông còn kể một chuyện lạ: ở Đà Lạt, chính ông thấy cây thông ba lá trổ chùm năm lá, có lần tới bảy lá.\n\nGiữ rừng thì phải có người. Từ những năm 1920, Đà Lạt đã có hạt kiểm lâm riêng, có ông kiểm lâm chính ở hẳn trên này.\n\nCái lo lớn nhất là lửa. Đầu những năm 1930, một người làm kiểm lâm viết: rừng thông Lang Biang cứ ít năm lại bị lửa quét qua, thiệt hại lớn. Đồi cỏ quanh Đà Lạt hồi xưa năm nào cũng cháy.\n\nRồi tỉnh lập cả một cách chống lửa: có trạm canh, có chòi cao để nhìn xa, có tín hiệu báo cháy. Ông làm nghề rừng kể kết quả tốt hơn cả mong đợi. Một bài khác còn kể học trò mấy trường trung học Đà Lạt đã từng chạy đi dập lửa đồi.\n\nRừng thông từ Đơn Dương tới Đà Lạt cũng từng bị đốn lấy gỗ. Ông đề nghị nên lấy nhựa thông, đừng chỉ đốn cây.\n\nVậy đó bà con. Lần sau ngồi dưới gốc thông nghe gió, nhớ là rừng này đã có người canh lửa cho nó từ hơn trăm năm trước.",
+    "nguon": [
+     "https://archive.org/details/guidedelannam00eber",
+     "https://archive.org/details/onoffdutyinannam00vassiala",
+     "https://archive.org/download/40BAVH/41_2BAVH.PDF#page=32",
+     "https://archive.org/details/chinadirectory1924",
+     "https://archive.org/download/40BAVH/INDEX1.PDF#page=278",
+     "https://archive.org/download/40BAVH/31_12BVH.PDF#page=266",
+     "https://archive.org/download/40BAVH/41_2BAVH.PDF#page=33",
+     "https://archive.org/download/40BAVH/41_2BAVH.PDF#page=107"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Đoạn Dran – Đà Lạt đi phần lớn qua rừng thông; lòng chảo Đà Lạt có vành đai đồi thông bao quanh (Eberhardt 1914, tr. 22–24); bà Vassal (~1906) cũng tả đường mòn Dran lên cao nguyên đi giữa rừng thông thưa (Vassal 1910, tr. 211)",
+      "nguon": [
+       "https://archive.org/details/guidedelannam00eber",
+       "https://archive.org/details/onoffdutyinannam00vassiala"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "'Au début de 1914, furent créées les premières Réserves en forêts de Pins' — thông ba lá (Pinus khasya) và thông hai lá (Pinus merkusii) (bài nói 10/1/1938 của Guibier, in BAVH 1941, tr. 129) — 1 tài liệu → lời kể ghi 'một ông làm nghề rừng kể lại'",
+      "nguon": [
+       "https://archive.org/download/40BAVH/41_2BAVH.PDF#page=32"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Ở Đà Lạt tác giả thấy thông ba lá có cành ra chùm năm lá, có lần bảy lá (BAVH 1941, tr. 129) — 1 nguồn, lời người viết",
+      "nguon": [
+       "https://archive.org/download/40BAVH/41_2BAVH.PDF#page=32"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đà Lạt có hạt kiểm lâm riêng, trưởng hạt Fernand Millet (Directory and Chronicle 1924, tr. 1150); kiểm lâm chính Millet ở Đà Lạt trong danh sách hội viên BAVH in 1925 (tr. 313)",
+      "nguon": [
+       "https://archive.org/details/chinadirectory1924",
+       "https://archive.org/download/40BAVH/INDEX1.PDF#page=278"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Rừng thông cao nguyên Lang Biang định kỳ bị lửa rừng quét qua, thiệt hại lớn (bài của Fangeaux, ngành kiểm lâm, BAVH 1931 tr. 236); đồi cỏ quanh Đà Lạt xưa năm nào cũng cháy (Guibier, BAVH 1941 tr. 130) — hai bài khác nhau trong cùng bộ tập san",
+      "nguon": [
+       "https://archive.org/download/40BAVH/31_12BVH.PDF#page=266",
+       "https://archive.org/download/40BAVH/41_2BAVH.PDF#page=33"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Tỉnh lập trạm canh, chòi cao, tín hiệu báo cháy; kết quả 'inespérés' (BAVH 1941 tr. 130) — 1 nguồn, lời người viết",
+      "nguon": [
+       "https://archive.org/download/40BAVH/41_2BAVH.PDF#page=33"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Học sinh các Lycée ở Đà Lạt đã từng đi dập lửa rừng (BAVH 1941 tr. 198) — 1 nguồn",
+      "nguon": [
+       "https://archive.org/download/40BAVH/41_2BAVH.PDF#page=107"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Rừng thông Dran – Đà Lạt từng được khai thác gỗ đều đặn; tác giả đề nghị lấy nhựa thông (BAVH 1941 tr. 130); bà Vassal kể chưa tới một năm sau chuyến thăm của Doumer đã đốn gỗ thông dựng nhà (Vassal 1910 tr. 233–234)",
+      "nguon": [
+       "https://archive.org/download/40BAVH/41_2BAVH.PDF#page=33",
+       "https://archive.org/details/onoffdutyinannam00vassiala"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-03",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": null,
+   "duong": null
+  },
+  {
+   "id": "xua_sa_ban_da_lat_1931",
+   "ten_nay": "Sa bàn Đà Lạt đi đấu xảo Paris",
+   "ten_cu": "Plan en relief de Dalat (Đấu xảo thuộc địa Paris 1931)",
+   "lat": 11.9402416,
+   "lon": 108.4375758,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Cả Đà Lạt trên một tấm mạt cưa",
+    "cau_mo": "Có một năm, người ta nặn nguyên cả Đà Lạt thu nhỏ lại, chỉ rộng chừng hai mét, để chở qua tận Paris cho người bên đó coi.",
+    "bai_ke": "Bà con mình ơi, năm 1931, có người làm nguyên cả thành phố Đà Lạt thu nhỏ lại, để chở qua tận Paris.\n\nBáo Đông Pháp kể chuyện này. Một nhà đo đạc người Pháp làm một tấm sa bàn nổi. Mặt sa bàn ngang hai mét, dài hai mét hai lăm, mà chứa trọn một vùng ngang năm cây số, dài năm cây rưỡi quanh phố.\n\nLàm bằng gì? Bằng mạt cưa trộn với xi măng, nặn thành đồi, thành thung lũng, rồi tô màu. Núi màu đỏ nhạt, sông suối màu xanh, đường sá màu trắng, rừng thông màu xanh lục.\n\nTrên sa bàn có đủ những chỗ Đà Lạt hồi đó hãnh diện nhất. Có khách sạn Langbian Palace, khách sạn Desanti. Có trường Petit Lycée, trường Grand Lycée. Có nhà nghỉ của quan Toàn quyền, toà thị chính, cái hồ giữa phố, thác Cam Ly, nhà ga. Có cả con đường vòng chạy quanh thành phố, người Pháp gọi là đường đi săn.\n\nTấm sa bàn làm ra để đem qua cuộc đấu xảo thuộc địa ở Paris năm đó, cho người bên Pháp thấy cái thành phố trên cao nguyên trông ra sao.\n\nThử nghĩ coi: một tấm mạt cưa tô màu, mà người coi chỉ cần cúi xuống là thấy hết đồi, hết hồ, hết thác của Đà Lạt.\n\nTấm sa bàn đó bây giờ ở đâu, còn hay mất, thì tụi em chưa tìm ra.\n\nVậy đó bà con. Gần trăm năm trước, Đà Lạt đã từng được nặn bằng tay, nằm gọn trên một mặt bàn, đi xa tới Paris.",
+    "nguon": [
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfT19310409.2.23",
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19380426.2.18"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Năm 1931 nhà đo đạc Malandain làm sa bàn nổi thành phố Đà Lạt: mặt 2 m × 2,25 m, thu vùng 5 × 5,5 km; mạt cưa trộn xi măng, tô màu (núi đỏ nhạt, sông xanh, đường trắng, rừng thông xanh lục) để đem sang cuộc đấu xảo thuộc địa (Đông Pháp 9/4/1931, tr. 3, bài 'Tại cuộc đấu-xảo thuộc-địa: Một bản đồ chạm nổi hình dung thành-phố Đa-lạt') — chỉ 1 bài; dò thêm thư viện báo chí số 03/12/2026 với từ khoá 'Malandain' chỉ ra đúng bài này → lời kể ghi 'Báo Đông Pháp kể'",
+      "nguon": [
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfT19310409.2.23"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Các công trình trên sa bàn: Langbian Palace, khách sạn Desanti, Petit Lycée, nhà mát quan Toàn quyền, toà thị sảnh, hồ Đà Lạt, thác Cam Ly, Grand Lycée, nhà ga, đường vòng đi săn (tour de chasse) (cùng bài Đông Pháp 9/4/1931) — 1 nguồn",
+      "nguon": [
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfT19310409.2.23"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "'Tour de chasse' là vòng đường quanh thành phố — báo Điễn tín 26/4/1938 kể khách cưỡi ngựa vòng 'tour de chasse' qua rừng thông (khớp có con đường vòng này)",
+      "nguon": [
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19380426.2.18"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Sa bàn nay ở đâu: không tìm được nguồn → lời kể nói thẳng là chưa tìm ra",
+      "nguon": [],
+      "do_chac": "chưa chắc"
+     }
+    ],
+    "ngay_kiem": "2026-12-03",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": null,
+   "duong": null
+  },
+  {
+   "id": "xua_sach_du_lich_1902",
+   "ten_nay": "Đà Lạt trong sách du lịch năm 1902",
+   "ten_cu": "Dalat — Guide du voyageur (Madrolle, 1902)",
+   "lat": 11.9402416,
+   "lon": 108.4375758,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Khi Dalat chỉ là một dòng chữ",
+    "cau_mo": "Hơn trăm hai chục năm trước, có một cuốn sách du lịch tiếng Pháp in cái tên Dalat. Hồi đó trên cao nguyên này chưa có phố, chỉ có đường mòn và đồi cỏ.",
+    "bai_ke": "Bà con mình ơi, năm 1902, bên Pháp in một cuốn sách hướng dẫn du lịch Đông Dương. Trong đó có một dòng ngắn: từ Phan Rang, người ta đi lên Dalat và Đankia, vùng Lang Biang. Đây là một trong những lần đầu cái tên Dalat được in trong sách cho khách du lịch đọc. Cuối sách còn có hẳn một mục chỉ dẫn tên Dalat.\n\nĐường đi thì sách tả gọn lỏn. Năm chục cây số đường xe tới chân núi. Rồi hai mươi hai cây số đường mòn leo dốc, qua một nhánh sông Đồng Nai. Lên tới cao nguyên còn hai mươi tám cây số nữa mới tới Đankia, chỗ đặt mấy cơ quan lo việc khai khẩn. Một bản báo cáo in cùng năm cũng ghi đúng mấy con số này.\n\nSách kể người Sài Gòn mùa nóng vẫn ra Vũng Tàu nghỉ, trong khi chờ ngày lập nơi nghỉ dưỡng Lang Biang, ở độ cao một ngàn năm trăm mét. Tức là lúc ấy Đà Lạt mới là một dự tính.\n\nSách còn vẽ đường sắt theo một ngả khác hẳn: từ Sài Gòn lên Tánh Linh, rồi rẽ một nhánh lên Lang Biang. Rốt cuộc, đường sắt lên Đà Lạt lại đi từ phía Phan Rang, chứ không qua Tánh Linh.\n\nBa chục năm sau, có sách viết người Âu đã bỏ Vũng Tàu, thích lên núi Đà Lạt hơn.\n\nVậy đó bà con. Cái tên Dalat đi vào sách du lịch từ một dòng chữ nhỏ, khi ở đây mới chỉ có đường mòn và đồi cỏ.",
+    "nguon": [
+     "https://archive.org/details/guideduvoyageur00frangoog/page/n291",
+     "https://archive.org/details/guideduvoyageur00frangoog/page/n391",
+     "https://archive.org/details/situationdelind00doumgoog",
+     "https://archive.org/details/guideduvoyageur00frangoog/page/n180",
+     "https://www.persee.fr/doc/geo_0003-4010_1899_num_8_42_6166",
+     "https://archive.org/details/guideduvoyageur00frangoog/page/n202",
+     "https://archive.org/details/guideduvoyageur00frangoog/page/n222",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf",
+     "https://archive.org/details/IA41551810_0055",
+     "https://archive.org/details/IA41547122_0020"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "'On va de Phan-rang à Dalat et à Dang-kia (Lang-bian)' (Madrolle, Guide du voyageur, 1902, tr. 85); bảng chỉ mục có mục 'Dalat 85' và 'Dang-kia 85'. 'Một trong những lần đầu' là cách nói thận trọng của kho tư liệu, không khẳng định lần đầu tiên",
+      "nguon": [
+       "https://archive.org/details/guideduvoyageur00frangoog/page/n291",
+       "https://archive.org/details/guideduvoyageur00frangoog/page/n391"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "50 km đường xe tới chân núi, 22 km đường mòn, qua một nhánh sông Đồng Nai, 28 km trên cao nguyên tới Đankia 'où sont établis divers services de colonisation' (Madrolle 1902 tr. 85); Doumer, Situation de l'Indo-Chine (1902) tr. 221–222 ghi cùng các con số 50 – 22 – 28 km",
+      "nguon": [
+       "https://archive.org/details/guideduvoyageur00frangoog/page/n291",
+       "https://archive.org/details/situationdelind00doumgoog"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Người Sài Gòn đi Vũng Tàu (cap Saint-Jacques) 'en attendant l'installation du sanatorium du Lang-bian à 1.500 m' (Madrolle 1902, phần Climat); Annales de géographie 1899 cũng nói nhà nghỉ dưỡng Lang Biang còn là dự tính",
+      "nguon": [
+       "https://archive.org/details/guideduvoyageur00frangoog/page/n180",
+       "https://www.persee.fr/doc/geo_0003-4010_1899_num_8_42_6166"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Đường sắt Sài Gòn – Tánh Linh, quá đó một nhánh lên Lang Biang (Madrolle 1902 tr. 10, tr. 28 — cùng một sách) → kể 'sách còn vẽ'",
+      "nguon": [
+       "https://archive.org/details/guideduvoyageur00frangoog/page/n202",
+       "https://archive.org/details/guideduvoyageur00frangoog/page/n222"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đường sắt lên Đà Lạt rốt cuộc đi từ Phan Rang – Tháp Chàm qua Krông Pha (tập trích đường sắt Lang Biang: chọn hướng Phan Rang 1904, tới Đà Lạt 1/12/1932; Lê Văn Kim 1926 tr. 67)",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf",
+       "https://archive.org/details/IA41551810_0055"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Khoảng 1931 người Âu bỏ Vũng Tàu, thích lên Đà Lạt hơn (luận án Nguyen-Van Nguyen 1932, tờ quét 41–42) — 1 nguồn → 'có sách viết'",
+      "nguon": [
+       "https://archive.org/details/IA41547122_0020"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Cao nguyên đồi tròn trọc cây (Annales de géographie 1899, tr. 476) — chỗ dựa cho câu 'đường mòn và đồi cỏ'",
+      "nguon": [
+       "https://www.persee.fr/doc/geo_0003-4010_1899_num_8_42_6166"
       ],
       "do_chac": "vừa"
      }
@@ -12613,6 +13289,124 @@
    "duong": null
   },
   {
+   "id": "xua_trai_cam_ly_oneill",
+   "ten_nay": "Trại kiểu mẫu Cam Ly",
+   "ten_cu": "Ferme modèle du Camly (domaine O'Neill)",
+   "lat": 11.9418516,
+   "lon": 108.4204763,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Trại bò sữa dưới thác Cam Ly",
+    "cau_mo": "Xuôi suối Cam Ly qua khỏi thác, gần trăm năm trước có một cái trại rau, trại bò lớn. Trại có đập nước, có điện riêng, lại làm được cả nước đá.",
+    "bai_ke": "Bà con mình ơi, xuôi suối Cam Ly qua khỏi thác một quãng, xưa có một cái trại mà báo Pháp gọi là trại kiểu mẫu Cam Ly.\n\nChủ trại là một ông người Pháp tên Jean O'Neill. Năm 1924 ông được phép lấy nước suối Cam Ly. Ông đắp một con đập phía dưới khu phố, dưới con thác, để có nước tưới. Đất trại rộng mấy trăm héc-ta, trên một cao nguyên đất đỏ, cách phố chừng ba, bốn cây số.\n\nNước từ đập theo kênh chảy tới một nhà máy nhỏ, đổ xuống quay tua-bin. Tua-bin vừa bơm nước lên đồi để tưới, vừa chạy máy phát điện. Điện thắp sáng cả trại, chạy xưởng cưa, xưởng sửa máy, chạy máy làm bơ. Lại có một cái máy làm nước đá, đá đem cấp cho mấy khách sạn Đà Lạt.\n\nTrong chuồng là bò sữa giống Ayr chở từ nước Úc qua. Người ta còn cho bò đực Úc lai với bò ta, mong có bò nhiều sữa. Ngoài vườn có măng tây, atisô, bắp cải, xà lách, cà rốt, khoai tây, có dâu tây, có hoa cẩm chướng, hoa hồng. Rau hoa bán cho khách sạn trong phố, tuần nào cũng gửi xuống Sài Gòn.\n\nKhông phải báo nào cũng khen. Có tờ kể người ta thử vắt sữa bằng máy cho khách coi, con bò sợ quá, phải thôi ngay.\n\nKhoảng năm 1928 trại trồng thêm cà phê. Ít năm sau, báo Sài Gòn còn đăng quảng cáo một thứ cà phê mang tên Cam Ly, nói là đã được giải ở nước ngoài.\n\nVậy đó bà con. Dưới con thác quen thuộc này, Đà Lạt từng có một cái trại tự làm ra điện, ra nước đá, ra sữa.",
+    "nguon": [
+     "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=2",
+     "https://archive.org/download/40BAVH/27B_BAVH.PDF#page=140",
+     "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=5",
+     "https://archive.org/details/bulletin-de-la-societe-de-pathologie-exotique_1927_20_5",
+     "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=6",
+     "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=13",
+     "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=19",
+     "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=14",
+     "https://humazur.univ-cotedazur.fr/s/humazur/item/29570",
+     "https://archive.org/details/IA41547122_0020",
+     "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=18",
+     "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=28",
+     "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Jean O'Neill (người Pháp; nghề cũ trong hải quân không đưa vào lời kể) được phép lấy nước suối Cam Ly năm 1924 (nghị định 18/4/1924, Bulletin administratif de l'Annam — PDF tr. 2); 'Chalet du Cam-Ly' của ông Jean O'Neil ở Đà Lạt có trong danh sách hội viên BAVH 1927 (tr. 254)",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=2",
+       "https://archive.org/download/40BAVH/27B_BAVH.PDF#page=140"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Năm 1925 ông O'Neill xây đập trên suối Cam Ly 'en aval du centre urbain et de la chute' — phía dưới khu phố và dưới thác — để tưới trại rau (L'Éveil économique de l'Indochine 10/5/1925, PDF tr. 5); bác sĩ Borel ghi cuối 1926 có hồ mới cách Đà Lạt ~3 km về phía tây trong đất nhượng của ông O'Neil (Bull. Soc. Path. Exot. 1927, tr. 428)",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=5",
+       "https://archive.org/details/bulletin-de-la-societe-de-pathologie-exotique_1927_20_5"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Đất trại: cấp 500 ha cuối 1925 (Bulletin administratif de l'Annam 12/1925, PDF tr. 6), ~750 ha năm 1929 (La Dépêche d'Indochine 7/10/1929, PDF tr. 19); trên cao nguyên đất đỏ cách Đà Lạt 3 km (Le Merle mandarin 15/6/1928, PDF tr. 13) hoặc 4 km (Dépêche 1929) → kể 'mấy trăm héc-ta', 'ba, bốn cây số'. Các bài khác nhau trong cùng tập trích của entreprises-coloniales.fr",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=6",
+       "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=13",
+       "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=19"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Đập dẫn nước tới nhà máy thuỷ lực: tua-bin bơm nước lên đồi tưới và chạy máy phát; điện cho đèn, xưởng sửa chữa, xưởng cưa, máy làm bơ và một máy làm nước đá cấp cho khách sạn Đà Lạt (Merle mandarin 1928, PDF tr. 14; Dépêche 1929, PDF tr. 19: thác 18 m, máy đá 200 kg/ngày — hai bài khác nhau cùng tập trích); bài Munier 1941 (Indochine n°28) cũng kể trại có thuỷ điện riêng chạy máy vắt sữa, đóng chai",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=14",
+       "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=19",
+       "https://humazur.univ-cotedazur.fr/s/humazur/item/29570"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Bò sữa giống Ayr nhập từ Úc (Dépêche 1929: 68 con; Munier 1941: 'vaches australiennes Ayrshire de race pure'); lai bò đực Úc với bò ta (Merle mandarin 1928; Dépêche 1929). Luận án Nguyen-Van Nguyen 1932 (tờ quét 37) cũng ghi bò ở Đà Lạt toàn bò nhập từ Úc",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=19",
+       "https://humazur.univ-cotedazur.fr/s/humazur/item/29570",
+       "https://archive.org/details/IA41547122_0020"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Rau (măng tây, atisô, bắp cải, xà lách, cà rốt, khoai tây…), dâu tây, hoa cẩm chướng, hồng (Dépêche 1929, PDF tr. 19); rau hoa bán cho khách sạn và người trong phố, gửi Sài Gòn mỗi tuần (Merle mandarin 1928, PDF tr. 13) — hai bài khác nhau cùng tập trích",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=13",
+       "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=19"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Bài L'Indochine : revue économique d'Extrême-Orient 5/7/1929 chê việc nuôi bò; thử vắt sữa bằng máy cho khách xem, con bò hoảng, phải dừng (PDF tr. 18) — chỉ 1 bài → kể 'có tờ kể'",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=18"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Năm 1928 bắt đầu trồng cà phê (Dépêche 1929, PDF tr. 19); Munier 1941 kể trại trồng thêm cà phê arabica (Humazur)",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=19",
+       "https://humazur.univ-cotedazur.fr/s/humazur/item/29570"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Quảng cáo 'Café extra du Camly' được giải ở San José (Costa Rica) và Le Havre, La Dépêche d'Indochine (báo Sài Gòn) 3–7/1938 (PDF tr. 28) — chỉ là quảng cáo, 1 nguồn → kể 'báo đăng quảng cáo… nói là'",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=28"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Bỏ khỏi lời kể: cái chết, đám tang ông O'Neill (1928), vụ xe rơi xuống suối 1928, trận lũ phá đập 1932, giá tiền, vụ kiện 1932",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-03",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": null,
+   "duong": null
+  },
+  {
    "id": "xua_tram_dankia",
    "ten_nay": "Trạm nông nghiệp Đankia",
    "ten_cu": "Station agricole de Dankia",
@@ -12717,6 +13511,88 @@
        "https://www.persee.fr/doc/geo_0003-4010_1899_num_8_42_6166"
       ],
       "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-03",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": null,
+   "duong": null
+  },
+  {
+   "id": "xua_truong_kien_truc_da_lat",
+   "ten_nay": "Trường Kiến trúc Đà Lạt",
+   "ten_cu": "École d'architecture de Dalat",
+   "lat": 11.9402416,
+   "lon": 108.4375758,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Bài vẽ gửi từ Đà Lạt qua Paris chấm",
+    "cau_mo": "Ít ai biết Đà Lạt từng có một trường dạy làm kiến trúc sư, mà bằng cấp ngang với trường ở Paris.",
+    "bai_ke": "Bà con mình ơi, cuối những năm 1940, Đà Lạt có một ngôi trường nhỏ mà chí lớn: trường Kiến trúc.\n\nGốc của trường là một ban kiến trúc thuộc trường Mỹ thuật Đông Dương ở Hà Nội, lập khoảng năm 1930. Tới năm 1947, báo Sài Gòn đưa tin trường đã dạy lại ở Đà Lạt, nhận học trò có bằng tú tài. Ông giám đốc kể phải làm lại từ đầu: tìm chỗ học, tìm thầy, tìm trò.\n\nRồi trường được xếp vào hàng các trường kiến trúc vùng của nước Pháp, gắn với trường Mỹ thuật quốc gia Paris. Đề gửi từ Paris qua, bài làm của học trò gửi ngược về Paris chấm. Học xong được cấp bằng kiến trúc sư y như học ở Paris. Báo thời đó kể, ngoài nước Pháp chỉ có hai trường như vậy: một ở Alger bên châu Phi, một ở Đà Lạt.\n\nÔng giám đốc khoe: sáu bài gửi đi, sáu bài được nhận. Có một cuộc thi lớn về xây dựng, thường người của trường kỹ sư Centrale giành giải, mà năm đó giải về tay một học trò Đà Lạt.\n\nThầy dạy vẽ là một họa sĩ từng đoạt giải Khôi nguyên La Mã. Thầy dạy toán cũng dạy ở trường Lycée Yersin.\n\nÔng giám đốc kể, trường từng có hai phần ba học trò là người Việt. Khoá vào học mùa thu năm ấy có hai mươi lăm người: người Pháp, người Việt, bốn người Hoa, một người Lào. Ông mong Đà Lạt thành chỗ hẹn của người học kiến trúc cả vùng Đông Nam Á.\n\nVậy đó bà con. Có một thời, bài vẽ nhà của học trò phố núi bay qua tận Paris để chấm điểm.",
+    "nguon": [
+     "https://www.entreprises-coloniales.fr/inde-indochine/Ecole_d_architecture-Dalat.pdf#page=8",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Ecole_d_architecture-Dalat.pdf#page=7",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Ecole_d_architecture-Dalat.pdf#page=1",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Ecole_d_architecture-Dalat.pdf"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Trường là phân ban kiến trúc của trường Mỹ thuật Đông Dương (Hà Nội), 'fondée en 1930' (Combat 2/11/1948, PDF tr. 8); bài phỏng vấn giám đốc Kruze nói trường 'lập khoảng mười lăm năm trước', mục tiêu 'từ 1930' (Le Populaire d'Indochine 14/9/1948); trang biên soạn ghi 'épisode précédent: section de l'École des Beaux-Arts de Hanoï' → kể 'khoảng năm 1930'",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Ecole_d_architecture-Dalat.pdf#page=8",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Ecole_d_architecture-Dalat.pdf#page=7",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Ecole_d_architecture-Dalat.pdf#page=1"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Tháng 4/1947 trường dạy lại ở Đà Lạt, quy chế như trường Mỹ thuật quốc gia Paris, nhận người có tú tài (Le Journal de Saïgon 26/4/1947; Le Populaire d'Indochine 26/4/1947 — hai báo khác nhau, cùng tập trích); giám đốc kể 'phải làm lại từ con số không năm 1947… tìm được chỗ, thầy, trò' (Populaire 14/9/1948)",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Ecole_d_architecture-Dalat.pdf#page=1",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Ecole_d_architecture-Dalat.pdf#page=7"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Nghị định 8/3/1948 (Journal officiel de la République française 2/4/1948) lập trường thành 'école régionale d'architecture' cấp bằng DPLG, tạm 3 năm từ 1/1/1948; đề thi từ Paris, bài gửi về Paris chấm; cùng Alger là hai trường kiến trúc vùng duy nhất ở ngoài nước Pháp (Populaire 14/9/1948); Combat 2/11/1948 ghi trường gắn vào trường Mỹ thuật quốc gia Paris",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Ecole_d_architecture-Dalat.pdf#page=7",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Ecole_d_architecture-Dalat.pdf#page=8"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "6 bài dự thi, 6 bài được nhận; cuộc thi 'construction générale' thường người trường Centrale thắng, năm 1948 một học trò Đà Lạt thắng (lời giám đốc Kruze, Populaire 14/9/1948) — 1 nguồn, lời ông giám đốc → kể 'ông giám đốc khoe'",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Ecole_d_architecture-Dalat.pdf#page=7"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Thầy dạy vẽ, nặn là 'Grand Prix de Rome de peinture'; thầy Durandau dạy toán (Populaire 14/9/1948); chú thích của trang biên soạn: Louis Durandau là giáo sư Lycée Yersin — 1 nguồn mỗi ý",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Ecole_d_architecture-Dalat.pdf#page=7"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Trước đó 1/3 học trò người Pháp, 2/3 người Việt; khoá vào 1/10/1948 có 25 học trò: Pháp, Việt, 4 người Hoa, 1 người Lào; mong thành nơi hội tụ Đông Nam Á (Populaire 14/9/1948) — lời giám đốc",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Ecole_d_architecture-Dalat.pdf#page=7"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Bỏ khỏi lời kể: vụ đoàn xe Sài Gòn – Đà Lạt bị tấn công 1/3/1948 (có học trò và giám đốc trường trong đoàn), chữ 'các biến cố' — chuyện quân sự, cái chết",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Ecole_d_architecture-Dalat.pdf"
+      ],
+      "do_chac": "cao"
      }
     ],
     "ngay_kiem": "2026-12-03",

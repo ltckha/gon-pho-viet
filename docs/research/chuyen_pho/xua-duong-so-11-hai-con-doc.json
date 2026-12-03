@@ -1,0 +1,73 @@
+{
+ "slug": "xua-duong-so-11-hai-con-doc",
+ "ten_noi": "Dốc Arbre-Broyé, khúc cuối đường thuộc địa số 11 lên Đà Lạt. Điểm ghim là làng Trạm Hành 1 trên OpenStreetMap (nút 12131489282); Arbre-Broyé ở vùng Trạm Hành – Cầu Đất là suy ra theo tư liệu trong kho (Humazur, Annales coloniales 1932), chưa chắc đúng chỗ con dốc.",
+ "ten": "Đường thuộc địa số 11 (Phan Rang – Đơn Dương – Đà Lạt)",
+ "ten_cu": "Route coloniale n° 11 — dốc Bellevue, dốc Arbre-Broyé",
+ "loai": "chuyen_xua",
+ "tieu_de": "Hai con dốc của đường số 11",
+ "cau_mo": "Gần trăm năm trước, xe hơi từ biển Phan Rang lên Đà Lạt phải leo hai con dốc lớn. Con dốc sau có một cái tên Tây nghe rất lạ: Arbre-Broyé.",
+ "bai_ke": "Bà con mình ơi, thời ông bà mình, từ biển Phan Rang lên Đà Lạt đã có đường cho xe hơi chạy. Người Pháp gọi là đường thuộc địa số 11.\n\nMột cuốn sách năm 1931 tả con đường này khá kỹ. Đường dài một trăm lẻ bảy cây số, từ Phan Rang qua Dran, tức Đơn Dương bây giờ, rồi lên Đà Lạt. Cả tuyến rải đá, sách gọi là con đường du lịch lên cao nguyên.\n\nKhó nhất là hai con dốc. Dốc thứ nhất là dốc Bellevue ở vùng Sông Pha, nay là đèo Ngoạn Mục, leo lên cao nguyên Đơn Dương. Dốc thứ hai là dốc Arbre-Broyé, leo tiếp từ Đơn Dương lên Đà Lạt.\n\nArbre-Broyé, tiếng Pháp, nghĩa là cái cây bị nghiền nát. Báo xưa kể cái tên ấy để nhớ một cây cổ thụ to tới mức phải cưa từng khúc mới hạ được. Thực hư ra sao thì chưa có giấy tờ nào nói chắc.\n\nHồi đó đường sắt răng cưa còn làm dở, tàu mới chạy tới Arbre-Broyé là hết. Khách phải xuống, sang xe hơi đi nốt. Sách kể khúc đường bộ từ Arbre-Broyé lên Đà Lạt xe tải từ Tháp Chàm chạy nườm nượp.\n\nĐường xa thì phải có chỗ nghỉ chân. Báo kể ở Dran và ở Bellevue có quán trọ cho khách ghé ăn trưa. Một cuốn sách du lịch năm 1938 còn ghi một khách sạn nhỏ tên Bellevue, chỉ có bốn phòng.\n\nBáo xưa cũng kể đỉnh dốc Bellevue là chỗ giáp ranh giữa tỉnh Phan Rang và Đà Lạt. Có khách quý lên, người Đà Lạt ra tận đó đón.\n\nVậy đó bà con. Lần sau xe mình leo dốc lên phố núi, thử nhớ hai cái tên xưa: Bellevue và Arbre-Broyé.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Năm 1931 đường thuộc địa số 11 Phan Rang – Dran – Đà Lạt dài 107 km, rải đá cả tuyến, là 'đường du lịch' (BAVH 1931, số 'L'Annam', tr. 216); Sarraut 1923 (tr. 494) và luận án Nguyen-Van Nguyen 1932 (tờ quét 30–31) cũng kể đường ô tô Phan Rang – Krông Pha – Bellevue – Dran lên Đà Lạt",
+   "nguon": [
+    "https://archive.org/download/40BAVH/31_12BVH.PDF#page=242",
+    "https://archive.org/details/lamiseenvaleurde00sarr",
+    "https://archive.org/details/IA41547122_0020"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Hai dốc lớn: dốc Bellevue lên cao nguyên Dran, dốc Arbre-Broyé lên Đà Lạt (BAVH 1931 tr. 216); bài khác cùng tập (tr. 67) kể đường Tháp Chàm – Krông Pha – Bellevue – Dran lên cao nguyên; đoạn Dran (1.010 m) – Arbre-Broyé (1.503 m) leo gần 500 m (L'Éveil économique 2/9/1928, tập trích đường sắt PDF tr. 32)",
+   "nguon": [
+    "https://archive.org/download/40BAVH/31_12BVH.PDF#page=242",
+    "https://archive.org/download/40BAVH/31_12BVH.PDF#page=76",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=32"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Bellevue = đèo Ngoạn Mục nay (Lục tỉnh tân văn 22/1/1927, theo chú giải của kho; chuyện xua-tau-dem-giuong-nam đã dùng)",
+   "nguon": [
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RcX19270122.2.10"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Tên L'Arbre Broyé 'để kỷ niệm một cái cây to' phải cưa từng khúc (Tràng An báo 28/7/1937) — 1 nguồn, kho ghi 'chưa chắc' → lời kể nói rõ 'thực hư chưa ai nói chắc'",
+   "nguon": [
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370728.2.9"
+   ],
+   "do_chac": "chưa chắc"
+  },
+  {
+   "du_kien": "Năm 1931 tàu răng cưa mới tới Arbre-Broyé; đoạn đường bộ Arbre-Broyé – Đà Lạt rất đông xe tải từ Tháp Chàm (BAVH 1931 tr. 217); Les Annales coloniales 23/1/1932: tàu mới chạy tới Arbre-Broyé (Humazur, tập trích đường sắt); Công luận báo 18/10/1932: trước 1/12/1932 khách phải xuống giữa đường sang xe hơi",
+   "nguon": [
+    "https://archive.org/download/40BAVH/31_12BVH.PDF#page=243",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf",
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfY19321018.2.3"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Dran và Bellevue có quán trọ ăn trưa (La Dépêche d'Indochine 28/12/1931, tập trích đường sắt PDF tr. 43); 'khách sạn Bellevue' 4 phòng trên đường Đà Lạt – Phan Rang (Glimpses 1938, tr. 64); 'hôtel de Bellevue' có tiệc năm 1930 (Dépêche 12/11/1930, tập trích O'Neill PDF tr. 20)",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=43",
+    "https://archive.org/details/ldpd_6345193_000",
+    "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=20"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Bellevue là địa giới giữa tỉnh Phan Rang và Đà Lạt; quan chức Đà Lạt ra đó đón khách (Tràng An báo 15/6/1937) — 1 nguồn → 'báo xưa cũng kể'; không nêu tên quan khách",
+   "nguon": [
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370615.2.13"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.8605813,
+ "lon": 108.5639774,
+ "ngay_kiem": "2026-12-03",
+ "chua_chac": false
+}

@@ -1,0 +1,70 @@
+{
+ "slug": "xua-sach-du-lich-1902",
+ "ten_noi": "Đà Lạt (chuyện chung; điểm ghim là nút 'Đà Lạt' trên OpenStreetMap, 369486906)",
+ "ten": "Đà Lạt trong sách du lịch năm 1902",
+ "ten_cu": "Dalat — Guide du voyageur (Madrolle, 1902)",
+ "loai": "chuyen_xua",
+ "tieu_de": "Khi Dalat chỉ là một dòng chữ",
+ "cau_mo": "Hơn trăm hai chục năm trước, có một cuốn sách du lịch tiếng Pháp in cái tên Dalat. Hồi đó trên cao nguyên này chưa có phố, chỉ có đường mòn và đồi cỏ.",
+ "bai_ke": "Bà con mình ơi, năm 1902, bên Pháp in một cuốn sách hướng dẫn du lịch Đông Dương. Trong đó có một dòng ngắn: từ Phan Rang, người ta đi lên Dalat và Đankia, vùng Lang Biang. Đây là một trong những lần đầu cái tên Dalat được in trong sách cho khách du lịch đọc. Cuối sách còn có hẳn một mục chỉ dẫn tên Dalat.\n\nĐường đi thì sách tả gọn lỏn. Năm chục cây số đường xe tới chân núi. Rồi hai mươi hai cây số đường mòn leo dốc, qua một nhánh sông Đồng Nai. Lên tới cao nguyên còn hai mươi tám cây số nữa mới tới Đankia, chỗ đặt mấy cơ quan lo việc khai khẩn. Một bản báo cáo in cùng năm cũng ghi đúng mấy con số này.\n\nSách kể người Sài Gòn mùa nóng vẫn ra Vũng Tàu nghỉ, trong khi chờ ngày lập nơi nghỉ dưỡng Lang Biang, ở độ cao một ngàn năm trăm mét. Tức là lúc ấy Đà Lạt mới là một dự tính.\n\nSách còn vẽ đường sắt theo một ngả khác hẳn: từ Sài Gòn lên Tánh Linh, rồi rẽ một nhánh lên Lang Biang. Rốt cuộc, đường sắt lên Đà Lạt lại đi từ phía Phan Rang, chứ không qua Tánh Linh.\n\nBa chục năm sau, có sách viết người Âu đã bỏ Vũng Tàu, thích lên núi Đà Lạt hơn.\n\nVậy đó bà con. Cái tên Dalat đi vào sách du lịch từ một dòng chữ nhỏ, khi ở đây mới chỉ có đường mòn và đồi cỏ.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "'On va de Phan-rang à Dalat et à Dang-kia (Lang-bian)' (Madrolle, Guide du voyageur, 1902, tr. 85); bảng chỉ mục có mục 'Dalat 85' và 'Dang-kia 85'. 'Một trong những lần đầu' là cách nói thận trọng của kho tư liệu, không khẳng định lần đầu tiên",
+   "nguon": [
+    "https://archive.org/details/guideduvoyageur00frangoog/page/n291",
+    "https://archive.org/details/guideduvoyageur00frangoog/page/n391"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "50 km đường xe tới chân núi, 22 km đường mòn, qua một nhánh sông Đồng Nai, 28 km trên cao nguyên tới Đankia 'où sont établis divers services de colonisation' (Madrolle 1902 tr. 85); Doumer, Situation de l'Indo-Chine (1902) tr. 221–222 ghi cùng các con số 50 – 22 – 28 km",
+   "nguon": [
+    "https://archive.org/details/guideduvoyageur00frangoog/page/n291",
+    "https://archive.org/details/situationdelind00doumgoog"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Người Sài Gòn đi Vũng Tàu (cap Saint-Jacques) 'en attendant l'installation du sanatorium du Lang-bian à 1.500 m' (Madrolle 1902, phần Climat); Annales de géographie 1899 cũng nói nhà nghỉ dưỡng Lang Biang còn là dự tính",
+   "nguon": [
+    "https://archive.org/details/guideduvoyageur00frangoog/page/n180",
+    "https://www.persee.fr/doc/geo_0003-4010_1899_num_8_42_6166"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Đường sắt Sài Gòn – Tánh Linh, quá đó một nhánh lên Lang Biang (Madrolle 1902 tr. 10, tr. 28 — cùng một sách) → kể 'sách còn vẽ'",
+   "nguon": [
+    "https://archive.org/details/guideduvoyageur00frangoog/page/n202",
+    "https://archive.org/details/guideduvoyageur00frangoog/page/n222"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Đường sắt lên Đà Lạt rốt cuộc đi từ Phan Rang – Tháp Chàm qua Krông Pha (tập trích đường sắt Lang Biang: chọn hướng Phan Rang 1904, tới Đà Lạt 1/12/1932; Lê Văn Kim 1926 tr. 67)",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf",
+    "https://archive.org/details/IA41551810_0055"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Khoảng 1931 người Âu bỏ Vũng Tàu, thích lên Đà Lạt hơn (luận án Nguyen-Van Nguyen 1932, tờ quét 41–42) — 1 nguồn → 'có sách viết'",
+   "nguon": [
+    "https://archive.org/details/IA41547122_0020"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Cao nguyên đồi tròn trọc cây (Annales de géographie 1899, tr. 476) — chỗ dựa cho câu 'đường mòn và đồi cỏ'",
+   "nguon": [
+    "https://www.persee.fr/doc/geo_0003-4010_1899_num_8_42_6166"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.9402416,
+ "lon": 108.4375758,
+ "ngay_kiem": "2026-12-03",
+ "chua_chac": false
+}

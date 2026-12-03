@@ -408,7 +408,7 @@
     var g = diemNay[i]; if (!g) return;
     var p = g._p, h = '<h2>' + DIEM_HINH[p.t] + ' ' + esc(p.ten) + '</h2>';
     if (p.t === 'ke') {
-      h += '<div class="ke-cho"></div>';
+      h += p.ids.map(function () { return '<div class="ke-cho"></div>'; }).join('');
     } else {
       h += '<p class="note">' + (p.t === 'tq' ? 'Điểm tham quan' : 'Ăn uống') + (p.dac_trung ? ' · ' + esc(p.dac_trung) : '') + '</p>';
       if (p.khu) h += '<p>📍 ' + esc(p.khu) + '</p>';
@@ -421,7 +421,7 @@
     h += '<p class="note">Toạ độ © OpenStreetMap contributors</p>';
     sheetBody.innerHTML = h;
     srcSheet.hidden = true; sheet.hidden = false;
-    if (p.t === 'ke') napKeId(p.id, sheetBody.querySelector('.ke-cho'));
+    if (p.t === 'ke') Array.prototype.forEach.call(sheetBody.querySelectorAll('.ke-cho'), function (c, k) { napKeId(p.ids[k], c); });
   }
   function drawStreets() {
     var lam = cache['lam-dong'], onSet = {};

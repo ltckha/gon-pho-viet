@@ -1,0 +1,76 @@
+{
+ "slug": "xua-rung-thong-canh-lua",
+ "ten_noi": "Rừng thông quanh Đà Lạt (chuyện chung, không gắn một chỗ; điểm ghim là nút 'Đà Lạt' trên OpenStreetMap, 369486906)",
+ "ten": "Rừng thông Lang Biang",
+ "ten_cu": "Réserves en forêts de Pins du Lang-Bian",
+ "loai": "chuyen_xua",
+ "tieu_de": "Giữ rừng thông, canh lửa đồi",
+ "cau_mo": "Hai bên đường toàn là thông. Rừng thông này còn tới giờ không phải tự nhiên mà có: hơn trăm năm trước đã có người lo giữ rừng, lo canh lửa.",
+ "bai_ke": "Bà con mình ơi, nhắc Đà Lạt là nhắc rừng thông. Ngay từ hồi đầu, sách xưa đã tả: từ Đơn Dương lên Đà Lạt gần như đi suốt trong rừng thông. Còn lòng chảo Đà Lạt có một vành đồi thông vây quanh.\n\nMột ông làm nghề rừng về sau kể lại: đầu năm 1914, trên cao nguyên Lang Biang đã lập những khu rừng thông bảo tồn đầu tiên. Rừng có hai thứ thông, thông ba lá và thông hai lá. Ông còn kể một chuyện lạ: ở Đà Lạt, chính ông thấy cây thông ba lá trổ chùm năm lá, có lần tới bảy lá.\n\nGiữ rừng thì phải có người. Từ những năm 1920, Đà Lạt đã có hạt kiểm lâm riêng, có ông kiểm lâm chính ở hẳn trên này.\n\nCái lo lớn nhất là lửa. Đầu những năm 1930, một người làm kiểm lâm viết: rừng thông Lang Biang cứ ít năm lại bị lửa quét qua, thiệt hại lớn. Đồi cỏ quanh Đà Lạt hồi xưa năm nào cũng cháy.\n\nRồi tỉnh lập cả một cách chống lửa: có trạm canh, có chòi cao để nhìn xa, có tín hiệu báo cháy. Ông làm nghề rừng kể kết quả tốt hơn cả mong đợi. Một bài khác còn kể học trò mấy trường trung học Đà Lạt đã từng chạy đi dập lửa đồi.\n\nRừng thông từ Đơn Dương tới Đà Lạt cũng từng bị đốn lấy gỗ. Ông đề nghị nên lấy nhựa thông, đừng chỉ đốn cây.\n\nVậy đó bà con. Lần sau ngồi dưới gốc thông nghe gió, nhớ là rừng này đã có người canh lửa cho nó từ hơn trăm năm trước.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Đoạn Dran – Đà Lạt đi phần lớn qua rừng thông; lòng chảo Đà Lạt có vành đai đồi thông bao quanh (Eberhardt 1914, tr. 22–24); bà Vassal (~1906) cũng tả đường mòn Dran lên cao nguyên đi giữa rừng thông thưa (Vassal 1910, tr. 211)",
+   "nguon": [
+    "https://archive.org/details/guidedelannam00eber",
+    "https://archive.org/details/onoffdutyinannam00vassiala"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "'Au début de 1914, furent créées les premières Réserves en forêts de Pins' — thông ba lá (Pinus khasya) và thông hai lá (Pinus merkusii) (bài nói 10/1/1938 của Guibier, in BAVH 1941, tr. 129) — 1 tài liệu → lời kể ghi 'một ông làm nghề rừng kể lại'",
+   "nguon": [
+    "https://archive.org/download/40BAVH/41_2BAVH.PDF#page=32"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Ở Đà Lạt tác giả thấy thông ba lá có cành ra chùm năm lá, có lần bảy lá (BAVH 1941, tr. 129) — 1 nguồn, lời người viết",
+   "nguon": [
+    "https://archive.org/download/40BAVH/41_2BAVH.PDF#page=32"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Đà Lạt có hạt kiểm lâm riêng, trưởng hạt Fernand Millet (Directory and Chronicle 1924, tr. 1150); kiểm lâm chính Millet ở Đà Lạt trong danh sách hội viên BAVH in 1925 (tr. 313)",
+   "nguon": [
+    "https://archive.org/details/chinadirectory1924",
+    "https://archive.org/download/40BAVH/INDEX1.PDF#page=278"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Rừng thông cao nguyên Lang Biang định kỳ bị lửa rừng quét qua, thiệt hại lớn (bài của Fangeaux, ngành kiểm lâm, BAVH 1931 tr. 236); đồi cỏ quanh Đà Lạt xưa năm nào cũng cháy (Guibier, BAVH 1941 tr. 130) — hai bài khác nhau trong cùng bộ tập san",
+   "nguon": [
+    "https://archive.org/download/40BAVH/31_12BVH.PDF#page=266",
+    "https://archive.org/download/40BAVH/41_2BAVH.PDF#page=33"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Tỉnh lập trạm canh, chòi cao, tín hiệu báo cháy; kết quả 'inespérés' (BAVH 1941 tr. 130) — 1 nguồn, lời người viết",
+   "nguon": [
+    "https://archive.org/download/40BAVH/41_2BAVH.PDF#page=33"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Học sinh các Lycée ở Đà Lạt đã từng đi dập lửa rừng (BAVH 1941 tr. 198) — 1 nguồn",
+   "nguon": [
+    "https://archive.org/download/40BAVH/41_2BAVH.PDF#page=107"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Rừng thông Dran – Đà Lạt từng được khai thác gỗ đều đặn; tác giả đề nghị lấy nhựa thông (BAVH 1941 tr. 130); bà Vassal kể chưa tới một năm sau chuyến thăm của Doumer đã đốn gỗ thông dựng nhà (Vassal 1910 tr. 233–234)",
+   "nguon": [
+    "https://archive.org/download/40BAVH/41_2BAVH.PDF#page=33",
+    "https://archive.org/details/onoffdutyinannam00vassiala"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.9402416,
+ "lon": 108.4375758,
+ "ngay_kiem": "2026-12-03",
+ "chua_chac": false
+}

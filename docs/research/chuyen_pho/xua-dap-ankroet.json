@@ -1,0 +1,101 @@
+{
+ "slug": "xua-dap-ankroet",
+ "ten_noi": "Đập thuỷ điện Ankroët (OpenStreetMap way 1153393257 'Đập thủy điện Ankroet'), phường Lang Biang – Đà Lạt",
+ "ten": "Đập thuỷ điện Ankroët",
+ "ten_cu": "Barrage d'Ankroët",
+ "loai": "chuyen_xua",
+ "tieu_de": "Con đập đá đẽo trên thác Ankroët",
+ "cau_mo": "Phía tây bắc Đà Lạt có thác Ankroët. Ngay phía trên thác là con đập đá xây từ thời ông bà mình, để làm ra điện cho phố núi.",
+ "bai_ke": "Bà con mình ơi, thác Ankroët là chỗ đi chơi của khách Đà Lạt từ rất sớm. Sách du lịch năm 1914 đã chỉ đường ra thác, cách phố chừng mười sáu cây số.\n\nNgười ta cũng sớm để ý sức nước ở đây. Đầu những năm 1920, báo Pháp đã tính con thác này làm ra được mấy ngàn mã lực.\n\nMà phải gần hai chục năm sau mới làm thật. Báo xưa kể điện Đà Lạt hồi đó chạy bằng máy dầu, không đủ cho thành phố đang lớn. Cuối năm 1942 công trình khởi công. Người ta đắp một con đập dài chừng trăm rưỡi mét ngay phía trên thác, nâng mặt nước lên cao thêm chừng mười mét. Nước chui qua một đường hầm khoét trong núi dài mấy trăm mét, rồi đổ xuống nhà máy phía dưới.\n\nNghe kể, đập xây bằng đá đẽo lấy ngay quanh đó, dùng rất ít xi măng, vì vật liệu hồi đó thiếu, chở lên núi lại khó. Báo năm ấy kể máy móc cũng không đặt được từ bên Tây, nên tua-bin với máy phát phải đi tìm ngay trong xứ, ngoài Bắc.\n\nĐể chở đá, chở máy, người ta mở luôn một con đường mới từ Đà Lạt ra Ankroët, ngắn hơn đường cũ gần chục cây số. Có tờ báo còn gọi đây là công trình thuỷ điện đầu tiên do nhà nước làm ở Đông Dương.\n\nÍt năm sau, để nhà máy có thêm nước, người ta làm thêm một hồ chứa phía trên. Đó là gốc của hồ Đankia, mà nhiều người quen gọi là Suối Vàng.\n\nVậy đó bà con. Ánh đèn phố núi có một phần đi ra từ con thác mà hồi đầu người ta chỉ ghé ngắm cảnh.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Thác Ankroët cách Đà Lạt 16 km là điểm đi chơi được sách du lịch 1914 giới thiệu (Eberhardt, Guide de l'Annam, tr. 24; bản rút gọn trên Humazur); năm 1931 tập san BAVH kể cảnh đẹp quanh Đà Lạt trước tiên là thác Ankroët và thác Cam Ly (tr. 67)",
+   "nguon": [
+    "https://archive.org/details/guidedelannam00eber",
+    "https://humazur.univ-cotedazur.fr/s/humazur/item/26822",
+    "https://archive.org/download/40BAVH/31_12BVH.PDF#page=76"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Năm 1922 báo tính thác Ankroët cho được 2.700 mã lực (L'Éveil économique de l'Indochine 9/7/1922, PDF tr. 1) — 1 nguồn, kể chung 'mấy ngàn mã lực'",
+   "nguon": [
+    "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=1"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Nhà máy điện cũ của Đà Lạt chạy dầu, chỉ ~400 kW (La Volonté indochinoise 6/1/1943, PDF tr. 3) — 1 nguồn → 'báo xưa kể'",
+   "nguon": [
+    "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=3"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Khởi công 10/1942 (R. Planté, Indochine n°138, 22/4/1943, Humazur); đập dài 150 m (Dépêche d'Indochine 30/5/1942: dài 150 m, cao 10 m; Planté 1943: đập vòm 150 m); nâng mặt nước 10 m phía trên thác (Volonté indochinoise 6/1/1943)",
+   "nguon": [
+    "https://humazur.univ-cotedazur.fr/s/humazur/item/29874",
+    "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=2",
+    "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=3"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Hầm dẫn nước: 600 m (Dépêche 1942) hay 510 m (Planté 1943) — số lệch → kể 'mấy trăm mét'; nhà máy ở cuối hầm, dưới thác",
+   "nguon": [
+    "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=2",
+    "https://humazur.univ-cotedazur.fr/s/humazur/item/29874"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Đập xây bằng đá đẽo lấy gần đó, ít bê tông vì thiếu vật liệu, khó chở — chú thích ảnh ANOM của entreprises-coloniales.fr (PDF tr. 6), 1 nguồn → 'nghe kể'",
+   "nguon": [
+    "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=6"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Không nhập được máy từ ngoài, tua-bin và máy phát phải tìm ngay ở Bắc Kỳ (Indochine, hebdomadaire illustré 20/7/1944, PDF tr. 5) — 1 nguồn → 'báo năm ấy kể'; bỏ chữ 'thời chiến' cho khỏi chuyện quân sự",
+   "nguon": [
+    "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=5"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Đường mới Đà Lạt – Ankroët để chở vật liệu xây đập, nhà máy: ngắn hơn đường cũ 8 km (Tràng An báo 25/7/1942), 20 km còn 11 km (Volonté 1943), còn 12 km (Planté 1943) → kể 'ngắn hơn gần chục cây số'",
+   "nguon": [
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19420725.2.9",
+    "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=3",
+    "https://humazur.univ-cotedazur.fr/s/humazur/item/29874"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "'Công trình đầu tiên do nhà nước làm để dùng than trắng (thuỷ điện) ở Đông Dương' (La Volonté indochinoise 17/5/1943) — 1 bài → 'có tờ báo còn gọi'",
+   "nguon": [
+    "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=3"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Cuối 1948 bắt đầu làm hồ chứa phụ Đankia để nâng công suất Ankroët (Climats 5/1/1949, PDF tr. 8) — gốc của hồ Đankia – Suối Vàng; tên Suối Vàng của hồ là cách gọi nay (OpenStreetMap có công viên 'Suối vàng' cạnh đập)",
+   "nguon": [
+    "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=8",
+    "https://www.openstreetmap.org/node/11918260737"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Năm 1944 báo Sài Gòn đưa tin nhà máy điện chạy bằng sức nước ở Ankroët đang làm (Sài Gòn 6/3/1944) — khớp tiến độ, không đưa vào lời kể (tin đi kèm chuyến thăm của Toàn quyền)",
+   "nguon": [
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19440306.2.1"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.9922735,
+ "lon": 108.3708109,
+ "ngay_kiem": "2026-12-03",
+ "chua_chac": false
+}

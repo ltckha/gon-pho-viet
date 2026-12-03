@@ -1,0 +1,61 @@
+{
+ "slug": "xua-khi-hau-so-do",
+ "ten_noi": "Đà Lạt và trạm đo thời tiết Đankia xưa (chuyện chung; điểm ghim là nút 'Đà Lạt' trên OpenStreetMap, 369486906)",
+ "ten": "Khí hậu Đà Lạt qua sổ đo xưa",
+ "ten_cu": "Station météorologique de Dankia",
+ "loai": "chuyen_xua",
+ "tieu_de": "Mùa xuân quanh năm có sổ đo",
+ "cau_mo": "Người ta hay nói Đà Lạt mùa xuân quanh năm. Câu đó không chỉ là lời khen: hơn trăm năm trước đã có người cầm nhiệt kế đo từng ngày.",
+ "bai_ke": "Bà con mình ơi, trước khi có phố, người Pháp đã đặt nhiệt kế, đặt thùng đo mưa trên cao nguyên này. Trạm đo đặt ở Đankia, dưới chân núi Lang Biang, chạy từ khoảng đầu năm 1898.\n\nMới đo được hơn một năm, một tạp chí địa lý bên Pháp đã đem số đo ra so: cao nguyên Lang Biang mát gần bằng mấy nơi nghỉ mát trên núi ở Ấn Độ, như Simla, Darjeeling. Nhiệt độ trung bình chừng mười tám độ, trong khi dưới Nha Trang chừng hai mươi sáu độ. Một bản báo cáo khác, viết sau mấy năm đo, kết luận: khí hậu trên này gần như miền Nam châu Âu.\n\nTrạm Đankia đo mưa liền hơn chục năm. Một luận án y khoa sau này tính ra: mỗi năm có chừng một trăm bốn mươi ngày mưa. Tháng Chín mưa nhiều nhất, còn tháng Chạp, tháng Giêng gần như khô ráo. Gió cũng theo mùa: nửa năm gió tây, mấy tháng cuối năm gió đông.\n\nLạnh nhất thì sao? Một cuốn sách về xứ Trung Kỳ ghi: có một ngày giữa tháng Giêng, nhiệt kế ở Đà Lạt xuống còn sáu độ. Còn nóng thì hiếm khi quá hai mươi lăm độ.\n\nCái mát ấy thành ra thước đo. Có ông kiểm lâm lên núi Bà Nà ngoài Đà Nẵng, gặp trời lạnh, viết rằng lạnh y như ở Lang Biang.\n\nVậy đó bà con. Câu mùa xuân quanh năm của Đà Lạt có từ những cuốn sổ đo nắng đo mưa hơn trăm năm trước.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Trạm khí tượng 'Dang-hia' (Đankia) chạy được 18 tháng tính tới 1899, tức từ khoảng đầu 1898 (Annales de géographie 1899, tr. 476); Doumer 1902 (tr. 113): trạm thí nghiệm lập 10/1897 có trạm đo thời tiết; luận án Nguyen-Van Nguyen 1932 dùng số đo mưa Đankia 1898–1911",
+   "nguon": [
+    "https://www.persee.fr/doc/geo_0003-4010_1899_num_8_42_6166",
+    "https://archive.org/details/situationdelind00doumgoog",
+    "https://archive.org/details/IA41547122_0020"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Số đo cho thấy Lang Biang gần bằng Simla, Darjeeling; bảng ghi Đankia ~18°C, Nha Trang ~26°C (Annales de géographie 1899) — bảng OCR bị xô, số đọc gần đúng; luận án 1932 ghi trung bình năm 18,32° (số đo 1898–1911) khớp 'chừng mười tám độ'",
+   "nguon": [
+    "https://www.persee.fr/doc/geo_0003-4010_1899_num_8_42_6166",
+    "https://archive.org/details/IA41547122_0020"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Bốn năm đo (nhiệt kế, khí áp kế, vũ lượng kế) cho thấy khí hậu Lang Biang gần như miền Nam châu Âu (Doumer 1902, tr. 113)",
+   "nguon": [
+    "https://archive.org/details/situationdelind00doumgoog"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Mưa Đankia 1898–1911: ~143 ngày mưa/năm; tháng 9 nhiều nhất, tháng 12–1 gần như khô (luận án 1932, tờ quét 33); gió tây tháng 5–10, gió đông tháng 11–2 (tờ quét 35) — 1 nguồn",
+   "nguon": [
+    "https://archive.org/details/IA41547122_0020"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Ở Đà Lạt nhiệt độ từng xuống 6°C ngày 15/1/1918, hiếm khi quá 25°C (BAVH 1931, tr. 43) — 1 nguồn; lời kể không nêu năm. (Luận án 1932 còn ghi thấp nhất −2° tháng Hai — lệch xa, không dùng)",
+   "nguon": [
+    "https://archive.org/download/40BAVH/31_12BVH.PDF#page=46"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Một kiểm lâm lên Bà Nà thấy lạnh 'như ở Lang Biang' (BAVH 1924, tr. 352)",
+   "nguon": [
+    "https://archive.org/download/40BAVH/24_4BAVH.PDF#page=63"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.9402416,
+ "lon": 108.4375758,
+ "ngay_kiem": "2026-12-03",
+ "chua_chac": false
+}

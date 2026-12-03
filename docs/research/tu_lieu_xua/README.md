@@ -10,7 +10,7 @@ Quy ước:
 - Bỏ các đoạn về quân sự, chính trị, tai nạn (theo yêu cầu).
 - Sách thời thuộc địa gọi người Thượng là "Moï", "savages" — từ miệt thị; diễn giải dùng "người Thượng", "người Lạch, Cơ Ho, Chil…".
 
-## 30 tài liệu đã đọc (323 dữ kiện)
+## 33 tài liệu đã đọc (447 dữ kiện)
 
 Đợt 03/12/2026 thêm 17 tệp (136 dữ kiện): 14 tập trích báo xưa của entreprises-coloniales.fr (`ec_*`) và 3 bài Persée (`persee_*`). Ở tệp `ec_*`, `trang` ghi "PDF tr. N · <tên báo, ngày gốc>" và có thêm `link_trang` (mở PDF đúng trang).
 

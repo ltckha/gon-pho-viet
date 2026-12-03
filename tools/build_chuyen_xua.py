@@ -153,7 +153,8 @@ def main():
     for f in sorted(__import__('glob').glob(os.path.join(ROOT, 'docs', 'research', '*', 'anh_da_cat.json'))):
         for x in json.load(open(f, encoding='utf-8')):
             if x.get('khong_ro_cho') or not os.path.exists(os.path.join(ROOT, x['tep'])): continue
-            n = next((m for m in noi if x.get('slug_pho') and m.get('slug_pho') == x['slug_pho']), None) or \
+            n = next((m for m in noi if x.get('noi_id') and m['id'] == x['noi_id']), None) or \
+                next((m for m in noi if x.get('slug_pho') and m.get('slug_pho') == x['slug_pho']), None) or \
                 next((m for m in noi if x.get('the_1963') and (m.get('the_1963') or {}).get('so') == str(x['the_1963'])), None)
             if not n: print('  ảnh chưa có nơi để gắn:', x['tep']); continue
             if any(a['tep'] == x['tep'] for a in n['anh']): continue

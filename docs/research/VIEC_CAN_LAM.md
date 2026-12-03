@@ -25,5 +25,5 @@ Cập nhật: 02/12/2026. ☑ xong · ◐ đang làm · ☐ chưa.
 ## Điểm hiện tại
 - ☑ Rà 67 điểm tham quan + 66 quán / món lâu năm (`ban_do_da_lat/hien_nay/du_lieu/attractions_now.json`, `food_drink_now.json`) (≥2 nguồn, ngày kiểm, toạ độ OpenStreetMap)
 - ☑ Rà lại hằng tháng: lịch tự chạy "Rà Bản đồ Đà Lạt hằng tháng" 9:32 ngày 1 mỗi tháng (giờ VN), đặt 03/12, lần đầu 01/01/2027
-- ☐ Cần người kiểm (ghi ở `docs/research/diem_hien_nay/GHI_CHU.md`): Nem nướng Bà Hùng chuyển chỗ?, Cung Tơ Chiều còn mở?, chùa Linh Quang địa chỉ, toạ độ ZooDoo
+- ◐ Cần người kiểm (`docs/research/diem_hien_nay/GHI_CHU.md`): Bà Hùng, Linh Quang đã tự kiểm 03/12; còn Cung Tơ Chiều còn mở?, cổng ZooDoo
 - ☑ Gắn điểm tham quan / ăn uống / chuyện lên bản đồ nay (chấm 🏞 🍜 📖, anh Kha 03/12 "đưa lên")

@@ -11077,7 +11077,21 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nghe_trong_rau_da_lat_1966_1st_logistics_command_msg_checks_food_weight_in_dalat.webp",
+     "nam": "03/10/1966",
+     "nam_so": "1966",
+     "thay_gi": "Cân bắp cải bằng đòn gánh và cân treo, bên mấy thúng bắp cải của nông dân quanh Đà Lạt, năm 1966 (ảnh Lục quân Mỹ, người Mỹ đứng cân là người mua cho hậu cần)",
+     "goc_chup": "",
+     "giay_phep": "Public domain (PD-USGov, ảnh Lục quân Mỹ)",
+     "trang": "https://commons.wikimedia.org/wiki/File:1st_Logistics_Command_MSG_checks_food_weight_in_Dalat.jpg",
+     "tac_gia": "SP5 Allan K. Holm (Lục quân Mỹ, NARA 111-CCV-221-CC36608)",
+     "co": "960×979",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "nghề Đà Lạt",
    "duong": null

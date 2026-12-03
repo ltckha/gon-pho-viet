@@ -1,7 +1,34 @@
 {
  "nguon": "Thông tin công khai trên web của tiệm (03/12/2026). Toạ độ: gần đúng trên đường Tăng Bạt Hổ theo OpenStreetMap (OSM chưa có số nhà 3C, 15E; đặt theo các số nhà lân cận đã có trên OSM). Không lấy từ Google Maps.",
  "muc": [
-  {"ten": "Hiệu giày Hải Nancy", "dac_trung": "Giày dép", "dia_chi": "15E Tăng Bạt Hổ, Xuân Hương – Đà Lạt", "lat": 11.94405, "lon": 108.43528, "sai_so_m": 50, "web": "https://giayhainancy.vn", "nguon": ["https://giayhainancy.vn/"], "ngay_kiem": "2026-12-03"},
-  {"ten": "Yen Handmade Leather", "dac_trung": "Đồ da thủ công", "dia_chi": "3C Tăng Bạt Hổ, Xuân Hương – Đà Lạt", "lat": 11.94392, "lon": 108.43510, "sai_so_m": 50, "web": "https://yenleather.com", "nguon": ["https://yenleather.com/", "https://giayhainancy.vn/"], "ngay_kiem": "2026-12-03"}
+  {
+   "ten": "Hiệu giày Hải Nancy",
+   "dac_trung": "Giày dép",
+   "dia_chi": "15E Tăng Bạt Hổ, Xuân Hương – Đà Lạt",
+   "lat": 11.94392,
+   "lon": 108.4351,
+   "sai_so_m": 20,
+   "web": "https://giayhainancy.vn",
+   "nguon": [
+    "https://giayhainancy.vn/"
+   ],
+   "ngay_kiem": "2026-12-03",
+   "vi_tri_ghi_chu": "Anh Kha chỉ chỗ 03/12/2026 (Hải Nancy: chỗ cũ của chấm Yen; Yen: lên đoạn đường Tăng Bạt Hổ song song phía trên). Toạ độ đặt trên đường OpenStreetMap."
+  },
+  {
+   "ten": "Yen Handmade Leather",
+   "dac_trung": "Đồ da thủ công",
+   "dia_chi": "3C Tăng Bạt Hổ, Xuân Hương – Đà Lạt",
+   "lat": 11.94411,
+   "lon": 108.43512,
+   "sai_so_m": 20,
+   "web": "https://yenleather.com",
+   "nguon": [
+    "https://yenleather.com/",
+    "https://giayhainancy.vn/"
+   ],
+   "ngay_kiem": "2026-12-03",
+   "vi_tri_ghi_chu": "Anh Kha chỉ chỗ 03/12/2026 (Hải Nancy: chỗ cũ của chấm Yen; Yen: lên đoạn đường Tăng Bạt Hổ song song phía trên). Toạ độ đặt trên đường OpenStreetMap."
+  }
  ]
 }

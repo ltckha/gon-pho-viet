@@ -401,6 +401,7 @@
     (P_DIEM || (P_DIEM = loadJSON('ban_do_da_lat/hien_nay/du_lieu/points_now.json').catch(function () { return { diem: [] }; }))).then(function (d) {
       if (layer !== lop || !pinsRoot.firstChild) return;
       var g0 = el('g', { 'class': 'diem-nay-lop' });
+      var g1 = el('g', { 'class': 'diem-nay-lop tren' });
       d.diem.forEach(function (p, i) {
         var g = el('g', { 'class': 'diem-nay an', transform: 'translate(' + px(p.lon).toFixed(4) + ' ' + py(p.lat).toFixed(4) + ')' });
         var inner = el('g', { 'data-dn': i });
@@ -408,9 +409,10 @@
         inner.appendChild(el('circle', { r: 11, 'class': 'dn-nen dn-' + p.t, 'data-dn': i }));
         inner.appendChild(el('text', { y: 4.5, 'class': 'dn-hinh', 'data-dn': i }, DIEM_HINH[p.t]));
         inner.setAttribute('transform', 'scale(' + (1 / view.s).toFixed(6) + ')');
-        g.appendChild(inner); g0.appendChild(g); diemNay.push(inner);
+        g.appendChild(inner); (p.t === 'mua' ? g1 : g0).appendChild(g); diemNay.push(inner);   // tiệm nhà nằm trên ghim, không bị che
       });
       pinsRoot.insertBefore(g0, pinsRoot.firstChild);   // dưới ghim phố
+      pinsRoot.appendChild(g1);
       queueLayout();
     });
   }

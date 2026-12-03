@@ -7,10 +7,11 @@
  "bai_ke": "Bà con mình biết không, ngày xưa có một tuyến xe lửa leo núi, chạy từ Tháp Chàm dưới đồng bằng lên tới Đà Lạt. Dài chừng tám mươi tư cây số, có đoạn phải gắn răng cưa cho tàu bám mà leo dốc. Năm 1932 thì tuyến này làm xong.\n\nTrên tuyến đó, Trại Mát là ga ngay trước ga Đà Lạt.\n\nRồi tuyến đường dài ấy ngưng chạy. Đường ray bị tháo gần hết. Chỉ còn lại một khúc ngắn chừng bảy cây số, nối ga Đà Lạt với ga Trại Mát.\n\nNghe kể từ năm 1991, khúc đường ray ngắn ấy được dùng để chạy tàu du lịch. Đi chừng nửa tiếng là tới Trại Mát. Tàu dừng một lúc cho khách đi bộ sang chùa, ra chợ, rồi đổi đầu máy quay về.\n\nChợ Trại Mát nằm cách nhà ga không xa, nên nhiều người chọn làm điểm dừng cuối: ngắm hàng hoa trái, uống ly cà phê, vẫn đủ gần để nghe còi tàu gọi về. Ban đêm, nhà kính trồng rau, trồng hoa quanh vùng bật đèn cho cây lớn. Nhìn xuống, cả thung lũng sáng lấp lánh.\n\nCòn vì sao chỗ này tên là Trại Mát? Có người kể xưa ở đây có trại nghỉ mát, có người kể là trại nghỉ của thợ làm đường. Tới giờ chưa có tài liệu nào ghi chắc, nên mình chỉ nghe cho biết.\n\nVậy đó bà con. Cả tuyến đường sắt dài ngày xưa, giờ chỉ còn bảy cây số. Mà bảy cây số ấy vẫn đủ để mình ngồi tàu, nghe tiếng bánh sắt, ngắm Đà Lạt chậm lại một chút.",
  "nguon_du_kien": [
   {
-   "du_kien": "Tuyến răng cưa Tháp Chàm – Đà Lạt dài khoảng 84 km, xong năm 1932",
+   "du_kien": "Tuyến răng cưa Tháp Chàm – Đà Lạt dài khoảng 84 km, xong năm 1932. Bổ sung 03/12: Les Annales coloniales 8/12/1932 ghi ngày 1/12/1932 thông đoạn cuối, toàn tuyến 84 km",
    "nguon": [
     "https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html",
-    "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t"
+    "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=45"
    ],
    "do_chac": "cao"
   },
@@ -63,6 +64,6 @@
    "do_chac": "chưa chắc"
   }
  ],
- "ngay_kiem": "2026-12-02",
+ "ngay_kiem": "2026-12-03",
  "chua_chac": false
 }

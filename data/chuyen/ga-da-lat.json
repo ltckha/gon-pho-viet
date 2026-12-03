@@ -3,23 +3,27 @@
  "ten_cu": [],
  "moc": [
   {
-   "nam": "1908",
-   "su_kien": "Khởi công tuyến đường sắt răng cưa Tháp Chàm – Đà Lạt (dài khoảng 84 km), ga Đà Lạt là ga cuối.",
+   "nam": "1904 – 1914 (bài nay: 1908)",
+   "su_kien": "Bắt đầu làm tuyến đường sắt răng cưa Tháp Chàm – Đà Lạt (dài khoảng 84 km), ga Đà Lạt là ga cuối. Báo xưa: năm 1904 chọn hướng Phan Rang – Dran; năm 1912 nền đoạn Tháp Chàm – Xóm Gòn đã đắp xong; tháng 7/1914 xong 40 km đầu tới chân núi. Các bài nay (VnExpress, Wikipedia) ghi khởi công năm 1908.",
    "nguon": [
     "https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html",
-    "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t"
+    "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=2",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=5",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=45"
    ],
    "mot_nguon": false,
-   "ghi_chu": "Wikipedia trang Ga Đà Lạt ghi tuyến xây 1908–1922; trang tuyến và VnExpress ghi xong 1932. Em không đưa năm xong tuyến vào đây."
+   "ghi_chu": "Ghi cả hai (soát 03/12/2026). Năm 1908: VnExpress 2024 ('khởi công năm 1908, hoàn thành năm 1932') và Wikipedia trang tuyến ('khởi công năm 1908 theo lệnh của toàn quyền Paul Doumer', không chú nguồn); Wikipedia trang Ga Đà Lạt ghi tuyến xây 1908–1922 ('theo một tư liệu lịch sử'). Báo xưa (tập trích trên entreprises-coloniales.fr, docs/research/tu_lieu_xua/ec_duong_sat_langbiang_1904_1938.json): La Dépêche coloniale 12/11/1904 — bỏ nhánh Tánh Linh – Di Linh, chọn hướng Phan Rang – Đò Hàn – Dran; La Dépêche coloniale 4/10/1912 — nền Tháp Chàm – Xóm Gòn đắp xong, cầu xong, chỉ thiếu ray; Les Annales coloniales 8/12/1932 — đoạn đầu 40 km xong 7/1914, công trình làm lại 1922–1925. Chưa thấy báo xưa nào ghi 1908; cũng chưa có tư liệu nói 1908 sai hẳn. Các đoạn sau (ngoài ga, chỉ ghi ở đây): Krongpha – Bellevue khánh thành 1/1927; Dran – Arbre-Broyé 8/1928."
   },
   {
    "nam": "1932",
    "su_kien": "Ngày 1/12/1932 tàu bắt đầu chạy thẳng lên tới Đà Lạt.",
    "nguon": [
-    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfY19321018.1.1"
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfY19321018.1.1",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=45"
    ],
-   "mot_nguon": true,
-   "ghi_chu": "Công luận báo số 2514 (18/10/1932, tr. 1), đã xem ảnh trang. Trước đây kho ghi 1932 là năm khởi công nhà ga (Nhân Dân, VnExpress, Wikipedia, VinWonders); báo xưa cho thấy 1932 là năm tàu lên tới, còn nhà ga 1936 mới mở thầu xây → các bài nay lệch với báo xưa."
+   "mot_nguon": false,
+   "ghi_chu": "Công luận báo số 2514 (18/10/1932, tr. 1), đã xem ảnh trang. Trước đây kho ghi 1932 là năm khởi công nhà ga (Nhân Dân, VnExpress, Wikipedia, VinWonders); báo xưa cho thấy 1932 là năm tàu lên tới, còn nhà ga 1936 mới mở thầu xây → các bài nay lệch với báo xưa. Bổ sung 03/12/2026: Les Annales coloniales 8/12/1932 ghi ngày 1/12/1932 thông đoạn cuối Arbre-Broyé – Đà Lạt, toàn tuyến 84 km, từ Sài Gòn lên Đà Lạt không phải đổi xe → 2 nguồn."
   },
   {
    "nam": "1936",
@@ -30,10 +34,11 @@
     "https://nhandan.vn/doc-dao-kien-truc-ga-da-lat-post968689.html",
     "https://vnexpress.net/nha-ga-xe-lua-co-nhat-dong-duong-o-da-lat-3824481.html",
     "https://vi.wikipedia.org/wiki/Ga_%C4%90%C3%A0_L%E1%BA%A1t",
-    "https://vinwonders.com/vi/wonderpedia/news/ga-xe-lua-da-lat/"
+    "https://vinwonders.com/vi/wonderpedia/news/ga-xe-lua-da-lat/",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=46"
    ],
    "mot_nguon": false,
-   "ghi_chu": "Mở thầu: Tràng An báo số 173 (14/11/1936, tr. 3), đã xem ảnh trang. Các bài nay (Nhân Dân, VnExpress, Wikipedia, VinWonders) ghi khởi công 1932 — lệch với báo xưa. Phân vai Reveron thiết kế / Moncet giám sát chỉ Nhân Dân nói rõ. Nhà thầu Võ Đình Dung, giá 200.000 franc: chỉ Wikipedia."
+   "ghi_chu": "Mở thầu: Tràng An báo số 173 (14/11/1936, tr. 3), đã xem ảnh trang. Các bài nay (Nhân Dân, VnExpress, Wikipedia, VinWonders) ghi khởi công 1932 — lệch với báo xưa. Phân vai Reveron thiết kế / Moncet giám sát chỉ Nhân Dân nói rõ. Nhà thầu Võ Đình Dung, giá 200.000 franc: chỉ Wikipedia. Bổ sung 03/12/2026: L'Avenir du Tonkin 4/9/1936 nói đã có mô hình nhà ga Đà Lạt tương lai."
   },
   {
    "nam": "1938",
@@ -43,10 +48,11 @@
     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381209.2.8",
     "https://nhandan.vn/doc-dao-kien-truc-ga-da-lat-post968689.html",
     "https://vi.wikipedia.org/wiki/Ga_%C4%90%C3%A0_L%E1%BA%A1t",
-    "https://vinwonders.com/vi/wonderpedia/news/ga-xe-lua-da-lat/"
+    "https://vinwonders.com/vi/wonderpedia/news/ga-xe-lua-da-lat/",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=55"
    ],
    "mot_nguon": false,
-   "ghi_chu": "Tràng An báo số 376 (29/11/1938, tr. 2) và số 379 (9/12/1938, tr. 2), đã xem ảnh trang. VnExpress 2018 ghi 'đưa vào sử dụng 4 năm sau' (tức khoảng 1936)."
+   "ghi_chu": "Tràng An báo số 376 (29/11/1938, tr. 2) và số 379 (9/12/1938, tr. 2), đã xem ảnh trang. VnExpress 2018 ghi 'đưa vào sử dụng 4 năm sau' (tức khoảng 1936). Bổ sung 03/12/2026: L'Avenir du Tonkin 2/12/1938 — cuối 11/1938 Khâm sứ Graffeuil khánh thành; mái ngói đỏ, gợi nhớ ga Deauville (Pháp); kiến trúc sư Công chánh Revéron và Moncet; sân ga có mái che bê tông."
   },
   {
    "nam": "1972",
@@ -185,7 +191,7 @@
    "mot_nguon": true
   }
  ],
- "ghi_chu": "1) Phường: nhà ga sát ranh Xuân Hương / Lâm Viên; bảng giá cũ ghi Quang Trung và Nguyễn Trãi (đoạn Yersin – ga) thuộc Phường 9 (→ Lâm Viên), còn mia/mytour ghi nhà ga Phường 10 (→ Xuân Hương), hai bài Nhân Dân 2026 ghi lệch nhau. 2) Năm xong nhà ga: 1938 (đa số, khớp Tràng An báo 11–12/1938) / khoảng 1936 (VnExpress 2018). Năm khởi công: các bài nay ghi 1932, nhưng báo xưa cho thấy 1932 là năm tàu lên tới Đà Lạt (Công luận báo 18/10/1932) và nhà ga mở thầu 21/11/1936 (Tràng An báo 14/11/1936). 3) Năm công nhận di tích: 2001 (Nhân Dân) / 2011 (VinWonders). 4) Giá vé vào ga lệch (10.000 / 5.000 đ), giá vé tàu các bài đều cũ (2018–2023) → không ghi. 5) Chưa có nguồn nào kể biệt thự đường sắt cạnh ga xây năm nào, cho ai ở.",
+ "ghi_chu": "1) Phường: nhà ga sát ranh Xuân Hương / Lâm Viên; bảng giá cũ ghi Quang Trung và Nguyễn Trãi (đoạn Yersin – ga) thuộc Phường 9 (→ Lâm Viên), còn mia/mytour ghi nhà ga Phường 10 (→ Xuân Hương), hai bài Nhân Dân 2026 ghi lệch nhau. 2) Năm xong nhà ga: 1938 (đa số, khớp Tràng An báo 11–12/1938) / khoảng 1936 (VnExpress 2018). Năm khởi công: các bài nay ghi 1932, nhưng báo xưa cho thấy 1932 là năm tàu lên tới Đà Lạt (Công luận báo 18/10/1932) và nhà ga mở thầu 21/11/1936 (Tràng An báo 14/11/1936). 3) Năm công nhận di tích: 2001 (Nhân Dân) / 2011 (VinWonders). 4) Giá vé vào ga lệch (10.000 / 5.000 đ), giá vé tàu các bài đều cũ (2018–2023) → không ghi. 5) Chưa có nguồn nào kể biệt thự đường sắt cạnh ga xây năm nào, cho ai ở. 6) Năm bắt đầu làm tuyến: các bài nay ghi 1908 (VnExpress, Wikipedia, không dẫn nguồn gốc); báo xưa cho các mốc 1904 (chọn hướng), 1912 (nền đắp xong), 7/1914 (40 km đầu) — ghi cả hai, soát 03/12/2026. Trang Trại Mát và Cầu Đất (data/chuyen/trai-mat.json, cau-dat.json) cũng ghi 1908, chưa sửa ở đợt này.",
  "ten_khac_khong_hien": [
   {
    "ten": "Ga hỏa xa Đà Lạt",

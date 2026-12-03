@@ -761,7 +761,7 @@
     {
      "tieu_de": "Ga đẹp nhất Đông Dương",
      "cau_mo": "Ngôi ga ba mái nhọn phía trước, hồi vừa xây xong, báo xưa đã gọi là ga đẹp nhất Đông Dương.",
-     "bai_ke": "Bà con mình ơi, tàu lên tới Đà Lạt từ đầu thập niên 1930, mà ngôi ga ba mái nhọn mình thấy hôm nay thì có sau đó mấy năm. Báo xưa còn ghi lại từng bước.\n\nTháng Mười Một năm 1936, Tràng An báo đăng một tin ngắn: sáng thứ Bảy 21 tháng 11, có hội đồng đấu giá \"làm nhà gare Dalat\". Giá dự tính chín mươi chín ngàn đồng bạc. Cùng phiên đó còn thầu một nhà phát thuốc cho nhà thương Đà Lạt, mười ba ngàn đồng. \n\nHai năm sau, cuối tháng 11 năm 1938, cũng tờ báo ấy viết: \"Nhà Ga Dalat vừa mới cất xong là một cái Ga đẹp nhất trong cõi Đông-dương\". Báo ghi thêm: kiểu nhà do kiến trúc sư Revéron \"chính tay\" vẽ lấy.\n\nMười ngày sau, báo đưa tin: trong hạ tuần tháng 11, quan Khâm sứ đã khánh thành nhà ga, cùng hai cây cầu trên đường lên Đà Lạt là cầu Đa Nhim và cầu Krông Pha gần Bellevue.\n\nDịp đó nhiều người có công trong các công trình được thưởng huy chương. Trong danh sách có ông Moncet, chánh sở Kiến trúc ở Đà Lạt, kiến trúc sư Phạm Khánh Chu, và ông Võ Đình Dung, nhà thầu ở Đà Lạt. Nghe kể ông Dung chính là người thi công nhà ga.\n\nVậy đó bà con. Lần sau ghé ga, mình thử nhớ con số chín mươi chín ngàn đồng, và cái tên \"ga đẹp nhất Đông Dương\" báo xưa đã đặt cho nó.",
+     "bai_ke": "Bà con mình ơi, tàu lên tới Đà Lạt từ đầu thập niên 1930, mà ngôi ga ba mái nhọn mình thấy hôm nay thì có sau đó mấy năm. Báo xưa còn ghi lại từng bước.\n\nTháng Mười Một năm 1936, Tràng An báo đăng một tin ngắn: sáng thứ Bảy 21 tháng 11, có hội đồng đấu giá \"làm nhà gare Dalat\". Giá dự tính chín mươi chín ngàn đồng bạc. Cùng phiên đó còn thầu một nhà phát thuốc cho nhà thương Đà Lạt, mười ba ngàn đồng. \n\nHai năm sau, cuối tháng 11 năm 1938, cũng tờ báo ấy viết: \"Nhà Ga Dalat vừa mới cất xong là một cái Ga đẹp nhất trong cõi Đông-dương\". Báo ghi thêm: kiểu nhà do kiến trúc sư Revéron \"chính tay\" vẽ lấy. Một tờ báo Pháp cùng tuần thì tả mái ngói đỏ, nói nhà ga gợi nhớ ga Deauville, một thành phố biển bên Pháp.\n\nMười ngày sau, báo đưa tin: trong hạ tuần tháng 11, quan Khâm sứ đã khánh thành nhà ga, cùng hai cây cầu trên đường lên Đà Lạt là cầu Đa Nhim và cầu Krông Pha gần Bellevue.\n\nDịp đó nhiều người có công trong các công trình được thưởng huy chương. Trong danh sách có ông Moncet, chánh sở Kiến trúc ở Đà Lạt, kiến trúc sư Phạm Khánh Chu, và ông Võ Đình Dung, nhà thầu ở Đà Lạt. Nghe kể ông Dung chính là người thi công nhà ga.\n\nVậy đó bà con. Lần sau ghé ga, mình thử nhớ con số chín mươi chín ngàn đồng, và cái tên \"ga đẹp nhất Đông Dương\" báo xưa đã đặt cho nó.",
      "nguon": [
       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361114.1.3",
       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361114.2.10",
@@ -770,7 +770,9 @@
       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381209.1.2",
       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381209.2.8",
       "https://nhandan.vn/doc-dao-kien-truc-ga-da-lat-post968689.html",
-      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfY19321018.1.1"
+      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfY19321018.1.1",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=55",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=46"
      ],
      "nguon_du_kien": [
       {
@@ -810,28 +812,40 @@
         "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfY19321018.1.1"
        ],
        "do_chac": "cao"
+      },
+      {
+       "du_kien": "Báo Pháp L'Avenir du Tonkin 2/12/1938: cuối 11/1938 Khâm sứ Graffeuil khánh thành ga; mái ngói đỏ, gợi nhớ ga Deauville (Pháp); kiến trúc sư Công chánh Revéron và Moncet; sân ga có mái che bê tông. Tháng 8–9/1936 đã có mô hình nhà ga (L'Avenir du Tonkin 4/9/1936). Khớp Tràng An báo",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=55",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=46"
+       ],
+       "do_chac": "cao"
       }
      ],
-     "ngay_kiem": "2026-12-02",
+     "ngay_kiem": "2026-12-03",
      "chua_chac": false
     },
     {
      "tieu_de": "Ngủ một đêm trên tàu lên núi",
      "cau_mo": "Ngôi ga ba mái nhọn này từng đón những chuyến tàu chạy suốt đêm từ Sài Gòn lên, khách ngủ trên giường tàu, sáng ra đã tới Đà Lạt.",
-     "bai_ke": "Bà con mình ơi, ngôi ga ba mái nhọn này từng đón những chuyến tàu chạy suốt đêm từ Sài Gòn lên.\n\nTrước khi có đường sắt tới tận nơi, khách Sài Gòn muốn lên Đà Lạt nghỉ cuối tuần thì tối thứ Sáu đi tàu tới Phan Rang. Xuống ga đã có ô tô chờ sẵn, chạy thêm chừng ba tiếng qua đồi thông mới tới.\n\nRồi người ta làm khúc đường sắt leo núi, có đoạn gắn răng cưa. Một luận án thời đó viết rõ: tuyến này làm ra chỉ để khách dễ lên khu nghỉ mát trên cao nguyên. Tới năm 1932 thì tàu chạy được tới Đà Lạt.\n\nMột cuốn sách du lịch Đông Dương in năm 1938 kể: tuyến Tháp Chàm – Đà Lạt có tàu đêm chạy hằng ngày, có giường nằm. Sách vạch luôn lịch đi cho khách: chín giờ tối lên tàu ở Sài Gòn, ngủ một giấc trên giường tàu, tám giờ ba mươi ba sáng hôm sau là tới Đà Lạt.\n\nThử tưởng tượng mà coi. Tối còn ở Sài Gòn nóng hầm hập, sáng mở mắt ra đã thấy rừng thông, sương mù, trời se lạnh.\n\nNghe kể hồi đó mỗi ngày có hai đôi tàu chạy giữa Đà Lạt và Sài Gòn, khách lúc nào cũng đông.\n\nRồi tuyến đường dài ấy ngưng chạy. Bây giờ ở ga Đà Lạt chỉ còn tàu ngắn xuống Trại Mát. Mới đây người ta mở lại chuyến tàu đêm, mà chỉ chạy chừng bảy cây số.\n\nVậy đó bà con. Có một thời, người ta lên Đà Lạt bằng một giấc ngủ trên tàu.",
+     "bai_ke": "Bà con mình ơi, ngôi ga ba mái nhọn này từng đón những chuyến tàu chạy suốt đêm từ Sài Gòn lên.\n\nTrước khi có đường sắt tới tận nơi, khách Sài Gòn muốn lên Đà Lạt nghỉ cuối tuần thì tối thứ Sáu đi tàu tới Phan Rang. Xuống ga đã có ô tô chờ sẵn, chạy thêm chừng ba tiếng qua đồi thông mới tới.\n\nRồi người ta làm khúc đường sắt leo núi, có đoạn gắn răng cưa. Một luận án thời đó viết rõ: tuyến này làm ra chỉ để khách dễ lên khu nghỉ mát trên cao nguyên. Báo xưa kể tuyến làm từng khúc. Khúc răng cưa đầu tiên leo lên đèo Bellevue, nay là đèo Ngoạn Mục, khánh thành trước đó gần sáu năm. Tới ngày 1 tháng 12 năm 1932 thì tàu chạy được tới Đà Lạt.\n\nMột cuốn sách du lịch Đông Dương in năm 1938 kể: tuyến Tháp Chàm – Đà Lạt có tàu đêm chạy hằng ngày, có giường nằm. Sách vạch luôn lịch đi cho khách: chín giờ tối lên tàu ở Sài Gòn, ngủ một giấc trên giường tàu, tám giờ ba mươi ba sáng hôm sau là tới Đà Lạt.\n\nTối còn ở Sài Gòn nóng hầm hập, sáng mở mắt ra đã thấy rừng thông, sương mù, trời se lạnh.\n\nNghe kể hồi đó mỗi ngày có hai đôi tàu chạy giữa Đà Lạt và Sài Gòn, khách lúc nào cũng đông.\n\nRồi tuyến đường dài ấy ngưng chạy. Bây giờ ở ga Đà Lạt chỉ còn tàu ngắn xuống Trại Mát. Mới đây người ta mở lại chuyến tàu đêm, mà chỉ chạy chừng bảy cây số.\n\nVậy đó bà con. Có một thời, người ta lên Đà Lạt bằng một giấc ngủ trên tàu.",
      "nguon": [
       "https://archive.org/details/chinadirectory1924",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=19",
       "https://archive.org/details/IA41551810_0055",
       "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t",
       "https://archive.org/details/IA41547122_0020",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=22",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=45",
       "https://archive.org/details/ldpd_6345193_000",
       "https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html"
      ],
      "nguon_du_kien": [
       {
-       "du_kien": "Khoảng 1923 có 'chuyến tàu cuối tuần' tối thứ Sáu từ Sài Gòn tới ga Phan Rang, ô tô chờ sẵn, chạy ~3 tiếng qua đồi thông tới Đà Lạt [Directory and Chronicle 1924, mục Indo-China, tờ quét 1184]",
+       "du_kien": "Khoảng 1923 có 'chuyến tàu cuối tuần' tối thứ Sáu từ Sài Gòn tới ga Phan Rang, ô tô chờ sẵn, chạy ~3 tiếng qua đồi thông tới Đà Lạt [Directory and Chronicle 1924, mục Indo-China, tờ quét 1184]. Năm 1926 vẫn vậy: mỗi tuần một chuyến Sài Gòn – Đà Lạt, tàu tới Krongpha rồi đổi ô tô, đi thứ Sáu tới thứ Bảy, về Chủ nhật (L'Écho annamite 9/7/1926)",
        "nguon": [
-        "https://archive.org/details/chinadirectory1924"
+        "https://archive.org/details/chinadirectory1924",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=19"
        ],
        "do_chac": "vừa"
       },
@@ -843,10 +857,12 @@
        "do_chac": "vừa"
       },
       {
-       "du_kien": "Tuyến Tháp Chàm – Đà Lạt chính thức hoạt động năm 1932, dài 84 km, có 16 km răng cưa (vi.wikipedia); luận án 1932 ghi đường sắt Krông Pha – Đà Lạt 'gần xong' [Nguyen-Van Nguyen 1932, tờ quét 31]",
+       "du_kien": "Tuyến Tháp Chàm – Đà Lạt chính thức hoạt động năm 1932, dài 84 km, có 16 km răng cưa (vi.wikipedia); luận án 1932 ghi đường sắt Krông Pha – Đà Lạt 'gần xong' [Nguyen-Van Nguyen 1932, tờ quét 31]. Bổ sung 03/12: báo xưa ghi tuyến làm từng khúc — 1904 chọn hướng Phan Rang – Dran; 1912 nền đoạn Tháp Chàm – Xóm Gòn đắp xong; 40 km đầu xong 7/1914; khánh thành Krongpha – Bellevue 1/1927; Dran – Arbre-Broyé 8/1928; thông tới Đà Lạt 1/12/1932 (Les Annales coloniales 8/12/1932; khớp Công luận báo 18/10/1932). Các bài nay ghi khởi công 1908 (VnExpress, Wikipedia, không dẫn nguồn gốc)",
        "nguon": [
         "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t",
-        "https://archive.org/details/IA41547122_0020"
+        "https://archive.org/details/IA41547122_0020",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=22",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=45"
        ],
        "do_chac": "cao"
       },
@@ -879,7 +895,7 @@
        "do_chac": "vừa"
       }
      ],
-     "ngay_kiem": "2026-12-02",
+     "ngay_kiem": "2026-12-03",
      "chua_chac": false
     }
    ]
@@ -1194,22 +1210,50 @@
    "chuyen_ke": {
     "tieu_de": "Biệt thự ông triệu phú, chuyện kể nhầm",
     "cau_mo": "Trên đồi thông phía trước là Dinh I. Ngôi dinh này từng được kể sai cả chục năm, rồi mới được kể lại cho đúng.",
-    "bai_ke": "Bà con mình nghe chữ dinh, chắc nghĩ ngay tới vua chúa. Mà Dinh I ban đầu không phải nhà của vua đâu nha.\n\nKhoảng năm 1940, một ông triệu phú người Pháp tên Robert Clément Bourgery cho xây một ngôi biệt thự trên đồi thông này. Nhà kiểu Âu, chung quanh là rừng thông và vườn. Gần đó còn mấy căn nhà nhỏ cho người giúp việc ở.\n\nVề sau vua Bảo Đại mua lại cả khu. Mua năm nào thì sách báo ghi khác nhau, nên tụi em không nói năm.\n\nRồi tới chuyện vui. Nhiều năm trời, bảng thuyết minh trong dinh kể cho khách nghe rằng dinh xây sớm hơn cả chục năm. Còn hai căn nhà nhỏ thì được gắn tên là biệt thự Nam Phương, biệt thự Bảo Đại.\n\nTới năm 2018, mấy nhà nghiên cứu lên tiếng trên báo: không phải vậy đâu. Dinh xây khoảng năm 1940, không sớm hơn. Hai căn nhà nhỏ kia vốn là nhà của người giúp việc cho ông Bourgery. Nghe kể, vua Bảo Đại cũng ít khi lên Dinh I, mà thường nghỉ ở Dinh III. Bên quản lý dinh nhận là sai, gỡ mấy tấm bảng xuống.\n\nBà con thấy không, lịch sử đâu phải lúc nào cũng được kể đúng ngay từ đầu. Có khi phải có người chịu khó lục lại giấy tờ, chuyện mới được sửa cho thẳng.\n\nBây giờ Dinh I vẫn đứng đó giữa đồi thông. Và chuyện của nó giờ bắt đầu đúng chỗ: từ ngôi biệt thự của một ông triệu phú người Pháp.",
+    "bai_ke": "Bà con mình nghe chữ dinh, chắc nghĩ ngay tới vua chúa. Mà Dinh I ban đầu không phải nhà của vua đâu nha.\n\nMột ông triệu phú người Pháp tên Robert Clément Bourgery cho xây một ngôi biệt thự trên đồi thông này. Báo Pháp thời đó kể, khu đất vốn là một phần trại Cam Ly của ông O'Neill. Năm xây thì báo nay ghi khoảng năm 1940, còn có nguồn Pháp ghi sớm hơn vài năm. Nhà kiểu Âu, chung quanh là rừng thông và vườn. Gần đó còn mấy căn nhà nhỏ cho người giúp việc ở.\n\nVề sau vua Bảo Đại mua lại cả khu. Mua năm nào thì sách báo ghi khác nhau, nên tụi em không nói năm.\n\nRồi tới chuyện vui. Nhiều năm trời, bảng thuyết minh trong dinh kể cho khách nghe rằng dinh xây sớm hơn cả chục năm. Còn hai căn nhà nhỏ thì được gắn tên là biệt thự Nam Phương, biệt thự Bảo Đại.\n\nTới năm 2018, mấy nhà nghiên cứu lên tiếng trên báo: không phải vậy đâu. Dinh xây muộn hơn nhiều so với năm ghi trên bảng. Hai căn nhà nhỏ kia vốn là nhà của người giúp việc cho ông Bourgery. Nghe kể, vua Bảo Đại cũng ít khi lên Dinh I, mà thường nghỉ ở Dinh III. Bên quản lý dinh nhận là sai, gỡ mấy tấm bảng xuống.\n\nLịch sử đâu phải lúc nào cũng được kể đúng ngay từ đầu. Có khi phải có người chịu khó lục lại giấy tờ, chuyện mới được sửa cho thẳng.\n\nBây giờ Dinh I vẫn đứng đó giữa đồi thông. Và chuyện của nó giờ bắt đầu đúng chỗ: từ ngôi biệt thự của một ông triệu phú người Pháp.",
     "nguon": [
      "https://tuoitre.vn/dinh-i-va-nhung-thong-tin-sai-lech-20180926103022948.htm",
      "https://www.vietnamplus.vn/lam-dong-thao-go-vuong-mac-dua-dinh-1-da-lat-tro-lai-hoat-dong-post1131535.vnp",
      "https://baophapluat.vn/giac-ngu-cua-dinh-1-post529034.html",
+     "https://e.vnexpress.net/news/travel/places/da-lat-palace-of-vietnam-s-last-king-laden-with-history-3910666.html",
+     "https://localvietnam.com/lam-dong/dalat/bao-dai-palace-1-dalat/",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=1",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=10",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=4",
+     "docs/research/tu_lieu_xua/ec_dinh_1_bourgery_1928_1942.json",
      "https://vi.wikipedia.org/wiki/Dinh_I"
     ],
     "nguon_du_kien": [
      {
-      "du_kien": "Biệt thự xây khoảng 1940 cho Robert Clément Bourgery, triệu phú người Pháp",
+      "du_kien": "Biệt thự của ông Bourgery, triệu phú người Pháp. Tên: Tuổi Trẻ 2018, VnExpress International, localvietnam ghi 'Robert Clément Bourgery'; tập trích báo của entreprises-coloniales.fr chỉ ghi 'Clément Bourgery' (sinh 1872, kỹ sư, lập công ty điện Thiên Tân, Trung Quốc; localvietnam ghi 'nhà máy điện ở Thượng Hải'). Có thể 'Robert' là tên đầu ít dùng, cũng có thể do nguồn sau thêm vào → giữ 'Robert Clément Bourgery' như đa số nguồn, chưa chắc tên đầy đủ",
       "nguon": [
        "https://tuoitre.vn/dinh-i-va-nhung-thong-tin-sai-lech-20180926103022948.htm",
        "https://www.vietnamplus.vn/lam-dong-thao-go-vuong-mac-dua-dinh-1-da-lat-tro-lai-hoat-dong-post1131535.vnp",
-       "https://baophapluat.vn/giac-ngu-cua-dinh-1-post529034.html"
+       "https://baophapluat.vn/giac-ngu-cua-dinh-1-post529034.html",
+       "https://e.vnexpress.net/news/travel/places/da-lat-palace-of-vietnam-s-last-king-laden-with-history-3910666.html",
+       "https://localvietnam.com/lam-dong/dalat/bao-dai-palace-1-dalat/",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=1"
       ],
-      "do_chac": "cao"
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Năm xây lệch, ghi cả hai: khoảng 1940 (Tuổi Trẻ 2018 dẫn Nguyễn Đắc Xuân; VietnamPlus; Báo Pháp luật 'thập niên 1940') / 'có lẽ' 1933–1937 theo bản vẽ của Léonard, Veysseyre, Kruze (ghi chú của entreprises-coloniales.fr theo Sunny Le Galloudec, PDF tr. 10) / 'khoảng 1933' (VnExpress International). Bài kể không nêu năm 1933–1937 (giữ tối đa 2 mốc), chỉ nói 'có nguồn ghi sớm hơn vài năm'",
+      "nguon": [
+       "https://tuoitre.vn/dinh-i-va-nhung-thong-tin-sai-lech-20180926103022948.htm",
+       "https://www.vietnamplus.vn/lam-dong-thao-go-vuong-mac-dua-dinh-1-da-lat-tro-lai-hoat-dong-post1131535.vnp",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=10",
+       "https://e.vnexpress.net/news/travel/places/da-lat-palace-of-vietnam-s-last-king-laden-with-history-3910666.html"
+      ],
+      "do_chac": "chưa chắc"
+     },
+     {
+      "du_kien": "Đất Dinh I vốn là một phần trại Cam Ly của ông O'Neill: ông Bourgery để ý Đà Lạt từ 1928, nhận lại một phần đất trại (tiểu sử của entreprises-coloniales.fr, PDF tr. 1); tháng 3/1931 Toàn quyền Robin thăm 'khu Bourgery, do ông O'Neill gây dựng' (L'Éveil économique de l'Indochine 17/5/1931, PDF tr. 4)",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=1",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=4",
+       "docs/research/tu_lieu_xua/ec_dinh_1_bourgery_1928_1942.json"
+      ],
+      "do_chac": "vừa"
      },
      {
       "du_kien": "Bảo Đại mua lại khu dinh; năm lệch 1949 / cuối 1951 → không nêu năm",
@@ -1234,7 +1278,7 @@
       "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-03",
     "chua_chac": false
    },
    "anh": [
@@ -1599,13 +1643,14 @@
    "chuyen_ke": {
     "tieu_de": "Vắc xin cần trời mát Đà Lạt",
     "cau_mo": "Tòa nhà trắng có chân dung một ông bác sĩ trên mặt tiền kia là Viện Pasteur Đà Lạt. Nơi này lên Đà Lạt chỉ vì một lý do: trời ở đây mát.",
-    "bai_ke": "Bà con có biết vì sao người ta làm vắc xin trên Đà Lạt không? Câu trả lời đơn giản lắm: vì trời mát.\n\nHồi đó, vắc xin làm ở Sài Gòn, Nha Trang hay gặp khó. Trời nóng, trời ẩm, thuốc khó làm mà cũng khó giữ. Bác sĩ Yersin, người đi tìm ra cao nguyên Lang Biang, mới đề nghị lập một viện trên Đà Lạt. Lúc đó dịch tả đang hoành hành nhiều nơi, cần vắc xin lắm.\n\nThế là một tòa nhà được dựng lên ở đây. Đầu năm 1936, viện mở cửa. Phòng làm vắc xin của Viện Pasteur Sài Gòn được dời hẳn lên Đà Lạt, vì khí trời ở đây hợp hơn.\n\nBà con biết năm đầu làm được bao nhiêu không? Hơn ba triệu liều vắc xin. Phần lớn là vắc xin ngừa bệnh tả. Từ một thị trấn nhỏ trên núi, thuốc theo đường xe đi khắp nơi.\n\nBà con nhìn lên mặt tiền tòa nhà coi. Nhà hai tầng, gần như cân đối hai bên, đường nét gọn gàng. Ngay giữa có đắp nổi chân dung ông Louis Pasteur, nhà khoa học người Pháp mà viện mang tên. Phía trên là dòng chữ Viện Pasteur Việt Nam, Chi nhánh Đà Lạt. Quanh viện còn mấy căn biệt thự xưa, chỗ các bác sĩ ở ngày trước.\n\nGần trăm năm rồi, chỗ này vẫn làm vắc xin. Bây giờ là vắc xin thương hàn.\n\nVậy đó bà con. Cái lạnh Đà Lạt mà mình hay xuýt xoa, có thời là thứ quý giá để làm thuốc cứu người.",
+    "bai_ke": "Bà con có biết vì sao người ta làm vắc xin trên Đà Lạt không? Câu trả lời đơn giản lắm: vì trời mát.\n\nHồi đó, vắc xin làm ở Sài Gòn, Nha Trang hay gặp khó. Trời nóng, trời ẩm, thuốc khó làm mà cũng khó giữ. Bác sĩ Yersin, người đi tìm ra cao nguyên Lang Biang, mới đề nghị lập một viện trên Đà Lạt. Lúc đó dịch tả đang hoành hành nhiều nơi, cần vắc xin lắm.\n\nThế là một tòa nhà được dựng lên ở đây. Theo lời ông giám đốc đầu tiên, nhà xây mất hai năm, thêm một năm sắp đặt bên trong. Ngày đầu năm 1936, viện mở cửa. Phòng làm vắc xin của Viện Pasteur Sài Gòn được dời hẳn lên Đà Lạt, vì khí trời ở đây hợp hơn.\n\nBà con biết năm đầu làm được bao nhiêu không? Hơn ba triệu liều vắc xin. Phần lớn là vắc xin ngừa bệnh tả. Từ một thị trấn nhỏ trên núi, thuốc theo đường xe đi khắp nơi.\n\nBà con nhìn lên mặt tiền tòa nhà coi. Nhà hai tầng, gần như cân đối hai bên, đường nét gọn gàng. Ngay giữa có đắp nổi chân dung ông Louis Pasteur, nhà khoa học người Pháp mà viện mang tên. Phía trên là dòng chữ Viện Pasteur Việt Nam, Chi nhánh Đà Lạt. Quanh viện còn mấy căn biệt thự xưa, chỗ các bác sĩ ở ngày trước.\n\nGần trăm năm rồi, chỗ này vẫn làm vắc xin. Bây giờ là vắc xin thương hàn.\n\nVậy đó bà con. Cái lạnh Đà Lạt mà mình hay xuýt xoa, có thời là thứ quý giá để làm thuốc cứu người.",
     "nguon": [
      "https://www.entreprises-coloniales.fr/inde-indochine/Institut_Pasteur_Dalat.pdf",
      "https://baolamdong.vn/da-lat-nam-1937-tiep-theo-va-het-283844.html",
      "https://www.davac.com.vn/gioi-thieu/lich-su-hinh-thanh/",
      "https://thanhnien.vn/noi-tung-la-co-so-san-xuat-vac-xin-lon-nhat-dong-duong-185240914202442191.htm",
      "https://baolamdong.vn/vac-xin-tu-da-lat-289397.html",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Institut_Pasteur_Dalat.pdf#page=2",
      "https://vi.wikipedia.org/wiki/C%C3%B4ng_ty_V%E1%BA%AFc_xin_Pasteur_%C4%90%C3%A0_L%E1%BA%A1t",
      "https://en.wikipedia.org/wiki/Institut_Pasteur_de_Dalat"
     ],
@@ -1628,9 +1673,9 @@
       "do_chac": "cao"
      },
      {
-      "du_kien": "Viện mở cửa đầu năm 1936 (1/1/1936; EFEO ghi khánh thành 8/1936 → chỉ nói 'năm 1936'; năm xây lệch → không nêu)",
+      "du_kien": "Viện mở cửa ngày 1/1/1936. Năm xây lệch, ghi cả hai: bác sĩ giám đốc Souchard (L'Avenir du Tonkin 21/9/1936, PDF tr. 2) ghi xây 1933–1934 bằng tiền trợ cấp Phủ Toàn quyền, làm nội thất 1935, mở 1/1/1936; DAVAC, Wikipedia tiếng Việt ghi khởi công 1932, xong 6/1935; EFEO ghi khánh thành 8/1936. Bài kể theo lời ông Souchard ('xây hai năm, thêm một năm sắp đặt bên trong'), không nêu năm xây",
       "nguon": [
-       "https://www.entreprises-coloniales.fr/inde-indochine/Institut_Pasteur_Dalat.pdf",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Institut_Pasteur_Dalat.pdf#page=2",
        "https://vi.wikipedia.org/wiki/C%C3%B4ng_ty_V%E1%BA%AFc_xin_Pasteur_%C4%90%C3%A0_L%E1%BA%A1t",
        "https://www.davac.com.vn/gioi-thieu/lich-su-hinh-thanh/"
       ],
@@ -1662,7 +1707,7 @@
       "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-03",
     "chua_chac": false
    },
    "anh": [
@@ -2010,10 +2055,12 @@
    "chuyen_ke": {
     "tieu_de": "Hồi Đà Lạt chỉ mười mái tranh",
     "cau_mo": "Phố xá mình đang chạy ngang đây, hơn trăm năm trước chỉ có mấy mái nhà tranh. Em kể bà con nghe Đà Lạt hồi mới lọt lòng.",
-    "bai_ke": "Bà con mình ơi, nhìn phố xá đông vui bây giờ, khó mà tưởng tượng Đà Lạt hồi mới có trông ra sao. May là còn lời ghi của một người khách đi ngang.\n\nNăm 1908, có một ông dược sĩ người Pháp tên Duclaux cưỡi ngựa từ Hà Nội vô Sài Gòn, ghé qua Đà Lạt. Ông ghi lại: Đà Lạt có một nhà bưu điện đơn sơ, một khoảng đất làm chợ, và chừng tám, mười mái nhà tranh của người Việt. Khách tới thì nghỉ trong một căn nhà sàn bằng ván thô.\n\nRau xanh hồi đó hiếm lắm. Muốn ăn rau thì chờ bà con người Thượng mang tới, hoặc mấy anh lính tự cuốc đất trồng lấy mà ăn.\n\nÔng khách này cũng chê thẳng thừng. Ông viết, ở trong nhà gỗ, ngủ giường gỗ thì \"không hấp dẫn du khách chút nào\". Ngựa không có cỏ ăn, cám thì bán mắc. Trò vui chơi thì gần như không có gì. Ông còn nhắc tới nỗi lo cọp với chó rừng quanh đó.\n\nKhách sạn đầu tiên của Đà Lạt cũng ra đời trong mấy năm này. Ban đầu chỉ là một quán trọ bằng gỗ cho khách đi đường, sau thành khách sạn Hồ, tiếng Pháp là Hôtel du Lac.\n\nVậy mà chỉ mấy chục năm sau, chỗ mấy mái tranh ấy đã thành phố, có chợ, có nhà ga, có khách sạn lớn, có trường học.\n\nVậy đó bà con. Lần sau ngồi ăn tô canh rau nóng ở Đà Lạt, nhớ là có thời ở đây một bó rau xanh cũng phải chờ người ta mang tới.",
+    "bai_ke": "Bà con mình ơi, nhìn phố xá đông vui bây giờ, khó mà tưởng tượng Đà Lạt hồi mới có trông ra sao. May là còn lời ghi của một người khách đi ngang.\n\nNăm 1908, có một ông dược sĩ người Pháp tên Duclaux cưỡi ngựa từ Hà Nội vô Sài Gòn, ghé qua Đà Lạt. Ông ghi lại: Đà Lạt có một nhà bưu điện đơn sơ, một khoảng đất làm chợ, và chừng tám, mười mái nhà tranh của người Việt. Khách tới thì nghỉ trong một căn nhà sàn bằng ván thô.\n\nRau xanh hồi đó hiếm lắm. Muốn ăn rau thì chờ bà con người Thượng mang tới, hoặc mấy anh lính tự cuốc đất trồng lấy mà ăn.\n\nÔng khách này chê thẳng: ở trong nhà gỗ, ngủ giường gỗ thì \"không hấp dẫn du khách chút nào\". Ông còn nhắc tới nỗi lo cọp với chó rừng quanh đó.\n\nKhách sạn đầu tiên của Đà Lạt cũng ra đời trong mấy năm này. Báo nay kể ban đầu chỉ là một quán trọ bằng gỗ cho khách đi đường, sau thành khách sạn Hồ, tiếng Pháp là Hôtel du Lac. Còn một tờ báo Pháp thời trước lại kể khách sạn gỗ đầu tiên là của ông Desanti, tới lúc bị dỡ đã đứng chừng hai chục năm. Có phải cùng một nhà không thì chưa ai nói chắc.\n\nVậy mà chỉ mấy chục năm sau, chỗ mấy mái tranh ấy đã thành phố, có chợ, có nhà ga, có khách sạn lớn, có trường học.\n\nVậy đó bà con. Lần sau ngồi ăn tô canh rau nóng ở Đà Lạt, nhớ là có thời ở đây một bó rau xanh cũng phải chờ người ta mang tới.",
     "nguon": [
      "https://baolamdong.vn/da-lat-thua-ban-dau-283755.html",
-     "https://vi.wikipedia.org/wiki/L%E1%BB%8Bch_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t"
+     "https://vi.wikipedia.org/wiki/L%E1%BB%8Bch_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=4",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=12"
     ],
     "nguon_du_kien": [
      {
@@ -2031,22 +2078,24 @@
       "do_chac": "vừa"
      },
      {
-      "du_kien": "Lời chê: nhà gỗ, giường gỗ 'không hấp dẫn du khách chút nào'; không có cỏ cho ngựa, cám đắt; thiếu trò giải trí; lo cọp, chó rừng",
+      "du_kien": "Lời chê: nhà gỗ, giường gỗ 'không hấp dẫn du khách chút nào'; không có cỏ cho ngựa, cám đắt; thiếu trò giải trí; lo cọp, chó rừng. Từ 03/12 bài kể bỏ ý cỏ ngựa, cám, trò giải trí cho gọn",
       "nguon": [
        "https://baolamdong.vn/da-lat-thua-ban-dau-283755.html"
       ],
       "do_chac": "vừa"
      },
      {
-      "du_kien": "Khách sạn đầu tiên Hôtel du Lac, bằng gỗ, gốc là lữ quán cho khách vãng lai (năm lệch: Báo Lâm Đồng 1907, Wikipedia 1908–1910 → không nêu năm)",
+      "du_kien": "Khách sạn đầu tiên Hôtel du Lac, bằng gỗ, gốc là lữ quán cho khách vãng lai (năm lệch: Báo Lâm Đồng 1907, Wikipedia 1908–1910 → không nêu năm). Ghi cả hai: báo L'Impartial 13/6/1925 kể khách sạn gỗ của ông Desanti bị bắt dỡ 6/1925 'sau hai mươi năm' (tức có từ khoảng 1905), báo 1939 gọi đó là 'khách sạn đầu tiên ở Đà Lạt'; chưa rõ có phải cùng một nhà với Hôtel du Lac",
       "nguon": [
        "https://baolamdong.vn/da-lat-thua-ban-dau-283755.html",
-       "https://vi.wikipedia.org/wiki/L%E1%BB%8Bch_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t"
+       "https://vi.wikipedia.org/wiki/L%E1%BB%8Bch_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=4",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=12"
       ],
-      "do_chac": "cao"
+      "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-03",
     "chua_chac": false
    },
    "anh": []
@@ -2181,17 +2230,24 @@
    "chuyen_ke": {
     "tieu_de": "Hai khách sạn Pháp trên đại lộ Yersin",
     "cau_mo": "Xe mình đang chạy trên đường Trần Phú, ngay bên hồ Xuân Hương. Hai tòa khách sạn kiểu Pháp hai bên đường là chuyện của trăm năm trước đó bà con.",
-    "bai_ke": "Bà con mình ơi, con đường mình đang đi là Trần Phú. Thời Pháp, nó mang tên đại lộ Yersin, theo tên ông bác sĩ đã tìm ra cao nguyên Lâm Viên. Sau giải phóng, đường mới đổi tên thành Trần Phú.\n\nTrên con đường này có hai khách sạn Pháp, một lớn một nhỏ, đứng gần nhau gần trăm năm.\n\nKhách sạn lớn là Palace, nằm trên đồi nhìn xuống hồ. Năm 1916, người ta khởi công xây, tới đầu những năm 1920 thì mở cửa. Một cuốn sách du lịch năm 1938 ghi khách sạn có ba mươi tám phòng, mà có cả dàn nhạc, rạp chiếu phim, sân quần vợt, phòng khiêu vũ.\n\nNghe kể, một tờ báo Pháp hồi đó còn chọc rằng khách sạn xây gần xong mới biết phòng quay ra phía sau. Khách muốn ngắm cảnh phải ra đứng ở cửa sổ phòng tắm, thế là lại phải sửa. Chuyện này chỉ một nguồn kể, mình nghe cho vui.\n\nKhách sạn nhỏ là Du Parc, nằm phía dưới. Nó được xây làm khách sạn phụ, giá vừa phải, để đón khách khi Palace hết phòng. Nghe nói có thời hai khách sạn do cùng một người quản lý. Tới giờ, Du Parc vẫn còn chiếc thang máy khung sắt kiểu xưa, đứng ngoài nhìn thấy được.\n\nÔng anh ở trên đồi, ông em ở phía dưới. Một bên cho khách sang, một bên cho khách vừa túi tiền. Hai khách sạn nhìn nhau qua con đường, mà vẫn còn mở cửa đón khách.\n\nVậy đó bà con. Đi trên Trần Phú là đi ngang hai chương đầu của nghề khách sạn Đà Lạt.",
+    "bai_ke": "Bà con mình ơi, con đường mình đang đi là Trần Phú. Thời Pháp, nó mang tên đại lộ Yersin, theo tên ông bác sĩ đã tìm ra cao nguyên Lâm Viên. Sau giải phóng, đường mới đổi tên thành Trần Phú.\n\nTrên con đường này có hai khách sạn Pháp, một lớn một nhỏ, đứng gần nhau gần trăm năm.\n\nKhách sạn lớn là Palace, nằm trên đồi nhìn xuống hồ. Báo xưa kể, năm 1915 ông Toàn quyền quyết định xây, rồi bản vẽ bị sửa tới sửa lui. Tới đầu những năm 1920 khách sạn mới mở cửa, mà mở chưa được bao lâu đã phải đóng mấy tháng để sửa lớn. Một cuốn sách du lịch năm 1938 ghi khách sạn có ba mươi tám phòng, mà có cả dàn nhạc, rạp chiếu phim, sân quần vợt, phòng khiêu vũ.\n\nNghe kể, một tờ báo Pháp hồi đó còn chọc rằng khách sạn xây gần xong mới biết phòng quay ra phía sau. Khách muốn ngắm cảnh phải ra đứng ở cửa sổ phòng tắm, thế là lại phải sửa. Chuyện này chỉ một nhà báo kể, mình nghe cho vui.\n\nKhách sạn nhỏ là Du Parc, nằm phía dưới. Nó được xây làm khách sạn phụ, giá vừa phải, để đón khách khi Palace hết phòng. Báo xưa ghi có thời hai khách sạn do cùng một người quản lý. Tới giờ, Du Parc vẫn còn chiếc thang máy khung sắt kiểu xưa, đứng ngoài nhìn thấy được.\n\nÔng anh ở trên đồi, ông em ở phía dưới. Hai khách sạn nhìn nhau qua con đường, mà vẫn còn mở cửa đón khách.\n\nVậy đó bà con. Đi trên Trần Phú là đi ngang hai chương đầu của nghề khách sạn Đà Lạt.",
     "nguon": [
      "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
      "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
      "https://lamdong.gov.vn/sites/book/diachidalat/Phan4/c4-3.htm",
      "https://en.wikipedia.org/wiki/Dalat_Palace_Hotel",
      "https://www.sggp.org.vn/dalat-palace-heritage-hotel-tram-nam-noi-qua-khu-va-hien-dai-hoa-tron-duoc-gin-giu-post858558.html",
-     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=5",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=6",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=8",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=12",
+     "docs/research/tu_lieu_xua/ec_langbian_palace_1917_1943.json",
      "docs/research/tu_lieu_xua/glimpses_1938.json",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=9",
      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf",
      "https://www.fodors.com/world/asia/vietnam/the-south-central-coasts-and-highlands/hotels/reviews/du-parc-hotel-dalat-615069",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=29",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=32",
      "https://mia.vn/cam-nang-du-lich/du-parc-hotel-dalat-review-19738",
      "https://vi.wikipedia.org/wiki/L%E1%BB%8Bch_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
      "https://en.wikipedia.org/wiki/Alexandre_Yersin"
@@ -2207,26 +2263,32 @@
       "do_chac": "cao"
      },
      {
-      "du_kien": "Khách sạn Palace khởi công 1916; năm mở cửa các nguồn lệch (1921/1922/1923) nên chỉ nói 'đầu những năm 1920'",
+      "du_kien": "Palace: nguồn ghi lệch, ghi cả hai. Wikipedia, SGGP: khởi công 1916, mở cửa 1922. Báo xưa (qua entreprises-coloniales.fr): Toàn quyền Roume quyết định xây năm 1915 (L'Éveil économique 9/7/1922, PDF tr. 5); bản vẽ đầu tiên tháng 6/1916 bắt chước khách sạn Lutetia ở Paris, bị bác, vẽ lại (L'Éveil économique 19/11/1922, PDF tr. 8); khánh thành 'cuối mùa năm trước' tức 1921, đóng cửa sửa lớn 1/6–15/11/1922 vì ống thoát nước rỉ qua tường (9/7/1922, PDF tr. 6); mở lại ngày 1/2/1923 (Les Annales coloniales 23/3/1923, PDF tr. 12). Bài kể chỉ giữ năm 1915 và 'đầu những năm 1920'",
       "nguon": [
        "https://en.wikipedia.org/wiki/Dalat_Palace_Hotel",
        "https://www.sggp.org.vn/dalat-palace-heritage-hotel-tram-nam-noi-qua-khu-va-hien-dai-hoa-tron-duoc-gin-giu-post858558.html",
-       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf"
-      ],
-      "do_chac": "cao"
-     },
-     {
-      "du_kien": "Năm 1938 có 38 phòng (sách Glimpses of a great tourist country, tr. 64); có dàn nhạc, rạp chiếu phim, sân quần vợt, phòng khiêu vũ (Wikipedia). Sửa 02/12: trước ghi \"lúc mới mở\" nhưng sách xưa chỉ cho số phòng năm 1938; Sarraut (tr. 494) ghi năm 1922 hai khách sạn mở với tổng 60 phòng",
-      "nguon": [
-       "https://en.wikipedia.org/wiki/Dalat_Palace_Hotel",
-       "docs/research/tu_lieu_xua/glimpses_1938.json"
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=5",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=6",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=8",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=12",
+       "docs/research/tu_lieu_xua/ec_langbian_palace_1917_1943.json"
       ],
       "do_chac": "vừa"
      },
      {
-      "du_kien": "Báo L'Éveil économique (9/7/1922) kể khách sạn xây xong mới biết phòng quay ra phía sau, phải sửa",
+      "du_kien": "Năm 1938 có 38 phòng (sách Glimpses of a great tourist country, tr. 64); có dàn nhạc, rạp chiếu phim, sân quần vợt, phòng khiêu vũ (Wikipedia). Sửa 02/12: trước ghi \"lúc mới mở\" nhưng sách xưa chỉ cho số phòng năm 1938; Sarraut (tr. 494) ghi năm 1922 hai khách sạn mở với tổng 60 phòng. Bổ sung 03/12: số phòng mỗi năm một khác — 32 phòng (L'Éveil économique 9/7/1922; bài khác cùng năm ghi 35), 30 phòng (L'Avenir du Tonkin 22/6/1933), 38 phòng (Glimpses 1938) → bài giữ số 1938, nói rõ năm",
       "nguon": [
-       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf"
+       "https://en.wikipedia.org/wiki/Dalat_Palace_Hotel",
+       "docs/research/tu_lieu_xua/glimpses_1938.json",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=6"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Báo L'Éveil économique kể khách sạn xây gần xong mới biết phòng quay ra phía sau, phải sửa: bài 9/7/1922 và bài 19/11/1922 (PDF tr. 9: tháng 6/1920 Toàn quyền Long thấy khách sạn quay mặt vào rừng, ra lệnh đổi mặt sau thành mặt tiền). Hai bài cùng một nhà báo → bài kể vẫn nói 'chỉ một nhà báo kể'",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=5",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=9"
       ],
       "do_chac": "vừa"
      },
@@ -2239,9 +2301,11 @@
       "do_chac": "cao"
      },
      {
-      "du_kien": "Từ 1934 hai khách sạn do cùng ông Édouard Féraudy quản lý",
+      "du_kien": "Từ 1/1934 ông Édouard Féraudy lập công ty 'Société fermière des Hôtels du Langbian', trụ sở ở Langbian Palace, khai thác cả Palace và Du Parc (La Dépêche d'Indochine 31/1/1934, PDF tr. 29); quảng cáo 1934 ghi Féraudy quản lý Palace (Europe Asia 6/1934). Sửa 03/12: bỏ chữ 'nghe nói', thay bằng 'báo xưa ghi'",
       "nguon": [
-       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf"
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=29",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=32"
       ],
       "do_chac": "vừa"
      },
@@ -2261,7 +2325,7 @@
       "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-03",
     "chua_chac": false
    },
    "anh": [
@@ -4318,13 +4382,16 @@
    "chuyen_ke": {
     "tieu_de": "Con thác giữ tên một tù trưởng",
     "cau_mo": "Nghe tiếng nước chảy phía dưới kia không bà con? Đó là thác Cam Ly, con thác nằm cách trung tâm Đà Lạt chỉ chừng hai cây số.",
-    "bai_ke": "Bà con mình ơi, thác Cam Ly nằm cách trung tâm Đà Lạt chừng hai cây số thôi. Thác không cao, phần chính chừng mười mét, nước xô qua mấy phiến đá lớn.\n\nCái tên Cam Ly nghe như tiếng Việt, mà gốc của nó lại là chuyện của người bản địa, những người sống ở vùng này từ xưa.\n\nThuở trước, người Lạch, một nhóm của người Cơ Ho, gọi con thác là Liêng Tô Sra. Tương truyền ngày xưa ở đây có một vị tù trưởng tên K'Mly, có nhiều công với dân làng. Để nhớ ơn ông, bà con lấy tên ông đặt cho dòng suối. Về sau người Việt đọc trại đi, K'Mly thành Cam Ly. Lại có người giải thích theo chữ Hán: cam là ngọt, ly là thấm, Cam Ly là dòng suối nước ngọt. Cách nào đúng thì chưa ai dám chắc.\n\nNước thác đến từ chính trung tâm phố. Nước hồ Xuân Hương với mấy nhánh suối trong phố chảy về đây, gặp chỗ dốc, đá lớn, thế là thành thác.\n\nTừ đầu thế kỷ hai mươi, thác Cam Ly đã là chỗ dạo chơi quen thuộc của người Pháp và dân phố. Còn có ảnh chụp con thác từ khoảng năm 1925.\n\nPhải nói thật với bà con: mấy năm nay nước thác không còn trong như xưa, vì nước thải trong phố cũng đổ về đây. Người ta đang tìm cách làm sạch lại dòng suối.\n\nVậy đó bà con. Một con thác nhỏ mang tên một vị tù trưởng, gom nước của cả phố núi. Mong có ngày nước Cam Ly lại trong như hồi người xưa đặt tên.",
+    "bai_ke": "Bà con mình ơi, thác Cam Ly nằm cách trung tâm Đà Lạt chừng hai cây số thôi. Thác không cao, phần chính chừng mười mét, nước xô qua mấy phiến đá lớn.\n\nCái tên Cam Ly nghe như tiếng Việt, mà gốc lại là chuyện của người bản địa.\n\nThuở trước, người Lạch, một nhóm của người Cơ Ho, gọi con thác là Liêng Tô Sra. Tương truyền ngày xưa ở đây có một vị tù trưởng tên K'Mly, có nhiều công với dân làng. Để nhớ ơn ông, bà con lấy tên ông đặt cho dòng suối. Về sau người Việt đọc trại đi, K'Mly thành Cam Ly. Lại có người giải thích theo chữ Hán: cam là ngọt, ly là thấm, Cam Ly là dòng suối nước ngọt. Cách nào đúng thì chưa ai dám chắc.\n\nNước thác đến từ chính trung tâm phố. Nước hồ Xuân Hương với mấy nhánh suối trong phố chảy về đây, gặp chỗ dốc, đá lớn, thế là thành thác.\n\nTừ đầu thế kỷ hai mươi, thác Cam Ly đã là chỗ dạo chơi quen thuộc của người Pháp và dân phố. Còn có ảnh chụp con thác từ khoảng năm 1925. Báo Pháp cũng kể giữa những năm 1920, ông O'Neill đắp đập trên suối ngay phía dưới thác, lấy nước tưới một trại rau lớn.\n\nPhải nói thật với bà con: mấy năm nay nước thác không còn trong như xưa, vì nước thải trong phố cũng đổ về đây. Người ta đang tìm cách làm sạch lại dòng suối.\n\nVậy đó bà con. Một con thác nhỏ mang tên một vị tù trưởng, gom nước của cả phố núi. Mong có ngày nước Cam Ly lại trong như hồi người xưa đặt tên.",
     "nguon": [
      "https://vi.wikipedia.org/wiki/Th%C3%A1c_Cam_Ly",
      "https://vinwonders.com/en/wonderpedia/news/cam-ly-waterfall-da-lat/",
      "https://kienthuc.net.vn/di-san/kham-pha-ba-dia-diem-mang-ten-cam-ly-cuc-hot-cua-da-lat-1896885.html",
      "https://baolamdong.vn/tra-lai-su-trong-lanh-cho-thac-cam-ly-435065.html",
-     "https://www.muctimsonden.com/2026/11/cau-ong-ao-va-chuyen-hinh-thanh-ho-xuan.html"
+     "https://www.muctimsonden.com/2026/11/cau-ong-ao-va-chuyen-hinh-thanh-ho-xuan.html",
+     "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=2",
+     "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=5",
+     "docs/research/tu_lieu_xua/ec_trai_camly_oneill_1924_1942.json"
     ],
     "nguon_du_kien": [
      {
@@ -4387,9 +4454,18 @@
        "https://vi.wikipedia.org/wiki/Th%C3%A1c_Cam_Ly"
       ],
       "do_chac": "cao"
+     },
+     {
+      "du_kien": "Năm 1924 ông Jean O'Neill được phép đắp đập lấy nước suối Cam Ly tưới khu đất được cấp (nghị định 18/4/1924); năm 1925 ông xây đập trên suối Cam Ly 'phía dưới khu phố và dưới thác' để tưới một trại rau lớn (L'Éveil économique de l'Indochine 10/5/1925, PDF tr. 5). Bài kể nói 'giữa những năm 1920'",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=2",
+       "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=5",
+       "docs/research/tu_lieu_xua/ec_trai_camly_oneill_1924_1942.json"
+      ],
+      "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-03",
     "chua_chac": false
    },
    "anh": []
@@ -4985,6 +5061,7 @@
     "nguon": [
      "https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html",
      "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=45",
      "https://vi.wikipedia.org/wiki/Ga_Tr%E1%BA%A1i_M%C3%A1t",
      "https://vtcnews.vn/tai-nan-hy-huu-giua-tau-du-lich-co-o-da-lat-va-oto-con-ar1037422.html",
      "https://tuoitre.vn/tren-7km-duong-ray-539282.htm",
@@ -4995,10 +5072,11 @@
     ],
     "nguon_du_kien": [
      {
-      "du_kien": "Tuyến răng cưa Tháp Chàm – Đà Lạt dài khoảng 84 km, xong năm 1932",
+      "du_kien": "Tuyến răng cưa Tháp Chàm – Đà Lạt dài khoảng 84 km, xong năm 1932. Bổ sung 03/12: Les Annales coloniales 8/12/1932 ghi ngày 1/12/1932 thông đoạn cuối, toàn tuyến 84 km",
       "nguon": [
        "https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html",
-       "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t"
+       "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=45"
       ],
       "do_chac": "cao"
      },
@@ -5051,7 +5129,7 @@
       "do_chac": "chưa chắc"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-03",
     "chua_chac": false
    },
    "anh": [
@@ -6742,22 +6820,27 @@
    "chuyen_ke": {
     "tieu_de": "Mười hai bà sơ và Tu viện Chim",
     "cau_mo": "Trên đồi thông đường Huyền Trân Công Chúa là ngôi trường người Đà Lạt xưa gọi là Couvent des Oiseaux. Dịch ra nghe lạ lắm: Tu viện Chim đó bà con.",
-    "bai_ke": "Bà con mình ơi, ngôi trường trên đồi thông này có một cái tên rất lạ: Couvent des Oiseaux, dịch sát chữ là Tu viện Chim. Đó là tên người ta quen gọi dòng nữ tu mở trường. Tên chính thức của trường là Notre-Dame du Langbian, tức Đức Bà Lâm Viên.\n\nChuyện bắt đầu năm 1935. Một tờ báo Pháp thời đó đưa tin: theo chuyến tàu biển, có mười hai bà sơ của dòng này tới, và việc xây trường cho chừng một trăm học trò bắt đầu ngay. Nghe kể trường mở theo mong muốn của Hoàng hậu Nam Phương, vốn là học trò cũ của dòng này bên Paris.\n\nNăm sau trường khai giảng với hơn một trăm nữ sinh. Về sau lên tới mấy trăm em ở nội trú. Học trò là con gái các gia đình công chức Pháp và gia đình Việt khá giả. Mọi môn đều học bằng tiếng Pháp.\n\nBáo xưa còn ghi mấy chuyện vui. Cuối năm có hẳn một chuyến tàu hỏa riêng chở nữ sinh nội trú về Sài Gòn ăn lễ. Một cựu nữ sinh kể, trời lạnh nên má ai cũng hồng, mấy sơ tưởng học trò đánh phấn đi học nên rầy.\n\nBây giờ tòa nhà chính là Trường Phổ thông Dân tộc Nội trú của tỉnh. Học trò các dân tộc vẫn học trong tòa nhà xây từ hồi đó. Còn nhà nguyện của các sơ, mái nhọn, có lầu chuông nhỏ, vẫn đứng ngay bên cạnh.\n\nVậy đó bà con. Ngôi trường xưa dạy con nhà khá giả, nay thành mái nhà của học trò các dân tộc, mà cái tên Tu viện Chim thì người Đà Lạt vẫn nhớ.",
+    "bai_ke": "Bà con mình ơi, ngôi trường trên đồi thông này có một cái tên rất lạ: Couvent des Oiseaux, dịch sát chữ là Tu viện Chim. Đó là tên người ta quen gọi dòng nữ tu mở trường. Tên chính thức của trường là Notre-Dame du Langbian, tức Đức Bà Lâm Viên.\n\nChuyện bắt đầu năm 1935. Một tờ báo Pháp thời đó đưa tin: theo chuyến tàu biển, có mười hai bà sơ của dòng này tới, và việc xây trường cho chừng một trăm học trò bắt đầu ngay. Nghe kể trường mở theo mong muốn của Hoàng hậu Nam Phương, vốn là học trò cũ của dòng này bên Paris.\n\nNăm sau trường khai giảng. Sách nay ghi ngày đầu có hơn một trăm nữ sinh. Báo xưa thì ghi tới năm học thứ hai mới đủ một trăm em, trong đó ba chục em người Việt. Vài năm sau đã hơn hai trăm em, về sau lên tới mấy trăm. Học trò là con gái các gia đình công chức Pháp và gia đình Việt khá giả.\n\nBáo xưa còn ghi mấy chuyện vui. Cuối năm có hẳn một chuyến tàu hỏa riêng chở nữ sinh nội trú về Sài Gòn ăn lễ. Một cựu nữ sinh kể, trời lạnh nên má ai cũng hồng, mấy sơ tưởng học trò đánh phấn đi học nên rầy.\n\nBây giờ tòa nhà chính là Trường Phổ thông Dân tộc Nội trú của tỉnh. Còn nhà nguyện của các sơ, mái nhọn, có lầu chuông nhỏ, vẫn đứng ngay bên cạnh.\n\nVậy đó bà con. Ngôi trường xưa dạy con nhà khá giả, nay thành mái nhà của học trò các dân tộc, mà cái tên Tu viện Chim thì người Đà Lạt vẫn nhớ.",
     "nguon": [
      "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Ph%E1%BB%95_th%C3%B4ng_D%C3%A2n_t%E1%BB%99c_N%E1%BB%99i_tr%C3%BA_L%C3%A2m_%C4%90%E1%BB%93ng",
      "https://www.cuucshuehn.net/Bai-viet/couvent-des-oiseaux-chiec-long-son-tren-doi-thong-da-lat-va-cuoc-hoan-chuyen-lang-tham-cua-lich-su-14206.html",
      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=6",
      "https://vietnamnet.vn/en/a-historic-monastery-in-dalat-E159672.html",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=2",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=4",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=10",
      "https://www.muctimsonden.com/2026/05/tim-lai-moi-tinh-toa-nang-yersin-lat-xua.html",
      "https://www.openstreetmap.org/way/542486117"
     ],
     "nguon_du_kien": [
      {
-      "du_kien": "Trường nữ Notre-Dame du Langbian, thường gọi Couvent des Oiseaux ('Tu viện Chim') theo tên quen gọi của dòng nữ tu",
+      "du_kien": "Trường nữ Notre-Dame du Langbian, thường gọi Couvent des Oiseaux ('Tu viện Chim') theo tên quen gọi của dòng nữ tu. Giấy tờ 1938 ghi tên chính thức 'Pensionnat Notre-Dame du Lang-bian' (L'Avenir du Tonkin 22/8/1938, PDF tr. 6)",
       "nguon": [
        "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Ph%E1%BB%95_th%C3%B4ng_D%C3%A2n_t%E1%BB%99c_N%E1%BB%99i_tr%C3%BA_L%C3%A2m_%C4%90%E1%BB%93ng",
        "https://www.cuucshuehn.net/Bai-viet/couvent-des-oiseaux-chiec-long-son-tren-doi-thong-da-lat-va-cuoc-hoan-chuyen-lang-tham-cua-lich-su-14206.html",
-       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf"
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=6"
       ],
       "do_chac": "cao"
      },
@@ -6770,18 +6853,20 @@
       "do_chac": "cao"
      },
      {
-      "du_kien": "Mở theo mong muốn/lời mời của Hoàng hậu Nam Phương, cựu học sinh của dòng ở Paris (Wikipedia, VietNamNet ghi 'reportedly' → giữ 'nghe kể')",
+      "du_kien": "Mở theo mong muốn/lời mời của Hoàng hậu Nam Phương, cựu học sinh của dòng ở Paris (Wikipedia, VietNamNet ghi 'reportedly' → giữ 'nghe kể'). Báo 1/1935 (L'Avenir du Tonkin 28/1/1935, PDF tr. 2) nhắc Hoàng hậu từng học trường của dòng — khớp ý cựu học sinh, còn ý 'theo mong muốn của Hoàng hậu' vẫn chưa có báo xưa",
       "nguon": [
        "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Ph%E1%BB%95_th%C3%B4ng_D%C3%A2n_t%E1%BB%99c_N%E1%BB%99i_tr%C3%BA_L%C3%A2m_%C4%90%E1%BB%93ng",
-       "https://vietnamnet.vn/en/a-historic-monastery-in-dalat-E159672.html"
+       "https://vietnamnet.vn/en/a-historic-monastery-in-dalat-E159672.html",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=2"
       ],
       "do_chac": "vừa"
      },
      {
-      "du_kien": "Khai giảng 26/10/1936 với 110 nữ sinh, sau lên tới 370 nữ sinh nội trú; con gái gia đình công chức Pháp và gia đình Việt khá giả; dạy bằng tiếng Pháp",
+      "du_kien": "Số nữ sinh, ghi cả hai: Wikipedia ghi khai giảng 26/10/1936 với 110 nữ sinh; báo xưa ghi năm học 1937–38 có 100 nữ sinh, trong đó 30 em người Việt, đơn bị từ chối gần bằng số được nhận (L'Avenir du Tonkin 12/10/1937, PDF tr. 4); 6/1942 có 240 nữ sinh, có lớp Triết (La Volonté indochinoise 11/6/1942, PDF tr. 10); về sau lên tới 370 nữ sinh nội trú (Wikipedia). Con gái gia đình công chức Pháp và gia đình Việt khá giả; dạy bằng tiếng Pháp",
       "nguon": [
        "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Ph%E1%BB%95_th%C3%B4ng_D%C3%A2n_t%E1%BB%99c_N%E1%BB%99i_tr%C3%BA_L%C3%A2m_%C4%90%E1%BB%93ng",
-       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf"
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=4",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=10"
       ],
       "do_chac": "cao"
      },
@@ -6816,7 +6901,7 @@
       "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-03",
     "chua_chac": false
    },
    "anh": [
@@ -10434,14 +10519,15 @@
    "chuyen_ke": {
     "tieu_de": "Đầm Ếch giữa hồ Xuân Hương",
     "cau_mo": "Sát bờ hồ Xuân Hương có một cái đảo nhỏ tròn, trên là nhà Thủy Tạ. Người Pháp năm xưa gọi chỗ này bằng một cái tên lạ hoắc: Đầm Ếch đó bà con.",
-    "bai_ke": "Bà con mình ơi, nhà Thủy Tạ nằm trên một cái đảo tròn nhỏ sát bờ hồ, có cây cầu bắc vô. Mà cái đảo đó không phải tự nhiên mà có.\n\nNgười ta kể, sau trận lũ năm 1932 làm vỡ đập, người Pháp làm lại hồ, đào quanh một khoảnh đất ven bờ thành cái đảo tròn, bắc cầu gỗ đi qua. Trên đảo, họ dựng một câu lạc bộ thể thao dưới nước. Nhà đặt trên những cây cột cắm xuống lòng hồ, dưới sàn để thuyền. Bên ngoài có cầu nhảy cho người ta thi bơi, thi nhảy xuống nước.\n\nNgười Pháp gọi chỗ này là La Grenouillère, nghĩa là Đầm Ếch. Báo Lâm Đồng kể, cái tên lấy theo một chỗ vui chơi nổi tiếng bên bờ sông Seine, ngoại ô Paris. Chỗ đó cũng có một hòn đảo nhỏ tròn, cuối tuần người Paris kéo ra bơi lội, chèo thuyền. Một người viết blog đoán, chắc người Pháp ở Đà Lạt làm cái đảo này cho đỡ nhớ quê. Còn người Việt mình thì gọi là Thủy Tạ, nghĩa là ngôi nhà trên mặt nước.\n\nBáo Tràng An năm 1938 còn in chương trình mấy ngày hội ở Đà Lạt, có mục tám giờ tối thắp đèn điện ở Grenouillère.\n\nHồi đó đây là câu lạc bộ riêng của người Pháp. Về sau Thủy Tạ thành chỗ giải khát, nhà hàng cho mọi người. Vì nằm trong danh thắng hồ Xuân Hương, tới giờ cái tên Thủy Tạ vẫn được giữ, không ai được đổi.\n\nVậy đó bà con. Một cái đảo đắp tay giữa hồ, mang tên Đầm Ếch theo kiểu Paris, mà người Đà Lạt chỉ gọi giản dị là Thủy Tạ.",
+    "bai_ke": "Bà con mình ơi, nhà Thủy Tạ nằm trên một cái đảo tròn nhỏ sát bờ hồ, có cây cầu bắc vô. Mà cái đảo đó không phải tự nhiên mà có.\n\nNgười ta kể, sau trận lũ năm 1932 làm vỡ đập, người Pháp làm lại hồ, đào quanh một khoảnh đất ven bờ thành cái đảo tròn, bắc cầu gỗ đi qua. Trên đảo, họ dựng một câu lạc bộ thể thao dưới nước. Nhà đặt trên những cây cột cắm xuống lòng hồ, dưới sàn để thuyền. Bên ngoài có cầu nhảy cho người ta thi bơi, thi nhảy xuống nước.\n\nNgười Pháp gọi chỗ này là La Grenouillère, nghĩa là Đầm Ếch. Báo Lâm Đồng kể, cái tên lấy theo một chỗ vui chơi nổi tiếng bên bờ sông Seine, ngoại ô Paris. Còn người Việt mình thì gọi là Thủy Tạ, nghĩa là ngôi nhà trên mặt nước.\n\nCó điều, dịp Tết năm sau trận lũ, một tờ báo Pháp đã mừng chuyện \"mở lại\" Grenouillère, chỗ bơi và nhảy cầu trên hồ. Nếu đúng là chỗ này thì nó có từ trước trận lũ, chưa ai nói chắc.\n\nBáo Tràng An năm 1938 còn in chương trình mấy ngày hội ở Đà Lạt, có mục tám giờ tối thắp đèn điện ở Grenouillère.\n\nHồi đó đây là câu lạc bộ riêng của người Pháp. Về sau Thủy Tạ thành chỗ giải khát, nhà hàng cho mọi người. Vì nằm trong danh thắng hồ Xuân Hương, tới giờ cái tên Thủy Tạ vẫn được giữ, không ai được đổi.\n\nVậy đó bà con. Một cái đảo đắp tay giữa hồ, mang tên Đầm Ếch theo kiểu Paris, mà người Đà Lạt chỉ gọi giản dị là Thủy Tạ.",
     "nguon": [
      "https://www.muctimsonden.com/2023/04/thuy-ta-lat.html",
      "https://baolamdong.vn/print/388586.html",
      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381202.2.11",
      "https://tuoitre.vn/khong-duoc-doi-ten-thuy-ta-o-ho-xuan-huong-nguoi-trung-thau-bo-coc-rut-lui-20231123100938959.htm",
      "https://tuoitre.vn/saigontimes/chuan-bi-dau-gia-nhieu-cong-trinh-noi-tieng-tai-da-lat-106906242.htm",
-     "https://www.openstreetmap.org/node/1150940211"
+     "https://www.openstreetmap.org/node/1150940211",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=10"
     ],
     "nguon_du_kien": [
      {
@@ -10481,9 +10567,16 @@
        "https://www.openstreetmap.org/node/1150940211"
       ],
       "do_chac": "cao"
+     },
+     {
+      "du_kien": "Ghi cả hai: blog, Báo Lâm Đồng kể đảo và câu lạc bộ làm sau trận lũ 1932; báo Les Annales coloniales 16/2/1933 lại mừng việc 'mở lại la Grenouillère' (chỗ bơi, nhảy cầu) dịp Tết 1933 — nếu đúng chỗ này thì Grenouillère có từ trước lũ. Báo không nói Grenouillère nằm chỗ nào trên hồ → bài kể giữ 'chưa ai nói chắc'",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=10"
+      ],
+      "do_chac": "chưa chắc"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-03",
     "chua_chac": false
    },
    "anh": [],
@@ -10583,32 +10676,39 @@
    "chuyen_ke": {
     "tieu_de": "Trường Adran và căn hầm bóng bàn",
     "cau_mo": "Chỗ này, bên khu rừng thông mà người xưa gọi là rừng Ái Ân, từng có trường Adran của các sư huynh dòng La San đó bà con.",
-    "bai_ke": "Bà con mình ơi, chỗ này trên bản đồ năm 1963 ghi: Trường Adran. Người Đà Lạt xưa gọi thân là trường Lasan Adran.\n\nNăm 1941, các sư huynh dòng La San mở trường bên khu rừng Ái Ân cũ. Sư huynh Emilien là người lập trường và làm hiệu trưởng đầu tiên. Lúc đầu trường dạy tiểu học, sau dạy lên tới trung học. Vốn là trường con trai, mãi sau này mới nhận thêm nữ sinh.\n\nCái tên Adran nghe lạ tai. Nó lấy từ chức của Giám mục Bá Đa Lộc, người Pháp. Ông được phong làm giám mục hiệu tòa Adran. Ở Sài Gòn cũng có một trường Adran của dòng La San.\n\nHọc trò ở xa thì ở nội trú, phòng ngủ chứa gần một trăm em. Một trang ghi chép của cựu học trò kể, có năm trường chừng trăm học trò mà hơn bảy chục em ở nội trú. Hoàng tử Bảo Long, con vua Bảo Đại, cũng từng học ở đây.\n\nMà dưới phòng ngủ nội trú là chỗ chơi. Có phòng bóng bàn, có hầm tập nhu đạo. Ngoài sân thì có bóng rổ, bóng chuyền, sân banh. Một cựu học trò kể, đội bóng bàn của trường hồi đó có mấy tay đánh khá nhất Đà Lạt.\n\nCòn ngôi trường cũ bây giờ dùng vào việc gì thì các nguồn ghi chưa khớp nhau. Có nguồn nói là trường tiểu học Lê Quý Đôn, có nguồn nói là trụ sở Sở Giáo dục.\n\nVậy đó bà con. Một ngôi trường nhỏ bên rừng thông, mang tên một chức giám mục xa xôi, mà tiếng bóng bàn dưới hầm thì học trò cũ nhớ hoài.",
+    "bai_ke": "Bà con mình ơi, chỗ này trên bản đồ năm 1963 ghi: Trường Adran. Người Đà Lạt xưa gọi thân là trường Lasan Adran.\n\nCuối tháng 9 năm 1941, các sư huynh dòng La San mở trường bên khu rừng Ái Ân cũ. Báo thời đó kể, lúc mới mở trường chưa tên Adran mà tên Sacré-Cœur, tức Thánh Tâm, vì hai cánh nhà dang ra như bức tượng Thánh Tâm, nhà nguyện ở giữa. Vài năm sau báo mới gọi trường Adran. Sư huynh Emilien là người lập trường và làm hiệu trưởng đầu tiên. Lúc đầu trường dạy tiểu học, sau lên tới trung học. Vốn là trường con trai, mãi sau mới nhận nữ sinh.\n\nCái tên Adran nghe lạ tai. Nó lấy từ chức của Giám mục Bá Đa Lộc, người Pháp. Ông được phong làm giám mục hiệu tòa Adran.\n\nHọc trò ở xa thì ở nội trú, phòng ngủ chứa gần một trăm em. Một trang ghi chép của cựu học trò kể, có năm trường chừng trăm học trò mà hơn bảy chục em ở nội trú. Hoàng tử Bảo Long, con vua Bảo Đại, cũng từng học ở đây.\n\nDưới phòng ngủ nội trú là phòng bóng bàn, hầm tập nhu đạo. Một cựu học trò kể, đội bóng bàn của trường hồi đó có mấy tay đánh khá nhất Đà Lạt.\n\nCòn ngôi trường cũ bây giờ dùng vào việc gì thì các nguồn ghi chưa khớp nhau. Có nguồn nói là trường tiểu học Lê Quý Đôn, có nguồn nói là trụ sở Sở Giáo dục.\n\nVậy đó bà con. Một ngôi trường nhỏ bên rừng thông, mang tên một chức giám mục xa xôi, mà tiếng bóng bàn dưới hầm thì học trò cũ nhớ hoài.",
     "nguon": [
      "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_d'Adran_%C4%90%C3%A0_L%E1%BA%A1t",
      "https://www.muctimsonden.com/2020/12/truong-lasan-adran-alat.html",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Sacre-Coeur-Dalat.pdf#page=1",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Sacre-Coeur-Dalat.pdf#page=3",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Sacre-Coeur-Dalat.pdf#page=9",
      "https://www.muctimsonden.com/2026/02/giao-duc-trai-gai-khac-nhau-tai-hoc-uong.html",
      "https://www.openstreetmap.org/way/1427440047"
     ],
     "nguon_du_kien": [
      {
-      "du_kien": "Năm 1941 các sư huynh dòng La San lập trường Adran bên rừng Ái Ân cũ; còn gọi Lasan Adran; dạy tiểu học rồi lên trung học",
+      "du_kien": "Năm 1941 các sư huynh dòng La San lập trường Adran bên rừng Ái Ân cũ; còn gọi Lasan Adran; dạy tiểu học rồi lên trung học. Bổ sung 03/12: báo La Dépêche d'Indochine 29/7/1941 ghi trường khai giảng cuối tháng 9/1941, tên đầu là 'Sacré-Cœur' (định gọi 'Collège d'Adran', rồi 'Val d'Adran'; chọn Sacré-Cœur vì hai cánh nhà dang ra như tượng Thánh Tâm ở Montmartre, nhà nguyện ở giữa); năm 1946 báo gọi 'École d'Adran (Le Sacré Cœur)'. Wikipedia, blog gọi trường Adran từ đầu → bài nói rõ cả hai",
       "nguon": [
        "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_d'Adran_%C4%90%C3%A0_L%E1%BA%A1t",
-       "https://www.muctimsonden.com/2020/12/truong-lasan-adran-alat.html"
+       "https://www.muctimsonden.com/2020/12/truong-lasan-adran-alat.html",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Sacre-Coeur-Dalat.pdf#page=1",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Sacre-Coeur-Dalat.pdf#page=3",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Sacre-Coeur-Dalat.pdf#page=9"
       ],
       "do_chac": "cao"
      },
      {
-      "du_kien": "Sư huynh Emilien lập trường, hiệu trưởng đầu tiên; năm học 1945–1946 có 102 học trò, 71 nội trú (theo blog chép lược sử cựu học sinh); vốn trường nam, sau mới nhận nữ sinh",
+      "du_kien": "Sư huynh Emilien lập trường, hiệu trưởng đầu tiên; năm học 1945–1946 có 102 học trò, 71 nội trú (theo blog chép lược sử cựu học sinh); vốn trường nam, sau mới nhận nữ sinh. Báo 29/7/1941 cũng nhắc sư huynh Émilien dẫn nhà báo xem công trường (PDF tr. 1)",
       "nguon": [
        "https://www.muctimsonden.com/2020/12/truong-lasan-adran-alat.html",
-       "https://www.muctimsonden.com/2026/02/giao-duc-trai-gai-khac-nhau-tai-hoc-uong.html"
+       "https://www.muctimsonden.com/2026/02/giao-duc-trai-gai-khac-nhau-tai-hoc-uong.html",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Sacre-Coeur-Dalat.pdf#page=1"
       ],
       "do_chac": "vừa"
      },
      {
-      "du_kien": "Tên trường theo chức Giám mục hiệu toà Adran của Bá Đa Lộc (Pigneau de Behaine); Sài Gòn cũng có trường d'Adran của dòng La San",
+      "du_kien": "Tên trường theo chức Giám mục hiệu toà Adran của Bá Đa Lộc (Pigneau de Behaine); Sài Gòn cũng có trường d'Adran của dòng La San. Từ 03/12 bài kể bỏ câu trường Adran ở Sài Gòn cho gọn",
       "nguon": [
        "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_d'Adran_%C4%90%C3%A0_L%E1%BA%A1t"
       ],
@@ -10646,7 +10746,7 @@
       "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-03",
     "chua_chac": false
    },
    "anh": [],
@@ -11503,10 +11603,13 @@
    "chuyen_ke": {
     "tieu_de": "Từ nhà trạm gỗ tới bốn khách sạn",
     "cau_mo": "Mấy ngọn đồi quanh hồ bây giờ đầy khách sạn. Hồi đầu, khách lên Đà Lạt có khi chẳng biết ngủ chỗ nào cho đàng hoàng.",
-    "bai_ke": "Bà con mình ơi, Đà Lạt bây giờ khách sạn nhiều không đếm xuể. Mà hồi đầu, khách lên tới nơi có khi chẳng biết ngủ chỗ nào cho đàng hoàng.\n\nBuổi đầu, chỗ nghỉ cho khách là một căn nhà trạm lớn bằng gỗ, người ta gọi là sala, dùng làm khách sạn. Sách xưa kể, ông chủ khách sạn dưới Phan Rang kiêm luôn khách sạn trên Đà Lạt.\n\nMấy năm sau, một ông khách Pháp đi ngang còn viết: dưới Di Linh đang dựng một khách sạn nhỏ, còn trên Đà Lạt người ta đang cố mở thêm một cái. Nghĩa là Đà Lạt khi ấy vẫn chưa có khách sạn ra hồn.\n\nPhải tới năm 1922, sách ghi Đà Lạt mở hai khách sạn, cộng lại sáu chục phòng, để người ta đem cả nhà lên ở dài ngày.\n\nRồi biệt thự, khách sạn mọc lên nhanh lắm. Tới năm 1938, một cuốn sách du lịch liệt kê bốn khách sạn ở Đà Lạt. Lớn nhất là khách sạn Du Parc, bảy chục phòng. Rồi tới Langbian Palace ba mươi tám phòng, Grand Hôtel ba chục phòng, và Hôtel d'Annam nhỏ xíu, mười hai phòng. Dưới đèo, gần Dran, còn có khách sạn Bellevue chỉ bốn phòng cho khách đi đường.\n\nHơn hai chục năm sau nữa, sách du lịch còn nhắc những nhà trọ nhỏ kiểu Âu, như La Savoisienne chỉ mười hai phòng mà nấu ăn ngon theo kiểu vùng núi Savoie bên Pháp.\n\nVậy đó bà con. Từ một căn nhà trạm bằng gỗ, chưa tới bốn chục năm, Đà Lạt đã thành nơi khách sạn nằm khắp các ngọn đồi.",
+    "bai_ke": "Bà con mình ơi, Đà Lạt bây giờ khách sạn nhiều không đếm xuể. Mà hồi đầu, khách lên tới nơi có khi chẳng biết ngủ chỗ nào cho đàng hoàng.\n\nBuổi đầu, chỗ nghỉ cho khách là một căn nhà trạm lớn bằng gỗ, người ta gọi là sala, dùng làm khách sạn. Báo xưa kể, ông Desanti, người Pháp, giữ một nhà trạm rồi mở luôn khách sạn đầu tiên: một dãy nhà gỗ dài, xe khách đỗ ngay trước cửa, trước sân trồng hoa hồng, cẩm chướng. Tới lúc bị bắt dỡ vì che mất tầm nhìn của khách sạn Palace, nó đã đứng chừng hai chục năm. Có báo nay lại ghi khách sạn đầu tiên tên Hôtel du Lac, mở muộn hơn vài năm. Mỗi nguồn ghi một kiểu, mình nghe cả hai.\n\nCòn một ông khách Pháp đi ngang ít năm sau lại viết: dưới Di Linh đang dựng một khách sạn nhỏ, còn trên Đà Lạt người ta đang cố mở thêm một cái. Nghĩa là Đà Lạt khi ấy vẫn chưa có khách sạn ra hồn.\n\nPhải tới năm 1922, sách ghi Đà Lạt mở hai khách sạn, cộng lại sáu chục phòng, để người ta đem cả nhà lên ở dài ngày.\n\nRồi biệt thự, khách sạn mọc lên nhanh lắm. Tới năm 1938, một cuốn sách du lịch liệt kê bốn khách sạn ở Đà Lạt. Lớn nhất là khách sạn Du Parc, bảy chục phòng. Rồi tới Langbian Palace ba mươi tám phòng, Grand Hôtel ba chục phòng, và Hôtel d'Annam nhỏ xíu, mười hai phòng.\n\nVậy đó bà con. Từ một căn nhà trạm bằng gỗ, chưa tới bốn chục năm, Đà Lạt đã thành nơi khách sạn nằm khắp các ngọn đồi.",
     "nguon": [
      "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf",
      "https://archive.org/details/guidedelannam00eber",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=4",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=12",
+     "docs/research/tu_lieu_xua/ec_grand_hotel_desanti_1920_1939.json",
      "https://archive.org/details/bnf-bpt6k6101537h",
      "https://archive.org/details/lamiseenvaleurde00sarr",
      "https://archive.org/details/IA41547122_0020",
@@ -11523,16 +11626,26 @@
       "do_chac": "cao"
      },
      {
-      "du_kien": "Chủ khách sạn Phan Rang cũng trông khách sạn Đà Lạt, giới thiệu khách chỗ thuê xe [Eberhardt 1914, tr. 21]",
+      "du_kien": "Chủ khách sạn Phan Rang cũng trông khách sạn Đà Lạt, giới thiệu khách chỗ thuê xe [Eberhardt 1914, tr. 21]. Từ 03/12 không còn kể trong bài (nhường chỗ chuyện Desanti), giữ làm tư liệu; chưa rõ ông chủ này có phải ông Desanti",
       "nguon": [
        "https://archive.org/details/guidedelannam00eber"
       ],
       "do_chac": "vừa"
      },
      {
-      "du_kien": "Khoảng 1910–1912: Di Linh đang dựng khách sạn nhỏ, Đà Lạt đang cố mở thêm một khách sạn [Rondet-Saint 1916, tr. 228]. (Báo Lâm Đồng / Wikipedia nói khách sạn đầu tiên Hôtel du Lac 1907 — vênh với lời này)",
+      "du_kien": "Ông Desanti giữ nhà trạm (bungalow) rồi khách sạn đầu tiên của Đà Lạt 'gần bốn mươi năm' (L'Avenir du Tonkin 11/5/1939, PDF tr. 12); khách sạn gỗ là một chalet dài, xe khách đỗ ngay trước, trước cửa vườn hoa hồng, cẩm chướng, violet; tới 6/1925 bị bắt dỡ vì che tầm nhìn của khách Palace (L'Impartial 13/6/1925, PDF tr. 4 — bài bênh Desanti). Chưa có nguồn thứ hai nói nhà trạm (sala) Eberhardt tả chính là nhà trạm của Desanti → bài kể chỉ nói 'giữ một nhà trạm'",
       "nguon": [
-       "https://archive.org/details/bnf-bpt6k6101537h"
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=4",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=12",
+       "docs/research/tu_lieu_xua/ec_grand_hotel_desanti_1920_1939.json"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Khoảng 1910–1912: Di Linh đang dựng khách sạn nhỏ, Đà Lạt đang cố mở thêm một khách sạn [Rondet-Saint 1916, tr. 228]. Ghi cả ba, các nguồn lệch nhau: (a) Báo Lâm Đồng / Wikipedia: khách sạn đầu tiên Hôtel du Lac 1907; (b) báo L'Impartial 13/6/1925: khách sạn gỗ của ông Desanti bị bắt dỡ 6/1925 'sau hai mươi năm', tức có từ khoảng 1905; (c) Rondet-Saint: khoảng 1911 Đà Lạt chưa có khách sạn ra hồn. Chưa rõ Hôtel du Lac và khách sạn Desanti có phải một",
+      "nguon": [
+       "https://archive.org/details/bnf-bpt6k6101537h",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=4"
       ],
       "do_chac": "vừa"
      },
@@ -11551,21 +11664,21 @@
       "do_chac": "vừa"
      },
      {
-      "du_kien": "Danh sách 1938: Langbian Palace 38 phòng, Hôtel d'Annam 12, Hôtel du Parc 70, Grand Hôtel de Dalat 30; Hôtel de Bellevue gần Dran 4 phòng [Glimpses 1938, tr. 64]",
+      "du_kien": "Danh sách 1938: Langbian Palace 38 phòng, Hôtel d'Annam 12, Hôtel du Parc 70, Grand Hôtel de Dalat 30; Hôtel de Bellevue gần Dran 4 phòng [Glimpses 1938, tr. 64]. Từ 03/12 bài kể bỏ câu Bellevue cho gọn",
       "nguon": [
        "https://archive.org/details/ldpd_6345193_000"
       ],
       "do_chac": "vừa"
      },
      {
-      "du_kien": "Năm 1961: nhà trọ La Savoisienne chỉ 12 phòng, nấu ăn theo kiểu vùng Savoie [Visit Fascinating Vietnam 1961, tr. 8 — bản quyền chưa rõ, chỉ diễn ý]",
+      "du_kien": "Năm 1961: nhà trọ La Savoisienne chỉ 12 phòng, nấu ăn theo kiểu vùng Savoie [Visit Fascinating Vietnam 1961, tr. 8 — bản quyền chưa rõ, chỉ diễn ý]. Từ 03/12 không còn kể trong bài (giữ độ dài), giữ làm tư liệu",
       "nguon": [
        "https://archive.org/details/VisitFascinatingVietnam"
       ],
       "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-03",
     "chua_chac": false
    },
    "anh": [],
@@ -11585,10 +11698,11 @@
    "chuyen_ke": {
     "tieu_de": "Thành phố đang xây, con nít má đỏ",
     "cau_mo": "Phố xá mình đang đi, đúng trăm năm trước còn ngổn ngang hố đất, lò gạch. Có một ông bác sĩ đã đi soi từng vũng nước ở đây.",
-    "bai_ke": "Bà con mình ơi, năm 1926 có một ông bác sĩ người Pháp lên Đà Lạt với một việc lạ: đi tìm lăng quăng, tìm muỗi, coi thành phố mới này có sợ bệnh sốt rét không. Nhờ vậy mình biết Đà Lạt năm ấy trông ra sao.\n\nÔng gọi Đà Lạt là một thành phố đang xây. Chỗ nào cũng đào đất, đắp đất, mở đường. Lò gạch có ở nhiều nơi. Thợ gạch đào đất làm gạch thành những cái hố rộng mà nông, mưa xuống là đọng nước. Đà Lạt cũng đã có nhà máy điện, nằm gần một con suối có bóng cây.\n\nNgười Âu ở hẳn trên này còn ít. Dân trong phố phần lớn là người Việt từ dưới xuôi lên. Có người lên làm thợ, rồi nông dân, người buôn bán tới ở luôn. Họ đi lại với miền biển, với Dran, Di Linh bằng xe khách, xe tải, đều đặn lắm.\n\nÔng thấy nhiều nhà trữ nước ăn trong lu có đậy nắp đàng hoàng. Ông ghé một ngôi trường có chừng sáu chục em nhỏ, sạch sẽ, quần áo tươm tất, má hồng hào. Ông viết, trẻ em Đà Lạt khỏe mạnh lạ thường, đi khắp Nam Trung Kỳ và Nam Kỳ chưa thấy ở đâu như vậy.\n\nCũng năm đó, có người đắp thêm một cái hồ mới cách phố chừng ba cây số về phía tây. Hồ đó nay là hồ nào thì chưa ai nói chắc.\n\nVậy đó bà con. Trăm năm trước, phố núi mình còn ngổn ngang gạch đất, mà đã nổi tiếng là nơi con nít mau lớn, má đỏ hây hây.",
+    "bai_ke": "Bà con mình ơi, năm 1926 có một ông bác sĩ người Pháp lên Đà Lạt với một việc lạ: đi tìm lăng quăng, tìm muỗi, coi thành phố mới này có sợ bệnh sốt rét không. Nhờ vậy mình biết Đà Lạt năm ấy trông ra sao.\n\nÔng gọi Đà Lạt là một thành phố đang xây. Chỗ nào cũng đào đất, đắp đất, mở đường. Lò gạch có ở nhiều nơi. Thợ gạch đào đất làm gạch thành những cái hố rộng mà nông, mưa xuống là đọng nước. Đà Lạt cũng đã có nhà máy điện, nằm gần một con suối có bóng cây.\n\nNgười Âu ở hẳn trên này còn ít. Dân trong phố phần lớn là người Việt từ dưới xuôi lên. Có người lên làm thợ, rồi nông dân, người buôn bán tới ở luôn. Họ đi lại với miền biển, với Dran, Di Linh bằng xe khách, xe tải, đều đặn lắm.\n\nÔng thấy nhiều nhà trữ nước ăn trong lu có đậy nắp đàng hoàng. Ông ghé một ngôi trường có chừng sáu chục em nhỏ, sạch sẽ, quần áo tươm tất, má hồng hào. Ông viết, trẻ em Đà Lạt khỏe mạnh lạ thường, đi khắp Nam Trung Kỳ và Nam Kỳ chưa thấy ở đâu như vậy.\n\nCũng năm đó, có người đắp thêm một cái hồ mới cách phố chừng ba cây số về phía tây. Nhiều khả năng đó là hồ của ông O'Neill, đắp đập chặn suối Cam Ly phía dưới thác để tưới trại rau. Còn hồ ấy nay ra sao thì chưa ai nói chắc.\n\nVậy đó bà con. Trăm năm trước, phố núi mình còn ngổn ngang gạch đất, mà đã nổi tiếng là nơi con nít mau lớn, má đỏ hây hây.",
     "nguon": [
      "https://archive.org/details/bulletin-de-la-societe-de-pathologie-exotique_1927_20_5",
      "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf",
+     "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=5",
      "https://archive.org/details/IA41547122_0020"
     ],
     "nguon_du_kien": [
@@ -11636,9 +11750,10 @@
       "do_chac": "vừa"
      },
      {
-      "du_kien": "Cuối 1926 tư nhân đắp hồ mới cách Đà Lạt ~3 km về phía tây (khu đất ông O'Neil) [Borel 1927, tr. 428]; hồ nào ngày nay chưa rõ",
+      "du_kien": "Cuối 1926 tư nhân đắp hồ mới cách Đà Lạt ~3 km về phía tây (khu đất ông O'Neil) [Borel 1927, tr. 428]; hồ nào ngày nay chưa rõ. Bổ sung 03/12: báo L'Éveil économique 10/5/1925 kể ông O'Neill xây đập trên suối Cam Ly phía dưới khu phố và dưới thác, tưới trại rau lớn; nối hồ Borel nhắc với đập này là suy ra (khớp tên O'Neil và hướng tây), chưa có nguồn nói thẳng",
       "nguon": [
-       "https://archive.org/details/bulletin-de-la-societe-de-pathologie-exotique_1927_20_5"
+       "https://archive.org/details/bulletin-de-la-societe-de-pathologie-exotique_1927_20_5",
+       "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=5"
       ],
       "do_chac": "chưa chắc"
      },
@@ -11651,7 +11766,7 @@
       "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-03",
     "chua_chac": false
    },
    "anh": [],
@@ -11671,7 +11786,7 @@
    "chuyen_ke": {
     "tieu_de": "Vườn dâu tây dưới chân núi",
     "cau_mo": "Phía chân núi Lang Biang có một vùng tên Đankia. Ở đó, hơn trăm năm trước, người ta trồng thử những luống rau, luống hoa xứ lạnh đầu tiên.",
-    "bai_ke": "Bà con mình ơi, dưới chân núi Lang Biang có một vùng tên Đankia. Có lúc người ta tính dựng khu nghỉ mát ngay ở đây. Sau chọn chỗ Đà Lạt bây giờ, còn Đankia thành trạm thử trồng trọt.\n\nTrạm lập từ cuối những năm 1890. Có một trạm đo mưa, đo nắng, và một vườn rau. Để thử coi cao nguyên trồng được gì, sau này nuôi cả khu nghỉ mát.\n\nChừng mười năm sau, có một bà khách ghé trạm rồi viết lại trong sách. Sách xưa kể: người trông trạm là một ông nhà nông từ miền Nam nước Pháp. Ruộng có yến mạch, lúa mạch, bắp cao gần đầu người, có cả mía. Vườn rau có đậu, cà rốt, xà lách, cà tím, mà trồng được quanh năm.\n\nLạ nhất là dâu tây. Bà khách ghi: chỗ khác ở Trung Kỳ nóng nực không có, vậy mà ở đây dâu tây mọc tốt, ngay trên sườn đồi trồng cả dứa với chuối.\n\nQuanh nhà thì trồng hoa hồng, cẩm chướng, thược dược, violet. Hoa xứ lạnh mọc ngay bên cây xứ nóng.\n\nÔng trưởng trạm còn đem bò cái, bò đực giống Bretagne từ Pháp sang, cho lai với bò ở đây. Chiều chiều, mấy đàn bò từ khắp các đồi kéo nhau về chuồng gần như cùng một lúc.\n\nMấy chục năm sau, rau, hoa, dâu tây thành cái tên của Đà Lạt. Mà nghe kể, việc trồng thử cây xứ lạnh trên cao nguyên đã bắt đầu từ cái trạm dưới chân núi này.\n\nVậy đó bà con. Vùng chân núi này từng là khu vườn thử của cả thành phố.",
+    "bai_ke": "Bà con mình ơi, dưới chân núi Lang Biang có một vùng tên Đankia. Có lúc người ta tính dựng khu nghỉ mát ngay ở đây. Sau chọn chỗ Đà Lạt bây giờ, còn Đankia thành trạm thử trồng trọt.\n\nTrạm lập từ cuối những năm 1890. Có một trạm đo mưa, đo nắng, và một vườn rau. Để thử coi cao nguyên trồng được gì, sau này nuôi cả khu nghỉ mát.\n\nChừng mười năm sau, có một bà khách ghé trạm rồi viết lại trong sách. Sách xưa kể: người trông trạm là một ông nhà nông từ miền Nam nước Pháp. Ruộng có yến mạch, lúa mạch, bắp cao gần đầu người, có cả mía. Vườn rau có đậu, cà rốt, xà lách, cà tím, mà trồng được quanh năm.\n\nLạ nhất là dâu tây. Bà khách ghi: chỗ khác ở Trung Kỳ nóng nực không có, vậy mà ở đây dâu tây mọc tốt, ngay trên sườn đồi trồng cả dứa với chuối.\n\nQuanh nhà trồng hoa hồng, cẩm chướng, thược dược, violet.\n\nÔng trưởng trạm còn đem bò cái, bò đực giống Bretagne từ Pháp sang, cho lai với bò ở đây. Chiều chiều, mấy đàn bò từ khắp các đồi kéo nhau về chuồng gần như cùng một lúc.\n\nHai chục năm sau, ông giám đốc trạm kể với báo: trạm trồng cẩm chướng, thược dược, lay ơn để bán, có hẳn một khu dâu tây, lại có cái máy búa nước đẩy nước lên đồi mà không tốn dầu.\n\nRồi rau, hoa, dâu tây thành cái tên của Đà Lạt. Mà nghe kể, việc trồng thử cây xứ lạnh trên cao nguyên đã bắt đầu từ cái trạm dưới chân núi này.\n\nVậy đó bà con. Vùng chân núi này từng là khu vườn thử của cả thành phố.",
     "nguon": [
      "https://en.wikipedia.org/wiki/Da_Lat",
      "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf",
@@ -11679,7 +11794,9 @@
      "https://baophapluat.vn/nha-nong-o-pho-post98016.html",
      "https://archive.org/details/onoffdutyinannam00vassiala",
      "https://archive.org/details/chinadirectory1924",
-     "https://archive.org/details/IA41547122_0020"
+     "https://archive.org/details/IA41547122_0020",
+     "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=9",
+     "https://www.persee.fr/doc/geo_0003-4010_1899_num_8_42_6166"
     ],
     "nguon_du_kien": [
      {
@@ -11754,9 +11871,17 @@
        "https://baophapluat.vn/nha-nong-o-pho-post98016.html"
       ],
       "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Năm 1927 giám đốc trạm Dulac kể: trạm Đankia trồng cẩm chướng, thược dược, lay ơn để bán; lối đi viền hồng, cẩm tú cầu; 2/3 ha dâu tây; ruộng cải xoong; máy 'búa nước' đẩy nước lên cao 30 m không tốn nhiên liệu (Saïgon républicain 16/6/1927, PDF tr. 9). Trạm khí tượng 'Dang-hia' chạy được 18 tháng tính tới 1899, tức từ khoảng đầu 1898 (Annales de géographie 1899, tr. 476) — khớp 'cuối những năm 1890'",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=9",
+       "https://www.persee.fr/doc/geo_0003-4010_1899_num_8_42_6166"
+      ],
+      "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-03",
     "chua_chac": false
    },
    "anh": [],

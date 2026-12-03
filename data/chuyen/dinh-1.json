@@ -3,11 +3,12 @@
  "ten_cu": [
   {
    "ten": "Domaine Bourgery",
-   "thoi_gian": "tên ban đầu của khu đất, khi còn là của Robert Clément Bourgery (khoảng 1940)",
-   "ghi_chu": "Tuổi Trẻ 2018 dẫn nhà nghiên cứu Nguyễn Đắc Xuân. Soát 26/11/2026: Tuổi Trẻ viết \"Domain Bourgerie\"; báo Pháp 1931 viết \"le domaine de M. Bourgery\" nên sửa chính tả. Vẫn chưa chắc là tên chính thức.",
+   "thoi_gian": "tên khu đất của ông Bourgery; báo Pháp gọi 'domaine Bourgery' từ 1931",
+   "ghi_chu": "Tuổi Trẻ 2018 dẫn nhà nghiên cứu Nguyễn Đắc Xuân. Soát 26/11/2026: Tuổi Trẻ viết \"Domain Bourgerie\"; báo Pháp 1931 viết \"le domaine de M. Bourgery\" nên sửa chính tả. Vẫn chưa chắc là tên chính thức. Soát 03/12/2026: L'Éveil économique 17/5/1931 gọi 'domaine Bourguerie [Bourgery], créé par feu M. O'Neill' — khu đất vốn là trại Cam Ly của O'Neill.",
    "nguon": [
     "https://tuoitre.vn/dinh-i-va-nhung-thong-tin-sai-lech-20180926103022948.htm",
-    "https://entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf"
+    "https://entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=4"
    ],
    "mot_nguon": false,
    "chua_chac": true
@@ -15,16 +16,28 @@
  ],
  "moc": [
   {
-   "nam": "1940",
-   "su_kien": "Xây biệt thự trên đồi thông cho Robert Clément Bourgery, triệu phú và viên chức người Pháp.",
+   "nam": "1928 – 1931",
+   "su_kien": "Ông Bourgery để ý Đà Lạt từ 1928, nhận lại một phần đất trại Cam Ly của ông O'Neill. Tháng 3/1931 Toàn quyền Robin tới thăm 'khu Bourgery, do ông O'Neill gây dựng'.",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=1",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=4"
+   ],
+   "mot_nguon": true,
+   "ghi_chu": "Năm 1928 theo tiểu sử do entreprises-coloniales.fr soạn (PDF tr. 1); chuyến thăm 3/1931 theo L'Éveil économique de l'Indochine 17/5/1931 (PDF tr. 4). Cùng một tập trích báo nên tính 1 nguồn. Thêm 03/12/2026."
+  },
+  {
+   "nam": "khoảng 1940 (hoặc 1933–1937)",
+   "su_kien": "Xây biệt thự trên đồi thông cho Robert Clément Bourgery (tư liệu Pháp ghi Clément Bourgery), triệu phú người Pháp. Năm xây lệch: báo nay ghi khoảng 1940; tư liệu Pháp ghi có lẽ 1933–1937.",
    "nguon": [
     "https://tuoitre.vn/dinh-i-va-nhung-thong-tin-sai-lech-20180926103022948.htm",
     "https://vi.wikipedia.org/wiki/Dinh_I",
     "https://www.vietnamplus.vn/lam-dong-thao-go-vuong-mac-dua-dinh-1-da-lat-tro-lai-hoat-dong-post1131535.vnp",
-    "https://baophapluat.vn/giac-ngu-cua-dinh-1-post529034.html"
+    "https://baophapluat.vn/giac-ngu-cua-dinh-1-post529034.html",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=10",
+    "https://e.vnexpress.net/news/travel/places/da-lat-palace-of-vietnam-s-last-king-laden-with-history-3910666.html"
    ],
    "mot_nguon": false,
-   "ghi_chu": "VietnamPlus ghi 'xây dựng từ năm 1940', Báo Pháp luật ghi 'thập niên 1940'. Bảng thuyết minh cũ và website dinhbaodai.com ghi 1929 → Nguyễn Đắc Xuân nói là nhầm (Tuổi Trẻ 2018). Nguồn lệch: tập trích báo 'Domaine Bourgery' trên entreprises-coloniales.fr (biên tập viên trang) ghi biệt thự 'có lẽ' xây 1933–1937 (KTS Léonard, Veysseyre, Kruze); bài La Volonté indochinoise 11/6/1942 trong tập ấy nói chủ mất mười năm gây dựng điền trang. Chưa đủ để đổi năm, chỉ ghi để đối chiếu."
+   "ghi_chu": "VietnamPlus ghi 'xây dựng từ năm 1940', Báo Pháp luật ghi 'thập niên 1940'. Bảng thuyết minh cũ và website dinhbaodai.com ghi 1929 → Nguyễn Đắc Xuân nói là nhầm (Tuổi Trẻ 2018). Ghi cả hai (soát 03/12/2026): ghi chú của entreprises-coloniales.fr (theo Sunny Le Galloudec, PDF tr. 10) viết 'La villa aurait été construite de 1933 à 1937' theo bản vẽ của Léonard, Veysseyre và Kruze, khu rộng 18 ha; VnExpress International ghi 'khoảng năm 1933'. Báo La Dépêche d'Indochine 11/6/1942 nói chủ bỏ mười năm gây dựng điền trang. Tên: Tuổi Trẻ, VnExpress International, localvietnam ghi 'Robert Clément Bourgery'; tiểu sử của entreprises-coloniales.fr (PDF tr. 1) ghi 'Clément Bourgery', sinh 1872, kỹ sư, lập công ty điện Thiên Tân (Trung Quốc) — có thể Robert là tên đầu ít dùng, giữ tên đầy đủ như đa số nguồn. Bỏ chữ 'viên chức' (chỉ localvietnam ghi; báo xưa ghi kỹ sư, chủ công ty điện)."
   },
   {
    "nam": "1949 hoặc cuối 1951",
@@ -156,7 +169,7 @@
     "https://tuoitre.vn/dinh-i-va-nhung-thong-tin-sai-lech-20180926103022948.htm"
    ],
    "mot_nguon": true,
-   "ghi_chu": "Nhiều trang du lịch về sau (mia 07/2026: 'tổng hành dinh 1949–1954'; Kiến Thức: 'tổng hành dinh Hoàng triều cương thổ') vẫn kể theo cách cũ."
+   "ghi_chu": "Nhiều trang du lịch về sau (mia 07/2026: 'tổng hành dinh 1949–1954'; Kiến Thức: 'tổng hành dinh Hoàng triều cương thổ') vẫn kể theo cách cũ. Soát 03/12/2026: năm 1940 là lời Nguyễn Đắc Xuân qua Tuổi Trẻ; tư liệu Pháp (entreprises-coloniales.fr) ghi có lẽ 1933–1937 — vẫn muộn hơn 1929 của bảng cũ."
   },
   {
    "tieu_de": "Đường hầm trong dinh",
@@ -191,7 +204,7 @@
   }
  ],
  "mon": [],
- "ghi_chu": "1) Năm Bảo Đại mua: 1949 (Wikipedia, mia) / cuối 1951 (Tuổi Trẻ dẫn Nguyễn Đắc Xuân). 2) Diện tích khuôn viên lệch mạnh: 60 ha (Wikipedia, Báo Pháp luật 2024) / hơn 18 ha (Tuổi Trẻ, VietnamPlus 2026) / gần 16 ha (SGGP, Báo Văn hóa) / 1,86 ha cho phần dinh và biệt thự cho thuê (SGGP) → không đưa số nào lên trang. 3) Tình trạng mở cửa năm 2026 lệch giữa SGGP (mở lại 15/6) và VietnamPlus (21/8 vẫn viết đã đóng hơn hai năm). 4) Tên chủ: đa số ghi Robert Clément Bourgery; Vinpearl ghi 'Robert Clément' (không dùng Vinpearl). 5) Giá vé, giờ mở các trang ghi khác nhau → không ghi.",
+ "ghi_chu": "1) Năm Bảo Đại mua: 1949 (Wikipedia, mia) / cuối 1951 (Tuổi Trẻ dẫn Nguyễn Đắc Xuân). 2) Diện tích khuôn viên lệch mạnh: 60 ha (Wikipedia, Báo Pháp luật 2024) / hơn 18 ha (Tuổi Trẻ, VietnamPlus 2026) / gần 16 ha (SGGP, Báo Văn hóa) / 1,86 ha cho phần dinh và biệt thự cho thuê (SGGP) → không đưa số nào lên trang. 3) Tình trạng mở cửa năm 2026 lệch giữa SGGP (mở lại 15/6) và VietnamPlus (21/8 vẫn viết đã đóng hơn hai năm). 4) Tên chủ: đa số ghi Robert Clément Bourgery; Vinpearl ghi 'Robert Clément' (không dùng Vinpearl); tư liệu Pháp (entreprises-coloniales.fr) ghi 'Clément Bourgery', sinh 1872 — giữ tên đầy đủ, ghi chú (03/12/2026). 4b) Năm xây biệt thự: khoảng 1940 (Tuổi Trẻ, VietnamPlus) / có lẽ 1933–1937 (entreprises-coloniales.fr) / khoảng 1933 (VnExpress International). 5) Giá vé, giờ mở các trang ghi khác nhau → không ghi.",
  "ten_khac_khong_hien": [
   {
    "ten": "Văn Võ phòng Quốc trưởng",

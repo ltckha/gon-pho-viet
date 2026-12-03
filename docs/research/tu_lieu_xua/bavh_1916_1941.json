@@ -1,0 +1,525 @@
+{
+ "tai_lieu": {
+  "ten": "Bulletin des Amis du Vieux Huế (B.A.V.H.) 1914–1944 — dò toàn văn cả bộ; các bài: Gaide 1924 (Bà Nà), số 1931 'L'Annam' (soạn cho Đấu xảo Paris 1931), Guibier 'La forêt en Indochine' (nói 1938, in 1941), danh sách hội viên 1916–1940",
+  "tac_gia": "Hội Đô thành hiếu cổ (Les Amis du Vieux Huế), chủ bút L. Cadière",
+  "nam": "1916–1941",
+  "link": "https://archive.org/details/40BAVH",
+  "ban_quyen": "Phạm vi công cộng (theo danh mục; tập san 1914–1944)",
+  "ngay_kiem": "2026-12-03",
+  "ghi_chu": "Bộ trên Internet Archive (collection 40BAVH) chỉ có PDF có lớp chữ, không có djvu.txt. Đã tải và dò chữ cả 105 tệp (1914–1944 + 2 tập chỉ mục): 'Dalat / Lang-Bian' xuất hiện ở 17 tệp. Chỉ mục phân tích 1914–1941 không có mục riêng về Đà Lạt — tập san không có bài chuyên về Đà Lạt; dữ kiện rải rác trong danh sách hội viên, bài về Bà Nà, số đặc biệt 'L'Annam' 1931 (đường, điện nước, hành chính, khí hậu) và bài rừng 1941. 'trang' = số trang in (nếu đọc được) + tờ PDF + link (#page=N). Đã bỏ: chỗ về doanh trại (1942), vụ ám sát Odend'hal (1942), đoạn giáo dục dùng chữ miệt thị (1931). Tên người là quan chức/người làm nghề trong danh sách công khai thời ấy. File 27_3BAVH.PDF rỗng (24 KB)."
+ },
+ "du_kien": [
+  {
+   "noi": "Đà Lạt (Toà Công sứ Lang Biang)",
+   "nam": 1917,
+   "trich_goc": "Quelques mois après, M. Cunhac, Résident du Langbiang, faisait don à la Société de plusieurs livres",
+   "dien_giai": "Năm 1917 ông Cunhac, Công sứ Lang Biang (người đứng đầu tỉnh Lang Biang đặt ở Đà Lạt), tặng sách cho thư viện hội Đô thành hiếu cổ ở Huế. Cunhac là người các tài liệu khác gắn với việc đắp hồ ở Đà Lạt. Biên bản gốc: BAVH 1917 trang 338 (tờ PDF 104 file 17_4BAVH) — hội cảm ơn 'M. Cunhac, Résident du Lang-Biang'.",
+   "trang": "32 (tờ PDF 28) — https://archive.org/download/40BAVH/INDEX1.PDF#page=28",
+   "do_chac": "chắc (chú thích gốc: Séance du 2 Octobre 1917, B.A.V.H. 1917, p. 338)"
+  },
+  {
+   "noi": "Đà Lạt",
+   "nam": 1925,
+   "trich_goc": "CAPDEVILLE, G., Entrepreneur, à Dalat, Langbian (Annam).",
+   "dien_giai": "Danh sách hội viên (in 1925) có một nhà thầu xây dựng ở Đà Lạt — dấu hiệu thành phố đang xây.",
+   "trang": "305 (tờ PDF 272) — https://archive.org/download/40BAVH/INDEX1.PDF#page=272",
+   "do_chac": "chắc; năm là năm in danh sách (sách Index 1914–1923 in 1925), chưa rõ năm vào hội"
+  },
+  {
+   "noi": "Đà Lạt",
+   "nam": 1925,
+   "trich_goc": "DESANTI, Négociant, à Dalat, Langbian (Annam).",
+   "dien_giai": "Một nhà buôn người Pháp đã sống ở Đà Lạt khoảng 1924–1925.",
+   "trang": "306 (tờ PDF 273) — https://archive.org/download/40BAVH/INDEX1.PDF#page=273",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đà Lạt (Sở Công chánh)",
+   "nam": 1925,
+   "trich_goc": "DESPAUX, E., Conducteur des Travaux Publics, à Dalat, Langbian (Annam).",
+   "dien_giai": "Đà Lạt có cán bộ Sở Công chánh (làm đường, nhà) thường trú — hợp với Lê Văn Kim 1926 về khu công chánh Lang Biang.",
+   "trang": "307 (tờ PDF 274) — https://archive.org/download/40BAVH/INDEX1.PDF#page=274",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đà Lạt (cơ quan hành chính)",
+   "nam": 1925,
+   "trich_goc": "DOASSANS, Services Civils, à Dalat, Langbian (Annam).",
+   "dien_giai": "Một viên chức ngạch hành chính làm việc ở Đà Lạt.",
+   "trang": "307 (tờ PDF 274) — https://archive.org/download/40BAVH/INDEX1.PDF#page=274",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đà Lạt (Thị trưởng)",
+   "nam": 1925,
+   "trich_goc": "GARNIER, L., Commissaire-Délégué du Gouvernement à Dalat, Langbian (Annam).",
+   "dien_giai": "Ông L. Garnier là 'Đại diện Chính phủ' ở Đà Lạt — khớp Directory 1924 ghi Thị trưởng Garnier.",
+   "trang": "308 (tờ PDF 275) — https://archive.org/download/40BAVH/INDEX1.PDF#page=275",
+   "do_chac": "chắc (hai nguồn khớp)"
+  },
+  {
+   "noi": "Đà Lạt (y tế)",
+   "nam": 1925,
+   "trich_goc": "Dr LENOIR, Médecin de l'Assistance Médicale à Dalat, Langbian (Annam).",
+   "dien_giai": "Đà Lạt có bác sĩ của ngành Y tế công (Assistance Médicale) — hợp với trạm y tế trong Directory 1924.",
+   "trang": "311 (tờ PDF 276) — https://archive.org/download/40BAVH/INDEX1.PDF#page=276",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đà Lạt (kiểm lâm)",
+   "nam": 1925,
+   "trich_goc": "MILLET, Garde Général des Forêts, à Dalat, Langbian (Annam).",
+   "dien_giai": "Đà Lạt có Hạt kiểm lâm, đứng đầu là một kiểm lâm chính (Garde Général des Forêts).",
+   "trang": "313 (tờ PDF 278) — https://archive.org/download/40BAVH/INDEX1.PDF#page=278",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Toà Công sứ Đà Lạt (Résidence de France)",
+   "nam": 1925,
+   "trich_goc": "Résidence de France, à Dalat (Lang-Bian) (Annam).",
+   "dien_giai": "Toà Công sứ Pháp ở Đà Lạt có tên trong danh sách đặt mua tập san — tức tỉnh Lang Biang lúc ấy đặt lỵ sở tại Đà Lạt.",
+   "trang": "318 (tờ PDF 284, mục Abonnements) — https://archive.org/download/40BAVH/INDEX1.PDF#page=284",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Toà Công sứ Lang Biang (Đà Lạt)",
+   "nam": 1916,
+   "trich_goc": "CUNHAC, E., Administrateur des Services Civils, Dalat",
+   "dien_giai": "Danh sách hội viên năm 1916: ông Cunhac, quan cai trị, đóng ở Đà Lạt — lần sớm nhất tên Đà Lạt xuất hiện trong tập san.",
+   "trang": "496 (tờ PDF 133) — https://archive.org/download/40BAVH/16_4BAVH.PDF#page=133",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đà Lạt (Sở Công chánh)",
+   "nam": 1916,
+   "trich_goc": "DESPAUX, E., Conducteur des Travaux Publics, Dalat",
+   "dien_giai": "Năm 1916 đã có cán bộ công chánh (làm đường, nhà) đóng ở Đà Lạt.",
+   "trang": "497 (tờ PDF 134) — https://archive.org/download/40BAVH/16_4BAVH.PDF#page=134",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đà Lạt",
+   "nam": 1917,
+   "trich_goc": "Desanti, Négociant à Dalat ; parrains, MM. Cunhac et Orband.",
+   "dien_giai": "Năm 1917 nhà buôn Desanti ở Đà Lạt vào hội, do Công sứ Cunhac giới thiệu — Đà Lạt 1917 đã có người Pháp buôn bán.",
+   "trang": "338 (tờ PDF 104) — https://archive.org/download/40BAVH/17_4BAVH.PDF#page=104",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Cao nguyên Lang Biang (du lịch)",
+   "nam": 1917,
+   "trich_goc": "les sites sauvages du Langbiang",
+   "dien_giai": "Năm 1917 một diễn giả xếp 'cảnh hoang sơ Lang Biang' vào hàng thắng cảnh của Đông Dương, cạnh vịnh Hạ Long, lăng Huế, Angkor — nhưng than chưa có chỗ đón khách.",
+   "trang": "336 (tờ PDF 102) — https://archive.org/download/40BAVH/17_4BAVH.PDF#page=102",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Tỉnh Lang Biang",
+   "nam": 1917,
+   "trich_goc": "La Province du Langbian, Annam.",
+   "dien_giai": "Năm 1917 'tỉnh Lang Biang' đứng tên đặt mua tập san — tỉnh đã có bộ máy riêng.",
+   "trang": "350 (tờ PDF 116) — https://archive.org/download/40BAVH/17_4BAVH.PDF#page=116",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đà Lạt (kiểm lâm)",
+   "nam": 1921,
+   "trich_goc": "Millet, Garde général des Forêts, à Dalat (Annam) ; parrains : MM. Cunhac et Guibier.",
+   "dien_giai": "Khoảng 1920–1921 kiểm lâm chính Millet ở Đà Lạt vào hội. Millet về sau được nhắc là người gắn với rừng thông Lang Biang.",
+   "trang": "tờ PDF 410 — https://archive.org/download/40BAVH/21__BAVH.PDF#page=410",
+   "do_chac": "chắc; năm theo tập 1921 (số trang in không đọc được)"
+  },
+  {
+   "noi": "Đà Lạt",
+   "nam": 1921,
+   "trich_goc": "…, Entrepreneur, à Dalat, Lang-Bian (Annam). … JULLIEN",
+   "dien_giai": "Danh sách 1921 có thêm một nhà thầu xây dựng tên Jullien ở Đà Lạt (ngoài Capdeville).",
+   "trang": "322? (tờ PDF 436) — https://archive.org/download/40BAVH/21__BAVH.PDF#page=436",
+   "do_chac": "chắc; chữ OCR xếp lệch, tên Jullien đứng sau dòng nghề — chưa chắc tên đúng người"
+  },
+  {
+   "noi": "Đà Lạt (nơi nghỉ mát)",
+   "nam": 1924,
+   "trich_goc": "des crédits élevés ont été consacrés à la création et au développement de Dalat, pour la Cochinchine et le Sud-Annam",
+   "dien_giai": "Năm 1924 bác sĩ Gaide viết: nhà nước đã chi nhiều tiền để dựng và mở mang Đà Lạt làm nơi nghỉ mát cho Nam Kỳ và Nam Trung Kỳ.",
+   "trang": "343 (tờ PDF 51) — https://archive.org/download/40BAVH/24_4BAVH.PDF#page=51",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đà Lạt (nơi nghỉ mát)",
+   "nam": 1924,
+   "trich_goc": "la station de Bana … n'est en rien comparable à celle de Dalat",
+   "dien_giai": "So với Bà Nà, Đà Lạt 1924 là nơi nghỉ lớn hơn hẳn; nhưng Đà Lạt quá xa Đà Nẵng, Huế nên người miền Trung khó lên ở lâu.",
+   "trang": "364 (tờ PDF 83) — https://archive.org/download/40BAVH/24_4BAVH.PDF#page=83",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đà Lạt (cảnh quan)",
+   "nam": 1924,
+   "trich_goc": "Dalat, dont l'horizon limité est toujours le même, bien que l'étendue du plateau facilite de nombreuses promenades",
+   "dien_giai": "Gaide chê Đà Lạt tầm nhìn bị đồi khép lại, nhưng khen cao nguyên rộng, đi dạo được nhiều đường.",
+   "trang": "364 (tờ PDF 83) — https://archive.org/download/40BAVH/24_4BAVH.PDF#page=83",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Cao nguyên Lang Biang (khí hậu)",
+   "nam": 1924,
+   "trich_goc": "la température très fraîche qu'il a subie là-haut, lui rappelle celle du LangBian",
+   "dien_giai": "Một kiểm lâm lên Bà Nà thấy lạnh 'như ở Lang Biang' — Lang Biang là thước đo cái lạnh vùng núi lúc ấy.",
+   "trang": "352 (tờ PDF 63) — https://archive.org/download/40BAVH/24_4BAVH.PDF#page=63",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Toà Công sứ Đồng Nai Thượng ở Đà Lạt",
+   "nam": 1927,
+   "trich_goc": "CUNHAC, E., Résident de Dalat Hau-Dong-nai (Annam).",
+   "dien_giai": "Năm 1927 Cunhac vẫn ở Đà Lạt, nay là Công sứ tỉnh Đồng Nai Thượng (Haut-Donnaï) — tỉnh Lang Biang đã đổi tên.",
+   "trang": "248 (tờ PDF 134) — https://archive.org/download/40BAVH/27B_BAVH.PDF#page=134",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Thị xã Đà Lạt (Thị trưởng)",
+   "nam": 1927,
+   "trich_goc": "L'HELGOUAC'H, Administrateur des Services Civils, Résident Maire à Dalat",
+   "dien_giai": "Năm 1927 Đà Lạt có 'Công sứ – Thị trưởng' (Résident-Maire) là ông L'Helgouac'h.",
+   "trang": "252 (tờ PDF 138) — https://archive.org/download/40BAVH/27B_BAVH.PDF#page=138",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Biệt thự Cam Ly (Chalet du Cam-Ly)",
+   "nam": 1927,
+   "trich_goc": "O'NEIL, Jean-Châlet du Cam-Ly Dalat (Annam).",
+   "dien_giai": "Ông Jean O'Neil ở 'nhà gỗ Cam Ly' tại Đà Lạt. Đây là người mà theo trang tỉnh Lâm Đồng, đường Hoàng Văn Thụ thời Pháp mang tên (chủ trại lớn); Borel 1927 nhắc 'hồ mới của ông O'Neil'.",
+   "trang": "254 (tờ PDF 140) — https://archive.org/download/40BAVH/27B_BAVH.PDF#page=140",
+   "do_chac": "chắc (tên người); việc nối với đường Hoàng Văn Thụ là suy ra — chưa chắc"
+  },
+  {
+   "noi": "Tỉnh Đồng Nai Thượng (lỵ sở Đà Lạt)",
+   "nam": 1927,
+   "trich_goc": "Résidence de France du Haut-Donnai à Dalat (Annam)",
+   "dien_giai": "Năm 1927 Toà Công sứ tỉnh Đồng Nai Thượng đặt ở Đà Lạt.",
+   "trang": "257 (tờ PDF 143) — https://archive.org/download/40BAVH/27B_BAVH.PDF#page=143",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đà Lạt (trồng trọt)",
+   "nam": 1930,
+   "trich_goc": "de Ruyter, Planteur à Dalat (Annam).",
+   "dien_giai": "Năm 1930 có một chủ đồn điền (planteur) người Âu ở Đà Lạt.",
+   "trang": "275 (tờ PDF 147) — https://archive.org/download/40BAVH/30_1BAVH.PDF#page=147",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Cao nguyên Lang Biang (địa hình)",
+   "nam": 1931,
+   "trich_goc": "le plateau de Lang-Bian, où certains sommets atteignent 2.400 m., s'abaisse par terrasses successives vers le S-E.",
+   "dien_giai": "Cao nguyên Lang Biang có đỉnh cao tới 2.400 m, thấp dần theo bậc thềm về phía Đông Nam; các phía khác dốc đứng.",
+   "trang": "33 (tờ PDF 33) — https://archive.org/download/40BAVH/31_12BVH.PDF#page=33",
+   "do_chac": "chắc (số đo 1931; nay đỉnh Bi Doup ~2.287 m, Lang Biang ~2.167 m — số 2.400 m là lời sách)"
+  },
+  {
+   "noi": "Cao nguyên Lang Biang (cảnh quan)",
+   "nam": 1931,
+   "trich_goc": "ce plateau se termine par des pentes abruptes « comme un donjon de château fort ». Ses prairies bosselées … ressemblance avec le Morvan",
+   "dien_giai": "Sách ví cao nguyên như 'tháp canh lâu đài' vì vách dốc; đồi cỏ lượn sóng giống vùng Morvan bên Pháp.",
+   "trang": "33 (tờ PDF 33) — https://archive.org/download/40BAVH/31_12BVH.PDF#page=33",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đà Lạt (khí hậu)",
+   "nam": 1931,
+   "trich_goc": "Au Sanatorium de Dalat … le thermomètre est descendu à 6° le 15 Janvier 1918. Il dépasse exceptionnellement 25°",
+   "dien_giai": "Ở Đà Lạt (1.500 m) nhiệt độ từng xuống 6°C ngày 15/1/1918; hiếm khi quá 25°C.",
+   "trang": "43 (tờ PDF 46) — https://archive.org/download/40BAVH/31_12BVH.PDF#page=46",
+   "do_chac": "chắc; OCR in '6O', '25 0'"
+  },
+  {
+   "noi": "Sông Đồng Nai (nguồn)",
+   "nam": 1931,
+   "trich_goc": "Ðông-Nai qui prend sa source dans les plateaux du Lang-Bian",
+   "dien_giai": "Sông Đồng Nai bắt nguồn từ cao nguyên Lang Biang.",
+   "trang": "50 (tờ PDF 54) — https://archive.org/download/40BAVH/31_12BVH.PDF#page=54",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Cao nguyên Đà Lạt (đường lên)",
+   "nam": 1931,
+   "trich_goc": "De Tourcham par Krongpha, Bellevue, Dran, on atteint l'immense plateau de Dalat et sa station d'altitude (1.400 m.) déjà lancée.",
+   "dien_giai": "Năm 1931: từ Tháp Chàm qua Krông Pha, Bellevue, Đơn Dương (Dran) là lên cao nguyên Đà Lạt; nơi nghỉ mát ở độ cao 1.400 m 'đã thành hình'.",
+   "trang": "67 (tờ PDF 76) — https://archive.org/download/40BAVH/31_12BVH.PDF#page=76",
+   "do_chac": "chắc (độ cao 1.400 m khác số 1.500 m ở trang 43 cùng tập)"
+  },
+  {
+   "noi": "Thác Ankroët, thác Cam Ly",
+   "nam": 1931,
+   "trich_goc": "ce sont les chûtes d'Ankroet, la cascade du Cam-Ly",
+   "dien_giai": "Cảnh đẹp quanh Đà Lạt năm 1931 kể trước tiên là thác Ankroët và thác Cam Ly.",
+   "trang": "67 (tờ PDF 76) — https://archive.org/download/40BAVH/31_12BVH.PDF#page=76",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đường Đà Lạt – Di Linh (thác)",
+   "nam": 1931,
+   "trich_goc": "sur la route de Djiring, les gorges de Da-Nhiêm, les chûtes de Liên-Khanh, de Pongour, les fortes cataractes de Gougah",
+   "dien_giai": "Trên đường Đà Lạt – Di Linh có hẻm Đa Nhim, thác Liên Khương, Pongour, Gougah.",
+   "trang": "67 (tờ PDF 76) — https://archive.org/download/40BAVH/31_12BVH.PDF#page=76",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đường Đà Lạt – Phan Thiết",
+   "nam": 1931,
+   "trich_goc": "De Dalat par Djiring, Ma-Lam on rejoint Phan-Thiet",
+   "dien_giai": "Từ Đà Lạt qua Di Linh, Ma Lâm xuống Phan Thiết; đoạn đèo Yabak có 'ban công' nhìn xuống cả vùng thấp tới biển.",
+   "trang": "67 (tờ PDF 76) — https://archive.org/download/40BAVH/31_12BVH.PDF#page=76",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Tỉnh Đồng Nai Thượng (lỵ sở Đà Lạt)",
+   "nam": 1931,
+   "trich_goc": "Haut-Donnai (chef-lieu Dalat)",
+   "dien_giai": "Năm 1931 Trung Kỳ có 16 tỉnh; tỉnh Đồng Nai Thượng có tỉnh lỵ là Đà Lạt.",
+   "trang": "116? (tờ PDF 133) — https://archive.org/download/40BAVH/31_12BVH.PDF#page=133",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Thị xã Đà Lạt",
+   "nam": 1931,
+   "trich_goc": "Cinq autres villes constituent des communes : … Thanh-Hoá, Vinh-Bênthuy, Hué, Qui-Nhon et Dalat",
+   "dien_giai": "Năm 1931 Đà Lạt là một trong năm 'thị xã' (commune) của Trung Kỳ, do một Công sứ – Thị trưởng cai quản, có Hội đồng thành phố người Pháp và người Việt.",
+   "trang": "119 (tờ PDF 136) — https://archive.org/download/40BAVH/31_12BVH.PDF#page=136",
+   "do_chac": "chắc; OCR xếp chữ lẫn dòng ('comDalat')"
+  },
+  {
+   "noi": "Đà Lạt (Kho bạc)",
+   "nam": 1931,
+   "trich_goc": "huit postes ou « places » de Trésorerie … Nhatrang et Dalat",
+   "dien_giai": "Đà Lạt có một phòng Kho bạc — một trong tám phòng ngoài Huế.",
+   "trang": "120 (tờ PDF 137) — https://archive.org/download/40BAVH/31_12BVH.PDF#page=137",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đà Lạt (thú y)",
+   "nam": 1931,
+   "trich_goc": "six secteurs … Vinh, Hué, An-Khê, Dalat, Thanh-Hoá et Tourane",
+   "dien_giai": "Đà Lạt là trụ sở một trong sáu khu thú y của Trung Kỳ.",
+   "trang": "121 (tờ PDF 138) — https://archive.org/download/40BAVH/31_12BVH.PDF#page=138",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Hạt kiểm lâm Lang Biang",
+   "nam": 1931,
+   "trich_goc": "neuf cantonnements forestiers … Phanthiêt et Langbian",
+   "dien_giai": "Lang Biang là một trong chín hạt kiểm lâm của Trung Kỳ năm 1931.",
+   "trang": "122 (tờ PDF 139) — https://archive.org/download/40BAVH/31_12BVH.PDF#page=139",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Cao nguyên Lang Biang (thú rừng)",
+   "nam": 1931,
+   "trich_goc": "Cet animal est abondant … du Kontum au Lang-Bian.",
+   "dien_giai": "Nai cà tông (cerf d'Eld) nhiều trên các cao nguyên từ Kon Tum tới Lang Biang, sống bầy 10–15 con.",
+   "trang": "tờ PDF 163 — https://archive.org/download/40BAVH/31_12BVH.PDF#page=163",
+   "do_chac": "chắc; nguyên văn sách dùng chữ miệt thị cho cao nguyên người Thượng — đã lược"
+  },
+  {
+   "noi": "Trạm y tế Đà Lạt",
+   "nam": 1931,
+   "trich_goc": "En 1915, 1916 et 1919, malgré la guerre, Kontum, Dalat et Banméthuot sont respectivement dotées d'ambulances",
+   "dien_giai": "Đà Lạt có trạm y tế (ambulance) do bác sĩ người Âu trông coi từ năm 1916.",
+   "trang": "198 (tờ PDF 222) — https://archive.org/download/40BAVH/31_12BVH.PDF#page=222",
+   "do_chac": "chắc (thứ tự 'lần lượt': Kon Tum 1915, Đà Lạt 1916, Buôn Ma Thuột 1919)"
+  },
+  {
+   "noi": "Đường thuộc địa số 11 (Phan Rang – Đà Lạt)",
+   "nam": 1931,
+   "trich_goc": "Route Coloniale No 11 de Phanrang à Dalat par Dran. - Sa longueur totale est de 107 kilomètres",
+   "dien_giai": "Năm 1931 đường số 11 Phan Rang – Đơn Dương – Đà Lạt dài 107 km, rải đá cả tuyến, là 'đường du lịch' lên cao nguyên.",
+   "trang": "216 (tờ PDF 242) — https://archive.org/download/40BAVH/31_12BVH.PDF#page=242",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Dốc Bellevue, dốc Arbre-Broyé",
+   "nam": 1931,
+   "trich_goc": "celle de Bellevue qui donne accès au plateau de Dran, et celle de l'Arbre-Broyé qui conduit à Dalat",
+   "dien_giai": "Đường số 11 có hai dốc lớn: dốc Bellevue (Sông Pha) lên cao nguyên Đơn Dương, dốc Arbre-Broyé ('Cây gãy') lên Đà Lạt.",
+   "trang": "216 (tờ PDF 242) — https://archive.org/download/40BAVH/31_12BVH.PDF#page=242",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Ga Arbre-Broyé (đường sắt răng cưa)",
+   "nam": 1931,
+   "trich_goc": "entre Dalat et l'Arbre-Broyé, point terminus actuel du chemin de fer à crémaillère",
+   "dien_giai": "Năm 1931 tàu răng cưa mới chạy tới Arbre-Broyé; đoạn đường bộ Arbre-Broyé – Đà Lạt rất đông xe tải từ Tháp Chàm.",
+   "trang": "217 (tờ PDF 243) — https://archive.org/download/40BAVH/31_12BVH.PDF#page=243",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đường 11 bis Dran – Finnom",
+   "nam": 1931,
+   "trich_goc": "Route Coloniale No 11 bis de Dran à Finnom. - Sa longueur totale est de 26 km.",
+   "dien_giai": "Đường Đơn Dương – Finnom 26 km mất phần quan trọng từ khi mở đoạn Dran – Arbre-Broyé, lên Đà Lạt không phải qua Finnom.",
+   "trang": "217 (tờ PDF 243) — https://archive.org/download/40BAVH/31_12BVH.PDF#page=243",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đường thuộc địa số 12 (Phan Thiết – Đà Lạt)",
+   "nam": 1931,
+   "trich_goc": "c'est la route la plus fréquentée parmi celles accédant à Dalat",
+   "dien_giai": "Đường Phan Thiết – Đà Lạt dài 177 km, đông nhất vì nhiều người Âu ở Sài Gòn lên Đà Lạt nghỉ mùa xuân, tránh nóng.",
+   "trang": "217 (tờ PDF 243) — https://archive.org/download/40BAVH/31_12BVH.PDF#page=243",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đường thuộc địa số 20 (Sài Gòn – Di Linh)",
+   "nam": 1931,
+   "trich_goc": "La Route Coloniale No 20, de Saïgon à Djiring, est destinée à permettre un accès plus rapide de Dalat",
+   "dien_giai": "Năm 1931 đang làm đường số 20 Sài Gòn – Di Linh để lên Đà Lạt nhanh hơn (tiền thân Quốc lộ 20).",
+   "trang": "218 (tờ PDF 244) — https://archive.org/download/40BAVH/31_12BVH.PDF#page=244",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Nước máy Đà Lạt",
+   "nam": 1931,
+   "trich_goc": "les centres urbains de Hué, Dalat et Ha-Tinh ont été pourvus d'une distribution d'eau potable",
+   "dien_giai": "Năm 1931 Đà Lạt là một trong ba đô thị Trung Kỳ đã có nước máy.",
+   "trang": "226 (tờ PDF 254) — https://archive.org/download/40BAVH/31_12BVH.PDF#page=254",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Điện Đà Lạt",
+   "nam": 1931,
+   "trich_goc": "… Phan-Thiet et Dalat ont été pourvus d'une distribution d'énergie électrique",
+   "dien_giai": "Đà Lạt có điện dùng để thắp sáng, quạt và làm nước đá.",
+   "trang": "226 (tờ PDF 254) — https://archive.org/download/40BAVH/31_12BVH.PDF#page=254",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Rừng thông Lang Biang (cháy rừng)",
+   "nam": 1931,
+   "trich_goc": "les forêts de pins des plateaux du Lang-Biang, sont périodiquement parcourues par des incendies",
+   "dien_giai": "Rừng thông cao nguyên Lang Biang thường bị lửa rừng quét qua, thiệt hại lớn (bài của Fangeaux, ngành kiểm lâm).",
+   "trang": "236 (tờ PDF 266) — https://archive.org/download/40BAVH/31_12BVH.PDF#page=266",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Suối Cam Ly (nguồn)",
+   "nam": 1931,
+   "trich_goc": "on trouve des terres rouges à seize cents aux sources du Cam-Ly près de Dalat",
+   "dien_giai": "Ở đầu nguồn suối Cam Ly gần Đà Lạt có đất đỏ ở độ cao 1.600 m.",
+   "trang": "246 (tờ PDF 277) — https://archive.org/download/40BAVH/31_12BVH.PDF#page=277",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đà Lạt",
+   "nam": 1934,
+   "trich_goc": "FARAUT, Lucien, Colon à Dalat (Annam).",
+   "dien_giai": "Năm 1934 ông Lucien Faraut, 'người khai khẩn' ở Đà Lạt, vào hội.",
+   "trang": "428 (tờ PDF 127) — https://archive.org/download/40BAVH/34_4BAVH.PDF#page=127",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Thị xã Đà Lạt (Thị trưởng)",
+   "nam": 1934,
+   "trich_goc": "AUGER, Lucien, Administrateur des Services Civils, Résident-Maire à Dalat",
+   "dien_giai": "Năm 1934 (và vẫn thế năm 1937) Công sứ – Thị trưởng Đà Lạt là Lucien Auger.",
+   "trang": "438 (tờ PDF 136) — https://archive.org/download/40BAVH/34_4BAVH.PDF#page=136",
+   "do_chac": "chắc (danh sách 1937 tờ PDF 179 ghi như cũ)"
+  },
+  {
+   "noi": "Toà Công sứ Đà Lạt",
+   "nam": 1934,
+   "trich_goc": "GINOUVÈS, E., Administrateur-Adjoint des Services Civils, Résident de France à Dalat",
+   "dien_giai": "Năm 1934 Công sứ (tỉnh) ở Đà Lạt là ông Ginouvès — khác chức Thị trưởng.",
+   "trang": "440 (tờ PDF 138) — https://archive.org/download/40BAVH/34_4BAVH.PDF#page=138",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Khách sạn Langbian Palace / Grands Hôtels",
+   "nam": 1937,
+   "trich_goc": "FÉRAUDY, Edouard, Directeur des Grands Hôtels de Dalat.",
+   "dien_giai": "Năm 1937 (và 1940) ông Edouard Féraudy là giám đốc 'Các khách sạn lớn Đà Lạt' (Langbian Palace và khách sạn cùng hệ).",
+   "trang": "456 (tờ PDF 181) — https://archive.org/download/40BAVH/37_4BAVH.PDF#page=181",
+   "do_chac": "chắc (tên người, chức); 'Grands Hôtels' gồm những khách sạn nào là suy ra — chưa chắc"
+  },
+  {
+   "noi": "Thị xã Đà Lạt",
+   "nam": 1940,
+   "trich_goc": "GAUDART, Adjoint au Résident-Maire, à Dalat (Annam).",
+   "dien_giai": "Năm 1940 thị xã Đà Lạt có Phó Thị trưởng.",
+   "trang": "265 (tờ PDF 17) — https://archive.org/download/40BAVH/40__BAVH.PDF#page=17",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Bệnh viện Đà Lạt",
+   "nam": 1940,
+   "trich_goc": "Dr LE MOINE, Marcel, Médecin-Chef, à Dalat (Annam).",
+   "dien_giai": "Năm 1940 Đà Lạt có bác sĩ trưởng (Médecin-Chef) — ứng với bệnh viện Đà Lạt.",
+   "trang": "266 (tờ PDF 18) — https://archive.org/download/40BAVH/40__BAVH.PDF#page=18",
+   "do_chac": "chắc (tên, chức); bệnh viện nào là suy ra"
+  },
+  {
+   "noi": "Kênh tưới Chăm ở Phi Yang (Fyan)",
+   "nam": 1940,
+   "trich_goc": "Le canal d'irrigation de Fyan, à 27 kilomètres à l'Ouest-Sud-Ouest de Dalat",
+   "dien_giai": "Kênh dẫn nước thời Chăm ở Phi Yang (nay Đức Trọng), cách Đà Lạt 27 km, là kênh Chăm xa biển nhất (~107 km); xưa tưới khoảng 4.000 ha.",
+   "trang": "60 (tờ PDF 86) — https://archive.org/download/40BAVH/40__BAVH.PDF#page=86",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Rừng thông Lang Biang",
+   "nam": 1938,
+   "trich_goc": "au début de 1914, furent créées les premières Réserves en forêts de Pins : Pinus khasya … Pinus merkusii",
+   "dien_giai": "Đầu năm 1914 Lang Biang có những khu rừng thông bảo tồn đầu tiên: thông ba lá và thông hai lá (bài nói 10/1/1938 của Guibier, in 1941).",
+   "trang": "129 (tờ PDF 32) — https://archive.org/download/40BAVH/41_2BAVH.PDF#page=32",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Thông ba lá Đà Lạt",
+   "nam": 1938,
+   "trich_goc": "on a trouvé sur des Pins à trois feuilles, des rameaux avec cinq feuilles ; j'en ai vu moi-même à Dalat",
+   "dien_giai": "Tác giả thấy ở Đà Lạt cây thông ba lá có cành ra chùm năm lá, có lần bảy lá.",
+   "trang": "129 (tờ PDF 32) — https://archive.org/download/40BAVH/41_2BAVH.PDF#page=32",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Cây lá kim Lang Biang",
+   "nam": 1938,
+   "trich_goc": "D'autres Conifères se retrouvent au Lang-Bian … Cunninghamia Sinensis … Keteleeria … le Dacrydium, les Podocarpus",
+   "dien_giai": "Ngoài thông, Lang Biang có sa mộc, du sam (Keteleeria), hoàng đàn giả (Dacrydium), thông tre (Podocarpus).",
+   "trang": "130 (tờ PDF 33) — https://archive.org/download/40BAVH/41_2BAVH.PDF#page=33",
+   "do_chac": "chắc; tên Việt là cách gọi nay — chưa chắc từng loài"
+  },
+  {
+   "noi": "Đồi quanh Đà Lạt (chống cháy rừng)",
+   "nam": 1938,
+   "trich_goc": "l'organisation provinciale de lutte contre le feu a donné des résultats inespérés : postes de veille, miradors, signaux d'alarme",
+   "dien_giai": "Đồi cỏ quanh Đà Lạt xưa năm nào cũng cháy; tỉnh lập trạm canh, chòi cao, còi báo cháy và dập được lửa rừng.",
+   "trang": "130 (tờ PDF 33) — https://archive.org/download/40BAVH/41_2BAVH.PDF#page=33",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Rừng thông Đơn Dương – Đà Lạt",
+   "nam": 1938,
+   "trich_goc": "Les forêts de Dran à Dalat furent en partie exploitées régulièrement pendant la période de grande prospérité",
+   "dien_giai": "Rừng thông từ Đơn Dương tới Đà Lạt từng được khai thác gỗ; tác giả đề nghị lấy nhựa thông.",
+   "trang": "130 (tờ PDF 33) — https://archive.org/download/40BAVH/41_2BAVH.PDF#page=33",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Trường trung học ở Đà Lạt",
+   "nam": 1938,
+   "trich_goc": "les élèves des Lycées (ceux de Dalat ont déjà couru sus aux feux de brousse)",
+   "dien_giai": "Học sinh các trường trung học Đà Lạt đã từng đi dập lửa rừng.",
+   "trang": "198 (tờ PDF 107) — https://archive.org/download/40BAVH/41_2BAVH.PDF#page=107",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đường núi Bắc – Lang Biang",
+   "nam": 1935,
+   "trich_goc": "la route s'étend sans discontinuité, du Tonkin jusqu'au Lang-Biang",
+   "dien_giai": "Một tác giả 1935 cho rằng có 'Đường núi' liền mạch dọc phía tây Trường Sơn, từ Bắc Kỳ tới cao nguyên Lang Biang.",
+   "trang": "230 (tờ PDF 161) — https://archive.org/download/40BAVH/35_2BAVH.PDF#page=161",
+   "do_chac": "chưa chắc (giả thuyết của tác giả)"
+  }
+ ]
+}

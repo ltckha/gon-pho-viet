@@ -17,35 +17,41 @@
  ],
  "moc": [
   {
-   "nam": "1915/1916 – 1922",
-   "su_kien": "Toàn quyền Roume cho xây khách sạn Lang-Bian Palace bên hồ (nay là số 2 Trần Phú). Khởi công năm 1916, mở cửa năm 1922.",
+   "nam": "1915 – 1923",
+   "su_kien": "Khách sạn Lang-Bian Palace bên hồ (nay là số 2 Trần Phú). Báo xưa: Toàn quyền Roume quyết định xây năm 1915, bản vẽ đầu tiên tháng 6/1916; khánh thành cuối mùa 1921, đóng cửa sửa lớn từ 1/6 tới 15/11/1922, mở lại ngày 1/2/1923. Wikipedia và SGGP ghi khởi công 1916, mở cửa 1922.",
    "nguon": [
     "https://en.wikipedia.org/wiki/Dalat_Palace_Hotel",
     "https://www.sggp.org.vn/dalat-palace-heritage-hotel-tram-nam-noi-qua-khu-va-hien-dai-hoa-tron-duoc-gin-giu-post858558.html",
-    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf"
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=5",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=6",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=8",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=12"
    ],
    "mot_nguon": false,
-   "ghi_chu": "Các nguồn lệch năm. Báo L'Éveil économique ra ngày 9/7/1922 viết Roume quyết định xây năm 1915 và khách sạn 'khánh thành năm ngoái lúc cuối mùa', tức khoảng 1921. Báo Les Annales coloniales ngày 23/3/1923 viết khách sạn mở cửa ngày 1 tháng 2 (năm 1923, sau đợt sửa chữa). Hai bài báo cũ này em đọc qua bản tổng hợp trên entreprises-coloniales.fr."
+   "ghi_chu": "Các nguồn lệch năm, ghi cả hai (soát lại 03/12/2026 theo docs/research/tu_lieu_xua/ec_langbian_palace_1917_1943.json): L'Éveil économique 9/7/1922 (PDF tr. 5–6): Roume quyết định xây năm 1915, khách sạn 'khánh thành năm ngoái lúc cuối mùa' (tức 1921), đóng cửa sửa 1/6–15/11/1922 vì ống thoát nước nhà vệ sinh rỉ qua tường; L'Éveil économique 19/11/1922 (PDF tr. 8): bản vẽ đầu tiên tháng 6/1916 của sở Công chính Huế bắt chước khách sạn Lutetia (Paris), bị bác vì là khách sạn thành phố, vẽ lại kiểu Java; Les Annales coloniales 23/3/1923 (PDF tr. 12): mở cửa ngày 1/2/1923 dưới quyền chủ khách sạn Continental Sài Gòn. Wikipedia, SGGP: khởi công 1916, mở 1922 — có thể 1916 là năm làm bản vẽ / bắt đầu xây, 1922–1923 là năm mở lại sau sửa. Số phòng mỗi nguồn một khác: 32 (1922; bài khác cùng năm ghi 35), 30 (1933), 38 (1938)."
   },
   {
    "nam": "1929–1934",
    "su_kien": "Xây Hôtel du Parc (nay là số 15 Trần Phú) làm khách sạn phụ, giá vừa phải, cho Lang-Bian Palace. Tháng 2/1931 khách sạn gần xong, có 70 phòng. Tháng 4/1934 mới mở cửa một phần.",
    "nguon": [
     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf",
-    "https://www.fodors.com/world/asia/vietnam/the-south-central-coasts-and-highlands/hotels/reviews/du-parc-hotel-dalat-615069"
+    "https://www.fodors.com/world/asia/vietnam/the-south-central-coasts-and-highlands/hotels/reviews/du-parc-hotel-dalat-615069",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=7"
    ],
    "mot_nguon": false,
-   "ghi_chu": "Nhiều trang du lịch ghi năm 1932. Bản tổng hợp báo cũ thì cho thấy năm 1931 khách sạn gần xong, cuối 1933 mới giao cho người quản lý, và tháng 4/1934 mở một phần."
+   "ghi_chu": "Nhiều trang du lịch ghi năm 1932. Bản tổng hợp báo cũ thì cho thấy năm 1931 khách sạn gần xong, cuối 1933 mới giao cho người quản lý, và tháng 4/1934 mở một phần. Bổ sung 03/12: giữa 1929 bắt đầu xây (L'Éveil économique 9/6/1929, báo ghi 60 phòng); giao kèo 24/11/1933 mở tầng 1 ngày 1/4/1934; thực tế mở một phần 4–5/1934, mở lại 20/12/1934."
   },
   {
-   "nam": "1941 hoặc 1943",
+   "nam": "1941, 1942 hoặc 1943",
    "su_kien": "Mặt tiền Lang-Bian Palace bị sửa lại cho đơn giản hơn: bỏ bớt trang trí, thêm nét Art Deco.",
    "nguon": [
     "https://en.wikipedia.org/wiki/Dalat_Palace_Hotel",
-    "https://www.sggp.org.vn/dalat-palace-heritage-hotel-tram-nam-noi-qua-khu-va-hien-dai-hoa-tron-duoc-gin-giu-post858558.html"
+    "https://www.sggp.org.vn/dalat-palace-heritage-hotel-tram-nam-noi-qua-khu-va-hien-dai-hoa-tron-duoc-gin-giu-post858558.html",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=38",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=41"
    ],
    "mot_nguon": false,
-   "ghi_chu": "Hai nguồn ghi năm khác nhau. Wikipedia ghi năm 1943, do Toàn quyền Decoux cho sửa. SGGP ghi năm 1941, tân trang thêm nét Art Deco."
+   "ghi_chu": "Các nguồn ghi năm khác nhau, ghi cả ba. Wikipedia ghi năm 1943, do Toàn quyền Decoux cho sửa. SGGP ghi năm 1941, tân trang thêm nét Art Deco. Báo L'Écho annamite 1/7/1942 và La Dépêche d'Indochine 28/7/1942 kể dự án sửa năm 1942 (KTS Lagisquet, Kruze): thêm hiên kính, bỏ trang trí cũ ở mặt tiền, tăng 50% số phòng; nhà sử học Eric Jennings ghi mặt tiền kiểu rococo bị thay bằng mặt tiền giản dị năm 1943 (soát 03/12/2026)."
   },
   {
    "nam": "1993–1995",
@@ -60,26 +66,28 @@
  "chuyen": [
   {
    "tieu_de": "Khách sạn xây ngược hướng",
-   "noi_dung": "Một bài báo năm 1922 kể khách sạn Lang-Bian Palace xây gần xong mới biết phòng quay ra phía sau, khách muốn ngắm cảnh phải đứng ở cửa sổ phòng tắm, nên lại phải sửa. Khánh thành được vài tuần thì ống thoát nước nhà vệ sinh xây kín trong tường bị nứt, khách sạn phải đóng cửa để sửa lớn.",
+   "noi_dung": "Báo L'Éveil économique năm 1922 kể khách sạn Lang-Bian Palace xây gần xong mới biết phòng quay ra phía sau, khách muốn ngắm cảnh phải đứng ở cửa sổ phòng tắm; tháng 6/1920 ông Toàn quyền tới coi, ra lệnh đổi mặt sau thành mặt tiền. Khánh thành được ít lâu thì ống thoát nước nhà vệ sinh xây kín trong tường bị rỉ, khách sạn phải đóng cửa sửa lớn từ tháng 6 tới giữa tháng 11/1922.",
    "nguon": [
-    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf"
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=6",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=9"
    ],
    "mot_nguon": true,
-   "ghi_chu": "Trích từ báo L'Éveil économique de l'Indochine (9/7/1922), đọc qua bản tổng hợp trên entreprises-coloniales.fr. Chỉ có một trang chép lại."
+   "ghi_chu": "Trích từ báo L'Éveil économique de l'Indochine (9/7/1922 và 19/11/1922 — cùng một nhà báo viết), đọc qua bản tổng hợp trên entreprises-coloniales.fr. Tháng 6/1920 và tên Toàn quyền Long ở bài 19/11/1922 (PDF tr. 9). Soát lại 03/12/2026."
   },
   {
    "tieu_de": "Khách sạn phụ cho Palace",
    "noi_dung": "Hôtel du Parc được xây làm khách sạn phụ, giá vừa phải, cho khách mà Lang-Bian Palace không còn chỗ. Từ năm 1934, hai khách sạn do cùng một người là Édouard Féraudy quản lý.",
    "nguon": [
     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf",
-    "https://www.fodors.com/world/asia/vietnam/the-south-central-coasts-and-highlands/hotels/reviews/du-parc-hotel-dalat-615069"
+    "https://www.fodors.com/world/asia/vietnam/the-south-central-coasts-and-highlands/hotels/reviews/du-parc-hotel-dalat-615069",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=29"
    ],
    "mot_nguon": false,
-   "ghi_chu": "Ý 'khách sạn phụ, giá vừa phải' có ở cả hai nguồn. Ý Féraudy quản lý cả hai khách sạn chỉ có ở entreprises-coloniales."
+   "ghi_chu": "Ý 'khách sạn phụ, giá vừa phải' có ở cả hai nguồn. Ý Féraudy quản lý cả hai khách sạn chỉ có ở entreprises-coloniales. Bổ sung 03/12: La Dépêche d'Indochine 31/1/1934 — ông Féraudy lập công ty 'Société fermière des Hôtels du Langbian', trụ sở ở Palace, khai thác cả Palace và Du Parc."
   }
  ],
  "mon": [],
- "ghi_chu": "1) Đoạn Trần Phú và đoạn Ba Tháng Hai có tên cũ khác nhau: Trần Phú thời trước là Yersin, Ba Tháng Hai là Foch rồi Duy Tân. 2) Em không mở được trang lamdong.gov.vn, nên câu 'đường Yersin (nay là Trần Phú)' trong Địa chí Đà Lạt chỉ đọc qua đoạn trích của máy tìm kiếm. 3) Năm khánh thành Lang-Bian Palace lệch nhau: 1921 theo báo năm 1922, 1922 theo Wikipedia và SGGP, mở lại ngày 1/2/1923. Năm xây Du Parc cũng lệch: các trang du lịch ghi 1932, báo cũ cho thấy xây 1929–1931 và mở năm 1934. 4) Wikipedia tiếng Việt ghi 'Bài thánh ca buồn' của nhạc sĩ Nguyễn Vũ (1944) lấy cảm hứng từ nhà thờ Con Gà. Nhưng năm 1944 là năm sinh của nhạc sĩ, còn báo Người Quan Sát ghi bài viết tháng 10/1972. Chưa có nguồn chắc nối bài hát với nhà thờ, nên em không đưa vào. 5) Mục món để trống. Tiệm bánh Liên Hoa đã có trong data/pho/tran-phu.json, còn tiệm mở năm nào thì em không tìm ra nguồn. 6) Wikipedia tiếng Việt có ghi Thư viện tỉnh ở số 22 Trần Phú vốn là tòa thị chính cũ, thành thư viện năm 1958. Chỉ có một nguồn nên em chưa đưa vào mốc.",
+ "ghi_chu": "1) Đoạn Trần Phú và đoạn Ba Tháng Hai có tên cũ khác nhau: Trần Phú thời trước là Yersin, Ba Tháng Hai là Foch rồi Duy Tân. 2) Em không mở được trang lamdong.gov.vn, nên câu 'đường Yersin (nay là Trần Phú)' trong Địa chí Đà Lạt chỉ đọc qua đoạn trích của máy tìm kiếm. 3) Năm Lang-Bian Palace lệch nhau: quyết định xây 1915, bản vẽ 6/1916 (báo 1922) / khởi công 1916 (Wikipedia, SGGP); khánh thành cuối mùa 1921 theo báo năm 1922, 1922 theo Wikipedia và SGGP; đóng sửa 1/6–15/11/1922, mở lại ngày 1/2/1923 (soát 03/12/2026). Năm xây Du Parc cũng lệch: các trang du lịch ghi 1932, báo cũ cho thấy xây 1929–1931 và mở năm 1934. 4) Wikipedia tiếng Việt ghi 'Bài thánh ca buồn' của nhạc sĩ Nguyễn Vũ (1944) lấy cảm hứng từ nhà thờ Con Gà. Nhưng năm 1944 là năm sinh của nhạc sĩ, còn báo Người Quan Sát ghi bài viết tháng 10/1972. Chưa có nguồn chắc nối bài hát với nhà thờ, nên em không đưa vào. 5) Mục món để trống. Tiệm bánh Liên Hoa đã có trong data/pho/tran-phu.json, còn tiệm mở năm nào thì em không tìm ra nguồn. 6) Wikipedia tiếng Việt có ghi Thư viện tỉnh ở số 22 Trần Phú vốn là tòa thị chính cũ, thành thư viện năm 1958. Chỉ có một nguồn nên em chưa đưa vào mốc.",
  "ten_khac_khong_hien": [
   {
    "ten": "Duy Tân (dốc Duy Tân)",

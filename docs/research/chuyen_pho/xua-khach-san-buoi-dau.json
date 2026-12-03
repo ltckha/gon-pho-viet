@@ -5,7 +5,7 @@
  "loai": "chuyen_xua",
  "tieu_de": "Từ nhà trạm gỗ tới bốn khách sạn",
  "cau_mo": "Mấy ngọn đồi quanh hồ bây giờ đầy khách sạn. Hồi đầu, khách lên Đà Lạt có khi chẳng biết ngủ chỗ nào cho đàng hoàng.",
- "bai_ke": "Bà con mình ơi, Đà Lạt bây giờ khách sạn nhiều không đếm xuể. Mà hồi đầu, khách lên tới nơi có khi chẳng biết ngủ chỗ nào cho đàng hoàng.\n\nBuổi đầu, chỗ nghỉ cho khách là một căn nhà trạm lớn bằng gỗ, người ta gọi là sala, dùng làm khách sạn. Sách xưa kể, ông chủ khách sạn dưới Phan Rang kiêm luôn khách sạn trên Đà Lạt.\n\nMấy năm sau, một ông khách Pháp đi ngang còn viết: dưới Di Linh đang dựng một khách sạn nhỏ, còn trên Đà Lạt người ta đang cố mở thêm một cái. Nghĩa là Đà Lạt khi ấy vẫn chưa có khách sạn ra hồn.\n\nPhải tới năm 1922, sách ghi Đà Lạt mở hai khách sạn, cộng lại sáu chục phòng, để người ta đem cả nhà lên ở dài ngày.\n\nRồi biệt thự, khách sạn mọc lên nhanh lắm. Tới năm 1938, một cuốn sách du lịch liệt kê bốn khách sạn ở Đà Lạt. Lớn nhất là khách sạn Du Parc, bảy chục phòng. Rồi tới Langbian Palace ba mươi tám phòng, Grand Hôtel ba chục phòng, và Hôtel d'Annam nhỏ xíu, mười hai phòng. Dưới đèo, gần Dran, còn có khách sạn Bellevue chỉ bốn phòng cho khách đi đường.\n\nHơn hai chục năm sau nữa, sách du lịch còn nhắc những nhà trọ nhỏ kiểu Âu, như La Savoisienne chỉ mười hai phòng mà nấu ăn ngon theo kiểu vùng núi Savoie bên Pháp.\n\nVậy đó bà con. Từ một căn nhà trạm bằng gỗ, chưa tới bốn chục năm, Đà Lạt đã thành nơi khách sạn nằm khắp các ngọn đồi.",
+ "bai_ke": "Bà con mình ơi, Đà Lạt bây giờ khách sạn nhiều không đếm xuể. Mà hồi đầu, khách lên tới nơi có khi chẳng biết ngủ chỗ nào cho đàng hoàng.\n\nBuổi đầu, chỗ nghỉ cho khách là một căn nhà trạm lớn bằng gỗ, người ta gọi là sala, dùng làm khách sạn. Báo xưa kể, ông Desanti, người Pháp, giữ một nhà trạm rồi mở luôn khách sạn đầu tiên: một dãy nhà gỗ dài, xe khách đỗ ngay trước cửa, trước sân trồng hoa hồng, cẩm chướng. Tới lúc bị bắt dỡ vì che mất tầm nhìn của khách sạn Palace, nó đã đứng chừng hai chục năm. Có báo nay lại ghi khách sạn đầu tiên tên Hôtel du Lac, mở muộn hơn vài năm. Mỗi nguồn ghi một kiểu, mình nghe cả hai.\n\nCòn một ông khách Pháp đi ngang ít năm sau lại viết: dưới Di Linh đang dựng một khách sạn nhỏ, còn trên Đà Lạt người ta đang cố mở thêm một cái. Nghĩa là Đà Lạt khi ấy vẫn chưa có khách sạn ra hồn.\n\nPhải tới năm 1922, sách ghi Đà Lạt mở hai khách sạn, cộng lại sáu chục phòng, để người ta đem cả nhà lên ở dài ngày.\n\nRồi biệt thự, khách sạn mọc lên nhanh lắm. Tới năm 1938, một cuốn sách du lịch liệt kê bốn khách sạn ở Đà Lạt. Lớn nhất là khách sạn Du Parc, bảy chục phòng. Rồi tới Langbian Palace ba mươi tám phòng, Grand Hôtel ba chục phòng, và Hôtel d'Annam nhỏ xíu, mười hai phòng.\n\nVậy đó bà con. Từ một căn nhà trạm bằng gỗ, chưa tới bốn chục năm, Đà Lạt đã thành nơi khách sạn nằm khắp các ngọn đồi.",
  "nguon_du_kien": [
   {
    "du_kien": "Năm 1901 Đà Lạt có một nhà gỗ lớn 'Sala' dùng làm khách sạn (EFEO); nhà trạm lớn (sala) sửa thành khách sạn [Eberhardt 1914, tr. 24]",
@@ -16,16 +16,26 @@
    "do_chac": "cao"
   },
   {
-   "du_kien": "Chủ khách sạn Phan Rang cũng trông khách sạn Đà Lạt, giới thiệu khách chỗ thuê xe [Eberhardt 1914, tr. 21]",
+   "du_kien": "Chủ khách sạn Phan Rang cũng trông khách sạn Đà Lạt, giới thiệu khách chỗ thuê xe [Eberhardt 1914, tr. 21]. Từ 03/12 không còn kể trong bài (nhường chỗ chuyện Desanti), giữ làm tư liệu; chưa rõ ông chủ này có phải ông Desanti",
    "nguon": [
     "https://archive.org/details/guidedelannam00eber"
    ],
    "do_chac": "vừa"
   },
   {
-   "du_kien": "Khoảng 1910–1912: Di Linh đang dựng khách sạn nhỏ, Đà Lạt đang cố mở thêm một khách sạn [Rondet-Saint 1916, tr. 228]. (Báo Lâm Đồng / Wikipedia nói khách sạn đầu tiên Hôtel du Lac 1907 — vênh với lời này)",
+   "du_kien": "Ông Desanti giữ nhà trạm (bungalow) rồi khách sạn đầu tiên của Đà Lạt 'gần bốn mươi năm' (L'Avenir du Tonkin 11/5/1939, PDF tr. 12); khách sạn gỗ là một chalet dài, xe khách đỗ ngay trước, trước cửa vườn hoa hồng, cẩm chướng, violet; tới 6/1925 bị bắt dỡ vì che tầm nhìn của khách Palace (L'Impartial 13/6/1925, PDF tr. 4 — bài bênh Desanti). Chưa có nguồn thứ hai nói nhà trạm (sala) Eberhardt tả chính là nhà trạm của Desanti → bài kể chỉ nói 'giữ một nhà trạm'",
    "nguon": [
-    "https://archive.org/details/bnf-bpt6k6101537h"
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=4",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=12",
+    "docs/research/tu_lieu_xua/ec_grand_hotel_desanti_1920_1939.json"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Khoảng 1910–1912: Di Linh đang dựng khách sạn nhỏ, Đà Lạt đang cố mở thêm một khách sạn [Rondet-Saint 1916, tr. 228]. Ghi cả ba, các nguồn lệch nhau: (a) Báo Lâm Đồng / Wikipedia: khách sạn đầu tiên Hôtel du Lac 1907; (b) báo L'Impartial 13/6/1925: khách sạn gỗ của ông Desanti bị bắt dỡ 6/1925 'sau hai mươi năm', tức có từ khoảng 1905; (c) Rondet-Saint: khoảng 1911 Đà Lạt chưa có khách sạn ra hồn. Chưa rõ Hôtel du Lac và khách sạn Desanti có phải một",
+   "nguon": [
+    "https://archive.org/details/bnf-bpt6k6101537h",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=4"
    ],
    "do_chac": "vừa"
   },
@@ -44,14 +54,14 @@
    "do_chac": "vừa"
   },
   {
-   "du_kien": "Danh sách 1938: Langbian Palace 38 phòng, Hôtel d'Annam 12, Hôtel du Parc 70, Grand Hôtel de Dalat 30; Hôtel de Bellevue gần Dran 4 phòng [Glimpses 1938, tr. 64]",
+   "du_kien": "Danh sách 1938: Langbian Palace 38 phòng, Hôtel d'Annam 12, Hôtel du Parc 70, Grand Hôtel de Dalat 30; Hôtel de Bellevue gần Dran 4 phòng [Glimpses 1938, tr. 64]. Từ 03/12 bài kể bỏ câu Bellevue cho gọn",
    "nguon": [
     "https://archive.org/details/ldpd_6345193_000"
    ],
    "do_chac": "vừa"
   },
   {
-   "du_kien": "Năm 1961: nhà trọ La Savoisienne chỉ 12 phòng, nấu ăn theo kiểu vùng Savoie [Visit Fascinating Vietnam 1961, tr. 8 — bản quyền chưa rõ, chỉ diễn ý]",
+   "du_kien": "Năm 1961: nhà trọ La Savoisienne chỉ 12 phòng, nấu ăn theo kiểu vùng Savoie [Visit Fascinating Vietnam 1961, tr. 8 — bản quyền chưa rõ, chỉ diễn ý]. Từ 03/12 không còn kể trong bài (giữ độ dài), giữ làm tư liệu",
    "nguon": [
     "https://archive.org/details/VisitFascinatingVietnam"
    ],
@@ -60,6 +70,6 @@
  ],
  "lat": 11.9376,
  "lon": 108.4404,
- "ngay_kiem": "2026-12-02",
+ "ngay_kiem": "2026-12-03",
  "chua_chac": false
 }

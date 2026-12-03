@@ -5,7 +5,7 @@
  "ten_cu": "Liêng Tô Sra (tên người Lạch, Cơ Ho)",
  "tieu_de": "Con thác giữ tên một tù trưởng",
  "cau_mo": "Nghe tiếng nước chảy phía dưới kia không bà con? Đó là thác Cam Ly, con thác nằm cách trung tâm Đà Lạt chỉ chừng hai cây số.",
- "bai_ke": "Bà con mình ơi, thác Cam Ly nằm cách trung tâm Đà Lạt chừng hai cây số thôi. Thác không cao, phần chính chừng mười mét, nước xô qua mấy phiến đá lớn.\n\nCái tên Cam Ly nghe như tiếng Việt, mà gốc của nó lại là chuyện của người bản địa, những người sống ở vùng này từ xưa.\n\nThuở trước, người Lạch, một nhóm của người Cơ Ho, gọi con thác là Liêng Tô Sra. Tương truyền ngày xưa ở đây có một vị tù trưởng tên K'Mly, có nhiều công với dân làng. Để nhớ ơn ông, bà con lấy tên ông đặt cho dòng suối. Về sau người Việt đọc trại đi, K'Mly thành Cam Ly. Lại có người giải thích theo chữ Hán: cam là ngọt, ly là thấm, Cam Ly là dòng suối nước ngọt. Cách nào đúng thì chưa ai dám chắc.\n\nNước thác đến từ chính trung tâm phố. Nước hồ Xuân Hương với mấy nhánh suối trong phố chảy về đây, gặp chỗ dốc, đá lớn, thế là thành thác.\n\nTừ đầu thế kỷ hai mươi, thác Cam Ly đã là chỗ dạo chơi quen thuộc của người Pháp và dân phố. Còn có ảnh chụp con thác từ khoảng năm 1925.\n\nPhải nói thật với bà con: mấy năm nay nước thác không còn trong như xưa, vì nước thải trong phố cũng đổ về đây. Người ta đang tìm cách làm sạch lại dòng suối.\n\nVậy đó bà con. Một con thác nhỏ mang tên một vị tù trưởng, gom nước của cả phố núi. Mong có ngày nước Cam Ly lại trong như hồi người xưa đặt tên.",
+ "bai_ke": "Bà con mình ơi, thác Cam Ly nằm cách trung tâm Đà Lạt chừng hai cây số thôi. Thác không cao, phần chính chừng mười mét, nước xô qua mấy phiến đá lớn.\n\nCái tên Cam Ly nghe như tiếng Việt, mà gốc lại là chuyện của người bản địa.\n\nThuở trước, người Lạch, một nhóm của người Cơ Ho, gọi con thác là Liêng Tô Sra. Tương truyền ngày xưa ở đây có một vị tù trưởng tên K'Mly, có nhiều công với dân làng. Để nhớ ơn ông, bà con lấy tên ông đặt cho dòng suối. Về sau người Việt đọc trại đi, K'Mly thành Cam Ly. Lại có người giải thích theo chữ Hán: cam là ngọt, ly là thấm, Cam Ly là dòng suối nước ngọt. Cách nào đúng thì chưa ai dám chắc.\n\nNước thác đến từ chính trung tâm phố. Nước hồ Xuân Hương với mấy nhánh suối trong phố chảy về đây, gặp chỗ dốc, đá lớn, thế là thành thác.\n\nTừ đầu thế kỷ hai mươi, thác Cam Ly đã là chỗ dạo chơi quen thuộc của người Pháp và dân phố. Còn có ảnh chụp con thác từ khoảng năm 1925. Báo Pháp cũng kể giữa những năm 1920, ông O'Neill đắp đập trên suối ngay phía dưới thác, lấy nước tưới một trại rau lớn.\n\nPhải nói thật với bà con: mấy năm nay nước thác không còn trong như xưa, vì nước thải trong phố cũng đổ về đây. Người ta đang tìm cách làm sạch lại dòng suối.\n\nVậy đó bà con. Một con thác nhỏ mang tên một vị tù trưởng, gom nước của cả phố núi. Mong có ngày nước Cam Ly lại trong như hồi người xưa đặt tên.",
  "nguon_du_kien": [
   {
    "du_kien": "Thác cách trung tâm khoảng 2 km về phía tây",
@@ -67,8 +67,17 @@
     "https://vi.wikipedia.org/wiki/Th%C3%A1c_Cam_Ly"
    ],
    "do_chac": "cao"
+  },
+  {
+   "du_kien": "Năm 1924 ông Jean O'Neill được phép đắp đập lấy nước suối Cam Ly tưới khu đất được cấp (nghị định 18/4/1924); năm 1925 ông xây đập trên suối Cam Ly 'phía dưới khu phố và dưới thác' để tưới một trại rau lớn (L'Éveil économique de l'Indochine 10/5/1925, PDF tr. 5). Bài kể nói 'giữa những năm 1920'",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=2",
+    "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=5",
+    "docs/research/tu_lieu_xua/ec_trai_camly_oneill_1924_1942.json"
+   ],
+   "do_chac": "vừa"
   }
  ],
- "ngay_kiem": "2026-12-02",
+ "ngay_kiem": "2026-12-03",
  "chua_chac": false
 }

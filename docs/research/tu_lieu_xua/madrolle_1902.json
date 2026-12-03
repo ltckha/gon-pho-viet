@@ -1,0 +1,85 @@
+{
+ "tai_lieu": {
+  "ten": "Guide du voyageur : Indo-Chine, Canal de Suez, Djibouti et Harar, Indes, Ceylan, Siam, Chine méridionale",
+  "tac_gia": "Claudius Madrolle (chủ biên)",
+  "nam": 1902,
+  "link": "https://archive.org/details/guideduvoyageur00frangoog",
+  "ban_quyen": "Phạm vi công cộng (in 1902; Google số hoá, Internet Archive)",
+  "ngay_kiem": "2026-12-03",
+  "ghi_chu": "Đọc bản chữ OCR (djvu.txt) và dò số tờ quét trong djvu.xml. 'trang' = số trang in + link tờ quét (n = số tờ, đếm từ 0). Sách chỉ có vài đoạn ngắn về Lang Biang / Đà Lạt (Đà Lạt 1902 chưa có thị xã); không thấy đoạn tả Đà Lạt riêng. Không có từ miệt thị trong các đoạn trích."
+ },
+ "du_kien": [
+  {
+   "noi": "Cao nguyên Lang Biang (sanatorium dự kiến)",
+   "nam": 1902,
+   "trich_goc": "les habitants de Saigon se rendent au cap Saint-Jacques, en attendant l'installation du sanatorium du Lang-bian à 1.500 m. d'altitude",
+   "dien_giai": "Năm 1902 người Sài Gòn vẫn đi nghỉ hè ở Vũng Tàu, chờ ngày lập nơi nghỉ dưỡng (sanatorium) Lang Biang ở độ cao 1.500 m — tức Đà Lạt chưa thành nơi nghỉ.",
+   "trang": "IV (phần Indo-Chine, mục Climat) — https://archive.org/details/guideduvoyageur00frangoog/page/n180",
+   "do_chac": "chắc; OCR mất dấu, câu trích đã sửa lại dấu"
+  },
+  {
+   "noi": "Đường sắt lên Lang Biang (dự án)",
+   "nam": 1902,
+   "trich_goc": "Chemin de fer : … Saigon à Tan-linh, du Lang-bian et vers la côte d'Annam.",
+   "dien_giai": "Trong mục Sài Gòn, sách kể tuyến đường sắt Sài Gòn – Tánh Linh, hướng lên Lang Biang và ra bờ biển Trung Kỳ.",
+   "trang": "10 — https://archive.org/details/guideduvoyageur00frangoog/page/n202",
+   "do_chac": "chắc; OCR 'Tan-linh,dM Lang-biany' đọc là 'Tan-linh, du Lang-bian'"
+  },
+  {
+   "noi": "Đường sắt lên Lang Biang (dự án)",
+   "nam": 1902,
+   "trich_goc": "La voie est en construction jusqu'à Tan-linh ; plus loin elle se dirigera d'une part sur le Lang-bian et de l'autre sur la côte d'Annam.",
+   "dien_giai": "Năm 1902 đường sắt mới làm tới Tánh Linh; quá đó sẽ rẽ một nhánh lên Lang Biang, một nhánh ra biển Trung Kỳ. (Thực tế tuyến lên Đà Lạt sau đi từ Phan Rang – Tháp Chàm.)",
+   "trang": "28 — https://archive.org/details/guideduvoyageur00frangoog/page/n222",
+   "do_chac": "chắc (là kế hoạch năm 1902, về sau đổi hướng)"
+  },
+  {
+   "noi": "Đường Phan Rang – Lang Biang",
+   "nam": 1902,
+   "trich_goc": "la ville s'étend sur les rives d'un cours d'eau descendant de la chaîne du Lang-bian ; il est réuni à ce sanatorium par une bonne route.",
+   "dien_giai": "Phan Rang nằm bên con sông chảy xuống từ dãy Lang Biang và đã có 'một con đường tốt' nối lên nơi nghỉ dưỡng Lang Biang.",
+   "trang": "84 — https://archive.org/details/guideduvoyageur00frangoog/page/n290",
+   "do_chac": "chắc; OCR mất dấu, câu trích đã sửa lại dấu"
+  },
+  {
+   "noi": "Đà Lạt và Đankia",
+   "nam": 1902,
+   "trich_goc": "On va de Phan-rang à Dalat et à Dang-kia (Lang-bian).",
+   "dien_giai": "Một trong những lần đầu tên 'Dalat' in trong sách hướng dẫn du lịch: từ Phan Rang đi lên Đà Lạt và Đankia (vùng Lang Biang).",
+   "trang": "85 — https://archive.org/details/guideduvoyageur00frangoog/page/n291",
+   "do_chac": "chắc; OCR in 'Danff-kia', đoạn sau và bảng chỉ mục in 'Dang-kia'"
+  },
+  {
+   "noi": "Đường lên Đà Lạt (chân dốc)",
+   "nam": 1902,
+   "trich_goc": "Une route carrossable de 50 km. mène au pied de la chaîne annamitique ; là on atteint un bon sentier, long de 22 km.",
+   "dien_giai": "Đường lên năm 1902: 50 km đường xe đi được tới chân dãy Trường Sơn, rồi 22 km đường mòn tốt để leo núi.",
+   "trang": "85 — https://archive.org/details/guideduvoyageur00frangoog/page/n291",
+   "do_chac": "chắc; OCR mất dấu, câu trích đã sửa lại dấu"
+  },
+  {
+   "noi": "Sông Đồng Nai (thượng nguồn)",
+   "nam": 1902,
+   "trich_goc": "après avoir traversé l'une des branches du Donnai",
+   "dien_giai": "Leo hết dốc, đường lên Đà Lạt vượt qua một nhánh sông Đồng Nai.",
+   "trang": "85 — https://archive.org/details/guideduvoyageur00frangoog/page/n291",
+   "do_chac": "chắc; chưa rõ nhánh nào (có thể sông Đa Nhim) — chưa chắc"
+  },
+  {
+   "noi": "Làng Đankia / Trạm nông nghiệp Đankia",
+   "nam": 1902,
+   "trich_goc": "une route de 28 km. parcourt le plateau jusqu'à Dang-kia où sont établis divers services de colonisation.",
+   "dien_giai": "Trên cao nguyên còn 28 km đường tới Đankia, nơi đặt một số cơ quan khai khẩn của Pháp (hợp với trạm thí nghiệm nông nghiệp Đankia trong các tài liệu khác).",
+   "trang": "85 — https://archive.org/details/guideduvoyageur00frangoog/page/n291",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đà Lạt",
+   "nam": 1902,
+   "trich_goc": "Dalat 85 … Dang-kia 85",
+   "dien_giai": "Bảng chỉ mục cuối sách đã có mục riêng 'Dalat' và 'Dang-kia' (cùng trang 85).",
+   "trang": "bảng chỉ mục (INDEX) — https://archive.org/details/guideduvoyageur00frangoog/page/n391",
+   "do_chac": "chắc; OCR in 'Dalat a5' = 85"
+  }
+ ]
+}

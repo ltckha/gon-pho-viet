@@ -49,6 +49,7 @@ Nguồn: OpenStreetMap, tải ngày 25/11/2026, giấy phép ODbL. Ranh giới p
 | `du_lieu/walking_routes_now.json` | Lịch trình đi bộ theo phố, đi theo đường OpenStreetMap. |
 | `du_lieu/illustrated_map_frames_now.json` | Toạ độ của từng tranh bản đồ minh hoạ, đổi được ra điểm ảnh: x = (kinh độ − lon0) × kx × M × px_per_m, y = (lat1 − vĩ độ) × M × px_per_m. |
 | `du_lieu/attractions_now.json` | 67 điểm tham quan đang mở (rà 02/12/2026): tên thật, loại, khu vực, toạ độ OpenStreetMap (null nếu OSM không có), nguồn đã mở, `do_chac`, `con_hoat_dong`, `ngay_kiem`, `slug_pho`. Rà lại khoảng 1 lần / tháng. |
+| `du_lieu/points_now.json` | Chấm "nay có gì" trên bản đồ hôm nay: điểm tham quan, quán / món lâu năm (chưa có trang riêng) và chuyện kể có toạ độ. Dựng bằng `python3 tools/build_diem_nay.py` (chạy lại sau khi sửa 2 file dưới hoặc file chuyện). |
 | `du_lieu/food_drink_now.json` | 66 quán / món ăn uống lâu năm hoặc được nhiều báo nhắc, cùng cách ghi như trên. Không có giá, giờ mở, nhận xét. |
 | `tranh_ai/illustrated_map_*_now.webp` | 8 tranh bản đồ minh hoạ, tỉ lệ khoảng 0,4 điểm ảnh/mét (bảng dưới). Code vẽ từ đường OpenStreetMap, thêm hình mốc Spark. Đường trong tranh vẫn cần ghi "© OpenStreetMap contributors". |
 

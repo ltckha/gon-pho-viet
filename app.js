@@ -101,7 +101,7 @@
       context: { layer: 'lam-dong' },
       extra: { key: 'pho', file: 'ban_do_da_lat/hien_nay/du_lieu/places_now.json' },
       sang: ['Xem Đà Lạt 1963', 'da-lat-1963'],        // nút sang bản đồ 1963
-      legend: [['pin', 'Phố đã nghiên cứu'], ['road', 'Đường thật (OpenStreetMap)'], ['water', 'Hồ']],
+      legend: [['pin', 'Phố đã nghiên cứu'], ['road', 'Đường thật (OpenStreetMap)'], ['water', 'Hồ'], ['diemnay', 'Phóng gần: 🏞 chơi · 🍜 ăn · 📖 chuyện']],
       card: cardPho
     },
     // Đà Lạt 1963: vẽ lại hoàn toàn từ bản đồ AMS L909 Đà Lạt 1:12.500 (tools/dung_1963.py) — không hiện gì của hiện tại
@@ -366,10 +366,63 @@
       }
       if (show) L.el.removeAttribute('hidden'); else L.el.setAttribute('hidden', '');
     });
+    if (!layer.y1963) layoutDiemNay(r, z, free, boxes);
   }
 
   /* Tầng đường: vẽ phường, hồ, đường (có viền), tên đường chạy dọc đường, mốc, ghim phố */
   var pins = [];
+  /* Chấm "nay có gì" (anh Kha 03/12 "làm"): điểm tham quan 🏞, quán / món lâu năm 🍜, chuyện kể chưa có trang riêng 📖.
+     Dữ liệu: ban_do_da_lat/hien_nay/du_lieu/points_now.json (tools/build_diem_nay.py). Chỉ hiện khi phóng gần (DIEM_NAY_Z),
+     đặt SAU tên đường, ghim, mốc — vướng thì ẩn, không che tên đường. Chạm chấm → thẻ: tên, đặc trưng, nguồn, ngày kiểm. */
+  var DIEM_NAY = true, DIEM_NAY_Z = 3, diemNay = [], P_DIEM = null;
+  var DIEM_HINH = { tq: '🏞', an: '🍜', ke: '📖' };
+  function veDiemNay() {
+    diemNay = [];
+    if (!DIEM_NAY) return;
+    var lop = layer;
+    (P_DIEM || (P_DIEM = loadJSON('ban_do_da_lat/hien_nay/du_lieu/points_now.json').catch(function () { return { diem: [] }; }))).then(function (d) {
+      if (layer !== lop || !pinsRoot.firstChild) return;
+      var g0 = el('g', { 'class': 'diem-nay-lop' });
+      d.diem.forEach(function (p, i) {
+        var g = el('g', { 'class': 'diem-nay an', transform: 'translate(' + px(p.lon).toFixed(4) + ' ' + py(p.lat).toFixed(4) + ')' });
+        var inner = el('g', { 'data-dn': i });
+        inner._x = px(p.lon); inner._y = py(p.lat); inner._p = p;
+        inner.appendChild(el('circle', { r: 11, 'class': 'dn-nen dn-' + p.t, 'data-dn': i }));
+        inner.appendChild(el('text', { y: 4.5, 'class': 'dn-hinh', 'data-dn': i }, DIEM_HINH[p.t]));
+        inner.setAttribute('transform', 'scale(' + (1 / view.s).toFixed(6) + ')');
+        g.appendChild(inner); g0.appendChild(g); diemNay.push(inner);
+      });
+      pinsRoot.insertBefore(g0, pinsRoot.firstChild);   // dưới ghim phố
+      queueLayout();
+    });
+  }
+  function layoutDiemNay(r, z, free, boxes) {
+    diemNay.forEach(function (g) {
+      var sx = g._x * view.s + view.x, sy = g._y * view.s + view.y, b = { x0: sx - 13, x1: sx + 13, y0: sy - 13, y1: sy + 13 };
+      var ok = z >= DIEM_NAY_Z && sx > -20 && sy > -20 && sx < r.width + 20 && sy < r.height + 20 && free(b);
+      if (ok) boxes.push(b);
+      g.parentNode.classList.toggle('an', !ok); g._an = !ok;
+    });
+  }
+  function moDiemNay(i) {
+    var g = diemNay[i]; if (!g) return;
+    var p = g._p, h = '<h2>' + DIEM_HINH[p.t] + ' ' + esc(p.ten) + '</h2>';
+    if (p.t === 'ke') {
+      h += '<div class="ke-cho"></div>';
+    } else {
+      h += '<p class="note">' + (p.t === 'tq' ? 'Điểm tham quan' : 'Ăn uống') + (p.dac_trung ? ' · ' + esc(p.dac_trung) : '') + '</p>';
+      if (p.khu) h += '<p>📍 ' + esc(p.khu) + '</p>';
+      if (p.nam) h += '<p>🕰️ ' + esc(p.nam) + '</p>';
+      if (p.mo === null || p.mo === undefined || (p.chac && p.chac !== 'cao')) h += '<p class="note"><i class="chua-chac">?</i> Chưa chắc còn mở / mới ít nguồn — đi thì hỏi lại.</p>';
+      h += '<p class="src">Nguồn: ' + p.nguon.map(function (u) {
+        return '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(u.replace(/^https?:\/\/(www\.)?/, '').split('/')[0]) + '</a>';
+      }).join(' · ') + (p.ngay ? ' · kiểm ' + esc(p.ngay.split('-').reverse().join('/')) : '') + '</p>';
+    }
+    h += '<p class="note">Toạ độ © OpenStreetMap contributors</p>';
+    sheetBody.innerHTML = h;
+    srcSheet.hidden = true; sheet.hidden = false;
+    if (p.t === 'ke') napKeId(p.id, sheetBody.querySelector('.ke-cho'));
+  }
   function drawStreets() {
     var lam = cache['lam-dong'], onSet = {};
     data.phuong.forEach(function (m) { onSet[m] = 1; });
@@ -455,6 +508,7 @@
     });
     pinsRoot.textContent = '';
     pinsRoot.appendChild(pinLayer);
+    veDiemNay();
     bounds = { minX: minX, minY: minY, maxX: maxX, maxY: maxY };
     fitAll();
   }
@@ -1048,6 +1102,7 @@
     labels.setAttribute('font-size', (11 / view.s).toFixed(4));
     labels.setAttribute('stroke-width', (3 / view.s).toFixed(4));
     for (var p = 0; p < pins.length; p++) pins[p].setAttribute('transform', 'scale(' + (1 / view.s).toFixed(6) + ')');
+    for (var q = 0; q < diemNay.length; q++) diemNay[q].setAttribute('transform', 'scale(' + (1 / view.s).toFixed(6) + ')');
     queueLayout();
     var list = labels.childNodes;
     for (var i = 0; i < list.length; i++) {
@@ -1149,6 +1204,8 @@
       if (so) moThe63(Number(so)); else if (ku) moKyUc(ku); else closeSheet();
       return;
     }
+    var dn = target && target.getAttribute && target.getAttribute('data-dn');
+    if (dn !== null && dn !== undefined && dn !== '') { moDiemNay(Number(dn)); return; }
     var i = target && target.getAttribute && target.getAttribute('data-i');
     if (i === null || i === undefined || i === '') { closeSheet(); return; }
     // bấm vào hình mốc tỉnh → coi như bấm vào tỉnh đó
@@ -1223,10 +1280,11 @@
       (ke.ngay_kiem ? ' · kiểm ' + esc(ke.ngay_kiem.split('-').reverse().join('/')) : '') + '</span></details>';
   }
   var P_KE = null;
-  function napKe(slug, cho) {
+  function napKeId(id, cho) { napKe(null, cho, id); }
+  function napKe(slug, cho, id) {
     if (!cho) return;
     (P_KE || (P_KE = loadJSON('ban_do_da_lat/chuyen_xua/stories_old_photos.json').catch(function () { return { noi: [] }; }))).then(function (d) {
-      var n = d.noi.filter(function (x) { return x.slug_pho === slug && x.chuyen_ke; })[0];
+      var n = d.noi.filter(function (x) { return (id ? x.id === id : x.slug_pho === slug) && x.chuyen_ke; })[0];
       if (!n) return;
       // ảnh mọi thời kỳ của nơi này (phạm vi công cộng / CC), xưa trước nay sau; ảnh "không rõ chỗ" ghi rõ
       var anh = n.anh.length ? '<div class="ku-anh">' + n.anh.map(function (a) {

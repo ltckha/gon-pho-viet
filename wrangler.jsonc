@@ -1,0 +1,11 @@
+// Bản đồ Đà Lạt công khai (anh Kha 03/12/2026) — Cloudflare tài khoản Yen, dự án "dalat-xua-nay", địa chỉ dalat.yenleather.com.
+// Cloudflare tự chạy: Build command  python3 tools/xuat_cf.py dist  →  Deploy command  npx wrangler deploy
+// Chỉ đưa thư mục dist/ (phần Đà Lạt đã hoàn thiện) lên; không có khoá, mật khẩu nào ở đây.
+{
+  "name": "dalat-xua-nay",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}

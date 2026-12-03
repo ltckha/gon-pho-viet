@@ -1125,64 +1125,6 @@
      "chua_chac": false
     },
     {
-     "tieu_de": "Đường tàu tắt, sáng, rồi còn bảy cây số",
-     "cau_mo": "Nhà ga ba mái nhọn kia đã có những năm đứng chờ tàu mà tàu không về.",
-     "bai_ke": "Bà con mình ơi, nhà ga Đà Lạt ba mái nhọn kia đã có những năm đứng chờ tàu mà tàu không về.\n\nTuyến tàu răng cưa từ Tháp Chàm lên Đà Lạt dài chừng tám mươi tư cây số. Rồi tới một ngày, tàu ngưng chạy. Năm nào thì mỗi nguồn kể một kiểu: có sách ghi giữa thập niên 1960, có báo ghi cuối thập niên ấy. Một bài báo nước ngoài kể hồi đó người ta thấy tuyến ít khách quá nên cho ngưng.\n\nGiữa những năm 1970, báo Nhân Dân kể một buổi lễ khai thông lại khúc đường sắt Đà Lạt – Krông Pha, dài bốn mươi bốn cây số. Đây là khúc nhiều đèo dốc, nhiều cầu cống nhất của cả tuyến. Báo kể nhiều công nhân đường sắt cũ quay về góp tay sửa đường. Còn tàu chạy lại được bao lâu thì báo không kể thêm.\n\nVề sau, phần lớn đường ray trên tuyến bị tháo đi. Năm 1991, một cuốn sách du lịch Đà Lạt còn than: tiếc quá, giờ đâu còn dịp ngồi tàu từ Tháp Chàm leo lên phố núi. Sách ghi lúc đó muốn lên Đà Lạt chỉ còn đi đường bộ.\n\nCũng chính năm đó, khúc đường ray chừng bảy cây số từ ga Đà Lạt xuống ga Trại Mát được làm lại, cho tàu chở khách du lịch. Sân ga ba mái nhọn có lại tiếng còi tàu.\n\nVậy đó bà con. Ga Đà Lạt đã sống qua cái thời tàu thôi chạy, rồi có lúc người ta mở lại đường đèo, rồi lại thôi. Bảy cây số bây giờ là phần còn lại của cả một đường tàu dài.",
-     "nguon": [
-      "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=161",
-      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik19750607.2.8",
-      "https://saigoneer.com/vietnam-heritage/21063-photos-take-a-ride-on-da-lat-s-lost-railway",
-      "data/chuyen/trai-mat.json (kho)",
-      "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=18",
-      "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=17",
-      "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375"
-     ],
-     "nguon_du_kien": [
-      {
-       "du_kien": "Năm tàu ngưng lệch: 1964 (Mạnh Thường 2000, tr. 160) ↔ đoạn Krông Pha bỏ từ 1968 (Nhân Dân 07/06/1975) ↔ 1969, vì ít khách (Saigoneer 2019) → không nêu năm",
-       "nguon": [
-        "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=161",
-        "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik19750607.2.8",
-        "https://saigoneer.com/vietnam-heritage/21063-photos-take-a-ride-on-da-lat-s-lost-railway"
-       ],
-       "do_chac": "cao"
-      },
-      {
-       "du_kien": "Lễ khai thông lại đường sắt Đà Lạt – Krông Pha 44 km, khúc nhiều đèo dốc, cầu cống nhất; nhiều công nhân đường sắt cũ trở về làm [Nhân Dân 07/06/1975] → kể \"giữa những năm 1970\", không nêu năm 1975; không biết tàu chạy bao lâu",
-       "nguon": [
-        "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik19750607.2.8"
-       ],
-       "do_chac": "vừa"
-      },
-      {
-       "du_kien": "Sau đó phần lớn đường ray bị tháo [Saigoneer 2019]; data/chuyen/trai-mat.json cũng ghi gần như bị tháo hết ray",
-       "nguon": [
-        "https://saigoneer.com/vietnam-heritage/21063-photos-take-a-ride-on-da-lat-s-lost-railway",
-        "data/chuyen/trai-mat.json (kho)"
-       ],
-       "do_chac": "cao"
-      },
-      {
-       "du_kien": "Năm 1991 sách du lịch tiếc không còn tàu Tháp Chàm – Đà Lạt; lúc đó chỉ còn đường bộ [Võ Lê Hồng, tờ PDF 17–18]",
-       "nguon": [
-        "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=18",
-        "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=17"
-       ],
-       "do_chac": "vừa"
-      },
-      {
-       "du_kien": "Năm 1991 làm lại 7 km Đà Lạt – Trại Mát chở khách du lịch (Saigoneer; Wikipedia Biên niên sử)",
-       "nguon": [
-        "https://saigoneer.com/vietnam-heritage/21063-photos-take-a-ride-on-da-lat-s-lost-railway",
-        "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375"
-       ],
-       "do_chac": "cao"
-      }
-     ],
-     "ngay_kiem": "2026-12-03",
-     "chua_chac": false
-    },
-    {
      "tieu_de": "Ngủ một đêm trên tàu lên núi",
      "cau_mo": "Ngôi ga ba mái nhọn này từng đón những chuyến tàu chạy suốt đêm từ Sài Gòn lên, khách ngủ trên giường tàu, sáng ra đã tới Đà Lạt.",
      "bai_ke": "Bà con mình ơi, ngôi ga ba mái nhọn này từng đón những chuyến tàu chạy suốt đêm từ Sài Gòn lên.\n\nTrước khi có đường sắt tới tận nơi, khách Sài Gòn muốn lên Đà Lạt nghỉ cuối tuần thì tối thứ Sáu đi tàu tới Phan Rang. Xuống ga đã có ô tô chờ sẵn, chạy thêm chừng ba tiếng qua đồi thông mới tới.\n\nRồi người ta làm khúc đường sắt leo núi, có đoạn gắn răng cưa. Một luận án thời đó viết rõ: tuyến này làm ra chỉ để khách dễ lên khu nghỉ mát trên cao nguyên. Báo xưa kể tuyến làm từng khúc. Khúc răng cưa đầu tiên leo lên đèo Bellevue, nay là đèo Ngoạn Mục, khánh thành trước đó gần sáu năm. Tới ngày 1 tháng 12 năm 1932 thì tàu chạy được tới Đà Lạt.\n\nMột cuốn sách du lịch Đông Dương in năm 1938 kể: tuyến Tháp Chàm – Đà Lạt có tàu đêm chạy hằng ngày, có giường nằm. Sách vạch luôn lịch đi cho khách: chín giờ tối lên tàu ở Sài Gòn, ngủ một giấc trên giường tàu, tám giờ ba mươi ba sáng hôm sau là tới Đà Lạt.\n\nTối còn ở Sài Gòn nóng hầm hập, sáng mở mắt ra đã thấy rừng thông, sương mù, trời se lạnh.\n\nNghe kể hồi đó mỗi ngày có hai đôi tàu chạy giữa Đà Lạt và Sài Gòn, khách lúc nào cũng đông.\n\nRồi tuyến đường dài ấy ngưng chạy. Bây giờ ở ga Đà Lạt chỉ còn tàu ngắn xuống Trại Mát. Mới đây người ta mở lại chuyến tàu đêm, mà chỉ chạy chừng bảy cây số.\n\nVậy đó bà con. Có một thời, người ta lên Đà Lạt bằng một giấc ngủ trên tàu.",
@@ -1250,6 +1192,64 @@
         "https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html"
        ],
        "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-03",
+     "chua_chac": false
+    },
+    {
+     "tieu_de": "Đường tàu tắt, sáng, rồi còn bảy cây số",
+     "cau_mo": "Nhà ga ba mái nhọn kia đã có những năm đứng chờ tàu mà tàu không về.",
+     "bai_ke": "Bà con mình ơi, nhà ga Đà Lạt ba mái nhọn kia đã có những năm đứng chờ tàu mà tàu không về.\n\nTuyến tàu răng cưa từ Tháp Chàm lên Đà Lạt dài chừng tám mươi tư cây số. Rồi tới một ngày, tàu ngưng chạy. Năm nào thì mỗi nguồn kể một kiểu: có sách ghi giữa thập niên 1960, có báo ghi cuối thập niên ấy. Một bài báo nước ngoài kể hồi đó người ta thấy tuyến ít khách quá nên cho ngưng.\n\nGiữa những năm 1970, báo Nhân Dân kể một buổi lễ khai thông lại khúc đường sắt Đà Lạt – Krông Pha, dài bốn mươi bốn cây số. Đây là khúc nhiều đèo dốc, nhiều cầu cống nhất của cả tuyến. Báo kể nhiều công nhân đường sắt cũ quay về góp tay sửa đường. Còn tàu chạy lại được bao lâu thì báo không kể thêm.\n\nVề sau, phần lớn đường ray trên tuyến bị tháo đi. Năm 1991, một cuốn sách du lịch Đà Lạt còn than: tiếc quá, giờ đâu còn dịp ngồi tàu từ Tháp Chàm leo lên phố núi. Sách ghi lúc đó muốn lên Đà Lạt chỉ còn đi đường bộ.\n\nCũng chính năm đó, khúc đường ray chừng bảy cây số từ ga Đà Lạt xuống ga Trại Mát được làm lại, cho tàu chở khách du lịch. Sân ga ba mái nhọn có lại tiếng còi tàu.\n\nVậy đó bà con. Ga Đà Lạt đã sống qua cái thời tàu thôi chạy, rồi có lúc người ta mở lại đường đèo, rồi lại thôi. Bảy cây số bây giờ là phần còn lại của cả một đường tàu dài.",
+     "nguon": [
+      "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=161",
+      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik19750607.2.8",
+      "https://saigoneer.com/vietnam-heritage/21063-photos-take-a-ride-on-da-lat-s-lost-railway",
+      "data/chuyen/trai-mat.json (kho)",
+      "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=18",
+      "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=17",
+      "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Năm tàu ngưng lệch: 1964 (Mạnh Thường 2000, tr. 160) ↔ đoạn Krông Pha bỏ từ 1968 (Nhân Dân 07/06/1975) ↔ 1969, vì ít khách (Saigoneer 2019) → không nêu năm",
+       "nguon": [
+        "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=161",
+        "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik19750607.2.8",
+        "https://saigoneer.com/vietnam-heritage/21063-photos-take-a-ride-on-da-lat-s-lost-railway"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Lễ khai thông lại đường sắt Đà Lạt – Krông Pha 44 km, khúc nhiều đèo dốc, cầu cống nhất; nhiều công nhân đường sắt cũ trở về làm [Nhân Dân 07/06/1975] → kể \"giữa những năm 1970\", không nêu năm 1975; không biết tàu chạy bao lâu",
+       "nguon": [
+        "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik19750607.2.8"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Sau đó phần lớn đường ray bị tháo [Saigoneer 2019]; data/chuyen/trai-mat.json cũng ghi gần như bị tháo hết ray",
+       "nguon": [
+        "https://saigoneer.com/vietnam-heritage/21063-photos-take-a-ride-on-da-lat-s-lost-railway",
+        "data/chuyen/trai-mat.json (kho)"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Năm 1991 sách du lịch tiếc không còn tàu Tháp Chàm – Đà Lạt; lúc đó chỉ còn đường bộ [Võ Lê Hồng, tờ PDF 17–18]",
+       "nguon": [
+        "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=18",
+        "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=17"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Năm 1991 làm lại 7 km Đà Lạt – Trại Mát chở khách du lịch (Saigoneer; Wikipedia Biên niên sử)",
+       "nguon": [
+        "https://saigoneer.com/vietnam-heritage/21063-photos-take-a-ride-on-da-lat-s-lost-railway",
+        "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375"
+       ],
+       "do_chac": "cao"
       }
      ],
      "ngay_kiem": "2026-12-03",
@@ -5757,47 +5757,56 @@
     }
    ],
    "chuyen_ke": {
-    "tieu_de": "Ngày Valentine đầu tiên ở thung lũng",
-    "cau_mo": "Tới Thung lũng Tình Yêu, bà con thấy từng đôi dắt tay nhau. Mà lễ hội đúng ngày Valentine ở đây mới có từ năm 2008.",
-    "bai_ke": "Bà con mình ơi, ở Thung lũng Tình Yêu, lễ hội đúng ngày Valentine mới có từ năm 2008.\n\nNăm 2002, bản quy hoạch chung của Đà Lạt đã ghi Thung lũng Tình Yêu, ở phường 8, là một trong mấy khu du lịch mới cần làm.\n\nRồi ngày 14 tháng 2 năm 2008, khu du lịch tổ chức lễ hội Tình nhân lần đầu tiên. Báo Sài Gòn Giải Phóng kể hàng trăm cặp tình nhân cùng hàng ngàn du khách kéo về. Có trò chơi cho từng đôi, có đua xe đạp đôi, và có cả màn thi hôn lâu để lập \"kỷ lục\".\n\nHai tờ báo ghi cái kỷ lục nụ hôn năm đó dài ngắn khác nhau. Nên mình chỉ biết là có, còn bao nhiêu phút thì chưa chắc.\n\nNăm sau, ngày 14 tháng 2 năm 2009, lễ hội làm lần thứ hai. Báo VnExpress kể hàng ngàn người tới. Các đôi đua thuyền đạp nước trên hồ Đa Thiện trong thung lũng, rồi nhảy cha-cha-cha. Tối thì có ca nhạc về tình yêu.\n\nVậy đó bà con. Từ cuối thập niên 2000, ngày 14 tháng 2 có thêm một chỗ hẹn cho các đôi: Thung lũng Tình Yêu. Lần tới đạp vịt trên hồ, nhớ là hồi năm 2009 có người đua nhau đạp ở đây đó.",
+    "tieu_de": "Tên có trước, hồ có sau",
+    "cau_mo": "Phía trước là con dốc xuống một thung lũng đầy thông. Cái tên của nó thì ai lên Đà Lạt cũng từng nghe qua.",
+    "bai_ke": "Bà con mình ơi, Thung lũng Tình Yêu nghe tên là thấy lãng mạn rồi. Mà cái tên này không phải tự nhiên mà có. Nó được đặt đi đặt lại mấy lần.\n\nHồi người Pháp còn ở Đà Lạt, thung lũng này là chỗ các cặp tình nhân người Pháp hay rủ nhau xuống chơi vào cuối tuần. Họ gọi nơi đây là Vallée d'Amour, nghĩa là Thung lũng Tình Yêu.\n\nNghe kể có một thời, chỗ này lại mang tên Thung lũng Hòa Bình. Chuyện này mới thấy ở mấy bài báo du lịch, chưa có sách nào ghi rõ.\n\nTới năm 1953, ông Nguyễn Vỹ, chủ tịch hội đồng thị xã Đà Lạt, đề nghị đổi các tên hồ, tên đường tiếng Pháp sang tiếng Việt. Cái tên Thung lũng Tình Yêu có từ đó, và giữ tới tận bây giờ.\n\nCòn cái hồ dưới đáy thung lũng thì sao? Nhiều người tưởng hồ có từ thời Pháp. Thật ra hồ ra đời sau cái tên gần hai chục năm. Năm 1972, người ta đắp một con đập chắn ngang thung lũng để giữ nước. Nước dâng lên thành hồ Đa Thiện, chính là mặt hồ bà con ngồi thuyền, đạp vịt bây giờ.\n\nNgày nay thung lũng đã thành một khu du lịch lớn, có vườn hoa, có đủ trò vui. Nhưng cái gốc của nó vẫn là chuyện rất giản dị: một thung lũng thông yên tĩnh, nơi người ta dắt nhau xuống hẹn hò cuối tuần.\n\nVậy đó bà con. Ở chỗ này, cái tên có trước, cái hồ có sau. Còn chuyện hẹn hò thì có từ trước cả hai.",
     "nguon": [
-     "https://hethongphapluat.vn/decision-no-409-2002-qd-ttg-of-may-27-2002-ratifying-the-readjusted-general-planning-of-da-lat-city-lam-dong-province-and-its-adjacent-areas-to-2020.html",
-     "https://www.sggp.org.vn/ngot-ngao-nhung-nu-hon-post281038.html",
-     "https://vnexpress.net/hang-nghin-nguoi-den-le-hoi-tinh-yeu-da-lat-2127237.html"
+     "https://vietnam.vnanet.vn/english/the-valley-of-love/220372.html",
+     "https://vietnamnet.vn/en/the-valley-of-love-vietnams-most-romantic-sight-E166025.html",
+     "https://baonghean.vn/en/thung-lung-tinh-yeu-noi-tieng-nhat-viet-nam-10118140.html",
+     "https://vi.wikipedia.org/wiki/Thung_l%C5%A9ng_T%C3%ACnh_Y%C3%AAu",
+     "https://mia.vn/cam-nang-du-lich/thung-lung-tinh-yeu-co-gi-18817"
     ],
     "nguon_du_kien": [
      {
-      "du_kien": "Quy hoạch chung 2002 (QĐ 409/2002/QĐ-TTg) định làm khu du lịch mới, trong đó Thung lũng Tình Yêu ở phường 8 [Điều 1, mục khu du lịch nghỉ dưỡng]",
+      "du_kien": "Thời Pháp (những năm 1930) các cặp tình nhân người Pháp hay đến cuối tuần, gọi là Vallée d'Amour",
       "nguon": [
-       "https://hethongphapluat.vn/decision-no-409-2002-qd-ttg-of-may-27-2002-ratifying-the-readjusted-general-planning-of-da-lat-city-lam-dong-province-and-its-adjacent-areas-to-2020.html"
+       "https://vietnam.vnanet.vn/english/the-valley-of-love/220372.html",
+       "https://vietnamnet.vn/en/the-valley-of-love-vietnams-most-romantic-sight-E166025.html",
+       "https://baonghean.vn/en/thung-lung-tinh-yeu-noi-tieng-nhat-viet-nam-10118140.html",
+       "https://vi.wikipedia.org/wiki/Thung_l%C5%A9ng_T%C3%ACnh_Y%C3%AAu"
       ],
       "do_chac": "cao"
      },
      {
-      "du_kien": "14/2/2008 lễ hội Tình nhân (Valentine) lần đầu ở Thung lũng Tình Yêu: hàng trăm cặp, hàng ngàn khách; trò chơi đôi, đua xe đạp đôi, lập \"kỷ lục\" nụ hôn [SGGP 15/2/2008]; VnExpress 14/2/2009 ghi 2009 là lần thứ hai — khớp",
+      "du_kien": "Có thời gọi Thung lũng Hòa Bình (thời Bảo Đại) — chỉ bài du lịch chép nhau",
       "nguon": [
-       "https://www.sggp.org.vn/ngot-ngao-nhung-nu-hon-post281038.html",
-       "https://vnexpress.net/hang-nghin-nguoi-den-le-hoi-tinh-yeu-da-lat-2127237.html"
+       "https://vietnamnet.vn/en/the-valley-of-love-vietnams-most-romantic-sight-E166025.html",
+       "https://baonghean.vn/en/thung-lung-tinh-yeu-noi-tieng-nhat-viet-nam-10118140.html",
+       "https://vi.wikipedia.org/wiki/Thung_l%C5%A9ng_T%C3%ACnh_Y%C3%AAu"
+      ],
+      "do_chac": "chưa chắc"
+     },
+     {
+      "du_kien": "Năm 1953 ông Nguyễn Vỹ, Chủ tịch Hội đồng thị xã, đề nghị đổi tên Pháp sang Việt; có tên Thung lũng Tình Yêu",
+      "nguon": [
+       "https://vietnam.vnanet.vn/english/the-valley-of-love/220372.html",
+       "https://vi.wikipedia.org/wiki/Thung_l%C5%A9ng_T%C3%ACnh_Y%C3%AAu",
+       "https://mia.vn/cam-nang-du-lich/thung-lung-tinh-yeu-co-gi-18817"
       ],
       "do_chac": "cao"
      },
      {
-      "du_kien": "Độ dài \"kỷ lục\" nụ hôn 2008 lệch: 8 phút (SGGP) ↔ 10 phút 52 giây (VnExpress) → không nêu số",
+      "du_kien": "Năm 1972 đắp đập ngang thung lũng tạo hồ Đa Thiện",
       "nguon": [
-       "https://www.sggp.org.vn/ngot-ngao-nhung-nu-hon-post281038.html",
-       "https://vnexpress.net/hang-nghin-nguoi-den-le-hoi-tinh-yeu-da-lat-2127237.html"
+       "https://vietnam.vnanet.vn/english/the-valley-of-love/220372.html",
+       "https://baonghean.vn/en/thung-lung-tinh-yeu-noi-tieng-nhat-viet-nam-10118140.html",
+       "https://vi.wikipedia.org/wiki/Thung_l%C5%A9ng_T%C3%ACnh_Y%C3%AAu"
       ],
       "do_chac": "cao"
-     },
-     {
-      "du_kien": "14/2/2009 lần 2: hàng nghìn người, đua thuyền đạp nước trên hồ, nhảy cha-cha-cha, đêm ca nhạc tình yêu [VnExpress 14/2/2009]",
-      "nguon": [
-       "https://vnexpress.net/hang-nghin-nguoi-den-le-hoi-tinh-yeu-da-lat-2127237.html"
-      ],
-      "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-03",
+    "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
    "anh": [
@@ -5844,56 +5853,47 @@
    "slug_pho": "thung-lung-tinh-yeu",
    "chuyen_them": [
     {
-     "tieu_de": "Tên có trước, hồ có sau",
-     "cau_mo": "Phía trước là con dốc xuống một thung lũng đầy thông. Cái tên của nó thì ai lên Đà Lạt cũng từng nghe qua.",
-     "bai_ke": "Bà con mình ơi, Thung lũng Tình Yêu nghe tên là thấy lãng mạn rồi. Mà cái tên này không phải tự nhiên mà có. Nó được đặt đi đặt lại mấy lần.\n\nHồi người Pháp còn ở Đà Lạt, thung lũng này là chỗ các cặp tình nhân người Pháp hay rủ nhau xuống chơi vào cuối tuần. Họ gọi nơi đây là Vallée d'Amour, nghĩa là Thung lũng Tình Yêu.\n\nNghe kể có một thời, chỗ này lại mang tên Thung lũng Hòa Bình. Chuyện này mới thấy ở mấy bài báo du lịch, chưa có sách nào ghi rõ.\n\nTới năm 1953, ông Nguyễn Vỹ, chủ tịch hội đồng thị xã Đà Lạt, đề nghị đổi các tên hồ, tên đường tiếng Pháp sang tiếng Việt. Cái tên Thung lũng Tình Yêu có từ đó, và giữ tới tận bây giờ.\n\nCòn cái hồ dưới đáy thung lũng thì sao? Nhiều người tưởng hồ có từ thời Pháp. Thật ra hồ ra đời sau cái tên gần hai chục năm. Năm 1972, người ta đắp một con đập chắn ngang thung lũng để giữ nước. Nước dâng lên thành hồ Đa Thiện, chính là mặt hồ bà con ngồi thuyền, đạp vịt bây giờ.\n\nNgày nay thung lũng đã thành một khu du lịch lớn, có vườn hoa, có đủ trò vui. Nhưng cái gốc của nó vẫn là chuyện rất giản dị: một thung lũng thông yên tĩnh, nơi người ta dắt nhau xuống hẹn hò cuối tuần.\n\nVậy đó bà con. Ở chỗ này, cái tên có trước, cái hồ có sau. Còn chuyện hẹn hò thì có từ trước cả hai.",
+     "tieu_de": "Ngày Valentine đầu tiên ở thung lũng",
+     "cau_mo": "Tới Thung lũng Tình Yêu, bà con thấy từng đôi dắt tay nhau. Mà lễ hội đúng ngày Valentine ở đây mới có từ năm 2008.",
+     "bai_ke": "Bà con mình ơi, ở Thung lũng Tình Yêu, lễ hội đúng ngày Valentine mới có từ năm 2008.\n\nNăm 2002, bản quy hoạch chung của Đà Lạt đã ghi Thung lũng Tình Yêu, ở phường 8, là một trong mấy khu du lịch mới cần làm.\n\nRồi ngày 14 tháng 2 năm 2008, khu du lịch tổ chức lễ hội Tình nhân lần đầu tiên. Báo Sài Gòn Giải Phóng kể hàng trăm cặp tình nhân cùng hàng ngàn du khách kéo về. Có trò chơi cho từng đôi, có đua xe đạp đôi, và có cả màn thi hôn lâu để lập \"kỷ lục\".\n\nHai tờ báo ghi cái kỷ lục nụ hôn năm đó dài ngắn khác nhau. Nên mình chỉ biết là có, còn bao nhiêu phút thì chưa chắc.\n\nNăm sau, ngày 14 tháng 2 năm 2009, lễ hội làm lần thứ hai. Báo VnExpress kể hàng ngàn người tới. Các đôi đua thuyền đạp nước trên hồ Đa Thiện trong thung lũng, rồi nhảy cha-cha-cha. Tối thì có ca nhạc về tình yêu.\n\nVậy đó bà con. Từ cuối thập niên 2000, ngày 14 tháng 2 có thêm một chỗ hẹn cho các đôi: Thung lũng Tình Yêu. Lần tới đạp vịt trên hồ, nhớ là hồi năm 2009 có người đua nhau đạp ở đây đó.",
      "nguon": [
-      "https://vietnam.vnanet.vn/english/the-valley-of-love/220372.html",
-      "https://vietnamnet.vn/en/the-valley-of-love-vietnams-most-romantic-sight-E166025.html",
-      "https://baonghean.vn/en/thung-lung-tinh-yeu-noi-tieng-nhat-viet-nam-10118140.html",
-      "https://vi.wikipedia.org/wiki/Thung_l%C5%A9ng_T%C3%ACnh_Y%C3%AAu",
-      "https://mia.vn/cam-nang-du-lich/thung-lung-tinh-yeu-co-gi-18817"
+      "https://hethongphapluat.vn/decision-no-409-2002-qd-ttg-of-may-27-2002-ratifying-the-readjusted-general-planning-of-da-lat-city-lam-dong-province-and-its-adjacent-areas-to-2020.html",
+      "https://www.sggp.org.vn/ngot-ngao-nhung-nu-hon-post281038.html",
+      "https://vnexpress.net/hang-nghin-nguoi-den-le-hoi-tinh-yeu-da-lat-2127237.html"
      ],
      "nguon_du_kien": [
       {
-       "du_kien": "Thời Pháp (những năm 1930) các cặp tình nhân người Pháp hay đến cuối tuần, gọi là Vallée d'Amour",
+       "du_kien": "Quy hoạch chung 2002 (QĐ 409/2002/QĐ-TTg) định làm khu du lịch mới, trong đó Thung lũng Tình Yêu ở phường 8 [Điều 1, mục khu du lịch nghỉ dưỡng]",
        "nguon": [
-        "https://vietnam.vnanet.vn/english/the-valley-of-love/220372.html",
-        "https://vietnamnet.vn/en/the-valley-of-love-vietnams-most-romantic-sight-E166025.html",
-        "https://baonghean.vn/en/thung-lung-tinh-yeu-noi-tieng-nhat-viet-nam-10118140.html",
-        "https://vi.wikipedia.org/wiki/Thung_l%C5%A9ng_T%C3%ACnh_Y%C3%AAu"
+        "https://hethongphapluat.vn/decision-no-409-2002-qd-ttg-of-may-27-2002-ratifying-the-readjusted-general-planning-of-da-lat-city-lam-dong-province-and-its-adjacent-areas-to-2020.html"
        ],
        "do_chac": "cao"
       },
       {
-       "du_kien": "Có thời gọi Thung lũng Hòa Bình (thời Bảo Đại) — chỉ bài du lịch chép nhau",
+       "du_kien": "14/2/2008 lễ hội Tình nhân (Valentine) lần đầu ở Thung lũng Tình Yêu: hàng trăm cặp, hàng ngàn khách; trò chơi đôi, đua xe đạp đôi, lập \"kỷ lục\" nụ hôn [SGGP 15/2/2008]; VnExpress 14/2/2009 ghi 2009 là lần thứ hai — khớp",
        "nguon": [
-        "https://vietnamnet.vn/en/the-valley-of-love-vietnams-most-romantic-sight-E166025.html",
-        "https://baonghean.vn/en/thung-lung-tinh-yeu-noi-tieng-nhat-viet-nam-10118140.html",
-        "https://vi.wikipedia.org/wiki/Thung_l%C5%A9ng_T%C3%ACnh_Y%C3%AAu"
-       ],
-       "do_chac": "chưa chắc"
-      },
-      {
-       "du_kien": "Năm 1953 ông Nguyễn Vỹ, Chủ tịch Hội đồng thị xã, đề nghị đổi tên Pháp sang Việt; có tên Thung lũng Tình Yêu",
-       "nguon": [
-        "https://vietnam.vnanet.vn/english/the-valley-of-love/220372.html",
-        "https://vi.wikipedia.org/wiki/Thung_l%C5%A9ng_T%C3%ACnh_Y%C3%AAu",
-        "https://mia.vn/cam-nang-du-lich/thung-lung-tinh-yeu-co-gi-18817"
+        "https://www.sggp.org.vn/ngot-ngao-nhung-nu-hon-post281038.html",
+        "https://vnexpress.net/hang-nghin-nguoi-den-le-hoi-tinh-yeu-da-lat-2127237.html"
        ],
        "do_chac": "cao"
       },
       {
-       "du_kien": "Năm 1972 đắp đập ngang thung lũng tạo hồ Đa Thiện",
+       "du_kien": "Độ dài \"kỷ lục\" nụ hôn 2008 lệch: 8 phút (SGGP) ↔ 10 phút 52 giây (VnExpress) → không nêu số",
        "nguon": [
-        "https://vietnam.vnanet.vn/english/the-valley-of-love/220372.html",
-        "https://baonghean.vn/en/thung-lung-tinh-yeu-noi-tieng-nhat-viet-nam-10118140.html",
-        "https://vi.wikipedia.org/wiki/Thung_l%C5%A9ng_T%C3%ACnh_Y%C3%AAu"
+        "https://www.sggp.org.vn/ngot-ngao-nhung-nu-hon-post281038.html",
+        "https://vnexpress.net/hang-nghin-nguoi-den-le-hoi-tinh-yeu-da-lat-2127237.html"
        ],
        "do_chac": "cao"
+      },
+      {
+       "du_kien": "14/2/2009 lần 2: hàng nghìn người, đua thuyền đạp nước trên hồ, nhảy cha-cha-cha, đêm ca nhạc tình yêu [VnExpress 14/2/2009]",
+       "nguon": [
+        "https://vnexpress.net/hang-nghin-nguoi-den-le-hoi-tinh-yeu-da-lat-2127237.html"
+       ],
+       "do_chac": "vừa"
       }
      ],
-     "ngay_kiem": "2026-12-02",
+     "ngay_kiem": "2026-12-03",
      "chua_chac": false
     }
    ]
@@ -7001,70 +7001,78 @@
     }
    ],
    "chuyen_ke": {
-    "tieu_de": "Hai năm, dân phố núi tăng gấp đôi",
-    "cau_mo": "Mấy làng rau, làng hoa ven Đà Lạt, nhiều làng mới chừng bảy chục năm tuổi. Chúng mọc lên sau một đợt người từ xa kéo tới.",
-    "bai_ke": "Bà con mình ơi, mấy làng rau, làng hoa quanh Đà Lạt, nhiều làng mới chừng bảy chục năm tuổi thôi. Chúng mọc lên sau một đợt người từ xa kéo tới.\n\nGiữa những năm 1950, người từ miền Bắc, miền Trung lên Đà Lạt rất đông. Sách sử chép chỉ trong hơn hai năm, dân thành phố từ hơn hai mươi lăm ngàn lên gần năm mươi chín ngàn người, tức là gấp đôi.\n\nSử gia Eric Jennings kể tới năm 1956 có hơn mười ba ngàn người mới tới định cư quanh Đà Lạt, trong đó có chừng bốn ngàn người dân tộc từ miền Bắc vô. Họ khai thêm năm trăm héc ta đất quanh thành phố. Ngay năm đầu, ruộng mới đã cho chừng hai trăm tấn lúa, rau, trái.\n\nNgười tới thì lập ấp. Như ấp Vạn Thành, báo kể là do bà con gốc Hà Nam lên lập. Cũng thời đó có thêm những ấp mới như Thái Phiên, Phát Chi.\n\nNhà thờ, tu viện cũng nhiều lên. Sách Jennings đếm: đầu thập niên 1950 Đà Lạt có chừng sáu ngàn người Công giáo, mấy năm sau đã hơn mười bốn ngàn. Một cuốn sách du lịch khác ghi sau đợt người tới, Đà Lạt có tới mấy chục dòng tu. Con số mỗi sách một khác, vì đếm vào những năm khác nhau.\n\nĐất mới khai, lúc đầu bà con trồng rau là chính. Về sau nhiều làng chuyển dần qua trồng hoa, thành mấy làng hoa bà con thấy bây giờ.\n\nVậy đó bà con. Những mái nhà kính trải dài ngoài ven phố có gốc từ mấy ngàn gia đình xa quê, lên đây cầm cuốc khai đất đồi.",
+    "tieu_de": "Từ luống rau thành vườn hồng",
+    "cau_mo": "Bà con để ý hai bên đường, nhà kính trồng hoa nối nhau san sát. Mình đang đi ngang làng hoa Vạn Thành.",
+    "bai_ke": "Bà con mình ơi, làng hoa Vạn Thành nằm cách trung tâm Đà Lạt chừng ba cây số thôi. Mà làng này có một chuyện rất đời: chuyện của những người từ xa tới, bắt đầu bằng mấy luống rau.\n\nCuối những năm 1950, nhiều gia đình người miền Bắc vào Đà Lạt lập nghiệp. Họ dựng nên ấp Vạn Thành. Nghe kể phần đông là người gốc Hà Nam.\n\nHồi đầu, bà con trồng rau. Cà rốt, su su, củ cải, mấy thứ rau quen thuộc của xứ lạnh.\n\nRồi tới đầu những năm 1990, có các công ty nước ngoài lên Đà Lạt thuê đất trồng hoa để xuất khẩu. Người Vạn Thành nhìn theo, cũng tập trồng hoa. Từ rau, bà con chuyển dần sang hoa. Nhà kính mọc lên từng mảnh, rồi phủ gần kín cả đất làng.\n\nLàng có đủ thứ hoa: hồng, cúc, ly, cẩm chướng, đồng tiền. Nhưng nổi nhất vẫn là hoa hồng. Báo VnExpress từng viết làng Vạn Thành cung cấp tới tám phần mười hoa hồng cho Đà Lạt.\n\nNghề hoa khá lên thì đời sống cũng khá lên. Có lần báo ghé làng, đếm được gần tám chục chiếc ô tô, cứ chừng hai nhà rưỡi là có một chiếc. Nông dân lái ô tô ra vườn, nghe vui mà có thật.\n\nBây giờ con đường chạy qua làng cũng mang luôn cái tên Vạn Thành. Ai muốn tìm làng hoa, cứ theo tên đường mà tới.\n\nVậy đó bà con. Bó hồng mình mua ở Đà Lạt, rất có thể đến từ một ngôi làng của người xa xứ, những người đã đổi luống rau thành vườn hoa.",
     "nguon": [
-     "https://vi.wikipedia.org/w/index.php?title=L%E1%BB%8Bch_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75842377",
-     "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375",
-     "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm",
-     "https://baolamdong.vn/print/475049.html",
      "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html",
-     "docs/research/chuyen_pho/thai-phien.json (kho)",
-     "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=23"
+     "https://vnexpress.net/lang-trong-hoa-sam-oto-di-lam-vuon-2285896.html",
+     "https://mia.vn/cam-nang-du-lich/lang-hoa-van-thanh-lac-vao-vuon-dia-duong-chon-da-lat-mong-mo-1355",
+     "https://znews.vn/ngon-doi-song-ao-moi-noi-o-da-lat-post1203440.html",
+     "https://saigoneer.com/saigon-food-culture/15538-da-lat,-the-unlikely-home-of-el-salvador-s-rare-pacamara-coffee-beans"
     ],
     "nguon_du_kien": [
      {
-      "du_kien": "1954–1956 dân Đà Lạt từ hơn 25 nghìn lên gần 59 nghìn (Wikipedia Lịch sử Đà Lạt, theo Địa chí Đà Lạt tr. 104; Biên niên sử: 1952 25.041 → 1956 58.958); Jennings: 1958 có 51.380 dân, người Công giáo tăng gấp đôi nhờ người di cư → ý \"gấp đôi\" có 2 nguồn",
+      "du_kien": "Làng cách trung tâm khoảng 3 km",
       "nguon": [
-       "https://vi.wikipedia.org/w/index.php?title=L%E1%BB%8Bch_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75842377",
-       "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375",
-       "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm"
-      ],
-      "do_chac": "cao"
-     },
-     {
-      "du_kien": "Tới 1956 có 13.368 người di cư định cư vùng Đà Lạt, trong đó ~4.000 người dân tộc từ miền Bắc; khai thêm 500 ha, năm đầu 200 tấn lúa, rau, trái [Jennings 2011] → \"sử gia kể\"",
-      "nguon": [
-       "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm"
+       "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html"
       ],
       "do_chac": "vừa"
      },
      {
-      "du_kien": "Vạn Thành do nông dân gốc Hà Nam di cư lập thập niên 1950 (Báo Lâm Đồng 2026; VnExpress 2013)",
+      "du_kien": "Ấp Vạn Thành hình thành cuối thập niên 1950, trên 70% là người gốc Bắc",
       "nguon": [
-       "https://baolamdong.vn/print/475049.html",
+       "https://vnexpress.net/lang-trong-hoa-sam-oto-di-lam-vuon-2285896.html",
+       "https://mia.vn/cam-nang-du-lich/lang-hoa-van-thanh-lac-vao-vuon-dia-duong-chon-da-lat-mong-mo-1355"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Người Hà Nam di cư lập làng",
+      "nguon": [
+       "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html",
+       "https://mia.vn/cam-nang-du-lich/lang-hoa-van-thanh-lac-vao-vuon-dia-duong-chon-da-lat-mong-mo-1355"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Ban đầu trồng cà rốt, su su, củ cải",
+      "nguon": [
+       "https://vnexpress.net/lang-trong-hoa-sam-oto-di-lam-vuon-2285896.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đầu thập niên 1990 công ty nước ngoài thuê đất trồng hoa xuất khẩu, nông dân Vạn Thành chuyển theo; 95% đất nông nghiệp phủ nhà kính",
+      "nguon": [
+       "https://vnexpress.net/lang-trong-hoa-sam-oto-di-lam-vuon-2285896.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Hoa: hồng, cúc, ly, cẩm chướng, đồng tiền; làng cung cấp 80% hoa hồng cho Đà Lạt",
+      "nguon": [
        "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html"
       ],
-      "do_chac": "cao"
+      "do_chac": "vừa"
      },
      {
-      "du_kien": "Lập ấp Thái Phiên, Phát Chi khoảng 1955 (Wikipedia Biên niên sử; chuyện thai-phien trong kho ghi Thái Phiên 1956 → không nêu năm). Không nói người Thái Phiên là người di cư 1954 (theo chuyện thai-phien họ từ Lào về)",
+      "du_kien": "Gần 80 ô tô, khoảng 2,5 gia đình một xe (2011)",
       "nguon": [
-       "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375",
-       "docs/research/chuyen_pho/thai-phien.json (kho)"
+       "https://vnexpress.net/lang-trong-hoa-sam-oto-di-lam-vuon-2285896.html"
       ],
-      "do_chac": "cao"
+      "do_chac": "vừa"
      },
      {
-      "du_kien": "Người Công giáo 6.141 (1952) → 14.174 (1958) [Jennings]; 38 dòng tu sau 1954 (Võ Lê Hồng, tờ 23) ↔ 29 dòng (Wikipedia) ↔ 15 dòng năm 1958 (Jennings) → kể \"mấy chục\", nói rõ các sách lệch",
+      "du_kien": "Đường qua làng mang tên Vạn Thành",
       "nguon": [
-       "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm",
-       "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=23",
-       "https://vi.wikipedia.org/w/index.php?title=L%E1%BB%8Bch_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75842377"
-      ],
-      "do_chac": "cao"
-     },
-     {
-      "du_kien": "Ban đầu trồng rau, về sau chuyển sang hoa (Báo Lâm Đồng 2026 về Vạn Thành; chuyện van-thanh trong kho)",
-      "nguon": [
-       "https://baolamdong.vn/print/475049.html",
-       "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html"
+       "https://znews.vn/ngon-doi-song-ao-moi-noi-o-da-lat-post1203440.html",
+       "https://saigoneer.com/saigon-food-culture/15538-da-lat,-the-unlikely-home-of-el-salvador-s-rare-pacamara-coffee-beans"
       ],
       "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-03",
+    "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
    "anh": [
@@ -7085,78 +7093,70 @@
    "slug_pho": "van-thanh",
    "chuyen_them": [
     {
-     "tieu_de": "Từ luống rau thành vườn hồng",
-     "cau_mo": "Bà con để ý hai bên đường, nhà kính trồng hoa nối nhau san sát. Mình đang đi ngang làng hoa Vạn Thành.",
-     "bai_ke": "Bà con mình ơi, làng hoa Vạn Thành nằm cách trung tâm Đà Lạt chừng ba cây số thôi. Mà làng này có một chuyện rất đời: chuyện của những người từ xa tới, bắt đầu bằng mấy luống rau.\n\nCuối những năm 1950, nhiều gia đình người miền Bắc vào Đà Lạt lập nghiệp. Họ dựng nên ấp Vạn Thành. Nghe kể phần đông là người gốc Hà Nam.\n\nHồi đầu, bà con trồng rau. Cà rốt, su su, củ cải, mấy thứ rau quen thuộc của xứ lạnh.\n\nRồi tới đầu những năm 1990, có các công ty nước ngoài lên Đà Lạt thuê đất trồng hoa để xuất khẩu. Người Vạn Thành nhìn theo, cũng tập trồng hoa. Từ rau, bà con chuyển dần sang hoa. Nhà kính mọc lên từng mảnh, rồi phủ gần kín cả đất làng.\n\nLàng có đủ thứ hoa: hồng, cúc, ly, cẩm chướng, đồng tiền. Nhưng nổi nhất vẫn là hoa hồng. Báo VnExpress từng viết làng Vạn Thành cung cấp tới tám phần mười hoa hồng cho Đà Lạt.\n\nNghề hoa khá lên thì đời sống cũng khá lên. Có lần báo ghé làng, đếm được gần tám chục chiếc ô tô, cứ chừng hai nhà rưỡi là có một chiếc. Nông dân lái ô tô ra vườn, nghe vui mà có thật.\n\nBây giờ con đường chạy qua làng cũng mang luôn cái tên Vạn Thành. Ai muốn tìm làng hoa, cứ theo tên đường mà tới.\n\nVậy đó bà con. Bó hồng mình mua ở Đà Lạt, rất có thể đến từ một ngôi làng của người xa xứ, những người đã đổi luống rau thành vườn hoa.",
+     "tieu_de": "Hai năm, dân phố núi tăng gấp đôi",
+     "cau_mo": "Mấy làng rau, làng hoa ven Đà Lạt, nhiều làng mới chừng bảy chục năm tuổi. Chúng mọc lên sau một đợt người từ xa kéo tới.",
+     "bai_ke": "Bà con mình ơi, mấy làng rau, làng hoa quanh Đà Lạt, nhiều làng mới chừng bảy chục năm tuổi thôi. Chúng mọc lên sau một đợt người từ xa kéo tới.\n\nGiữa những năm 1950, người từ miền Bắc, miền Trung lên Đà Lạt rất đông. Sách sử chép chỉ trong hơn hai năm, dân thành phố từ hơn hai mươi lăm ngàn lên gần năm mươi chín ngàn người, tức là gấp đôi.\n\nSử gia Eric Jennings kể tới năm 1956 có hơn mười ba ngàn người mới tới định cư quanh Đà Lạt, trong đó có chừng bốn ngàn người dân tộc từ miền Bắc vô. Họ khai thêm năm trăm héc ta đất quanh thành phố. Ngay năm đầu, ruộng mới đã cho chừng hai trăm tấn lúa, rau, trái.\n\nNgười tới thì lập ấp. Như ấp Vạn Thành, báo kể là do bà con gốc Hà Nam lên lập. Cũng thời đó có thêm những ấp mới như Thái Phiên, Phát Chi.\n\nNhà thờ, tu viện cũng nhiều lên. Sách Jennings đếm: đầu thập niên 1950 Đà Lạt có chừng sáu ngàn người Công giáo, mấy năm sau đã hơn mười bốn ngàn. Một cuốn sách du lịch khác ghi sau đợt người tới, Đà Lạt có tới mấy chục dòng tu. Con số mỗi sách một khác, vì đếm vào những năm khác nhau.\n\nĐất mới khai, lúc đầu bà con trồng rau là chính. Về sau nhiều làng chuyển dần qua trồng hoa, thành mấy làng hoa bà con thấy bây giờ.\n\nVậy đó bà con. Những mái nhà kính trải dài ngoài ven phố có gốc từ mấy ngàn gia đình xa quê, lên đây cầm cuốc khai đất đồi.",
      "nguon": [
+      "https://vi.wikipedia.org/w/index.php?title=L%E1%BB%8Bch_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75842377",
+      "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375",
+      "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm",
+      "https://baolamdong.vn/print/475049.html",
       "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html",
-      "https://vnexpress.net/lang-trong-hoa-sam-oto-di-lam-vuon-2285896.html",
-      "https://mia.vn/cam-nang-du-lich/lang-hoa-van-thanh-lac-vao-vuon-dia-duong-chon-da-lat-mong-mo-1355",
-      "https://znews.vn/ngon-doi-song-ao-moi-noi-o-da-lat-post1203440.html",
-      "https://saigoneer.com/saigon-food-culture/15538-da-lat,-the-unlikely-home-of-el-salvador-s-rare-pacamara-coffee-beans"
+      "docs/research/chuyen_pho/thai-phien.json (kho)",
+      "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=23"
      ],
      "nguon_du_kien": [
       {
-       "du_kien": "Làng cách trung tâm khoảng 3 km",
+       "du_kien": "1954–1956 dân Đà Lạt từ hơn 25 nghìn lên gần 59 nghìn (Wikipedia Lịch sử Đà Lạt, theo Địa chí Đà Lạt tr. 104; Biên niên sử: 1952 25.041 → 1956 58.958); Jennings: 1958 có 51.380 dân, người Công giáo tăng gấp đôi nhờ người di cư → ý \"gấp đôi\" có 2 nguồn",
        "nguon": [
-        "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html"
-       ],
-       "do_chac": "vừa"
-      },
-      {
-       "du_kien": "Ấp Vạn Thành hình thành cuối thập niên 1950, trên 70% là người gốc Bắc",
-       "nguon": [
-        "https://vnexpress.net/lang-trong-hoa-sam-oto-di-lam-vuon-2285896.html",
-        "https://mia.vn/cam-nang-du-lich/lang-hoa-van-thanh-lac-vao-vuon-dia-duong-chon-da-lat-mong-mo-1355"
+        "https://vi.wikipedia.org/w/index.php?title=L%E1%BB%8Bch_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75842377",
+        "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375",
+        "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm"
        ],
        "do_chac": "cao"
       },
       {
-       "du_kien": "Người Hà Nam di cư lập làng",
+       "du_kien": "Tới 1956 có 13.368 người di cư định cư vùng Đà Lạt, trong đó ~4.000 người dân tộc từ miền Bắc; khai thêm 500 ha, năm đầu 200 tấn lúa, rau, trái [Jennings 2011] → \"sử gia kể\"",
        "nguon": [
-        "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html",
-        "https://mia.vn/cam-nang-du-lich/lang-hoa-van-thanh-lac-vao-vuon-dia-duong-chon-da-lat-mong-mo-1355"
+        "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Vạn Thành do nông dân gốc Hà Nam di cư lập thập niên 1950 (Báo Lâm Đồng 2026; VnExpress 2013)",
+       "nguon": [
+        "https://baolamdong.vn/print/475049.html",
+        "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html"
        ],
        "do_chac": "cao"
       },
       {
-       "du_kien": "Ban đầu trồng cà rốt, su su, củ cải",
+       "du_kien": "Lập ấp Thái Phiên, Phát Chi khoảng 1955 (Wikipedia Biên niên sử; chuyện thai-phien trong kho ghi Thái Phiên 1956 → không nêu năm). Không nói người Thái Phiên là người di cư 1954 (theo chuyện thai-phien họ từ Lào về)",
        "nguon": [
-        "https://vnexpress.net/lang-trong-hoa-sam-oto-di-lam-vuon-2285896.html"
+        "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375",
+        "docs/research/chuyen_pho/thai-phien.json (kho)"
        ],
-       "do_chac": "vừa"
+       "do_chac": "cao"
       },
       {
-       "du_kien": "Đầu thập niên 1990 công ty nước ngoài thuê đất trồng hoa xuất khẩu, nông dân Vạn Thành chuyển theo; 95% đất nông nghiệp phủ nhà kính",
+       "du_kien": "Người Công giáo 6.141 (1952) → 14.174 (1958) [Jennings]; 38 dòng tu sau 1954 (Võ Lê Hồng, tờ 23) ↔ 29 dòng (Wikipedia) ↔ 15 dòng năm 1958 (Jennings) → kể \"mấy chục\", nói rõ các sách lệch",
        "nguon": [
-        "https://vnexpress.net/lang-trong-hoa-sam-oto-di-lam-vuon-2285896.html"
+        "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm",
+        "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=23",
+        "https://vi.wikipedia.org/w/index.php?title=L%E1%BB%8Bch_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75842377"
        ],
-       "do_chac": "vừa"
+       "do_chac": "cao"
       },
       {
-       "du_kien": "Hoa: hồng, cúc, ly, cẩm chướng, đồng tiền; làng cung cấp 80% hoa hồng cho Đà Lạt",
+       "du_kien": "Ban đầu trồng rau, về sau chuyển sang hoa (Báo Lâm Đồng 2026 về Vạn Thành; chuyện van-thanh trong kho)",
        "nguon": [
+        "https://baolamdong.vn/print/475049.html",
         "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html"
-       ],
-       "do_chac": "vừa"
-      },
-      {
-       "du_kien": "Gần 80 ô tô, khoảng 2,5 gia đình một xe (2011)",
-       "nguon": [
-        "https://vnexpress.net/lang-trong-hoa-sam-oto-di-lam-vuon-2285896.html"
-       ],
-       "do_chac": "vừa"
-      },
-      {
-       "du_kien": "Đường qua làng mang tên Vạn Thành",
-       "nguon": [
-        "https://znews.vn/ngon-doi-song-ao-moi-noi-o-da-lat-post1203440.html",
-        "https://saigoneer.com/saigon-food-culture/15538-da-lat,-the-unlikely-home-of-el-salvador-s-rare-pacamara-coffee-beans"
        ],
        "do_chac": "cao"
       }
      ],
-     "ngay_kiem": "2026-12-02",
+     "ngay_kiem": "2026-12-03",
      "chua_chac": false
     }
    ]
@@ -12433,8 +12433,9 @@
    "chuyen_ke": {
     "tieu_de": "Tối cuối tuần, phố trả cho người đi bộ",
     "cau_mo": "Xe mình đang lên tới Khu Hòa Bình, ngay phía trên chợ Đà Lạt. Tối cuối tuần, khúc này xe phải nhường hết đường cho người đi bộ đó bà con.",
-    "bai_ke": "Bà con mình ơi, Khu Hòa Bình là cái bụng của trung tâm Đà Lạt. Giữa khu là rạp 3 tháng 4, xung quanh là mấy con đường nhỏ, con dốc nhỏ dẫn xuống chợ, xuống chợ đêm.\n\nNghe kể, từ cuối năm 2013, thành phố bắt đầu dành khu này cho người đi bộ vào buổi tối cuối tuần. Khu trung tâm chật, đường nhỏ, lại toàn dốc. Tối thứ Bảy, Chủ nhật, khách lên chơi đông, ai cũng muốn ra chợ đêm, xe máy xe hơi chen nhau kẹt cứng, nhất là mấy dịp lễ.\n\nĐóng đường cho xe rồi, khu trung tâm bỗng thành một cái sân chung. Người ta thong thả đi từ trước rạp, xuống con dốc Lê Đại Hành, qua cầu thang La Tulip, rồi xuống tới chợ đêm.\n\nRồi có một thời gian khá dài, phố đi bộ phải tạm dừng. Một phần vì chuyện giữ trật tự giao thông, một phần vì mấy năm dịch bệnh.\n\nTới cuối tháng Tư năm 2024, phố đi bộ Hòa Bình mở lại. Lễ mở màn làm ngay trước rạp 3 tháng 4. Vòng đi bộ dài chừng một cây số, gồm mấy đường quanh rạp như Tăng Bạt Hổ, Trương Công Định, Nguyễn Chí Thanh, Nguyễn Thị Minh Khai và con dốc Lê Đại Hành. Trước rạp có sân khấu ca múa. Dốc Lê Đại Hành có nhạc đường phố.\n\nVậy đó bà con. Ngày thường, xe chạy tấp nập. Tối cuối tuần, phố được trả lại cho người đi bộ, cho tiếng đàn tiếng hát giữa trời lạnh của phố núi.",
+    "bai_ke": "Bà con mình ơi, Khu Hòa Bình là cái bụng của trung tâm Đà Lạt. Giữa khu là rạp 3 tháng 4, xung quanh là mấy con đường nhỏ, con dốc nhỏ dẫn xuống chợ, xuống chợ đêm.\n\nTừ cuối năm 2003, thành phố bắt đầu dành khu này cho người đi bộ vào buổi tối cuối tuần. Khu trung tâm chật, đường nhỏ, lại toàn dốc. Tối thứ Bảy, Chủ nhật, khách lên chơi đông, ai cũng muốn ra chợ đêm, xe máy xe hơi chen nhau kẹt cứng, nhất là mấy dịp lễ.\n\nĐóng đường cho xe rồi, khu trung tâm bỗng thành một cái sân chung. Người ta thong thả đi từ trước rạp, xuống con dốc Lê Đại Hành, qua cầu thang La Tulip, rồi xuống tới chợ đêm.\n\nRồi có một thời gian khá dài, phố đi bộ phải tạm dừng. Một phần vì chuyện giữ trật tự giao thông, một phần vì mấy năm dịch bệnh.\n\nTới cuối tháng Tư năm 2024, phố đi bộ Hòa Bình mở lại. Lễ mở màn làm ngay trước rạp 3 tháng 4. Vòng đi bộ dài chừng một cây số, gồm mấy đường quanh rạp như Tăng Bạt Hổ, Trương Công Định, Nguyễn Chí Thanh, Nguyễn Thị Minh Khai và con dốc Lê Đại Hành. Trước rạp có sân khấu ca múa. Dốc Lê Đại Hành có nhạc đường phố.\n\nVậy đó bà con. Ngày thường, xe chạy tấp nập. Tối cuối tuần, phố được trả lại cho người đi bộ, cho tiếng đàn tiếng hát giữa trời lạnh của phố núi.",
     "nguon": [
+     "https://tuoitre.vn/cho-dem-da-lat-243321.htm",
      "https://mia.vn/cam-nang-du-lich/pho-di-bo-da-lat-khong-don-gian-chi-la-mot-con-pho-nhon-nhip-moi-toi-cuoi-tuan-1489",
      "https://vneconomy.vn/da-lat-muon-xay-them-cho-dem-va-pho-di-bo-de-giu-chan-du-khach.htm",
      "https://nhandan.vn/ocop/them-mot-tuyen-pho-di-bo-lang-man-tai-pho-nui-da-lat-post813400.html",
@@ -12443,11 +12444,12 @@
     ],
     "nguon_du_kien": [
      {
-      "du_kien": "Phố đi bộ Đà Lạt chính thức hoạt động ngày 22/11/2013, lấy Khu Hòa Bình làm trung tâm (chỉ một trang du lịch ghi; bài kể dùng 'nghe kể', 'cuối năm 2013')",
+      "du_kien": "Phố đi bộ Đà Lạt chính thức hoạt động từ 22/11/2003, tối thứ bảy, chủ nhật, quanh Khu Hòa Bình (Tuổi Trẻ 17/2/2008). Một trang du lịch (mia.vn) ghi 22/11/2013 — bài báo năm 2008 đã nhắc nên 2013 là chép nhầm (soát 03/12/2026)",
       "nguon": [
+       "https://tuoitre.vn/cho-dem-da-lat-243321.htm",
        "https://mia.vn/cam-nang-du-lich/pho-di-bo-da-lat-khong-don-gian-chi-la-mot-con-pho-nhon-nhip-moi-toi-cuoi-tuan-1489"
       ],
-      "do_chac": "vừa"
+      "do_chac": "cao"
      },
      {
       "du_kien": "Khu Hòa Bình và chợ Đà Lạt tập trung đông người nên hay ùn tắc, kẹt xe nghiêm trọng dịp lễ",
@@ -13117,485 +13119,6 @@
      "chua_chac": false
     }
    ]
-  },
-  {
-   "id": "thoi_hoa_di_tet_1979",
-   "ten_nay": "Hoa Đà Lạt đi Tết",
-   "ten_cu": null,
-   "lat": 11.9402416,
-   "lon": 108.4375758,
-   "sai_so_m": 300,
-   "the_1963": null,
-   "cau_ngan": [],
-   "chuyen_ke": {
-    "tieu_de": "Lay ơn Đà Lạt ra Hà Nội ăn Tết",
-    "cau_mo": "Tết nào hoa Đà Lạt cũng đi khắp nước. Mà chuyện hoa phố núi bay ra Bắc ăn Tết, báo đã viết từ gần năm chục năm trước.",
-    "bai_ke": "Bà con mình ơi, giờ Tết nào hoa Đà Lạt cũng đi khắp nước. Mà chuyện hoa phố núi bay ra Bắc ăn Tết, báo đã viết từ gần năm chục năm trước.\n\nTết năm 1979, báo Lao Động có bài kể: dịp này hoa Đà Lạt thường lên ô tô, lên máy bay, về Sài Gòn, ra Huế, ra tận Hà Nội. Hoa hồng thì cả chục thứ, lay ơn năm bảy màu, rồi phong lan.\n\nCùng số báo, một lá thư Tết kể chuyện phố Hà Nội: nghe đâu năm nay, bên mấy thứ hoa của làng Ngọc Hà, còn có lay ơn Đà Lạt nữa đó. Báo Hà Nội Mới thì đưa tin Hội hoa xuân ở công viên Thống Nhất năm ấy có hoa của mấy thành phố, trong đó có Đà Lạt.\n\nNgọc Hà là một trong mấy làng hoa ngoài Bắc, mà mấy chục năm trước đã có người được tuyển từ đó lên Đà Lạt lập ấp trồng hoa. Giờ hoa Đà Lạt lại bay ngược ra, bày ngay cạnh hoa Ngọc Hà.\n\nCũng Tết đó, có bạn đọc viết thư lên báo Nhân Dân, đề nghị lập một vườn lan lớn ở Đà Lạt để trồng lan bán ra nước ngoài. Hơn chục năm sau, một cuốn sách du lịch kể trong Vườn hoa thành phố, phần phía trong đã dành trồng hoa ly để xuất khẩu. Sách còn kể đủ thứ hồng Đà Lạt: hồng vàng, hồng trắng, hồng phấn, và hồng B.B, đặt tên theo màu son môi của một cô đào điện ảnh Pháp.\n\nVậy đó bà con. Mấy bông lay ơn ra Bắc ăn Tết năm nào giờ đã thành cả một nghề hoa đi khắp nơi.",
-    "nguon": [
-     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qio19790125.2.9",
-     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qio19790125.2.28",
-     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=UyRl19790107.2.11",
-     "https://tuoitre.vn/hoa-da-lat-tu-35-luu-dan-ha-thanh-den-vua-hoa-chau-a-20260219102222009.htm",
-     "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html",
-     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik19790213.2.27",
-     "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=35"
-    ],
-    "nguon_du_kien": [
-     {
-      "du_kien": "Tết 1979 hoa Đà Lạt (hồng cả chục thứ, lay ơn năm bảy màu, phong lan) lên ô tô, máy bay về Sài Gòn, Huế, Hà Nội [Lao Động 25/01/1979, \"Cúc đá Đà Lạt\"]",
-      "nguon": [
-       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qio19790125.2.9"
-      ],
-      "do_chac": "vừa"
-     },
-     {
-      "du_kien": "Thư Tết \"Chuyện phố mình\": Hà Nội Tết này có lay ơn Đà Lạt bên hoa Ngọc Hà [Lao Động 25/01/1979]; Hội hoa xuân 1979 ở công viên Thống Nhất có Đà Lạt tham dự [Hà Nội Mới 07/01/1979] → ý \"hoa Đà Lạt ra Hà Nội Tết 1979\" có 2 báo khác nhau",
-      "nguon": [
-       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qio19790125.2.28",
-       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=UyRl19790107.2.11"
-      ],
-      "do_chac": "cao"
-     },
-     {
-      "du_kien": "Người làng hoa Ngọc Hà, Quảng Bá, Tây Tựu được tuyển lên Đà Lạt lập ấp Hà Đông (Tuổi Trẻ 2026; VnExpress 2013 — xem ap-ha-dong.json trong kho)",
-      "nguon": [
-       "https://tuoitre.vn/hoa-da-lat-tu-35-luu-dan-ha-thanh-den-vua-hoa-chau-a-20260219102222009.htm",
-       "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html"
-      ],
-      "do_chac": "cao"
-     },
-     {
-      "du_kien": "Bạn đọc Nhân Dân 2/1979 đề nghị lập vườn lan quốc gia, một vườn lớn ở Đà Lạt làm trung tâm lan xuất khẩu [Nhân Dân 13/02/1979]",
-      "nguon": [
-       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik19790213.2.27"
-      ],
-      "do_chac": "vừa"
-     },
-     {
-      "du_kien": "Vườn hoa thành phố: phần phía trong trồng hoa ly xuất khẩu; các giống hồng vàng (Josephine), trắng, phấn (Grace de Monaco), hồng B.B theo màu son Brigitte Bardot [Võ Lê Hồng 1992, tờ PDF 35] — lời kể không nêu tên người",
-      "nguon": [
-       "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=35"
-      ],
-      "do_chac": "vừa"
-     }
-    ],
-    "ngay_kiem": "2026-12-03",
-    "chua_chac": false
-   },
-   "anh": [],
-   "loai": "chuyen_xua",
-   "chu_de": "Đà Lạt 1945–1999",
-   "duong": null
-  },
-  {
-   "id": "thoi_rau_xuong_sai_gon",
-   "ten_nay": "Rau Đà Lạt xuống Sài Gòn (1950–1999)",
-   "ten_cu": null,
-   "lat": 11.9402416,
-   "lon": 108.4375758,
-   "sai_so_m": 300,
-   "the_1963": null,
-   "cau_ngan": [],
-   "chuyen_ke": {
-    "tieu_de": "Rau Đà Lạt đi đủ đường xuống phố",
-    "cau_mo": "Bà con ở Sài Gòn chắc quen bó cải, củ cà rốt ghi chữ Đà Lạt. Cái tiếng ấy giữa thế kỷ trước đã thành chuyện lớn rồi.",
-    "bai_ke": "Bà con mình ơi, ở chợ Sài Gòn, bó cải, củ cà rốt mà ghi chữ Đà Lạt là người ta để ý liền. Cái tiếng ấy có từ lâu, mà giữa thế kỷ trước nó đã thành chuyện lớn.\n\nTheo sách của sử gia Eric Jennings, riêng tháng 11 năm 1951, Đà Lạt chở xuống Sài Gòn chừng ba trăm năm mươi sáu tấn rau Tây tươi. Sách kể những năm 1950, cả vùng Lâm Viên mỗi năm đưa đi chừng sáu ngàn tấn rau trái.\n\nRau đi đủ đường. Xe tải chở rau đổ đèo xuống đồng bằng. Còn cái sân bay nhỏ Cam Ly ở phía tây thành phố, theo một cuốn sách du lịch, ngày trước cũng từng dùng để chở rau đi bán.\n\nNgười miền Bắc đọc báo giới thiệu Đà Lạt cũng được nghe kể: xà lách Đà Lạt, hoa Đà Lạt nổi tiếng khắp nơi.\n\nTết năm 1979, báo Sài Gòn Giải Phóng viết công ty rau quả thành phố mỗi ngày đưa về hơn hai trăm tấn rau cho bà con ăn Tết, mà nguồn chính là rau Đà Lạt. Chừng mười năm sau, tin chợ Bến Thành, chợ Bàn Cờ in trên báo vẫn để riêng một dòng cho \"rau Đà Lạt\": bắp cải, cà rốt Đà Lạt, người Sài Gòn vẫn tìm mua.\n\nTới cuối thập niên 1990, một cuốn sách ảnh về Đà Lạt ghi chợ Đà Lạt là đầu mối rau xanh chính cho Sài Gòn, cho các tỉnh Nam Bộ và Nam Trung Bộ.\n\nVậy đó bà con. Mấy chục năm qua, thời nào cũng vậy, nồi canh bắp cải ở Sài Gòn vẫn có một phần đến từ mấy sườn đồi phố núi.",
-    "nguon": [
-     "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm",
-     "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=17",
-     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik19750406.2.12",
-     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=UyRi19790126.2.12",
-     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=UyRi19880907.2.9",
-     "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=140"
-    ],
-    "nguon_du_kien": [
-     {
-      "du_kien": "Riêng tháng 11/1951 Đà Lạt chở 356,5 tấn \"rau Tây tươi\" xuống Sài Gòn; thập niên 1950 vùng Lang-Bian đưa đi ~6.000 tấn rau trái/năm [Jennings, Imperial Heights 2011, chương 1946–1975] → giữ \"theo sách\"",
-      "nguon": [
-       "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm"
-      ],
-      "do_chac": "vừa"
-     },
-     {
-      "du_kien": "Sân bay Cam Ly cách trung tâm 5 km về phía tây, ngoài việc khác còn dùng chở rau đi bán; không ghi năm [Võ Lê Hồng 1992, tờ PDF 17] → \"theo một cuốn sách\"; bỏ phần quân sự",
-      "nguon": [
-       "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=17"
-      ],
-      "do_chac": "vừa"
-     },
-     {
-      "du_kien": "Báo Nhân Dân 4/1975 giới thiệu: xà lách, hoa, thông năm lá Đà Lạt nổi tiếng khắp nơi (lời kể không nêu năm)",
-      "nguon": [
-       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik19750406.2.12"
-      ],
-      "do_chac": "vừa"
-     },
-     {
-      "du_kien": "Tết 1979 Công ty Rau quả TP.HCM mỗi ngày đưa về hơn 200 tấn rau, nguồn chính là rau Đà Lạt [Sài Gòn Giải Phóng 26/01/1979]",
-      "nguon": [
-       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=UyRi19790126.2.12"
-      ],
-      "do_chac": "vừa"
-     },
-     {
-      "du_kien": "Bảng giá chợ Bến Thành, Bàn Cờ 6/9/1988: rau Đà Lạt (bắp cải, cà rốt) có dòng riêng [SGGP 07/09/1988] — lời kể không nêu giá",
-      "nguon": [
-       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=UyRi19880907.2.9"
-      ],
-      "do_chac": "vừa"
-     },
-     {
-      "du_kien": "Cuối thập niên 1990 chợ Đà Lạt là đầu mối rau, hoa, trái chính cho TP.HCM, Nam Bộ, Nam Trung Bộ [Mạnh Thường 2000, tr. 139]",
-      "nguon": [
-       "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=140"
-      ],
-      "do_chac": "vừa"
-     },
-     {
-      "du_kien": "Ý chính \"rau Đà Lạt là nguồn rau lớn cho Sài Gòn từ thập niên 1950 tới 1990\" có nhiều nguồn độc lập khớp nhau (Jennings, SGGP 1979, SGGP 1988, Mạnh Thường)",
-      "nguon": [
-       "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm",
-       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=UyRi19790126.2.12",
-       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=UyRi19880907.2.9",
-       "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=140"
-      ],
-      "do_chac": "cao"
-     }
-    ],
-    "ngay_kiem": "2026-12-03",
-    "chua_chac": false
-   },
-   "anh": [],
-   "loai": "chuyen_xua",
-   "chu_de": "Đà Lạt 1945–1999",
-   "duong": null
-  },
-  {
-   "id": "thoi_thanh_pho_truong_hoc",
-   "ten_nay": "Đà Lạt – thành phố trường học",
-   "ten_cu": null,
-   "lat": 11.9402416,
-   "lon": 108.4375758,
-   "sai_so_m": 300,
-   "the_1963": null,
-   "cau_ngan": [],
-   "chuyen_ke": {
-    "tieu_de": "Nhà khá giả gửi con lên phố núi học",
-    "cau_mo": "Người Đà Lạt lớn tuổi hay gọi quê mình là thành phố trường học. Cái tên đó có gốc từ giữa thế kỷ trước.",
-    "bai_ke": "Bà con mình ơi, người Đà Lạt lớn tuổi hay gọi quê mình là thành phố trường học. Cái tên đó có gốc từ mấy chục năm giữa thế kỷ trước.\n\nThời Pháp, Đà Lạt đã có trường Lycée Yersin. Rồi tới năm 1952, có thêm một trường trung học của người Việt. Sử gia Eric Jennings kể trường mở ra như để đua với Lycée Yersin. Về sau trường đó thành trường nữ Bùi Thị Xuân. Ít năm sau lại có thêm trường nam Trần Hưng Đạo. Jennings viết hồi đầu thập niên 1950, Đà Lạt là nơi trường lớp mọc nhanh nhất vùng.\n\nTới cuối những năm 1950, theo sách Jennings, Đà Lạt có mười chín trường do các dòng tu Công giáo mở. Năm 1959, một linh mục ghi lại: tám phần mười học trò mới vô trường không phải người theo đạo. Tức là trường tốt thì nhà nào cũng gửi con vô.\n\nMột cuốn sách du lịch in đầu những năm 1990 kể: ngày trước, nhờ khí hậu mát mẻ, nhiều nhà khá giả ở Sài Gòn và các tỉnh gửi con lên Đà Lạt ăn học.\n\nSách cũng kể có một trường nội trú gần nhà thờ Cam Ly, mở đầu thập niên 1960. Các linh mục gom con em người dân tộc ở mấy buôn làng xa về đây, lo cho ăn ở, đi học.\n\nSách sử chép tới giữa những năm 1970, cả thành phố có chừng sáu chục trường học, trong khi dân số chưa tới trăm ngàn người.\n\nVậy đó bà con. Một thành phố nhỏ mà có cả mấy chục ngôi trường, học trò từ khắp nơi lên. Cái tên thành phố trường học có từ những năm đó.",
-    "nguon": [
-     "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm",
-     "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie3.pdf#page=16",
-     "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375",
-     "docs/research/chuyen_pho/truong-tran-hung-dao.json (kho)",
-     "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=20",
-     "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=73",
-     "https://vi.wikipedia.org/w/index.php?title=L%E1%BB%8Bch_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75842377"
-    ],
-    "nguon_du_kien": [
-     {
-      "du_kien": "Năm 1952 mở trường trung học Việt (Lycée Vietnamien), đua với Lycée Yersin [Jennings]; EFEO: trường trung học Việt 1952; Wikipedia Biên niên sử: → Phương Mai → Quang Trung → 1957 Bùi Thị Xuân",
-      "nguon": [
-       "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm",
-       "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie3.pdf#page=16",
-       "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375"
-      ],
-      "do_chac": "cao"
-     },
-     {
-      "du_kien": "Trường nam trung học Trần Hưng Đạo khai giảng 1956 (Wikipedia Biên niên sử; chuyện truong-tran-hung-dao trong kho) → kể \"ít năm sau\"",
-      "nguon": [
-       "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375",
-       "docs/research/chuyen_pho/truong-tran-hung-dao.json (kho)"
-      ],
-      "do_chac": "cao"
-     },
-     {
-      "du_kien": "Đầu thập niên 1950 Đà Lạt là nơi trường lớp mọc nhanh nhất vùng Quốc gia Việt Nam [Jennings] → \"Jennings viết\"",
-      "nguon": [
-       "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm"
-      ],
-      "do_chac": "vừa"
-     },
-     {
-      "du_kien": "Cuối thập niên 1950: 19 trường Công giáo; 1959 linh mục Parrel ghi 80% học trò vào trường không phải người Công giáo [Jennings]",
-      "nguon": [
-       "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm"
-      ],
-      "do_chac": "vừa"
-     },
-     {
-      "du_kien": "Trước 1975 nhà khá giả Sài Gòn, các tỉnh gửi con lên Đà Lạt học; \"thành phố trường học\", phần lớn trường do dòng tu mở [Võ Lê Hồng 1992, tờ PDF 20]; khớp Jennings (19 trường Công giáo)",
-      "nguon": [
-       "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=20",
-       "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm"
-      ],
-      "do_chac": "cao"
-     },
-     {
-      "du_kien": "Trường nội trú cho con em người dân tộc gần nhà thờ Cam Ly mở 1960, do các linh mục lo [Võ Lê Hồng, tờ 73] → kể \"đầu thập niên 1960\"",
-      "nguon": [
-       "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=73"
-      ],
-      "do_chac": "vừa"
-     },
-     {
-      "du_kien": "Trước 1975 khoảng 61 trường (Wikipedia Lịch sử Đà Lạt, chưa mở sách gốc) → \"sách sử chép\"; dân 1970: 89.656 (Wikipedia Biên niên sử) → \"chưa tới trăm ngàn\"",
-      "nguon": [
-       "https://vi.wikipedia.org/w/index.php?title=L%E1%BB%8Bch_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75842377",
-       "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375"
-      ],
-      "do_chac": "vừa"
-     }
-    ],
-    "ngay_kiem": "2026-12-03",
-    "chua_chac": false
-   },
-   "anh": [],
-   "loai": "chuyen_xua",
-   "chu_de": "Đà Lạt 1945–1999",
-   "duong": null
-  },
-  {
-   "id": "thoi2000_cho_dem_khu_hoa_binh",
-   "ten_nay": "Chợ đêm Đà Lạt",
-   "ten_cu": null,
-   "lat": 11.94287,
-   "lon": 108.43694,
-   "sai_so_m": 300,
-   "the_1963": null,
-   "cau_ngan": [],
-   "chuyen_ke": {
-    "tieu_de": "Phố đi bộ hóa chợ đêm",
-    "cau_mo": "Đi chợ đêm Đà Lạt bây giờ thì chen nhau. Mà khu chợ đêm này lớn lên từ một con phố đi bộ cuối tuần, mở năm 2003.",
-    "bai_ke": "Bà con mình ơi, chợ đêm Đà Lạt bây giờ đông nghẹt. Mà nó có một khúc chuyện riêng của mấy năm đầu thế kỷ này.\n\nNghe kể hồi trước, trước cửa chợ Đà Lạt ban đêm có mấy gánh hàng rong bán hột vịt lộn, sữa đậu nành. Họ đốt đèn dầu, đốt bếp củi, lửa bập bùng trong sương, nhìn giống cõi âm. Nên người ta gọi là chợ Âm Phủ.\n\nNgày 22 tháng 11 năm 2003, phố đi bộ Đà Lạt chính thức mở, vào tối thứ bảy và chủ nhật. Báo Tuổi Trẻ kể phố đi bộ dần thành chợ đêm.\n\nCó nguồn ghi tháng 5 năm 2005 chợ đêm từng bị cho ngưng, mấy năm sau mới lập lại có quầy sạp đàng hoàng. Chuyện này mới thấy một bài báo kể lại sau nhiều năm, nên mình nghe cho biết vậy thôi.\n\nTới đầu năm 2008, chợ đêm trải ngay dưới chân cầu thang nối khu Hòa Bình với tầng lầu chợ, dọc con đường trước chợ. Ở lối lên có cái \"chợ la\", bán áo lạnh cũ. Người mua bắt đầu đi dạo là tiếng la mời hàng vang cả một góc, nên mới có tên đó.\n\nDọc con đường trước chợ thì bán đồ len: áo khoác, áo len, mũ len, khăn choàng. Ở đây bán nhỏ nhẹ, không la như trên kia. Khách quê nóng lên chơi vẫn mua đồ len đem về làm kỷ niệm.\n\nCòn có một góc nhỏ bán ốc, hột vịt lộn, sữa đậu nành nóng. Nồi ốc bốc khói trong trời se lạnh.\n\nVậy đó bà con. Lần tới cầm ly sữa đậu nành nóng ở chợ đêm, nhớ là món đó đã có từ hồi người ta còn gọi chỗ này là chợ Âm Phủ.",
-    "nguon": [
-     "https://www.sggp.org.vn/bat-on-cho-dem-da-lat-post67013.html",
-     "https://tuoitre.vn/cho-dem-da-lat-243321.htm"
-    ],
-    "nguon_du_kien": [
-     {
-      "du_kien": "Tên \"chợ Âm Phủ\": gánh hàng rong bán hột vịt lộn, sữa đậu nành trước chợ Đà Lạt đốt đèn dầu, bếp củi trong sương [SGGP 14/6/2013, đoạn 1]; Tuổi Trẻ 17/2/2008 cũng tả hột vịt lộn, sữa đậu nành ở chợ đêm. Tên gọi chỉ một nguồn → kể \"nghe kể\"",
-      "nguon": [
-       "https://www.sggp.org.vn/bat-on-cho-dem-da-lat-post67013.html",
-       "https://tuoitre.vn/cho-dem-da-lat-243321.htm"
-      ],
-      "do_chac": "vừa"
-     },
-     {
-      "du_kien": "Từ 22/11/2003 phố đi bộ Đà Lạt chính thức hoạt động tối thứ bảy, chủ nhật; phố đi bộ thành chợ đêm [Tuổi Trẻ 17/2/2008, đoạn 3]. Không nêu giờ",
-      "nguon": [
-       "https://tuoitre.vn/cho-dem-da-lat-243321.htm"
-      ],
-      "do_chac": "vừa"
-     },
-     {
-      "du_kien": "Tháng 5/2005 chợ đêm bị chấm dứt hoạt động, ba năm sau lập lại có quầy sạp [SGGP 14/6/2013 kể lại; Tuổi Trẻ 2/2008 vẫn tả chợ đêm hoạt động — chưa soát] → kể \"có nguồn ghi\"",
-      "nguon": [
-       "https://www.sggp.org.vn/bat-on-cho-dem-da-lat-post67013.html"
-      ],
-      "do_chac": "thấp"
-     },
-     {
-      "du_kien": "Năm 2008 chợ đêm chạy dọc chân cầu thang nối khu Hòa Bình với tầng lầu chợ, dọc khu Hòa Bình và con đường trước chợ; \"chợ la\" bán áo lạnh cũ, người bán la mời hàng nên có tên [Tuổi Trẻ 17/2/2008, đoạn 4, 7–8]. Không nêu giờ",
-      "nguon": [
-       "https://tuoitre.vn/cho-dem-da-lat-243321.htm"
-      ],
-      "do_chac": "vừa"
-     },
-     {
-      "du_kien": "Đường trước chợ bán đồ len (áo khoác, áo len, mũ len, khăn choàng), bán nhỏ nhẹ, không la; khách mua đồ len làm kỷ niệm dù quê nóng [Tuổi Trẻ 17/2/2008, đoạn 10]",
-      "nguon": [
-       "https://tuoitre.vn/cho-dem-da-lat-243321.htm"
-      ],
-      "do_chac": "vừa"
-     },
-     {
-      "du_kien": "Góc nhỏ bán ốc, hột vịt lộn, sữa đậu nành nóng; nồi ốc tỏa khói trong trời se lạnh [Tuổi Trẻ 17/2/2008, đoạn 11]",
-      "nguon": [
-       "https://tuoitre.vn/cho-dem-da-lat-243321.htm"
-      ],
-      "do_chac": "vừa"
-     }
-    ],
-    "ngay_kiem": "2026-12-03",
-    "chua_chac": false
-   },
-   "anh": [],
-   "loai": "chuyen_xua",
-   "chu_de": "Đà Lạt 2000–2009",
-   "duong": null
-  },
-  {
-   "id": "thoi2000_cong_vien_yersin",
-   "ten_nay": "Công viên Yersin",
-   "ten_cu": null,
-   "lat": 11.9389,
-   "lon": 108.4472,
-   "sai_so_m": 300,
-   "the_1963": null,
-   "cau_ngan": [],
-   "chuyen_ke": {
-    "tieu_de": "Một công viên, hai bức tượng",
-    "cau_mo": "Công viên Yersin bên hồ Xuân Hương có tượng bác sĩ Yersin bằng đá. Mà trước bức tượng đá này, ở đây từng có một bức tượng đồng.",
-    "bai_ke": "Bà con mình ơi, công viên Yersin nằm cạnh hồ Xuân Hương, có tượng bác sĩ Yersin bằng đá. Mà trước bức tượng này, ở đây từng có một bức tượng khác.\n\nCông viên được khánh thành năm 2003, làm cho kịp lễ kỷ niệm 110 năm Đà Lạt vào cuối năm đó. Công viên rộng hơn một héc ta.\n\nBáo Người Lao Động kể: vì làm vội cho kịp lễ, nên bức tượng đồng đặt ở đây nhỏ quá, đứng giữa khoảng đất rộng mà nhìn không cân. Tới cuối năm 2004, tượng đồng lại bị ô-xy hóa.\n\nNên cuối năm 2004, tỉnh cho làm một bức tượng mới, bằng đá.\n\nTượng đá thì làm lâu. Phải tới ngày 18 tháng 12 năm 2008, đúng dịp Đà Lạt kỷ niệm 115 năm, thành phố mới làm lễ khánh thành. Tượng bằng đá hoa cương, cao hai mét tư, nặng hai mươi bốn tấn, của nhà điêu khắc Phạm Văn Hạng.\n\nHai mốc lễ của Đà Lạt, 110 năm rồi 115 năm, cũng là hai lần công viên này có tượng mới.\n\nVậy đó bà con. Một công viên, năm năm, hai bức tượng. Lần tới ngồi nghỉ trong công viên Yersin, nhớ là bức tượng đá trước mặt mình là bức thứ hai.",
-    "nguon": [
-     "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_2000",
-     "https://nld.com.vn/thoi-su-trong-nuoc/da-lat-che-tac-buc-tuong-a-yersin-moi-104498.htm",
-     "https://tuoitre.vn/khanh-thanh-tuong-chan-dung-bac-si-a-yersin-293345.htm"
-    ],
-    "nguon_du_kien": [
-     {
-      "du_kien": "Năm 2003 khánh thành công viên Yersin [Wikipedia Biên niên sử]; Người Lao Động 12/11/2004: công viên làm vội cho kịp lễ 110 năm cuối năm trước",
-      "nguon": [
-       "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_2000",
-       "https://nld.com.vn/thoi-su-trong-nuoc/da-lat-che-tac-buc-tuong-a-yersin-moi-104498.htm"
-      ],
-      "do_chac": "cao"
-     },
-     {
-      "du_kien": "Công viên rộng trên 1 ha; tượng đồng quá nhỏ so với không gian; bị ô-xy hoá nên cuối 2004 tỉnh cho làm tượng mới bằng đá [Người Lao Động 12/11/2004, đoạn 1–2]",
-      "nguon": [
-       "https://nld.com.vn/thoi-su-trong-nuoc/da-lat-che-tac-buc-tuong-a-yersin-moi-104498.htm"
-      ],
-      "do_chac": "vừa"
-     },
-     {
-      "du_kien": "18/12/2008 khánh thành tượng Yersin bằng đá hoa cương cao 2,4 m, nặng 24 tấn, của nhà điêu khắc Phạm Văn Hạng, dịp kỷ niệm 115 năm Đà Lạt [Tuổi Trẻ 18/12/2008]; Wikipedia: năm 2008 lễ 115 năm",
-      "nguon": [
-       "https://tuoitre.vn/khanh-thanh-tuong-chan-dung-bac-si-a-yersin-293345.htm",
-       "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_2000"
-      ],
-      "do_chac": "cao"
-     }
-    ],
-    "ngay_kiem": "2026-12-03",
-    "chua_chac": false
-   },
-   "anh": [],
-   "loai": "chuyen_xua",
-   "chu_de": "Đà Lạt 2000–2009",
-   "duong": null
-  },
-  {
-   "id": "thoi2000_doi_mong_mo",
-   "ten_nay": "Đồi Mộng Mơ",
-   "ten_cu": "Hồ Rồng",
-   "lat": 11.9793,
-   "lon": 108.4453,
-   "sai_so_m": 300,
-   "the_1963": null,
-   "cau_ngan": [],
-   "chuyen_ke": {
-    "tieu_de": "Từ Hồ Rồng thành Đồi Mộng Mơ",
-    "cau_mo": "Đồi Mộng Mơ là cái tên mới của thập niên 2000. Trước đó, nhiều người biết chỗ này với tên Hồ Rồng.",
-    "bai_ke": "Bà con mình ơi, Đồi Mộng Mơ là cái tên của thập niên 2000. Trước đó, nhiều người biết chỗ này với tên Hồ Rồng.\n\nBáo Người Lao Động kể lại gốc gác. Năm 1978, ở đây đắp một cái hồ thủy lợi để tưới rau cho ấp Đa Thiện. Tới năm 1992, người ta đắp một con rồng bê tông, thành khu du lịch Hồ Rồng.\n\nTừ năm 2003, khu đồi rộng mười hai héc ta này được giao cho một công ty thuê năm chục năm, và mang tên mới: Đồi Mộng Mơ.\n\nBáo Thanh Niên năm 2007 viết chỗ này vừa quen vừa lạ. Quen, vì nhiều người đã biết từ hồi còn là Hồ Rồng. Lạ, vì có nhiều thứ mới: rồng phun nước, một bức tường xây theo kiểu \"Vạn lý trường thành\", và một làng văn hóa dân tộc có năm ngôi nhà dài, có cồng chiêng.\n\nKhách tới cũng đông. Theo báo đó, chỉ năm tháng đầu năm 2007, khu đã đón chừng ba trăm ngàn lượt khách.\n\nVậy đó bà con. Một cái hồ đắp ra để tưới rau, thành Hồ Rồng, rồi thành Đồi Mộng Mơ. Mỗi cái tên là một thời của Đà Lạt. Lần tới đi ngang, bà con thử hỏi người lớn tuổi coi họ còn gọi là Hồ Rồng không.",
-    "nguon": [
-     "https://thanhnien.vn/net-moi-du-lich-doi-mong-mo-185194898.htm",
-     "https://nld.com.vn/dia-phuong/soc-voi-van-ly-truong-thanh-da-lat-20110816123220348.htm"
-    ],
-    "nguon_du_kien": [
-     {
-      "du_kien": "Tên cũ Hồ Rồng [Thanh Niên 14/6/2007, đoạn 1; Người Lao Động 16/8/2011]",
-      "nguon": [
-       "https://thanhnien.vn/net-moi-du-lich-doi-mong-mo-185194898.htm",
-       "https://nld.com.vn/dia-phuong/soc-voi-van-ly-truong-thanh-da-lat-20110816123220348.htm"
-      ],
-      "do_chac": "cao"
-     },
-     {
-      "du_kien": "Hồ thủy lợi 1978 tưới rau ấp Đa Thiện → 1992 đắp rồng bê tông thành khu Hồ Rồng [Người Lao Động 16/8/2011, đoạn 3–4]",
-      "nguon": [
-       "https://nld.com.vn/dia-phuong/soc-voi-van-ly-truong-thanh-da-lat-20110816123220348.htm"
-      ],
-      "do_chac": "vừa"
-     },
-     {
-      "du_kien": "Từ 2003 khu đồi 12 ha giao cho một công ty thuê 50 năm, thành Đồi Mộng Mơ [Người Lao Động 16/8/2011, đoạn 3–4]. Không nêu tên công ty",
-      "nguon": [
-       "https://nld.com.vn/dia-phuong/soc-voi-van-ly-truong-thanh-da-lat-20110816123220348.htm"
-      ],
-      "do_chac": "vừa"
-     },
-     {
-      "du_kien": "Năm 2007 có rồng phun nước, \"Vạn lý trường thành\", làng văn hóa dân tộc 5 nhà dài, cồng chiêng; 5 tháng đầu 2007 đón khoảng 300 nghìn khách [Thanh Niên 14/6/2007, đoạn 1–2, 6]",
-      "nguon": [
-       "https://thanhnien.vn/net-moi-du-lich-doi-mong-mo-185194898.htm"
-      ],
-      "do_chac": "vừa"
-     }
-    ],
-    "ngay_kiem": "2026-12-03",
-    "chua_chac": false
-   },
-   "anh": [],
-   "loai": "chuyen_xua",
-   "chu_de": "Đà Lạt 2000–2009",
-   "duong": null
-  },
-  {
-   "id": "thoi2000_lang_hoa_van_thanh",
-   "ten_nay": "Làng Hoa Vạn Thành",
-   "ten_cu": null,
-   "lat": 11.94734,
-   "lon": 108.41447,
-   "sai_so_m": 300,
-   "the_1963": null,
-   "cau_ngan": [],
-   "chuyen_ke": {
-    "tieu_de": "Làng hồng vào nhà kính",
-    "cau_mo": "Làng hoa Vạn Thành bây giờ nổi tiếng hoa hồng. Những năm 2000 là lúc hoa ở đây, và cả Đà Lạt, dọn dần vô nhà kính.",
-    "bai_ke": "Bà con mình ơi, đầu năm 2002, báo Người Lao Động kể tên mấy làng hoa nổi tiếng của Đà Lạt: Cam Ly, tức Vạn Thành, rồi Thái Phiên, Trại Mát, Sồng Sơn, Định An. Trồng hồng, cúc, ly, tuy-líp, lay-ơn.\n\nCũng bài báo đó viết: lúc ấy người trồng hoa nào ở Đà Lạt cũng làm lồng kính cho hoa, ít nhất mỗi nhà một cái. Lồng kính hồi đó còn đơn sơ, khung tre, lợp ni lông.\n\nCuối năm 2003, Đà Lạt làm lễ 110 năm. Báo Tuổi Trẻ kể hoa cho lễ, như thạch thảo, đồng tiền, cẩm chướng, hồng, cúc đại đóa, được đặt nhà vườn ấp Vạn Thành, Định An trồng từ ba tháng trước.\n\nTới năm 2008, Đà Lạt kỷ niệm 70 năm nghề trồng hoa. Báo Sài Gòn Giải Phóng ghi Vạn Thành có chừng hai trăm hộ chuyên trồng hoa, chừng một trăm héc ta, chín phần mười là hoa hồng. Hoa ở đây đi chợ hoa cao cấp trong nước, có phần bán ra nước ngoài. Từ đầu thập niên 1990, Vạn Thành đã là nơi cấp hoa hồng chính của Đà Lạt.\n\nCùng bài đó ghi: cả Đà Lạt năm 2008 có hơn bảy trăm héc ta hoa, chừng sáu trăm năm chục héc ta nằm trong nhà kính.\n\nVậy đó bà con. Từ năm 2002 tới năm 2008, hoa Đà Lạt dọn dần vô nhà kính, từ cái lồng khung tre lợp ni lông. Còn Vạn Thành thì giữ tiếng làng hoa hồng. Lần tới đi ngang, nhìn mái nhà kính, nhớ là hơn hai chục năm trước, nhiều nhà mới chỉ có cái lồng khung tre.",
-    "nguon": [
-     "https://nld.com.vn/thoi-su-trong-nuoc/da-lat-trong-hoa-trong-long-kinh-74757.htm",
-     "https://tuoitre.vn/110-nam-da-lat-se-la-mot-dai-tiec-hoa-10142.htm",
-     "https://www.sggp.org.vn/70-nam-nghe-trong-hoa-da-lat-post163680.html"
-    ],
-    "nguon_du_kien": [
-     {
-      "du_kien": "Đầu 2002 các làng hoa nổi tiếng: Cam Ly (Vạn Thành), Thái Phiên, Trại Mát, Sồng Sơn, Định An; trồng hồng, cúc, ly, tuy-líp, lay-ơn [Người Lao Động 14/1/2002, đoạn 5]",
-      "nguon": [
-       "https://nld.com.vn/thoi-su-trong-nuoc/da-lat-trong-hoa-trong-long-kinh-74757.htm"
-      ],
-      "do_chac": "vừa"
-     },
-     {
-      "du_kien": "Đầu 2002 người trồng hoa nào ở Đà Lạt cũng làm lồng kính, chí ít mỗi nhà một cái; lồng kính khung tre lợp ni lông [Người Lao Động 14/1/2002, đoạn 2–4]",
-      "nguon": [
-       "https://nld.com.vn/thoi-su-trong-nuoc/da-lat-trong-hoa-trong-long-kinh-74757.htm"
-      ],
-      "do_chac": "vừa"
-     },
-     {
-      "du_kien": "Hoa cho lễ 110 năm (thạch thảo, đồng tiền, cẩm chướng, hồng, cúc đại đóa…) đặt nhà vườn ấp Vạn Thành, Định An trồng từ ba tháng trước [Tuổi Trẻ 25/11/2003, đoạn 6–7]",
-      "nguon": [
-       "https://tuoitre.vn/110-nam-da-lat-se-la-mot-dai-tiec-hoa-10142.htm"
-      ],
-      "do_chac": "vừa"
-     },
-     {
-      "du_kien": "Năm 2008 (70 năm nghề hoa) Vạn Thành ~200 hộ, 100 ha hoa, 90% hồng, cho thị trường cao cấp trong nước và một phần xuất khẩu; từ đầu thập niên 1990 là nơi cấp hoa hồng chính [SGGP 5/11/2008, đoạn 8]",
-      "nguon": [
-       "https://www.sggp.org.vn/70-nam-nghe-trong-hoa-da-lat-post163680.html"
-      ],
-      "do_chac": "vừa"
-     },
-     {
-      "du_kien": "Hoa Đà Lạt năm 2008 hơn 700 ha, khoảng 650 ha nhà kính [SGGP 5/11/2008, đoạn 9]. Người Lao Động 2002 + SGGP 2008: hai nguồn cùng chiều nhà kính tăng",
-      "nguon": [
-       "https://www.sggp.org.vn/70-nam-nghe-trong-hoa-da-lat-post163680.html",
-       "https://nld.com.vn/thoi-su-trong-nuoc/da-lat-trong-hoa-trong-long-kinh-74757.htm"
-      ],
-      "do_chac": "cao"
-     }
-    ],
-    "ngay_kiem": "2026-12-03",
-    "chua_chac": false
-   },
-   "anh": [],
-   "loai": "chuyen_xua",
-   "chu_de": "Đà Lạt 2000–2009",
-   "duong": null
   },
   {
    "id": "thu_vien_da_lat",
@@ -16127,6 +15650,485 @@
    "anh": [],
    "loai": "chuyen_xua",
    "chu_de": null,
+   "duong": null
+  },
+  {
+   "id": "thoi_hoa_di_tet_1979",
+   "ten_nay": "Hoa Đà Lạt đi Tết",
+   "ten_cu": null,
+   "lat": 11.9402416,
+   "lon": 108.4375758,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Lay ơn Đà Lạt ra Hà Nội ăn Tết",
+    "cau_mo": "Tết nào hoa Đà Lạt cũng đi khắp nước. Mà chuyện hoa phố núi bay ra Bắc ăn Tết, báo đã viết từ gần năm chục năm trước.",
+    "bai_ke": "Bà con mình ơi, giờ Tết nào hoa Đà Lạt cũng đi khắp nước. Mà chuyện hoa phố núi bay ra Bắc ăn Tết, báo đã viết từ gần năm chục năm trước.\n\nTết năm 1979, báo Lao Động có bài kể: dịp này hoa Đà Lạt thường lên ô tô, lên máy bay, về Sài Gòn, ra Huế, ra tận Hà Nội. Hoa hồng thì cả chục thứ, lay ơn năm bảy màu, rồi phong lan.\n\nCùng số báo, một lá thư Tết kể chuyện phố Hà Nội: nghe đâu năm nay, bên mấy thứ hoa của làng Ngọc Hà, còn có lay ơn Đà Lạt nữa đó. Báo Hà Nội Mới thì đưa tin Hội hoa xuân ở công viên Thống Nhất năm ấy có hoa của mấy thành phố, trong đó có Đà Lạt.\n\nNgọc Hà là một trong mấy làng hoa ngoài Bắc, mà mấy chục năm trước đã có người được tuyển từ đó lên Đà Lạt lập ấp trồng hoa. Giờ hoa Đà Lạt lại bay ngược ra, bày ngay cạnh hoa Ngọc Hà.\n\nCũng Tết đó, có bạn đọc viết thư lên báo Nhân Dân, đề nghị lập một vườn lan lớn ở Đà Lạt để trồng lan bán ra nước ngoài. Hơn chục năm sau, một cuốn sách du lịch kể trong Vườn hoa thành phố, phần phía trong đã dành trồng hoa ly để xuất khẩu. Sách còn kể đủ thứ hồng Đà Lạt: hồng vàng, hồng trắng, hồng phấn, và hồng B.B, đặt tên theo màu son môi của một cô đào điện ảnh Pháp.\n\nVậy đó bà con. Mấy bông lay ơn ra Bắc ăn Tết năm nào giờ đã thành cả một nghề hoa đi khắp nơi.",
+    "nguon": [
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qio19790125.2.9",
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qio19790125.2.28",
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=UyRl19790107.2.11",
+     "https://tuoitre.vn/hoa-da-lat-tu-35-luu-dan-ha-thanh-den-vua-hoa-chau-a-20260219102222009.htm",
+     "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html",
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik19790213.2.27",
+     "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=35"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Tết 1979 hoa Đà Lạt (hồng cả chục thứ, lay ơn năm bảy màu, phong lan) lên ô tô, máy bay về Sài Gòn, Huế, Hà Nội [Lao Động 25/01/1979, \"Cúc đá Đà Lạt\"]",
+      "nguon": [
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qio19790125.2.9"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Thư Tết \"Chuyện phố mình\": Hà Nội Tết này có lay ơn Đà Lạt bên hoa Ngọc Hà [Lao Động 25/01/1979]; Hội hoa xuân 1979 ở công viên Thống Nhất có Đà Lạt tham dự [Hà Nội Mới 07/01/1979] → ý \"hoa Đà Lạt ra Hà Nội Tết 1979\" có 2 báo khác nhau",
+      "nguon": [
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qio19790125.2.28",
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=UyRl19790107.2.11"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Người làng hoa Ngọc Hà, Quảng Bá, Tây Tựu được tuyển lên Đà Lạt lập ấp Hà Đông (Tuổi Trẻ 2026; VnExpress 2013 — xem ap-ha-dong.json trong kho)",
+      "nguon": [
+       "https://tuoitre.vn/hoa-da-lat-tu-35-luu-dan-ha-thanh-den-vua-hoa-chau-a-20260219102222009.htm",
+       "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Bạn đọc Nhân Dân 2/1979 đề nghị lập vườn lan quốc gia, một vườn lớn ở Đà Lạt làm trung tâm lan xuất khẩu [Nhân Dân 13/02/1979]",
+      "nguon": [
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik19790213.2.27"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Vườn hoa thành phố: phần phía trong trồng hoa ly xuất khẩu; các giống hồng vàng (Josephine), trắng, phấn (Grace de Monaco), hồng B.B theo màu son Brigitte Bardot [Võ Lê Hồng 1992, tờ PDF 35] — lời kể không nêu tên người",
+      "nguon": [
+       "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=35"
+      ],
+      "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-03",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "Đà Lạt 1945–1999",
+   "duong": null
+  },
+  {
+   "id": "thoi_rau_xuong_sai_gon",
+   "ten_nay": "Rau Đà Lạt xuống Sài Gòn (1950–1999)",
+   "ten_cu": null,
+   "lat": 11.9402416,
+   "lon": 108.4375758,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Rau Đà Lạt đi đủ đường xuống phố",
+    "cau_mo": "Bà con ở Sài Gòn chắc quen bó cải, củ cà rốt ghi chữ Đà Lạt. Cái tiếng ấy giữa thế kỷ trước đã thành chuyện lớn rồi.",
+    "bai_ke": "Bà con mình ơi, ở chợ Sài Gòn, bó cải, củ cà rốt mà ghi chữ Đà Lạt là người ta để ý liền. Cái tiếng ấy có từ lâu, mà giữa thế kỷ trước nó đã thành chuyện lớn.\n\nTheo sách của sử gia Eric Jennings, riêng tháng 11 năm 1951, Đà Lạt chở xuống Sài Gòn chừng ba trăm năm mươi sáu tấn rau Tây tươi. Sách kể những năm 1950, cả vùng Lâm Viên mỗi năm đưa đi chừng sáu ngàn tấn rau trái.\n\nRau đi đủ đường. Xe tải chở rau đổ đèo xuống đồng bằng. Còn cái sân bay nhỏ Cam Ly ở phía tây thành phố, theo một cuốn sách du lịch, ngày trước cũng từng dùng để chở rau đi bán.\n\nNgười miền Bắc đọc báo giới thiệu Đà Lạt cũng được nghe kể: xà lách Đà Lạt, hoa Đà Lạt nổi tiếng khắp nơi.\n\nTết năm 1979, báo Sài Gòn Giải Phóng viết công ty rau quả thành phố mỗi ngày đưa về hơn hai trăm tấn rau cho bà con ăn Tết, mà nguồn chính là rau Đà Lạt. Chừng mười năm sau, tin chợ Bến Thành, chợ Bàn Cờ in trên báo vẫn để riêng một dòng cho \"rau Đà Lạt\": bắp cải, cà rốt Đà Lạt, người Sài Gòn vẫn tìm mua.\n\nTới cuối thập niên 1990, một cuốn sách ảnh về Đà Lạt ghi chợ Đà Lạt là đầu mối rau xanh chính cho Sài Gòn, cho các tỉnh Nam Bộ và Nam Trung Bộ.\n\nVậy đó bà con. Mấy chục năm qua, thời nào cũng vậy, nồi canh bắp cải ở Sài Gòn vẫn có một phần đến từ mấy sườn đồi phố núi.",
+    "nguon": [
+     "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm",
+     "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=17",
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik19750406.2.12",
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=UyRi19790126.2.12",
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=UyRi19880907.2.9",
+     "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=140"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Riêng tháng 11/1951 Đà Lạt chở 356,5 tấn \"rau Tây tươi\" xuống Sài Gòn; thập niên 1950 vùng Lang-Bian đưa đi ~6.000 tấn rau trái/năm [Jennings, Imperial Heights 2011, chương 1946–1975] → giữ \"theo sách\"",
+      "nguon": [
+       "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Sân bay Cam Ly cách trung tâm 5 km về phía tây, ngoài việc khác còn dùng chở rau đi bán; không ghi năm [Võ Lê Hồng 1992, tờ PDF 17] → \"theo một cuốn sách\"; bỏ phần quân sự",
+      "nguon": [
+       "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=17"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Báo Nhân Dân 4/1975 giới thiệu: xà lách, hoa, thông năm lá Đà Lạt nổi tiếng khắp nơi (lời kể không nêu năm)",
+      "nguon": [
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik19750406.2.12"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Tết 1979 Công ty Rau quả TP.HCM mỗi ngày đưa về hơn 200 tấn rau, nguồn chính là rau Đà Lạt [Sài Gòn Giải Phóng 26/01/1979]",
+      "nguon": [
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=UyRi19790126.2.12"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Bảng giá chợ Bến Thành, Bàn Cờ 6/9/1988: rau Đà Lạt (bắp cải, cà rốt) có dòng riêng [SGGP 07/09/1988] — lời kể không nêu giá",
+      "nguon": [
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=UyRi19880907.2.9"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Cuối thập niên 1990 chợ Đà Lạt là đầu mối rau, hoa, trái chính cho TP.HCM, Nam Bộ, Nam Trung Bộ [Mạnh Thường 2000, tr. 139]",
+      "nguon": [
+       "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=140"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Ý chính \"rau Đà Lạt là nguồn rau lớn cho Sài Gòn từ thập niên 1950 tới 1990\" có nhiều nguồn độc lập khớp nhau (Jennings, SGGP 1979, SGGP 1988, Mạnh Thường)",
+      "nguon": [
+       "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm",
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=UyRi19790126.2.12",
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=UyRi19880907.2.9",
+       "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=140"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-03",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "Đà Lạt 1945–1999",
+   "duong": null
+  },
+  {
+   "id": "thoi_thanh_pho_truong_hoc",
+   "ten_nay": "Đà Lạt – thành phố trường học",
+   "ten_cu": null,
+   "lat": 11.9402416,
+   "lon": 108.4375758,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Nhà khá giả gửi con lên phố núi học",
+    "cau_mo": "Người Đà Lạt lớn tuổi hay gọi quê mình là thành phố trường học. Cái tên đó có gốc từ giữa thế kỷ trước.",
+    "bai_ke": "Bà con mình ơi, người Đà Lạt lớn tuổi hay gọi quê mình là thành phố trường học. Cái tên đó có gốc từ mấy chục năm giữa thế kỷ trước.\n\nThời Pháp, Đà Lạt đã có trường Lycée Yersin. Rồi tới năm 1952, có thêm một trường trung học của người Việt. Sử gia Eric Jennings kể trường mở ra như để đua với Lycée Yersin. Về sau trường đó thành trường nữ Bùi Thị Xuân. Ít năm sau lại có thêm trường nam Trần Hưng Đạo. Jennings viết hồi đầu thập niên 1950, Đà Lạt là nơi trường lớp mọc nhanh nhất vùng.\n\nTới cuối những năm 1950, theo sách Jennings, Đà Lạt có mười chín trường do các dòng tu Công giáo mở. Năm 1959, một linh mục ghi lại: tám phần mười học trò mới vô trường không phải người theo đạo. Tức là trường tốt thì nhà nào cũng gửi con vô.\n\nMột cuốn sách du lịch in đầu những năm 1990 kể: ngày trước, nhờ khí hậu mát mẻ, nhiều nhà khá giả ở Sài Gòn và các tỉnh gửi con lên Đà Lạt ăn học.\n\nSách cũng kể có một trường nội trú gần nhà thờ Cam Ly, mở đầu thập niên 1960. Các linh mục gom con em người dân tộc ở mấy buôn làng xa về đây, lo cho ăn ở, đi học.\n\nSách sử chép tới giữa những năm 1970, cả thành phố có chừng sáu chục trường học, trong khi dân số chưa tới trăm ngàn người.\n\nVậy đó bà con. Một thành phố nhỏ mà có cả mấy chục ngôi trường, học trò từ khắp nơi lên. Cái tên thành phố trường học có từ những năm đó.",
+    "nguon": [
+     "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm",
+     "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie3.pdf#page=16",
+     "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375",
+     "docs/research/chuyen_pho/truong-tran-hung-dao.json (kho)",
+     "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=20",
+     "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=73",
+     "https://vi.wikipedia.org/w/index.php?title=L%E1%BB%8Bch_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75842377"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Năm 1952 mở trường trung học Việt (Lycée Vietnamien), đua với Lycée Yersin [Jennings]; EFEO: trường trung học Việt 1952; Wikipedia Biên niên sử: → Phương Mai → Quang Trung → 1957 Bùi Thị Xuân",
+      "nguon": [
+       "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm",
+       "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie3.pdf#page=16",
+       "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Trường nam trung học Trần Hưng Đạo khai giảng 1956 (Wikipedia Biên niên sử; chuyện truong-tran-hung-dao trong kho) → kể \"ít năm sau\"",
+      "nguon": [
+       "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375",
+       "docs/research/chuyen_pho/truong-tran-hung-dao.json (kho)"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Đầu thập niên 1950 Đà Lạt là nơi trường lớp mọc nhanh nhất vùng Quốc gia Việt Nam [Jennings] → \"Jennings viết\"",
+      "nguon": [
+       "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Cuối thập niên 1950: 19 trường Công giáo; 1959 linh mục Parrel ghi 80% học trò vào trường không phải người Công giáo [Jennings]",
+      "nguon": [
+       "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Trước 1975 nhà khá giả Sài Gòn, các tỉnh gửi con lên Đà Lạt học; \"thành phố trường học\", phần lớn trường do dòng tu mở [Võ Lê Hồng 1992, tờ PDF 20]; khớp Jennings (19 trường Công giáo)",
+      "nguon": [
+       "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=20",
+       "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Trường nội trú cho con em người dân tộc gần nhà thờ Cam Ly mở 1960, do các linh mục lo [Võ Lê Hồng, tờ 73] → kể \"đầu thập niên 1960\"",
+      "nguon": [
+       "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=73"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Trước 1975 khoảng 61 trường (Wikipedia Lịch sử Đà Lạt, chưa mở sách gốc) → \"sách sử chép\"; dân 1970: 89.656 (Wikipedia Biên niên sử) → \"chưa tới trăm ngàn\"",
+      "nguon": [
+       "https://vi.wikipedia.org/w/index.php?title=L%E1%BB%8Bch_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75842377",
+       "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375"
+      ],
+      "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-03",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "Đà Lạt 1945–1999",
+   "duong": null
+  },
+  {
+   "id": "thoi2000_cho_dem_khu_hoa_binh",
+   "ten_nay": "Chợ đêm Đà Lạt",
+   "ten_cu": null,
+   "lat": 11.94287,
+   "lon": 108.43694,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Phố đi bộ hóa chợ đêm",
+    "cau_mo": "Đi chợ đêm Đà Lạt bây giờ thì chen nhau. Mà khu chợ đêm này lớn lên từ một con phố đi bộ cuối tuần, mở năm 2003.",
+    "bai_ke": "Bà con mình ơi, chợ đêm Đà Lạt bây giờ đông nghẹt. Mà nó có một khúc chuyện riêng của mấy năm đầu thế kỷ này.\n\nNghe kể hồi trước, trước cửa chợ Đà Lạt ban đêm có mấy gánh hàng rong bán hột vịt lộn, sữa đậu nành. Họ đốt đèn dầu, đốt bếp củi, lửa bập bùng trong sương, nhìn giống cõi âm. Nên người ta gọi là chợ Âm Phủ.\n\nNgày 22 tháng 11 năm 2003, phố đi bộ Đà Lạt chính thức mở, vào tối thứ bảy và chủ nhật. Báo Tuổi Trẻ kể phố đi bộ dần thành chợ đêm.\n\nCó nguồn ghi tháng 5 năm 2005 chợ đêm từng bị cho ngưng, mấy năm sau mới lập lại có quầy sạp đàng hoàng. Chuyện này mới thấy một bài báo kể lại sau nhiều năm, nên mình nghe cho biết vậy thôi.\n\nTới đầu năm 2008, chợ đêm trải ngay dưới chân cầu thang nối khu Hòa Bình với tầng lầu chợ, dọc con đường trước chợ. Ở lối lên có cái \"chợ la\", bán áo lạnh cũ. Người mua bắt đầu đi dạo là tiếng la mời hàng vang cả một góc, nên mới có tên đó.\n\nDọc con đường trước chợ thì bán đồ len: áo khoác, áo len, mũ len, khăn choàng. Ở đây bán nhỏ nhẹ, không la như trên kia. Khách quê nóng lên chơi vẫn mua đồ len đem về làm kỷ niệm.\n\nCòn có một góc nhỏ bán ốc, hột vịt lộn, sữa đậu nành nóng. Nồi ốc bốc khói trong trời se lạnh.\n\nVậy đó bà con. Lần tới cầm ly sữa đậu nành nóng ở chợ đêm, nhớ là món đó đã có từ hồi người ta còn gọi chỗ này là chợ Âm Phủ.",
+    "nguon": [
+     "https://www.sggp.org.vn/bat-on-cho-dem-da-lat-post67013.html",
+     "https://tuoitre.vn/cho-dem-da-lat-243321.htm"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Tên \"chợ Âm Phủ\": gánh hàng rong bán hột vịt lộn, sữa đậu nành trước chợ Đà Lạt đốt đèn dầu, bếp củi trong sương [SGGP 14/6/2013, đoạn 1]; Tuổi Trẻ 17/2/2008 cũng tả hột vịt lộn, sữa đậu nành ở chợ đêm. Tên gọi chỉ một nguồn → kể \"nghe kể\"",
+      "nguon": [
+       "https://www.sggp.org.vn/bat-on-cho-dem-da-lat-post67013.html",
+       "https://tuoitre.vn/cho-dem-da-lat-243321.htm"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Từ 22/11/2003 phố đi bộ Đà Lạt chính thức hoạt động tối thứ bảy, chủ nhật; phố đi bộ thành chợ đêm [Tuổi Trẻ 17/2/2008, đoạn 3]. Không nêu giờ",
+      "nguon": [
+       "https://tuoitre.vn/cho-dem-da-lat-243321.htm"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Tháng 5/2005 chợ đêm bị chấm dứt hoạt động, ba năm sau lập lại có quầy sạp [SGGP 14/6/2013 kể lại; Tuổi Trẻ 2/2008 vẫn tả chợ đêm hoạt động — chưa soát] → kể \"có nguồn ghi\"",
+      "nguon": [
+       "https://www.sggp.org.vn/bat-on-cho-dem-da-lat-post67013.html"
+      ],
+      "do_chac": "thấp"
+     },
+     {
+      "du_kien": "Năm 2008 chợ đêm chạy dọc chân cầu thang nối khu Hòa Bình với tầng lầu chợ, dọc khu Hòa Bình và con đường trước chợ; \"chợ la\" bán áo lạnh cũ, người bán la mời hàng nên có tên [Tuổi Trẻ 17/2/2008, đoạn 4, 7–8]. Không nêu giờ",
+      "nguon": [
+       "https://tuoitre.vn/cho-dem-da-lat-243321.htm"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đường trước chợ bán đồ len (áo khoác, áo len, mũ len, khăn choàng), bán nhỏ nhẹ, không la; khách mua đồ len làm kỷ niệm dù quê nóng [Tuổi Trẻ 17/2/2008, đoạn 10]",
+      "nguon": [
+       "https://tuoitre.vn/cho-dem-da-lat-243321.htm"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Góc nhỏ bán ốc, hột vịt lộn, sữa đậu nành nóng; nồi ốc tỏa khói trong trời se lạnh [Tuổi Trẻ 17/2/2008, đoạn 11]",
+      "nguon": [
+       "https://tuoitre.vn/cho-dem-da-lat-243321.htm"
+      ],
+      "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-03",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "Đà Lạt 2000–2009",
+   "duong": null
+  },
+  {
+   "id": "thoi2000_cong_vien_yersin",
+   "ten_nay": "Công viên Yersin",
+   "ten_cu": null,
+   "lat": 11.9389,
+   "lon": 108.4472,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Một công viên, hai bức tượng",
+    "cau_mo": "Công viên Yersin bên hồ Xuân Hương có tượng bác sĩ Yersin bằng đá. Mà trước bức tượng đá này, ở đây từng có một bức tượng đồng.",
+    "bai_ke": "Bà con mình ơi, công viên Yersin nằm cạnh hồ Xuân Hương, có tượng bác sĩ Yersin bằng đá. Mà trước bức tượng này, ở đây từng có một bức tượng khác.\n\nCông viên được khánh thành năm 2003, làm cho kịp lễ kỷ niệm 110 năm Đà Lạt vào cuối năm đó. Công viên rộng hơn một héc ta.\n\nBáo Người Lao Động kể: vì làm vội cho kịp lễ, nên bức tượng đồng đặt ở đây nhỏ quá, đứng giữa khoảng đất rộng mà nhìn không cân. Tới cuối năm 2004, tượng đồng lại bị ô-xy hóa.\n\nNên cuối năm 2004, tỉnh cho làm một bức tượng mới, bằng đá.\n\nTượng đá thì làm lâu. Phải tới ngày 18 tháng 12 năm 2008, đúng dịp Đà Lạt kỷ niệm 115 năm, thành phố mới làm lễ khánh thành. Tượng bằng đá hoa cương, cao hai mét tư, nặng hai mươi bốn tấn, của nhà điêu khắc Phạm Văn Hạng.\n\nHai mốc lễ của Đà Lạt, 110 năm rồi 115 năm, cũng là hai lần công viên này có tượng mới.\n\nVậy đó bà con. Một công viên, năm năm, hai bức tượng. Lần tới ngồi nghỉ trong công viên Yersin, nhớ là bức tượng đá trước mặt mình là bức thứ hai.",
+    "nguon": [
+     "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_2000",
+     "https://nld.com.vn/thoi-su-trong-nuoc/da-lat-che-tac-buc-tuong-a-yersin-moi-104498.htm",
+     "https://tuoitre.vn/khanh-thanh-tuong-chan-dung-bac-si-a-yersin-293345.htm"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Năm 2003 khánh thành công viên Yersin [Wikipedia Biên niên sử]; Người Lao Động 12/11/2004: công viên làm vội cho kịp lễ 110 năm cuối năm trước",
+      "nguon": [
+       "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_2000",
+       "https://nld.com.vn/thoi-su-trong-nuoc/da-lat-che-tac-buc-tuong-a-yersin-moi-104498.htm"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Công viên rộng trên 1 ha; tượng đồng quá nhỏ so với không gian; bị ô-xy hoá nên cuối 2004 tỉnh cho làm tượng mới bằng đá [Người Lao Động 12/11/2004, đoạn 1–2]",
+      "nguon": [
+       "https://nld.com.vn/thoi-su-trong-nuoc/da-lat-che-tac-buc-tuong-a-yersin-moi-104498.htm"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "18/12/2008 khánh thành tượng Yersin bằng đá hoa cương cao 2,4 m, nặng 24 tấn, của nhà điêu khắc Phạm Văn Hạng, dịp kỷ niệm 115 năm Đà Lạt [Tuổi Trẻ 18/12/2008]; Wikipedia: năm 2008 lễ 115 năm",
+      "nguon": [
+       "https://tuoitre.vn/khanh-thanh-tuong-chan-dung-bac-si-a-yersin-293345.htm",
+       "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_2000"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-03",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "Đà Lạt 2000–2009",
+   "duong": null
+  },
+  {
+   "id": "thoi2000_doi_mong_mo",
+   "ten_nay": "Đồi Mộng Mơ",
+   "ten_cu": "Hồ Rồng",
+   "lat": 11.9793,
+   "lon": 108.4453,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Từ Hồ Rồng thành Đồi Mộng Mơ",
+    "cau_mo": "Đồi Mộng Mơ là cái tên mới của thập niên 2000. Trước đó, nhiều người biết chỗ này với tên Hồ Rồng.",
+    "bai_ke": "Bà con mình ơi, Đồi Mộng Mơ là cái tên của thập niên 2000. Trước đó, nhiều người biết chỗ này với tên Hồ Rồng.\n\nBáo Người Lao Động kể lại gốc gác. Năm 1978, ở đây đắp một cái hồ thủy lợi để tưới rau cho ấp Đa Thiện. Tới năm 1992, người ta đắp một con rồng bê tông, thành khu du lịch Hồ Rồng.\n\nTừ năm 2003, khu đồi rộng mười hai héc ta này được giao cho một công ty thuê năm chục năm, và mang tên mới: Đồi Mộng Mơ.\n\nBáo Thanh Niên năm 2007 viết chỗ này vừa quen vừa lạ. Quen, vì nhiều người đã biết từ hồi còn là Hồ Rồng. Lạ, vì có nhiều thứ mới: rồng phun nước, một bức tường xây theo kiểu \"Vạn lý trường thành\", và một làng văn hóa dân tộc có năm ngôi nhà dài, có cồng chiêng.\n\nKhách tới cũng đông. Theo báo đó, chỉ năm tháng đầu năm 2007, khu đã đón chừng ba trăm ngàn lượt khách.\n\nVậy đó bà con. Một cái hồ đắp ra để tưới rau, thành Hồ Rồng, rồi thành Đồi Mộng Mơ. Mỗi cái tên là một thời của Đà Lạt. Lần tới đi ngang, bà con thử hỏi người lớn tuổi coi họ còn gọi là Hồ Rồng không.",
+    "nguon": [
+     "https://thanhnien.vn/net-moi-du-lich-doi-mong-mo-185194898.htm",
+     "https://nld.com.vn/dia-phuong/soc-voi-van-ly-truong-thanh-da-lat-20110816123220348.htm"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Tên cũ Hồ Rồng [Thanh Niên 14/6/2007, đoạn 1; Người Lao Động 16/8/2011]",
+      "nguon": [
+       "https://thanhnien.vn/net-moi-du-lich-doi-mong-mo-185194898.htm",
+       "https://nld.com.vn/dia-phuong/soc-voi-van-ly-truong-thanh-da-lat-20110816123220348.htm"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Hồ thủy lợi 1978 tưới rau ấp Đa Thiện → 1992 đắp rồng bê tông thành khu Hồ Rồng [Người Lao Động 16/8/2011, đoạn 3–4]",
+      "nguon": [
+       "https://nld.com.vn/dia-phuong/soc-voi-van-ly-truong-thanh-da-lat-20110816123220348.htm"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Từ 2003 khu đồi 12 ha giao cho một công ty thuê 50 năm, thành Đồi Mộng Mơ [Người Lao Động 16/8/2011, đoạn 3–4]. Không nêu tên công ty",
+      "nguon": [
+       "https://nld.com.vn/dia-phuong/soc-voi-van-ly-truong-thanh-da-lat-20110816123220348.htm"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Năm 2007 có rồng phun nước, \"Vạn lý trường thành\", làng văn hóa dân tộc 5 nhà dài, cồng chiêng; 5 tháng đầu 2007 đón khoảng 300 nghìn khách [Thanh Niên 14/6/2007, đoạn 1–2, 6]",
+      "nguon": [
+       "https://thanhnien.vn/net-moi-du-lich-doi-mong-mo-185194898.htm"
+      ],
+      "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-03",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "Đà Lạt 2000–2009",
+   "duong": null
+  },
+  {
+   "id": "thoi2000_lang_hoa_van_thanh",
+   "ten_nay": "Làng Hoa Vạn Thành",
+   "ten_cu": null,
+   "lat": 11.94734,
+   "lon": 108.41447,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Làng hồng vào nhà kính",
+    "cau_mo": "Làng hoa Vạn Thành bây giờ nổi tiếng hoa hồng. Những năm 2000 là lúc hoa ở đây, và cả Đà Lạt, dọn dần vô nhà kính.",
+    "bai_ke": "Bà con mình ơi, đầu năm 2002, báo Người Lao Động kể tên mấy làng hoa nổi tiếng của Đà Lạt: Cam Ly, tức Vạn Thành, rồi Thái Phiên, Trại Mát, Sồng Sơn, Định An. Trồng hồng, cúc, ly, tuy-líp, lay-ơn.\n\nCũng bài báo đó viết: lúc ấy người trồng hoa nào ở Đà Lạt cũng làm lồng kính cho hoa, ít nhất mỗi nhà một cái. Lồng kính hồi đó còn đơn sơ, khung tre, lợp ni lông.\n\nCuối năm 2003, Đà Lạt làm lễ 110 năm. Báo Tuổi Trẻ kể hoa cho lễ, như thạch thảo, đồng tiền, cẩm chướng, hồng, cúc đại đóa, được đặt nhà vườn ấp Vạn Thành, Định An trồng từ ba tháng trước.\n\nTới năm 2008, Đà Lạt kỷ niệm 70 năm nghề trồng hoa. Báo Sài Gòn Giải Phóng ghi Vạn Thành có chừng hai trăm hộ chuyên trồng hoa, chừng một trăm héc ta, chín phần mười là hoa hồng. Hoa ở đây đi chợ hoa cao cấp trong nước, có phần bán ra nước ngoài. Từ đầu thập niên 1990, Vạn Thành đã là nơi cấp hoa hồng chính của Đà Lạt.\n\nCùng bài đó ghi: cả Đà Lạt năm 2008 có hơn bảy trăm héc ta hoa, chừng sáu trăm năm chục héc ta nằm trong nhà kính.\n\nVậy đó bà con. Từ năm 2002 tới năm 2008, hoa Đà Lạt dọn dần vô nhà kính, từ cái lồng khung tre lợp ni lông. Còn Vạn Thành thì giữ tiếng làng hoa hồng. Lần tới đi ngang, nhìn mái nhà kính, nhớ là hơn hai chục năm trước, nhiều nhà mới chỉ có cái lồng khung tre.",
+    "nguon": [
+     "https://nld.com.vn/thoi-su-trong-nuoc/da-lat-trong-hoa-trong-long-kinh-74757.htm",
+     "https://tuoitre.vn/110-nam-da-lat-se-la-mot-dai-tiec-hoa-10142.htm",
+     "https://www.sggp.org.vn/70-nam-nghe-trong-hoa-da-lat-post163680.html"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Đầu 2002 các làng hoa nổi tiếng: Cam Ly (Vạn Thành), Thái Phiên, Trại Mát, Sồng Sơn, Định An; trồng hồng, cúc, ly, tuy-líp, lay-ơn [Người Lao Động 14/1/2002, đoạn 5]",
+      "nguon": [
+       "https://nld.com.vn/thoi-su-trong-nuoc/da-lat-trong-hoa-trong-long-kinh-74757.htm"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đầu 2002 người trồng hoa nào ở Đà Lạt cũng làm lồng kính, chí ít mỗi nhà một cái; lồng kính khung tre lợp ni lông [Người Lao Động 14/1/2002, đoạn 2–4]",
+      "nguon": [
+       "https://nld.com.vn/thoi-su-trong-nuoc/da-lat-trong-hoa-trong-long-kinh-74757.htm"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Hoa cho lễ 110 năm (thạch thảo, đồng tiền, cẩm chướng, hồng, cúc đại đóa…) đặt nhà vườn ấp Vạn Thành, Định An trồng từ ba tháng trước [Tuổi Trẻ 25/11/2003, đoạn 6–7]",
+      "nguon": [
+       "https://tuoitre.vn/110-nam-da-lat-se-la-mot-dai-tiec-hoa-10142.htm"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Năm 2008 (70 năm nghề hoa) Vạn Thành ~200 hộ, 100 ha hoa, 90% hồng, cho thị trường cao cấp trong nước và một phần xuất khẩu; từ đầu thập niên 1990 là nơi cấp hoa hồng chính [SGGP 5/11/2008, đoạn 8]",
+      "nguon": [
+       "https://www.sggp.org.vn/70-nam-nghe-trong-hoa-da-lat-post163680.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Hoa Đà Lạt năm 2008 hơn 700 ha, khoảng 650 ha nhà kính [SGGP 5/11/2008, đoạn 9]. Người Lao Động 2002 + SGGP 2008: hai nguồn cùng chiều nhà kính tăng",
+      "nguon": [
+       "https://www.sggp.org.vn/70-nam-nghe-trong-hoa-da-lat-post163680.html",
+       "https://nld.com.vn/thoi-su-trong-nuoc/da-lat-trong-hoa-trong-long-kinh-74757.htm"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-03",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "Đà Lạt 2000–2009",
    "duong": null
   }
  ],

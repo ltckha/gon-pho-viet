@@ -126,7 +126,8 @@ def main():
     for sl, ten in PHO_NOI.items():
         if ten in theo_ten: theo_ten[ten]['slug_pho'] = sl
     pho = {p['slug']: p for p in json.load(open(os.path.join(ROOT, 'ban_do_da_lat', 'hien_nay', 'du_lieu', 'places_now.json'), encoding='utf-8'))['pho']}
-    for f in sorted(os.listdir(os.path.join(ROOT, 'docs', 'research', 'chuyen_pho'))):
+    # chuyện theo thời kỳ (thoi-, thoi2000-) xếp sau: chuyện chính của nơi là chuyện riêng của nơi đó
+    for f in sorted(os.listdir(os.path.join(ROOT, 'docs', 'research', 'chuyen_pho')), key=lambda f: (f.startswith('thoi'), f)):
         if not f.endswith('.json'): continue
         c = json.load(open(os.path.join(ROOT, 'docs', 'research', 'chuyen_pho', f), encoding='utf-8'))
         n = theo_ten.get(PHO_NOI.get(c['slug'], '')) or theo_ten.get(c.get('ten_noi', ''))   # ten_noi: nơi không có trang riêng, chỉ có trong file câu ngắn

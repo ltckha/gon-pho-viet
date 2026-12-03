@@ -31,3 +31,19 @@ Phố người ta gọi theo món bán hoặc theo người hay tụ lại. Ch�
 | Phố hoa | Hoa bày bán dọc Trần Hưng Đạo, Hùng Vương, Hồ Tùng Mậu dịp Tết; "Hương sắc phố hoa" trong Festival Hoa | Chỉ theo mùa / lễ hội, không có phố hoa cố định | chưa chắc |
 | Mai anh đào | Trần Hưng Đạo được trang du lịch gọi "con đường hoa mai anh đào" (mia.vn) | Một nguồn; là đường hoa theo mùa, không phải phố bán | chưa chắc |
 | Cung đường nghệ thuật Yersin (XQ, 2016) | Chợ nghệ thuật 27 Yersin ([Nhân Dân 23/2/2016](https://nhandan.vn/cung-duong-nghe-thuat-giua-pho-nui-da-lat-post255934.html)) | Một nguồn, không rõ còn hoạt động | vừa |
+
+## Chuyện từng món (viết 03/12/2026)
+
+Kể về **món**, không gọi "phố …" (không nguồn nào gọi vậy). `loai: "chuyen_nay"`, `chu_de: "món Đà Lạt"`; toạ độ là khu bán nhiều nhất (Nominatim), món không có khu riêng thì `lat/lon: null`. Không tên quán, số nhà, giá.
+
+| Món | File | Tiêu đề | Khu (toạ độ) | Số nguồn | Còn "nghe kể" / lệch |
+|---|---|---|---|---|---|
+| Bánh căn | `mon-banh-can.json` | Khuôn đất nhỏ, chén xíu mại nóng | Dốc Tăng Bạt Hổ (+ Nhà Chung) | 9 | gốc "Ninh Thuận" (1 nguồn; gốc Chăm thì 2 nguồn); không năm lên Đà Lạt |
+| Bánh tráng nướng ("pizza Đà Lạt") | `mon-banh-trang-nuong.json` | Từ bánh tráng mỡ hành tới "pizza Đà Lạt" | Chợ đêm Đà Lạt, quanh hồ Xuân Hương | 6 | gốc Ninh Thuận / Nha Trang (1 nguồn); không năm, không người làm đầu tiên |
+| Nem nướng | `mon-nem-nuong.json` | Cuốn nem nướng, chấm chén nước sền sệt | Phan Đình Phùng (+ Bùi Thị Xuân, Yersin, chợ Chi Lăng) | 4 | gốc Huế hay Nha Trang: nguồn nói hai ý, 1 trang → "mỗi người nói một kiểu" |
+| Lẩu gà lá é | `mon-lau-ga-la-e.json` | Lá é Phú Yên lên phố núi | không khu riêng (`null`) | 5 | không năm lên Đà Lạt; "nấu nhẹ hơn bản Phú Yên" 1 nguồn |
+| Bánh mì xíu mại | `mon-banh-mi-xiu-mai.json` | Ổ bánh mì chấm chén xíu mại sớm mai | Hoàng Diệu (+ Tăng Bạt Hổ, Ánh Sáng) | 6 | không năm; "nhiều hàng trên Hoàng Diệu" 1 nguồn |
+| Sữa đậu nành nóng | `mon-sua-dau-nanh.json` | Ly sữa đậu nành nóng đêm phố núi | Chợ đêm (+ Tăng Bạt Hổ, Phan Đình Phùng) | 7 | không năm, không gốc (hai nguồn đều nói "không biết từ khi nào") |
+| Cà phê vợt sáng sớm bên chợ | `mon-ca-phe-vot-cho.json` | Ly cà phê vợt lúc phố chưa thức | Khu Hòa Bình (cầu trước chợ) | 6 | quán vợt hơn nửa thế kỷ bên Phan Bội Châu (1 nguồn); khác `pho-ca-phe.json` (chuyện cà phê Tùng) |
+
+Bỏ: **kem bơ** (trùng `nguyen-van-troi.json`: gốc từ hàng trên Nguyễn Văn Trỗi, không có chuyện khác) · **mứt / hồng sấy** (đã có `nghe-say-hong-da-lat.json`) · **atisô** (đã có `nghe-atiso-da-lat.json`).

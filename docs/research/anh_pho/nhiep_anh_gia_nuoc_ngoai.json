@@ -1,0 +1,871 @@
+{
+ "ngay_kiem": "2026-12-03",
+ "nguoi": [
+  {
+   "ten": "C. E. Hablutzel (slide do David Pirmann giữ và đăng, Flickr 'dpirmann')",
+   "la_ai": "Khách du lịch chụp ảnh đi nhiều nước 1960–1965 (Saigoneer: 'biết rất ít về người này'). David Pirmann sưu tầm và giữ bộ phim dương bản, đăng lên Flickr năm 2022.",
+   "nam": "1963",
+   "so_anh_uoc": "~21 ảnh Đà Lạt (mã W63-K25-27 … W63-K26-20)",
+   "trang_goc": "https://www.flickr.com/photos/dpirmann/",
+   "giay_phep": "CC BY 2.0",
+   "trich_giay_phep": "Trang ảnh ghi license https://creativecommons.org/licenses/by/2.0/ (Flickr 'Some rights reserved'); chú thích: \"C. E. Hablutzel photo - slide in my collection\"",
+   "nhom": "A",
+   "lien_he": "Có trang liên hệ trên Flickr (nhắn tin cho dpirmann)",
+   "ghi_chu": "Người đăng là chủ phim dương bản, không phải người chụp; giấy phép do người đăng ghi. Repo đã dùng một số ảnh này (ky_uc/nhom_a.json, nhom_c.json).",
+   "anh_mau": [
+    {
+     "trang": "https://www.flickr.com/photos/dpirmann/51848636715/",
+     "mo_ta": "Hồ và khách sạn Palace",
+     "noi_da_lat": "Hồ Xuân Hương – Khách sạn Palace",
+     "nam": "1963"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/dpirmann/51850322054/",
+     "mo_ta": "Chợ Đà Lạt",
+     "noi_da_lat": "Chợ Đà Lạt",
+     "nam": "1963"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/dpirmann/51849031202/",
+     "mo_ta": "Ruộng rau ven thành phố",
+     "noi_da_lat": "Ruộng rau ven Đà Lạt",
+     "nam": "1963"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/dpirmann/51847013722/",
+     "mo_ta": "Thác Cam Ly",
+     "noi_da_lat": "Thác Cam Ly",
+     "nam": "1963"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/dpirmann/51848049953/",
+     "mo_ta": "Hồ Ankroët",
+     "noi_da_lat": "Hồ Ankroët (Suối Vàng), Lạc Dương",
+     "nam": "1963"
+    }
+   ]
+  },
+  {
+   "ten": "Nhiếp ảnh viên Lục quân Mỹ (Cục Lưu trữ Quốc gia Mỹ – NARA, nhóm 111-CCV), vd. SP5 Allan K. Holm, SP4 Kenneth Slosberg",
+   "la_ai": "Lính chụp ảnh của Lục quân Mỹ; ảnh là tài sản chính phủ Mỹ, lưu ở NARA, nhiều tấm đã chép sang Wikimedia Commons",
+   "nam": "1966–1969",
+   "so_anh_uoc": "≥3 ảnh trên Commons (chưa đếm hết trong NARA)",
+   "trang_goc": "https://catalog.archives.gov/ (nhóm hồ sơ RG 111-CCV); bản chép: Wikimedia Commons",
+   "giay_phep": "Phạm vi công cộng (PD-USGov)",
+   "trich_giay_phep": "Commons gắn nhãn PD-USGov-Military-Army: tác phẩm của lính/nhân viên Lục quân Mỹ làm trong lúc thi hành công vụ",
+   "nhom": "A",
+   "lien_he": "NARA có trang liên hệ công khai (archives.gov/contact)",
+   "ghi_chu": "Phần lớn ảnh NARA về Đà Lạt là quân sự — chỉ lấy ảnh ruộng rau, chợ, phố. Danh sách chi tiết đã có ở anh_pho/thoi_1945_1999.json.",
+   "anh_mau": [
+    {
+     "trang": "https://commons.wikimedia.org/wiki/File:1st_Logistics_Command_procurement_officer_inspects_a_new_type_of_celery_in_Dalat.jpg",
+     "mo_ta": "Xem giống cần tây mới ở trang trại rau",
+     "noi_da_lat": "Ruộng rau ven Đà Lạt",
+     "nam": "19/05/1969"
+    },
+    {
+     "trang": "https://commons.wikimedia.org/wiki/File:1st_Logistics_Command_MSG_checks_food_weight_in_Dalat.jpg",
+     "mo_ta": "Cân rau mua của nông dân",
+     "noi_da_lat": "Vùng rau quanh Đà Lạt",
+     "nam": "03/10/1966"
+    },
+    {
+     "trang": "https://commons.wikimedia.org/wiki/File:1st_Logistics_Command_troops_unload_cabbage_from_a_truck.jpg",
+     "mo_ta": "Dỡ bắp cải Đà Lạt khỏi xe tải",
+     "noi_da_lat": "Đà Lạt (không rõ chỗ)",
+     "nam": "03/10/1966"
+    }
+   ]
+  },
+  {
+   "ten": "秦炳炎 Tần Bỉnh Viêm và 趙次淵 Triệu Thứ Uyên (phóng viên Trung ương xã, Đài Loan)",
+   "la_ai": "Phóng viên ảnh hãng tin Trung ương xã (Đài Loan) đi theo đoàn quan chức Trung Hoa Dân Quốc thăm Đà Lạt",
+   "nam": "1958, 1963",
+   "so_anh_uoc": "~9 ảnh trên Commons",
+   "trang_goc": "https://commons.wikimedia.org/ (nguồn gốc: kho ảnh Trung ương xã / Học viện Lịch sử Đài Loan)",
+   "giay_phep": "Phạm vi công cộng (theo Commons)",
+   "trich_giay_phep": "Commons gắn nhãn PD-ROC-oldphoto (ảnh Đài Loan công bố trước 1985 đã hết hạn bản quyền); chưa thấy ghi riêng tình trạng ở Mỹ",
+   "nhom": "A",
+   "lien_he": "Không cần (phạm vi công cộng)",
+   "ghi_chu": "Ảnh chụp người là chính (đoàn khách), cảnh nền là Viện Đại học Đà Lạt, trường Hoa kiều, thác — ít giá trị bản đồ.",
+   "anh_mau": [
+    {
+     "trang": "https://commons.wikimedia.org/wiki/File:George_Yeh,_Minister_of_Foreign_Affairs_of_the_Republic_of_China,_visited_Dalat_Catholic_University_05.jpg",
+     "mo_ta": "Ngoại trưởng Diệp Công Siêu thăm Viện Đại học Công giáo",
+     "noi_da_lat": "Viện Đại học Đà Lạt",
+     "nam": "25/04/1958"
+    },
+    {
+     "trang": "https://commons.wikimedia.org/wiki/File:ROC_Foreign_Minister_George_Yeh_visiting_overseas_Chinese_school_in_Dalat_01.jpg",
+     "mo_ta": "Thăm một trường Hoa kiều",
+     "noi_da_lat": "Trường Hoa kiều Đà Lạt (không rõ tên)",
+     "nam": "25/04/1958"
+    },
+    {
+     "trang": "https://commons.wikimedia.org/wiki/File:Local_Chinese_residents_in_Dalat,_Vietnam_hung_the_flags_of_the_Republic_of_Vietnam_and_the_Republic_of_China_and_banners_to_welcome_the_Vice_President_of_the_Republic_of_China_Chen_Cheng.jpg",
+     "mo_ta": "Phố người Hoa treo cờ đón khách",
+     "noi_da_lat": "Phố người Hoa, Đà Lạt",
+     "nam": "1963"
+    }
+   ]
+  },
+  {
+   "ten": "Arthur Z. Gardiner (hồ sơ ở Thư viện Tổng thống Truman)",
+   "la_ai": "Viên chức kinh tế Mỹ (phái bộ viện trợ USOM / Đại sứ quán Mỹ ở Sài Gòn); ảnh trong hồ sơ cá nhân tặng Thư viện Truman",
+   "nam": "1959–1962",
+   "so_anh_uoc": "~1–3 ảnh đúng Đà Lạt (lò phản ứng đang xây); thêm ảnh đường Đà Lạt – Sài Gòn, đập Đa Nhim",
+   "trang_goc": "https://www.trumanlibrary.gov/ (hồ sơ 'Gardiner, Arthur Z. Papers')",
+   "giay_phep": "Không ai giữ quyền theo hiểu biết của thư viện (≈ không có hạn chế đã biết); Commons ghi Public domain",
+   "trich_giay_phep": "\"The Library is unaware of any copyright claims to this item; use at your own risk. Note: If you use this image, rights assessment and attribution are your responsibility.\" (trang 2014-1849)",
+   "nhom": "A",
+   "lien_he": "Thư viện Truman có trang liên hệ công khai",
+   "ghi_chu": "Không phải PD ghi rõ, chỉ là 'không biết ai giữ quyền' — xếp A nhưng nên ghi nguồn đầy đủ. Ít ảnh trong thành phố.",
+   "anh_mau": [
+    {
+     "trang": "https://commons.wikimedia.org/wiki/File:Da_Lat_nuclear_reactor_construction.jpg",
+     "mo_ta": "Công trường lò phản ứng hạt nhân đang xây",
+     "noi_da_lat": "Viện Nghiên cứu Hạt nhân (đường Nguyên Tử Lực)",
+     "nam": "12/1961"
+    },
+    {
+     "trang": "https://www.trumanlibrary.gov/photograph-records/2014-1849",
+     "mo_ta": "Đèo phía nam Blao trên đường Đà Lạt – Sài Gòn (ngoài Đà Lạt)",
+     "noi_da_lat": "Ngoài Đà Lạt (đường xuống Sài Gòn)",
+     "nam": "03/1962"
+    }
+   ]
+  },
+  {
+   "ten": "Geoff Green (Flickr 'sandy1000')",
+   "la_ai": "Cựu binh từng đi lính ở Việt Nam; tự kể trốn đi Đà Lạt một tuần trong kỳ nghỉ 'R&C' (cách gọi của lính Úc) khi Đà Lạt cấm lính nước ngoài",
+   "nam": "1970–1972",
+   "so_anh_uoc": "~32 ảnh (tìm 'dalat' trong tài khoản)",
+   "trang_goc": "https://www.flickr.com/photos/sandy1000/",
+   "giay_phep": "Giữ mọi quyền (All rights reserved)",
+   "trich_giay_phep": "Flickr ghi © All rights reserved (license 0) trên từng ảnh",
+   "nhom": "B",
+   "lien_he": "Có trang liên hệ trên Flickr",
+   "anh_mau": [
+    {
+     "trang": "https://www.flickr.com/photos/sandy1000/8592925765/",
+     "mo_ta": "Chợ Đà Lạt 1970",
+     "noi_da_lat": "Chợ Đà Lạt",
+     "nam": "1970"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/sandy1000/8594342450/",
+     "mo_ta": "Đà Lạt 1970 (kèm lời kể chuyến đi)",
+     "noi_da_lat": "Trung tâm Đà Lạt",
+     "nam": "1970"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/sandy1000/5490831109/",
+     "mo_ta": "Đà Lạt, cao nguyên",
+     "noi_da_lat": "Đà Lạt (chưa rõ chỗ)",
+     "nam": "1971"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/sandy1000/6427379017/",
+     "mo_ta": "Đà Lạt 1972",
+     "noi_da_lat": "Đà Lạt (chưa rõ chỗ)",
+     "nam": "1972"
+    }
+   ]
+  },
+  {
+   "ten": "Courtney Utt (Flickr 'courtneyutt') — ảnh của cha, sĩ quan Mỹ",
+   "la_ai": "Con của một sĩ quan Mỹ chuyển từ Cam Ranh lên Đà Lạt năm 1970; đăng bộ 'then' (ảnh cha chụp) cạnh 'now' (ảnh mình chụp lại 2007)",
+   "nam": "1970",
+   "so_anh_uoc": "~15–20 ảnh 'then' (51 ảnh Đà Lạt cả xưa lẫn nay)",
+   "trang_goc": "https://www.flickr.com/photos/courtneyutt/",
+   "giay_phep": "Giữ mọi quyền",
+   "trich_giay_phep": "Flickr ghi © All rights reserved",
+   "nhom": "B",
+   "lien_he": "Có trang liên hệ trên Flickr",
+   "ghi_chu": "Rất hợp bản đồ: chùa, chợ, ga, rạp, bùng binh — có cặp xưa/nay.",
+   "anh_mau": [
+    {
+     "trang": "https://www.flickr.com/photos/courtneyutt/570556847/",
+     "mo_ta": "Chùa Linh Sơn",
+     "noi_da_lat": "Chùa Linh Sơn",
+     "nam": "04/1970"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/courtneyutt/784384535/",
+     "mo_ta": "Chợ trung tâm",
+     "noi_da_lat": "Chợ Đà Lạt",
+     "nam": "11/1970"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/courtneyutt/721651555/",
+     "mo_ta": "Ga Đà Lạt",
+     "noi_da_lat": "Ga Đà Lạt",
+     "nam": "11/1970"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/courtneyutt/882680110/",
+     "mo_ta": "Rạp chiếu phim",
+     "noi_da_lat": "Rạp Hoà Bình (khu Hoà Bình)",
+     "nam": "11/1970"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/courtneyutt/1179876138/",
+     "mo_ta": "Tháp nước ở bùng binh cạnh cây xăng Caltex",
+     "noi_da_lat": "Bùng binh trung tâm",
+     "nam": "12/1970"
+    }
+   ]
+  },
+  {
+   "ten": "Jon Apfeld (Flickr '23930453@N05')",
+   "la_ai": "Người Mỹ (có lẽ lính) chụp quanh sân bay Đà Lạt; chính tác giả ghi dấu ? vì không chắc chỗ",
+   "nam": "11/1967",
+   "so_anh_uoc": "7 ảnh",
+   "trang_goc": "https://www.flickr.com/photos/23930453@N05/",
+   "giay_phep": "Giữ mọi quyền",
+   "trich_giay_phep": "Flickr ghi © All rights reserved",
+   "nhom": "B",
+   "lien_he": "Có trang liên hệ trên Flickr",
+   "ghi_chu": "Mô tả 'Around the airstrip at DaLat' — có thể sân bay Cam Ly; tác giả tự ghi '???', chưa chắc.",
+   "anh_mau": [
+    {
+     "trang": "https://www.flickr.com/photos/23930453@N05/2343799238/",
+     "mo_ta": "Quanh đường băng Đà Lạt",
+     "noi_da_lat": "Sân bay Cam Ly (chưa chắc)",
+     "nam": "11/1967"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/23930453@N05/2342970133/",
+     "mo_ta": "Quanh đường băng Đà Lạt",
+     "noi_da_lat": "Sân bay Cam Ly (chưa chắc)",
+     "nam": "11/1967"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/23930453@N05/2343799148/",
+     "mo_ta": "Quanh đường băng Đà Lạt",
+     "noi_da_lat": "Sân bay Cam Ly (chưa chắc)",
+     "nam": "11/1967"
+    }
+   ]
+  },
+  {
+   "ten": "Gunter Hartnagel (Flickr '39631091@N03')",
+   "la_ai": "Khách du lịch (tên Đức), quét lại phim dương bản chụp tháng 1/1993",
+   "nam": "01/1993",
+   "so_anh_uoc": "~25 ảnh",
+   "trang_goc": "https://www.flickr.com/photos/39631091@N03/",
+   "giay_phep": "Giữ mọi quyền",
+   "trich_giay_phep": "Flickr ghi © All rights reserved; chú thích \"Scanned slide, January 1993\"",
+   "nhom": "B",
+   "lien_he": "Có trang liên hệ trên Flickr",
+   "ghi_chu": "Bộ hiếm cho giai đoạn 1990s: chợ, nhà, phố, xe cộ.",
+   "anh_mau": [
+    {
+     "trang": "https://www.flickr.com/photos/39631091@N03/16293121031/",
+     "mo_ta": "Cảnh chợ",
+     "noi_da_lat": "Chợ Đà Lạt",
+     "nam": "01/1993"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/39631091@N03/15686312494/",
+     "mo_ta": "Kiến trúc",
+     "noi_da_lat": "Đà Lạt (chưa rõ chỗ)",
+     "nam": "01/1993"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/39631091@N03/15661736373/",
+     "mo_ta": "Nhà ở",
+     "noi_da_lat": "Đà Lạt (chưa rõ chỗ)",
+     "nam": "01/1993"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/39631091@N03/16299217791/",
+     "mo_ta": "Xe cộ thô sơ trên phố",
+     "noi_da_lat": "Phố Đà Lạt",
+     "nam": "01/1993"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/39631091@N03/16279168542/",
+     "mo_ta": "Nắng sớm",
+     "noi_da_lat": "Đà Lạt (chưa rõ chỗ)",
+     "nam": "01/1993"
+    }
+   ]
+  },
+  {
+   "ten": "Roger Carter (Flickr '94859431@N02')",
+   "la_ai": "Khách nước ngoài chụp Đà Lạt năm 1998",
+   "nam": "1998",
+   "so_anh_uoc": "~13 ảnh",
+   "trang_goc": "https://www.flickr.com/photos/94859431@N02/",
+   "giay_phep": "Giữ mọi quyền",
+   "trich_giay_phep": "Flickr ghi © All rights reserved",
+   "nhom": "B",
+   "lien_he": "Có trang liên hệ trên Flickr",
+   "anh_mau": [
+    {
+     "trang": "https://www.flickr.com/photos/94859431@N02/9276832180/",
+     "mo_ta": "Học sinh chơi trước trường 'Dalat College'",
+     "noi_da_lat": "Trường tác giả ghi 'Dalat College' (chưa rõ trường nào)",
+     "nam": "1998"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/94859431@N02/9276879410/",
+     "mo_ta": "Nông trại gần Đà Lạt",
+     "noi_da_lat": "Ruộng rau ven Đà Lạt",
+     "nam": "1998"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/94859431@N02/9276819882/",
+     "mo_ta": "Đà Lạt",
+     "noi_da_lat": "Đà Lạt (chưa rõ chỗ)",
+     "nam": "1998"
+    }
+   ]
+  },
+  {
+   "ten": "Henk Stakelbeek (Flickr 'stakelbekie')",
+   "la_ai": "Khách du lịch (tên Hà Lan) chụp Đà Lạt tháng 12/1992",
+   "nam": "12/1992",
+   "so_anh_uoc": "8 ảnh",
+   "trang_goc": "https://www.flickr.com/photos/stakelbekie/",
+   "giay_phep": "Giữ mọi quyền",
+   "trich_giay_phep": "Flickr ghi © All rights reserved",
+   "nhom": "B",
+   "lien_he": "Có trang liên hệ trên Flickr",
+   "ghi_chu": "Tên ảnh chỉ là PICT00xx, chưa rõ chỗ — cần xem ảnh mới biết.",
+   "anh_mau": [
+    {
+     "trang": "https://www.flickr.com/photos/stakelbekie/24116226361/",
+     "mo_ta": "Ảnh Đà Lạt 1992 (không chú thích)",
+     "noi_da_lat": "Chưa rõ",
+     "nam": "12/1992"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/stakelbekie/24198805455/",
+     "mo_ta": "Ảnh Đà Lạt 1992 (không chú thích)",
+     "noi_da_lat": "Chưa rõ",
+     "nam": "12/1992"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/stakelbekie/24198809045/",
+     "mo_ta": "Ảnh Đà Lạt 1992 (không chú thích)",
+     "noi_da_lat": "Chưa rõ",
+     "nam": "12/1992"
+    }
+   ]
+  },
+  {
+   "ten": "Paolo Motta (Flickr '36372149@N00')",
+   "la_ai": "Khách du lịch Ý, đi Đà Lạt tháng 8/1998 (một phần ảnh khác trong tài khoản là chuyến sau)",
+   "nam": "08/1998",
+   "so_anh_uoc": "~6 ảnh 1998 (≈33 ảnh 'Dalat' gồm cả chuyến sau)",
+   "trang_goc": "https://www.flickr.com/photos/36372149@N00/",
+   "giay_phep": "Giữ mọi quyền",
+   "trich_giay_phep": "Flickr ghi © All rights reserved",
+   "nhom": "B",
+   "lien_he": "Có trang liên hệ trên Flickr",
+   "anh_mau": [
+    {
+     "trang": "https://www.flickr.com/photos/36372149@N00/4734915499/",
+     "mo_ta": "Ăn sáng ở quán ven đường trung tâm, dân mặc áo ấm",
+     "noi_da_lat": "Phố trung tâm Đà Lạt",
+     "nam": "08/1998"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/36372149@N00/4734910597/",
+     "mo_ta": "Biệt thự Hằng Nga ('Crazy House')",
+     "noi_da_lat": "Biệt thự Hằng Nga",
+     "nam": "08/1998"
+    }
+   ]
+  },
+  {
+   "ten": "Rob McKenna (Flickr 'mckenart')",
+   "la_ai": "Khách nước ngoài, ảnh 'từ kho cũ' chụp khoảng 1994–1995",
+   "nam": "1994–1995",
+   "so_anh_uoc": "~6 ảnh",
+   "trang_goc": "https://www.flickr.com/photos/mckenart/",
+   "giay_phep": "Giữ mọi quyền",
+   "trich_giay_phep": "Flickr ghi © All rights reserved",
+   "nhom": "B",
+   "lien_he": "Có trang liên hệ trên Flickr",
+   "anh_mau": [
+    {
+     "trang": "https://www.flickr.com/photos/mckenart/54967089263/",
+     "mo_ta": "Xe buýt Đà Lạt khoảng 1995",
+     "noi_da_lat": "Đà Lạt (bến xe? chưa rõ)",
+     "nam": "~1995"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/mckenart/12150913025/",
+     "mo_ta": "Cây phượng ở một ngôi chùa",
+     "noi_da_lat": "Chùa ở Đà Lạt (tác giả không biết tên)",
+     "nam": "1995"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/mckenart/11462658323/",
+     "mo_ta": "Trẻ em Đà Lạt",
+     "noi_da_lat": "Chưa rõ",
+     "nam": "1995"
+    }
+   ]
+  },
+  {
+   "ten": "Rob Mezzatesta (Flickr 'robmezz')",
+   "la_ai": "Khách nước ngoài chụp Đà Lạt tháng 1/1996",
+   "nam": "01/1996",
+   "so_anh_uoc": "2 ảnh",
+   "trang_goc": "https://www.flickr.com/photos/robmezz/",
+   "giay_phep": "Giữ mọi quyền",
+   "trich_giay_phep": "Flickr ghi © All rights reserved",
+   "nhom": "B",
+   "lien_he": "Có trang liên hệ trên Flickr",
+   "anh_mau": [
+    {
+     "trang": "https://www.flickr.com/photos/robmezz/49319737216/",
+     "mo_ta": "Chợ ven đường",
+     "noi_da_lat": "Phố chợ Đà Lạt",
+     "nam": "01/1996"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/robmezz/49319737806/",
+     "mo_ta": "Tiệm sửa xe đạp",
+     "noi_da_lat": "Phố Đà Lạt",
+     "nam": "01/1996"
+    }
+   ]
+  },
+  {
+   "ten": "Robert C. Dash và cựu binh khác (trang Dự án lịch sử Tiểu đoàn Quân cảnh 720, 720mpreunion.org)",
+   "la_ai": "SP/4 Robert C. Dash, Đại đội quân cảnh 630 (1/1970–3/1971); trang hội cựu binh gom ảnh 'Courtesy of …'",
+   "nam": "1967–1971",
+   "so_anh_uoc": "vài ảnh Đà Lạt (G1743 và trang 'Da Lat Detachment')",
+   "trang_goc": "https://www.720mpreunion.org/history/project_vietnam/photographs_g/g1743.html",
+   "giay_phep": "Không ghi giấy phép",
+   "trich_giay_phep": "Trang chỉ ghi \"Courtesy of SP/4 Robert C. Dash, 630th MP Company, 97th MP Battalion, January 1970-March 1971\"; không có câu bản quyền",
+   "nhom": "B",
+   "lien_he": "Có trang liên hệ của hội trên website",
+   "ghi_chu": "Flickr '84788094@N06' đăng lại cùng ảnh ('g1743 Chợ DALAT 1970') — truy về trang này.",
+   "anh_mau": [
+    {
+     "trang": "https://www.720mpreunion.org/history/project_vietnam/photographs_g/g1743.html",
+     "mo_ta": "Phố buôn bán chính của Đà Lạt",
+     "noi_da_lat": "Khu chợ / khu Hoà Bình",
+     "nam": "07/1970"
+    },
+    {
+     "trang": "https://720mpreunion.org/history/project_vietnam/convoys/da_Lat/dalat.html",
+     "mo_ta": "Trang đội Đà Lạt, có ảnh núi Lang Biang 1967",
+     "noi_da_lat": "Núi Lang Biang",
+     "nam": "1967"
+    }
+   ]
+  },
+  {
+   "ten": "Michael J. Morea và các bộ sưu tập khác ở Texas Tech (Virtual Vietnam Archive)",
+   "la_ai": "Cựu binh Mỹ tặng phim dương bản cho Trung tâm Việt Nam, Đại học Texas Tech; kho còn bộ Douglas Pike…",
+   "nam": "1966 (Morea); các bộ khác 1960s–1970s",
+   "so_anh_uoc": "vài chục slide có chữ 'Dalat' (phần lớn quân sự)",
+   "trang_goc": "https://vva.vietnam.ttu.edu/",
+   "giay_phep": "Dùng cá nhân / giáo dục miễn phí; dùng công khai, thương mại phải xin phép bằng văn bản",
+   "trich_giay_phep": "Hướng dẫn quyền của kho: \"Patrons may use and download these materials for their personal or educational use at no charge… commercial use must request permission in writing from the Vietnam Archive… Any photo that is copyrighted will require additional permission in writing from the copyright holder\" (vietnam.ttu.edu/resources/reproductions)",
+   "nhom": "B",
+   "lien_he": "Kho có trang liên hệ công khai (vietnam.ttu.edu)",
+   "ghi_chu": "Máy chủ vva.vietnam.ttu.edu không trả lời từ phiên này (503 / hết giờ); mô tả ảnh lấy từ kết quả tìm kiếm.",
+   "anh_mau": [
+    {
+     "trang": "https://vva.vietnam.ttu.edu/repositories/2/digital_objects/197840",
+     "mo_ta": "Nhìn Đà Lạt từ bậc thềm khách sạn Palace (VAS024041)",
+     "noi_da_lat": "Khách sạn Palace – hồ Xuân Hương",
+     "nam": "12/1966"
+    }
+   ]
+  },
+  {
+   "ten": "Australian War Memorial (Đài tưởng niệm Chiến tranh Úc)",
+   "la_ai": "Kho ảnh quốc gia Úc; ảnh Đà Lạt của lính / phóng viên quân đội Úc (vd. Brian Edwin L'Estrange) và ảnh cựu binh tặng",
+   "nam": "1965–1972",
+   "so_anh_uoc": "14 ảnh 'Dalat' (phần lớn trại huấn luyện cảnh sát dã chiến — bỏ)",
+   "trang_goc": "https://www.awm.gov.au/advanced-search?query=dalat&collection=true&facet_type=Photograph",
+   "giay_phep": "Tuỳ ảnh: CC BY-NC 3.0 AU hoặc 'Copyright unknown - orphaned work'",
+   "trich_giay_phep": "C316702: \"© Australian War Memorial… This item is licensed under CC BY-NC\"; C64575: \"Copyright unknown - orphaned work\"",
+   "nhom": "B",
+   "lien_he": "Có trang liên hệ / xin phép trên website AWM",
+   "ghi_chu": "CC BY-NC không cho thương mại nên không xếp A. Ảnh 'orphaned' coi như nhóm C.",
+   "anh_mau": [
+    {
+     "trang": "https://www.awm.gov.au/collection/C64575",
+     "mo_ta": "Toàn cảnh thị xã Đà Lạt 'gần như chưa bị chiến tranh chạm tới' (ảnh mồ côi, không rõ quyền)",
+     "noi_da_lat": "Toàn cảnh Đà Lạt",
+     "nam": "~1968"
+    },
+    {
+     "trang": "https://www.awm.gov.au/collection/C79201",
+     "mo_ta": "Biệt thự thuê làm chỗ ở cho đội huấn luyện Úc (ghi 'có lẽ Đà Lạt'; chưa mở trang xem quyền)",
+     "noi_da_lat": "Một biệt thự (chưa rõ đường)",
+     "nam": "~1970"
+    },
+    {
+     "trang": "https://www.awm.gov.au/collection/C316702",
+     "mo_ta": "Bà Leah Lynch dùng trà sáng ở Đà Lạt (CC BY-NC)",
+     "noi_da_lat": "Chưa rõ",
+     "nam": "~1969"
+    }
+   ]
+  },
+  {
+   "ten": "John Dominis (tạp chí LIFE)",
+   "la_ai": "Phóng viên ảnh Mỹ của LIFE; bộ 'Đà Lạt 1961'",
+   "nam": "1961",
+   "so_anh_uoc": "~6+ ảnh (theo VnExpress)",
+   "trang_goc": "Chưa mở được trang gốc (kho ảnh LIFE); bài đăng lại: https://e.vnexpress.net/photo/places/da-lat-in-the-1960s-through-american-photographers-lens-4963376.html",
+   "giay_phep": "Có chủ (LIFE / Time Inc.) — chưa trích được câu giấy phép trên trang gốc",
+   "trich_giay_phep": "Không trích được: VnExpress chỉ ghi tác giả, không ghi giấy phép",
+   "nhom": "B",
+   "lien_he": "Chủ quyền là công ty (LIFE / Getty Images) có kênh cấp phép công khai",
+   "anh_mau": [
+    {
+     "trang": "https://e.vnexpress.net/photo/places/da-lat-in-the-1960s-through-american-photographers-lens-4963376.html",
+     "mo_ta": "Hồ Xuân Hương nhìn từ khách sạn Palace; chợ Đà Lạt từ đầu bậc thang khu Hoà Bình; dốc Minh Mạng; đường Phan Đình Phùng",
+     "noi_da_lat": "Hồ Xuân Hương, Chợ, Trương Công Định, Phan Đình Phùng",
+     "nam": "1961"
+    }
+   ]
+  },
+  {
+   "ten": "Raymond Depardon (Magnum Photos)",
+   "la_ai": "Phóng viên ảnh Pháp, hãng Magnum",
+   "nam": "1972",
+   "so_anh_uoc": "ít nhất 1 ảnh khách sạn Palace (kết quả tìm kiếm)",
+   "trang_goc": "https://pro.magnumphotos.com/Asset/-2S5RYDFNAZL.html (cần đăng nhập)",
+   "giay_phep": "Có chủ (Magnum) — trang cần đăng nhập, chưa trích được",
+   "trich_giay_phep": "Trang đăng nhập ghi cấp phép qua licensingall@magnumphotos.com (địa chỉ hãng, không phải cá nhân); 'limited exceptions… for educational or academic purposes'",
+   "nhom": "B",
+   "lien_he": "Hãng có trang liên hệ cấp phép",
+   "anh_mau": [
+    {
+     "trang": "https://pro.magnumphotos.com/Asset/-2S5RYDFNAZL.html",
+     "mo_ta": "Khách sạn Dalat Palace (theo kết quả tìm kiếm, chưa mở được)",
+     "noi_da_lat": "Khách sạn Palace",
+     "nam": "1972"
+    }
+   ]
+  },
+  {
+   "ten": "Ross Evans",
+   "la_ai": "Người Mỹ chụp ảnh Đà Lạt từ trên không và mặt đất (Saigoneer không ghi lý lịch)",
+   "nam": "1966–1967",
+   "so_anh_uoc": "~24 ảnh (đếm qua Openverse, bản đăng lại)",
+   "trang_goc": "Chưa tìm ra bản gốc. Bản đăng lại: Flickr manhhai (đã mất, 410), Flickr 'Tommy Japan 79' (404), Saigoneer qua RedsVN",
+   "giay_phep": "Không rõ",
+   "trich_giay_phep": "Saigoneer: \"Photos via Redsvn\" — không ghi giấy phép; bản đăng lại Tommy Japan 79 ghi CC BY 2.0 nhưng người đăng không phải tác giả",
+   "nhom": "C",
+   "lien_he": "Không tìm được",
+   "anh_mau": [
+    {
+     "trang": "https://www.saigoneer.com/vietnam-heritage/20456-photos-rare-photos-from-above-show-a-sparsely-developed-da-lat-in-1966",
+     "mo_ta": "Trung tâm Đà Lạt từ trên cao, rạp hát (nay vẫn còn); biệt thự ngoại ô; đèo Mimosa",
+     "noi_da_lat": "Khu Hoà Bình, đèo Prenn/Mimosa",
+     "nam": "1966"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/97930879@N02/14669428861",
+     "mo_ta": "'Dalat 1967 Modern Hotel' (trang đã mất)",
+     "noi_da_lat": "Khách sạn Modern (khu Hoà Bình)",
+     "nam": "1967"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/97930879@N02/14485957939",
+     "mo_ta": "'Langbiang Mountain - Dalat 1967' (trang đã mất)",
+     "noi_da_lat": "Núi Lang Biang",
+     "nam": "1967"
+    }
+   ]
+  },
+  {
+   "ten": "Bill Robie",
+   "la_ai": "Cựu binh Không quân Mỹ, chụp từ máy bay",
+   "nam": "1968, 1971",
+   "so_anh_uoc": "~9 ảnh (Saigoneer)",
+   "trang_goc": "Chưa tìm ra bản gốc. Đăng lại: Saigoneer qua RedsVN; Flickr Tommy Japan 79 (404)",
+   "giay_phep": "Không rõ",
+   "trich_giay_phep": "Saigoneer ghi \"via Redsvn\", không có giấy phép",
+   "nhom": "C",
+   "lien_he": "Không tìm được",
+   "anh_mau": [
+    {
+     "trang": "https://saigoneer.com/vietnam-heritage/17351-photos-a-flight-over-da-lat-in-1968–1971-before-the-tourism-boom",
+     "mo_ta": "Trung tâm Đà Lạt từ máy bay: rạp Hoà Bình, chợ, bùng binh trước chợ, hồ Xuân Hương",
+     "noi_da_lat": "Khu Hoà Bình, Chợ Đà Lạt, hồ Xuân Hương",
+     "nam": "1968–1971"
+    }
+   ]
+  },
+  {
+   "ten": "Tom Petersen",
+   "la_ai": "Cựu sĩ quan quân đội Mỹ (theo Saigoneer)",
+   "nam": "1969",
+   "so_anh_uoc": "~3–10 ảnh",
+   "trang_goc": "Chưa tìm ra bản gốc. Đăng lại: Saigoneer qua RedsVN; Flickr Tommy Japan 79 (404)",
+   "giay_phep": "Không rõ",
+   "trich_giay_phep": "Saigoneer ghi nguồn RedsVN, không có giấy phép",
+   "nhom": "C",
+   "lien_he": "Không tìm được",
+   "anh_mau": [
+    {
+     "trang": "https://saigoneer.com/vietnam-heritage/20407-photos-da-lat-s-charming-green-landscapes-as-seen-in-1969",
+     "mo_ta": "Ruộng vườn, chợ trung tâm, thác Cam Ly",
+     "noi_da_lat": "Chợ Đà Lạt, thác Cam Ly, ruộng ven",
+     "nam": "1969"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/97930879@N02/14672865275",
+     "mo_ta": "'View from Langbian Mountain' (trang đã mất)",
+     "noi_da_lat": "Núi Lang Biang",
+     "nam": "1969"
+    }
+   ]
+  },
+  {
+   "ten": "Phillip M. Kemp",
+   "la_ai": "Người nước ngoài (có lẽ người Mỹ) — chỉ biết qua dòng 'Photo by …' của người đăng lại; chưa rõ lý lịch",
+   "nam": "1967",
+   "so_anh_uoc": "~10 ảnh (đếm qua Openverse, bản đăng lại)",
+   "trang_goc": "Bản gốc chưa tìm ra; bản đăng lại của Flickr 'Tommy Japan 79' (97930879@N02, ghi CC BY 2.0 nhưng là người sưu tầm) nay trả 404",
+   "giay_phep": "Không rõ",
+   "trich_giay_phep": "Bản đăng lại ghi CC BY 2.0 (Openverse) nhưng người đăng là người sưu tầm, không phải tác giả; trang đã mất",
+   "nhom": "C",
+   "lien_he": "Không tìm được",
+   "anh_mau": [
+    {
+     "trang": "https://www.flickr.com/photos/97930879@N02/14645229809",
+     "mo_ta": "Rạp chiếu phim (trang đã mất, tiêu đề theo Openverse)",
+     "noi_da_lat": "Rạp Hoà Bình (chưa chắc)",
+     "nam": "1967"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/97930879@N02/14828815751",
+     "mo_ta": "Trung tâm Đà Lạt từ trên không (trang đã mất, tiêu đề theo Openverse)",
+     "noi_da_lat": "Trung tâm Đà Lạt",
+     "nam": "1967"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/97930879@N02/14645356237",
+     "mo_ta": "Khách sạn Modern (trang đã mất, tiêu đề theo Openverse)",
+     "noi_da_lat": "Khu Hoà Bình",
+     "nam": "1967"
+    }
+   ]
+  },
+  {
+   "ten": "Will Miller",
+   "la_ai": "Người nước ngoài (có lẽ người Mỹ) — chỉ biết qua dòng 'Photo by …' của người đăng lại; chưa rõ lý lịch",
+   "nam": "1967",
+   "so_anh_uoc": "~4 ảnh (đếm qua Openverse, bản đăng lại)",
+   "trang_goc": "Bản gốc chưa tìm ra; bản đăng lại của Flickr 'Tommy Japan 79' (97930879@N02, ghi CC BY 2.0 nhưng là người sưu tầm) nay trả 404",
+   "giay_phep": "Không rõ",
+   "trich_giay_phep": "Bản đăng lại ghi CC BY 2.0 (Openverse) nhưng người đăng là người sưu tầm, không phải tác giả; trang đã mất",
+   "nhom": "C",
+   "lien_he": "Không tìm được",
+   "anh_mau": [
+    {
+     "trang": "https://www.flickr.com/photos/97930879@N02/9836585964",
+     "mo_ta": "Chợ mới Đà Lạt (trang đã mất, tiêu đề theo Openverse)",
+     "noi_da_lat": "Chợ Đà Lạt",
+     "nam": "1967"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/97930879@N02/9836637055",
+     "mo_ta": "Đà Lạt 1967 (trang đã mất, tiêu đề theo Openverse)",
+     "noi_da_lat": "Chưa rõ",
+     "nam": "1967"
+    }
+   ]
+  },
+  {
+   "ten": "Peter A. Bird",
+   "la_ai": "Người nước ngoài (có lẽ người Mỹ) — chỉ biết qua dòng 'Photo by …' của người đăng lại; chưa rõ lý lịch",
+   "nam": "1971",
+   "so_anh_uoc": "~9 ảnh (đếm qua Openverse, bản đăng lại)",
+   "trang_goc": "Bản gốc chưa tìm ra; bản đăng lại của Flickr 'Tommy Japan 79' (97930879@N02, ghi CC BY 2.0 nhưng là người sưu tầm) nay trả 404",
+   "giay_phep": "Không rõ",
+   "trich_giay_phep": "Bản đăng lại ghi CC BY 2.0 (Openverse) nhưng người đăng là người sưu tầm, không phải tác giả; trang đã mất",
+   "nhom": "C",
+   "lien_he": "Không tìm được",
+   "anh_mau": [
+    {
+     "trang": "https://www.flickr.com/photos/97930879@N02/32370760406",
+     "mo_ta": "Sân bay Liên Khương (trang đã mất, tiêu đề theo Openverse)",
+     "noi_da_lat": "Sân bay Liên Khương",
+     "nam": "1971"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/97930879@N02/32259857122",
+     "mo_ta": "Ruộng rau quanh Cam Ly (trang đã mất, tiêu đề theo Openverse)",
+     "noi_da_lat": "Ruộng rau Cam Ly",
+     "nam": "1971"
+    }
+   ]
+  },
+  {
+   "ten": "Alex Forbes",
+   "la_ai": "Người nước ngoài (có lẽ người Mỹ) — chỉ biết qua dòng 'Photo by …' của người đăng lại; chưa rõ lý lịch",
+   "nam": "1963",
+   "so_anh_uoc": "~14 ảnh (đếm qua Openverse, bản đăng lại)",
+   "trang_goc": "Bản gốc chưa tìm ra; bản đăng lại của Flickr 'Tommy Japan 79' (97930879@N02, ghi CC BY 2.0 nhưng là người sưu tầm) nay trả 404",
+   "giay_phep": "Không rõ",
+   "trich_giay_phep": "Bản đăng lại ghi CC BY 2.0 (Openverse) nhưng người đăng là người sưu tầm, không phải tác giả; trang đã mất",
+   "nhom": "C",
+   "lien_he": "Không tìm được",
+   "anh_mau": [
+    {
+     "trang": "https://www.flickr.com/photos/97930879@N02/15755849166",
+     "mo_ta": "Phố trung tâm Đà Lạt (trang đã mất, tiêu đề theo Openverse)",
+     "noi_da_lat": "Trung tâm Đà Lạt",
+     "nam": "1963"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/97930879@N02/15781107932",
+     "mo_ta": "Thác nước ở Đà Lạt (trang đã mất, tiêu đề theo Openverse)",
+     "noi_da_lat": "Thác (chưa rõ tên)",
+     "nam": "1963"
+    }
+   ]
+  },
+  {
+   "ten": "Irwin S. Leinbach",
+   "la_ai": "Người nước ngoài (có lẽ người Mỹ) — chỉ biết qua dòng 'Photo by …' của người đăng lại; chưa rõ lý lịch",
+   "nam": "1963",
+   "so_anh_uoc": "~5 ảnh (đếm qua Openverse, bản đăng lại)",
+   "trang_goc": "Bản gốc chưa tìm ra; bản đăng lại của Flickr 'Tommy Japan 79' (97930879@N02, ghi CC BY 2.0 nhưng là người sưu tầm) nay trả 404",
+   "giay_phep": "Không rõ",
+   "trich_giay_phep": "Bản đăng lại ghi CC BY 2.0 (Openverse) nhưng người đăng là người sưu tầm, không phải tác giả; trang đã mất",
+   "nhom": "C",
+   "lien_he": "Không tìm được",
+   "anh_mau": [
+    {
+     "trang": "https://www.flickr.com/photos/97930879@N02/14975376716",
+     "mo_ta": "Cầu Đất (trang đã mất, tiêu đề theo Openverse)",
+     "noi_da_lat": "Cầu Đất",
+     "nam": "1963"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/97930879@N02/14975377516",
+     "mo_ta": "Bệnh viện Thánh Quân (?) (trang đã mất, tiêu đề theo Openverse)",
+     "noi_da_lat": "Bệnh viện (chưa chắc)",
+     "nam": "1963"
+    }
+   ]
+  },
+  {
+   "ten": "Ross McKimmey",
+   "la_ai": "Người nước ngoài (có lẽ người Mỹ) — chỉ biết qua dòng 'Photo by …' của người đăng lại; chưa rõ lý lịch",
+   "nam": "1963–1964",
+   "so_anh_uoc": "~1 ảnh (đếm qua Openverse, bản đăng lại)",
+   "trang_goc": "Bản gốc chưa tìm ra; bản đăng lại của Flickr 'Tommy Japan 79' (97930879@N02, ghi CC BY 2.0 nhưng là người sưu tầm) nay trả 404",
+   "giay_phep": "Không rõ",
+   "trich_giay_phep": "Bản đăng lại ghi CC BY 2.0 (Openverse) nhưng người đăng là người sưu tầm, không phải tác giả; trang đã mất",
+   "nhom": "C",
+   "lien_he": "Không tìm được",
+   "anh_mau": [
+    {
+     "trang": "https://www.flickr.com/photos/97930879@N02/33051067083",
+     "mo_ta": "Sân bay Liên Khương (trang đã mất, tiêu đề theo Openverse)",
+     "noi_da_lat": "Sân bay Liên Khương",
+     "nam": "1963–1964"
+    }
+   ]
+  },
+  {
+   "ten": "'Charlotte, from Baltimore'",
+   "la_ai": "Người nước ngoài (có lẽ người Mỹ) — chỉ biết qua dòng 'Photo by …' của người đăng lại; chưa rõ lý lịch",
+   "nam": "1968",
+   "so_anh_uoc": "~2 ảnh (đếm qua Openverse, bản đăng lại)",
+   "trang_goc": "Bản gốc chưa tìm ra; bản đăng lại của Flickr 'Tommy Japan 79' (97930879@N02, ghi CC BY 2.0 nhưng là người sưu tầm) nay trả 404",
+   "giay_phep": "Không rõ",
+   "trich_giay_phep": "Bản đăng lại ghi CC BY 2.0 (Openverse) nhưng người đăng là người sưu tầm, không phải tác giả; trang đã mất",
+   "nhom": "C",
+   "lien_he": "Không tìm được",
+   "anh_mau": [
+    {
+     "trang": "https://www.flickr.com/photos/97930879@N02/14222584269",
+     "mo_ta": "Khách sạn Dalat Palace (trang đã mất, tiêu đề theo Openverse)",
+     "noi_da_lat": "Khách sạn Palace",
+     "nam": "1968"
+    }
+   ]
+  },
+  {
+   "ten": "L. R. (Dusty) Rhodes",
+   "la_ai": "Người Mỹ chụp Đà Lạt 1960–1964; chỉ thấy qua bản đăng lại của Flickr 'thanh phong' (123589587@N08, ARR)",
+   "nam": "1960–1964",
+   "so_anh_uoc": "~1+ ảnh",
+   "trang_goc": "Chưa tìm ra bản gốc; đăng lại: https://www.flickr.com/photos/123589587@N08/14432511502/",
+   "giay_phep": "Không rõ",
+   "trich_giay_phep": "Bản đăng lại ghi All rights reserved (người đăng không phải tác giả)",
+   "nhom": "C",
+   "lien_he": "Không tìm được",
+   "anh_mau": [
+    {
+     "trang": "https://www.flickr.com/photos/123589587@N08/14432511502/",
+     "mo_ta": "Đà Lạt (chưa rõ chỗ)",
+     "noi_da_lat": "Chưa rõ",
+     "nam": "1960–1964"
+    }
+   ]
+  },
+  {
+   "ten": "Rolf Schorno (ảnh in tạp chí Eisenbahn-Kurier 12/1988; Flickr 'railasia' đăng lại)",
+   "la_ai": "Người chụp ảnh đường sắt (Thuỵ Sĩ/Đức?) — ảnh tuyến Tháp Chàm – Đà Lạt bỏ hoang",
+   "nam": "1988",
+   "so_anh_uoc": "~8 ảnh tuyến đường sắt (phần lớn ngoài thành phố)",
+   "trang_goc": "https://www.flickr.com/photos/76521871@N05/ (bản chụp lại từ tạp chí)",
+   "giay_phep": "Không rõ (người đăng ghi CC BY-NC-SA 2.0 nhưng ảnh chụp lại từ tạp chí)",
+   "trich_giay_phep": "Chú thích: \"Reproduction from the magazine Eisenbahn-kurier 12-1988 / photography Rolf Schorno.\" — Flickr ghi BY-NC-SA",
+   "nhom": "C",
+   "lien_he": "Người đăng có trang liên hệ Flickr; tác giả gốc không tìm được",
+   "anh_mau": [
+    {
+     "trang": "https://www.flickr.com/photos/76521871@N05/20495314723/",
+     "mo_ta": "Cầu sắt dài nhất tuyến qua sông Đa Nhim, km 55",
+     "noi_da_lat": "Ngoài Đà Lạt (đường sắt răng cưa)",
+     "nam": "06/1988"
+    }
+   ]
+  },
+  {
+   "ten": "Khánh Hmoong (Flickr 'hmoong') — người sưu tầm",
+   "la_ai": "Người Việt sưu tầm, đăng lại ảnh xưa nhiều nguồn (không phải tác giả)",
+   "nam": "1948–1970 (ảnh sưu tầm)",
+   "so_anh_uoc": "~8–10 ảnh",
+   "trang_goc": "https://www.flickr.com/photos/hmoong/",
+   "giay_phep": "Không rõ với tác giả gốc (người đăng ghi CC BY-NC 2.0)",
+   "trich_giay_phep": "Flickr ghi CC BY-NC 2.0 — nhưng là ảnh sưu tầm, người đăng không giữ quyền gốc",
+   "nhom": "C",
+   "lien_he": "Người đăng có trang liên hệ Flickr; tác giả gốc không rõ",
+   "ghi_chu": "Dùng để truy ngược; repo đã soát ở ky_uc/soat_anh_bao.json.",
+   "anh_mau": [
+    {
+     "trang": "https://www.flickr.com/photos/hmoong/6338899629/",
+     "mo_ta": "Góc đường Duy Tân (nay 3/2)",
+     "noi_da_lat": "Đường 3 Tháng 2",
+     "nam": "1968"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/hmoong/6340104282/",
+     "mo_ta": "Khu Hoà Bình",
+     "noi_da_lat": "Khu Hoà Bình",
+     "nam": "1970"
+    },
+    {
+     "trang": "https://www.flickr.com/photos/hmoong/6451014451/",
+     "mo_ta": "Cầu Ông Đạo",
+     "noi_da_lat": "Cầu Ông Đạo",
+     "nam": "1957"
+    }
+   ]
+  }
+ ],
+ "ghi_chu": "Cách tìm: Flickr (trang tìm kiếm công khai, không dùng API) với 'dalat 1950'…'dalat 1999', 'dalat slide/kodachrome'; Openverse (chỉ mục ảnh CC — bị giới hạn 429 nên chưa quét hết 1950s, 1990s); Wikimedia Commons (thể loại 'Da Lat in the 1960s' gần như trống); AWM, Truman, Texas Tech, Saigoneer/VnExpress để truy ngược. Không tải ảnh, chưa xem ảnh — mô tả theo tiêu đề/chú thích. Kết luận: ảnh Đà Lạt 1945–1999 có giấy phép mở của người nước ngoài RẤT ÍT: chỉ bộ Hablutzel (dpirmann, CC BY) là bộ phố – chợ – hồ thật sự dùng được; còn lại là ảnh chính phủ (NARA, Đài Loan, Truman) chủ yếu chụp người/công việc. Hầu hết ảnh lính Mỹ/Úc và khách 1990s trên Flickr đều 'All rights reserved' nhưng tác giả còn liên hệ được (nhóm B) — đáng xin phép nhất: Courtney Utt (1970: chùa Linh Sơn, chợ, ga, rạp), Geoff Green (1970–72), Gunter Hartnagel (1993). Các tên 'Photo by …' trên bài Saigoneer/RedsVN (Ross Evans, Bill Robie, Tom Petersen, Kemp, Miller, Bird, Forbes, Leinbach) đều đi qua hai kho đăng lại đã mất: Flickr manhhai (410) và 'Tommy Japan 79' (404). CC BY 2.0 của họ không có giá trị vì người đăng không phải tác giả → nhóm C, chỉ để link. Bỏ: asienman/Manfred Sommer (ảnh 2006+), Sura Ark (2013), Andy Leddy (2009), dropletcafe (ảnh mới), Nguyễn Bá Mậu (nhiếp ảnh gia Việt, ngoài phạm vi 'người nước ngoài' — gia đình đăng, ARR), các tài khoản người Việt đăng ảnh gia đình. Chưa làm được: ECPAD (imagesdefense.gouv.fr chuyển sang archives.ecpad.fr, không tìm được ảnh Đà Lạt cụ thể), IRFA/MEP, ảnh Nhật trước 1957, Thư viện Quốc hội Mỹ (403), Cornell (máy chủ không với tới), Đại học Buffalo (đã đổi địa chỉ; repo đã loại theo yêu cầu trước), Dalat School (trường con nhà truyền giáo, dalat.org trả 403), QT Luong terragalleria (15 ảnh Đà Lạt, '© QT Luong', có trang cấp phép — nhưng trang không ghi năm chụp nên chưa xếp)."
+}

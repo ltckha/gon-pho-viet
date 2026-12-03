@@ -152,7 +152,9 @@ def main():
     # ảnh xưa đã cắt từ kho khác (Hum@zur… — docs/research/*/anh_da_cat.json): gắn theo trang nơi (slug_pho) hoặc số thẻ 1963
     for f in sorted(__import__('glob').glob(os.path.join(ROOT, 'docs', 'research', '*', 'anh_da_cat.json'))):
         for x in json.load(open(f, encoding='utf-8')):
-            if x.get('khong_ro_cho') or not os.path.exists(os.path.join(ROOT, x['tep'])): continue
+            # ảnh "không rõ chỗ": bỏ — trừ ảnh gắn cho chuyện chủ đề chung (nghề, món, mùa…, có noi_id) vì chuyện ấy không gắn một toà nhà
+            chung = x.get('noi_id', '').startswith(('nghe_', 'nay_', 'mon_', 'xua_duong_'))
+            if (x.get('khong_ro_cho') and not chung) or not os.path.exists(os.path.join(ROOT, x['tep'])): continue
             n = next((m for m in noi if x.get('noi_id') and m['id'] == x['noi_id']), None) or \
                 next((m for m in noi if x.get('slug_pho') and m.get('slug_pho') == x['slug_pho']), None) or \
                 next((m for m in noi if x.get('the_1963') and (m.get('the_1963') or {}).get('so') == str(x['the_1963'])), None)

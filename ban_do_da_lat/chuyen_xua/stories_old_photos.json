@@ -9818,7 +9818,34 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nay_nha_kinh_den_dem_2013_forcejoj_apud_da_lat_01.webp",
+     "nam": "11/2013",
+     "nam_so": "2013",
+     "thay_gi": "Nhà kính gần Đà Lạt",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 4.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:Forcejoj_apud_Da_Lat_01.jpg",
+     "tac_gia": "RG72",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nay_nha_kinh_den_dem_2013_forcejoj_apud_da_lat_02.webp",
+     "nam": "11/2013",
+     "nam_so": "2013",
+     "thay_gi": "Nhà kính gần Đà Lạt",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 4.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:Forcejoj_apud_Da_Lat_02.jpg",
+     "tac_gia": "RG72",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_nay",
    "chu_de": "điểm mới nổi",
    "duong": null
@@ -10287,7 +10314,21 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nghe_atiso_da_lat_2011_artichoke_in_dalat_vietnam.webp",
+     "nam": "05/2011",
+     "nam_so": "2011",
+     "thay_gi": "Hoa atisô ở Đà Lạt",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:Artichoke_in_Dalat,_Vietnam.jpg",
+     "tac_gia": "Jackeven",
+     "co": "1280×804",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "nghề Đà Lạt",
    "duong": null
@@ -10500,7 +10541,21 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nghe_trong_dau_tay_xxxx_dau_tay_trong_tai_da_lat_viet_nam.webp",
+     "nam": "chưa rõ",
+     "nam_so": "0000",
+     "thay_gi": "Dâu tây trồng ở Đà Lạt",
+     "goc_chup": "",
+     "giay_phep": "Public domain (PD-self)",
+     "trang": "https://commons.wikimedia.org/wiki/File:D%C3%A2u_t%C3%A2y_tr%E1%BB%93ng_t%E1%BA%A1i_%C4%90%C3%A0_L%E1%BA%A1t_(Vi%E1%BB%87t_Nam).jpg",
+     "tac_gia": "Goodmorninghpvn",
+     "co": "960×774",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "nghề Đà Lạt",
    "duong": null
@@ -13676,7 +13731,34 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_duong_phan_thiet_di_linh_1975_vas037747_on_route_20_lam_dong_province_on_the_drive_to_dalat_january_.webp",
+     "nam": "01/1975",
+     "nam_so": "1975",
+     "thay_gi": "Trên Quốc lộ 20, tỉnh Lâm Đồng, đường lên Đà Lạt",
+     "goc_chup": "",
+     "giay_phep": "Public domain (PD US Military)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Vas037747_On_Route_20,_Lam_Dong_Province,_on_the_drive_to_Dalat,_January_1975.jpg",
+     "tac_gia": "Colonel William E. LeGro",
+     "co": "868×1280",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_duong_phan_thiet_di_linh_1975_vas037748_on_route_20_lam_dong_province_on_the_drive_to_dalat_january_.webp",
+     "nam": "01/1975",
+     "nam_so": "1975",
+     "thay_gi": "Trên Quốc lộ 20, tỉnh Lâm Đồng, đường lên Đà Lạt",
+     "goc_chup": "",
+     "giay_phep": "Public domain (PD US Military)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Vas037748_On_Route_20,_Lam_Dong_Province,_on_the_drive_to_Dalat,_January_1975.jpg",
+     "tac_gia": "Colonel William E. LeGro",
+     "co": "876×1280",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": null,
    "duong": null

@@ -9,6 +9,10 @@
   var COS = Math.cos(16 * Math.PI / 180);       // nắn kinh độ ở vĩ độ giữa Việt Nam
   var LON0 = 100, LAT0 = 25;
   var TAP_SLOP = 6;                             // kéo quá 6 điểm thì không tính là bấm (giống game)
+  // Bản công khai (Cloudflare, anh Kha 03/12): chỉ phần Đà Lạt đã hoàn thiện — mở là vào thẳng bản đồ Đà Lạt, không qua
+  // bản đồ Việt Nam / Lâm Đồng / Sài Gòn (còn dở). tools/xuat_cf.py đổi thành true khi xuất; bản trong kho vẫn false.
+  var CONG_KHAI = false;
+  var TANG_CONG_KHAI = { 'da-lat': 1, 'da-lat-1963': 1 };
 
   /* ---------- các tầng ---------- */
   var LAYERS = {
@@ -1865,8 +1869,9 @@
   }
   function renderChrome() {
     var c = document.getElementById('crumb');
-    c.innerHTML = layer.crumb.map(function (b, i) {
-      var last = i === layer.crumb.length - 1;
+    var crumb = CONG_KHAI ? layer.crumb.filter(function (b) { return TANG_CONG_KHAI[b[1]]; }) : layer.crumb;   // bản công khai: bỏ nấc Việt Nam, Lâm Đồng
+    c.innerHTML = crumb.map(function (b, i) {
+      var last = i === crumb.length - 1;
       return last ? '<span>' + esc(b[0]) + '</span>' : '<a href="#' + b[1] + '">' + esc(b[0]) + '</a>';
     }).join(' › ');
     veLegend(layer.legend);
@@ -1888,10 +1893,11 @@
 
   /* ---------- tải tầng ---------- */
   function go() {
-    var id = location.hash.replace('#', '') || 'viet-nam';
+    var id = location.hash.replace('#', '') || (CONG_KHAI ? 'da-lat' : 'viet-nam');
     var phoSlug = null;
     if (/^pho-/.test(id)) { phoSlug = id.slice(4); id = 'da-lat'; }
-    if (!LAYERS[id]) id = 'viet-nam';
+    if (!LAYERS[id]) id = CONG_KHAI ? 'da-lat' : 'viet-nam';
+    if (CONG_KHAI && !TANG_CONG_KHAI[id]) id = 'da-lat';
     if (id === layerId) {
       if (phoSlug && phoById(phoSlug)) showPho(phoById(phoSlug));
       else if (!phoSlug && sheet.classList.contains('full')) { sheet.classList.remove('full'); sheet.hidden = true; }

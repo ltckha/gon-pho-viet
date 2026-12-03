@@ -1,0 +1,61 @@
+{
+ "slug": "thoi-cho-moi-1958",
+ "ten": "Chợ Đà Lạt",
+ "ten_cu": "Chợ Mới (khi mới xây)",
+ "ten_noi": "Chợ Đà Lạt",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt 1945–1999",
+ "tieu_de": "Ngôi chợ mọc trên ruộng xà lách xoong",
+ "cau_mo": "Bà con thấy ngôi chợ lầu dưới thung lũng kia không? Chỗ nó đứng, hồi trước là một vùng sình trồng xà lách xoong.",
+ "bai_ke": "Bà con mình ơi, ngôi chợ lầu giữa trung tâm Đà Lạt không phải xây trên đất khô. Chỗ này hồi trước là một vùng trũng, đất sình, người ta trồng xà lách xoong.\n\nNăm 1958, thành phố bắt đầu làm chợ mới ở đây. Một cuốn sách du lịch kể phải chở về rất nhiều vật liệu để lấp vùng sình cho chắc, rồi mới dựng chợ lên được.\n\nChợ có ba tầng, sách ghi mỗi tầng chừng một ngàn mét vuông. Có một cây cầu bê tông dài hơn năm chục mét, nối tầng hai của chợ với khu Hòa Bình trên đồi. Vậy là chợ mới dưới thung lũng nối liền với khu phố cũ phía trên.\n\nMà ngôi chợ này có một chỗ vui: sách báo ghi không giống nhau. Có sách nói kiến trúc sư Ngô Viết Thụ vẽ chợ. Có tài liệu lại nói người vẽ là kiến trúc sư Nguyễn Duy Đức, còn ông Ngô Viết Thụ tới sau, sửa mặt tiền, làm thêm cây cầu và khu công viên trước chợ. Năm xong cũng lệch: có chỗ ghi 1960, có chỗ ghi trễ hơn vài năm. Triển lãm của Trường Viễn Đông Bác Cổ Pháp thì kể chợ mới khánh thành lúc Đà Lạt chừng sáu chục ngàn dân.\n\nTrong mấy tấm ảnh chụp đầu thập niên 1960, đường vào chợ còn trống trải, ít cây, ít nhà. Còn trong chợ thì rau, nông sản của bà con quanh vùng đã bày ra bán.\n\nVậy đó bà con. Ruộng xà lách xoong ngày xưa giờ là chỗ cả Đà Lạt đi chợ. Còn ai là người vẽ ra nó, thì sách vở tới giờ vẫn chưa chịu thống nhất.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Chợ mới xây từ 1958 trên vùng sình trồng xà lách xoong; phải lấp sình bằng nhiều vật liệu [Võ Lê Hồng 1992, tờ PDF 63; Wikipedia Chợ Đà Lạt]",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=63",
+    "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_%C4%90%C3%A0_L%E1%BA%A1t"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Ba tầng, mỗi tầng 1.000 m²; cầu bê tông 53 × 7 m nối tầng hai với khu Hòa Bình [Võ Lê Hồng, tờ 63]; Wikipedia, VnExpress/Dominis cũng nói có cầu bê tông → kể \"dài hơn năm chục mét\"",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=63",
+    "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://e.vnexpress.net/photo/places/da-lat-in-the-1960s-through-american-photographers-lens-4963376.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Người vẽ lệch: Ngô Viết Thụ (Võ Lê Hồng 1992; Mạnh Thường 2000) ↔ Nguyễn Duy Đức, Ngô Viết Thụ chỉnh trang sau: mặt tiền, cầu, công viên trước chợ (Wikipedia; VnExpress 2025 ghi năm 1959) → kể cái lệch",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=63",
+    "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=140",
+    "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://e.vnexpress.net/photo/places/da-lat-in-the-1960s-through-american-photographers-lens-4963376.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Năm xong lệch: 1960 (Wikipedia; EFEO \"khánh thành 1960\") ↔ 1962 (Võ Lê Hồng) → nêu 1960 và \"có chỗ ghi trễ hơn vài năm\"; EFEO: đầu thập niên 1960 Đà Lạt ~60.000 dân",
+   "nguon": [
+    "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie3.pdf#page=16",
+    "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=63"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Ảnh 1960s: đường vào chợ còn trống, ít cây, ít nhà (Bảo tàng Lâm Đồng qua VnExpress 2015); ảnh John Dominis 1961: rau, nông sản bày bán trong chợ",
+   "nguon": [
+    "https://vnexpress.net/da-lat-xua-va-nay-3291303.html",
+    "https://e.vnexpress.net/photo/places/da-lat-in-the-1960s-through-american-photographers-lens-4963376.html"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.943,
+ "lon": 108.4368,
+ "ngay_kiem": "2026-12-03",
+ "chua_chac": false
+}

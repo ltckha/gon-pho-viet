@@ -1,0 +1,49 @@
+{
+ "slug": "thoi-nao-vet-ho-xuan-huong",
+ "ten": "Hồ Xuân Hương",
+ "ten_cu": null,
+ "ten_noi": "Hồ Xuân Hương",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt 1945–1999",
+ "tieu_de": "Cả phố xuống nạo lòng hồ",
+ "cau_mo": "Mặt hồ Xuân Hương xanh trong vậy, chứ có một thời hồ bị bùn đất bồi đầy, cả thành phố phải xắn tay xuống nạo.",
+ "bai_ke": "Bà con mình ơi, mặt hồ Xuân Hương bây giờ xanh trong vậy, chứ có một thời hồ bị bùn đất bồi đầy.\n\nChuyện bắt đầu từ mấy sườn đồi phía trên. Khoảng cuối thập niên 1970, đầu thập niên 1980, đất quanh Đà Lạt được mở rộng ra để trồng trọt. Cuốn sách du lịch Dalat Langbiang kể ở vùng Đa Thiện, Cô Giang, phía trên dòng suối đổ về hồ, đất bị khai hoang trồng rau, rừng thì có chỗ cháy, có chỗ bị đốn lấy gỗ. Mưa xuống, đất đỏ trôi theo suối, đổ hết vô lòng hồ. Hồ cạn dần, hẹp dần.\n\nGiữa những năm 1980, thành phố làm một việc lớn: nạo vét hồ. Sách kể việc này có mọi người dân trong thành phố cùng góp tay, để trả lại cái đẹp cho hồ. Năm nạo vét thì hai cuốn sách ghi lệch nhau đúng một năm, nên tụi em chỉ nói giữa thập niên đó.\n\nÍt năm sau, nghe kể hồ được công nhận là di tích, danh thắng cấp quốc gia.\n\nRồi năm 1998, hồ lại được nạo vét, sửa sang một lần nữa. Một cuốn sách ảnh về Đà Lạt soạn ngay sau đó khen hồ được làm lại khang trang, sạch đẹp hơn trước.\n\nCó lẽ ít ai đi dạo quanh hồ bây giờ biết chuyện đó. Mà cái hồ giữa phố này không tự giữ được mình. Đất trên đồi trôi xuống thì người dưới phố phải xuống nạo lên.\n\nVậy đó bà con. Hồ Xuân Hương còn đẹp tới hôm nay, có một phần là nhờ những ngày cả phố cùng lội xuống lòng hồ.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Hồ bồi lấp do khai hoang trồng rau, cháy rừng, khai thác gỗ ở Đa Thiện, Cô Giang [Võ Lê Hồng 1992, tờ PDF 38]; Wikipedia Lịch sử Đà Lạt (theo Địa chí, tr. 248): những năm đầu sau 1975 hồ bị bồi vì mở rộng đất trồng trọt",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=38",
+    "https://vi.wikipedia.org/w/index.php?title=L%E1%BB%8Bch_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75842377"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Nạo vét hồ với sự góp tay của mọi người dân thành phố: 1984 (Võ Lê Hồng) ↔ 1985 (Wikipedia Biên niên sử, theo Trương Trổ) → không nêu năm, nói rõ lệch một năm",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=38",
+    "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Năm 1988 hồ Xuân Hương thành di tích/danh thắng quốc gia (Wikipedia Biên niên sử; data/chuyen/ho-xuan-huong.json dẫn mia.vn, baovanhoa.vn) — chưa có số quyết định → giữ \"nghe kể\", không nêu năm",
+   "nguon": [
+    "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375",
+    "https://baovanhoa.vn/van-hoa/lam-dong-bo-sung-chinh-sua-ho-so-khoa-hoc-di-tich-danh-thang-ho-xuan-huong-200580.html"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Năm 1998 nạo vét và nâng cấp, tôn tạo hồ (Wikipedia Biên niên sử, dòng năm 1998, mở lại 03/12/2026); Mạnh Thường 2000, tr. 138: năm 1998 hồ được cải tạo khang trang sạch đẹp hơn (lời kể bỏ con số kinh phí)",
+   "nguon": [
+    "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375",
+    "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=139"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.942,
+ "lon": 108.442,
+ "ngay_kiem": "2026-12-03",
+ "chua_chac": false
+}

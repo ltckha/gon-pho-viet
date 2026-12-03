@@ -1,0 +1,54 @@
+{
+ "slug": "thoi-hoa-di-tet-1979",
+ "ten": "Hoa Đà Lạt đi Tết",
+ "ten_cu": null,
+ "ten_noi": "Hoa Đà Lạt đi Tết (dùng chung khi đi qua trung tâm)",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt 1945–1999",
+ "tieu_de": "Lay ơn Đà Lạt ra Hà Nội ăn Tết",
+ "cau_mo": "Tết nào hoa Đà Lạt cũng đi khắp nước. Mà chuyện hoa phố núi bay ra Bắc ăn Tết, báo đã viết từ gần năm chục năm trước.",
+ "bai_ke": "Bà con mình ơi, giờ Tết nào hoa Đà Lạt cũng đi khắp nước. Mà chuyện hoa phố núi bay ra Bắc ăn Tết, báo đã viết từ gần năm chục năm trước.\n\nTết năm 1979, báo Lao Động có bài kể: dịp này hoa Đà Lạt thường lên ô tô, lên máy bay, về Sài Gòn, ra Huế, ra tận Hà Nội. Hoa hồng thì cả chục thứ, lay ơn năm bảy màu, rồi phong lan.\n\nCùng số báo, một lá thư Tết kể chuyện phố Hà Nội: nghe đâu năm nay, bên mấy thứ hoa của làng Ngọc Hà, còn có lay ơn Đà Lạt nữa đó. Báo Hà Nội Mới thì đưa tin Hội hoa xuân ở công viên Thống Nhất năm ấy có hoa của mấy thành phố, trong đó có Đà Lạt.\n\nNgọc Hà là một trong mấy làng hoa ngoài Bắc, mà mấy chục năm trước đã có người được tuyển từ đó lên Đà Lạt lập ấp trồng hoa. Giờ hoa Đà Lạt lại bay ngược ra, bày ngay cạnh hoa Ngọc Hà.\n\nCũng Tết đó, có bạn đọc viết thư lên báo Nhân Dân, đề nghị lập một vườn lan lớn ở Đà Lạt để trồng lan bán ra nước ngoài. Hơn chục năm sau, một cuốn sách du lịch kể trong Vườn hoa thành phố, phần phía trong đã dành trồng hoa ly để xuất khẩu. Sách còn kể đủ thứ hồng Đà Lạt: hồng vàng, hồng trắng, hồng phấn, và hồng B.B, đặt tên theo màu son môi của một cô đào điện ảnh Pháp.\n\nVậy đó bà con. Mấy bông lay ơn ra Bắc ăn Tết năm nào giờ đã thành cả một nghề hoa đi khắp nơi.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Tết 1979 hoa Đà Lạt (hồng cả chục thứ, lay ơn năm bảy màu, phong lan) lên ô tô, máy bay về Sài Gòn, Huế, Hà Nội [Lao Động 25/01/1979, \"Cúc đá Đà Lạt\"]",
+   "nguon": [
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qio19790125.2.9"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Thư Tết \"Chuyện phố mình\": Hà Nội Tết này có lay ơn Đà Lạt bên hoa Ngọc Hà [Lao Động 25/01/1979]; Hội hoa xuân 1979 ở công viên Thống Nhất có Đà Lạt tham dự [Hà Nội Mới 07/01/1979] → ý \"hoa Đà Lạt ra Hà Nội Tết 1979\" có 2 báo khác nhau",
+   "nguon": [
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qio19790125.2.28",
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=UyRl19790107.2.11"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Người làng hoa Ngọc Hà, Quảng Bá, Tây Tựu được tuyển lên Đà Lạt lập ấp Hà Đông (Tuổi Trẻ 2026; VnExpress 2013 — xem ap-ha-dong.json trong kho)",
+   "nguon": [
+    "https://tuoitre.vn/hoa-da-lat-tu-35-luu-dan-ha-thanh-den-vua-hoa-chau-a-20260219102222009.htm",
+    "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Bạn đọc Nhân Dân 2/1979 đề nghị lập vườn lan quốc gia, một vườn lớn ở Đà Lạt làm trung tâm lan xuất khẩu [Nhân Dân 13/02/1979]",
+   "nguon": [
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik19790213.2.27"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Vườn hoa thành phố: phần phía trong trồng hoa ly xuất khẩu; các giống hồng vàng (Josephine), trắng, phấn (Grace de Monaco), hồng B.B theo màu son Brigitte Bardot [Võ Lê Hồng 1992, tờ PDF 35] — lời kể không nêu tên người",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=35"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.9402416,
+ "lon": 108.4375758,
+ "ngay_kiem": "2026-12-03",
+ "chua_chac": false
+}

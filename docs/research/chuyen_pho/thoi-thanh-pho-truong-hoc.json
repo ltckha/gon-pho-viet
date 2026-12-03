@@ -1,0 +1,71 @@
+{
+ "slug": "thoi-thanh-pho-truong-hoc",
+ "ten": "Đà Lạt – thành phố trường học",
+ "ten_cu": null,
+ "ten_noi": "Đà Lạt thành phố trường học (dùng chung khi đi qua trung tâm)",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt 1945–1999",
+ "tieu_de": "Nhà khá giả gửi con lên phố núi học",
+ "cau_mo": "Người Đà Lạt lớn tuổi hay gọi quê mình là thành phố trường học. Cái tên đó có gốc từ giữa thế kỷ trước.",
+ "bai_ke": "Bà con mình ơi, người Đà Lạt lớn tuổi hay gọi quê mình là thành phố trường học. Cái tên đó có gốc từ mấy chục năm giữa thế kỷ trước.\n\nThời Pháp, Đà Lạt đã có trường Lycée Yersin. Rồi tới năm 1952, có thêm một trường trung học của người Việt. Sử gia Eric Jennings kể trường mở ra như để đua với Lycée Yersin. Về sau trường đó thành trường nữ Bùi Thị Xuân. Ít năm sau lại có thêm trường nam Trần Hưng Đạo. Jennings viết hồi đầu thập niên 1950, Đà Lạt là nơi trường lớp mọc nhanh nhất vùng.\n\nTới cuối những năm 1950, theo sách Jennings, Đà Lạt có mười chín trường do các dòng tu Công giáo mở. Năm 1959, một linh mục ghi lại: tám phần mười học trò mới vô trường không phải người theo đạo. Tức là trường tốt thì nhà nào cũng gửi con vô.\n\nMột cuốn sách du lịch in đầu những năm 1990 kể: ngày trước, nhờ khí hậu mát mẻ, nhiều nhà khá giả ở Sài Gòn và các tỉnh gửi con lên Đà Lạt ăn học.\n\nSách cũng kể có một trường nội trú gần nhà thờ Cam Ly, mở đầu thập niên 1960. Các linh mục gom con em người dân tộc ở mấy buôn làng xa về đây, lo cho ăn ở, đi học.\n\nSách sử chép tới giữa những năm 1970, cả thành phố có chừng sáu chục trường học, trong khi dân số chưa tới trăm ngàn người.\n\nVậy đó bà con. Một thành phố nhỏ mà có cả mấy chục ngôi trường, học trò từ khắp nơi lên. Cái tên thành phố trường học có từ những năm đó.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Năm 1952 mở trường trung học Việt (Lycée Vietnamien), đua với Lycée Yersin [Jennings]; EFEO: trường trung học Việt 1952; Wikipedia Biên niên sử: → Phương Mai → Quang Trung → 1957 Bùi Thị Xuân",
+   "nguon": [
+    "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm",
+    "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie3.pdf#page=16",
+    "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Trường nam trung học Trần Hưng Đạo khai giảng 1956 (Wikipedia Biên niên sử; chuyện truong-tran-hung-dao trong kho) → kể \"ít năm sau\"",
+   "nguon": [
+    "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375",
+    "docs/research/chuyen_pho/truong-tran-hung-dao.json (kho)"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Đầu thập niên 1950 Đà Lạt là nơi trường lớp mọc nhanh nhất vùng Quốc gia Việt Nam [Jennings] → \"Jennings viết\"",
+   "nguon": [
+    "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Cuối thập niên 1950: 19 trường Công giáo; 1959 linh mục Parrel ghi 80% học trò vào trường không phải người Công giáo [Jennings]",
+   "nguon": [
+    "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Trước 1975 nhà khá giả Sài Gòn, các tỉnh gửi con lên Đà Lạt học; \"thành phố trường học\", phần lớn trường do dòng tu mở [Võ Lê Hồng 1992, tờ PDF 20]; khớp Jennings (19 trường Công giáo)",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=20",
+    "https://viet-studies.com/kinhte/Jennings_Dalat_46-75.htm"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Trường nội trú cho con em người dân tộc gần nhà thờ Cam Ly mở 1960, do các linh mục lo [Võ Lê Hồng, tờ 73] → kể \"đầu thập niên 1960\"",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=73"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Trước 1975 khoảng 61 trường (Wikipedia Lịch sử Đà Lạt, chưa mở sách gốc) → \"sách sử chép\"; dân 1970: 89.656 (Wikipedia Biên niên sử) → \"chưa tới trăm ngàn\"",
+   "nguon": [
+    "https://vi.wikipedia.org/w/index.php?title=L%E1%BB%8Bch_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75842377",
+    "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.9402416,
+ "lon": 108.4375758,
+ "ngay_kiem": "2026-12-03",
+ "chua_chac": false
+}

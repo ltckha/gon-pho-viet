@@ -1,0 +1,57 @@
+{
+ "slug": "thoi-duong-ray-rang-cua",
+ "ten": "Ga Đà Lạt",
+ "ten_cu": null,
+ "ten_noi": "Ga Đà Lạt",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt 1945–1999",
+ "tieu_de": "Đường tàu tắt, sáng, rồi còn bảy cây số",
+ "cau_mo": "Nhà ga ba mái nhọn kia đã có những năm đứng chờ tàu mà tàu không về.",
+ "bai_ke": "Bà con mình ơi, nhà ga Đà Lạt ba mái nhọn kia đã có những năm đứng chờ tàu mà tàu không về.\n\nTuyến tàu răng cưa từ Tháp Chàm lên Đà Lạt dài chừng tám mươi tư cây số. Rồi tới một ngày, tàu ngưng chạy. Năm nào thì mỗi nguồn kể một kiểu: có sách ghi giữa thập niên 1960, có báo ghi cuối thập niên ấy. Một bài báo nước ngoài kể hồi đó người ta thấy tuyến ít khách quá nên cho ngưng.\n\nGiữa những năm 1970, báo Nhân Dân kể một buổi lễ khai thông lại khúc đường sắt Đà Lạt – Krông Pha, dài bốn mươi bốn cây số. Đây là khúc nhiều đèo dốc, nhiều cầu cống nhất của cả tuyến. Báo kể nhiều công nhân đường sắt cũ quay về góp tay sửa đường. Còn tàu chạy lại được bao lâu thì báo không kể thêm.\n\nVề sau, phần lớn đường ray trên tuyến bị tháo đi. Năm 1991, một cuốn sách du lịch Đà Lạt còn than: tiếc quá, giờ đâu còn dịp ngồi tàu từ Tháp Chàm leo lên phố núi. Sách ghi lúc đó muốn lên Đà Lạt chỉ còn đi đường bộ.\n\nCũng chính năm đó, khúc đường ray chừng bảy cây số từ ga Đà Lạt xuống ga Trại Mát được làm lại, cho tàu chở khách du lịch. Sân ga ba mái nhọn có lại tiếng còi tàu.\n\nVậy đó bà con. Ga Đà Lạt đã sống qua cái thời tàu thôi chạy, rồi có lúc người ta mở lại đường đèo, rồi lại thôi. Bảy cây số bây giờ là phần còn lại của cả một đường tàu dài.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Năm tàu ngưng lệch: 1964 (Mạnh Thường 2000, tr. 160) ↔ đoạn Krông Pha bỏ từ 1968 (Nhân Dân 07/06/1975) ↔ 1969, vì ít khách (Saigoneer 2019) → không nêu năm",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=161",
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik19750607.2.8",
+    "https://saigoneer.com/vietnam-heritage/21063-photos-take-a-ride-on-da-lat-s-lost-railway"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Lễ khai thông lại đường sắt Đà Lạt – Krông Pha 44 km, khúc nhiều đèo dốc, cầu cống nhất; nhiều công nhân đường sắt cũ trở về làm [Nhân Dân 07/06/1975] → kể \"giữa những năm 1970\", không nêu năm 1975; không biết tàu chạy bao lâu",
+   "nguon": [
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik19750607.2.8"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Sau đó phần lớn đường ray bị tháo [Saigoneer 2019]; data/chuyen/trai-mat.json cũng ghi gần như bị tháo hết ray",
+   "nguon": [
+    "https://saigoneer.com/vietnam-heritage/21063-photos-take-a-ride-on-da-lat-s-lost-railway",
+    "data/chuyen/trai-mat.json (kho)"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Năm 1991 sách du lịch tiếc không còn tàu Tháp Chàm – Đà Lạt; lúc đó chỉ còn đường bộ [Võ Lê Hồng, tờ PDF 17–18]",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=18",
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=17"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Năm 1991 làm lại 7 km Đà Lạt – Trại Mát chở khách du lịch (Saigoneer; Wikipedia Biên niên sử)",
+   "nguon": [
+    "https://saigoneer.com/vietnam-heritage/21063-photos-take-a-ride-on-da-lat-s-lost-railway",
+    "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.9422,
+ "lon": 108.4556,
+ "ngay_kiem": "2026-12-03",
+ "chua_chac": false
+}

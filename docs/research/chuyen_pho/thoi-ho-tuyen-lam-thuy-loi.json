@@ -1,0 +1,47 @@
+{
+ "slug": "thoi-ho-tuyen-lam-thuy-loi",
+ "ten": "Hồ Tuyền Lâm",
+ "ten_cu": "Hồ Quang Trung",
+ "ten_noi": "Hồ Tuyền Lâm",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt 1945–1999",
+ "tieu_de": "Cái hồ làm ra để tưới ruộng",
+ "cau_mo": "Ngồi thuyền trên hồ Tuyền Lâm bây giờ, ít ai nghĩ cái hồ này đắp ra là để tưới ruộng, tưới rau.",
+ "bai_ke": "Bà con mình ơi, ngồi thuyền trên hồ Tuyền Lâm bây giờ, ít ai nghĩ cái hồ này đắp ra là để tưới ruộng, tưới rau.\n\nCon đập chắn suối được đắp trong mấy năm của thập niên 1980, tiền do Bộ Thủy lợi cấp. Cuốn sách du lịch Dalat Langbiang kể nước hồ để tưới chừng chín trăm héc ta lúa và năm trăm héc ta hoa màu ở huyện Đức Trọng, dưới chân đèo. Một cuốn sách ảnh soạn cuối thập niên 1990 thì gọi hồ là công trình thủy lợi quan trọng, cấp nước cho vùng rau ở thung lũng Prenn.\n\nTức là lúc mới có, cái hồ này là chuyện của nhà nông. Nước giữ trên núi, chảy xuống ruộng lúa, luống rau phía dưới.\n\nMà hồ đẹp quá, nên khách tự tìm tới. Đầu những năm 1990, sách đã kể có thuyền máy đưa khách lướt trên mặt hồ rộng, men theo chân núi, ghé một con thác nhỏ và một túp lều tiều phu bên bờ. Sách chỉ đường: lối rẽ vô hồ nằm cách thác Datanla chừng một trăm mét.\n\nNăm 1998, nghe kể hồ cùng mấy thắng cảnh khác của Đà Lạt như thác Prenn, thác Datanla, Thung lũng Tình Yêu được xếp hạng di tích quốc gia.\n\nVậy là trong chừng mười năm, cái hồ thủy lợi đã có thêm một việc nữa: làm chỗ cho người ta lên ngồi thuyền, ngắm rừng thông, nghe gió.\n\nVậy đó bà con. Lần tới ngồi thuyền trên hồ, nhớ là dưới chân đèo, ruộng lúa, vườn rau vẫn đang uống nước từ mặt hồ mình đang ngắm.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Đập hồ đắp 1982–1987 bằng tiền Bộ Thủy lợi; nước tưới 900 ha lúa và 500 ha hoa màu Đức Trọng [Võ Lê Hồng 1992, tờ PDF 44]; Wikipedia Biên niên sử: 1987 xong hồ Quang Trung → kể \"thập niên 1980\"",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=44",
+    "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Hồ là công trình thủy lợi quan trọng cấp nước cho vùng rau thung lũng Prenn; lối rẽ vào hồ cách thác Datanla chừng 100 m [Mạnh Thường 2000, tr. 140] → ý \"hồ làm để tưới\" có 2 sách khác nhau",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=141",
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=44"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Năm 1991 có thuyền máy đưa khách dạo hồ, ghé thác nhỏ và túp lều tiều phu bên hồ [Võ Lê Hồng, tờ PDF 45]",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=45"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Năm 1998 hồ Than Thở, hồ Tuyền Lâm, Thung lũng Tình Yêu, thác Prenn, Datanla, Cam Ly xếp hạng di tích quốc gia (Wikipedia Biên niên sử, không dẫn nguồn dòng này) → \"nghe kể\"",
+   "nguon": [
+    "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.8997,
+ "lon": 108.4323,
+ "ngay_kiem": "2026-12-03",
+ "chua_chac": false
+}

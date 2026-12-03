@@ -1,0 +1,48 @@
+{
+ "slug": "thoi-doi-cu-nhung-nam-dong-co",
+ "ten": "Đồi Cù",
+ "ten_cu": null,
+ "ten_noi": "Đồi Cù (sân golf Dalat Palace)",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt 1945–1999",
+ "tieu_de": "Những năm Đồi Cù chỉ còn cỏ",
+ "cau_mo": "Sân golf xanh mướt bên hồ kia, có một thời chỉ là đồi cỏ trống cho học trò lên cắm trại.",
+ "bai_ke": "Bà con mình ơi, sân golf xanh mướt bên hồ Xuân Hương bây giờ, có một thời chỉ là đồi cỏ trống.\n\nMột cuốn sách ảnh về Đà Lạt soạn cuối thập niên 1990 kể: xưa Đồi Cù là chỗ vui chơi, cắm trại của học trò, thanh niên trong phố. Đồi rộng, gần hồ, đi bộ từ trung tâm lên là tới.\n\nCuốn sách du lịch Dalat Langbiang, soạn năm 1991, tả Đồi Cù lúc đó: mấy ngọn đồi cỏ lượn sóng, mùa khô cỏ cháy vàng. Sân golf chín lỗ ngày trước, do một kiến trúc sư người Anh vẽ, giờ không còn ai đánh. Tác giả hỏi một câu nghe tiếc: chừng nào môn thể thao này mới được chơi lại trên mấy ngọn đồi thơ mộng này?\n\nCâu hỏi đó không phải chờ lâu. Đầu những năm 1990, tỉnh cho làm lại Đồi Cù thành một sân golf mười tám lỗ. Sách ảnh kể sân do một liên doanh bỏ vốn, giữa công ty du lịch của tỉnh với một công ty nước ngoài. Còn sân mở cửa năm nào thì mỗi nguồn ghi một kiểu, lệch nhau một hai năm, nên tụi em không nêu.\n\nCạnh đồi có nhà hội quán golf, sách ghi xây từ giữa thế kỷ trước. Ngôi nhà đó đứng nhìn đồi qua cả mấy thời: lúc có người đánh golf, lúc chỉ có học trò cắm trại, rồi lại có người đánh golf.\n\nVậy đó bà con. Mấy ngọn đồi này đã đi một vòng: từ sân golf thành đồi cỏ cho học trò cắm trại, rồi lại thành sân golf. Cỏ vẫn xanh, chỉ người trên đồi là đổi.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Đồi Cù xưa là nơi vui chơi cắm trại của thanh thiếu niên [Mạnh Thường 2000, tr. 139]; nhà Hội quán golf có từ 1950 [cùng trang] → kể \"giữa thế kỷ trước\"",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=140"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Năm 1991 Đồi Cù là đồi cỏ, mùa khô cỏ cháy vàng; sân golf 9 lỗ do kiến trúc sư người Anh thiết kế không còn chơi; \"When could this sport be practised again on these romantic hills?\" [Võ Lê Hồng 1992, tờ PDF 41]",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=41"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Đầu thập niên 1990 làm lại thành sân 18 lỗ: giấy phép 8/8/1990 (Wikipedia Đồi Cù) ↔ nâng cấp 1991, khánh thành 1993 (Wikipedia Biên niên sử) ↔ hoạt động từ 1994 (Mạnh Thường) ↔ bắt đầu 1992 (VOV) → không nêu năm",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%93i_C%C3%B9",
+    "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375",
+    "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=140",
+    "https://english.vov.vn/en/travel/dalat-golf-course-shines-in-the-central-highlands-35346.vov"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Sân do liên doanh Dalat Resort Inc. (Công ty Du lịch Lâm Đồng và Danao Limited) đầu tư [Mạnh Thường, tr. 139] → lời kể không nêu tên công ty",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=140"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.948,
+ "lon": 108.444,
+ "ngay_kiem": "2026-12-03",
+ "chua_chac": false
+}

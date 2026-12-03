@@ -1,0 +1,16 @@
+{
+  "tai_lieu": {
+      "ten": "Đà Lạt xưa và nay",
+      "tac_gia": "VnExpress (ảnh chụp lại từ Bảo tàng Lâm Đồng)",
+      "nam": 2015,
+      "link": "https://vnexpress.net/da-lat-xua-va-nay-3291303.html",
+      "ban_quyen": "Ảnh có chủ — chỉ dẫn link.",
+      "ghi_chu": "Đăng 20/10/2015. Chú thích ảnh trưng bày ở Bảo tàng Lâm Đồng.",
+      "ngay_kiem": "2026-12-03"
+  },
+  "du_kien": [
+    {"noi": "Ấp Ánh Sáng · khu trung tâm", "nam": "1960s", "trich_goc": "Khu trung tâm Đà Lạt những năm 1960, dãy nhà phía dưới là ấp Ánh Sáng.", "dien_giai": "Ảnh thập niên 1960 ở Bảo tàng Lâm Đồng: dãy nhà phía dưới khu trung tâm là ấp Ánh Sáng.", "trang": "chú thích ảnh", "do_chac": "chắc (ảnh bảo tàng; năm ảnh theo chú thích)", "link": "https://vnexpress.net/da-lat-xua-va-nay-3291303.html"},
+    {"noi": "Khu Hoà Bình (Marché)", "nam": "1950s", "trich_goc": "Khu Marché những năm 1950.", "dien_giai": "Bảo tàng Lâm Đồng có ảnh khu Marché (khu chợ cũ, nay khu Hoà Bình) thập niên 1950.", "trang": "chú thích ảnh", "do_chac": "chắc", "link": "https://vnexpress.net/da-lat-xua-va-nay-3291303.html"},
+    {"noi": "Đường vào chợ Đà Lạt", "nam": "1960s", "trich_goc": "Đường vào chợ Đà Lạt những năm 1960, chưa có nhiều cây xanh, công trình xây dựng.", "dien_giai": "Thập niên 1960 đường vào chợ mới còn trống, ít cây, ít nhà.", "trang": "chú thích ảnh", "do_chac": "chắc", "link": "https://vnexpress.net/da-lat-xua-va-nay-3291303.html"}
+  ]
+}

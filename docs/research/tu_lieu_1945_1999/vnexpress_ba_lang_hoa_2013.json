@@ -1,0 +1,15 @@
+{
+  "tai_lieu": {
+      "ten": "Ba làng hoa nổi tiếng Đà Lạt",
+      "tac_gia": "VnExpress Du lịch",
+      "nam": 2013,
+      "link": "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html",
+      "ban_quyen": "Có chủ — chỉ trích ngắn.",
+      "ghi_chu": "Đăng 8/12/2013.",
+      "ngay_kiem": "2026-12-03"
+  },
+  "du_kien": [
+    {"noi": "Làng hoa Thái Phiên", "nam": "1960s", "trich_goc": "nếu hơn 50 năm trước, Thái Phiên chỉ trồng một số loại như cúc, lay ơn, hồng, cẩm tú cầu", "dien_giai": "Khoảng đầu thập niên 1960 làng Thái Phiên chỉ trồng cúc, lay ơn, hồng, cẩm tú cầu; giống nhập ngoại tới sau.", "trang": "mục \"Làng hoa Thái Phiên\"", "do_chac": "chưa chắc (bài viết 2013, \"hơn 50 năm trước\" là ước)", "link": "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html"},
+    {"noi": "Làng hoa Vạn Thành", "nam": "1950s", "trich_goc": "Từ hàng chục năm trước, những cư dân tỉnh Hà Nam đã di cư vào Đà Lạt, lập nên làng hoa Vạn Thành ngày nay.", "dien_giai": "Người Hà Nam di cư lập làng Vạn Thành; nay cấp khoảng 80% hoa hồng cho Đà Lạt.", "trang": "mục \"Làng hoa Vạn Thành\"", "do_chac": "chắc (Báo Lâm Đồng 2026: thập niên 1950)", "link": "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html"}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "tai_lieu": {
+      "ten": "Ly cà phê Đà Lạt",
+      "tac_gia": "Báo Lâm Đồng",
+      "nam": 2017,
+      "link": "https://baolamdong.vn/ly-ca-phe-da-lat-281271.html",
+      "ban_quyen": "Có chủ — chỉ trích ngắn.",
+      "ghi_chu": "Đăng 17/4/2017.",
+      "ngay_kiem": "2026-12-03"
+  },
+  "du_kien": [
+    {"noi": "Cà phê Tùng, khu Hoà Bình", "nam": 1964, "trich_goc": "Đây là nơi cố nhạc sỹ Trịnh Công Sơn lần đầu gặp ca sỹ Khánh Ly năm 1964", "dien_giai": "Báo Lâm Đồng kể cà phê Tùng là chỗ Trịnh Công Sơn gặp Khánh Ly lần đầu năm 1964. (Khánh Ly còn sống — chỉ ghi sự kiện công khai, không đời tư.)", "trang": "đoạn giữa bài", "do_chac": "chưa chắc (VnExpress 2014 chỉ nói quán là nơi Trịnh Công Sơn, Ngô Thụy Miên hay lui tới; năm mở quán không nguồn nào ghi)", "link": "https://baolamdong.vn/ly-ca-phe-da-lat-281271.html"},
+    {"noi": "Cà phê 171 Phan Đình Phùng", "nam": "chưa rõ", "trich_goc": "Hay quán cà phê 171 trên đường Phan Đình Phùng, với 3 đời bán cà phê kho, đã trở thành thương hiệu nổi tiếng", "dien_giai": "Quán cà phê số 171 Phan Đình Phùng ba đời bán cà phê; năm mở không ghi.", "trang": "đoạn giữa bài", "do_chac": "chưa chắc (không có năm)", "link": "https://baolamdong.vn/ly-ca-phe-da-lat-281271.html"}
+  ]
+}

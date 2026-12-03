@@ -1,0 +1,15 @@
+{
+  "tai_lieu": {
+      "ten": "Travel and Security Conditions in the Saigon–Djiring–Dalat Areas (CIA Information Report)",
+      "tac_gia": "CIA (Mỹ), giải mật 2001",
+      "nam": 1953,
+      "link": "https://archive.org/details/CIA-RDP80-00810A000300450003-6",
+      "ban_quyen": "Tài liệu chính phủ Mỹ — công cộng.",
+      "ghi_chu": "Báo cáo 1 trang, tháng 3/1953. Chỉ lấy phần đường sá; bỏ phần an ninh, đoàn xe hộ tống.",
+      "ngay_kiem": "2026-12-03"
+  },
+  "du_kien": [
+    {"noi": "Quốc lộ 20 (Sài Gòn – Đà Lạt)", "nam": 1953, "trich_goc": "Route Coloniale 20 between Saigon and Dalat, a distance of 308 kilometers… In general the road is in fairly good repair", "dien_giai": "Năm 1953 đường thuộc địa số 20 Sài Gòn – Đà Lạt dài 308 km, mặt đường khá tốt, tốt hơn đường Sài Gòn – Phnom Penh.", "trang": "trang 1, mục 2", "do_chac": "chắc", "link": "https://archive.org/details/CIA-RDP80-00810A000300450003-6"},
+    {"noi": "Quốc lộ 20 (đoạn đèo)", "nam": 1953, "trich_goc": "Three portions of the road which were wiped out by landslides… have been replaced by wooden bridges… trucks have to back up to negotiate the turns", "dien_giai": "Ba đoạn đường 20 bị sạt lở sau cơn bão 1/10 (1952) được thay bằng cầu gỗ, khúc cua gắt tới mức xe tải phải de lui mới qua.", "trang": "trang 1, mục 2", "do_chac": "chắc (năm cơn bão suy ra: báo cáo 3/1953 nhắc \"October 1\")", "link": "https://archive.org/details/CIA-RDP80-00810A000300450003-6"}
+  ]
+}

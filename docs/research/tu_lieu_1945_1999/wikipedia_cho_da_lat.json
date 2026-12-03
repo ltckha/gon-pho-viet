@@ -1,0 +1,16 @@
+{
+  "tai_lieu": {
+      "ten": "Chợ Đà Lạt (Wikipedia tiếng Việt)",
+      "tac_gia": "Cộng đồng Wikipedia (mục Lịch sử không ghi nguồn từng câu)",
+      "nam": 2026,
+      "link": "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_%C4%90%C3%A0_L%E1%BA%A1t",
+      "ban_quyen": "CC BY-SA 4.0",
+      "ghi_chu": "Mở 03/12/2026 (không lấy được số bản sửa vì Wikipedia giới hạn lượt hỏi).",
+      "ngay_kiem": "2026-12-03"
+  },
+  "du_kien": [
+    {"noi": "Chợ Đà Lạt", "nam": "1958–1960", "trich_goc": "Năm 1958, chợ Đà Lạt hiện nay được khởi công xây dựng trên một vùng đất sình lầy trồng xà-lách-son (cresson), do kiến trúc sư Nguyễn Duy Đức thiết kế", "dien_giai": "Chợ mới xây từ 1958 trên ruộng sình trồng xà lách xoong, bản vẽ của Nguyễn Duy Đức, nhà thầu Nguyễn Linh Chiểu, xong năm 1960.", "trang": "mục Lịch sử", "do_chac": "chưa chắc (Võ Lê Hồng 1992 ghi Ngô Viết Thụ thiết kế, xong 1962)", "link": "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_%C4%90%C3%A0_L%E1%BA%A1t"},
+    {"noi": "Chợ Đà Lạt · khu Hoà Bình", "nam": "sau 1960", "trich_goc": "Về sau, kiến trúc sư Ngô Viết Thụ tham gia chỉnh trang chợ Đà Lạt (đặc biệt là việc thay đổi mặt tiền, thiết kế bổ sung cầu nổi béton, khu công viên trước chợ", "dien_giai": "Ngô Viết Thụ sửa mặt tiền chợ, thêm cầu bê tông, công viên trước chợ và dãy phố lầu quanh chợ.", "trang": "mục Lịch sử", "do_chac": "chưa chắc (VnExpress 2025 ghi năm 1959)", "link": "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_%C4%90%C3%A0_L%E1%BA%A1t"},
+    {"noi": "Chợ Đà Lạt (khối B)", "nam": 1993, "trich_goc": "Ngày 3 tháng 4 năm 1993, khởi công xây dựng khối B chợ Đà Lạt do kiến trúc sư Lê Văn Rọt và Trần Hùng thiết kế.", "dien_giai": "Ngày 3/4/1993 khởi công khối B chợ Đà Lạt; UBND thành phố và Ngân hàng Việt Hoa cùng bỏ vốn.", "trang": "mục Lịch sử", "do_chac": "chắc (Biên niên sử: 1993 khởi công nâng cấp chợ, xong 1995)", "link": "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_%C4%90%C3%A0_L%E1%BA%A1t"}
+  ]
+}

@@ -5,7 +5,7 @@ Cập nhật: 02/12/2026. ☑ xong · ◐ đang làm · ☐ chưa.
 ## Kho nguồn tư liệu (nền cho mọi việc khác)
 - ◐ Danh mục nguồn: sách, báo xưa, lưu trữ, luận văn, trang chính quyền, kho ảnh, bản đồ xưa (`docs/research/nguon_tu_lieu/`)
 - ◐ Đào sách báo xưa mở (Internet Archive, HathiTrust, Persée, HAL…): dữ kiện theo nơi, có trang và trích gốc (`docs/research/tu_lieu_xua/`)
-- ☐ Đào tiếp từng nguồn trong danh mục, mỗi tháng thêm nguồn mới
+- ◐ Đào tiếp từng nguồn: thêm entreprises-coloniales (14 hồ sơ), Persée, Madrolle 1902, tập san Huế 1914–44, tên đường cổng tỉnh (chưa chắc) → 33 tài liệu, 447 dữ kiện (03/12). Còn: Gallica, Thư viện Lâm Đồng (cần trình duyệt), Báo Lâm Đồng
 
 ## Chuyện kể
 - ☑ 37 chuyện: 36 nơi có trang riêng + khách sạn Palace (`docs/research/chuyen_pho/`, `chuyen_xua/`)
@@ -20,10 +20,10 @@ Cập nhật: 02/12/2026. ☑ xong · ◐ đang làm · ☐ chưa.
 ## Ảnh
 - ☑ 17 ảnh mọi thời kỳ cho 6 nơi (nghiên cứu 02/12) + 32 ảnh xưa trên thẻ 1963
 - ☑ Ảnh mọi thời kỳ cho 36 nơi có trang riêng: 67 ảnh đã soát hình (`docs/research/anh_pho/`); Commons gần như hết ảnh xưa mở. Còn 13 ảnh bị chặn tải (429), 4 nơi chưa có ảnh: Dốc Nguyễn Chí Thanh, Hoàng Hoa Thám, Nguyễn Công Trứ, Thái Phiên
-- ☐ Ảnh cho 59 địa danh trong file chung, ảnh các phố theo món
+- ◐ Ảnh cho địa danh trong file chung: 70 ảnh cho 40 nơi (03/12, `anh_pho/noi_*.json`); còn thiếu: Petit Lycée, Adran, Cứu Thế, Bích Đức, Tỉnh trưởng, các ấp xưa, phố theo món (Commons không có ảnh mở)
 
 ## Điểm hiện tại
 - ☑ Rà 67 điểm tham quan + 66 quán / món lâu năm (`ban_do_da_lat/hien_nay/du_lieu/attractions_now.json`, `food_drink_now.json`) (≥2 nguồn, ngày kiểm, toạ độ OpenStreetMap)
 - ☐ Rà lại hằng tháng (lịch ~1 lần / tháng)
 - ☐ Cần người kiểm (ghi ở `docs/research/diem_hien_nay/GHI_CHU.md`): Nem nướng Bà Hùng chuyển chỗ?, Cung Tơ Chiều còn mở?, chùa Linh Quang địa chỉ, toạ độ ZooDoo
-- ☐ Gắn điểm tham quan / ăn uống lên bản đồ nay (đang chỉ có dữ liệu)
+- ☑ Gắn điểm tham quan / ăn uống / chuyện lên bản đồ nay (chấm 🏞 🍜 📖, anh Kha 03/12 "đưa lên")

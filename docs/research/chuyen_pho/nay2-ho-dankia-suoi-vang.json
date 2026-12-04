@@ -1,0 +1,71 @@
+{
+ "slug": "nay2-ho-dankia-suoi-vang",
+ "ten": "Hồ Đan Kia – Suối Vàng",
+ "ten_cu": null,
+ "ten_noi": "Hồ Đan Kia – Suối Vàng",
+ "loai": "chuyen_nay",
+ "chu_de": "Đà Lạt hôm nay",
+ "tieu_de": "Hồ chạy máy điện thành hồ nước phố",
+ "cau_mo": "Mình đang tới hồ Đan Kia – Suối Vàng, dưới chân núi Lang Biang. Nước bà con Đà Lạt xài hằng ngày có một phần đi ra từ đây đó.",
+ "bai_ke": "Bà con mình ơi, phía tây bắc Đà Lạt, dưới chân núi Lang Biang, có hai cái hồ nằm nối nhau trên một con sông chảy ra từ núi. Hồ phía dưới là Ankroët, hồ phía trên là Đan Kia. Người ta hay gọi chung cả vùng là Suối Vàng.\n\nCó sách du lịch kể cái tên Suối Vàng là vì dòng suối chảy qua những tảng đá màu đỏ gạch, nắng lên thì ánh như vàng.\n\nHai cái hồ không phải tự nhiên mà có. Hồ dưới là nhờ con đập của nhà máy thuỷ điện Ankroët. Còn hồ trên, báo năm 1949 chép là vừa khởi công, đắp thêm một hồ chứa để nhà máy điện có thêm nước.\n\nRồi cái hồ chứa nước cho máy điện dần thành chỗ chứa nước cho người. Sách du lịch đầu những năm 1990 kể: Đan Mạch làm tiếp một hợp đồng ký từ trước, xây hệ thống lọc nước ở Suối Vàng. Năm 1984, nhà máy nước Suối Vàng khánh thành. Nước lọc xong theo ống chạy về phố. Đường xa, phải bơm qua đồi cao, nên tốn điện gấp mấy lần chỗ đất bằng. Sau này còn có thêm nhà máy nước Đan Kia thứ hai.\n\nHồi đó sách cũng tả bên hồ có rừng thông non mọc trên mấy ngọn đồi lượn sóng, chạy tới tận chân núi Lang Biang, và đoán nơi đây sẽ thành chỗ đi chơi thứ hai của Đà Lạt.\n\nBây giờ khách lên đây ngắm mặt hồ có sương, đi dạo rừng thông, ghé mấy đồi cỏ quanh hồ.\n\nVậy đó bà con. Một cái hồ đắp ra để chạy máy điện, giờ vừa cho phố nước xài, vừa cho khách một chỗ ngồi ngắm thông.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Suối Vàng có thác và hai hồ: Ankroët ở dưới, Đankia ở trên, do hai đập cùng tên chắn sông Đa Dung (từ núi Lang Biang), cấp nước chạy nhà máy thuỷ điện Ankroët [Võ Lê Hồng 1992, tờ PDF 43]. Cửu Long Giang & Toan Ánh 1969: đập ở Suối Vàng và nhà máy thuỷ điện Ankroët cấp điện cho Đà Lạt",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=43",
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Tên Suối Vàng: suối chảy qua đá đỏ gạch ánh như vàng [Võ Lê Hồng 1992, tờ PDF 42]",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=42"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Đầu 1949 bắt đầu làm hồ chứa Đankia để nâng công suất Ankroët từ 500 lên 1.000 kW [Climats 5/1/1949, trong tập trích báo entreprises-coloniales.fr]",
+   "nguon": [
+    "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=8"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Đan Mạch làm tiếp hợp đồng ký với chính quyền cũ, xây hệ thống lọc nước Suối Vàng; nước bơm về phố qua địa hình cao, tốn điện gấp 2–3 lần [Võ Lê Hồng 1992, tờ PDF 43–44]; khánh thành Nhà máy nước Suối Vàng năm 1984 [Wikipedia Biên niên sử Đà Lạt]",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=43",
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=44",
+    "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "2008 khởi công nhà máy nước Đankia II [Wikipedia Biên niên sử Đà Lạt]",
+   "nguon": [
+    "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Năm 1991 bên hồ có rừng thông non trên đồi lượn sóng tới chân Lang Biang; có dự án biến vùng Suối Vàng thành nơi du lịch thứ hai bên cạnh Đà Lạt [Võ Lê Hồng 1992, tờ PDF 43]",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=43"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Nay hồ là điểm tham quan có trong bài 2025–2026 (hồ, rừng thông, đồi cỏ)",
+   "nguon": [
+    "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi",
+    "https://mia.vn/cam-nang-du-lich/canh-dep-da-lat-an-tuong-16290"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.999729,
+ "lon": 108.368087,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false,
+ "ghi_chu": "Toạ độ: attractions_now.json (Hồ Suối Vàng, OSM way/141724809). Chuyện đập Ankroët đã có ở xua-dap-ankroet (cách ~850 m) → chuyện này kể cái hồ và nước cho phố, không kể lại con đập. Không nêu số km vì nguồn lệch (12 km / ~20 km)."
+}

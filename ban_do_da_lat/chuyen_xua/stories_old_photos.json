@@ -11545,6 +11545,441 @@
    "duong": null
   },
   {
+   "id": "nay2_bao_tang_lam_dong",
+   "ten_nay": "Bảo tàng Lâm Đồng",
+   "ten_cu": null,
+   "lat": 11.940576,
+   "lon": 108.459904,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Cổ vật nằm lẫn thúng ngô",
+    "cau_mo": "Bên đường Hùng Vương là Bảo tàng Lâm Đồng. Chỗ này giữ đồ xưa của cả vùng nam Tây Nguyên đó bà con.",
+    "bai_ke": "Bà con mình ơi, Bảo tàng Lâm Đồng đã ngoài bốn chục năm tuổi. Sách sử chép hồi đầu, bảo tàng mở cửa với bộ sưu tập dân tộc học lấy từ một bảo tàng sắc tộc Tây Nguyên có từ trước, cộng thêm đồ của một số người góp vào.\n\nĐầu những năm 1990, một cuốn sách du lịch tả bảo tàng nằm trên ngọn đồi cao nhất giữa trung tâm, cuối một con đường quanh co có hàng thông. Sách kể trước kia đó là nhà ông thị trưởng. Khách vào xem đồ vật của các dân tộc nam Tây Nguyên, nhất là bộ đàn đá Lâm Đồng, làm bằng những thanh đá gõ lên thành tiếng.\n\nChuyện đáng nhớ nhất của bảo tàng xảy ra năm 1985. Mấy cán bộ bảo tàng đi điền dã về phía Cát Tiên, ghé nhà bà con mới lên khai hoang. Báo kể họ thấy mấy món đồ lạ nằm ngổn ngang lẫn với thúng ngô, thúng khoai. Đồ đó bà con nhặt được lúc làm rẫy. Từ chuyến đi ấy, người ta lần ra cả một khu đền tháp cổ dọc sông Đồng Nai, giờ gọi là di tích Cát Tiên.\n\nNăm 1999, bảo tàng dọn về số 4 Hùng Vương, chỗ có ngôi dinh cũ của ông Nguyễn Hữu Hào. Sau này có thêm một nhà trưng bày mới ba tầng.\n\nBây giờ khách tới đây coi hiện vật khảo cổ, đồ nghề truyền thống, trang phục, lễ hội của bà con các dân tộc, rồi đi qua ngôi dinh cũ.\n\nVậy đó bà con. Một bảo tàng từng dọn nhà, từng lần ra đồ cổ trong thúng ngô, giờ giữ lại ký ức của cả một vùng cao nguyên.",
+    "nguon": [
+     "https://mia.vn/cam-nang-du-lich/tham-quan-bao-tang-lam-dong-14093",
+     "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375",
+     "https://vi.wikipedia.org/w/index.php?title=L%E1%BB%8Bch_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75842377",
+     "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=74",
+     "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=15",
+     "https://nhandan.vn/nhung-bi-an-trong-long-dat-cat-tien-post770491.html",
+     "https://www.vietnammonpaysnatal.fr/cat-tien-civilisation-dong-nai/",
+     "https://baolamdong.vn/suc-hut-van-hoa-du-lich-o-di-tich-cat-tien-394635.html",
+     "https://vi.wikipedia.org/w/index.php?title=%C4%90%C3%A0_L%E1%BA%A1t&oldid=75859401",
+     "https://baovanhoa.vn/van-hoa/cung-nam-phuong-hoang-hau-dau-an-quy-phai-giua-long-da-lat-217803.html",
+     "https://nhandan.vn/noi-luu-giu-ky-uc-nam-tay-nguyen-post899294.html"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Bảo tàng có từ sau 1975: mia ghi lập 8/1975 (Phòng bảo tàng kiêm Nhà bảo tàng tỉnh), đổi tên Bảo tàng Lâm Đồng và hoạt động chính thức 1/1982; Wikipedia ghi thành lập / mở cửa 1978 → không nêu năm, chỉ nói 'ngoài bốn chục năm'",
+      "nguon": [
+       "https://mia.vn/cam-nang-du-lich/tham-quan-bao-tang-lam-dong-14093",
+       "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375",
+       "https://vi.wikipedia.org/w/index.php?title=L%E1%BB%8Bch_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75842377"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Mở cửa với bộ sưu tập dân tộc học của Bảo tàng sắc tộc Tây Nguyên trước kia và một số cá nhân [Wikipedia Lịch sử Đà Lạt, mục 1975–1985]",
+      "nguon": [
+       "https://vi.wikipedia.org/w/index.php?title=L%E1%BB%8Bch_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75842377"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Năm 1991 bảo tàng trên đồi cao nhất trung tâm (1.532 m), cuối con đường quanh co có hàng thông; trước kia là nhà thị trưởng; trưng đàn đá Lâm Đồng [Võ Lê Hồng 1992, tờ PDF 15, 74]",
+      "nguon": [
+       "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=74",
+       "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=15"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đầu 1985 cán bộ Bảo tàng Lâm Đồng đi điền dã ở Cát Tiên, thấy cổ vật lẫn thúng ngô, khoai trong nhà dân (nông dân nhặt khi làm rẫy) → phát hiện di tích Cát Tiên dọc sông Đồng Nai [Nhân Dân 02/09/2023]; phát hiện 1985 trong đợt điều tra dân tộc học của bảo tàng [vietnammonpaysnatal.fr]; Báo Lâm Đồng: phát hiện 1985 khi người dân đến khai hoang. Không nêu tên cán bộ",
+      "nguon": [
+       "https://nhandan.vn/nhung-bi-an-trong-long-dat-cat-tien-post770491.html",
+       "https://www.vietnammonpaysnatal.fr/cat-tien-civilisation-dong-nai/",
+       "https://baolamdong.vn/suc-hut-van-hoa-du-lich-o-di-tich-cat-tien-394635.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Năm 1999 bảo tàng chuyển về 4 Hùng Vương, biệt thự của điền chủ Nguyễn Hữu Hào (Wikipedia Đà Lạt, dẫn Trần Sỹ Thứ tr. 294; Báo Văn hoá)",
+      "nguon": [
+       "https://vi.wikipedia.org/w/index.php?title=%C4%90%C3%A0_L%E1%BA%A1t&oldid=75859401",
+       "https://baovanhoa.vn/van-hoa/cung-nam-phuong-hoang-hau-dau-an-quy-phai-giua-long-da-lat-217803.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Dinh ông Hào nay làm trụ sở; nhà nước xây nhà trưng bày mới ba tầng [Nhân Dân 07/08/2025]",
+      "nguon": [
+       "https://nhandan.vn/noi-luu-giu-ky-uc-nam-tay-nguyen-post899294.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Các khu trưng bày: khảo cổ, nghề truyền thống, trang phục, sinh hoạt, lễ hội các dân tộc [mia]",
+      "nguon": [
+       "https://mia.vn/cam-nang-du-lich/tham-quan-bao-tang-lam-dong-14093"
+      ],
+      "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-04",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_nay",
+   "chu_de": "Đà Lạt hôm nay",
+   "duong": null
+  },
+  {
+   "id": "nay2_biet_dien_luu_tru_moc_ban",
+   "ten_nay": "Biệt điện Trần Lệ Xuân (Trung tâm Lưu trữ quốc gia IV)",
+   "ten_cu": null,
+   "lat": 11.945901,
+   "lon": 108.426285,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Kho mộc bản giữa đồi thông",
+    "cau_mo": "Bên tay mình là khu Biệt điện Trần Lệ Xuân, giờ là chỗ cất giữ mộc bản triều Nguyễn đó bà con.",
+    "bai_ke": "Bà con mình ơi, trên đường Yết Kiêu có một khu biệt thự nằm giữa đồi thông. Người Đà Lạt quen gọi là Biệt điện Trần Lệ Xuân, theo tên bà chủ cũ.\n\nBáo Lâm Đồng kể khu nhà được xây, sửa vào cuối những năm 1950. Trong khu có ba ngôi biệt thự, tên đẹp như ngọc: Bạch Ngọc, Lam Ngọc, Hồng Ngọc.\n\nSách biên niên chép từ giữa những năm 1960, khu nhà đã thành chỗ cho khách vào tham quan. Báo còn kể cuối thập niên đó, nơi đây làm bảo tàng sắc tộc Tây Nguyên.\n\nMà chuyện lớn nhất của khu nhà lại là chuyện mấy tấm gỗ. Đó là mộc bản triều Nguyễn, những tấm ván khắc chữ ngược để in sách của triều đình ngày xưa. Báo kể khoảng năm 1960, mộc bản được chở từ Huế lên Đà Lạt, vì khí hậu ở đây khô, mát, giữ gỗ được lâu. Về sau khối mộc bản được đưa về cất ở khu biệt điện này.\n\nChừng hai chục năm nay, khu biệt điện được sửa sang lại, thành chỗ làm việc của Trung tâm Lưu trữ quốc gia IV. Trong kho giữ hơn ba chục ngàn tấm mộc bản. Kho làm thông gió tự nhiên, không dùng máy lạnh. Năm 2009, UNESCO ghi tên Mộc bản triều Nguyễn vào danh mục di sản tư liệu thế giới.\n\nBây giờ khách tới đây coi phòng trưng bày, ngắm mấy tấm ván khắc chữ Hán, rồi đi dạo quanh mấy ngôi biệt thự.\n\nVậy đó bà con. Một khu biệt thự xây để nghỉ ngơi, giờ thành chỗ giữ chữ nghĩa của cả một triều đại.",
+    "nguon": [
+     "https://baolamdong.vn/biet-dien-xa-hoa-giua-doi-thong-da-lat-283880.html",
+     "https://plo.vn/ky-1-bi-mat-o-biet-dien-tran-le-xuan-post141786.html",
+     "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_1960",
+     "https://www.sggp.org.vn/noi-bao-quan-ky-uc-trieu-nguyen-giua-da-lat-post856008.html",
+     "https://vi.wikipedia.org/wiki/M%E1%BB%99c_b%E1%BA%A3n_tri%E1%BB%81u_Nguy%E1%BB%85n",
+     "https://www.sggp.org.vn/kham-pha-noi-luu-tru-moc-ban-trieu-nguyen-post433506.html"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Khu biệt điện xây, sửa năm 1958 (mua đất 1957); ba biệt thự Bạch Ngọc, Lam Ngọc, Hồng Ngọc [Báo Lâm Đồng 20/03/2021]; ba biệt thự cùng tên (kết quả tìm kiếm PLO/Tuổi Trẻ 'Bí mật ở biệt điện Trần Lệ Xuân', trang không mở được 04/12) → trong chuyện chỉ nói 'cuối những năm 1950'",
+      "nguon": [
+       "https://baolamdong.vn/biet-dien-xa-hoa-giua-doi-thong-da-lat-283880.html",
+       "https://plo.vn/ky-1-bi-mat-o-biet-dien-tran-le-xuan-post141786.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Năm 1964 biệt điện thành điểm tham quan cho du khách [Wikipedia Biên niên sử Đà Lạt, mục 1964]",
+      "nguon": [
+       "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_1960"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Năm 1969 khu đất chuyển làm Bảo tàng Sắc tộc Tây Nguyên [Báo Lâm Đồng 20/03/2021]",
+      "nguon": [
+       "https://baolamdong.vn/biet-dien-xa-hoa-giua-doi-thong-da-lat-283880.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Năm 1960 mộc bản cùng văn khố hoàng triều chuyển từ Huế lên Đà Lạt vì khí hậu khô, mát [SGGP 05/06/2026]",
+      "nguon": [
+       "https://www.sggp.org.vn/noi-bao-quan-ky-uc-trieu-nguyen-giua-da-lat-post856008.html"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Mộc bản nay bảo quản tại Trung tâm Lưu trữ quốc gia IV, đặt ở Biệt điện Trần Lệ Xuân (Wikipedia Mộc bản triều Nguyễn; Báo Lâm Đồng: 2006 trùng tu làm cơ sở Trung tâm, 2008 mở đón khách)",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/M%E1%BB%99c_b%E1%BA%A3n_tri%E1%BB%81u_Nguy%E1%BB%85n",
+       "https://baolamdong.vn/biet-dien-xa-hoa-giua-doi-thong-da-lat-283880.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Hơn 30.000 tấm (33.976 theo SGGP 2026; 34.619 theo SGGP 2017; 34.618 theo Wikipedia) → kể 'hơn ba chục ngàn'; kho thông gió tự nhiên, không máy lạnh [SGGP 07/05/2017]",
+      "nguon": [
+       "https://www.sggp.org.vn/noi-bao-quan-ky-uc-trieu-nguyen-giua-da-lat-post856008.html",
+       "https://www.sggp.org.vn/kham-pha-noi-luu-tru-moc-ban-trieu-nguyen-post433506.html",
+       "https://vi.wikipedia.org/wiki/M%E1%BB%99c_b%E1%BA%A3n_tri%E1%BB%81u_Nguy%E1%BB%85n"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "31/7/2009 UNESCO ghi danh Mộc bản triều Nguyễn là Di sản tư liệu thế giới (SGGP; Báo Lâm Đồng; Wikipedia)",
+      "nguon": [
+       "https://www.sggp.org.vn/noi-bao-quan-ky-uc-trieu-nguyen-giua-da-lat-post856008.html",
+       "https://baolamdong.vn/biet-dien-xa-hoa-giua-doi-thong-da-lat-283880.html",
+       "https://vi.wikipedia.org/wiki/M%E1%BB%99c_b%E1%BA%A3n_tri%E1%BB%81u_Nguy%E1%BB%85n"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-04",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_nay",
+   "chu_de": "Đà Lạt hôm nay",
+   "duong": null
+  },
+  {
+   "id": "nay2_chua_thien_vuong_co_sat",
+   "ten_nay": "Chùa Thiên Vương Cổ Sát (Chùa Tàu)",
+   "ten_cu": null,
+   "lat": 11.925943,
+   "lon": 108.45959,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Ba pho tượng gỗ từ Hồng Kông",
+    "cau_mo": "Trên đồi thông đường Khe Sanh là chùa Thiên Vương Cổ Sát, người Đà Lạt quen gọi chùa Tàu đó bà con.",
+    "bai_ke": "Bà con mình ơi, chùa Thiên Vương Cổ Sát nằm trên một ngọn đồi thông ở đường Khe Sanh. Người Đà Lạt quen gọi là chùa Tàu, có người gọi chùa Phật Trầm.\n\nChùa dựng năm 1958. Người đứng ra lập chùa là hoà thượng Thọ Dã, người trong hội quán Triều Châu của bà con người Hoa. Hồi đầu, chùa chỉ là ba dãy nhà gỗ lợp tôn, đơn sơ lắm.\n\nCũng năm đó, hoà thượng thỉnh từ Hồng Kông về ba pho tượng gỗ. Ở giữa là Phật A Di Đà, hai bên là Bồ Tát Quan Thế Âm và Bồ Tát Đại Thế Chí. Sách ghi mỗi pho nặng chừng một tấn rưỡi. Tượng làm bằng gỗ trầm hương, nên chùa mới có thêm tên chùa Phật Trầm.\n\nNăm 1989, một Phật tử của chùa bỏ công bỏ của ra sửa lại. Ngôi nhà ở giữa được dỡ đi cho thoáng, hai ngôi còn lại xây lại tường gạch cho chắc.\n\nBước vào chùa, gian đầu có tượng Phật Di Lặc, đứng quanh là bốn vị Thiên Vương. Phía sau, giữa rừng thông, có một pho tượng Phật Thích Ca sơn trắng, cao hơn mười mét, ngồi thiền trên đài sen.\n\nChùa làm theo lối kiến trúc của người Hoa, nhìn khác hẳn mấy ngôi chùa Việt quanh Đà Lạt. Bây giờ người dân lên chùa lễ Phật, khách xa gần ghé ngắm tượng, ngắm đồi thông.\n\nVậy đó bà con. Một ngôi chùa của bà con người Hoa, bắt đầu từ ba dãy nhà gỗ mái tôn, nay thành chỗ khách tìm tới giữa rừng thông.",
+    "nguon": [
+     "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=153",
+     "https://vi.wikipedia.org/wiki/Ch%C3%B9a_Thi%C3%AAn_V%C6%B0%C6%A1ng_C%E1%BB%95_S%C3%A1t",
+     "https://www.routard.com/fr/guide/asie/vietnam/hauts-plateaux-du-centre/dalat-da-lat/pagode-de-thien-vu-o-ng",
+     "https://mia.vn/cam-nang-du-lich/kham-pha-chua-thien-vuong-co-sat-mang-dam-phong-cach-trung-hoa-1474",
+     "https://mytour.vn/vi/blog/bai-viet/kham-pha-chua-thien-vuong-co-sat-voi-dau-an-dam-chat-trung-hoa.html"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Chùa do hoà thượng Thọ Dã dựng năm 1958; 1989 trùng tu [Mạnh Thường 2000, tr. 152; Wikipedia vi; routard: lập 1958 bởi tăng sĩ, Phật tử cộng đồng người Hoa, khởi xướng là sư Thọ Dã hội Triều Châu]",
+      "nguon": [
+       "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=153",
+       "https://vi.wikipedia.org/wiki/Ch%C3%B9a_Thi%C3%AAn_V%C6%B0%C6%A1ng_C%E1%BB%95_S%C3%A1t",
+       "https://www.routard.com/fr/guide/asie/vietnam/hauts-plateaux-du-centre/dalat-da-lat/pagode-de-thien-vu-o-ng"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Hội quán Triều Châu; ban đầu ba gian nhà gỗ lợp tôn (Wikipedia vi; routard; mia)",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Ch%C3%B9a_Thi%C3%AAn_V%C6%B0%C6%A1ng_C%E1%BB%95_S%C3%A1t",
+       "https://www.routard.com/fr/guide/asie/vietnam/hauts-plateaux-du-centre/dalat-da-lat/pagode-de-thien-vu-o-ng",
+       "https://mia.vn/cam-nang-du-lich/kham-pha-chua-thien-vuong-co-sat-mang-dam-phong-cach-trung-hoa-1474"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Tây Phương Tam Thánh (A Di Đà, Quan Thế Âm, Đại Thế Chí) bằng gỗ, mỗi pho ~1,5 tấn, thỉnh từ Hồng Kông năm 1958 (Wikipedia, routard, mia, Mạnh Thường). Chiều cao tượng lệch 3 m / 4 m → không nêu. Gỗ trầm hương: Wikipedia, mia (routard ghi gỗ đàn hương) → trầm hương theo 2 nguồn Việt",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Ch%C3%B9a_Thi%C3%AAn_V%C6%B0%C6%A1ng_C%E1%BB%95_S%C3%A1t",
+       "https://mia.vn/cam-nang-du-lich/kham-pha-chua-thien-vuong-co-sat-mang-dam-phong-cach-trung-hoa-1474",
+       "https://www.routard.com/fr/guide/asie/vietnam/hauts-plateaux-du-centre/dalat-da-lat/pagode-de-thien-vu-o-ng",
+       "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=153"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Tên khác chùa Phật Trầm, chùa Tàu (Wikipedia; mia)",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Ch%C3%B9a_Thi%C3%AAn_V%C6%B0%C6%A1ng_C%E1%BB%95_S%C3%A1t",
+       "https://mia.vn/cam-nang-du-lich/kham-pha-chua-thien-vuong-co-sat-mang-dam-phong-cach-trung-hoa-1474"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Trùng tu 1989: dỡ nhà giữa cho thoáng (Wikipedia), xây lại tường gạch (mia); người đứng ra là một Phật tử — không nêu tên",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Ch%C3%B9a_Thi%C3%AAn_V%C6%B0%C6%A1ng_C%E1%BB%95_S%C3%A1t",
+       "https://mia.vn/cam-nang-du-lich/kham-pha-chua-thien-vuong-co-sat-mang-dam-phong-cach-trung-hoa-1474"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Gian đầu Phật Di Lặc và Tứ Đại Thiên Vương; tượng Thích Ca trắng cao trên 10 m ngồi trên đài sen giữa rừng thông (Wikipedia; routard; mia)",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/Ch%C3%B9a_Thi%C3%AAn_V%C6%B0%C6%A1ng_C%E1%BB%95_S%C3%A1t",
+       "https://www.routard.com/fr/guide/asie/vietnam/hauts-plateaux-du-centre/dalat-da-lat/pagode-de-thien-vu-o-ng"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Kiến trúc kiểu người Hoa (mia 'mang đậm phong cách Trung Hoa'; mytour 'đậm chất Trung Hoa'; routard: chùa của cộng đồng người Hoa)",
+      "nguon": [
+       "https://mia.vn/cam-nang-du-lich/kham-pha-chua-thien-vuong-co-sat-mang-dam-phong-cach-trung-hoa-1474",
+       "https://mytour.vn/vi/blog/bai-viet/kham-pha-chua-thien-vuong-co-sat-voi-dau-an-dam-chat-trung-hoa.html"
+      ],
+      "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-04",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_nay",
+   "chu_de": "Đà Lạt hôm nay",
+   "duong": null
+  },
+  {
+   "id": "nay2_ho_dankia_suoi_vang",
+   "ten_nay": "Hồ Đan Kia – Suối Vàng",
+   "ten_cu": null,
+   "lat": 11.999729,
+   "lon": 108.368087,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Hồ chạy máy điện thành hồ nước phố",
+    "cau_mo": "Mình đang tới hồ Đan Kia – Suối Vàng, dưới chân núi Lang Biang. Nước bà con Đà Lạt xài hằng ngày có một phần đi ra từ đây đó.",
+    "bai_ke": "Bà con mình ơi, phía tây bắc Đà Lạt, dưới chân núi Lang Biang, có hai cái hồ nằm nối nhau trên một con sông chảy ra từ núi. Hồ phía dưới là Ankroët, hồ phía trên là Đan Kia. Người ta hay gọi chung cả vùng là Suối Vàng.\n\nCó sách du lịch kể cái tên Suối Vàng là vì dòng suối chảy qua những tảng đá màu đỏ gạch, nắng lên thì ánh như vàng.\n\nHai cái hồ không phải tự nhiên mà có. Hồ dưới là nhờ con đập của nhà máy thuỷ điện Ankroët. Còn hồ trên, báo năm 1949 chép là vừa khởi công, đắp thêm một hồ chứa để nhà máy điện có thêm nước.\n\nRồi cái hồ chứa nước cho máy điện dần thành chỗ chứa nước cho người. Sách du lịch đầu những năm 1990 kể: Đan Mạch làm tiếp một hợp đồng ký từ trước, xây hệ thống lọc nước ở Suối Vàng. Năm 1984, nhà máy nước Suối Vàng khánh thành. Nước lọc xong theo ống chạy về phố. Đường xa, phải bơm qua đồi cao, nên tốn điện gấp mấy lần chỗ đất bằng. Sau này còn có thêm nhà máy nước Đan Kia thứ hai.\n\nHồi đó sách cũng tả bên hồ có rừng thông non mọc trên mấy ngọn đồi lượn sóng, chạy tới tận chân núi Lang Biang, và đoán nơi đây sẽ thành chỗ đi chơi thứ hai của Đà Lạt.\n\nBây giờ khách lên đây ngắm mặt hồ có sương, đi dạo rừng thông, ghé mấy đồi cỏ quanh hồ.\n\nVậy đó bà con. Một cái hồ đắp ra để chạy máy điện, giờ vừa cho phố nước xài, vừa cho khách một chỗ ngồi ngắm thông.",
+    "nguon": [
+     "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=43",
+     "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+     "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=42",
+     "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=8",
+     "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=44",
+     "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375",
+     "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi",
+     "https://mia.vn/cam-nang-du-lich/canh-dep-da-lat-an-tuong-16290"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Suối Vàng có thác và hai hồ: Ankroët ở dưới, Đankia ở trên, do hai đập cùng tên chắn sông Đa Dung (từ núi Lang Biang), cấp nước chạy nhà máy thuỷ điện Ankroët [Võ Lê Hồng 1992, tờ PDF 43]. Cửu Long Giang & Toan Ánh 1969: đập ở Suối Vàng và nhà máy thuỷ điện Ankroët cấp điện cho Đà Lạt",
+      "nguon": [
+       "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=43",
+       "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Tên Suối Vàng: suối chảy qua đá đỏ gạch ánh như vàng [Võ Lê Hồng 1992, tờ PDF 42]",
+      "nguon": [
+       "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=42"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đầu 1949 bắt đầu làm hồ chứa Đankia để nâng công suất Ankroët từ 500 lên 1.000 kW [Climats 5/1/1949, trong tập trích báo entreprises-coloniales.fr]",
+      "nguon": [
+       "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=8"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đan Mạch làm tiếp hợp đồng ký với chính quyền cũ, xây hệ thống lọc nước Suối Vàng; nước bơm về phố qua địa hình cao, tốn điện gấp 2–3 lần [Võ Lê Hồng 1992, tờ PDF 43–44]; khánh thành Nhà máy nước Suối Vàng năm 1984 [Wikipedia Biên niên sử Đà Lạt]",
+      "nguon": [
+       "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=43",
+       "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=44",
+       "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "2008 khởi công nhà máy nước Đankia II [Wikipedia Biên niên sử Đà Lạt]",
+      "nguon": [
+       "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Năm 1991 bên hồ có rừng thông non trên đồi lượn sóng tới chân Lang Biang; có dự án biến vùng Suối Vàng thành nơi du lịch thứ hai bên cạnh Đà Lạt [Võ Lê Hồng 1992, tờ PDF 43]",
+      "nguon": [
+       "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=43"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Nay hồ là điểm tham quan có trong bài 2025–2026 (hồ, rừng thông, đồi cỏ)",
+      "nguon": [
+       "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/da-lat-co-gi-choi",
+       "https://mia.vn/cam-nang-du-lich/canh-dep-da-lat-an-tuong-16290"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-04",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_nay",
+   "chu_de": "Đà Lạt hôm nay",
+   "duong": null
+  },
+  {
+   "id": "nay2_vuon_hoa_thanh_pho",
+   "ten_nay": "Vườn hoa thành phố Đà Lạt",
+   "ten_cu": null,
+   "lat": 11.951816,
+   "lon": 108.44944,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Thung lũng hoa ở đầu hồ",
+    "cau_mo": "Phía trước, ở đầu hồ Xuân Hương, là Vườn hoa thành phố. Vườn này có từ giữa những năm 1960 đó bà con.",
+    "bai_ke": "Bà con mình ơi, đi dọc bờ hồ Xuân Hương về phía đầu hồ là gặp Vườn hoa thành phố. Vườn nằm gọn trong một thung lũng, quanh là đồi cỏ, đồi thông.\n\nSách du lịch Đà Lạt chép vườn hoa có từ năm 1966. Nhiều trang ghi hồi đầu người ta gọi là vườn Bích Câu. Một cuốn sách in cuối những năm 1960 cũng kể quanh hồ lớn có hai hoa viên công cộng, Tao Đàn và Bích Câu, làm chỗ cho khách dừng chân nghỉ mát.\n\nCó nguồn ghi vườn từng bị bỏ hoang một thời gian. Tới năm 1985 mới làm lại, trồng hoa lại, mở cửa đón khách.\n\nĐầu những năm 1990, một cuốn sách du lịch tả: vườn nằm trong thung lũng rộng chừng hai mươi hai héc-ta, trồng hoa trên phân nửa. Có một khu riêng cho hoa lan. Phía trong sâu thì trồng hoa ly để bán ra nước ngoài, thứ hoa hồi đó rất có giá. Sách kể ngày nào khách cũng vào không ngớt.\n\nCuối những năm 1990, sách ghi vườn có chừng ba trăm loài hoa. Mấy dịp lễ lớn của thành phố, vườn hoa thành chỗ bày hoa chính. Như lễ mừng Đà Lạt một trăm mười tuổi, người ta bày ở đây đủ một trăm mười sắc hoa của cao nguyên.\n\nBây giờ vườn vẫn là chỗ khách hay ghé mỗi lần lên phố. Người ta đi dạo giữa các luống hoa, chụp hình bên mấy giàn hoa, ngồi nghỉ dưới bóng thông.\n\nVậy đó bà con. Một vườn hoa sáu chục năm tuổi, có lúc vắng, có lúc đông, mà vẫn nằm yên ở đầu hồ.",
+    "nguon": [
+     "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=155",
+     "https://localvietnam.com/lam-dong/dalat/dalat-city-flower-garden/",
+     "https://vi.wikipedia.org/wiki/V%C6%B0%E1%BB%9Dn_hoa_th%C3%A0nh_ph%E1%BB%91_%C4%90%C3%A0_L%E1%BA%A1t",
+     "https://vinwonders.com/vi/wonderpedia/news/vuon-hoa-thanh-pho-da-lat/",
+     "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+     "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=35",
+     "https://tuoitre.vn/110-nam-da-lat-se-la-mot-dai-tiec-hoa-10142.htm",
+     "https://vnexpress.net/cam-nang-du-lich-lam-dong-4807324.html",
+     "https://vinwonders.com/vi/bai-viet-du-lich/dia-diem-du-lich-da-lat/"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Vườn hoa thành phố có từ 1966, số 2 Phù Đổng Thiên Vương, cạnh hồ Xuân Hương; cuối thập niên 1990 khoảng 300 loài hoa [Mạnh Thường 2000, tr. 154]. Localvietnam: lập năm 1966 với tên Bich Cau Flower Garden",
+      "nguon": [
+       "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=155",
+       "https://localvietnam.com/lam-dong/dalat/dalat-city-flower-garden/"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Tên cũ vườn Bích Câu (Wikipedia vi; localvietnam; vinwonders 14/12/2025). Sách 1969 (Cửu Long Giang & Toan Ánh) kể quanh hồ có hai hoa viên công cộng Tao Đàn, Bích Câu — sách không ghi rõ Bích Câu nằm chỗ nào; Vietnam Airlines lại gắn tên Bích Câu với một vườn khác ở 20A Khe Sanh → trong chuyện chỉ nói 'nhiều trang ghi'",
+      "nguon": [
+       "https://vi.wikipedia.org/wiki/V%C6%B0%E1%BB%9Dn_hoa_th%C3%A0nh_ph%E1%BB%91_%C4%90%C3%A0_L%E1%BA%A1t",
+       "https://localvietnam.com/lam-dong/dalat/dalat-city-flower-garden/",
+       "https://vinwonders.com/vi/wonderpedia/news/vuon-hoa-thanh-pho-da-lat/",
+       "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Vườn từng bỏ hoang, làm lại và mở đón khách năm 1985 (localvietnam; vinwonders — bài vinwonders ghi nhầm năm xây 1996). Chỉ trang du lịch → 'có nguồn ghi'",
+      "nguon": [
+       "https://localvietnam.com/lam-dong/dalat/dalat-city-flower-garden/",
+       "https://vinwonders.com/vi/wonderpedia/news/vuon-hoa-thanh-pho-da-lat/"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Năm 1991: vườn trong thung lũng 22 ha, trồng hoa 11 ha, có khu lan; phần phía trong trồng hoa ly xuất khẩu; khách vào không ngớt mỗi ngày [Võ Lê Hồng, Dalat Langbiang 1992, tờ PDF 35]",
+      "nguon": [
+       "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=35"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Lễ 110 năm Đà Lạt (11–12/2003): vườn hoa thành phố là trung tâm lễ hội hoa, trưng 110 sắc hoa của cao nguyên [Tuổi Trẻ 25/11/2003]",
+      "nguon": [
+       "https://tuoitre.vn/110-nam-da-lat-se-la-mot-dai-tiec-hoa-10142.htm"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Nay vẫn là điểm tham quan có trong cẩm nang du lịch 2025–2026",
+      "nguon": [
+       "https://vnexpress.net/cam-nang-du-lich-lam-dong-4807324.html",
+       "https://vinwonders.com/vi/bai-viet-du-lich/dia-diem-du-lich-da-lat/"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-04",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_nay",
+   "chu_de": "Đà Lạt hôm nay",
+   "duong": null
+  },
+  {
    "id": "nghe_atiso_da_lat",
    "ten_nay": "Atisô Đà Lạt",
    "ten_cu": null,

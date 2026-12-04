@@ -1433,13 +1433,15 @@
    "nam_bat_dau": null,
    "nguon": [
     "https://vinwonders.com/vi/bai-viet-du-lich/dia-diem-du-lich-da-lat/",
-    "https://mia.vn/cam-nang-du-lich/canh-dep-da-lat-an-tuong-16290"
+    "https://mia.vn/cam-nang-du-lich/canh-dep-da-lat-an-tuong-16290",
+    "https://voh.com.vn/du-lich/tuyet-tinh-coc-da-lat-dep-than-sau-truoc-khi-tam-dong-cua-329626.html",
+    "https://mia.vn/cam-nang-du-lich/alo-alo-tuyet-tinh-coc-da-lat-comeback-roi-ban-da-chuan-bi-1001-vay-ao-di-chup-anh-chua-1825"
    ],
    "so_trang_doc_lap": 2,
-   "ngay_kiem": "2026-12-02",
+   "ngay_kiem": "2026-12-04",
    "do_chac": "cao",
-   "con_hoat_dong": true,
-   "con_hoat_dong_nguon": "có trong bài 2025–2026: vinwonders 31/07/2025, mia 13/11/2026; chưa thấy tin đóng cửa",
+   "con_hoat_dong": null,
+   "con_hoat_dong_nguon": "chưa chắc (soát 04/12/2026): voh.com.vn ghi tạm đóng từ cuối 2018 vì an toàn; mia có bài \"comeback\" nhưng dặn chỉ tới khi chính quyền cho mở; vinwonders 07/2025, mia 11/2026 vẫn liệt kê. Chưa thấy tin chính thức mở lại.",
    "slug_pho": null
   },
   {

@@ -3,33 +3,17 @@
   "ten_cu": [],
   "moc": [
     {
-      "nam": "1929",
-      "su_kien": "Một ngôi chợ bằng gỗ lợp tôn, gọi là \"Chợ Cây\", được dựng ở chỗ nay là rạp 3 tháng 4, khu Hòa Bình (trên đầu dốc).",
-      "nguon": [
-        "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_%C4%90%C3%A0_L%E1%BA%A1t",
-        "https://saigoneer.com/vietnam-heritage/10837-photos-a-nostalgic-look-at-da-lat-market-through-time"
-      ],
-      "mot_nguon": false,
-      "ghi_chu": "Năm 1929 và vị trí chỉ Wikipedia ghi; Saigoneer chỉ xác nhận tên 'Chợ Cây' (chợ gỗ) lúc đầu, không ghi năm."
-    },
-    {
-      "nam": "1937",
-      "su_kien": "Sau một trận cháy lớn, công ty SIDEC xây chợ gạch thay cho Chợ Cây.",
-      "nguon": [
-        "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_%C4%90%C3%A0_L%E1%BA%A1t"
-      ],
-      "mot_nguon": true
-    },
-    {
       "nam": "1958–1960",
       "su_kien": "Chợ Đà Lạt hiện nay khởi công năm 1958 trên một vùng đất sình lầy, do kiến trúc sư Nguyễn Duy Đức thiết kế, xong năm 1960. Sau đó kiến trúc sư Ngô Viết Thụ sửa lại mặt tiền chợ.",
       "nguon": [
         "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_%C4%90%C3%A0_L%E1%BA%A1t",
         "https://saigoneer.com/vietnam-heritage/10837-photos-a-nostalgic-look-at-da-lat-market-through-time",
-        "https://mia.vn/cam-nang-du-lich/kham-pha-cho-da-lat-khu-cho-sam-uat-hang-dau-thanh-pho-ngan-hoa-1331"
+        "https://mia.vn/cam-nang-du-lich/kham-pha-cho-da-lat-khu-cho-sam-uat-hang-dau-thanh-pho-ngan-hoa-1331",
+        "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie3.pdf#page=16",
+        "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=63"
       ],
       "mot_nguon": false,
-      "ghi_chu": "Tên kiến trúc sư Nguyễn Duy Đức: Wikipedia và Saigoneer. mia.vn ghi 1958–1960 nhưng không ghi tên. Vietnambooking ghi một mốc khác ('năm 1954… chợ mới 2 tầng') — không khớp, em không dùng."
+      "ghi_chu": "Tên kiến trúc sư Nguyễn Duy Đức: Wikipedia và Saigoneer. mia.vn ghi 1958–1960 nhưng không ghi tên. Vietnambooking ghi một mốc khác ('năm 1954… chợ mới 2 tầng') — không khớp, em không dùng. Soát 04/12/2026: EFEO ghi chợ mới khánh thành 1960; Võ Lê Hồng (1992) ghi xong 1962, cầu bê tông 53 × 7 m nối tầng hai với khu Hoà Bình, và ghi Ngô Viết Thụ vẽ chợ."
     },
     {
       "nam": "trước 1990",
@@ -40,6 +24,16 @@
       ],
       "mot_nguon": false,
       "ghi_chu": "VTC News (15/08/2026) kể chi tiết, mia.vn kể ngắn ('vài gánh hàng rong bán đồ ăn đêm… ánh đèn dầu leo lét'). Cả hai là chuyện kể lại, không dẫn tài liệu gốc."
+    },
+    {
+      "nam": "2003 – 2008",
+      "su_kien": "Từ tối 22/11/2003 có phố đi bộ cuối tuần quanh khu Hoà Bình, rồi thành chợ đêm. Năm 2008 chợ đêm trải xuống Nguyễn Thị Minh Khai và các đường quanh chợ. SGGP kể tháng 5/2005 chợ đêm từng bị dẹp, khoảng ba năm sau lập lại có quầy sạp, giờ giấc, giá niêm yết.",
+      "nguon": [
+        "https://tuoitre.vn/cho-dem-da-lat-243321.htm",
+        "https://www.sggp.org.vn/bat-on-cho-dem-da-lat-post67013.html"
+      ],
+      "mot_nguon": true,
+      "ghi_chu": "Thêm 04/12/2026 (tư liệu docs/research/tu_lieu_2000_2009/). Có chợ đêm trước chợ Đà Lạt cuối thập niên 2000: hai báo khác nhau. Ngày 22/11/2003 chỉ Tuổi Trẻ; chuyện dẹp 5/2005 chỉ SGGP (bài 2013 kể lại), mà Tuổi Trẻ 2008 vẫn tả chợ đêm đang họp → từng chi tiết chỉ 1 nguồn."
     },
     {
       "nam": "2026",
@@ -118,5 +112,29 @@
       "mot_nguon": true
     }
   ],
-  "ghi_chu": "1) Em không tìm thấy tên cũ của đường Nguyễn Thị Minh Khai ở Đà Lạt: bảng tên đường xưa và nay trên didulichdalat.wordpress.com không có dòng nào về đường này, nên để trống ten_cu. 2) Chợ Âm Phủ theo VTC News là 'dọc theo cầu thang từ khu Hòa Bình dẫn xuống chợ' — cầu thang này không phải là đường Nguyễn Thị Minh Khai, nhưng chợ đêm bây giờ bày chính trên mặt đường Nguyễn Thị Minh Khai (Báo Lâm Đồng, VinWonders, mia.vn). 3) Số gian hàng các nguồn ghi khác nhau: Vietnam Airlines 'hơn 150 gian hàng' (từ 2019), dalat.app 'khoảng hơn 200 gian' (trang này còn ghi sai Phường 4 và Big C ở 01 Nguyễn Thị Minh Khai nên em không dùng), Báo Lâm Đồng 591 hộ kinh doanh (11/2026) — em dùng số của báo tỉnh. 4) Wikipedia ghi 'Năm 2011, Chợ Đà Lạt mới được xây dựng và hoàn thành vào năm 2018-2019' — câu mơ hồ, chưa có nguồn thứ hai, không đưa vào mốc."
+  "ghi_chu": "1) Em không tìm thấy tên cũ của đường Nguyễn Thị Minh Khai ở Đà Lạt: bảng tên đường xưa và nay trên didulichdalat.wordpress.com không có dòng nào về đường này, nên để trống ten_cu. 2) Chợ Âm Phủ theo VTC News là 'dọc theo cầu thang từ khu Hòa Bình dẫn xuống chợ' — cầu thang này không phải là đường Nguyễn Thị Minh Khai, nhưng chợ đêm bây giờ bày chính trên mặt đường Nguyễn Thị Minh Khai (Báo Lâm Đồng, VinWonders, mia.vn). 3) Số gian hàng các nguồn ghi khác nhau: Vietnam Airlines 'hơn 150 gian hàng' (từ 2019), dalat.app 'khoảng hơn 200 gian' (trang này còn ghi sai Phường 4 và Big C ở 01 Nguyễn Thị Minh Khai nên em không dùng), Báo Lâm Đồng 591 hộ kinh doanh (11/2026) — em dùng số của báo tỉnh. 4) Wikipedia ghi 'Năm 2011, Chợ Đà Lạt mới được xây dựng và hoàn thành vào năm 2018-2019' — câu mơ hồ, chưa có nguồn thứ hai, không đưa vào mốc.",
+  "moc_khong_hien": [
+    {
+      "nam": "1929",
+      "su_kien": "Một ngôi chợ bằng gỗ lợp tôn, gọi là \"Chợ Cây\", được dựng ở chỗ nay là rạp 3 tháng 4, khu Hòa Bình (trên đầu dốc).",
+      "nguon": [
+        "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_%C4%90%C3%A0_L%E1%BA%A1t",
+        "https://saigoneer.com/vietnam-heritage/10837-photos-a-nostalgic-look-at-da-lat-market-through-time"
+      ],
+      "mot_nguon": false,
+      "ghi_chu": "Năm 1929 và vị trí chỉ Wikipedia ghi; Saigoneer chỉ xác nhận tên 'Chợ Cây' (chợ gỗ) lúc đầu, không ghi năm.",
+      "ly_do_an": "Soát 04/12/2026: mốc của nơi bên cạnh (có trang riêng) — anh Kha: lịch sử chỉ của chính nơi đó."
+    },
+    {
+      "nam": "1937",
+      "su_kien": "Sau một trận cháy lớn, công ty SIDEC xây chợ gạch thay cho Chợ Cây.",
+      "nguon": [
+        "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_%C4%90%C3%A0_L%E1%BA%A1t"
+      ],
+      "mot_nguon": true,
+      "ghi_chu": "Soát 04/12/2026: năm chợ gạch còn lệch 1934 / 1935 / 1937 (docs/research/soat_nam_lech.md); mốc thuộc trang Khu Hoà Bình.",
+      "ly_do_an": "Soát 04/12/2026: mốc của nơi bên cạnh (có trang riêng) — anh Kha: lịch sử chỉ của chính nơi đó."
+    }
+  ],
+  "khong_hien_ghi_chu": "Soát 04/12/2026: Chợ Cây và chợ gạch đứng ở chỗ nay là rạp Hoà Bình (trang Khu Hoà Bình), không phải dốc Nguyễn Thị Minh Khai — anh Kha: lịch sử chỉ của chính nơi đó."
 }

@@ -15,16 +15,6 @@
  ],
  "moc": [
   {
-   "nam": "1943",
-   "su_kien": "Tháng 2/1943 người Pháp khởi công đèo Prenn, con đường đi ngang thác Datanla.",
-   "nguon": [
-    "https://thanhnien.vn/ky-thu-nhung-cung-deo-giai-ma-ten-goi-deo-prenn-185261124202911093.htm",
-    "https://dtinews.dantri.com.vn/print/20231214134302770.htm"
-   ],
-   "mot_nguon": false,
-   "ghi_chu": "Thanh Niên 2026: 'khởi công vào tháng 2.1943', nhà thầu Gross, theo tư liệu địa chí Đà Lạt. DTiNews 2023: 'built by France in 1943'."
-  },
-  {
    "nam": "1976",
    "su_kien": "Thành lập Công ty Du lịch Lâm Đồng (Dalat Tourist), đơn vị sau này quản lý khu thác.",
    "nguon": [
@@ -35,13 +25,14 @@
   },
   {
    "nam": "2006",
-   "su_kien": "Muộn nhất năm này khu thác đã có đường xe trượt đầu tiên — một trong hai đường xe trượt đầu tiên ở Việt Nam.",
+   "su_kien": "Năm 2006 Công ty Du lịch Lâm Đồng mua 48 xe trượt của một hãng Đức, làm đường ray khoảng 1 km từ cổng xuống thác lớn — một trong hai đường xe trượt đầu tiên ở Việt Nam. Trước đó khách phải đi bộ chừng 200 bậc.",
    "nguon": [
+    "https://theses.hal.science/tel-02972839/document#page=156",
     "https://rcdb.com/14139.htm",
     "https://www.vccinews.com/prode/20789/.html"
    ],
    "mot_nguon": false,
-   "ghi_chu": "RCDB ghi 'since ≤ 2006' (không rõ năm đúng). VCCI 07/2010: đường ở Đambri là đường thứ ba của Việt Nam, sau Datanla (Lâm Đồng) và một nơi ở Kiên Giang."
+   "ghi_chu": "RCDB ghi 'since ≤ 2006' (không rõ năm đúng). VCCI 07/2010: đường ở Đambri là đường thứ ba của Việt Nam, sau Datanla (Lâm Đồng) và một nơi ở Kiên Giang. Soát 04/12/2026: bản cũ ghi \"muộn nhất năm này\". Luận án Lê Anh Thư (2020, tr. 153) ghi rõ năm 2006 mua 48 xe trượt, làm đường 1 km — khớp RCDB \"since ≤ 2006\"."
   },
   {
    "nam": "2007",
@@ -74,16 +65,6 @@
    ],
    "mot_nguon": false,
    "ghi_chu": "QĐ 686/QĐ-UBND ngày 10/4/2017 (Báo Thanh Tra); bài Doanh nhân 22/4/2017 ghi 'vừa được chấp thuận'. Năm mở đường xe trượt mới chỉ RCDB ghi."
-  },
-  {
-   "nam": "2023–2024",
-   "su_kien": "Mở rộng đèo Prenn lên 4 làn; tháng 12/2023 đoạn 3 km từ thác Datanla tới đường 3 Tháng 4 thông xe trước, toàn tuyến 31/1/2024.",
-   "nguon": [
-    "https://dtinews.dantri.com.vn/print/20231214134302770.htm",
-    "https://tienphong.vn/thong-xe-toan-tuyen-deo-prenn-tu-ngay-3112024-post1608879.tpo",
-    "https://nhandan.vn/ocop/thong-xe-tuyen-deo-prenn-thanh-pho-da-lat-tu-sang-311-post794457.html"
-   ],
-   "mot_nguon": false
   },
   {
    "nam": "2025",
@@ -166,5 +147,29 @@
    "mot_nguon": true
   }
  ],
- "ten_khac_khong_hien_ghi_chu": "Không hiện ở \"Tên xưa\": tên chép nhầm, tên du khách gọi, tên của con đường khác, hoặc mới 1 nguồn chưa đọc được."
+ "ten_khac_khong_hien_ghi_chu": "Không hiện ở \"Tên xưa\": tên chép nhầm, tên du khách gọi, tên của con đường khác, hoặc mới 1 nguồn chưa đọc được.",
+ "moc_khong_hien": [
+  {
+   "nam": "1943",
+   "su_kien": "Tháng 2/1943 người Pháp khởi công đèo Prenn, con đường đi ngang thác Datanla.",
+   "nguon": [
+    "https://thanhnien.vn/ky-thu-nhung-cung-deo-giai-ma-ten-goi-deo-prenn-185261124202911093.htm",
+    "https://dtinews.dantri.com.vn/print/20231214134302770.htm"
+   ],
+   "mot_nguon": false,
+   "ghi_chu": "Thanh Niên 2026: 'khởi công vào tháng 2.1943', nhà thầu Gross, theo tư liệu địa chí Đà Lạt. DTiNews 2023: 'built by France in 1943'.",
+   "ly_do_an": "Soát 04/12/2026: mốc của nơi bên cạnh (có trang riêng) — anh Kha: lịch sử chỉ của chính nơi đó."
+  },
+  {
+   "nam": "2023–2024",
+   "su_kien": "Mở rộng đèo Prenn lên 4 làn; tháng 12/2023 đoạn 3 km từ thác Datanla tới đường 3 Tháng 4 thông xe trước, toàn tuyến 31/1/2024.",
+   "nguon": [
+    "https://dtinews.dantri.com.vn/print/20231214134302770.htm",
+    "https://tienphong.vn/thong-xe-toan-tuyen-deo-prenn-tu-ngay-3112024-post1608879.tpo",
+    "https://nhandan.vn/ocop/thong-xe-tuyen-deo-prenn-thanh-pho-da-lat-tu-sang-311-post794457.html"
+   ],
+   "mot_nguon": false,
+   "ly_do_an": "Soát 04/12/2026: mốc của nơi bên cạnh (có trang riêng) — anh Kha: lịch sử chỉ của chính nơi đó."
+  }
+ ]
 }

@@ -3,15 +3,6 @@
  "ten_cu": [],
  "moc": [
   {
-   "nam": "1939",
-   "su_kien": "Tháng 8: đặt viên đá đầu tiên, Đức cha Jean Cassaigne chủ trì.",
-   "nguon": [
-    "https://vinhson.net/giao-xu-mai-anh-domaine-de-marie.html"
-   ],
-   "mot_nguon": true,
-   "ghi_chu": "Chỉ trang giáo xứ (vinhson.net 02/03/2020); báo và Wikipedia ghi khởi công 1940."
-  },
-  {
    "nam": "1940",
    "su_kien": "Khởi công khu nhà thờ – tu viện, bà Suzanne Humbert (phu nhân Toàn quyền Jean Decoux) vận động quyên góp.",
    "nguon": [
@@ -20,7 +11,7 @@
     "https://en.wikipedia.org/wiki/Domaine_de_Marie"
    ],
    "mot_nguon": false,
-   "ghi_chu": "VnExpress ghi xây trong giai đoạn 1940–1944."
+   "ghi_chu": "VnExpress ghi xây trong giai đoạn 1940–1944. Soát 04/12/2026: báo 1942 cho thấy đầu năm 1942 khu tu viện còn là công trường, nữ tu tới cuối 1941 — năm khởi công 1940 chưa có báo xưa xác nhận."
   },
   {
    "nam": "1941",
@@ -32,14 +23,15 @@
   },
   {
    "nam": "1942",
-   "su_kien": "Nhà nguyện xong (vinhson.net), khánh thành tháng 11 với 60 nữ tu và một linh mục (Wikipedia tiếng Anh).",
+   "su_kien": "Ngày 18/1/1942 Toàn quyền Decoux xem công trường khu tu viện của các nữ tu Bác Ái; ngày 23/8/1942 Đức cha Jean Cassaigne làm phép, đặt viên đá đầu tiên nhà nguyện, bà Decoux đứng ra quyên tiền. Wikipedia tiếng Anh ghi tháng 11/1942 khánh thành (tu viện) với 60 nữ tu và một linh mục.",
    "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=159",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=155",
     "https://vinhson.net/giao-xu-mai-anh-domaine-de-marie.html",
-    "https://en.wikipedia.org/wiki/Domaine_de_Marie",
-    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=159"
+    "https://en.wikipedia.org/wiki/Domaine_de_Marie"
    ],
    "mot_nguon": false,
-   "ghi_chu": "Năm xong lệch: 1942 (vinhson.net, Wikipedia tiếng Anh) / 1944 (VnExpress 'giai đoạn 1940–1944') / 1943 (vài trang du lịch, OSM). Báo thời đó (L'Écho annamite 24/8/1942) đưa tin lễ đặt viên đá đầu tiên của nhà nguyện ngày 23/8/1942 — nên 'nhà nguyện xong 1942' còn nghi (soát 04/12/2026)."
+   "ghi_chu": "Soát 04/12/2026: báo thời đó (L'Écho annamite 21/1/1942 và 24/8/1942, tập trích entreprises-coloniales.fr PDF tr. 155, 159) cho thấy lễ đặt viên đá đầu tiên nhà nguyện là 23/8/1942. Mốc cũ \"1939 – tháng 8: đặt viên đá đầu tiên, Đức cha Cassaigne chủ trì\" (chỉ trang giáo xứ vinhson.net) đã gộp vào đây: cùng tháng 8, cùng Đức cha Cassaigne, nên \"1939\" nhiều khả năng ghi nhầm năm. Mốc cũ \"1942: nhà nguyện xong\" (vinhson.net) không khớp báo — đá mới đặt 8/1942; năm xong nhà nguyện: 1943 (vài trang du lịch, OSM) hay 1944 (VnExpress \"giai đoạn 1940–1944\") — chưa rõ."
   },
   {
    "nam": "1943",
@@ -157,7 +149,7 @@
    "mot_nguon": false
   }
  ],
- "ghi_chu": "1) Năm xây lệch nhiều: đặt đá 8/1939 (trang giáo xứ), khởi công 1940 (báo), xong 1942 (giáo xứ, Wikipedia tiếng Anh) hoặc 'giai đoạn 1940–1944' (VnExpress), 1930–1943 (trang du lịch). 2) Chưa nguồn nào nêu kiến trúc sư thiết kế nhà nguyện. 3) Năm đổi tên đường Calmette → Ngô Quyền chưa có văn bản (tinbds ghi 1953, Báo Lâm Đồng chỉ ghi 'trước 1953'). 4) Chưa tìm được bài Báo Lâm Đồng hay Nhân Dân riêng về nhà thờ; nguồn báo chính là VnExpress 2014 và Thanh Niên 2026.",
+ "ghi_chu": "1) Năm xây lệch nhiều: đặt đá nhà nguyện 23/8/1942 (báo L'Écho annamite 24/8/1942; trang giáo xứ ghi 8/1939 — soát 04/12/2026 coi là nhầm năm), khởi công 1940 (báo), xong 1942 (giáo xứ, Wikipedia tiếng Anh) hoặc 'giai đoạn 1940–1944' (VnExpress), 1930–1943 (trang du lịch). 2) Chưa nguồn nào nêu kiến trúc sư thiết kế nhà nguyện. 3) Năm đổi tên đường Calmette → Ngô Quyền chưa có văn bản (tinbds ghi 1953, Báo Lâm Đồng chỉ ghi 'trước 1953'). 4) Chưa tìm được bài Báo Lâm Đồng hay Nhân Dân riêng về nhà thờ; nguồn báo chính là VnExpress 2014 và Thanh Niên 2026.",
  "ten_khac_khong_hien": [
   {
    "ten": "Domaine de Marie – 'Lãnh địa của Đức Bà'",

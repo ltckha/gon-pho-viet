@@ -63,10 +63,12 @@
     "https://nguoidothi.net.vn/khu-hoa-binh-mot-khong-gian-lich-su-nhan-van-dac-thu-da-lat-17913.html",
     "https://thanhnien.vn/da-lat-chuyen-khu-hoa-binh-tu-cho-cay-xua-den-rap-hoa-binh-nay-185839710.htm",
     "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_%C4%90%C3%A0_L%E1%BA%A1t",
-    "https://vnexpress.net/rap-hoa-binh-ky-uc-vang-son-giua-long-da-lat-5127901.html"
+    "https://vnexpress.net/rap-hoa-binh-ky-uc-vang-son-giua-long-da-lat-5127901.html",
+    "https://books.openedition.org/irasec/9931",
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=chuyen-da-lat-khong-phai-ai-cung-biet---ky-6-thung-lung-hoa-dao_2199"
    ],
    "mot_nguon": false,
-   "ghi_chu": "Người Đô Thị ghi 1934 (Louis-Georges-Anatole Pineau thiết kế); Thanh Niên, Wikipedia ghi 1937; VnExpress ghi 'sáu năm sau' vụ cháy."
+   "ghi_chu": "Người Đô Thị ghi 1934 (Louis-Georges-Anatole Pineau thiết kế); Thanh Niên, Wikipedia ghi 1937; VnExpress ghi 'sáu năm sau' vụ cháy. Soát 04/12/2026 (docs/research/soat_nam_lech.md): chưa có báo đương thời ghi năm khởi công / khánh thành chợ gạch. Thêm: Tuổi Trẻ 2017 ghi 1935; bài OpenEdition (Clément-Charpentier 2024, §26) ghi chợ cũ xây lại 1934–1935 theo đồ án Pineau 1933. Giữ \"1934 hoặc 1937\"."
   },
   {
    "nam": "1953",
@@ -92,9 +94,12 @@
    "nguon": [
     "https://thanhnien.vn/da-lat-chuyen-khu-hoa-binh-tu-cho-cay-xua-den-rap-hoa-binh-nay-185839710.htm",
     "https://vnexpress.net/rap-hoa-binh-ky-uc-vang-son-giua-long-da-lat-5127901.html",
-    "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_%C4%90%C3%A0_L%E1%BA%A1t"
+    "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie3.pdf#page=16",
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=63"
    ],
-   "mot_nguon": false
+   "mot_nguon": false,
+   "ghi_chu": "Soát 04/12/2026: EFEO (triển lãm phần 3) ghi chợ mới khánh thành 1960; Võ Lê Hồng (1992) ghi chợ xong 1962 và do Ngô Viết Thụ vẽ. Năm làm rạp cũng lệch: Biên niên sử (Wikipedia) ghi 1958 chợ cũ bị phá thay bằng nhà hát; Tuổi Trẻ 2026 ghi rạp \"xây từ 1952\"."
   },
   {
    "nam": "1960",

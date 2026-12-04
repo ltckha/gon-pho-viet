@@ -48,10 +48,11 @@
     "https://en.wikipedia.org/wiki/Linh_Son_Pagoda",
     "https://vinwonders.com/vi/wonderpedia/news/chua-linh-son/",
     "https://kienthuc.net.vn/kho-tri-thuc/dieu-dac-biet-cua-chua-linh-son-noi-tieng-nhat-da-lat-1175727.html",
-    "https://www.tapchinghiencuuphathoc.vn/giai-doan-dau-trong-qua-trinh-dinh-hinh-va-on-dinh-phat-giao-lam-dong.html"
+    "https://www.tapchinghiencuuphathoc.vn/giai-doan-dau-trong-qua-trinh-dinh-hinh-va-on-dinh-phat-giao-lam-dong.html",
+    "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=154"
    ],
    "mot_nguon": false,
-   "ghi_chu": "Có trang ghi năm 1936, đó là năm đề nghị xây chứ không phải năm khởi công."
+   "ghi_chu": "Có trang ghi năm 1936, đó là năm đề nghị xây chứ không phải năm khởi công. Soát 04/12/2026: sách Mạnh Thường (2000, tr. 153) ghi chùa \"dựng năm 1936\" — trùng năm đề nghị, chưa rõ."
   },
   {
    "nam": "1952",
@@ -59,19 +60,23 @@
    "nguon": [
     "https://en.wikipedia.org/wiki/Linh_Son_Pagoda",
     "https://kienthuc.net.vn/kho-tri-thuc/dieu-dac-biet-cua-chua-linh-son-noi-tieng-nhat-da-lat-1175727.html",
-    "https://dtinews.dantri.com.vn/print/20120106123942000.htm"
+    "https://dtinews.dantri.com.vn/print/20120106123942000.htm",
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=60",
+    "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=154"
    ],
-   "mot_nguon": false
+   "mot_nguon": false,
+   "ghi_chu": "Võ Lê Hồng (1992) và Mạnh Thường (2000) cũng ghi tượng đồng 1.250 kg đúc năm 1952."
   },
   {
    "nam": "1953",
    "su_kien": "Đường An Nam đổi tên thành Hàm Nghi.",
    "nguon": [
     "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/nguyen-van-troi.aspx",
-    "https://tinbds.com/lam-dong/da-lat/duong-nguyen-van-troi"
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t"
    ],
    "mot_nguon": true,
-   "ghi_chu": "tinbds chép lại câu chữ của trang tỉnh, nên chỉ tính là một nguồn."
+   "ghi_chu": "Soát 04/12/2026: tên An Nam → Hàm Nghi có ở bảng tên đường xưa (blog), Wikipedia \"Đà Lạt\" và bản đồ 1963 (\"Phố Hàm Nghi\"); riêng năm 1953 chỉ trang tỉnh ghi (tinbds chép lại trang tỉnh) → giữ mot_nguon."
   },
   {
    "nam": "1976",

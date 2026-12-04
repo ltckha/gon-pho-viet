@@ -66,10 +66,12 @@
       "nam": "1953",
       "su_kien": "Đường Pasteur đổi tên thành Hai Bà Trưng.",
       "nguon": [
-        "https://tinbds.com/lam-dong/da-lat/pho-hai-ba-trung"
+        "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/hai-ba-trung.aspx",
+        "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+        "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/"
       ],
-      "mot_nguon": true,
-      "ghi_chu": "Bảng tên đường xưa xác nhận hai tên nhưng không ghi năm."
+      "mot_nguon": false,
+      "ghi_chu": "Soát 04/12/2026 (docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json): trang Đường phố Đà Lạt của tỉnh ghi \"năm 1953 đổi là Hai Bà Trưng\"; bảng tên đường xưa (blog) và Báo Lâm Đồng 2013 xác nhận Pasteur → Hai Bà Trưng; bản đồ 1963 ghi \"Đại lộ Hai Bà Trưng\". Bản cũ chỉ dẫn tinbds (chép lại trang tỉnh)."
     },
     {
       "nam": "1958, 1968, 1972",

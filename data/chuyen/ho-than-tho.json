@@ -67,7 +67,8 @@
    "nguon": [
     "https://nhandan.vn/ton-vinh-nhung-xin-dung-nguy-tao-post893116.html",
     "https://vi.wikipedia.org/wiki/H%E1%BB%93_Than_Th%E1%BB%9F",
-    "https://e.vnexpress.net/news/travel/places/in-da-lat-a-lake-sighs-over-shakespearean-tragedies-3912853.html"
+    "https://e.vnexpress.net/news/travel/places/in-da-lat-a-lake-sighs-over-shakespearean-tragedies-3912853.html",
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=41"
    ],
    "mot_nguon": false
   },
@@ -75,10 +76,11 @@
    "nam": "1980–1990",
    "su_kien": "Rừng thông cổ thụ quanh hồ bị tàn phá; lòng hồ bồi lắng, thu hẹp vì làm nông ở thượng nguồn.",
    "nguon": [
-    "https://vi.wikipedia.org/wiki/H%E1%BB%93_Than_Th%E1%BB%9F"
+    "https://vi.wikipedia.org/wiki/H%E1%BB%93_Than_Th%E1%BB%9F",
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=41"
    ],
-   "mot_nguon": true,
-   "ghi_chu": "Wikipedia dẫn Cổng thông tin du lịch Lâm Đồng (bản lưu 2013)."
+   "mot_nguon": false,
+   "ghi_chu": "Wikipedia dẫn Cổng thông tin du lịch Lâm Đồng (bản lưu 2013). Soát 04/12/2026: Võ Lê Hồng (1992, tr. PDF 41) cũng tả năm 1991 đồi quanh hồ bị phá trồng rau, hồ bẩn, gần mất hết vẻ cũ."
   },
   {
    "nam": "1990",
@@ -95,9 +97,11 @@
    "su_kien": "Công ty Du lịch Thùy Dương (TP.HCM) được phép bỏ vốn trồng rừng, nạo vét hồ, xây khu vui chơi.",
    "nguon": [
     "https://nhandan.vn/ton-vinh-nhung-xin-dung-nguy-tao-post893116.html",
-    "https://vi.wikipedia.org/wiki/H%E1%BB%93_Than_Th%E1%BB%9F"
+    "https://vi.wikipedia.org/wiki/H%E1%BB%93_Than_Th%E1%BB%9F",
+    "https://tuoitre.vn/da-lat-cty-thuy-duong-khong-duoc-kinh-doanh-o-ho-than-tho-51830.htm"
    ],
-   "mot_nguon": false
+   "mot_nguon": false,
+   "ghi_chu": "Soát 04/12/2026: Tuổi Trẻ 2004 viết khu hồ đã giao cho một công ty \"hơn 10 năm\" (tức trước 1994) mà chủ yếu rào lại bán vé — lệch với 1997."
   },
   {
    "nam": "1999",
@@ -107,7 +111,8 @@
     "https://vi.wikipedia.org/wiki/H%E1%BB%93_Than_Th%E1%BB%9F",
     "https://e.vnexpress.net/news/travel/places/in-da-lat-a-lake-sighs-over-shakespearean-tragedies-3912853.html"
    ],
-   "mot_nguon": false
+   "mot_nguon": false,
+   "ghi_chu": "Năm lệch: Wikipedia (dẫn Địa chí Lâm Đồng 2001) ghi 1999; Biên niên sử (Wikipedia) ghi 1998."
   },
   {
    "nam": "2025",

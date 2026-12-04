@@ -25,7 +25,7 @@
   {
    "ten": "Yersin",
    "thoi_gian": "từ năm 1993 (100 năm Đà Lạt)",
-   "ghi_chu": "Năm 1993 chỉ có ở bảng của blog (chú thích '(5) đổi tên từ năm 1993'). Đừng lẫn: thời Pháp tới 1975, tên Yersin thuộc về đường nay là Trần Phú.",
+   "ghi_chu": "Năm 1993 có ở bảng của blog (chú thích '(5) đổi tên từ năm 1993') và trang Đường phố Đà Lạt của tỉnh ('từ năm 1993, kỷ niệm 100 năm Đà Lạt'). Đừng lẫn: thời Pháp tới 1975, tên Yersin thuộc về đường nay là Trần Phú.",
    "nguon": [
     "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
     "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/yersin.aspx"
@@ -45,24 +45,18 @@
    "mot_nguon": false
   },
   {
-   "nam": "1929",
-   "su_kien": "Khởi công khu Grand Lycée (khối nhà vòng cung lớn).",
+   "nam": "1931–1941",
+   "su_kien": "Xây Grand Lycée trên đồi phía đông bắc hồ: đầu năm 1931 giao thầu, tháng 8/1931 dãy nhà đầu tiên xong; các toà nhà mới của kiến trúc sư Moncet làm tiếp, giữa năm 1941 sắp xong.",
    "nguon": [
     "https://nhandan.vn/doc-dao-kien-truc-truong-cao-dang-da-lat-post958014.html",
-    "https://localvietnam.com/lam-dong/dalat/da-lat-pedagogy-college/"
+    "https://localvietnam.com/lam-dong/dalat/da-lat-pedagogy-college/",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=3",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=4",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=26",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=187"
    ],
    "mot_nguon": false,
-   "ghi_chu": "Năm xong lệch nhau: Nhân Dân (dẫn Địa chí Đà Lạt) ghi hoàn thành 1941; localvietnam ghi 1935. Báo Lâm Đồng (21/07/2026) lại ghi 'khởi công năm 1927'. Em chưa ghi năm xong."
-  },
-  {
-   "nam": "1932",
-   "su_kien": "Người Pháp khởi công nhà ga Đà Lạt, cách đầu dốc Yersin – Nguyễn Trãi một quãng ngắn (ga ở đường Quang Trung, không nằm trên đường Yersin).",
-   "nguon": [
-    "https://vi.wikipedia.org/wiki/Ga_%C4%90%C3%A0_L%E1%BA%A1t",
-    "https://vnexpress.net/nha-ga-xe-lua-co-nhat-dong-duong-o-da-lat-3824481.html"
-   ],
-   "mot_nguon": false,
-   "ghi_chu": "Năm xong lệch: Wikipedia ghi 1938; VnExpress (2018) ghi 'đưa vào sử dụng 4 năm sau' (tức 1936)."
+   "ghi_chu": "Năm xong lệch nhau: Nhân Dân (dẫn Địa chí Đà Lạt) ghi hoàn thành 1941; localvietnam ghi 1935. Báo Lâm Đồng (21/07/2026) lại ghi 'khởi công năm 1927'. Em chưa ghi năm xong. Soát 04/12/2026 (năm cũ ghi: 1929 \"khởi công khu Grand Lycée\", theo Nhân Dân và localvietnam): báo xưa — La Dépêche d'Indochine 6/2/1931 (giao thầu Grand Lycée), L'Avenir du Tonkin 6/8/1931 (nhà xong, tường còn ẩm), La Dépêche 18/6/1941 (toà nhà mới của Moncet sắp xong); bài 1954 ghi trường quyết xây 1927, xây kéo dài tới 1941. Chưa thấy báo nào nói khởi công 1929."
   },
   {
    "nam": "1935",
@@ -70,10 +64,11 @@
    "nguon": [
     "https://nhandan.vn/doc-dao-kien-truc-truong-cao-dang-da-lat-post958014.html",
     "https://en.wikipedia.org/wiki/Lyc%C3%A9e_Yersin",
-    "https://localvietnam.com/lam-dong/dalat/da-lat-pedagogy-college/"
+    "https://localvietnam.com/lam-dong/dalat/da-lat-pedagogy-college/",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=8"
    ],
    "mot_nguon": false,
-   "ghi_chu": "Nhân Dân ghi năm 1932 trường đã đổi tên Grand Lycée Yersin; localvietnam ghi 1932 là 'Grand Lycée de Dalat'. Wikipedia tiếng Anh ghi ngày 10/5/1935."
+   "ghi_chu": "Nhân Dân ghi năm 1932 trường đã đổi tên Grand Lycée Yersin; localvietnam ghi 1932 là 'Grand Lycée de Dalat'. Wikipedia tiếng Anh ghi ngày 10/5/1935. Báo xưa: L'Avenir du Tonkin 11/5/1935 đưa tin nghị định 10/5/1935 đặt tên \"Lycée Yersin\" (khớp Wikipedia tiếng Anh)."
   },
   {
    "nam": "1976",
@@ -93,16 +88,18 @@
     "https://nhandan.vn/doc-dao-kien-truc-truong-cao-dang-da-lat-post958014.html"
    ],
    "mot_nguon": false,
-   "ghi_chu": "Năm 2000 cho danh sách UIA chỉ có ở Báo Lâm Đồng 29/01/2026; localvietnam ghi 2001. Số quyết định 52/2001 chỉ có ở Báo Lâm Đồng."
+   "ghi_chu": "Năm 2000 cho danh sách UIA chỉ có ở Báo Lâm Đồng 29/01/2026; localvietnam ghi 2001. Số quyết định 52/2001 chỉ có ở Báo Lâm Đồng. Soát 04/12/2026: Tuổi Trẻ 14/9/2003 viết trường \"vừa được\" công nhận di tích kiến trúc quốc gia — lệch với 2001."
   },
   {
    "nam": "2008",
-   "su_kien": "Tượng đá bác sĩ Yersin (25 tấn, cao gần 2,5 m, nhà điêu khắc Phạm Văn Hằng) được đặt ở công viên Yersin bên hồ Xuân Hương, nhân 115 năm Yersin tìm ra Đà Lạt.",
+   "su_kien": "Ngày 18/12/2008 khánh thành tượng đá bác sĩ Yersin (khoảng 24–25 tấn, cao chừng 2,4–2,5 m, nhà điêu khắc Phạm Văn Hạng) ở công viên Yersin bên hồ Xuân Hương, nhân 115 năm Yersin tìm ra Đà Lạt.",
    "nguon": [
-    "https://en.sggp.org.vn/da-lat-unveils-statue-of-alexandre-yersin-to-mark-its-115th-anniversary-post34098.html"
+    "https://en.sggp.org.vn/da-lat-unveils-statue-of-alexandre-yersin-to-mark-its-115th-anniversary-post34098.html",
+    "https://tuoitre.vn/khanh-thanh-tuong-chan-dung-bac-si-a-yersin-293345.htm",
+    "https://nld.com.vn/thoi-su-trong-nuoc/da-lat-che-tac-buc-tuong-a-yersin-moi-104498.htm"
    ],
-   "mot_nguon": true,
-   "ghi_chu": "Wanderlog cũng tả công viên có tượng Yersin, nhưng không có năm và số liệu."
+   "mot_nguon": false,
+   "ghi_chu": "Wanderlog cũng tả công viên có tượng Yersin, nhưng không có năm và số liệu. Soát 04/12/2026: Tuổi Trẻ (đăng đúng lúc) ghi khánh thành 18/12/2008, cao 2,4 m, nặng 24 tấn, nhà điêu khắc Phạm Văn Hạng (bản cũ ghi nhầm \"Hằng\"); Người Lao Động: tượng đá làm thay tượng đồng 2003 bị ô-xy hoá. SGGP ghi 25 tấn, gần 2,5 m."
   },
   {
    "nam": "2022",
@@ -205,5 +202,18 @@
    "mot_nguon": true
   }
  ],
- "ghi_chu": "1) Ga Đà Lạt không nằm trên đường Yersin: ga ở đường Quang Trung, đi từ ngã ba Yersin – Nguyễn Trãi theo Nguyễn Trãi khoảng 250 m (đo trên duong.json). VnExpress chỉ viết ga 'nằm gần trường trung học Yersin'. 2) Năm hoàn thành Grand Lycée lệch nhau (1935 / 1941); năm ga xong lệch (1936 / 1938). 3) Em không mở được trang Đường phố Đà Lạt của tỉnh (lamdong.gov.vn bị ngắt kết nối), nên tên cũ Albert Sarraut và năm 1993 chỉ dựa vào bảng của blog. 4) Tòa Giám mục Kontum mua lại trường (Wikipedia tiếng Việt) — chỉ 1 nguồn, không có năm, em không đưa vào."
+ "ghi_chu": "1) Ga Đà Lạt không nằm trên đường Yersin: ga ở đường Quang Trung, đi từ ngã ba Yersin – Nguyễn Trãi theo Nguyễn Trãi khoảng 250 m (đo trên duong.json). VnExpress chỉ viết ga 'nằm gần trường trung học Yersin'. 2) Năm hoàn thành Grand Lycée lệch nhau (1935 / 1941); năm ga xong lệch (1936 / 1938). 3) Em không mở được trang Đường phố Đà Lạt của tỉnh (lamdong.gov.vn bị ngắt kết nối), nên tên cũ Albert Sarraut và năm 1993 chỉ dựa vào bảng của blog. 4) Tòa Giám mục Kontum mua lại trường (Wikipedia tiếng Việt) — chỉ 1 nguồn, không có năm, em không đưa vào.",
+ "moc_khong_hien": [
+  {
+   "nam": "1932",
+   "su_kien": "Ngày 1/12/1932 tàu răng cưa chạy tới Đà Lạt; nhà ga Đà Lạt (đường Quang Trung, không nằm trên đường Yersin) mở thầu 21/11/1936, khánh thành cuối 11/1938.",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/Ga_%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://vnexpress.net/nha-ga-xe-lua-co-nhat-dong-duong-o-da-lat-3824481.html"
+   ],
+   "mot_nguon": false,
+   "ghi_chu": "Soát 04/12/2026: mốc cũ ghi \"1932 khởi công nhà ga\" — sai theo báo xưa (docs/research/soat_nam_lech.md); đây là mốc của trang Ga Đà Lạt nên không hiện ở đường Yersin.",
+   "ly_do_an": "Soát 04/12/2026: mốc của nơi bên cạnh (có trang riêng) — anh Kha: lịch sử chỉ của chính nơi đó."
+  }
+ ]
 }

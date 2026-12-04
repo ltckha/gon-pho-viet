@@ -29,9 +29,12 @@
    "nam": "1991",
    "su_kien": "Đoạn Đà Lạt – Trại Mát bắt đầu chạy tàu du lịch (tên dịch vụ Dalat Plateau Rail Road).",
    "nguon": [
-    "https://tuoitre.vn/tren-7km-duong-ray-539282.htm"
+    "https://tuoitre.vn/tren-7km-duong-ray-539282.htm",
+    "https://saigoneer.com/vietnam-heritage/21063-photos-take-a-ride-on-da-lat-s-lost-railway",
+    "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_1990"
    ],
-   "mot_nguon": true
+   "mot_nguon": false,
+   "ghi_chu": "Soát 04/12/2026: Saigoneer 2019 và Biên niên sử Đà Lạt (Wikipedia, theo Địa chí Đà Lạt) cũng ghi năm 1991, khoảng 7 km. Luận án Lê Anh Thư 2020 ghi \"1990, 5 km\" — đã soát ở docs/research/soat_nam_lech.md: đúng là 1991, 6,7 km."
   },
   {
    "nam": "2024",

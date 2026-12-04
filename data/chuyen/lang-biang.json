@@ -39,12 +39,13 @@
   },
   {
    "nam": "2005",
-   "su_kien": "Không gian văn hoá cồng chiêng Tây Nguyên được UNESCO ghi danh; vùng Lang Biang là một phần của không gian này.",
+   "su_kien": "Không gian văn hoá cồng chiêng Tây Nguyên được UNESCO công nhận (25/11/2005 là Kiệt tác; năm 2008 ghi vào Danh sách di sản văn hoá phi vật thể đại diện của nhân loại); vùng Lang Biang là một phần của không gian này.",
    "nguon": [
-    "https://www.jica.go.jp/project/english/vietnam/037/materials/c8h0vm0000bky6a5-att/leaflet_06.pdf"
+    "https://www.jica.go.jp/project/english/vietnam/037/materials/c8h0vm0000bky6a5-att/leaflet_06.pdf",
+    "https://ich.unesco.org/en/RL/space-of-gong-culture-00120"
    ],
-   "mot_nguon": true,
-   "ghi_chu": "Báo Lâm Đồng (10/02/2026) cũng viết khu du lịch Lang Biang giữ 'Không gian văn hóa Cồng chiêng được UNESCO công nhận' nhưng không ghi năm."
+   "mot_nguon": false,
+   "ghi_chu": "Báo Lâm Đồng (10/02/2026) cũng viết khu du lịch Lang Biang giữ 'Không gian văn hóa Cồng chiêng được UNESCO công nhận' nhưng không ghi năm. Soát 04/12/2026 (docs/research/soat_nam_lech.md): trang UNESCO ghi \"originally proclaimed in 2005\", ghi vào Danh sách đại diện năm 2008 — cả hai năm đều đúng."
   },
   {
    "nam": "2015",

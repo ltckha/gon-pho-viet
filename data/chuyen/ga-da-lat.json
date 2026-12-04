@@ -55,16 +55,17 @@
    "ghi_chu": "Tràng An báo số 376 (29/11/1938, tr. 2) và số 379 (9/12/1938, tr. 2), đã xem ảnh trang. VnExpress 2018 ghi 'đưa vào sử dụng 4 năm sau' (tức khoảng 1936). Bổ sung 03/12/2026: L'Avenir du Tonkin 2/12/1938 — cuối 11/1938 Khâm sứ Graffeuil khánh thành; mái ngói đỏ, gợi nhớ ga Deauville (Pháp); kiến trúc sư Công chánh Revéron và Moncet; sân ga có mái che bê tông."
   },
   {
-   "nam": "1972",
-   "su_kien": "Tuyến Tháp Chàm – Đà Lạt ngừng chạy; nhà ga bị hư hại.",
+   "nam": "1968 hoặc 1972 (nguồn vênh)",
+   "su_kien": "Tuyến Tháp Chàm – Đà Lạt ngừng chạy; nhà ga bị hư hại. Báo Nhân Dân 7/6/1975 viết đoạn Đà Lạt – Krông Pha (44 km) bị bỏ từ năm 1968; Wikipedia, VinWonders ghi năm 1972.",
    "nguon": [
     "https://vi.wikipedia.org/wiki/Ga_%C4%90%C3%A0_L%E1%BA%A1t",
     "https://vinwonders.com/vi/wonderpedia/news/ga-xe-lua-da-lat/",
     "https://daidoanket.vn/trai-nghiem-hoa-xa-da-lat-10291022.html",
-    "https://www.sggp.org.vn/theo-dau-tich-duong-sat-co-da-lat-phan-rang-post435805.html"
+    "https://www.sggp.org.vn/theo-dau-tich-duong-sat-co-da-lat-phan-rang-post435805.html",
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik19750607.2.8"
    ],
    "mot_nguon": false,
-   "ghi_chu": "Wikipedia ghi 'ngừng hoạt động 1972'; VinWonders ghi nhà ga bị hư hại năm 1972 rồi được sửa lại sau 1975."
+   "ghi_chu": "Wikipedia ghi 'ngừng hoạt động 1972'; VinWonders ghi nhà ga bị hư hại năm 1972 rồi được sửa lại sau 1975. Soát 04/12/2026 (năm cũ ghi: 1972): báo đăng gần lúc nhất là Nhân Dân 07/06/1975 (bài \"Khai thông đường sắt Đà Lạt – Krông Pha\": trưa 6/6/1975 thông lại đoạn Đà Lạt – Krông Pha, \"đã bị bỏ từ năm 1968\"); Saigoneer ghi 1969, sách Mạnh Thường (2000) ghi chạy tới 1964 → năm ngừng chưa rõ, ghi cả 1968 và 1972."
   },
   {
    "nam": "1991",
@@ -80,10 +81,11 @@
    "su_kien": "Ga Đà Lạt được công nhận di tích quốc gia.",
    "nguon": [
     "https://nhandan.vn/doc-dao-kien-truc-ga-da-lat-post968689.html",
-    "https://nhandan.vn/mang-lai-trai-nghiem-thu-vi-cho-du-khach-post946628.html"
+    "https://nhandan.vn/mang-lai-trai-nghiem-thu-vi-cho-du-khach-post946628.html",
+    "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_2000"
    ],
    "mot_nguon": true,
-   "ghi_chu": "Hai bài cùng báo Nhân Dân (tính 1 trang). VinWonders ghi năm 2011; Wikipedia không ghi năm → còn lệch."
+   "ghi_chu": "Hai bài cùng báo Nhân Dân (tính 1 trang). VinWonders ghi năm 2011; Wikipedia không ghi năm → còn lệch. Soát 04/12/2026: Biên niên sử Đà Lạt (Wikipedia) cũng ghi 2001 (ga cùng Lycée Yersin cũ), nhưng Tuổi Trẻ 14/9/2003 viết trường Yersin cũ \"vừa được\" công nhận → năm vẫn chưa chắc, giữ mot_nguon."
   },
   {
    "nam": "2024",

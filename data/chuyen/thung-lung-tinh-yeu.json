@@ -48,7 +48,8 @@
     "https://vietnam.vnanet.vn/english/the-valley-of-love/220372.html",
     "https://vietnamnet.vn/en/the-valley-of-love-vietnams-most-romantic-sight-E166025.html",
     "https://baonghean.vn/en/thung-lung-tinh-yeu-noi-tieng-nhat-viet-nam-10118140.html",
-    "https://vi.wikipedia.org/wiki/Thung_l%C5%A9ng_T%C3%ACnh_Y%C3%AAu"
+    "https://vi.wikipedia.org/wiki/Thung_l%C5%A9ng_T%C3%ACnh_Y%C3%AAu",
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220"
    ],
    "mot_nguon": false
   },
@@ -69,9 +70,12 @@
    "nguon": [
     "https://vietnam.vnanet.vn/english/the-valley-of-love/220372.html",
     "https://baonghean.vn/en/thung-lung-tinh-yeu-noi-tieng-nhat-viet-nam-10118140.html",
-    "https://vi.wikipedia.org/wiki/Thung_l%C5%A9ng_T%C3%ACnh_Y%C3%AAu"
+    "https://vi.wikipedia.org/wiki/Thung_l%C5%A9ng_T%C3%ACnh_Y%C3%AAu",
+    "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=156",
+    "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_1970"
    ],
-   "mot_nguon": false
+   "mot_nguon": false,
+   "ghi_chu": "Soát 04/12/2026: sách Mạnh Thường (2000, tr. 155) và Biên niên sử (Wikipedia, đập Đa Thiện III) cũng ghi 1972."
   },
   {
    "nam": "1998",
@@ -82,6 +86,16 @@
     "https://tuoitre.vn/pha-nat-danh-thang-da-lat-493712.htm"
    ],
    "mot_nguon": false
+  },
+  {
+   "nam": "2008",
+   "su_kien": "Ngày 14/2/2008 lễ hội Valentine đầu tiên ở Thung lũng Tình Yêu, hơn 7.000 người dự; năm sau tổ chức lần thứ hai với đua thuyền đạp nước trên hồ Đa Thiện.",
+   "nguon": [
+    "https://www.sggp.org.vn/ngot-ngao-nhung-nu-hon-post281038.html",
+    "https://vnexpress.net/hang-nghin-nguoi-den-le-hoi-tinh-yeu-da-lat-2127237.html"
+   ],
+   "mot_nguon": false,
+   "ghi_chu": "Thêm 04/12/2026 (docs/research/tu_lieu_2000_2009/). SGGP 2008 tả lễ lần đầu; VnExpress 14/2/2009 gọi lễ 2009 là lần thứ hai — khớp. Số người \"hơn 7.000\" chỉ SGGP."
   },
   {
    "nam": "2026",

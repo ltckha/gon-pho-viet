@@ -1,0 +1,182 @@
+{
+ "tai_lieu": {
+  "ten": "De Saïgon à Tourane. La Route mandarine du Sud-Annam. Les Monuments Cham. Le circuit des monts Pandarang, Dalat et le Lang-Biang (Guides Madrolle)",
+  "tac_gia": "Claudius Madrolle (1870–1949)",
+  "nam": 1926,
+  "link": null,
+  "ban_quyen": "Gallica (BnF): dùng không thương mại tự do, ghi 'Source gallica.bnf.fr / Bibliothèque nationale de France'; Madrolle mất 1949 → phạm vi công cộng ở Pháp từ 2020. Trích ngắn, ghi nguồn.",
+  "ngay_kiem": "2026-12-04",
+  "cach_doc": "Bản PDF anh Kha tải từ Gallica 04/12/2026 (tệp ca4dd6c9-f1n108.pdf, 110 trang, Hachette). Chỉ lấy tuyến 18–20 (Phan Thiết – Đà Lạt, Phan Rang – Đà Lạt, Đà Lạt – Lang Biang), trang PDF 75–87. Năm in suy từ câu 'exploitée jusqu'à Bellevue en 1926' (chưa thấy trang ghi năm in). Khác với madrolle_1902.json (sách 1902, Internet Archive) — không trùng dữ kiện. Bỏ đoạn săn bắn, chữ 'Moi/Barbares'.",
+  "ghi_chu": "Độ cao, khoảng cách theo sách 1926, nhiều chỗ khác số đo nay."
+ },
+ "du_kien": [
+  {
+   "noi": "Đà Lạt — vị trí",
+   "nam": 1926,
+   "trich_goc": "C'est sur ces hauteurs qu'est situé Da-lat, station d'altitude, au S.-O. des monts Lang-biang",
+   "dien_giai": "Đà Lạt là trạm nghỉ trên cao, phía tây nam núi Lang Biang, gần vùng săn bắn; hai cảng nối bằng đường sắt đưa khách lên là Sài Gòn và Ba Ngòi (gần hơn).",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 75 (trang in 67)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Thác Prenn (Prenh)",
+   "nam": 1926,
+   "trich_goc": "162 k., Prenh (1.124 mèt. alt.) … A 100 mèt. en contre-bas, le Da Tarn fait une chute de 10 mèt.",
+   "dien_giai": "Năm 1926 Prenh (Prenn) cao 1.124 m; dưới đường chừng 100 m, suối Đạ Tam đổ một thác cao 10 m, có lối mòn xuống chân thác; rồi đường leo nhiều khúc quanh qua rừng thông lên Đà Lạt.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 81 (trang in 71)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Đường sắt răng cưa Krông Pha – Đà Lạt",
+   "nam": 1926,
+   "trich_goc": "exploitée jusqu'à Bellevue en 1926, terminée en 1928",
+   "dien_giai": "Đoạn Krông Pha – Đà Lạt 46 km, một phần răng cưa: năm 1926 đã chạy tới Bellevue, sách dự tính xong năm 1928.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 81 (trang in 71)",
+   "do_chac": "vừa — 'xong 1928' là dự tính; thực tế tàu tới Đà Lạt 12/1932"
+  },
+  {
+   "noi": "Ga dọc đường sắt Đà Lạt",
+   "nam": 1926,
+   "trich_goc": "65 k., Klébo. — 69 k., Entrerays. — 73 k. les Planches. — 76 k. Trambo. 87 k., Dalat.",
+   "dien_giai": "Các ga trên tuyến dự tính: Drang, Arbre Broyé, Klébo, Entrerays, les Planches, Trambo rồi Đà Lạt (cây số 87 tính từ Tháp Chàm).",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 82 (trang in 72)",
+   "do_chac": "vừa (tuyến lúc đó còn làm)"
+  },
+  {
+   "noi": "Bellevue (Eo Gió)",
+   "nam": 1926,
+   "trich_goc": "64 k., Bellevue (980 mèt. alt.); magnifique * panorama.",
+   "dien_giai": "Bellevue cao 980 m, cảnh rất đẹp: nhìn xuống đồi gò, đồng Phan Rang, ngày trời trong thấy cả biển.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 82 (trang in 72)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Thủy điện Đa Nhim — ý tưởng 1926",
+   "nam": 1926,
+   "trich_goc": "On a pensé dériver les eaux du plateau en les faisant passer en tunnel sous le rebord montagneux pour provoquerune chute de 800 mèt.",
+   "dien_giai": "Ở Dran người ta đã tính đưa nước cao nguyên chui hầm qua vách núi để có thác cao 800 m, sức 50.000 mã lực — ý tưởng trước nhà máy thủy điện Đa Nhim (xây những năm 1960).",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 82 (trang in 72)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Đèo Arbre Broyé – le Bosquet",
+   "nam": 1926,
+   "trich_goc": "75 k., le col de l'Arbre broyé (1.400 mèt. alt.). … 89 k., le Bosquet (1.500 mèt. alt.)",
+   "dien_giai": "Đường bộ Phan Rang – Đà Lạt qua đèo Arbre Broyé (1.400 m), rừng thông tới Entrerays, le Bosquet (1.500 m) rồi vào Đà Lạt ở cây số 103.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 83 (trang in 73)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Đà Lạt 1926 — phố bên suối Cam Ly",
+   "nam": 1926,
+   "trich_goc": "Le site, bâti sur les rives du Da Kam-li, est à 1.475 mèt. d'alt.",
+   "dien_giai": "Đà Lạt là lỵ sở 'district du Langbiang', dựng hai bên suối Cam Ly, cao 1.475 m, gần rừng thông; chủ yếu người Sài Gòn lên nghỉ, cũng là chỗ đi săn.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 83 (trang in 73)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Đà Lạt 1926 — tiện nghi",
+   "nam": 1926,
+   "trich_goc": "Hôtels. P. et T. T. S. F. Terrain d'atterrissage pour avions. Cours de tennis. Autos. Électricité. Adduction de l'eau du Kam-li; barrage.",
+   "dien_giai": "Năm 1926 Đà Lạt đã có khách sạn, bưu điện, đài vô tuyến, bãi đáp máy bay, sân quần vợt, xe hơi, điện, nước dẫn từ suối Cam Ly và một con đập.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 83 (trang in 73)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Cầu bê tông trên suối Cam Ly",
+   "nam": 1926,
+   "trich_goc": "Le quartier européen est mis en relation avec le quartier annamite par un pont en béton armé jeté sur le Kam-li.",
+   "dien_giai": "Khu người Âu nối với khu người Việt bằng một cây cầu bê tông cốt sắt bắc qua suối Cam Ly.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 83 (trang in 73)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Năm lập trạm nghỉ Đà Lạt",
+   "nam": 1917,
+   "trich_goc": "ce fut le gouverneur général Roume qui, en 1917, prit la décision de créer la station d'altitude",
+   "dien_giai": "Sách ghi Yersin thăm cao nguyên năm 1897 và Toàn quyền Roume năm 1917 quyết lập trạm nghỉ. Cả hai năm đều đáng ngờ: Yersin tới năm 1893; Roume làm Toàn quyền 1915–5/1916, nghị định lập tỉnh Lang Biang là 6/1/1916.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 83 (trang in 73)",
+   "do_chac": "thấp — năm sai / đáng ngờ, không dùng làm mốc"
+  },
+  {
+   "noi": "Đường dạo và thác Cam Ly",
+   "nam": 1926,
+   "trich_goc": "a. Chemins circulaires : de 3 k., de 7 k., de 11 k. b. Petite cascade du Kam-li (3 k. 5)",
+   "dien_giai": "Có ba đường dạo vòng 3, 7, 11 km; thác nhỏ Cam Ly cách 3,5 km theo con đường rợp bóng thông.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 83 (trang in 73)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Vòng 'Tour d'Inspection' — sân đua ngựa / sân bay Cam Ly",
+   "nam": 1926,
+   "trich_goc": "Circuit : Da-lat, cascade de Kam-li, champ de courses (ou d'aviation), Man-linh, mamelonThouard, où il rejoint la route de Dangkia.",
+   "dien_giai": "Vòng đi chơi: Đà Lạt – thác Cam Ly – bãi đua ngựa (cũng là bãi máy bay) – Man-linh – đồi Thouard – nhập đường Đankia. Bãi đua ngựa kiêm sân bay này có lẽ là sân bay Cam Ly sau này.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 83 (trang in 73)",
+   "do_chac": "vừa — 'Man-linh' chưa rõ là chỗ nào (có thể Mê Linh, chưa chắc)"
+  },
+  {
+   "noi": "Thác Ankroët — tính làm điện",
+   "nam": 1926,
+   "trich_goc": "On projette d'utiliser cette force d'énergie pour l'éclairage électrique du centre de Dalat et plus tard pour la traction du chemin de fer",
+   "dien_giai": "Thác Ankroët do sông Đồng Nai thượng tạo, cao 15 m trong hẻm núi, có chòi ngắm phía trên bờ trái; đi đường Đankia 17 km hoặc lối ngựa 13 km. Năm 1926 đã tính dùng sức thác thắp điện cho Đà Lạt và sau này kéo tàu răng cưa.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 84 (trang in 74)",
+   "do_chac": "vừa — Bon 1930 ghi thác cao 18 m"
+  },
+  {
+   "noi": "Đường lên Đankia — làng Lát",
+   "nam": 1926,
+   "trich_goc": "Dang-kia (13 k. N.-O.), par Beno'r-dit (8 k.) et Beno'r-dung (11 k.), villages Lat établis à flanc de coteau.",
+   "dien_giai": "Đankia cách 13 km về tây bắc, đi qua hai làng người Lát dựng bên sườn đồi là Bơ Nơr dưới (8 km) và Bơ Nơr trên (11 km); đồi gò như núi Vosges bên Pháp.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 84 (trang in 74)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Trạm Đankia",
+   "nam": 1926,
+   "trich_goc": "Station agricole (légumes, arbres fruitiers d'Europe) et d'élevage (boeufs, moutons).",
+   "dien_giai": "Đankia cao 1.450 m, cách đỉnh Lang Biang gần nhất 8 km; có trạm nông nghiệp (rau, cây ăn trái châu Âu) và trạm nuôi bò, cừu.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 84 (trang in 74)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Núi Lang Biang — đường leo",
+   "nam": 1926,
+   "trich_goc": "A la hauteur du village de Beno'r-dung … un chemin forestier mène (en 2 h. 15) au sommet O. (2.100 mèt. alt.)",
+   "dien_giai": "Tới làng Bơ Nơr trên có lối rừng lên đỉnh phía tây (2.100 m) mất 2 giờ 15; đi tiếp 30 phút tới đỉnh thứ hai, rồi đỉnh thứ ba (2.200 m) là nón núi lửa sứt; đỉnh thứ tư, thứ năm có rừng dày.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 84 (trang in 74)",
+   "do_chac": "vừa (độ cao theo sách, khác số đo nay)"
+  },
+  {
+   "noi": "Cao nguyên Lâm Viên",
+   "nam": 1926,
+   "trich_goc": "La terrasse du Lang-biang a la forme d'une ellipse, dont le grand diamètre (N.-S.) a environ 18 k.",
+   "dien_giai": "Cao nguyên Lang Biang hình bầu dục, dài khoảng 18 km bắc – nam, rộng 10–12 km, rộng 250–300 km²; đất đỏ; cỏ nuôi được trâu, bò lai bò Bretagne, cừu; hoa châu Âu, rau đều trồng được.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 84 (trang in 74)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Rừng thông Lang Biang",
+   "nam": 1926,
+   "trich_goc": "La zone forestière du Lang-biang couvre une superficie d'au moins 100.000 hectares.",
+   "dien_giai": "Vùng rừng Lang Biang rộng ít nhất 100.000 ha: thông ba lá, dầu, dẻ…; có cây nắp ấm ăn mồi, dương xỉ khổng lồ, lan lớn.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 84 (trang in 74)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Khí hậu — ngủ không cần mùng",
+   "nam": 1926,
+   "trich_goc": "L'absence de moustiques permet enfin de dormir sans moustiquaire.",
+   "dien_giai": "Ở Lang Biang không có muỗi nên ngủ khỏi giăng mùng; mùa mưa ở đây lệch với mùa bão ngoài biển; sách dẫn lời bác sĩ Reboul (1910) khen mùa xuân là mùa đẹp nhất.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 87 (trang in 78)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Langbian Palace — ảnh 1926",
+   "nam": 1926,
+   "trich_goc": "DALAT. Le Palace-Hôtel.",
+   "dien_giai": "Sách in ảnh khách sạn Palace (chú thích 'Le Palace-Hôtel') — năm 1926 Palace đã đứng.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 77",
+   "do_chac": "cao"
+  }
+ ]
+}

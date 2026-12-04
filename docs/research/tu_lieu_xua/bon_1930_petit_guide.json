@@ -1,0 +1,254 @@
+{
+ "tai_lieu": {
+  "ten": "Petit guide illustré de Dalat, Indochine française",
+  "tac_gia": "André Bon",
+  "nam": 1930,
+  "link": null,
+  "ban_quyen": "Gallica (BnF): dùng không thương mại tự do, ghi 'Source gallica.bnf.fr / Bibliothèque nationale de France'; dùng thương mại phải xin phép BnF. Tác giả André Bon chưa rõ năm mất → chỉ trích ngắn.",
+  "ngay_kiem": "2026-12-04",
+  "cach_doc": "Bản PDF anh Kha tải từ Gallica 04/12/2026 (tệp 5a7e84c4-f1n67.pdf, 69 trang, Imprimerie d'Extrême-Orient, Hà Nội). PDF không ghi mã ark nên 'trang' ghi số trang PDF. Bỏ giá tiền (thuê nhà, vé tàu), chuyện săn bắn. Có chữ 'moï' trong sách (chữ miệt thị thời đó) — không chép vào lời kể.",
+  "ghi_chu": "Sách viết năm 1930 (golf 'mở tháng 2/1931', đường Blao 'mở 1932', lycée 'đủ cấp năm 1934' đều ở thì tương lai)."
+ },
+ "du_kien": [
+  {
+   "noi": "Cao nguyên Lang Biang — buổi tìm đất",
+   "nam": 1897,
+   "trich_goc": "le docteur YERSIN lui signalait aussitôt le plateau du Langbian. Deux missions topographiques partaient sur le champ",
+   "dien_giai": "Năm 1897, khi Toàn quyền Doumer hỏi chỗ lập nơi nghỉ dưỡng, bác sĩ Yersin chỉ ngay cao nguyên Lang Biang; hai đoàn đo đạc (Thouard và Garnier) lên đường, một đoàn tính đường sắt, một đoàn tính đường xe.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 29",
+   "do_chac": "vừa — sách ghi tên đoàn 'THOUARS' (in sai Thouard); 1897 là năm Yersin đề nghị với Doumer, không phải năm Yersin tìm ra cao nguyên (1893)"
+  },
+  {
+   "noi": "Đà Lạt thuở đầu",
+   "nam": 1899,
+   "trich_goc": "Pas une piste, pas une maison n'existait alors à la place de ce qui devait devenir Dalat.",
+   "dien_giai": "Lúc đó chỗ sau này là Đà Lạt chưa có lấy một lối mòn, một mái nhà. Toàn quyền Doumer lên thăm năm 1899, cho dựng ngay vài nhà gỗ; Doumer đi rồi thì việc ngưng, trạm nghỉ 'ngủ' một thời gian dài tới khi Sarraut sang (1911).",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 29",
+   "do_chac": "vừa (sách hướng dẫn viết lại, không phải giấy tờ gốc)"
+  },
+  {
+   "noi": "Đà Lạt — khách nghỉ mát đầu tiên",
+   "nam": 1915,
+   "trich_goc": "Le premier afflux d'Européens en villégiature eut lieu en 1915.",
+   "dien_giai": "Đợt người Âu lên nghỉ mát đông đầu tiên là năm 1915: nhiều người kẹt lại Đông Dương vì chiến tranh bên châu Âu, lên Đà Lạt tìm chỗ hồi sức.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 31 (trang in 7)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Langbian Palace",
+   "nam": null,
+   "trich_goc": "A cette même époque, M. ROUME décida la construction d'un hôtel qui devint le Langbian-Palace.",
+   "dien_giai": "Cũng thời đó (quanh 1915–1916), Toàn quyền Roume quyết xây một khách sạn, về sau thành Langbian Palace.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 31 (trang in 7)",
+   "do_chac": "vừa — khớp khởi công ~1916 (soat_nam_lech.md)"
+  },
+  {
+   "noi": "Đồ án Hébrard",
+   "nam": 1922,
+   "trich_goc": "M. LONG confia en 1922 à l'urbaniste HEBRARD … la confection du plan général de Dalat",
+   "dien_giai": "Năm 1922 Toàn quyền Long giao cho kiến trúc sư Hébrard vẽ đồ án chung của Đà Lạt; các Résident-maire (công sứ kiêm thị trưởng) Garnier, L'Helgoualc'h, Chassaing, Darles theo đồ án đó 'không chặt nhưng chăm chú'.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 31 (trang in 7)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Các Résident-maire Đà Lạt tới 1930",
+   "nam": null,
+   "trich_goc": "tous les Rési- dents maires de Dalat : MM. GARNIER, L'HELGOUALC'H, CHASSAING et DARLES",
+   "dien_giai": "Bốn người làm công sứ kiêm thị trưởng Đà Lạt tới năm 1930: Garnier, L'Helgoualc'h, Chassaing, Darles — xác nhận ông Chassaing là quan cai quản Đà Lạt (kho trước chỉ có tên này ở báo Thanh Niên). Bản đồ 1947 có Rue Chassaing, Rue L'Helgouach, Rue du Résident Darles, Rue Léon Garnier.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 31 (trang in 7)",
+   "do_chac": "cao về danh sách; sách không ghi năm từng người"
+  },
+  {
+   "noi": "Khí hậu Đà Lạt",
+   "nam": null,
+   "trich_goc": "Le thermomètre est descendu, depuis 1900, 3 fois au-dessous de zéro",
+   "dien_giai": "Đà Lạt cao 1.500 m, cách biển 80 km; từ năm 1900 tới lúc in sách, nhiệt kế mới xuống dưới 0 độ ba lần. Mùa khô tháng 11–3: đêm 6°, ngày 22°.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 33",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Nhà gỗ đầu tiên của Đà Lạt",
+   "nam": null,
+   "trich_goc": "certains chalets en bois, de vingt ans d'existence en témoignent",
+   "dien_giai": "Bão ở Đà Lạt không dữ như ngoài biển: có những nhà gỗ đã đứng hai chục năm làm chứng. Khoảng 150 ngày mưa một năm.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 34 (trang in 10)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Khách sạn Đà Lạt 1930",
+   "nam": 1930,
+   "trich_goc": "Il y a quatre hôtels à Dalat — Le Langbian-Palace … (30 chambres avec salle de bains). Le grand Hôtel du Parc : 70 chambres.",
+   "dien_giai": "Năm 1930 Đà Lạt có bốn khách sạn: Langbian Palace (khách sạn sang, có jazz, chiếu bóng, 30 phòng có buồng tắm) và Grand Hôtel du Parc 70 phòng.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 37 (trang in 13)",
+   "do_chac": "vừa — sách viết năm 1930, Du Parc lúc đó có thể mới xây xong một phần"
+  },
+  {
+   "noi": "Khách sạn Desanti",
+   "nam": 1930,
+   "trich_goc": "L'Hôtel Desanti formé des petits pavillons isolés sur les bords du lac.",
+   "dien_giai": "Khách sạn Desanti gồm những căn nhà nhỏ đứng riêng bên bờ hồ.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 37 (trang in 13)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Khách sạn An Nam (Hôtel d'Annam)",
+   "nam": 1930,
+   "trich_goc": "l'Hôtel d'Annam où se réunit l'élite de la Société indigène : 25 chambres",
+   "dien_giai": "Khách sạn An Nam, nơi giới thượng lưu người Việt tụ họp, có 25 phòng (năm 1930).",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 37 (trang in 13)",
+   "do_chac": "vừa — khớp số 25 trong chuyện xua6-khach-san-annam (sách 1938 ghi 12)"
+  },
+  {
+   "noi": "Sữa, rau, hoa Đà Lạt",
+   "nam": 1930,
+   "trich_goc": "Le lait est fourni soit par la Station Municipale de Dankia, soit par la ferme modèle du Camly qui produit également du beurre.",
+   "dien_giai": "Sữa ở Đà Lạt lấy từ trạm của thành phố ở Đankia hoặc trại kiểu mẫu Cam Ly (trại này làm cả bơ); chợ đầy rau trái tươi; cẩm chướng và hoa hồng làm người Âu tưởng như về quê.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 37 (trang in 13)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Trường Lycée Đà Lạt (Petit Lycée)",
+   "nam": 1930,
+   "trich_goc": "Sous l'heureuse impul- sion des Gouverneurs Généraux VARENNE et PASQUIER, fut construit à Dalat un Lycée",
+   "dien_giai": "Nhờ hai Toàn quyền Varenne và Pasquier, Đà Lạt có một trường trung học (ảnh chú thích 'Le Petit Lycée'); năm 1930 đã dạy từ lớp 10e tới 4e, dự tính đủ cấp năm 1934; chỉ nhận con người Âu. Số học trò tăng từ tháng 10/1927 tới 10/1930 (biểu đồ).",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 38 (trang in 14)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Trường mẫu giáo Sainte-Enfance (Saint-Paul de Chartres)",
+   "nam": 1930,
+   "trich_goc": "une Ecole enfantine « La Sainte Enfance » dirigée par les Soeurs de Saint-Paul de Chartres (catholique) 30 élèves",
+   "dien_giai": "Trẻ nhỏ có trường mẫu giáo 'La Sainte Enfance' do các sơ dòng Saint-Paul de Chartres trông, 30 học trò.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 40 (trang in 16)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Nhà thương Đà Lạt",
+   "nam": 1930,
+   "trich_goc": "Il y a à Dalat, un médecin français, un hôpital de 14 cham- bres et une maternité.",
+   "dien_giai": "Năm 1930 Đà Lạt có một bác sĩ Pháp, một nhà thương 14 phòng và một nhà hộ sinh.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 40 (trang in 16)",
+   "do_chac": "vừa — lệch với tin 8/1932 'khánh thành bệnh viện người Âu 14 phòng' (xua6-nha-thuong-nha-cong-su); có thể sách viết theo nhà thương đang xây"
+  },
+  {
+   "noi": "Nhà thờ, nhà nguyện Tin Lành",
+   "nam": 1930,
+   "trich_goc": "Le culte catholique est assuré à l'Eglise de Dalat (prêtre européen). Il y a également un oratoire évangélique (pasteur américain).",
+   "dien_giai": "Đạo Công giáo có nhà thờ Đà Lạt (linh mục người Âu); còn có một nhà nguyện Tin Lành do mục sư người Mỹ coi.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 40 (trang in 16)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Đường sắt răng cưa — tàu chỉ tới Arbre-Broyé",
+   "nam": 1930,
+   "trich_goc": "Saigon … Arbre-Broyé … Dalat — Trains … Auto",
+   "dien_giai": "Bảng giờ tàu trong sách: tàu Sài Gòn lên tới ga Arbre-Broyé (Cầu Đất) rồi đổi sang ô tô vào Đà Lạt (Arbre-Broyé đi 20 giờ, tới Đà Lạt 21 giờ). Tức năm 1930 tàu chưa vào tới Đà Lạt.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 59",
+   "do_chac": "cao (bảng giờ); khớp tàu tới Đà Lạt 12/1932"
+  },
+  {
+   "noi": "Đường Sài Gòn – Đà Lạt qua Blao",
+   "nam": null,
+   "trich_goc": "Saigon — Dalat par Blao (290 kilomètres), (ouverture en 1932)",
+   "dien_giai": "Đường ô tô Sài Gòn – Đà Lạt qua đèo Bảo Lộc dài 290 km, dự tính mở năm 1932; từ Di Linh lên Đà Lạt 78 km, qua Phi Nôm, K'Long rồi leo dốc giữa rừng thông.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 42 (trang in 18)",
+   "do_chac": "vừa (dự tính lúc viết)"
+  },
+  {
+   "noi": "Bellevue và đường Arbre-Broyé",
+   "nam": null,
+   "trich_goc": "Bellevue … est une halte recommandée aux cardiaques … L'Hôtel Beau Séjour dans un décor agreste",
+   "dien_giai": "Bellevue (Eo Gió) mát dịu, nên dừng nghỉ cho người đau tim khỏi đổi độ cao đột ngột; có khách sạn Beau Séjour. Qua Dran rẽ phải lên đường Arbre-Broyé, qua đồn điền chè Entrerays của Cultures tropicales, le Bosquet, la Boule; Phan Rang – Đà Lạt 122 km.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 46",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Thác Cam Ly",
+   "nam": null,
+   "trich_goc": "La chute du Camly à 3 km. 500 du Palace par une route automobile; très jolie cascade, sentiers et kiosques pour pique-nique.",
+   "dien_giai": "Thác Cam Ly cách Palace 3,5 km, có đường ô tô; thác rất đẹp, có lối mòn và chòi nghỉ để ăn ngoài trời.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 47 (trang in 23)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Arboretum — rừng dạo quanh Cam Ly",
+   "nam": null,
+   "trich_goc": "l'arboretum, forêt délicieuse dont les sous-bois rappellent ceux de la forêt de Fontainebleau",
+   "dien_giai": "Các đường dạo vòng số 1 (3 km), 2 và 3 (7 và 11 km) đi bộ hay cưỡi ngựa, xuyên qua khu rừng trồng (arboretum) giống rừng Fontainebleau, có ghế, chòi nghỉ, chỗ 'Robinson'.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 47 (trang in 23)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Trại kiểu mẫu Cam Ly — mộ ông O'Neill",
+   "nam": 1928,
+   "trich_goc": "La ferme modèle du Camly … fut fondée en 1920 par M. O'NEILL qui mourut à la tâche en 1928 ; sa tombe se trouve dans une presqu'île au bord d'un lac",
+   "dien_giai": "Trại kiểu mẫu Cam Ly cách thác 500 m, qua khỏi cầu; ông O'Neill lập năm 1920, mất năm 1928 khi đang làm; mộ ông trên một bán đảo nhỏ bên một cái hồ nước lặng.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 48 (trang in 24)",
+   "do_chac": "vừa — 'lập 1920' khác giấy phép đất 11/1922 và quyền lấy nước 1924 (có thể là năm bắt đầu)"
+  },
+  {
+   "noi": "Vòng săn (Tour de chasse)",
+   "nam": null,
+   "trich_goc": "Le tour de chasse constitue une agréable promenade de 4,5 kilomètres en automobile dans un vaste parc forestier",
+   "dien_giai": "'Tour de chasse' là vòng ô tô 4,5 km trong một khu rừng lớn, gặp nhiều đàn hươu nai nửa thuần đã quen tiếng xe (bản đồ 1942 có 'Route du Tour de Chasse' phía đông bắc).",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 48 (trang in 24)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Leo núi Lang Biang (các 'Pic')",
+   "nam": null,
+   "trich_goc": "on escalade 4 pics d'où l'on voit des panoramas immenses, on atteint enfin le 5e et dernier pic, 2.200 mètres d'altitude",
+   "dien_giai": "Leo núi mất trọn ngày: đi ô tô tới cây số 10,5 đường Đà Lạt – Đankia, cưỡi ngựa hoặc đi bộ tới chòi thứ hai, rồi đi bộ theo sống núi qua bốn đỉnh tới đỉnh thứ năm cao 2.200 m (đỗ quyên, lan). Nên đi mùa khô.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 48 (trang in 24)",
+   "do_chac": "vừa (độ cao theo sách)"
+  },
+  {
+   "noi": "Trạm Đankia",
+   "nam": null,
+   "trich_goc": "Dankia à 14 kilomètres de Dalat-Station d'élevage de bovidés et d'ovidés — c est cette station qui ravitaille en lait la ville de Dalat",
+   "dien_giai": "Đankia cách Đà Lạt 14 km, trạm nuôi bò, cừu giống Âu và Á; trạm này cấp sữa cho Đà Lạt.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 48 (trang in 24)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Thác Ankroët",
+   "nam": null,
+   "trich_goc": "La chute d'Ankroët se trouve à 5 km. en aval de Dankia … c'est une chute impressionnante de 18 mètres de hauteur.",
+   "dien_giai": "Thác Ankroët cách Đankia 5 km xuôi dòng, đường ô tô đi được mùa khô; thác do sông Đồng Nai tạo, cao 18 m; quanh thác có lan rừng rất đẹp.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 50",
+   "do_chac": "vừa — Madrolle 1926 ghi 15 m"
+  },
+  {
+   "noi": "Thác Prenn",
+   "nam": null,
+   "trich_goc": "Sur la route de Djiring, se trouve à 12 km. de Dalat la cascade de Prenn, immédiatement au bord de la route.",
+   "dien_giai": "Trên đường đi Di Linh, cách Đà Lạt 12 km có thác Prenn sát mép đường; đi bộ được theo con đường đang làm.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 50",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Sân golf Đà Lạt (Đồi Cù)",
+   "nam": 1931,
+   "trich_goc": "Le golf en construction comprendra 18 trous (parcours remarquable). Ouverture en Février 1931",
+   "dien_giai": "Sân golf đang làm, sẽ có 18 lỗ, dự tính mở tháng 2/1931.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 57",
+   "do_chac": "vừa (dự tính lúc viết; báo 1933 nói sân 'làm được ba năm')"
+  },
+  {
+   "noi": "La Grenouillère (Thủy Tạ)",
+   "nam": 1930,
+   "trich_goc": "Les fervents du plongeon et de la natation pourront prendre leurs ébats « à la Grenouillère » durant la saison de Mars à Août",
+   "dien_giai": "Người mê bơi, nhảy cầu ra 'la Grenouillère' từ tháng 3 tới tháng 8, nước 20–23 độ; ảnh chú thích 'Quelques plongeurs à la grenouillère'. → Chỗ bơi Grenouillère đã có từ năm 1930, trước trận lũ 1932.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 57",
+   "do_chac": "cao (có từ 1930); chưa rõ trước lũ có nằm đúng chỗ Thủy Tạ không"
+  },
+  {
+   "noi": "Hồ Đà Lạt — quần vợt, chèo thuyền",
+   "nam": 1930,
+   "trich_goc": "Des yoles à 2 rameurs permettent de filer à grande allure sur le lac (longueur du lac : 2 kilomètres, largeur 300 m.)",
+   "dien_giai": "Có thuyền hai tay chèo đua trên hồ (hồ dài 2 km, rộng 300 m); có 4 sân quần vợt 'bên bờ Lac des Cygnes' (hồ Thiên Nga — chưa rõ là tên gọi hồ lớn hay một hồ nhỏ khác; sách có ảnh chú thích 'Lac de Dalat' và 'Cygnes'); có sân đá banh.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 57",
+   "do_chac": "vừa"
+  }
+ ]
+}

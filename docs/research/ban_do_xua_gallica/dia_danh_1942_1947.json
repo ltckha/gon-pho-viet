@@ -1,0 +1,249 @@
+{
+ "ban_do_A": {
+  "ten": "DALAT 1:10.000, Service géographique de l'Indochine, 1947 (đo 1946)",
+  "tep": "dalat_1947_sgi_10000.jpg",
+  "dia_danh": [
+   {
+    "ten_tren_ban_do": "Château Bourgery",
+    "cho_tren_ban_do": "trên đồi cao ~1.543 m (số độ cao in cạnh tên), ngay phía đông 'Monastère des Bénédictins' và 'Chapelle'; nằm giữa đường chính đi Trại Mát (nay Hùng Vương) và vùng Trại Hầm",
+    "nay": "Dinh I (Trần Quang Diệu – Hùng Vương). Nhà nguyện Biển Đức cũ (nay cơ sở Đại học Kiến trúc, giữa Trần Quang Diệu và Hùng Vương) nằm ngay phía tây — đúng thế đứng Dinh I hôm nay; bảng tên đường cùng tờ có 'Avenue Bourgery' (nay Trần Quang Diệu)",
+    "do_chac": "cao"
+   },
+   {
+    "ten_tren_ban_do": "Monastère des Bénédictins · Chapelle",
+    "cho_tren_ban_do": "phía tây Château Bourgery",
+    "nay": "Nhà nguyện Biển Đức cũ (tu viện Franciscaines sau 1954), nay khu Đại học Kiến trúc TP.HCM ở Đà Lạt",
+    "do_chac": "cao"
+   },
+   {
+    "ten_tren_ban_do": "Trại Mát (Tây Hồ)",
+    "cho_tren_ban_do": "góc đông, cuối đường chính",
+    "nay": "Trại Mát hôm nay",
+    "do_chac": "cao"
+   },
+   {
+    "ten_tren_ban_do": "Trại Hầm (Đa Lợi)",
+    "cho_tren_ban_do": "phía nam Château Bourgery",
+    "nay": "vùng Trại Hầm – Đa Lợi (đầu Hoàng Hoa Thám, Hùng Vương)",
+    "do_chac": "cao"
+   },
+   {
+    "ten_tren_ban_do": "Hurlevent",
+    "cho_tren_ban_do": "rìa đông nam",
+    "nay": "chưa rõ (tên một biệt thự / khu?)",
+    "do_chac": "thấp"
+   },
+   {
+    "ten_tren_ban_do": "Cité Saint-Benoît · Lac Saint-Benoît · Marché",
+    "cho_tren_ban_do": "đông bắc hồ lớn, bên phải 'Camp Militaire'",
+    "nay": "khu Mê Linh: hồ Saint-Benoît = hồ Mê Linh (đã lấp); có chợ nhỏ trong cư xá",
+    "do_chac": "cao"
+   },
+   {
+    "ten_tren_ban_do": "Camp Militaire",
+    "cho_tren_ban_do": "phía tây Cité Saint-Benoît",
+    "nay": "khu quân sự cũ phía đông bắc (chưa đối chiếu tên nay)",
+    "do_chac": "vừa"
+   },
+   {
+    "ten_tren_ban_do": "Ferme F…raut (đọc mờ)",
+    "cho_tren_ban_do": "sát bờ tây hồ Saint-Benoît",
+    "nay": "chưa rõ; bản đồ 1942 có 'Ferme Faraut' nhưng ở phía nam — có thể là hai chỗ khác",
+    "do_chac": "thấp"
+   },
+   {
+    "ten_tren_ban_do": "Lac des Soupirs (có đập) · Usine des Eaux · Cimetière",
+    "cho_tren_ban_do": "rìa đông bắc, dưới hồ là nhà máy nước",
+    "nay": "Hồ Than Thở và nhà máy nước hồ Than Thở",
+    "do_chac": "cao"
+   },
+   {
+    "ten_tren_ban_do": "Camp Robert — École des Enfants de Troupe",
+    "cho_tren_ban_do": "phía bắc đầu hồ lớn, bên kia suối Cam Ly",
+    "nay": "đồi Trường Đại học Đà Lạt (Phù Đổng Thiên Vương): tên Camp Robert đã có từ thời Pháp (1946–47)",
+    "do_chac": "cao"
+   },
+   {
+    "ten_tren_ban_do": "Lycée Yersin · Sᵗ Géographique",
+    "cho_tren_ban_do": "phía đông hồ lớn",
+    "nay": "Trường Cao đẳng Sư phạm (Lycée Yersin cũ); Sở Địa dư Đông Dương (chưa đối chiếu chỗ nay)",
+    "do_chac": "cao (Lycée) / thấp (Sở Địa dư)"
+   },
+   {
+    "ten_tren_ban_do": "Gare",
+    "cho_tren_ban_do": "đông nam đầu hồ",
+    "nay": "Ga Đà Lạt",
+    "do_chac": "cao"
+   },
+   {
+    "ten_tren_ban_do": "Grand Lac · La Grenouillère · Barrage · Stade · Golf · Cercle",
+    "cho_tren_ban_do": "hồ giữa phố; 'La Grenouillère' là vòng tròn nhỏ sát bờ nam, ngay trên chữ 'Hôtel du Lang Bian'",
+    "nay": "Hồ Xuân Hương; Grenouillère = đảo Thủy Tạ; Barrage = đập đầu hồ (Cầu Ông Đạo); Golf = Đồi Cù",
+    "do_chac": "cao"
+   },
+   {
+    "ten_tren_ban_do": "Hôtel du Lang Bian · Hôtel du Parc · Hôtel du Lac · Villa du Gouverneur de Cochinchine · Mairie · PTT · Gendarmerie · Église · Sœurs de St-Paul de Chartres",
+    "cho_tren_ban_do": "bờ nam hồ, quanh trục Docteur Yersin",
+    "nay": "Dalat Palace, Du Parc, nhà thờ Con Gà, trường Nazareth (St-Paul)",
+    "do_chac": "cao"
+   },
+   {
+    "ten_tren_ban_do": "Résidence du Haut-Commissaire",
+    "cho_tren_ban_do": "đồi phía đông nam Palace",
+    "nay": "Dinh II (Trần Hưng Đạo)",
+    "do_chac": "cao"
+   },
+   {
+    "ten_tren_ban_do": "Marché · École · Prison · Eaux et Forêts · Travaux Publics · Garde Indochinoise · Cercle Annamite · Résidence de l'Administrateur-Maire · Temple · Pagode",
+    "cho_tren_ban_do": "bờ tây hồ, trên đồi",
+    "nay": "Khu Hòa Bình (chợ cũ), dinh Tỉnh trưởng / thị trưởng cũ, chùa, nhà tù cũ…",
+    "do_chac": "cao (chợ)"
+   },
+   {
+    "ten_tren_ban_do": "Hôpital Indochinois · Hôpital Européen · Abattoir · Cᵗ Électrique",
+    "cho_tren_ban_do": "phía tây chợ",
+    "nay": "vùng Bệnh viện Lâm Đồng (Phạm Ngọc Thạch) — nhà thương có hai khu Âu / Việt; lò sát sinh và nhà máy điện bên suối Cam Ly",
+    "do_chac": "vừa"
+   },
+   {
+    "ten_tren_ban_do": "Ấp Đa Thành · Ấp Nghệ Tĩnh · Ấp Hà Đông",
+    "cho_tren_ban_do": "phía bắc chợ, hai bên đường Đankia",
+    "nay": "Đa Thành; làng hoa Hà Đông; Nghệ Tĩnh",
+    "do_chac": "cao"
+   },
+   {
+    "ten_tren_ban_do": "Cité des Pics · Lac … (đọc mờ 'Đa Th…')",
+    "cho_tren_ban_do": "bắc Ấp Hà Đông, một hồ nhỏ có đập",
+    "nay": "khu quanh ấp Đa Thiện (chưa chắc tên hồ)",
+    "do_chac": "thấp"
+   },
+   {
+    "ten_tren_ban_do": "Le Pic Thouard",
+    "cho_tren_ban_do": "góc tây bắc",
+    "nay": "đồi Thouard (mamelon Thouard trong sách 1926)",
+    "do_chac": "vừa"
+   },
+   {
+    "ten_tren_ban_do": "Domaine du Cam Ly · Terrain d'Aviation · Ancien Barrage · Chutes de Cam Ly · Tombeau (đọc mờ)",
+    "cho_tren_ban_do": "phía tây, hai bên suối Cam Ly",
+    "nay": "trại Cam Ly (O'Neill) và sân bay Cam Ly; thác Cam Ly",
+    "do_chac": "cao"
+   },
+   {
+    "ten_tren_ban_do": "La Maison de Marie",
+    "cho_tren_ban_do": "tây bắc chợ",
+    "nay": "Domaine de Marie",
+    "do_chac": "cao"
+   },
+   {
+    "ten_tren_ban_do": "Cité Bellevue",
+    "cho_tren_ban_do": "tây chợ, gần nhà thương",
+    "nay": "Cư xá Bellevue (Lê Lai, Ana Mandara)",
+    "do_chac": "cao"
+   },
+   {
+    "ten_tren_ban_do": "Couvent des Oiseaux · Petit Lycée",
+    "cho_tren_ban_do": "tây nam",
+    "nay": "Couvent des Oiseaux (Huyền Trân Công Chúa) và Petit Lycée",
+    "do_chac": "cao"
+   },
+   {
+    "ten_tren_ban_do": "Xuân An · Tân Lạc · Bois d'Amour · Pic Robin · École des Frères … · Carrière · Cimetière Européen",
+    "cho_tren_ban_do": "phía nam",
+    "nay": "ấp Xuân An, Tân Lạc; rừng Ái Ân; đồi Robin; 'École des Frères' (đọc mờ; chưa đối chiếu)",
+    "do_chac": "vừa"
+   },
+   {
+    "ten_tren_ban_do": "Fours à charbon",
+    "cho_tren_ban_do": "góc tây nam",
+    "nay": "lò than",
+    "do_chac": "vừa"
+   }
+  ]
+ },
+ "ban_do_B": {
+  "ten": "Itinéraires touristiques autour de Dalat, 1:34.000, 1942",
+  "tep": "itineraires_touristiques_dalat_1942.jpg",
+  "dia_danh": [
+   {
+    "ten_tren_ban_do": "Ferme du Camly · Terrain d'aviation · Arbre typique · Tombeau impérial · Point de vue · Chutes",
+    "cho_tren_ban_do": "phía tây phố, quanh suối Cam Ly",
+    "nay": "trại Cam Ly, sân bay Cam Ly; 'Tombeau impérial' trên đồi trên thác — nhiều phần là lăng Nguyễn Hữu Hào (Long Mỹ Quận công, cha vợ vua Bảo Đại, an táng 1937)",
+    "do_chac": "vừa"
+   },
+   {
+    "ten_tren_ban_do": "Arboretum · Gradins · Chemin des Collines · Chemin n°1, n°2 · Cul de Sac · Les Oiseaux · Point de vue",
+    "cho_tren_ban_do": "tây nam phố",
+    "nay": "rừng dạo chơi quanh thác Cam Ly – Couvent des Oiseaux (các 'chemin circulaire' 3, 7, 11 km)",
+    "do_chac": "vừa"
+   },
+   {
+    "ten_tren_ban_do": "Villa impériale · Bois d'amour",
+    "cho_tren_ban_do": "phía nam phố, Villa impériale nằm cạnh rừng Bois d'amour",
+    "nay": "Dinh III (Triệu Việt Vương) giữa rừng Ái Ân",
+    "do_chac": "cao"
+   },
+   {
+    "ten_tren_ban_do": "Ferme Grillet · Chute",
+    "cho_tren_ban_do": "nam phố, trên đường Prenn cũ",
+    "nay": "trại sữa Savoisienne của bà Grillet (1933)",
+    "do_chac": "cao"
+   },
+   {
+    "ten_tren_ban_do": "Ferme Faraut · Cascades · Rapides · Da Tria",
+    "cho_tren_ban_do": "xa hơn về phía nam, trên Piste de Klong",
+    "nay": "vùng Datanla (Da Tria = suối Đạ Tam?); ông Faraut ở Đà Lạt (sách Bon 1930 gọi tới ông để đi săn cọp)",
+    "do_chac": "vừa"
+   },
+   {
+    "ten_tren_ban_do": "Piste de Prenn (Piétons) · Pont de Prenn · Chute · Route Djiring – Saigon",
+    "cho_tren_ban_do": "đèo Prenn cũ",
+    "nay": "thác Prenn, cầu Prenn; đường Prenn mới chưa vẽ (1942 mới đo tuyến)",
+    "do_chac": "cao"
+   },
+   {
+    "ten_tren_ban_do": "Lac des Soupirs · Lac St-Benoît · Camp Militaire · Enfants de Troupe · Lycée Yersin · Gare · Voie ferrée",
+    "cho_tren_ban_do": "đông bắc – đông",
+    "nay": "Hồ Than Thở đã có từ trước 1942; hồ Mê Linh; trường thiếu sinh quân (Đại học Đà Lạt)",
+    "do_chac": "cao"
+   },
+   {
+    "ten_tren_ban_do": "Route du Tour de Chasse · Bouverie n°1 · Bouverie n°2 · Kiosque",
+    "cho_tren_ban_do": "đông bắc, trong vòng ranh xanh",
+    "nay": "vòng 'Tour de chasse' 4,5 km (sách Bon 1930: hươu nai nửa thuần); hai trại bò",
+    "do_chac": "vừa"
+   },
+   {
+    "ten_tren_ban_do": "Pagode · Cimetière · Hôpital · Mairie · Marché · Église · Gouv' Général",
+    "cho_tren_ban_do": "trung tâm",
+    "nay": "một ngôi chùa (chưa đối chiếu), nghĩa địa, nhà thương, toà thị chính, chợ, nhà thờ, Dinh II",
+    "do_chac": "vừa"
+   },
+   {
+    "ten_tren_ban_do": "Route de Dankia · Village et Ferme de Dankia · Garage · B'Neur (làng) · Pin Thouard · Manline",
+    "cho_tren_ban_do": "tây bắc",
+    "nay": "Đankia, Lát; 'Manline' cùng tên 'Man-linh' trong sách Madrolle 1926 (chưa chắc là Mê Linh)",
+    "do_chac": "vừa"
+   },
+   {
+    "ten_tren_ban_do": "Chutes d'Ankroët et réseau de sentiers touristiques · Ankroët village · Piste d'Ankroët",
+    "cho_tren_ban_do": "tây bắc xa",
+    "nay": "thác Ankroët — năm 1942 chưa có hồ đập (đập làm 1942–44)",
+    "do_chac": "cao"
+   },
+   {
+    "ten_tren_ban_do": "Massif du Langbian · Refuge · Point de vue · Chemin des Pics (piétons et cavaliers)",
+    "cho_tren_ban_do": "bắc",
+    "nay": "núi Lang Biang; nhà nghỉ (refuge) trên núi",
+    "do_chac": "cao"
+   },
+   {
+    "ten_tren_ban_do": "Massif du Bo Roiss (?) · Massif du Mᵗ Nôl (?)",
+    "cho_tren_ban_do": "nam",
+    "nay": "dãy núi phía nam đèo Prenn (tên đọc mờ)",
+    "do_chac": "thấp"
+   }
+  ]
+ },
+ "ghi_chu": "Đọc bằng mắt từ ảnh phóng to (soát 04/12/2026). 'nay' là đối chiếu với kho (points_now.json, data/chuyen) theo thế đứng tương đối, không phải đo toạ độ. Từ 'moï' trên bản đồ là chữ miệt thị thời đó — không dùng khi kể."
+}

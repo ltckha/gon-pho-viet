@@ -27,17 +27,20 @@
   },
   {
    "nam": "khoảng 1940 (hoặc 1933–1937)",
-   "su_kien": "Xây biệt thự trên đồi thông cho Robert Clément Bourgery (tư liệu Pháp ghi Clément Bourgery), triệu phú người Pháp. Năm xây lệch: báo nay ghi khoảng 1940; tư liệu Pháp ghi có lẽ 1933–1937.",
+   "su_kien": "Xây biệt thự trên đồi thông cho Robert Clément Bourgery (tư liệu Pháp ghi Clément Bourgery), triệu phú người Pháp. Năm xây lệch: báo nay ghi khoảng 1940; tư liệu Pháp ghi có lẽ 1933–1937. Có báo Pháp năm 1931 đã nhắc một 'villa Bourgery' ở Đà Lạt có phòng khách lớn, đang được trang trí — chưa chắc là cùng toà dinh này.",
    "nguon": [
     "https://tuoitre.vn/dinh-i-va-nhung-thong-tin-sai-lech-20180926103022948.htm",
     "https://vi.wikipedia.org/wiki/Dinh_I",
     "https://www.vietnamplus.vn/lam-dong-thao-go-vuong-mac-dua-dinh-1-da-lat-tro-lai-hoat-dong-post1131535.vnp",
     "https://baophapluat.vn/giac-ngu-cua-dinh-1-post529034.html",
     "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=10",
-    "https://e.vnexpress.net/news/travel/places/da-lat-palace-of-vietnam-s-last-king-laden-with-history-3910666.html"
+    "https://e.vnexpress.net/news/travel/places/da-lat-palace-of-vietnam-s-last-king-laden-with-history-3910666.html",
+    "https://gallica.bnf.fr/ark:/12148/bpt6k61394221",
+    "https://gallica.bnf.fr/ark:/12148/bpt6k7400284r",
+    "https://gallica.bnf.fr/ark:/12148/bpt6k7401789v"
    ],
    "mot_nguon": false,
-   "ghi_chu": "VietnamPlus ghi 'xây dựng từ năm 1940', Báo Pháp luật ghi 'thập niên 1940'. Bảng thuyết minh cũ và website dinhbaodai.com ghi 1929 → Nguyễn Đắc Xuân nói là nhầm (Tuổi Trẻ 2018). Ghi cả hai (soát 03/12/2026): ghi chú của entreprises-coloniales.fr (theo Sunny Le Galloudec, PDF tr. 10) viết 'La villa aurait été construite de 1933 à 1937' theo bản vẽ của Léonard, Veysseyre và Kruze, khu rộng 18 ha; VnExpress International ghi 'khoảng năm 1933'. Báo La Dépêche d'Indochine 11/6/1942 nói chủ bỏ mười năm gây dựng điền trang. Tên: Tuổi Trẻ, VnExpress International, localvietnam ghi 'Robert Clément Bourgery'; tiểu sử của entreprises-coloniales.fr (PDF tr. 1) ghi 'Clément Bourgery', sinh 1872, kỹ sư, lập công ty điện Thiên Tân (Trung Quốc) — có thể Robert là tên đầu ít dùng, giữ tên đầy đủ như đa số nguồn. Bỏ chữ 'viên chức' (chỉ localvietnam ghi; báo xưa ghi kỹ sư, chủ công ty điện)."
+   "ghi_chu": "VietnamPlus ghi 'xây dựng từ năm 1940', Báo Pháp luật ghi 'thập niên 1940'. Bảng thuyết minh cũ và website dinhbaodai.com ghi 1929 → Nguyễn Đắc Xuân nói là nhầm (Tuổi Trẻ 2018). Ghi cả hai (soát 03/12/2026): ghi chú của entreprises-coloniales.fr (theo Sunny Le Galloudec, PDF tr. 10) viết 'La villa aurait été construite de 1933 à 1937' theo bản vẽ của Léonard, Veysseyre và Kruze, khu rộng 18 ha; VnExpress International ghi 'khoảng năm 1933'. Báo La Dépêche d'Indochine 11/6/1942 nói chủ bỏ mười năm gây dựng điền trang. Tên: Tuổi Trẻ, VnExpress International, localvietnam ghi 'Robert Clément Bourgery'; tiểu sử của entreprises-coloniales.fr (PDF tr. 1) ghi 'Clément Bourgery', sinh 1872, kỹ sư, lập công ty điện Thiên Tân (Trung Quốc) — có thể Robert là tên đầu ít dùng, giữ tên đầy đủ như đa số nguồn. Bỏ chữ 'viên chức' (chỉ localvietnam ghi; báo xưa ghi kỹ sư, chủ công ty điện). Soát lần 3 (04/12/2026, báo xưa tra bằng trình duyệt — tu_lieu_xua/trinh_duyet_baochi_gallica_2026_12_04.json): Bulletin administratif de l'Annam 1/12/1931 'Emplacement du poste: villa Bourgery, Dalat'; L'Impartial 14/12/1931 tranh 'Les Hespérides' của Albertini 'destinée à la décoration de la villa Bourgery à Dalat'; L'Impartial 16/3/1932 'grand salon de la villa Bourgery' → cuối 1931 đã có villa Bourgery đang được trang trí. Chưa xác nhận là cùng toà Dinh I nay; nếu đúng thì 1933–37 và ~1940 đều đáng ngờ (soat_nam_lech.md). Không đổi năm mốc."
   },
   {
    "nam": "1949 hoặc cuối 1951",
@@ -172,7 +175,7 @@
     "https://tuoitre.vn/dinh-i-va-nhung-thong-tin-sai-lech-20180926103022948.htm"
    ],
    "mot_nguon": true,
-   "ghi_chu": "Nhiều trang du lịch về sau (mia 07/2026: 'tổng hành dinh 1949–1954'; Kiến Thức: 'tổng hành dinh Hoàng triều cương thổ') vẫn kể theo cách cũ. Soát 03/12/2026: năm 1940 là lời Nguyễn Đắc Xuân qua Tuổi Trẻ; tư liệu Pháp (entreprises-coloniales.fr) ghi có lẽ 1933–1937 — vẫn muộn hơn 1929 của bảng cũ."
+   "ghi_chu": "Nhiều trang du lịch về sau (mia 07/2026: 'tổng hành dinh 1949–1954'; Kiến Thức: 'tổng hành dinh Hoàng triều cương thổ') vẫn kể theo cách cũ. Soát 03/12/2026: năm 1940 là lời Nguyễn Đắc Xuân qua Tuổi Trẻ; tư liệu Pháp (entreprises-coloniales.fr) ghi có lẽ 1933–1937 — vẫn muộn hơn 1929 của bảng cũ. Soát 04/12/2026: báo Pháp 12/1931 đã nhắc 'villa Bourgery' đang được trang trí — chưa chắc cùng toà (xem mốc năm xây)."
   },
   {
    "tieu_de": "Đường hầm trong dinh",

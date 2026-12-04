@@ -390,17 +390,20 @@
  {
   "so": 24,
   "nam": "1940",
-  "chi_tiet": "Khoảng năm 1940 (tư liệu Pháp ghi có lẽ 1933–1937), Robert Clément Bourgery, một triệu phú người Pháp, xây khu dinh thự trên đồi thông cao khoảng 1.550 m ở phía đông Đà Lạt. Khu này gồm một dinh lớn và hai biệt thự nhỏ, ban đầu gọi là Domaine Bourgery. Nhà nghiên cứu Nguyễn Đắc Xuân cho biết mốc \"xây năm 1929\" từng ghi trên bảng thuyết minh là sai; dinh này xây muộn nhất trong ba dinh lớn của Đà Lạt.",
+  "chi_tiet": "Khoảng năm 1940 (tư liệu Pháp ghi có lẽ 1933–1937), Robert Clément Bourgery, một triệu phú người Pháp, xây khu dinh thự trên đồi thông cao khoảng 1.550 m ở phía đông Đà Lạt. Khu này gồm một dinh lớn và hai biệt thự nhỏ, ban đầu gọi là Domaine Bourgery. Nhà nghiên cứu Nguyễn Đắc Xuân cho biết mốc \"xây năm 1929\" từng ghi trên bảng thuyết minh là sai; dinh này xây muộn nhất trong ba dinh lớn của Đà Lạt. Có báo Pháp năm 1931 đã nhắc một \"villa Bourgery\" ở Đà Lạt có phòng khách lớn, đang được trang trí, nhưng chưa chắc đó là cùng toà dinh này.",
   "nguon": [
    "https://tuoitre.vn/dinh-i-va-nhung-thong-tin-sai-lech-20180926103022948.htm",
    "https://vi.wikipedia.org/wiki/Dinh_I",
    "https://www.vietnamplus.vn/lam-dong-thao-go-vuong-mac-dua-dinh-1-da-lat-tro-lai-hoat-dong-post1131535.vnp",
    "https://baophapluat.vn/giac-ngu-cua-dinh-1-post529034.html",
-   "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=10"
+   "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=10",
+   "https://gallica.bnf.fr/ark:/12148/bpt6k61394221",
+   "https://gallica.bnf.fr/ark:/12148/bpt6k7400284r",
+   "https://gallica.bnf.fr/ark:/12148/bpt6k7401789v"
   ],
   "chua_chac": false,
   "khong_them": false,
-  "ghi_chu": "Soát 04/12/2026: năm xây chưa rõ (docs/research/soat_nam_lech.md) — thêm 1933–1937 theo entreprises-coloniales.fr; bỏ chữ \"viên chức\" (báo xưa ghi kỹ sư, chủ công ty điện)."
+  "ghi_chu": "Soát 04/12/2026: năm xây chưa rõ (docs/research/soat_nam_lech.md) — thêm 1933–1937 theo entreprises-coloniales.fr; bỏ chữ \"viên chức\" (báo xưa ghi kỹ sư, chủ công ty điện). Soát lần 3 (04/12/2026): báo 12/1931 – 3/1932 nhắc villa Bourgery (Bulletin administratif de l'Annam 1/12/1931; L'Impartial 14/12/1931, 16/3/1932) — chưa chắc cùng toà; nếu cùng toà thì 'xây muộn nhất trong ba dinh' cũng phải xem lại."
  },
  {
   "so": 24,

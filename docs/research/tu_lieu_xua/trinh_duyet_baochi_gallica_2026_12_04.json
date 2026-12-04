@@ -1,0 +1,139 @@
+{
+ "tai_lieu": {
+  "ten": "Báo xưa tra bằng trình duyệt thật: kho báo chí Thư viện Quốc gia Việt Nam (baochi.nlv.gov.vn) và Gallica (BnF) — chợ Đà Lạt 1934–1942, villa Bourgery 1931–1932, đập hồ – đường sắt – Du Parc 1932–1933, hồ Than Thở 1938",
+  "tac_gia": "Nhiều báo đương thời (Điện Tín, Tràng An báo, Sài Gòn, Công luận báo, Dân báo, L'Impartial) và công báo Pháp (Bulletin administratif de l'Annam, Rapport d'ensemble sur la situation du protectorat de l'Annam)",
+  "nam": "1931–1942",
+  "link": "https://baochi.nlv.gov.vn/",
+  "ban_quyen": "Báo, công báo 1931–1942: hết bản quyền. Chỉ trích ngắn, ghi nguồn, không lấy ảnh. Bỏ giá tiền (quảng cáo bán nhà).",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Một phiên khác tra bằng trình duyệt thật ngày 04/12/2026 (ghi chú Drive '2026-12-04_dalat_browser_sources.md'); máy của phiên này không mở được baochi.nlv.gov.vn và Gallica (Cloudflare) nên KHÔNG tự xem lại trang — câu trích chép đúng như ghi chú, độ chắc theo ghi chú. Chỗ ghi chú nói chưa đọc nội dung → 'chưa chắc'. Trang đọc Gallica (reader) bị Cloudflare chặn cả với trình duyệt; chỉ đọc được trang tóm tắt / đoạn trích. Dùng cho soát năm: docs/research/soat_nam_lech.md mục 'Soát lần 3'."
+ },
+ "du_kien": [
+  {
+   "noi": "Chợ Đà Lạt cũ (khu Hòa Bình) — dãy nhà gỗ quanh chợ",
+   "nam": 1935,
+   "trich_goc": "Ủy-ban Vệ-sanh đã quyết định rằng phải hủy-phá dãy nhà cất bằng cây gồm đến mấy chục nóc, ở quanh chợ Dalat",
+   "dien_giai": "Phiên nhóm ngày 20 (OCR in 'Jain', có lẽ Juin → 20/6/1935) Ủy ban Vệ sinh quyết phá mấy chục nóc nhà gỗ quanh chợ Đà Lạt để xây nhà mới rộng hơn; người thuê đất cất nhà gỗ 'vào khoảng 1927–1928'; báo xin Đốc lý Augier nghĩ lại. Đây là quyết định phá nhà quanh chợ, KHÔNG phải năm xây chợ gạch. Kho đã có chuyện bao-pho-cho-go-1935.json từ bài này.",
+   "trang": "Điện Tín số 207, 21/9/1935, tr. 1 · 'Mong nhà cầm quyền nghĩ lại: Việc hủy phá những nhà cũ ở chợ Đà Lạt'",
+   "do_chac": "cao (về quyết định phá nhà); tháng họp suy từ OCR 'Jain'",
+   "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19350921.2.1"
+  },
+  {
+   "noi": "Chợ Đà Lạt cũ (khu Hòa Bình)",
+   "nam": 1937,
+   "trich_goc": "Thuế chợ Dalat thâu nặng quá",
+   "dien_giai": "Giữa năm 1937 bạn hàng kêu thuế chợ Đà Lạt thu nặng — chợ đang họp năm 1937. Không cho biết chợ gạch xây năm nào.",
+   "trang": "Tràng An báo, 6/7/1937 (tựa bài)",
+   "do_chac": "cao (chợ đang họp 1937)",
+   "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370706.2.13"
+  },
+  {
+   "noi": "Nhà phố quanh chợ Đà Lạt",
+   "nam": 1934,
+   "trich_goc": "ở tại chợ Dalat",
+   "dien_giai": "Quảng cáo trang 8 rao một căn nhà 'ở tại chợ Dalat' — năm 1934 đã có nhà phố ngay chợ (bỏ giá tiền).",
+   "trang": "Sài Gòn, 20/8/1934, tr. 8 (quảng cáo)",
+   "do_chac": "vừa (quảng cáo)",
+   "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19340820.2.39.5"
+  },
+  {
+   "noi": "Nhà phố quanh chợ Đà Lạt",
+   "nam": 1937,
+   "trich_goc": "",
+   "dien_giai": "Rao villa / nhà phố gần chợ Đà Lạt (ghi chú không chép câu gốc).",
+   "trang": "Công luận báo, 10/4/1937 (quảng cáo)",
+   "do_chac": "vừa (quảng cáo; chưa có câu gốc)",
+   "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfY19370410.2.16.1"
+  },
+  {
+   "noi": "Nhà phố quanh chợ Đà Lạt",
+   "nam": 1942,
+   "trich_goc": "",
+   "dien_giai": "Rao 4 căn phố quanh chợ Đà Lạt (ghi chú không chép câu gốc).",
+   "trang": "Dân báo, 6/7/1942",
+   "do_chac": "vừa (quảng cáo; chưa có câu gốc)",
+   "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WMUH19420706.2.10"
+  },
+  {
+   "noi": "Chợ Đà Lạt cũ (khu Hòa Bình)",
+   "nam": 1937,
+   "trich_goc": "marché de Dalat",
+   "dien_giai": "Hai số Bulletin administratif de l'Annam 25/11/1937 (bpt6k96442180) và 02/12/1937 (bpt6k9644219d) có nhắc 'marché de Dalat' — chưa đọc nội dung (trang đọc Gallica bị chặn). Có thể là nghị định về chợ (thầu, khai thác, xây) — cần đọc để soát năm chợ gạch.",
+   "trang": "Bulletin administratif de l'Annam, 25/11/1937 và 02/12/1937 (chỉ thấy kết quả tìm kiếm)",
+   "do_chac": "chưa chắc (chưa xem trang)",
+   "link_trang": "https://gallica.bnf.fr/ark:/12148/bpt6k96442180"
+  },
+  {
+   "noi": "Chợ Đà Lạt cũ (khu Hòa Bình)",
+   "nam": 1932,
+   "trich_goc": "marché de Dalat",
+   "dien_giai": "Bulletin administratif de l'Annam 29/01/1932 có nhắc 'marché de Dalat' — chưa đọc nội dung (sau vụ cháy Chợ Cây 4/1931).",
+   "trang": "Bulletin administratif de l'Annam, 29/01/1932 (chỉ thấy kết quả tìm kiếm)",
+   "do_chac": "chưa chắc (chưa xem trang)",
+   "link_trang": "https://gallica.bnf.fr/ark:/12148/bpt6k6139426p"
+  },
+  {
+   "noi": "Villa Bourgery (có thể là Dinh I — chưa chắc cùng toà)",
+   "nam": 1931,
+   "trich_goc": "Emplacement du poste: villa Bourgery, Dalat",
+   "dien_giai": "Ngày 1/12/1931 công báo ghi một 'poste' (trạm, có lẽ trạm vô tuyến hay bưu cục mùa nghỉ) đặt tại villa Bourgery, Đà Lạt — cuối 1931 đã có một biệt thự mang tên Bourgery. Chưa xác nhận villa này là toà dinh nay (Dinh I).",
+   "trang": "Bulletin administratif de l'Annam, N° 21, 01/12/1931",
+   "do_chac": "vừa (chưa chắc cùng toà với Dinh I)",
+   "link_trang": "https://gallica.bnf.fr/ark:/12148/bpt6k61394221"
+  },
+  {
+   "noi": "Villa Bourgery (có thể là Dinh I — chưa chắc cùng toà)",
+   "nam": 1931,
+   "trich_goc": "Les Hespérides », destinée à la décoration de la villa Bourgery à Dalat",
+   "dien_giai": "Chú thích ảnh: bức tranh 'Les Hespérides' của ông Albertini vẽ để trang trí villa Bourgery ở Đà Lạt — tháng 12/1931 biệt thự đang được bày biện.",
+   "trang": "L'Impartial, N° 4390, 14/12/1931",
+   "do_chac": "vừa (chưa chắc cùng toà với Dinh I)",
+   "link_trang": "https://gallica.bnf.fr/ark:/12148/bpt6k7400284r"
+  },
+  {
+   "noi": "Villa Bourgery (có thể là Dinh I — chưa chắc cùng toà)",
+   "nam": 1932,
+   "trich_goc": "grand salon de la villa Bourgery",
+   "dien_giai": "Tháng 3/1932 báo nhắc 'phòng khách lớn của villa Bourgery' — biệt thự đã có phòng khách lớn được trang trí.",
+   "trang": "L'Impartial, N° 4463, 16/03/1932",
+   "do_chac": "vừa (chưa chắc cùng toà với Dinh I)",
+   "link_trang": "https://gallica.bnf.fr/ark:/12148/bpt6k7401789v"
+  },
+  {
+   "noi": "Hồ Xuân Hương — đập hồ",
+   "nam": 1932,
+   "trich_goc": "Le barrage de retenue du lac de Dalat, emporté par le typhon du 2 mai 1932, est en cours de reconstruction",
+   "dien_giai": "Báo cáo chính thức năm 1932–1933 (mục 'Voirie de Dalat'): đập chắn hồ Đà Lạt bị trận bão ngày 2/5/1932 cuốn đi, đang được xây lại. Báo Sài Gòn 7/5/1932 (kho đã có) ghi bão 'đêm mùng 3 rạng mùng 4' — lệch một ngày, có thể bão kéo dài nhiều ngày.",
+   "trang": "Rapport d'ensemble sur la situation du protectorat de l'Annam, 1932–1933, mục 'Voirie de Dalat'",
+   "do_chac": "cao",
+   "link_trang": "https://gallica.bnf.fr/ark:/12148/bpt6k5462509p"
+  },
+  {
+   "noi": "Ga Đà Lạt — đường sắt Krông Pha – Đà Lạt",
+   "nam": 1932,
+   "trich_goc": "une gare provisoire en bois",
+   "dien_giai": "Cùng báo cáo: đoạn đường sắt Krông Pha – Đà Lạt giao khai thác ngày 10/11/1932; ở Đà Lạt có 'một nhà ga tạm bằng gỗ' (ga bây giờ khánh thành 11/1938). Kho đang ghi tàu tới Đà Lạt 1/12/1932 (ec_duong_sat_langbiang) — 10/11 có thể là ngày giao, 1/12 ngày chạy khách; chưa rõ.",
+   "trang": "Rapport d'ensemble sur la situation du protectorat de l'Annam, 1932–1933 (chỉ đọc đoạn trích)",
+   "do_chac": "vừa (chỉ đọc đoạn trích)",
+   "link_trang": "https://gallica.bnf.fr/ark:/12148/bpt6k5462509p"
+  },
+  {
+   "noi": "Khách sạn Du Parc (Grand Hôtel du Parc)",
+   "nam": 1933,
+   "trich_goc": "",
+   "dien_giai": "Cùng báo cáo: trong năm 1932–1933 đã sửa sang xong Grand Hôtel du Parc (ghi chú không chép câu gốc). Khớp với tệp ec_hotel_du_parc (xây 1929–31, mở từng tầng 1934–36) ở chỗ khách sạn có từ trước 1934.",
+   "trang": "Rapport d'ensemble sur la situation du protectorat de l'Annam, 1932–1933 (chỉ đọc đoạn trích)",
+   "do_chac": "vừa (chỉ đọc đoạn trích)",
+   "link_trang": "https://gallica.bnf.fr/ark:/12148/bpt6k5462509p"
+  },
+  {
+   "noi": "Hồ Than Thở · Rừng Ái Ân (forêt des amours)",
+   "nam": 1938,
+   "trich_goc": "hồ than thở (le lac des soupirs)",
+   "dien_giai": "Lễ Phục sinh 1938 đoàn giáo viên đi chơi Đà Lạt, đi xe qua 'rừng tình' (forêt des amours), dọc 'hồ than thở (le lac des soupirs)'. Năm 1938 báo Việt đã gọi hồ là 'hồ than thở' — sớm hơn năm 1956 kho đang ghi là năm Việt hoá tên hồ (năm 1956 là đổi tên chính thức).",
+   "trang": "Điện Tín, 26/4/1938",
+   "do_chac": "cao (về tên gọi năm 1938)",
+   "link_trang": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19380426.2.18"
+  }
+ ]
+}

@@ -5407,7 +5407,7 @@
      },
      {
       "nam": "khoảng 1940 (hoặc 1933–1937)",
-      "su_kien": "Xây biệt thự trên đồi thông cho Robert Clément Bourgery (tư liệu Pháp ghi Clément Bourgery), triệu phú người Pháp. Năm xây lệch: báo nay ghi khoảng 1940; tư liệu Pháp ghi có lẽ 1933–1937.",
+      "su_kien": "Xây biệt thự trên đồi thông cho Robert Clément Bourgery (tư liệu Pháp ghi Clément Bourgery), triệu phú người Pháp. Năm xây lệch: báo nay ghi khoảng 1940; tư liệu Pháp ghi có lẽ 1933–1937. Có báo Pháp năm 1931 đã nhắc một 'villa Bourgery' ở Đà Lạt có phòng khách lớn, đang được trang trí — chưa chắc là cùng toà dinh này.",
       "nguon": [
        {
         "link": "https://tuoitre.vn/dinh-i-va-nhung-thong-tin-sai-lech-20180926103022948.htm",
@@ -5432,6 +5432,18 @@
        {
         "link": "https://e.vnexpress.net/news/travel/places/da-lat-palace-of-vietnam-s-last-king-laden-with-history-3910666.html",
         "trang": "e.vnexpress.net"
+       },
+       {
+        "link": "https://gallica.bnf.fr/ark:/12148/bpt6k61394221",
+        "trang": "gallica.bnf.fr"
+       },
+       {
+        "link": "https://gallica.bnf.fr/ark:/12148/bpt6k7400284r",
+        "trang": "gallica.bnf.fr"
+       },
+       {
+        "link": "https://gallica.bnf.fr/ark:/12148/bpt6k7401789v",
+        "trang": "gallica.bnf.fr"
        }
       ],
       "mot_nguon": false,
@@ -8409,6 +8421,10 @@
        {
         "link": "https://vietnamnet.vn/net-duyen-cac-ho-o-da-lat-34049.html",
         "trang": "vietnamnet.vn"
+       },
+       {
+        "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19380426.2.18",
+        "trang": "baochi.nlv.gov.vn"
        }
       ],
       "mot_nguon": false,
@@ -9229,6 +9245,10 @@
        {
         "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfY19320525.2.7",
         "trang": "baochi.nlv.gov.vn"
+       },
+       {
+        "link": "https://gallica.bnf.fr/ark:/12148/bpt6k5462509p",
+        "trang": "gallica.bnf.fr"
        },
        {
         "link": "https://vi.wikipedia.org/wiki/H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng_(h%E1%BB%93_n%C6%B0%E1%BB%9Bc)",
@@ -10429,6 +10449,22 @@
        }
       ],
       "mot_nguon": false,
+      "muc": "chac"
+     },
+     {
+      "nam": "1935",
+      "su_kien": "Giữa năm 1935 Ủy ban Vệ sinh thành phố quyết phá dãy mấy chục nóc nhà gỗ quanh chợ (nhà cất khoảng 1927–1928) để xây nhà mới rộng hơn; báo Điện Tín đăng lời xin Đốc lý nghĩ lại.",
+      "nguon": [
+       {
+        "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19350921.2.1",
+        "trang": "baochi.nlv.gov.vn"
+       },
+       {
+        "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19350921.1.1",
+        "trang": "baochi.nlv.gov.vn"
+       }
+      ],
+      "mot_nguon": true,
       "muc": "chac"
      },
      {

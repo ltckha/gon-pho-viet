@@ -1,0 +1,93 @@
+{
+ "tai_lieu": {
+  "ten": "Báo Nhân Dân 2/1/2000 \"Đà Lạt vươn tới tầm cao mới\" + Quyết định 158/1999/QĐ-TTg công nhận Đà Lạt là đô thị loại II",
+  "tac_gia": "Báo Nhân Dân (kho báo chí Thư viện Quốc gia Việt Nam); Thủ tướng Chính phủ (văn bản trên Thư viện Pháp luật)",
+  "nam": "1999–2000",
+  "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik20000102.2.16",
+  "ban_quyen": "Bài báo có chủ — chỉ trích ngắn. Văn bản quy phạm không có bản quyền.",
+  "ghi_chu": "Bài báo tiếng Việt đầu tiên viết ĐÚNG năm 2000 mà kho có (trước đó chỉ có nhật ký khách nước ngoài). Một phiên khác tra bằng trình duyệt thật ngày 04/12/2026 (ghi chú Drive '2026-12-04_dalat_browser_sources.md'); máy của phiên này không mở được baochi.nlv.gov.vn, còn thuvienphapluat.vn trả trang kiểm tra trình duyệt → câu trích và số liệu chép đúng như ghi chú, chưa tự xem lại. Bỏ số GDP (tiền). Số liệu chỉ một tờ báo → kể chuyện ghi 'báo Nhân Dân đầu năm 2000 ghi…'.",
+  "ngay_kiem": "2026-12-04"
+ },
+ "du_kien": [
+  {
+   "noi": "Đà Lạt (chung) — lên đô thị loại II",
+   "nam": 2000,
+   "trich_goc": "mừng đón năm mới 2000 và TP được nâng hạng lên TP loại 2",
+   "dien_giai": "Đầu năm 2000 Đà Lạt vừa đón năm mới vừa mừng được nâng lên thành phố loại 2 (đô thị loại II).",
+   "trang": "bài \"Đà Lạt vươn tới tầm cao mới\"",
+   "do_chac": "vừa (một tờ báo; khớp Quyết định 158/1999/QĐ-TTg)",
+   "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik20000102.2.16",
+   "bai": "Đà Lạt vươn tới tầm cao mới (Nhân Dân, 2/1/2000)"
+  },
+  {
+   "noi": "Đà Lạt (chung) — biệt thự",
+   "nam": 2000,
+   "trich_goc": "",
+   "dien_giai": "Báo ghi Đà Lạt có khoảng 2.500 biệt thự (ghi chú không chép câu gốc). Lệch với các số khác trong kho (>1.900 năm 2020 — ktvn_*; số biệt thự thời Pháp) — có thể đếm khác phạm vi.",
+   "trang": "bài \"Đà Lạt vươn tới tầm cao mới\"",
+   "do_chac": "vừa (một tờ báo; số liệu là số báo đưa, chưa đối chiếu nguồn thứ hai)",
+   "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik20000102.2.16",
+   "bai": "Đà Lạt vươn tới tầm cao mới (Nhân Dân, 2/1/2000)"
+  },
+  {
+   "noi": "Đà Lạt (chung) — dân số",
+   "nam": "1975–2000",
+   "trich_goc": "",
+   "dien_giai": "Báo ghi dân số Đà Lạt sau 1975 khoảng 85.000 người, tới năm 2000 đã gấp đôi.",
+   "trang": "bài \"Đà Lạt vươn tới tầm cao mới\"",
+   "do_chac": "vừa (một tờ báo; số liệu là số báo đưa, chưa đối chiếu nguồn thứ hai)",
+   "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik20000102.2.16",
+   "bai": "Đà Lạt vươn tới tầm cao mới (Nhân Dân, 2/1/2000)"
+  },
+  {
+   "noi": "Đà Lạt (chung) — khách du lịch",
+   "nam": "1976–1998",
+   "trich_goc": "",
+   "dien_giai": "Báo ghi khách tới Đà Lạt từ 20.000 lượt (1976) lên 425.000 lượt (1998). Wikipedia ghi ~710 nghìn lượt năm 2000 (wikipedia_trang_noi_1999_2001.json, chưa chắc) — hai số không chọi nhau (năm khác).",
+   "trang": "bài \"Đà Lạt vươn tới tầm cao mới\"",
+   "do_chac": "vừa (một tờ báo; số liệu là số báo đưa, chưa đối chiếu nguồn thứ hai)",
+   "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik20000102.2.16",
+   "bai": "Đà Lạt vươn tới tầm cao mới (Nhân Dân, 2/1/2000)"
+  },
+  {
+   "noi": "Vùng rau Đà Lạt",
+   "nam": "trước 2000",
+   "trich_goc": "",
+   "dien_giai": "Báo ghi sản lượng rau từ 40.000 lên 112.000 tấn mỗi năm (ghi chú không ghi năm gốc của số 40.000).",
+   "trang": "bài \"Đà Lạt vươn tới tầm cao mới\"",
+   "do_chac": "vừa (một tờ báo; số liệu là số báo đưa, chưa đối chiếu nguồn thứ hai)",
+   "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik20000102.2.16",
+   "bai": "Đà Lạt vươn tới tầm cao mới (Nhân Dân, 2/1/2000)"
+  },
+  {
+   "noi": "Nhà máy nước Suối Vàng",
+   "nam": 2000,
+   "trich_goc": "",
+   "dien_giai": "Báo ghi nhà máy nước Suối Vàng công suất 25.000 m³ mỗi ngày (ghi chú không ghi năm xây).",
+   "trang": "bài \"Đà Lạt vươn tới tầm cao mới\"",
+   "do_chac": "vừa (một tờ báo; số liệu là số báo đưa, chưa đối chiếu nguồn thứ hai)",
+   "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik20000102.2.16",
+   "bai": "Đà Lạt vươn tới tầm cao mới (Nhân Dân, 2/1/2000)"
+  },
+  {
+   "noi": "Cáp treo Tuyền Lâm – Đankia – Prenn (dự án)",
+   "nam": 2000,
+   "trich_goc": "",
+   "dien_giai": "Đầu năm 2000 thành phố kêu gọi đầu tư tuyến cáp treo Tuyền Lâm – Đankia – Prenn. Cáp treo làm thật về sau là đồi Robin – Trúc Lâm (khởi công 3/2/2002, chạy 1/2/2003 — tuoitre_2003_2017.json).",
+   "trang": "bài \"Đà Lạt vươn tới tầm cao mới\"",
+   "do_chac": "vừa (một tờ báo; số liệu là số báo đưa, chưa đối chiếu nguồn thứ hai)",
+   "link": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik20000102.2.16",
+   "bai": "Đà Lạt vươn tới tầm cao mới (Nhân Dân, 2/1/2000)"
+  },
+  {
+   "noi": "Đà Lạt (chung) — đô thị loại II",
+   "nam": 1999,
+   "trich_goc": "",
+   "dien_giai": "Năm 1999 Thủ tướng ra Quyết định 158/1999/QĐ-TTg công nhận Đà Lạt là đô thị loại II (tên theo ghi chú và đường dẫn trang; chưa tự xem trang vì bị chặn). Ngày ký chưa xem được → không ghi ngày. Năm 2009 lên loại I (QĐ 373/QĐ-TTg, van_ban_quy_hoach_2002_2009.json).",
+   "trang": "tên văn bản (theo đường dẫn)",
+   "do_chac": "chắc (tên văn bản); ngày ký chưa chắc — chưa xem trang",
+   "link": "https://thuvienphapluat.vn/van-ban/Xay-dung-Do-thi/Quyet-dinh-158-1999-QD-TTg-cong-nhan-Da-Lat-la-do-thi-loai-II/45502/noi-dung.aspx",
+   "bai": "Quyết định 158/1999/QĐ-TTg (Thư viện Pháp luật)"
+  }
+ ]
+}

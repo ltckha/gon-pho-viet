@@ -71,6 +71,16 @@
    "ghi_chu": "Người Đô Thị ghi 1934 (Louis-Georges-Anatole Pineau thiết kế); Thanh Niên, Wikipedia ghi 1937; VnExpress ghi 'sáu năm sau' vụ cháy. Soát 04/12/2026 (docs/research/soat_nam_lech.md): chưa có báo đương thời ghi năm khởi công / khánh thành chợ gạch. Thêm: Tuổi Trẻ 2017 ghi 1935; bài OpenEdition (Clément-Charpentier 2024, §26) ghi chợ cũ xây lại 1934–1935 theo đồ án Pineau 1933. Giữ \"1934 hoặc 1937\"."
   },
   {
+   "nam": "1935",
+   "su_kien": "Giữa năm 1935 Ủy ban Vệ sinh thành phố quyết phá dãy mấy chục nóc nhà gỗ quanh chợ (nhà cất khoảng 1927–1928) để xây nhà mới rộng hơn; báo Điện Tín đăng lời xin Đốc lý nghĩ lại.",
+   "nguon": [
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19350921.2.1",
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19350921.1.1"
+   ],
+   "mot_nguon": true,
+   "ghi_chu": "Điện Tín số 207, 21/9/1935, tr. 1: 'Ủy-ban Vệ-sanh đã quyết định rằng phải hủy-phá dãy nhà cất bằng cây gồm đến mấy chục nóc, ở quanh chợ Dalat'. Phiên nhóm ngày 20 (OCR 'Jain', có lẽ tháng 6). Đây là quyết định phá nhà quanh chợ, không phải năm xây chợ gạch (vẫn chưa rõ — soat_nam_lech.md lần 3). Chuyện kể: chuyen_pho/bao-pho-cho-go-1935.json. Thêm 04/12/2026."
+  },
+  {
    "nam": "1953",
    "su_kien": "Quảng trường Chợ (Place du Marché) đổi tên thành Khu Hòa Bình.",
    "nguon": [

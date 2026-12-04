@@ -41,3 +41,4 @@ Cập nhật: 04/12/2026. ☑ xong · ◐ đang làm · ☐ chưa.
 - ☑ Rà 30 điểm nay: không nơi nào đóng; chưa chắc: Tuyệt Tình Cốc, Liên Hoa, Cung Tơ Chiều, Cơm tấm Mei, lăng Nguyễn Hữu Hào
 - ☐ Cần trình duyệt thường (máy bị chặn): Gallica, kho PDF Thư viện Lâm Đồng (cổng 84), lamdong.gov.vn, baochi.nlv.gov.vn, ảnh Flickr gốc
 - ☐ Thẻ 1963 không nguồn: 9, 13, 16, 17, 29, 34(chuyện), 48, 55, 59, 60, 62, 63, 68, 90, 92, 93; ảnh tự do còn thiếu: các ấp xưa, dốc, Adran, dinh Tỉnh trưởng
+- ☑ Ảnh chính phủ Mỹ 1955–1975 (NARA, Commons): mọi ảnh đời thường đã có sẵn trong kho. Áp-phích USIA/JUSPAO (NARA 306-VP-7, có ảnh ấp Đa Thiện, Phát Chi) là áp-phích tuyên truyền → KHÔNG cắt dùng (luật không chính trị)

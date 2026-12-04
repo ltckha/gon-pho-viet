@@ -1,0 +1,39 @@
+{
+ "slug": "xua8-bidoup-nui-nam-xuong",
+ "ten": "Núi Langbiang (Lạc Dương)",
+ "ten_cu": null,
+ "ten_noi": "Núi Langbiang (Lạc Dương)",
+ "loai": "chuyen_xua",
+ "chu_de": "Tên đất, truyền thuyết",
+ "tieu_de": "Ngọn núi bị bảo nằm xuống",
+ "cau_mo": "Bên cạnh Lang Biang còn một ngọn núi hàng xóm. Cái tên của nó là cả một câu chuyện: Bidoup.",
+ "bai_ke": "Bà con mình ơi, tên núi Lang Biang thì ai cũng nghe rồi. Còn một ngọn núi hàng xóm, cái tên cũng là cả một câu chuyện: núi Bidoup.\n\nMột nhóm nghiên cứu Đại học Đà Lạt đi hỏi chuyện người Cơ Ho ở vùng Lạc Dương, rồi in trên tạp chí khoa học của trường. Họ ghi: trong tiếng Cơ Ho, Bidoup nghĩa là người nằm sấp, nằm rạp xuống. Có trang du lịch lại giải là cúi lạy. Hai cách hiểu, mà cùng một dáng người hạ mình xuống.\n\nNhóm nghiên cứu nghe được ba chuyện. Chuyện thứ nhất: Bidoup với núi Bà vốn là cháu với dì. Dì nuôi cháu lớn, mà cháu lớn vượt cả dì. Sợ cháu cao đụng trời, dì bảo: nằm xuống. Cháu nằm xuống, thành núi Bidoup.\n\nChuyện thứ hai: Bidoup là em trai của Lang Biang, tiếp đãi anh chị em không chu đáo nên bị anh rể tát ngã sấp. Chuyện thứ ba: Bidoup là em, muốn cao hơn chị Lang Biang, bị chị bắt nằm xuống.\n\nBa chuyện đều giải thích vì sao Bidoup thấp hơn Lang Biang. Nhóm nghiên cứu còn để ý: hai trong ba chuyện, người bảo nằm xuống là người phụ nữ, hợp với nếp nhà theo họ mẹ của người Cơ Ho.\n\nCó điều, đo bằng máy thì khác. Wikipedia và báo VietNamNet đều ghi đỉnh Bidoup cao chừng hai ngàn hai trăm tám mươi bảy mét, cao hơn núi Bà. Chuyện kể là cách người xưa nhìn núi, đâu phải thước đo.\n\nVậy đó bà con. Ngọn núi cao nhất cao nguyên, trong lời kể của người Cơ Ho, lại là ngọn núi đã bị bảo nằm xuống.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Tiếng Cơ Ho: Bidoup = người nằm sấp / chìm xuống ('a person lying prone or sinking low'); ba cách giải: (1) Bidoup và Núi Bà là cháu và dì, dì bảo 'nằm xuống'; (2) K'Rè (K'Ròng), em trai Langbiang, tiếp đãi kém, bị anh rể tát 'bik doup' ngã sấp; (3) Langbiang và Bidoup là chị em, em muốn cao hơn, bị chị tát bắt nằm; cả ba giải thích vì sao Bidoup thấp hơn Langbiang; hai cách nhấn vai phụ nữ, hợp chế độ mẫu hệ [Võ Thị Thùy Dung, Nguyễn Thanh Hoài, Lê Thị Thanh Đàm, TCKH ĐH Đà Lạt t.14 s.4 (2024), tr. 86–87, điền dã 2023]. Một nguồn học thuật → bài kể ghi 'nhóm nghiên cứu ghi'. Truyền thuyết, không phải sử.",
+   "nguon": [
+    "https://tckh.dlu.edu.vn/index.php/tckhdhdl/article/download/1340/587"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Trang du lịch mia.vn giải 'Bidoup' là cúi lạy (một nguồn, trang du lịch) → bài kể 'có trang du lịch lại giải'.",
+   "nguon": [
+    "https://mia.vn/cam-nang-du-lich/bat-mi-kinh-nghiem-chinh-phuc-vuon-quoc-gia-bidoup-tron-ven-nhat-1669"
+   ],
+   "do_chac": "chưa chắc"
+  },
+  {
+   "du_kien": "Đỉnh Bidoup cao 2.287 m, Núi Bà 2.167 m; là hai đỉnh cao nhất cao nguyên Langbiang [Wikipedia tiếng Anh 'Bidoup Núi Bà National Park'; VietNamNet: 'the peak of Bidoup is situated 2,287m above sea level'] (đọc 04/12/2026).",
+   "nguon": [
+    "https://en.wikipedia.org/wiki/Bidoup_N%C3%BAi_B%C3%A0_National_Park",
+    "https://vietnamnet.vn/en/travel/exploring-bidoup-nui-ba-national-park-in-lam-dong-province-583481.html"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 12.0472,
+ "lon": 108.44,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false
+}

@@ -1,0 +1,48 @@
+{
+ "slug": "xua8-dalat-palace-hai-canh-chua-xay",
+ "ten": "Khách sạn Dalat Palace",
+ "ten_cu": "Langbian Palace",
+ "ten_noi": "Khách sạn Dalat Palace",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt thời Pháp",
+ "tieu_de": "Hai cánh nhà chỉ có trên giấy",
+ "cau_mo": "Khách sạn trên đồi kia nhìn đồ sộ lắm bà con. Vậy mà hồi mới xây xong, người ta lại chê nó ít phòng.",
+ "bai_ke": "Bà con mình ơi, khách sạn Palace trên đồi nhìn đồ sộ lắm. Vậy mà hồi mới xây xong, chính cái vẻ đồ sộ đó lại bị người ta chê.\n\nNăm 1922, một tờ báo Pháp ở Đông Dương viết: khách sạn trông thì to lớn, mà mới có ba mươi hai phòng ngủ. Kiến trúc sư Hébrard, người về sau vẽ đồ án cho cả Đà Lạt, khuyên xây thêm hai cánh nhà ở hai bên.\n\nNăm sau, cũng tờ báo đó thuật lại: tầng trệt cao rộng, có nhà hàng, phòng đọc sách, có cả chỗ chơi cho con nít. Ông Hébrard vẫn chê phòng ngủ ít quá so với cỡ nhà.\n\nÔng đâu phải chỉ nói. Một luận án tiến sĩ đọc hồ sơ lưu trữ thời đó ghi lại: ông Hébrard vẽ hẳn một đồ án thêm hai cánh, nâng khách sạn từ ba mươi hai lên bảy mươi hai phòng. Cũng luận án ấy cho biết phần xây thêm này chưa bao giờ được làm.\n\nMười mấy năm sau, sách du lịch của nhà nước vẫn ghi khách sạn chỉ có ba mươi tám phòng. Khách sạn nhiều phòng nhất Đà Lạt hồi đó lại là Du Parc phía dưới, chừng bảy chục phòng.\n\nĐầu thập niên 1940, báo lại đưa tin một dự án sửa Palace: thêm hiên kính cho phòng khách, phòng ăn, bỏ bớt hoa văn cũ ở mặt tiền, tính thêm phòng. Mặt tiền thì được làm lại cho gọn, thành cái dáng mình thấy bây giờ.\n\nVậy đó bà con. Ngó lên khách sạn trên đồi, thử hình dung thêm hai cánh nhà dang ra hai bên. Một khách sạn nhiều phòng gấp đôi, mà chỉ nằm trên giấy.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "1922: khách sạn trông đồ sộ mà chỉ có 32 phòng ('colossal d'aspect, n'a encore que 32 chambres'); Hébrard khuyên xây thêm hai cánh [L'Éveil économique de l'Indochine 9/7/1922 — nhà báo Cucherousset, giọng chế giễu, coi là một nguồn]. Năm 1923 Palace có 34 phòng ở các tầng, tầng trệt có nhà hàng, phòng đọc sách, chỗ chơi trẻ em; Hébrard chê ít phòng so với cỡ nhà [L'Éveil économique 7/10/1923]. Bài kể chỉ nêu con số 32 (năm 1922).",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=6",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=62"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Khoảng 1925 Hébrard lập đồ án thêm hai cánh, nâng từ 32 lên 72 phòng ('le projet passe de 32 à 72. Ce projet établi également par M. Hébrard'); luận án ghi phần mở rộng không bao giờ được làm [Nguyễn Thị Thanh Nga 2019, luận án ĐH La Rochelle, tr. 189, theo báo cáo thanh tra Boisson 1925, ANOM]. Một nguồn cho ý 'không bao giờ làm' → bài kể nói 'một luận án … cho biết'. Không nêu năm 1925 (bài đã có 1922).",
+   "nguon": [
+    "https://theses.hal.science/tel-03477977/document"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "1938: Langbian Palace 38 phòng, Hôtel du Parc 70 phòng (nhiều nhất) [Glimpses of a great tourist country: French Indochina, 1/1938, tr. 64]. Luận án Nguyễn Thị Thanh Nga tr. 187 (chú thích 1937) ghi cùng số: Palace 38, Du Parc 70.",
+   "nguon": [
+    "https://archive.org/details/ldpd_6345193_000",
+    "https://theses.hal.science/tel-03477977/document"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "1942: dự án sửa Palace — thêm hiên kính phòng tiếp khách, phòng ăn; bỏ trang trí cũ ở mặt tiền; tăng 50% số phòng (Lagisquet, Kruze) [L'Écho annamite 1/7/1942; La Dépêche d'Indochine 28/7/1942]. 1943 mặt tiền rococo thay bằng mặt tiền giản dị — dáng còn tới nay [Eric T. Jennings, 'From Indochine to Indochic', trích trong tập entreprises-coloniales.fr]. Bài kể không nói phần 'thêm phòng' 1942 có làm hay không (chưa rõ).",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=38",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=41"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.9376,
+ "lon": 108.4405,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false
+}

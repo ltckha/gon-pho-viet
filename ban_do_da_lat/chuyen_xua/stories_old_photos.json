@@ -1943,6 +1943,54 @@
      ],
      "ngay_kiem": "2026-12-04",
      "chua_chac": false
+    },
+    {
+     "tieu_de": "Hai cánh nhà chỉ có trên giấy",
+     "cau_mo": "Khách sạn trên đồi kia nhìn đồ sộ lắm bà con. Vậy mà hồi mới xây xong, người ta lại chê nó ít phòng.",
+     "bai_ke": "Bà con mình ơi, khách sạn Palace trên đồi nhìn đồ sộ lắm. Vậy mà hồi mới xây xong, chính cái vẻ đồ sộ đó lại bị người ta chê.\n\nNăm 1922, một tờ báo Pháp ở Đông Dương viết: khách sạn trông thì to lớn, mà mới có ba mươi hai phòng ngủ. Kiến trúc sư Hébrard, người về sau vẽ đồ án cho cả Đà Lạt, khuyên xây thêm hai cánh nhà ở hai bên.\n\nNăm sau, cũng tờ báo đó thuật lại: tầng trệt cao rộng, có nhà hàng, phòng đọc sách, có cả chỗ chơi cho con nít. Ông Hébrard vẫn chê phòng ngủ ít quá so với cỡ nhà.\n\nÔng đâu phải chỉ nói. Một luận án tiến sĩ đọc hồ sơ lưu trữ thời đó ghi lại: ông Hébrard vẽ hẳn một đồ án thêm hai cánh, nâng khách sạn từ ba mươi hai lên bảy mươi hai phòng. Cũng luận án ấy cho biết phần xây thêm này chưa bao giờ được làm.\n\nMười mấy năm sau, sách du lịch của nhà nước vẫn ghi khách sạn chỉ có ba mươi tám phòng. Khách sạn nhiều phòng nhất Đà Lạt hồi đó lại là Du Parc phía dưới, chừng bảy chục phòng.\n\nĐầu thập niên 1940, báo lại đưa tin một dự án sửa Palace: thêm hiên kính cho phòng khách, phòng ăn, bỏ bớt hoa văn cũ ở mặt tiền, tính thêm phòng. Mặt tiền thì được làm lại cho gọn, thành cái dáng mình thấy bây giờ.\n\nVậy đó bà con. Ngó lên khách sạn trên đồi, thử hình dung thêm hai cánh nhà dang ra hai bên. Một khách sạn nhiều phòng gấp đôi, mà chỉ nằm trên giấy.",
+     "nguon": [
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=6",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=62",
+      "https://theses.hal.science/tel-03477977/document",
+      "https://archive.org/details/ldpd_6345193_000",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=38",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=41"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "1922: khách sạn trông đồ sộ mà chỉ có 32 phòng ('colossal d'aspect, n'a encore que 32 chambres'); Hébrard khuyên xây thêm hai cánh [L'Éveil économique de l'Indochine 9/7/1922 — nhà báo Cucherousset, giọng chế giễu, coi là một nguồn]. Năm 1923 Palace có 34 phòng ở các tầng, tầng trệt có nhà hàng, phòng đọc sách, chỗ chơi trẻ em; Hébrard chê ít phòng so với cỡ nhà [L'Éveil économique 7/10/1923]. Bài kể chỉ nêu con số 32 (năm 1922).",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=6",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=62"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Khoảng 1925 Hébrard lập đồ án thêm hai cánh, nâng từ 32 lên 72 phòng ('le projet passe de 32 à 72. Ce projet établi également par M. Hébrard'); luận án ghi phần mở rộng không bao giờ được làm [Nguyễn Thị Thanh Nga 2019, luận án ĐH La Rochelle, tr. 189, theo báo cáo thanh tra Boisson 1925, ANOM]. Một nguồn cho ý 'không bao giờ làm' → bài kể nói 'một luận án … cho biết'. Không nêu năm 1925 (bài đã có 1922).",
+       "nguon": [
+        "https://theses.hal.science/tel-03477977/document"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "1938: Langbian Palace 38 phòng, Hôtel du Parc 70 phòng (nhiều nhất) [Glimpses of a great tourist country: French Indochina, 1/1938, tr. 64]. Luận án Nguyễn Thị Thanh Nga tr. 187 (chú thích 1937) ghi cùng số: Palace 38, Du Parc 70.",
+       "nguon": [
+        "https://archive.org/details/ldpd_6345193_000",
+        "https://theses.hal.science/tel-03477977/document"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "1942: dự án sửa Palace — thêm hiên kính phòng tiếp khách, phòng ăn; bỏ trang trí cũ ở mặt tiền; tăng 50% số phòng (Lagisquet, Kruze) [L'Écho annamite 1/7/1942; La Dépêche d'Indochine 28/7/1942]. 1943 mặt tiền rococo thay bằng mặt tiền giản dị — dáng còn tới nay [Eric T. Jennings, 'From Indochine to Indochic', trích trong tập entreprises-coloniales.fr]. Bài kể không nói phần 'thêm phòng' 1942 có làm hay không (chưa rõ).",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=38",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=41"
+       ],
+       "do_chac": "cao"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
     }
    ]
   },
@@ -3526,6 +3574,62 @@
        "nguon": [
         "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=32",
         "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=37"
+       ],
+       "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    },
+    {
+     "tieu_de": "Bản vẽ chừa chỗ cho đồi thông",
+     "cau_mo": "Phố Đà Lạt nhà nằm xen giữa đồi thông, chớ không san sát. Có một bản vẽ cũ từng cố tình chừa chỗ trống như vậy.",
+     "bai_ke": "Bà con mình ơi, nhà cửa Đà Lạt nằm xen giữa đồi thông, chớ không san sát như phố dưới xuôi. Có một bản vẽ cũ từng cố tình chừa chỗ trống như vậy.\n\nNăm 1932, kiến trúc sư Louis-Georges Pineau được giao vẽ lại đồ án Đà Lạt. Nhà nghiên cứu Sophie Clément-Charpentier, đọc hồ sơ của chính ông Pineau, kể người ta muốn ông giữ nền bản vẽ cũ của ông Hébrard mà bớt tham vọng đi. Ông Darles, thị trưởng hồi đó, về sau viết báo kể ông Pineau ở lại Đà Lạt nhiều tháng để vẽ.\n\nÔng Darles tả: trên bản vẽ, chỗ nào tô màu vàng là chỗ không được cất nhà. Báo Tuổi Trẻ, theo sách của sử gia Eric Jennings, cũng kể thành phố được vẽ có một vành đai xanh cấm xây.\n\nTheo bà Clément-Charpentier, cả vùng phía bắc thành phố bị cấm xây, xa hơn nữa tính làm một công viên thiên nhiên rộng. Bờ nam hồ lớn vốn đã tính chia lô cất nhà, ông bỏ luôn, vì nhà mọc lên sẽ làm hỏng cảnh hồ. Ông còn cho trồng thông ở đó để giữ vẻ rừng.\n\nBản vẽ ấy đi xa lắm. Năm sau, ông Pineau viết một bài về Đà Lạt gửi hội nghị kiến trúc hiện đại họp ở Athènes, bên Hy Lạp, nhờ một người bạn trình giùm.\n\nGiữ được bao nhiêu lại là chuyện khác. Mấy năm sau, đã có người viết báo than biệt thự mọc quanh hồ.\n\nVậy đó bà con. Mỗi lần thấy một ngọn đồi thông nằm yên giữa phố, nhớ là từng có một bản vẽ tô vàng những chỗ trống để giữ lại.",
+     "nguon": [
+      "https://books.openedition.org/irasec/9931",
+      "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---dua-con-cua-tham-vong---ky-5_92",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=132",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=116",
+      "https://tckh.dlu.edu.vn/index.php/tckhdhdl/article/download/713/328"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Đồ án Đà Lạt 1932 là một trong những đồ án đầu tiên của Pineau; được giao làm lại đồ án Hébrard 'en en réduisant les ambitions' [Clément-Charpentier 2024, §26, dựa trên Fonds Pineau]. Tuổi Trẻ (Trần Đức Tài, theo Jennings) cũng ghi đồ án Pineau 1932.",
+       "nguon": [
+        "https://books.openedition.org/irasec/9931",
+        "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---dua-con-cua-tham-vong---ky-5_92"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Pineau ở Đà Lạt nhiều tháng vẽ bộ đồ án mới theo yêu cầu thị trưởng Darles và hội đồng thành phố; vùng tô vàng trên bản vẽ là vùng cấm xây [A. Darles, L'Impartial, trích trong L'Avenir du Tonkin 27/4/1937; tin 7/1933 Pineau ghé Đà Lạt]. Tuổi Trẻ theo Jennings: Đà Lạt có 'vành đai xanh cấm xây'.",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=132",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=116",
+        "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---dua-con-cua-tham-vong---ky-5_92"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Pineau 'décrète zone non aedificandi toute la partie au nord de Dalat, et prévoit au-delà un vaste parc naturel'; 'condamne l'urbanisation qui avait été prévue sur la rive sud de ce lac, laquelle en aurait gâché la vue, et ordonne des plantations de résineux pour garder à cette zone son caractère sylvestre' [Clément-Charpentier 2024, §26]. Một nguồn (dựa hồ sơ Pineau) → bài kể ghi 'theo bà Clément-Charpentier'. Bài báo TCKH ĐH Đà Lạt 2020 (Trần Thị Hiền, tr. 147, dẫn Nguyễn 2018) ghi nguyên tắc chung của Pineau: bảo vệ vẻ đẹp tự nhiên, giữ danh thắng, mở rộng hồ nhân tạo.",
+       "nguon": [
+        "https://books.openedition.org/irasec/9931",
+        "https://tckh.dlu.edu.vn/index.php/tckhdhdl/article/download/713/328"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "1933: Pineau viết bài về Đà Lạt cho hội nghị CIAM ở Athènes, nhờ bạn là Van Eesteren trình thay [Clément-Charpentier §26]; Tuổi Trẻ theo Jennings: Pineau đem đồ án Đà Lạt 1932 trưng ở CIAM Athens 1933. Bài kể chỉ nói 'gửi bài, nhờ bạn trình' (chi tiết 'nhờ bạn' một nguồn).",
+       "nguon": [
+        "https://books.openedition.org/irasec/9931",
+        "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---dua-con-cua-tham-vong---ky-5_92"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Năm 1937 một bài trên L'Impartial (ký A. D.) chê nhà tư mọc thành 'vành đai biệt thự' quanh hồ [Tuổi Trẻ kỳ 5, theo Jennings] — chuyện đã kể ở 'Ai nghĩ ra cái hồ giữa phố', ở đây chỉ nhắc một câu.",
+       "nguon": [
+        "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---dua-con-cua-tham-vong---ky-5_92"
        ],
        "do_chac": "vừa"
       }
@@ -7248,7 +7352,46 @@
      "khong_ro_cho": false
     }
    ],
-   "slug_pho": "lang-biang"
+   "slug_pho": "lang-biang",
+   "chuyen_them": [
+    {
+     "tieu_de": "Ngọn núi bị bảo nằm xuống",
+     "cau_mo": "Bên cạnh Lang Biang còn một ngọn núi hàng xóm. Cái tên của nó là cả một câu chuyện: Bidoup.",
+     "bai_ke": "Bà con mình ơi, tên núi Lang Biang thì ai cũng nghe rồi. Còn một ngọn núi hàng xóm, cái tên cũng là cả một câu chuyện: núi Bidoup.\n\nMột nhóm nghiên cứu Đại học Đà Lạt đi hỏi chuyện người Cơ Ho ở vùng Lạc Dương, rồi in trên tạp chí khoa học của trường. Họ ghi: trong tiếng Cơ Ho, Bidoup nghĩa là người nằm sấp, nằm rạp xuống. Có trang du lịch lại giải là cúi lạy. Hai cách hiểu, mà cùng một dáng người hạ mình xuống.\n\nNhóm nghiên cứu nghe được ba chuyện. Chuyện thứ nhất: Bidoup với núi Bà vốn là cháu với dì. Dì nuôi cháu lớn, mà cháu lớn vượt cả dì. Sợ cháu cao đụng trời, dì bảo: nằm xuống. Cháu nằm xuống, thành núi Bidoup.\n\nChuyện thứ hai: Bidoup là em trai của Lang Biang, tiếp đãi anh chị em không chu đáo nên bị anh rể tát ngã sấp. Chuyện thứ ba: Bidoup là em, muốn cao hơn chị Lang Biang, bị chị bắt nằm xuống.\n\nBa chuyện đều giải thích vì sao Bidoup thấp hơn Lang Biang. Nhóm nghiên cứu còn để ý: hai trong ba chuyện, người bảo nằm xuống là người phụ nữ, hợp với nếp nhà theo họ mẹ của người Cơ Ho.\n\nCó điều, đo bằng máy thì khác. Wikipedia và báo VietNamNet đều ghi đỉnh Bidoup cao chừng hai ngàn hai trăm tám mươi bảy mét, cao hơn núi Bà. Chuyện kể là cách người xưa nhìn núi, đâu phải thước đo.\n\nVậy đó bà con. Ngọn núi cao nhất cao nguyên, trong lời kể của người Cơ Ho, lại là ngọn núi đã bị bảo nằm xuống.",
+     "nguon": [
+      "https://tckh.dlu.edu.vn/index.php/tckhdhdl/article/download/1340/587",
+      "https://mia.vn/cam-nang-du-lich/bat-mi-kinh-nghiem-chinh-phuc-vuon-quoc-gia-bidoup-tron-ven-nhat-1669",
+      "https://en.wikipedia.org/wiki/Bidoup_N%C3%BAi_B%C3%A0_National_Park",
+      "https://vietnamnet.vn/en/travel/exploring-bidoup-nui-ba-national-park-in-lam-dong-province-583481.html"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Tiếng Cơ Ho: Bidoup = người nằm sấp / chìm xuống ('a person lying prone or sinking low'); ba cách giải: (1) Bidoup và Núi Bà là cháu và dì, dì bảo 'nằm xuống'; (2) K'Rè (K'Ròng), em trai Langbiang, tiếp đãi kém, bị anh rể tát 'bik doup' ngã sấp; (3) Langbiang và Bidoup là chị em, em muốn cao hơn, bị chị tát bắt nằm; cả ba giải thích vì sao Bidoup thấp hơn Langbiang; hai cách nhấn vai phụ nữ, hợp chế độ mẫu hệ [Võ Thị Thùy Dung, Nguyễn Thanh Hoài, Lê Thị Thanh Đàm, TCKH ĐH Đà Lạt t.14 s.4 (2024), tr. 86–87, điền dã 2023]. Một nguồn học thuật → bài kể ghi 'nhóm nghiên cứu ghi'. Truyền thuyết, không phải sử.",
+       "nguon": [
+        "https://tckh.dlu.edu.vn/index.php/tckhdhdl/article/download/1340/587"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Trang du lịch mia.vn giải 'Bidoup' là cúi lạy (một nguồn, trang du lịch) → bài kể 'có trang du lịch lại giải'.",
+       "nguon": [
+        "https://mia.vn/cam-nang-du-lich/bat-mi-kinh-nghiem-chinh-phuc-vuon-quoc-gia-bidoup-tron-ven-nhat-1669"
+       ],
+       "do_chac": "chưa chắc"
+      },
+      {
+       "du_kien": "Đỉnh Bidoup cao 2.287 m, Núi Bà 2.167 m; là hai đỉnh cao nhất cao nguyên Langbiang [Wikipedia tiếng Anh 'Bidoup Núi Bà National Park'; VietNamNet: 'the peak of Bidoup is situated 2,287m above sea level'] (đọc 04/12/2026).",
+       "nguon": [
+        "https://en.wikipedia.org/wiki/Bidoup_N%C3%BAi_B%C3%A0_National_Park",
+        "https://vietnamnet.vn/en/travel/exploring-bidoup-nui-ba-national-park-in-lam-dong-province-583481.html"
+       ],
+       "do_chac": "cao"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    }
+   ]
   },
   {
    "id": "ga_trai_mat",
@@ -17087,7 +17230,49 @@
    "anh": [],
    "loai": "chuyen_xua",
    "chu_de": null,
-   "duong": null
+   "duong": null,
+   "chuyen_them": [
+    {
+     "tieu_de": "Ankroët, tên một ngôi làng cũ",
+     "cau_mo": "Cái tên Ankroët nghe như tiếng Tây. Mà gốc của nó, có nguồn ghi, là tên một ngôi làng đã dời đi.",
+     "bai_ke": "Bà con mình ơi, cái tên Ankroët nghe như tiếng Tây. Mà gốc của nó, có nguồn ghi, lại là tên một ngôi làng người Cơ Ho đã dời đi.\n\nMột nhóm nghiên cứu Đại học Đà Lạt gom hơn hai trăm năm chục địa danh ở vùng Lạc Dương, đi hỏi các già làng, rồi in trên tạp chí khoa học của trường năm 2024.\n\nNhóm kể: làng nào dời đi rồi, chỗ cũ vẫn được người ta nhớ bằng chữ R'hàng, hay Rơ hàng, đứng trước. Chữ đó nghĩa là làng cũ. Như R'hàng Lơm Biêng, R'hàng Kroc, R'hàng T'reh.\n\nNgười Pháp lên đây, nghe tên theo tai mình rồi ghi lại. Theo nhóm nghiên cứu, Ankroët chính là cách ghi trại từ R'hàng Kroc, tức làng cũ Kroc. Đankia cũng vậy, ghi trại từ Đăng Ja, nghĩa là đồi cỏ.\n\nCó khi làng dời đi thì mang theo luôn cái tên. Nhóm ghi tên Đa Ra Hoa có cả ở Lạc Dương lẫn Đức Trọng. Tên Liêng Bông có ở Lạc Dương, Đơn Dương, Đức Trọng. Đặt tên chỗ ở mới theo chỗ ở cũ, cho khỏi quên.\n\nCòn Lơm Biêng, vốn là tên gọi theo một dòng họ, thì thành gốc của chữ Lâm Viên, tên cả vùng cao nguyên này.\n\nVậy đó bà con. Con thác, con đập, cái hồ ở đây giờ mang tên Ankroët. Nghe kỹ thì đó là tiếng gọi một ngôi làng cũ.",
+     "nguon": [
+      "https://tckh.dlu.edu.vn/index.php/tckhdhdl/article/download/1340/587"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Nhóm Võ Thị Thùy Dung, Nguyễn Thanh Hoài, Lê Thị Thanh Đàm thu thập, phân tích 258 địa danh huyện Lạc Dương (điền dã 5 xã, phỏng vấn già làng 2023) [TCKH ĐH Đà Lạt t.14 s.4 (2024), tr. 77–88].",
+       "nguon": [
+        "https://tckh.dlu.edu.vn/index.php/tckhdhdl/article/download/1340/587"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Tiền tố R'hàng (Rơ hàng) = làng cũ, dùng cho nơi người Cơ Ho từng ở mà nay không còn: R'hàng Lơm Biêng (R'hàng Biêng), R'hàng Kroc, R'hàng T'reh [cùng bài, tr. 84]. Tên làng mang theo sang chỗ mới: Đa Ra Hoa (Lạc Dương, Đức Trọng), Liêng Bông/Liêng Bồng (Lạc Dương; Đơn Dương, Đức Trọng) [tr. 84]. Một nguồn → bài kể ghi 'nhóm kể / nhóm ghi'.",
+       "nguon": [
+        "https://tckh.dlu.edu.vn/index.php/tckhdhdl/article/download/1340/587"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Người Pháp phiên âm làm đổi tên gốc: 'Đan Kia from the K'Ho name Đăng Ja and Ankroet from the K'Ho name R'hàng Kroc' [tr. 85]; Đăng Ja = Grass Hill (đồi cỏ) [tr. 84]. Chưa tìm được nguồn thứ hai cho Ankroët ← R'hàng Kroc (tìm 04/12/2026) → bài kể 'có nguồn ghi', 'theo nhóm nghiên cứu'.",
+       "nguon": [
+        "https://tckh.dlu.edu.vn/index.php/tckhdhdl/article/download/1340/587"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Lâm Viên ← Lơm Biêng; Lơm Biêng là tên theo dòng họ đứng đầu [tr. 83–84; chú thích 3 tr. 86: Langbiang (Lơmbiêng, M'Biêng) là gốc tên Lâm Viên].",
+       "nguon": [
+        "https://tckh.dlu.edu.vn/index.php/tckhdhdl/article/download/1340/587"
+       ],
+       "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    }
+   ]
   },
   {
    "id": "xua_den_dien_cot_go",
@@ -17917,6 +18102,58 @@
         "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_Annam_Chuc.pdf#page=2"
        ],
        "do_chac": "chưa chắc"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    },
+    {
+     "tieu_de": "Hội du lịch in sách ba thứ tiếng",
+     "cau_mo": "Giờ ai cũng biết Đà Lạt. Mà gần trăm năm trước, phố núi đã phải tự đi mời khách.",
+     "bai_ke": "Bà con mình ơi, giờ nói Đà Lạt thì ai cũng biết. Mà gần trăm năm trước, phố núi đã phải tự đi mời khách.\n\nGiữa những năm 1930, Đà Lạt có một hội lo chuyện du lịch, tiếng Pháp gọi là Syndicat d'initiative. Hai luận án tiến sĩ viết về du lịch Đà Lạt cùng ghi hội lập năm 1935, có chừng tám chục hội viên. Một luận án kể chính ông thị trưởng hồi đó thúc lập hội. Còn cuốn sách du lịch của nhà nước in ít năm sau thì ghi phòng của hội mở cửa năm 1936.\n\nHội có phòng cho khách tới hỏi han. Hội còn in sách ảnh giới thiệu Đà Lạt bằng ba thứ tiếng Pháp, Anh, Hà Lan, gửi đi khắp vùng Viễn Đông.\n\nCó nguồn ghi một tạp chí ảnh thời đó dành trọn một số báo cho Đà Lạt: chỗ nghỉ mát, thể thao, săn bắn, trường học.\n\nKhách lạ tới thiệt. Một luận án kể mùa xuân năm 1936, một đoàn nữ sinh viên Philippines đi chơi Đông Dương, riêng Đà Lạt ở tới mười tám ngày. Theo số của sử gia Eric Jennings mà một luận án dẫn lại, khách nước ngoài lên Đà Lạt mỗi mùa tăng từ chừng năm chục người lên gần bảy trăm người, chỉ trong mấy năm.\n\nPhòng của hội về sau còn thành chỗ bày đồ cho dân phố coi. Đầu thập niên 1940, báo kể mô hình một cư xá mới cho các gia đình đông con được bày ở đó.\n\nVậy đó bà con. Trước khi có mạng xã hội, Đà Lạt đã có một cái hội lo in sách, mời khách từ bên kia biển lên chơi.",
+     "nguon": [
+      "https://theses.hal.science/tel-03477977/document",
+      "https://theses.hal.science/tel-02526288/document",
+      "https://archive.org/details/ldpd_6345193_000",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=158"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Syndicat d'initiative de Dalat lập năm 1935 do thị trưởng Auger thúc đẩy, hơn 80 hội viên, có phòng hỏi đáp, in sách ảnh tiếng Pháp, Anh, Hà Lan phát khắp Viễn Đông [Nguyễn Thị Thanh Nga 2019, tr. 95, theo thư chủ tịch hội gửi Khâm sứ 2/6/1937; Trương Thị Lan Hương 2019, tr. 186: 1935, 80 hội viên, sách ba thứ tiếng]. Sách Glimpses 1938 (Office Central du Tourisme Indochinois) tr. 18: 'opened in 1936' → lệch 1935/1936, bài kể không nêu năm. Bài kể: lập 1935 (hai luận án), phòng mở 1936 (Glimpses) — hai mốc có thể cùng đúng (lập hội rồi mở phòng). Ý 'thị trưởng thúc lập' chỉ một luận án.",
+       "nguon": [
+        "https://theses.hal.science/tel-03477977/document",
+        "https://theses.hal.science/tel-02526288/document",
+        "https://archive.org/details/ldpd_6345193_000"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Năm 1937 tạp chí L'Asie nouvelle illustrée dành trọn số 56 cho Đà Lạt (nghỉ mát, thể thao, săn bắn, trung tâm học đường) [Trương Thị Lan Hương 2019, tr. 187] — một nguồn → 'có nguồn ghi'.",
+       "nguon": [
+        "https://theses.hal.science/tel-02526288/document"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Tháng 4–5/1936 đoàn nữ sinh viên Philippines (Alliance française Manila) đi Đông Dương, 18 ngày ở Đà Lạt [Nguyễn Thị Thanh Nga 2019, tr. 372] — một nguồn → 'một luận án kể'.",
+       "nguon": [
+        "https://theses.hal.science/tel-03477977/document"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Khách nước ngoài lên Đà Lạt: 55 (mùa 1933–34) → 695 (1937–38) [bảng theo Jennings, Trương Thị Lan Hương 2019, tr. 187] — một nguồn → 'theo số … mà một luận án dẫn lại'.",
+       "nguon": [
+        "https://theses.hal.science/tel-02526288/document"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "7/1942 mô hình cư xá vườn cho gia đình đông con, ít tiền (trên đất concession Borel) bày ở phòng Syndicat d'initiative [L'Écho annamite 6/7/1942].",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=158"
+       ],
+       "do_chac": "vừa"
       }
      ],
      "ngay_kiem": "2026-12-04",

@@ -1,0 +1,57 @@
+{
+ "slug": "xua8-ban-ve-pineau-chua-cho-trong",
+ "ten": "Đà Lạt thuở ban đầu (dùng chung khi đi qua trung tâm)",
+ "ten_cu": null,
+ "ten_noi": "Đà Lạt thuở ban đầu (dùng chung khi đi qua trung tâm)",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt thời Pháp",
+ "tieu_de": "Bản vẽ chừa chỗ cho đồi thông",
+ "cau_mo": "Phố Đà Lạt nhà nằm xen giữa đồi thông, chớ không san sát. Có một bản vẽ cũ từng cố tình chừa chỗ trống như vậy.",
+ "bai_ke": "Bà con mình ơi, nhà cửa Đà Lạt nằm xen giữa đồi thông, chớ không san sát như phố dưới xuôi. Có một bản vẽ cũ từng cố tình chừa chỗ trống như vậy.\n\nNăm 1932, kiến trúc sư Louis-Georges Pineau được giao vẽ lại đồ án Đà Lạt. Nhà nghiên cứu Sophie Clément-Charpentier, đọc hồ sơ của chính ông Pineau, kể người ta muốn ông giữ nền bản vẽ cũ của ông Hébrard mà bớt tham vọng đi. Ông Darles, thị trưởng hồi đó, về sau viết báo kể ông Pineau ở lại Đà Lạt nhiều tháng để vẽ.\n\nÔng Darles tả: trên bản vẽ, chỗ nào tô màu vàng là chỗ không được cất nhà. Báo Tuổi Trẻ, theo sách của sử gia Eric Jennings, cũng kể thành phố được vẽ có một vành đai xanh cấm xây.\n\nTheo bà Clément-Charpentier, cả vùng phía bắc thành phố bị cấm xây, xa hơn nữa tính làm một công viên thiên nhiên rộng. Bờ nam hồ lớn vốn đã tính chia lô cất nhà, ông bỏ luôn, vì nhà mọc lên sẽ làm hỏng cảnh hồ. Ông còn cho trồng thông ở đó để giữ vẻ rừng.\n\nBản vẽ ấy đi xa lắm. Năm sau, ông Pineau viết một bài về Đà Lạt gửi hội nghị kiến trúc hiện đại họp ở Athènes, bên Hy Lạp, nhờ một người bạn trình giùm.\n\nGiữ được bao nhiêu lại là chuyện khác. Mấy năm sau, đã có người viết báo than biệt thự mọc quanh hồ.\n\nVậy đó bà con. Mỗi lần thấy một ngọn đồi thông nằm yên giữa phố, nhớ là từng có một bản vẽ tô vàng những chỗ trống để giữ lại.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Đồ án Đà Lạt 1932 là một trong những đồ án đầu tiên của Pineau; được giao làm lại đồ án Hébrard 'en en réduisant les ambitions' [Clément-Charpentier 2024, §26, dựa trên Fonds Pineau]. Tuổi Trẻ (Trần Đức Tài, theo Jennings) cũng ghi đồ án Pineau 1932.",
+   "nguon": [
+    "https://books.openedition.org/irasec/9931",
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---dua-con-cua-tham-vong---ky-5_92"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Pineau ở Đà Lạt nhiều tháng vẽ bộ đồ án mới theo yêu cầu thị trưởng Darles và hội đồng thành phố; vùng tô vàng trên bản vẽ là vùng cấm xây [A. Darles, L'Impartial, trích trong L'Avenir du Tonkin 27/4/1937; tin 7/1933 Pineau ghé Đà Lạt]. Tuổi Trẻ theo Jennings: Đà Lạt có 'vành đai xanh cấm xây'.",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=132",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=116",
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---dua-con-cua-tham-vong---ky-5_92"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Pineau 'décrète zone non aedificandi toute la partie au nord de Dalat, et prévoit au-delà un vaste parc naturel'; 'condamne l'urbanisation qui avait été prévue sur la rive sud de ce lac, laquelle en aurait gâché la vue, et ordonne des plantations de résineux pour garder à cette zone son caractère sylvestre' [Clément-Charpentier 2024, §26]. Một nguồn (dựa hồ sơ Pineau) → bài kể ghi 'theo bà Clément-Charpentier'. Bài báo TCKH ĐH Đà Lạt 2020 (Trần Thị Hiền, tr. 147, dẫn Nguyễn 2018) ghi nguyên tắc chung của Pineau: bảo vệ vẻ đẹp tự nhiên, giữ danh thắng, mở rộng hồ nhân tạo.",
+   "nguon": [
+    "https://books.openedition.org/irasec/9931",
+    "https://tckh.dlu.edu.vn/index.php/tckhdhdl/article/download/713/328"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "1933: Pineau viết bài về Đà Lạt cho hội nghị CIAM ở Athènes, nhờ bạn là Van Eesteren trình thay [Clément-Charpentier §26]; Tuổi Trẻ theo Jennings: Pineau đem đồ án Đà Lạt 1932 trưng ở CIAM Athens 1933. Bài kể chỉ nói 'gửi bài, nhờ bạn trình' (chi tiết 'nhờ bạn' một nguồn).",
+   "nguon": [
+    "https://books.openedition.org/irasec/9931",
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---dua-con-cua-tham-vong---ky-5_92"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Năm 1937 một bài trên L'Impartial (ký A. D.) chê nhà tư mọc thành 'vành đai biệt thự' quanh hồ [Tuổi Trẻ kỳ 5, theo Jennings] — chuyện đã kể ở 'Ai nghĩ ra cái hồ giữa phố', ở đây chỉ nhắc một câu.",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---dua-con-cua-tham-vong---ky-5_92"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.94,
+ "lon": 108.438,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false
+}

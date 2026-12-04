@@ -1,0 +1,45 @@
+{
+ "slug": "xua8-ankroet-ten-lang-cu",
+ "ten": "Đập thuỷ điện Ankroët",
+ "ten_cu": null,
+ "ten_noi": "Đập thuỷ điện Ankroët",
+ "loai": "chuyen_xua",
+ "chu_de": "Tên đất, truyền thuyết",
+ "tieu_de": "Ankroët, tên một ngôi làng cũ",
+ "cau_mo": "Cái tên Ankroët nghe như tiếng Tây. Mà gốc của nó, có nguồn ghi, là tên một ngôi làng đã dời đi.",
+ "bai_ke": "Bà con mình ơi, cái tên Ankroët nghe như tiếng Tây. Mà gốc của nó, có nguồn ghi, lại là tên một ngôi làng người Cơ Ho đã dời đi.\n\nMột nhóm nghiên cứu Đại học Đà Lạt gom hơn hai trăm năm chục địa danh ở vùng Lạc Dương, đi hỏi các già làng, rồi in trên tạp chí khoa học của trường năm 2024.\n\nNhóm kể: làng nào dời đi rồi, chỗ cũ vẫn được người ta nhớ bằng chữ R'hàng, hay Rơ hàng, đứng trước. Chữ đó nghĩa là làng cũ. Như R'hàng Lơm Biêng, R'hàng Kroc, R'hàng T'reh.\n\nNgười Pháp lên đây, nghe tên theo tai mình rồi ghi lại. Theo nhóm nghiên cứu, Ankroët chính là cách ghi trại từ R'hàng Kroc, tức làng cũ Kroc. Đankia cũng vậy, ghi trại từ Đăng Ja, nghĩa là đồi cỏ.\n\nCó khi làng dời đi thì mang theo luôn cái tên. Nhóm ghi tên Đa Ra Hoa có cả ở Lạc Dương lẫn Đức Trọng. Tên Liêng Bông có ở Lạc Dương, Đơn Dương, Đức Trọng. Đặt tên chỗ ở mới theo chỗ ở cũ, cho khỏi quên.\n\nCòn Lơm Biêng, vốn là tên gọi theo một dòng họ, thì thành gốc của chữ Lâm Viên, tên cả vùng cao nguyên này.\n\nVậy đó bà con. Con thác, con đập, cái hồ ở đây giờ mang tên Ankroët. Nghe kỹ thì đó là tiếng gọi một ngôi làng cũ.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Nhóm Võ Thị Thùy Dung, Nguyễn Thanh Hoài, Lê Thị Thanh Đàm thu thập, phân tích 258 địa danh huyện Lạc Dương (điền dã 5 xã, phỏng vấn già làng 2023) [TCKH ĐH Đà Lạt t.14 s.4 (2024), tr. 77–88].",
+   "nguon": [
+    "https://tckh.dlu.edu.vn/index.php/tckhdhdl/article/download/1340/587"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Tiền tố R'hàng (Rơ hàng) = làng cũ, dùng cho nơi người Cơ Ho từng ở mà nay không còn: R'hàng Lơm Biêng (R'hàng Biêng), R'hàng Kroc, R'hàng T'reh [cùng bài, tr. 84]. Tên làng mang theo sang chỗ mới: Đa Ra Hoa (Lạc Dương, Đức Trọng), Liêng Bông/Liêng Bồng (Lạc Dương; Đơn Dương, Đức Trọng) [tr. 84]. Một nguồn → bài kể ghi 'nhóm kể / nhóm ghi'.",
+   "nguon": [
+    "https://tckh.dlu.edu.vn/index.php/tckhdhdl/article/download/1340/587"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Người Pháp phiên âm làm đổi tên gốc: 'Đan Kia from the K'Ho name Đăng Ja and Ankroet from the K'Ho name R'hàng Kroc' [tr. 85]; Đăng Ja = Grass Hill (đồi cỏ) [tr. 84]. Chưa tìm được nguồn thứ hai cho Ankroët ← R'hàng Kroc (tìm 04/12/2026) → bài kể 'có nguồn ghi', 'theo nhóm nghiên cứu'.",
+   "nguon": [
+    "https://tckh.dlu.edu.vn/index.php/tckhdhdl/article/download/1340/587"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Lâm Viên ← Lơm Biêng; Lơm Biêng là tên theo dòng họ đứng đầu [tr. 83–84; chú thích 3 tr. 86: Langbiang (Lơmbiêng, M'Biêng) là gốc tên Lâm Viên].",
+   "nguon": [
+    "https://tckh.dlu.edu.vn/index.php/tckhdhdl/article/download/1340/587"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.9922735,
+ "lon": 108.3708109,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false
+}

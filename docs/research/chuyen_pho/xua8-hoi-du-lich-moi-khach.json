@@ -1,0 +1,54 @@
+{
+ "slug": "xua8-hoi-du-lich-moi-khach",
+ "ten": "Khách sạn Đà Lạt buổi đầu",
+ "ten_cu": null,
+ "ten_noi": "Khách sạn Đà Lạt buổi đầu",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt thời Pháp",
+ "tieu_de": "Hội du lịch in sách ba thứ tiếng",
+ "cau_mo": "Giờ ai cũng biết Đà Lạt. Mà gần trăm năm trước, phố núi đã phải tự đi mời khách.",
+ "bai_ke": "Bà con mình ơi, giờ nói Đà Lạt thì ai cũng biết. Mà gần trăm năm trước, phố núi đã phải tự đi mời khách.\n\nGiữa những năm 1930, Đà Lạt có một hội lo chuyện du lịch, tiếng Pháp gọi là Syndicat d'initiative. Hai luận án tiến sĩ viết về du lịch Đà Lạt cùng ghi hội lập năm 1935, có chừng tám chục hội viên. Một luận án kể chính ông thị trưởng hồi đó thúc lập hội. Còn cuốn sách du lịch của nhà nước in ít năm sau thì ghi phòng của hội mở cửa năm 1936.\n\nHội có phòng cho khách tới hỏi han. Hội còn in sách ảnh giới thiệu Đà Lạt bằng ba thứ tiếng Pháp, Anh, Hà Lan, gửi đi khắp vùng Viễn Đông.\n\nCó nguồn ghi một tạp chí ảnh thời đó dành trọn một số báo cho Đà Lạt: chỗ nghỉ mát, thể thao, săn bắn, trường học.\n\nKhách lạ tới thiệt. Một luận án kể mùa xuân năm 1936, một đoàn nữ sinh viên Philippines đi chơi Đông Dương, riêng Đà Lạt ở tới mười tám ngày. Theo số của sử gia Eric Jennings mà một luận án dẫn lại, khách nước ngoài lên Đà Lạt mỗi mùa tăng từ chừng năm chục người lên gần bảy trăm người, chỉ trong mấy năm.\n\nPhòng của hội về sau còn thành chỗ bày đồ cho dân phố coi. Đầu thập niên 1940, báo kể mô hình một cư xá mới cho các gia đình đông con được bày ở đó.\n\nVậy đó bà con. Trước khi có mạng xã hội, Đà Lạt đã có một cái hội lo in sách, mời khách từ bên kia biển lên chơi.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Syndicat d'initiative de Dalat lập năm 1935 do thị trưởng Auger thúc đẩy, hơn 80 hội viên, có phòng hỏi đáp, in sách ảnh tiếng Pháp, Anh, Hà Lan phát khắp Viễn Đông [Nguyễn Thị Thanh Nga 2019, tr. 95, theo thư chủ tịch hội gửi Khâm sứ 2/6/1937; Trương Thị Lan Hương 2019, tr. 186: 1935, 80 hội viên, sách ba thứ tiếng]. Sách Glimpses 1938 (Office Central du Tourisme Indochinois) tr. 18: 'opened in 1936' → lệch 1935/1936, bài kể không nêu năm. Bài kể: lập 1935 (hai luận án), phòng mở 1936 (Glimpses) — hai mốc có thể cùng đúng (lập hội rồi mở phòng). Ý 'thị trưởng thúc lập' chỉ một luận án.",
+   "nguon": [
+    "https://theses.hal.science/tel-03477977/document",
+    "https://theses.hal.science/tel-02526288/document",
+    "https://archive.org/details/ldpd_6345193_000"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Năm 1937 tạp chí L'Asie nouvelle illustrée dành trọn số 56 cho Đà Lạt (nghỉ mát, thể thao, săn bắn, trung tâm học đường) [Trương Thị Lan Hương 2019, tr. 187] — một nguồn → 'có nguồn ghi'.",
+   "nguon": [
+    "https://theses.hal.science/tel-02526288/document"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Tháng 4–5/1936 đoàn nữ sinh viên Philippines (Alliance française Manila) đi Đông Dương, 18 ngày ở Đà Lạt [Nguyễn Thị Thanh Nga 2019, tr. 372] — một nguồn → 'một luận án kể'.",
+   "nguon": [
+    "https://theses.hal.science/tel-03477977/document"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Khách nước ngoài lên Đà Lạt: 55 (mùa 1933–34) → 695 (1937–38) [bảng theo Jennings, Trương Thị Lan Hương 2019, tr. 187] — một nguồn → 'theo số … mà một luận án dẫn lại'.",
+   "nguon": [
+    "https://theses.hal.science/tel-02526288/document"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "7/1942 mô hình cư xá vườn cho gia đình đông con, ít tiền (trên đất concession Borel) bày ở phòng Syndicat d'initiative [L'Écho annamite 6/7/1942].",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=158"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.9376,
+ "lon": 108.4404,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false
+}

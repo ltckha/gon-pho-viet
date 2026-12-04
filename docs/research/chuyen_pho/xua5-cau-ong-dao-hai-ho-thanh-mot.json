@@ -1,0 +1,78 @@
+{
+ "slug": "xua5-cau-ong-dao-hai-ho-thanh-mot",
+ "ten": "Cầu Ông Đạo",
+ "ten_cu": null,
+ "ten_noi": "Cầu Ông Đạo",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt xưa",
+ "tieu_de": "Hai cái hồ thành một",
+ "cau_mo": "Mình đang chạy trên mặt con đập của hồ Xuân Hương. Hồi xưa, sau lưng con đập này không phải một mà là hai cái hồ đó bà con.",
+ "bai_ke": "Bà con mình ơi, hồ Xuân Hương bây giờ liền một dải. Mà hồi đầu, ở đây có tới hai cái hồ nối nhau.\n\nWikipedia kể sau con đập đầu tiên chặn suối Cam Ly, người ta đắp thêm một con đập nữa phía dưới, thành hai hồ. Báo Pháp đầu những năm hai mươi ghi cái hồ lúc đó rộng chừng hai mươi hai héc ta.\n\nHồ cũ mà cũng rộng ra phết. Một sáng Chủ nhật cuối tháng Tư năm 1929, có chiếc thủy phi cơ cất cánh ở Sài Gòn lúc bảy giờ, chưa tới chín giờ đã đáp xuống mặt hồ Đà Lạt. Báo kể buổi chiều máy bay còn bay biểu diễn, cả Đà Lạt ra coi. Chuyện này tụi em mới thấy một tờ báo ghi.\n\nRồi tới trận bão đầu tháng Năm năm 1932. Báo thời đó ghi con đê giữa hồ mới và hồ cũ bị vỡ, nước rút cạn.\n\nLúc làm lại, ông thị trưởng hồi đó kể chính ông cho làm thành một hồ duy nhất, dù sở Công chánh không chịu. Một tờ báo năm sau ghi hồ đã đầy nước lại, đang chờ xong công trình đập giữ nước, xả nước để nới rộng thêm. Wikipedia cũng ghi phải tới khi có con đập đá lớn, hồ mới có dáng như bây giờ.\n\nĐập đá xong năm nào thì sách ghi lệch nhau, tụi em không nói năm. Chỉ biết cũng tờ báo năm sau bão tả hồ dài chừng hai cây số, rộng ba trăm mét, có thuyền hai người chèo.\n\nVậy đó bà con. Mỗi lần chạy qua con đập này, nhớ là cái hồ phía sau từng là hai, qua một đêm bão mới thành một.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "1923 đắp thêm một đập phía dưới, hồ thành hai hồ nối nhau [Wikipedia Hồ Xuân Hương; mốc trong data/chuyen/ho-xuan-huong.json]; 10/1923 hồ chặn suối Cam Ly rộng 22 ha [L'Éveil économique de l'Indochine 7/10/1923, tập trích entreprises-coloniales.fr PDF tr. 62]",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng_(h%E1%BB%93_n%C6%B0%E1%BB%9Bc)",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=62"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Chủ nhật 28/4/1929 phi công Robbe lái thủy phi cơ từ Sài Gòn lúc 7 giờ, đáp xuống hồ Đà Lạt 8 giờ 50; chiều bay biểu diễn, cả Đà Lạt ra xem [L'Avenir du Tonkin 29/4/1929, PDF tr. 96] — một nguồn → bài nói \"mới thấy một tờ báo ghi\"; bỏ tên người đi cùng",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=96"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Bão đêm 3–4/5/1932 làm vỡ \"bờ đê chắn ngang hồ mới và hồ cũ\"; đê của cả hai hồ đều vỡ [báo Việt 1932 trên baochi.nlv.gov.vn; L'Impartial 7/5/1932, La Tribune indochinoise 9/5/1932, PDF tr. 107]. Chi tiết bão đã kể ở chuyện \"Đêm bão và chuyện chia gạo từng nhà\" → ở đây chỉ một câu, không kể thiệt hại",
+   "nguon": [
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19320507.2.7",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=107"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Cựu thị trưởng Darles kể sau bão 4/5/1932 làm cạn hai hồ cũ, ông cho làm thành một hồ duy nhất dù sở Công chánh phản đối [L'Avenir du Tonkin 27/4/1937, trích L'Impartial, PDF tr. 132 — lời người trong cuộc, viết lúc bút chiến]; Wikipedia: đập đá lớn 1934–1935, hồ có dáng như nay → hai nguồn khớp ý \"từ hai hồ thành một\"",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=132",
+    "https://vi.wikipedia.org/wiki/H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng_(h%E1%BB%93_n%C6%B0%E1%BB%9Bc)"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Từ 1/1933 hồ tích lại nước như cũ, sẽ mở rộng từ 14/7/1933 khi xong công trình đập giữ – xả nước do thành phố tự bỏ tiền [L'Avenir du Tonkin 19/6/1933, PDF tr. 111]",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=111"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Năm xây đập đá lệch: Wikipedia 1934–1935, EFEO \"xây năm 1935\", Jennings (qua Tuổi Trẻ) đồ án Pineau 1932, báo 1933 nói công trình đập xong 7/1933 → bài không nêu năm",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng_(h%E1%BB%93_n%C6%B0%E1%BB%9Bc)",
+    "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=111"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Năm 1933 hồ dài 2 km, rộng 300 m, có thuyền yole hai người chèo [L'Avenir du Tonkin 22/6/1933, PDF tr. 116]",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=116"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Không lặp: tên Cầu Ông Đạo (chuyện cau-ong-dao.json), ai nghĩ ra hồ (xua3-ho-xuan-huong-ai-nghi-ra-ho.json), đảo Thủy Tạ (thuy-ta.json). Toạ độ: điểm Cầu Ông Đạo đã có trong stories_old_photos.json",
+   "nguon": [
+    "docs/research/chuyen_pho/cau-ong-dao.json"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.9405,
+ "lon": 108.4385,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false
+}

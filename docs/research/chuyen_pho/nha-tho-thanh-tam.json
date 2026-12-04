@@ -26,6 +26,14 @@
    "do_chac": "vừa"
   },
   {
+   "du_kien": "Báo đương thời liên quan nhưng KHÔNG dùng trong bài: tháng 6/1929 Đà Lạt \"mới có một nhà nguyện nhỏ\", người ta bàn xây nhà thờ lớn (L'Éveil économique 9/6/1929, tr. 97); lễ Phục sinh 27/3/1932 khánh thành \"nhà thờ Đà Lạt\", quảng trường nhỏ trước nhà thờ vừa sửa (La Dépêche d'Indochine 30/3/1932, tr. 106) — báo không nói nhà thờ nào (có thể phần đầu nhà thờ Con Gà, đặt đá 7/1931), nên không gắn vào chuyện nhà thờ đầu tiên 1928 của biệt thự Thánh Tâm (soát 04/12/2026)",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=97",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=106"
+   ],
+   "do_chac": "chưa chắc"
+  },
+  {
    "du_kien": "Domaine de Marie là tu viện, nhà nguyện của dòng Nữ Tử Bác Ái, khởi công 1940 (khớp chuyện các sơ dọn đi)",
    "nguon": [
     "https://thanhnien.vn/nha-tho-domaine-de-marie-lanh-dia-duc-ba-giua-long-da-lat-185260329222936747.htm",
@@ -73,6 +81,6 @@
  ],
  "lat": 11.93704,
  "lon": 108.43057,
- "ngay_kiem": "2026-12-03",
+ "ngay_kiem": "2026-12-04",
  "chua_chac": false
 }

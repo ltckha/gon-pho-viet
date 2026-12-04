@@ -284,6 +284,88 @@
      "chua_chac": false
     },
     {
+     "tieu_de": "Bản vẽ năm 1923 quanh cái hồ",
+     "cau_mo": "Quanh hồ Xuân Hương có trường học, có sân golf, có nhà Thủy Tạ. Gần trăm năm trước, mấy thứ này đã nằm trên một tấm bản vẽ, cùng nhiều thứ không bao giờ được xây.",
+     "bai_ke": "Bà con mình ơi, năm 1923 kiến trúc sư Ernest Hébrard vẽ đồ án cho Đà Lạt. Báo Tuổi Trẻ, theo nhà nghiên cứu Trần Đức Tài, kể đồ án tính cho một thủ phủ ba trăm ngàn dân, trong khi Đà Lạt lúc đó mới chừng một ngàn rưỡi người. Báo Pháp cùng năm đưa tin đồ án được duyệt.\n\nTrước khi vẽ, ông xin đi coi Baguio, thành phố nghỉ mát của người Mỹ bên Philippines, cũng cao, cũng rừng thông.\n\nTâm của bản vẽ là cái hồ. Báo Pháp thuật lại: sát mép nước có một sòng bài nối với khách sạn lớn, dưới chân có một nhà trà ngay trên mặt nước. Trên hồ có vài đảo nhỏ, mỗi đảo một cái chòi. Phía đông bắc hồ là trường trai cho bốn trăm rưỡi học trò, một khu thể thao, một câu lạc bộ giữa sân golf. Trên mỏm đồi phía đông bắc còn tính bảy tòa nhà cho chính phủ Đông Dương.\n\nVậy cái nào thành thật? Phía đông bắc hồ, về sau có trường Lycée Yersin. Sân golf Đồi Cù, sân vận động cũng nằm phía bắc hồ. Sòng bài thì không có. Đảo chỉ có một, là cái đảo nhà Thủy Tạ. Bảy tòa nhà chính phủ thì chưa bao giờ xây.\n\nĐồ án cũng bị chọc. Một tờ báo nhỏ ở Đà Lạt đăng mục tin bịa, chế bản vẽ có \"tám mươi ba cái hồ tự rút cạn\". Trần Đức Tài kể vài năm sau đồ án bị gác lại, biệt thự đủ kiểu mọc lên.\n\nVậy đó bà con. Đi một vòng hồ là mình đi giữa một bản vẽ cũ, phần thành thật, phần nằm lại trên giấy.",
+     "nguon": [
+      "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=nguoi-viet-len-tieng_90",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=60",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=54",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=67",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=69",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=70",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=62",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=187",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=112",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=162",
+      "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---do-thi-hoang-vu_89",
+      "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=bung-no-biet-thu_91",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=132",
+      "docs/research/chuyen_pho/xua3-ho-xuan-huong-ai-nghi-ra-ho.json"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Đồ án Hébrard 1923 tính cho thủ phủ 300.000 dân khi Đà Lạt ~1.500 người [Trần Đức Tài, Tuổi Trẻ 2014 kỳ 3, đăng lại TVLĐ]; cuối 9/1923 đồ án được duyệt [L'Éveil économique de l'Indochine 30/9/1923, tập trích entreprises-coloniales.fr PDF tr. 60] → hai nguồn về đồ án 1923",
+       "nguon": [
+        "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=nguoi-viet-len-tieng_90",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=60"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Trước khi vẽ, Hébrard xin đi xem Baguio (Philippines) [L'Éveil économique 12/8/1923, PDF tr. 54]",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=54"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Đồ án lấy Hồ làm tâm; casino sát hồ ngang mặt nước, nối với Palace, dưới chân hiên và nhà trà trên mặt nước; trường trai đông bắc hồ cho 450 học trò; câu lạc bộ thể thao giữa sân golf, khu thể thao đông bắc hồ; 7 tòa nhà chính phủ trên mỏm đồi đông bắc hồ [L'Éveil économique 21/10/1923, PDF tr. 67, 69, 70]; đường quanh hồ, vài đảo có chòi [7/10/1923, tr. 62]. Đây là bài báo thuật chính đồ án (nguồn gốc) — kể là \"báo Pháp thuật lại\"",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=67",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=69",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=70",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=62"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Cái thành: Lycée Yersin ở phía đông bắc hồ (quyết xây 1927, bài 1954, PDF tr. 187); sân golf đối diện Grenouillère làm từ ~1930 (tr. 112); sân vận động mới gần sân golf 1943 (tr. 162); một đảo Thủy Tạ (chuyện thuy-ta.json). Bài KHÔNG nói các công trình này làm theo đồ án Hébrard, chỉ đặt cạnh nhau. Casino và khu chính phủ không xây (trang biên soạn ghi \"dự định, không làm\")",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=187",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=112",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=162",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=70"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Báo Le Camly (Đà Lạt) số 22/3/1924 mục \"Tin bịa\" châm đồ án Hébrard với \"83 hồ tự rút cạn\" [Trần Đức Tài, Tuổi Trẻ 2014 kỳ 2] — một nguồn",
+       "nguon": [
+        "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---do-thi-hoang-vu_89"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Từ 1930 đồ án bị gác, biệt thự đủ kiểu mọc lên [Trần Đức Tài, Tuổi Trẻ 2014 kỳ 4]; năm 1933 Pineau vẽ bộ đồ án mới [L'Avenir du Tonkin 27/4/1937, PDF tr. 132] → hai nguồn khớp ý đồ án 1923 không theo tới cùng. Bài nói \"vài năm sau\", không nêu năm",
+       "nguon": [
+        "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=bung-no-biet-thu_91",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=132"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Không lặp chuyện \"Ai nghĩ ra cái hồ giữa phố\" (Cunhac/O'Neill, Pineau 1932) — chuyện này chỉ kể đồ án 1923",
+       "nguon": [
+        "docs/research/chuyen_pho/xua3-ho-xuan-huong-ai-nghi-ra-ho.json"
+       ],
+       "do_chac": "cao"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    },
+    {
      "tieu_de": "Cả phố xuống nạo lòng hồ",
      "cau_mo": "Mặt hồ Xuân Hương xanh trong vậy, chứ có một thời hồ bị bùn đất bồi đầy, cả thành phố phải xắn tay xuống nạo.",
      "bai_ke": "Bà con mình ơi, mặt hồ Xuân Hương bây giờ xanh trong vậy, chứ có một thời hồ bị bùn đất bồi đầy.\n\nChuyện bắt đầu từ mấy sườn đồi phía trên. Khoảng cuối thập niên 1970, đầu thập niên 1980, đất quanh Đà Lạt được mở rộng ra để trồng trọt. Cuốn sách du lịch Dalat Langbiang kể ở vùng Đa Thiện, Cô Giang, phía trên dòng suối đổ về hồ, đất bị khai hoang trồng rau, rừng thì có chỗ cháy, có chỗ bị đốn lấy gỗ. Mưa xuống, đất đỏ trôi theo suối, đổ hết vô lòng hồ. Hồ cạn dần, hẹp dần.\n\nGiữa những năm 1980, thành phố làm một việc lớn: nạo vét hồ. Sách kể việc này có mọi người dân trong thành phố cùng góp tay, để trả lại cái đẹp cho hồ. Năm nạo vét thì hai cuốn sách ghi lệch nhau đúng một năm, nên tụi em chỉ nói giữa thập niên đó.\n\nÍt năm sau, nghe kể hồ được công nhận là di tích, danh thắng cấp quốc gia.\n\nRồi năm 1998, hồ lại được nạo vét, sửa sang một lần nữa. Một cuốn sách ảnh về Đà Lạt soạn ngay sau đó khen hồ được làm lại khang trang, sạch đẹp hơn trước.\n\nCó lẽ ít ai đi dạo quanh hồ bây giờ biết chuyện đó. Mà cái hồ giữa phố này không tự giữ được mình. Đất trên đồi trôi xuống thì người dưới phố phải xuống nạo lên.\n\nVậy đó bà con. Hồ Xuân Hương còn đẹp tới hôm nay, có một phần là nhờ những ngày cả phố cùng lội xuống lòng hồ.",
@@ -589,6 +671,90 @@
      "co": "1280×960",
      "loai": "anh",
      "khong_ro_cho": false
+    }
+   ],
+   "chuyen_them": [
+    {
+     "tieu_de": "Hai cái hồ thành một",
+     "cau_mo": "Mình đang chạy trên mặt con đập của hồ Xuân Hương. Hồi xưa, sau lưng con đập này không phải một mà là hai cái hồ đó bà con.",
+     "bai_ke": "Bà con mình ơi, hồ Xuân Hương bây giờ liền một dải. Mà hồi đầu, ở đây có tới hai cái hồ nối nhau.\n\nWikipedia kể sau con đập đầu tiên chặn suối Cam Ly, người ta đắp thêm một con đập nữa phía dưới, thành hai hồ. Báo Pháp đầu những năm hai mươi ghi cái hồ lúc đó rộng chừng hai mươi hai héc ta.\n\nHồ cũ mà cũng rộng ra phết. Một sáng Chủ nhật cuối tháng Tư năm 1929, có chiếc thủy phi cơ cất cánh ở Sài Gòn lúc bảy giờ, chưa tới chín giờ đã đáp xuống mặt hồ Đà Lạt. Báo kể buổi chiều máy bay còn bay biểu diễn, cả Đà Lạt ra coi. Chuyện này tụi em mới thấy một tờ báo ghi.\n\nRồi tới trận bão đầu tháng Năm năm 1932. Báo thời đó ghi con đê giữa hồ mới và hồ cũ bị vỡ, nước rút cạn.\n\nLúc làm lại, ông thị trưởng hồi đó kể chính ông cho làm thành một hồ duy nhất, dù sở Công chánh không chịu. Một tờ báo năm sau ghi hồ đã đầy nước lại, đang chờ xong công trình đập giữ nước, xả nước để nới rộng thêm. Wikipedia cũng ghi phải tới khi có con đập đá lớn, hồ mới có dáng như bây giờ.\n\nĐập đá xong năm nào thì sách ghi lệch nhau, tụi em không nói năm. Chỉ biết cũng tờ báo năm sau bão tả hồ dài chừng hai cây số, rộng ba trăm mét, có thuyền hai người chèo.\n\nVậy đó bà con. Mỗi lần chạy qua con đập này, nhớ là cái hồ phía sau từng là hai, qua một đêm bão mới thành một.",
+     "nguon": [
+      "https://vi.wikipedia.org/wiki/H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng_(h%E1%BB%93_n%C6%B0%E1%BB%9Bc)",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=62",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=96",
+      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19320507.2.7",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=107",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=132",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=111",
+      "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=116",
+      "docs/research/chuyen_pho/cau-ong-dao.json"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "1923 đắp thêm một đập phía dưới, hồ thành hai hồ nối nhau [Wikipedia Hồ Xuân Hương; mốc trong data/chuyen/ho-xuan-huong.json]; 10/1923 hồ chặn suối Cam Ly rộng 22 ha [L'Éveil économique de l'Indochine 7/10/1923, tập trích entreprises-coloniales.fr PDF tr. 62]",
+       "nguon": [
+        "https://vi.wikipedia.org/wiki/H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng_(h%E1%BB%93_n%C6%B0%E1%BB%9Bc)",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=62"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Chủ nhật 28/4/1929 phi công Robbe lái thủy phi cơ từ Sài Gòn lúc 7 giờ, đáp xuống hồ Đà Lạt 8 giờ 50; chiều bay biểu diễn, cả Đà Lạt ra xem [L'Avenir du Tonkin 29/4/1929, PDF tr. 96] — một nguồn → bài nói \"mới thấy một tờ báo ghi\"; bỏ tên người đi cùng",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=96"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Bão đêm 3–4/5/1932 làm vỡ \"bờ đê chắn ngang hồ mới và hồ cũ\"; đê của cả hai hồ đều vỡ [báo Việt 1932 trên baochi.nlv.gov.vn; L'Impartial 7/5/1932, La Tribune indochinoise 9/5/1932, PDF tr. 107]. Chi tiết bão đã kể ở chuyện \"Đêm bão và chuyện chia gạo từng nhà\" → ở đây chỉ một câu, không kể thiệt hại",
+       "nguon": [
+        "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19320507.2.7",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=107"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Cựu thị trưởng Darles kể sau bão 4/5/1932 làm cạn hai hồ cũ, ông cho làm thành một hồ duy nhất dù sở Công chánh phản đối [L'Avenir du Tonkin 27/4/1937, trích L'Impartial, PDF tr. 132 — lời người trong cuộc, viết lúc bút chiến]; Wikipedia: đập đá lớn 1934–1935, hồ có dáng như nay → hai nguồn khớp ý \"từ hai hồ thành một\"",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=132",
+        "https://vi.wikipedia.org/wiki/H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng_(h%E1%BB%93_n%C6%B0%E1%BB%9Bc)"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Từ 1/1933 hồ tích lại nước như cũ, sẽ mở rộng từ 14/7/1933 khi xong công trình đập giữ – xả nước do thành phố tự bỏ tiền [L'Avenir du Tonkin 19/6/1933, PDF tr. 111]",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=111"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Năm xây đập đá lệch: Wikipedia 1934–1935, EFEO \"xây năm 1935\", Jennings (qua Tuổi Trẻ) đồ án Pineau 1932, báo 1933 nói công trình đập xong 7/1933 → bài không nêu năm",
+       "nguon": [
+        "https://vi.wikipedia.org/wiki/H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng_(h%E1%BB%93_n%C6%B0%E1%BB%9Bc)",
+        "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=111"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Năm 1933 hồ dài 2 km, rộng 300 m, có thuyền yole hai người chèo [L'Avenir du Tonkin 22/6/1933, PDF tr. 116]",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=116"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Không lặp: tên Cầu Ông Đạo (chuyện cau-ong-dao.json), ai nghĩ ra hồ (xua3-ho-xuan-huong-ai-nghi-ra-ho.json), đảo Thủy Tạ (thuy-ta.json). Toạ độ: điểm Cầu Ông Đạo đã có trong stories_old_photos.json",
+       "nguon": [
+        "docs/research/chuyen_pho/cau-ong-dao.json"
+       ],
+       "do_chac": "cao"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
     }
    ]
   },
@@ -2790,12 +2956,14 @@
    "chuyen_ke": {
     "tieu_de": "Nhà thờ hồng xây bằng vôi mật mía",
     "cau_mo": "Trên đồi phía trước, bà con thấy ngôi nhà thờ màu hồng không? Người Đà Lạt gọi thân thương là nhà thờ Mai Anh.",
-    "bai_ke": "Ở Đà Lạt có nhiều nhà thờ, mà ngôi nhà thờ hồng trên đồi này thì ai đi ngang cũng phải ngó lên.\n\nTên tiếng Pháp của nó là Domaine de Marie, nghĩa là lãnh địa của Đức Mẹ. Còn người Đà Lạt thì quen gọi là nhà thờ Mai Anh. Vì sao vậy? Vì ngọn đồi này ngày xưa trồng nhiều cây mai anh đào. Mùa xuân hoa nở hồng cả đồi.\n\nNăm 1940, người ta bắt đầu xây ở đây một khu tu viện và nhà nguyện cho các sơ dòng Bác Ái.\n\nBây giờ mới tới chỗ lạ nè. Tường chính của nhà nguyện không trộn xi măng như nhà mình bây giờ. Thợ trộn vôi với mật mía để xây. Mái thì dốc, lợp ngói đỏ làm ở Việt Nam, dáng mái nghe nói giống mái nhà rông Tây Nguyên. Cửa sổ trên mái gắn kính màu mang từ Pháp qua.\n\nCòn màu hồng đậm của bức tường thì giữ từ hồi xây xong tới giờ.\n\nBước vô trong, bà con sẽ gặp một pho tượng Đức Mẹ cao chừng ba mét, nặng khoảng một tấn, đứng trên quả địa cầu. Tượng được thiết kế năm 1943. Điều đặc biệt là Đức Mẹ được tạc theo dáng một người phụ nữ Việt Nam.\n\nNgày trước, các sơ ở đây còn mở nhà trẻ, nuôi trẻ mồ côi, dạy các em may thêu. Phía sau nhà thờ giờ vẫn có quầy đồ thủ công của các sơ và các em.\n\nVậy đó bà con. Một ngôi nhà thờ kiểu Pháp, mà tường trộn mật mía, mái giống nhà rông, tượng Đức Mẹ mang dáng người Việt.",
+    "bai_ke": "Ở Đà Lạt có nhiều nhà thờ, mà ngôi nhà thờ hồng trên đồi này thì ai đi ngang cũng phải ngó lên.\n\nTên tiếng Pháp của nó là Domaine de Marie, nghĩa là lãnh địa của Đức Mẹ. Còn người Đà Lạt thì quen gọi là nhà thờ Mai Anh. Vì sao vậy? Vì ngọn đồi này ngày xưa trồng nhiều cây mai anh đào. Mùa xuân hoa nở hồng cả đồi.\n\nBáo nay ghi năm 1940 người ta bắt đầu xây ở đây một khu tu viện và nhà nguyện cho các sơ dòng Bác Ái. Còn báo Pháp thời đó kể đầu năm 1942 chỗ này vẫn là công trường, tới tháng Tám năm ấy mới đặt viên đá đầu tiên của nhà nguyện.\n\nBây giờ mới tới chỗ lạ nè. Tường chính của nhà nguyện không trộn xi măng như nhà mình bây giờ. Thợ trộn vôi với mật mía để xây. Mái thì dốc, lợp ngói đỏ làm ở Việt Nam, dáng mái nghe nói giống mái nhà rông Tây Nguyên. Cửa sổ trên mái gắn kính màu mang từ Pháp qua.\n\nCòn màu hồng đậm của bức tường thì giữ từ hồi xây xong tới giờ.\n\nBước vô trong, bà con sẽ gặp một pho tượng Đức Mẹ cao chừng ba mét, nặng khoảng một tấn, đứng trên quả địa cầu. Tượng được thiết kế năm 1943. Điều đặc biệt là Đức Mẹ được tạc theo dáng một người phụ nữ Việt Nam.\n\nNgày trước, các sơ ở đây còn mở nhà trẻ, nuôi trẻ mồ côi, dạy các em may thêu. Phía sau nhà thờ giờ vẫn có quầy đồ thủ công của các sơ và các em.\n\nVậy đó bà con. Một ngôi nhà thờ kiểu Pháp, mà tường trộn mật mía, mái giống nhà rông, tượng Đức Mẹ mang dáng người Việt.",
     "nguon": [
      "https://thanhnien.vn/nha-tho-domaine-de-marie-lanh-dia-duc-ba-giua-long-da-lat-185260329222936747.htm",
      "https://en.wikipedia.org/wiki/Domaine_de_Marie",
      "https://vnexpress.net/nha-tho-doc-dao-tren-doi-mai-anh-dao-da-lat-2964644.html",
-     "https://vi.wikipedia.org/wiki/Nh%C3%A0_th%E1%BB%9D_Domaine_de_Marie"
+     "https://vi.wikipedia.org/wiki/Nh%C3%A0_th%E1%BB%9D_Domaine_de_Marie",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=155",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=159"
     ],
     "nguon_du_kien": [
      {
@@ -2815,11 +2983,13 @@
       "do_chac": "cao"
      },
      {
-      "du_kien": "Khởi công năm 1940 (năm xong lệch 1942/1943/1944 → không nêu)",
+      "du_kien": "Khởi công năm 1940 theo báo nay, Wikipedia (năm xong lệch 1942/1943/1944 → không nêu). Báo đương thời: 18/1/1942 Toàn quyền xem công trường \"trung tâm tôn giáo tương lai\" của các nữ tu Vinh Sơn (L'Écho annamite 21/1/1942, tập trích entreprises-coloniales.fr tr. 155); 23/8/1942 Đức cha Cassaigne làm phép, đặt viên đá đầu tiên nhà nguyện (L'Écho annamite 24/8/1942, tr. 159) → bài kể cả hai (soát 04/12/2026)",
       "nguon": [
        "https://thanhnien.vn/nha-tho-domaine-de-marie-lanh-dia-duc-ba-giua-long-da-lat-185260329222936747.htm",
        "https://vnexpress.net/nha-tho-doc-dao-tren-doi-mai-anh-dao-da-lat-2964644.html",
-       "https://en.wikipedia.org/wiki/Domaine_de_Marie"
+       "https://en.wikipedia.org/wiki/Domaine_de_Marie",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=155",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=159"
       ],
       "do_chac": "cao"
      },
@@ -2858,7 +3028,7 @@
       "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -2948,12 +3118,14 @@
    "chuyen_ke": {
     "tieu_de": "Đồi lưng cừu hay đồi đánh cù",
     "cau_mo": "Bên tay mình, mấy ngọn đồi cỏ xanh thoai thoải chạy dài kia là Đồi Cù. Cái tên nghe ngồ ngộ, mà giải thích ra có tới hai cách đó bà con.",
-    "bai_ke": "Bà con mình ơi, nhìn qua bên kia đường coi. Mấy ngọn đồi cỏ thoai thoải, xanh mướt, nằm ngay cạnh hồ Xuân Hương. Người Đà Lạt gọi là Đồi Cù.\n\nVì sao là Cù? Có hai cách giải thích. Cách thứ nhất: mấy ngọn đồi tròn tròn, nhìn xa giống lưng mấy con cừu đang nằm. Cách thứ hai: hồi xưa người mình gọi môn golf là \"đánh cù\". Đồi để đánh cù thì thành Đồi Cù. Cách nào đúng thì tới giờ chưa ai chốt, bà con thích cách nào thì nhớ cách đó.\n\nSân golf ở đây có từ thời Pháp, được gọi là sân golf đầu tiên ở Đông Dương. Còn có từ năm nào thì sách báo ghi lệch nhau cả chục năm, nên tụi em không nói năm. Nghe đồn sân làm ra cho vua Bảo Đại. Nhưng một tạp chí golf nước ngoài tính lại thời gian thì thấy không khớp, vì lúc sân đã có người chơi, vua còn chưa từ Pháp về. Chỉ biết về sau vua có lên đây chơi golf.\n\nHồi đầu sân chỉ có chín lỗ. Tới đầu những năm chín mươi, sân mới được làm lại thành mười tám lỗ như bây giờ.\n\nNgười Đà Lạt xưa thì ít ai đánh cù. Đồi Cù với họ là chỗ đi dạo. Nghe kể, đôi lứa hay rủ nhau lên đồi cho khỏi đụng mặt người quen. Trên đồi còn có mấy hồ nhỏ hứng nước mưa.\n\nVậy đó bà con. Lưng cừu hay đánh cù gì cũng được, ngọn đồi xanh này vẫn là chỗ thở của phố núi.",
+    "bai_ke": "Bà con mình ơi, nhìn qua bên kia đường coi. Mấy ngọn đồi cỏ thoai thoải, xanh mướt, nằm ngay cạnh hồ Xuân Hương. Người Đà Lạt gọi là Đồi Cù.\n\nVì sao là Cù? Có hai cách giải thích. Cách thứ nhất: mấy ngọn đồi tròn tròn, nhìn xa giống lưng mấy con cừu đang nằm. Cách thứ hai: hồi xưa người mình gọi môn golf là \"đánh cù\". Đồi để đánh cù thì thành Đồi Cù. Cách nào đúng thì tới giờ chưa ai chốt, bà con thích cách nào thì nhớ cách đó.\n\nSân golf ở đây có từ thời Pháp, được gọi là sân golf đầu tiên ở Đông Dương. Còn có từ năm nào thì sách báo ghi lệch nhau cả chục năm, nên tụi em không nói năm. Chỉ biết một tờ báo Pháp năm 1933 kể sân golf trước Thủy Tạ đã làm được chừng ba năm, sách hướng dẫn cùng năm ghi sân có mười tám lỗ. Nghe đồn sân làm ra cho vua Bảo Đại. Nhưng một tạp chí golf nước ngoài tính lại thời gian thì thấy không khớp, vì lúc sân đã có người chơi, vua còn chưa từ Pháp về. Chỉ biết về sau vua có lên đây chơi golf.\n\nMấy chục năm sau đó, sân chỉ có chín lỗ. Tới đầu những năm chín mươi, sân mới được làm lại thành mười tám lỗ như bây giờ.\n\nNgười Đà Lạt xưa thì ít ai đánh cù. Đồi Cù với họ là chỗ đi dạo. Nghe kể, đôi lứa hay rủ nhau lên đồi cho khỏi đụng mặt người quen. Trên đồi còn có mấy hồ nhỏ hứng nước mưa.\n\nVậy đó bà con. Lưng cừu hay đánh cù gì cũng được, ngọn đồi xanh này vẫn là chỗ thở của phố núi.",
     "nguon": [
      "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%93i_C%C3%B9",
      "docs/research/ky_uc/nhom_a.json (kho)",
      "https://english.vov.vn/en/travel/dalat-golf-course-shines-in-the-central-highlands-35346.vov",
      "https://www.golfcoursearchitecture.net/digital/magazine/issue76/38/",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=112",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=70",
      "https://www.muctimsonden.com/2024/04/mot-chut-huong-xua.html",
      "https://www.muctimsonden.com/2023/04/ho-xuan-huong-va-cac-ho-nho.html"
     ],
@@ -2982,6 +3154,14 @@
        "https://english.vov.vn/en/travel/dalat-golf-course-shines-in-the-central-highlands-35346.vov"
       ],
       "do_chac": "cao"
+     },
+     {
+      "du_kien": "Báo đương thời: tháng 6/1933 sân golf đối diện la Grenouillère (Thủy Tạ) \"đã làm được ba năm\" (tức từ ~1930), đường đánh dài 5 km; sách hướng dẫn cùng năm (André Bon) ghi sân 18 lỗ (L'Avenir du Tonkin 19/6 và 22/6/1933, tập trích entreprises-coloniales.fr tr. 112). Đồ án Hébrard 1923 đã tính câu lạc bộ giữa vườn làm sân golf (tr. 70). Khớp ý Golf Course Architecture (có trước khi Bảo Đại về nước 1932); lệch Wikipedia 1922. Sân 9 lỗ là tình trạng trước khi làm lại đầu thập niên 1990 (Wikipedia; bài 2001 nói liên doanh thêm 9 lỗ) → bài đổi \"hồi đầu chín lỗ\" thành \"mấy chục năm sau chỉ có chín lỗ\" (soát 04/12/2026)",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=112",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=70"
+      ],
+      "do_chac": "vừa"
      },
      {
       "du_kien": "Lời đồn sân xây cho Bảo Đại bị Golf Course Architecture cho là không thể vì thời điểm vua từ Pháp về",
@@ -3027,7 +3207,7 @@
       "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -5492,26 +5672,37 @@
     {
      "tieu_de": "Bảy héc ta chè cổ còn lại",
      "cau_mo": "Đồi chè Cầu Đất đây bà con. Giữa mấy trăm héc ta chè xanh, có một khoảnh chè cổ trồng từ thuở mới lập sở chè.",
-     "bai_ke": "Bà con mình ơi, đồi chè Cầu Đất bây giờ xanh mút mắt. Mà trong đó có một khoảnh chè cổ, trồng từ thời mới lập sở chè.\n\nBáo Công an Nhân dân thuật lời người trong công ty chè: những gốc chè shan đầu tiên ở đây do một ông chủ người Pháp tên Lortholary cho gieo, từ những năm đầu thế kỷ trước. Tên ông này tụi em mới thấy một nguồn ghi.\n\nSở chè thì nhiều nguồn cùng ghi lập năm 1927. Báo Văn hóa kể vài năm sau, chè đen Cầu Đất đã được bán sang Đức, Pháp, Hà Lan.\n\nCũng theo báo Công an Nhân dân, trong xưởng còn giữ sáu cái máy vò chè hiệu Marshalls với một máy sàng chè, chạy từ hồi sở chè mới lập. Nhà máy xưa cao bốn tầng, khung sắt, ván gỗ.\n\nRồi sở chè đổi chủ. Hai tờ báo cùng kể, từ năm 1960, mấy thương gia người Hoa mua lại sở trà, vẫn giữ nghề làm chè. Báo Văn hóa ghi họ quản sở trà được chừng mười lăm năm.\n\nTới lúc báo Công an Nhân dân viết bài, năm 2016, đồi chè shan cổ chỉ còn chừng bảy héc ta. Cây cao nhất chừng hai mét, gốc to nhất chưa tới bốn tấc, mà vẫn làm chè đen như thuở đầu.\n\nVậy đó bà con. Giữa đồi chè xanh mướt hôm nay, có một góc nhỏ chè cổ, đứng đó từ hồi sở chè mới gieo hạt.",
+     "bai_ke": "Bà con mình ơi, đồi chè Cầu Đất bây giờ xanh mút mắt. Mà trong đó có một khoảnh chè cổ, trồng từ thời mới lập sở chè.\n\nBáo Công an Nhân dân thuật lời người trong công ty chè: những gốc chè shan đầu tiên ở đây do một ông chủ người Pháp tên Lortholary cho gieo. Mà báo Pháp thời đó lại kể khác. Đồn điền do một công ty Pháp lập, buổi đầu người coi sở là ông La Moussaye. Ông Lortholary gần mười năm sau mới về làm giám đốc. Vậy ai cho gieo những hạt chè đầu tiên thì tụi em chưa dám nói chắc.\n\nCòn năm lập sở chè, 1927, thì báo xưa báo nay ghi giống nhau. Báo Văn hóa kể vài năm sau, chè đen Cầu Đất đã được bán sang Đức, Pháp, Hà Lan.\n\nCũng theo báo Công an Nhân dân, trong xưởng còn giữ sáu cái máy vò chè hiệu Marshalls với một máy sàng chè, chạy từ hồi sở chè mới lập. Nhà máy xưa cao bốn tầng, khung sắt, ván gỗ.\n\nRồi sở chè đổi chủ. Hai tờ báo cùng kể, từ năm 1960, mấy thương gia người Hoa mua lại sở trà, vẫn giữ nghề làm chè. Báo Văn hóa ghi họ quản sở trà được chừng mười lăm năm.\n\nTới lúc báo Công an Nhân dân viết bài, năm 2016, đồi chè shan cổ chỉ còn chừng bảy héc ta. Cây cao nhất chừng hai mét, gốc to nhất chưa tới bốn tấc, mà vẫn làm chè đen như thuở đầu.\n\nVậy đó bà con. Giữa đồi chè xanh mướt hôm nay, có một góc nhỏ chè cổ, đứng đó từ hồi sở chè mới gieo hạt.",
      "nguon": [
       "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=ky-uc-vung-che-co-nhat-tay-nguyen_824",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=28",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=1",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=18",
+      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19371207.2.15",
       "https://vnexpress.net/thoi-su/ly-do-tra-cau-dat-qua-tram-nam-van-thom-ngon-3765604.html",
-      "https://baovanhoa.vn/du-lich/doi-che-cau-dat-tu-nong-truong-che-cua-nguoi-phap-den-diem-check-in-sieu-hot-tai-da-lat-216551.html"
+      "https://baovanhoa.vn/du-lich/doi-che-cau-dat-tu-nong-truong-che-cua-nguoi-phap-den-diem-check-in-sieu-hot-tai-da-lat-216551.html",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=37"
      ],
      "nguon_du_kien": [
       {
-       "du_kien": "Gốc chè shan đầu tiên do ông chủ Pháp Lortholary cho gieo đầu thế kỷ 20 [Kim Ngân, Công an Nhân dân số 4062, 9/9/2016, tr. 4, đăng lại TVLĐ] — một nguồn, lời kể nhân viên công ty chè → \"mới thấy một nguồn\"",
+       "du_kien": "Gốc chè shan đầu tiên do ông chủ Pháp Lortholary cho gieo đầu thế kỷ 20 [Kim Ngân, Công an Nhân dân số 4062, 9/9/2016, tr. 4, đăng lại TVLĐ] — một nguồn, lời kể nhân viên công ty chè → \"mới thấy một nguồn\". Báo đương thời ghi khác: đồn điền Arbre-Broyé do công ty SICT lập năm 1927 (Le Monde des affaires 1952, tr. 28); 2/1933 giám đốc là Amaury de La Moussaye (L'Avenir du Tonkin 24/2/1933, tr. 1); Lortholary làm giám đốc từ khoảng 1936, thay La Moussaye trong hội đồng y tế tỉnh năm 1937 (Bulletin administratif de l'Annam 24/8/1937; La Dépêche d'Indochine 8/10/1938, tr. 18); Tràng An báo 7/12/1937 ghi \"Lortholary (Directeur P.I.T. Arbre Broyé)\" → bài kể cả hai, không nói ai gieo chè đầu tiên (soát 04/12/2026)",
        "nguon": [
-        "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=ky-uc-vung-che-co-nhat-tay-nguyen_824"
+        "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=ky-uc-vung-che-co-nhat-tay-nguyen_824",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=28",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=1",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=18",
+        "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19371207.2.15"
        ],
        "do_chac": "chưa chắc"
       },
       {
-       "du_kien": "Sở trà Cầu Đất lập năm 1927 [Công an Nhân dân 2016; VnExpress 19/6/2018; Báo Văn hóa]",
+       "du_kien": "Sở trà Cầu Đất lập năm 1927 [Công an Nhân dân 2016; VnExpress 19/6/2018; Báo Văn hóa]; báo đương thời: SICT lập đồn điền năm 1927 [Le Monde des affaires 1952, tập trích entreprises-coloniales.fr tr. 28; bài khảo cứu Cahiers d'outre-mer 1961, tr. 37]",
        "nguon": [
         "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=ky-uc-vung-che-co-nhat-tay-nguyen_824",
         "https://vnexpress.net/thoi-su/ly-do-tra-cau-dat-qua-tram-nam-van-thom-ngon-3765604.html",
-        "https://baovanhoa.vn/du-lich/doi-che-cau-dat-tu-nong-truong-che-cua-nguoi-phap-den-diem-check-in-sieu-hot-tai-da-lat-216551.html"
+        "https://baovanhoa.vn/du-lich/doi-che-cau-dat-tu-nong-truong-che-cua-nguoi-phap-den-diem-check-in-sieu-hot-tai-da-lat-216551.html",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=28",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=37"
        ],
        "do_chac": "cao"
       },
@@ -8107,7 +8298,67 @@
    "anh": [],
    "loai": "chuyen_xua",
    "chu_de": "ấp, làng xưa",
-   "duong": null
+   "duong": null,
+   "chuyen_them": [
+    {
+     "tieu_de": "Sáu khu phố cùng mang chữ Đa",
+     "cau_mo": "Ở Đà Lạt có nhiều nơi tên bắt đầu bằng chữ Đa. Riêng cái tên Đa Lợi của xóm Trại Hầm thì có giấy tờ ghi rõ ngày ra đời đó bà con.",
+     "bai_ke": "Bà con mình ơi, người Đà Lạt quen gọi xóm này là Trại Hầm. Còn cái tên Đa Lợi thì có giấy tờ ghi rõ ra đời lúc nào.\n\nHồi đó người Việt ở Đà Lạt thuộc một làng chung, gọi là làng Đà Lạt, gồm mười một xóm. Xóm nào tới đâu cũng không có ranh rõ ràng.\n\nCông báo xứ Trung Kỳ năm 1941 in một đạo dụ ký ngày 3 tháng 2. Dụ bỏ cái làng mười một xóm đó, chia lại thành sáu khu, khu nào cũng bắt đầu bằng chữ Đa: Đa Hòa, Đa Nghĩa, Đa Thành, Đa Lợi, Đa Phước, Đa Thọ.\n\nMỗi khu được vạch ranh theo đường sá, suối, chợ. Bản dụ ghi khu Đa Lợi gồm luôn xóm cũ Trại Hầm. Khu Đa Phước gồm Trại Mát với khu chia lô trồng rau. Khu Đa Thọ chạy dọc đường số 11, cạnh đường xe lửa.\n\nMấy cái tên đó sống lâu hơn tờ dụ. Tạp chí Xưa và Nay kể năm 1953 Đà Lạt có các ấp rau hoa như Đa Thành, Đa Lợi. Cuốn Cao nguyên miền Thượng in cuối thập niên 1960 còn nhắc thánh thất Cao Đài Đa Phước, Đa Thành. Trang đường phố của tỉnh ghi thời Pháp có đường Đệ nhị lộ Đa Thành, nay là đường Nguyễn Siêu.\n\nVậy là trên giấy, Trại Hầm thành Đa Lợi. Còn người trong vùng thì vẫn quen gọi tên cũ, nên tới giờ một xóm vẫn có hai tên.\n\nVậy đó bà con. Lần tới nghe ai nói Đa Lợi, Đa Thành, Đa Phước, mình biết mấy cái tên đó cùng ra đời một ngày, trong một tờ dụ.",
+     "nguon": [
+      "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=5",
+      "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat-nam-1953_219",
+      "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+      "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/nguyen-sieu.aspx",
+      "docs/research/chuyen_pho/ap-da-loi-trai-ham.json"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Dụ 3/2/1941 bỏ \"làng Đà Lạt\" gồm 11 xóm không ranh rõ (Le village de Dalat … avec ses onze hameaux sans limites définies est supprimé), lập sáu khu Đa Hòa, Đa Nghĩa, Đa Thành, Đa Lợi (gồm xóm cũ Trại Hầm), Đa Phước (gồm Trại Mát và khu chia lô trồng rau), Đa Thọ (dọc đường số 11 cạnh đường sắt, quanh km 96) [Bulletin administratif de l'Annam 5/3/1941, tr. 328–331, in lại trong tập trích entreprises-coloniales.fr \"Domaine des Belles-Vues\", PDF tr. 5] — công báo (nguồn chính thức)",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=5"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Ranh các khu theo đường, suối Cầu Quẹo, chợ Đa Nghĩa, Domaine des Belles-Vues… [cùng bản dụ, PDF tr. 5] — bài chỉ nói chung \"đường sá, suối, chợ\"",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=5"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Năm 1953 các ấp rau hoa người Việt: Ánh Sáng, Đa Thành, Đa Lợi, Đa Thiện… [Xưa & Nay số 150, 10/2003, tr. 24–25, đăng lại TVLĐ]",
+       "nguon": [
+        "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat-nam-1953_219"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Thánh thất Cao Đài Đa Phước, Đa Thành [Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng, 1969, đăng lại TVLĐ]",
+       "nguon": [
+        "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Thời Pháp gọi Đệ nhị lộ Đa Thành, năm 1953 đổi là Nguyễn Siêu [cổng tỉnh Lâm Đồng \"Đường phố Đà Lạt\", qua docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json; trang gốc nay 404]",
+       "nguon": [
+        "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/nguyen-sieu.aspx"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Xóm hai tên Đa Lợi / Trại Hầm, người Đà Lạt quen gọi Trại Hầm [chuyện ap-da-loi-trai-ham.json]. Ba nguồn sau (1953, 1969, đường phố) cùng cho thấy tên các khu 1941 còn dùng → ý \"sống lâu hơn tờ dụ\" có hơn 2 nguồn. Không đoán chữ \"Đa\" lấy từ đâu. Đa Thiện, Đa Phú KHÔNG thuộc sáu khu 1941 → bài không nêu",
+       "nguon": [
+        "docs/research/chuyen_pho/ap-da-loi-trai-ham.json"
+       ],
+       "do_chac": "cao"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    }
+   ]
   },
   {
    "id": "ap_da_thien",
@@ -13029,12 +13280,16 @@
    "chuyen_ke": {
     "tieu_de": "Cái hồ nhỏ giữ tên nhà máy nước",
     "cau_mo": "Phía bắc hồ Xuân Hương, gần đường Đinh Tiên Hoàng, có một cái hồ nhỏ mang cái tên nghe lạ: Hồ Nhà Máy Nước. Cái tên đó là dấu của nhà máy nước thứ hai của Đà Lạt đó bà con.",
-    "bai_ke": "Bà con mình ơi, hồi trước nước máy Đà Lạt lấy từ nhà máy bên hồ Than Thở. Phố đông dần, một nhà máy không đủ nữa.\n\nNăm 1949, thành phố xây thêm nhà máy nước thứ hai, ngay bên hồ Xuân Hương. Sách Địa chí Đà Lạt ghi năm này. Báo cáo của công ty cấp nước Lâm Đồng cũng ghi y vậy, và gọi nó là Nhà máy nước số 2.\n\nCách làm thì vầy. Một cái ống gang to cỡ ba tấc, gác trên mấy cái cầu đỡ bằng bê tông, dẫn nước hồ vô nhà máy. Trong nhà máy có trạm bơm, chỗ châm hóa chất, hai bể lắng cho đất cát chìm xuống, ba bể lọc cát để hở, rồi một bể chứa nước sạch.\n\nSách Địa chí kể tiếp, từ đầu những năm tám mươi, nhà máy thôi hút nước hồ Xuân Hương mà chuyển qua lấy nước thô từ hồ Chiến Thắng. Cái ống gang trên cầu bê tông từ đó bỏ không. Về sau nhà máy còn được nâng cấp.\n\nBáo cáo của công ty cấp nước ghi, rốt cuộc nhà máy nước hồ Xuân Hương ngừng chạy, vì khu đất nằm trong vùng giải tỏa để làm công viên đô thị Gold Valley.\n\nBây giờ trên bản đồ OpenStreetMap, sát chỗ bản đồ năm 1963 ghi Nhà Máy Nước, vẫn còn một cái hồ nhỏ mang tên Hồ Nhà Máy Nước.\n\nVậy đó bà con. Nhà máy không còn chạy nữa, mà cái tên thì nằm lại trên mặt một cái hồ nhỏ, nhắc người ta chỗ này từng lọc nước cho cả phố.",
+    "bai_ke": "Bà con mình ơi, nước máy Đà Lạt có từ sớm lắm. Báo xưa kể ống dẫn nước đã đặt từ đầu những năm hai mươi. Về sau có thêm nhà máy bên hồ Than Thở. Phố đông dần, mấy chỗ lấy nước cũ không đủ nữa.\n\nNăm 1949, thành phố xây thêm nhà máy nước thứ hai, ngay bên hồ Xuân Hương. Sách Địa chí Đà Lạt ghi năm này. Báo cáo của công ty cấp nước Lâm Đồng cũng ghi y vậy, và gọi nó là Nhà máy nước số 2.\n\nCách làm thì vầy. Một cái ống gang to cỡ ba tấc, gác trên mấy cái cầu đỡ bằng bê tông, dẫn nước hồ vô nhà máy. Trong nhà máy có trạm bơm, chỗ châm hóa chất, hai bể lắng cho đất cát chìm xuống, ba bể lọc cát để hở, rồi một bể chứa nước sạch.\n\nSách Địa chí kể tiếp, từ đầu những năm tám mươi, nhà máy thôi hút nước hồ Xuân Hương mà chuyển qua lấy nước thô từ hồ Chiến Thắng. Cái ống gang trên cầu bê tông từ đó bỏ không. Về sau nhà máy còn được nâng cấp.\n\nBáo cáo của công ty cấp nước ghi, rốt cuộc nhà máy nước hồ Xuân Hương ngừng chạy, vì khu đất nằm trong vùng giải tỏa để làm công viên đô thị Gold Valley.\n\nBây giờ trên bản đồ OpenStreetMap, sát chỗ bản đồ năm 1963 ghi Nhà Máy Nước, vẫn còn một cái hồ nhỏ mang tên Hồ Nhà Máy Nước.\n\nVậy đó bà con. Nhà máy không còn chạy nữa, mà cái tên thì nằm lại trên mặt một cái hồ nhỏ, nhắc người ta chỗ này từng lọc nước cho cả phố.",
     "nguon": [
      "https://dalatarchi-tranconghoakts.blogspot.com/2012/12/ia-chi-lat_9.html",
      "https://static2.vietstock.vn/data/HNX/2022/BCTN/VN/LDW_Baocaothuongnien_2022.pdf",
      "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
      "https://tuoitre.vn/nguoi-da-lat-giu-nuoc-dau-nguon-20191019212924314.htm",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=71",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=83",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=103",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=186",
      "https://www.openstreetmap.org/way/99661107",
      "ban_do_da_lat/1963/du_lieu/map_layers_1963.json"
     ],
@@ -13049,10 +13304,14 @@
       "do_chac": "cao"
      },
      {
-      "du_kien": "Trước đó nước máy lấy từ nhà máy hồ Than Thở (xây 1938), sách gọi là nhà máy nước cũ",
+      "du_kien": "Trước nhà máy hồ Xuân Hương có nhà máy hồ Than Thở (xây 1938), sách gọi là nhà máy nước cũ. Nhưng nước máy có từ trước nữa: dự án lấy nước suối Cam Ly của sở Công chánh năm 1921, ống đã sẵn (L'Éveil économique 21/10/1923, tập trích entreprises-coloniales.fr tr. 71); 12/1925 \"ống đã đặt từ ba năm\", bể chứa chưa xong (L'Écho annamite 11/12/1925, tr. 83); 3/1931 hội nghị ở Đà Lạt quyết làm bể cấp 4.000 m³/ngày (tr. 103); bài 1954 ghi \"nhà máy nước 1920\" (tr. 186) → bài chỉ nói ống đặt đầu thập niên 1920, không nói Than Thở là nhà máy đầu tiên (soát 04/12/2026)",
       "nguon": [
        "https://dalatarchi-tranconghoakts.blogspot.com/2012/12/ia-chi-lat_9.html",
-       "https://tuoitre.vn/nguoi-da-lat-giu-nuoc-dau-nguon-20191019212924314.htm"
+       "https://tuoitre.vn/nguoi-da-lat-giu-nuoc-dau-nguon-20191019212924314.htm",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=71",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=83",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=103",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=186"
       ],
       "do_chac": "cao"
      },
@@ -13101,7 +13360,7 @@
       "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-03",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [],
@@ -13300,6 +13559,8 @@
     "nguon": [
      "https://vinhson.net/giao-so-thanh-tam.html",
      "https://drtinhanh.blogspot.com/2018/11/nha-tho-thanh-tam-lat.html",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=97",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=106",
      "https://thanhnien.vn/nha-tho-domaine-de-marie-lanh-dia-duc-ba-giua-long-da-lat-185260329222936747.htm",
      "https://en.wikipedia.org/wiki/Domaine_de_Marie",
      "ban_do_da_lat/1963/du_lieu/map_layers_1963.json",
@@ -13320,6 +13581,14 @@
        "https://drtinhanh.blogspot.com/2018/11/nha-tho-thanh-tam-lat.html"
       ],
       "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Báo đương thời liên quan nhưng KHÔNG dùng trong bài: tháng 6/1929 Đà Lạt \"mới có một nhà nguyện nhỏ\", người ta bàn xây nhà thờ lớn (L'Éveil économique 9/6/1929, tr. 97); lễ Phục sinh 27/3/1932 khánh thành \"nhà thờ Đà Lạt\", quảng trường nhỏ trước nhà thờ vừa sửa (La Dépêche d'Indochine 30/3/1932, tr. 106) — báo không nói nhà thờ nào (có thể phần đầu nhà thờ Con Gà, đặt đá 7/1931), nên không gắn vào chuyện nhà thờ đầu tiên 1928 của biệt thự Thánh Tâm (soát 04/12/2026)",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=97",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=106"
+      ],
+      "do_chac": "chưa chắc"
      },
      {
       "du_kien": "Domaine de Marie là tu viện, nhà nguyện của dòng Nữ Tử Bác Ái, khởi công 1940 (khớp chuyện các sơ dọn đi)",
@@ -13367,7 +13636,7 @@
       "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-03",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [],
@@ -15739,7 +16008,7 @@
    "chuyen_ke": {
     "tieu_de": "Trường bà sơ sau rừng thông",
     "cau_mo": "Bên đường Trần Phú, ngó qua nhà thờ Con Gà, có một khu nhà của các bà sơ khuất sau hàng thông. Ngày xưa ở đây là trường Nazareth đó bà con.",
-    "bai_ke": "Bà con mình ơi, bản đồ Đà Lạt năm 1963 ghi chỗ này là Tu viện Saint Paul, tức tu viện Thánh Phaolô. Còn người Đà Lạt cũ thì nhớ nó bằng một cái tên khác: trường bà sơ Nazareth.\n\nSách Địa chí Đà Lạt ghi trường Nazareth khai giảng ngày 20 tháng 12 năm 1919. Sách cũng kể trường Nazareth nằm trong mấy công trình mọc lên đầu tiên, cùng thời với bưu điện, nhà máy điện, nhà máy nước. Vậy là trường có từ hồi phố núi còn thưa người lắm.\n\nMười mấy năm sau, báo Tràng An kể Đà Lạt có bốn trường lớn cho con em người Pháp, trong đó có trường Nazareth. Cùng bài, báo than trường cho con em người Việt chỉ có một, sáu lớp, chật chội lắm.\n\nÍt lâu sau nữa, báo L'Avenir du Tonkin đưa tin vua Bảo Đại tặng Kim Khánh cho mấy vị tu sĩ, trong đó có Mẹ Stanislas, bề trên trường Nazareth Đà Lạt, để ghi công dạy dỗ, giúp đời.\n\nTrường nằm bên đường Yersin cũ, nay là đường Trần Phú, gần khách sạn Du Parc. Người lớn lên ở khu này kể, đứng bên nhà thờ Con Gà ngó qua là thấy trường bà sơ, mà nhà cửa khuất sau rừng thông.\n\nBây giờ khu đất là nhà của các nữ tu dòng Thánh Phaolô thành Chartres, mang tên cộng đoàn Nazareth. Cái tên Nazareth tới giờ vẫn còn gắn với khu nhà này.\n\nVậy đó bà con. Một ngôi trường của các bà sơ có từ hồi Đà Lạt mới lập, nay vẫn lặng lẽ sau hàng thông.",
+    "bai_ke": "Bà con mình ơi, bản đồ Đà Lạt năm 1963 ghi chỗ này là Tu viện Saint Paul, tức tu viện Thánh Phaolô. Còn người Đà Lạt cũ thì nhớ nó bằng một cái tên khác: trường bà sơ Nazareth.\n\nSách Địa chí Đà Lạt ghi trường Nazareth khai giảng ngày 20 tháng 12 năm 1919. Sách cũng kể trường Nazareth nằm trong mấy công trình mọc lên đầu tiên, cùng thời với bưu điện, nhà máy điện, nhà máy nước. Vậy là trường có từ hồi phố núi còn thưa người lắm.\n\nMười mấy năm sau, báo Tràng An kể Đà Lạt có bốn trường lớn cho con em người Pháp, trong đó có trường Nazareth. Cùng bài, báo than trường cho con em người Việt chỉ có một, sáu lớp, chật chội lắm.\n\nÍt lâu sau nữa, báo L'Avenir du Tonkin đưa tin vua Bảo Đại tặng Kim Khánh cho mấy vị tu sĩ, trong đó có Mẹ Stanislas, bề trên trường Nazareth Đà Lạt, để ghi công dạy dỗ, giúp đời.\n\nTrường nằm bên đường Yersin cũ, nay là đường Trần Phú, gần khách sạn Du Parc. Người lớn lên ở khu này kể, đứng bên nhà thờ Con Gà ngó qua là thấy trường bà sơ, mà nhà cửa khuất sau rừng thông.\n\nCác nữ tu dòng Thánh Phaolô thành Chartres có mặt ở Đà Lạt từ sớm. Một tờ báo Pháp năm 1923 kể họ đã có nhà, nhà nguyện, trại mồ côi trên một khu đất rộng phía tây khách sạn lớn, bên đường đi Cam Ly, tức về phía khu đất này.\n\nBây giờ khu đất là nhà của các nữ tu dòng Thánh Phaolô thành Chartres, mang tên cộng đoàn Nazareth. Cái tên Nazareth tới giờ vẫn còn gắn với khu nhà này.\n\nVậy đó bà con. Một ngôi trường của các bà sơ có từ hồi Đà Lạt mới lập, nay vẫn lặng lẽ sau hàng thông.",
     "nguon": [
      "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
      "https://dalatarchi-tranconghoakts.blogspot.com/2012/12/ia-chi-lat_9.html",
@@ -15747,6 +16016,8 @@
      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf",
      "https://www.muctimsonden.com/2020/09/uong-yersin-alat-xua.html",
      "https://www.muctimsonden.com/2026/10/a-lat-nam-1919-tu-mot-buc-anh-en-nhung.html",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=63",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=114",
      "https://www.openstreetmap.org/way/777432604",
      "https://www.openstreetmap.org/way/475362783",
      "https://wikimapia.org/13472035/vi/%E2%9C%A0-d%C3%B2ng-Th%C3%A1nh-Phaol%C3%B4-Th%C3%A0nh-Chartres",
@@ -15784,6 +16055,14 @@
       "do_chac": "vừa"
      },
      {
+      "du_kien": "Năm 1923 Hội truyền giáo và các nữ tu Thánh Phaolô thành Chartres đã có nhà, nhà nguyện, trại mồ côi trên khu đất rộng phía tây khách sạn (Langbian Palace), bên đường Cam Ly (L'Éveil économique de l'Indochine 7/10/1923, tập trích entreprises-coloniales.fr tr. 63); 1933 các nữ tu này mở trường mẫu giáo Sainte-Enfance (L'Avenir du Tonkin 22/6/1933, tr. 114). Điểm 1963 nằm phía tây – tây nam Palace → khớp hướng; báo không nêu tên Nazareth nên bài chỉ nói \"về phía khu đất này\" (soát 04/12/2026)",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=63",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=114"
+      ],
+      "do_chac": "vừa"
+     },
+     {
       "du_kien": "Nay: ba toà nhà OSM 'Nữ Tu Thánh Phaolô Nazareth / Sisters of St. Paul de Chartres Nazareth' cách điểm 1963 25–47 m; Wikimapia ghi dòng Thánh Phaolô thành Chartres; bản đồ 1963 ghi 'Tu Viện Saint Paul'. Chưa có nguồn nói thẳng trường Nazareth 1919 do dòng Thánh Phaolô lập → bài chỉ nói 'nay là nhà các nữ tu… mang tên cộng đoàn Nazareth'",
       "nguon": [
        "https://www.openstreetmap.org/way/777432604",
@@ -15800,7 +16079,7 @@
       "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-03",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [],
@@ -18159,11 +18438,13 @@
    "chuyen_ke": {
     "tieu_de": "Xóm biệt thự cho nhà đông con",
     "cau_mo": "Khu Đại học Yersin phía trước, có nguồn ghi hồi xưa là một xóm biệt thự nhỏ, làm ra cho mấy gia đình ít tiền mà đông con đó bà con.",
-    "bai_ke": "Bà con mình ơi, nói tới biệt thự Đà Lạt, người ta hay nghĩ tới nhà lớn của người giàu. Mà có một khu biệt thự xưa lại làm ra cho mấy gia đình ít tiền.\n\nTrước hết là chuyện số biệt thự. Nhà nghiên cứu Hãn Nguyên, theo báo Người Lao Động, ghi năm 1923 Đà Lạt mới có chừng mười căn, tới cuối thập niên 1930 đã hơn bốn trăm. Sử gia Eric Jennings, qua báo Tuổi Trẻ, cũng ghi gần bốn trăm căn hồi đó, rồi chỉ năm năm sau đã gấp đôi. Phố mọc nhà nhanh vậy, mà không phải ai cũng đủ tiền cất biệt thự riêng.\n\nBáo Tuổi Trẻ kể kiến trúc sư Jacques Lagisquet vẽ một khu nhà mới, tự tay coi thợ làm. Khu này mang tên Cité-Jardin Decoux, nghĩa là khu nhà vườn Decoux, theo tên viên toàn quyền thời đó. Cuối năm 1942, chừng ba chục căn đã sẵn cho thuê, năm sau thêm hai chục căn. Nhà nhỏ, dáng nhà vùng núi Alps bên Pháp, có sẵn đồ đạc đơn giản, người mua được chọn một trong sáu kiểu.\n\nBáo Thanh Niên kể thêm, người xây là nhà thầu Nguyễn Văn Tiếng, quê Huế, người ta quen gọi là Xu Tiếng. Theo bài báo, khu nhà có năm mươi mốt căn, dành cho công chức Pháp lương thấp mà đông con.\n\nBài báo Tuổi Trẻ ghi chỗ cư xá xưa nay là khu vực Đại học Yersin. Tụi em mới thấy một nguồn nói chỗ này, nên bà con nghe để biết. Mấy căn nhà xưa nay còn bao nhiêu thì chưa có nguồn nào ghi.\n\nVậy đó bà con. Giữa thành phố biệt thự, từng có một xóm nhà nhỏ làm ra cho những nhà đông con.",
+    "bai_ke": "Bà con mình ơi, nói tới biệt thự Đà Lạt, người ta hay nghĩ tới nhà lớn của người giàu. Mà có một khu biệt thự xưa lại làm ra cho mấy gia đình ít tiền.\n\nTrước hết là chuyện số biệt thự. Nhà nghiên cứu Hãn Nguyên, theo báo Người Lao Động, ghi năm 1923 Đà Lạt mới có chừng mười căn, tới cuối thập niên 1930 đã hơn bốn trăm. Sử gia Eric Jennings, qua báo Tuổi Trẻ, cũng ghi gần bốn trăm căn hồi đó, rồi chỉ năm năm sau đã gấp đôi. Phố mọc nhà nhanh vậy, mà không phải ai cũng đủ tiền cất biệt thự riêng.\n\nBáo Tuổi Trẻ kể kiến trúc sư Jacques Lagisquet vẽ một khu nhà mới, tự tay coi thợ làm. Khu này mang tên Cité-Jardin Decoux, nghĩa là khu nhà vườn Decoux, theo tên viên toàn quyền thời đó. Báo Pháp thời đó ghi khu nhà khởi công giữa năm 1942. Tết năm sau, ba chục căn đầu đã xong, cho thuê từ đầu tháng Hai, mỗi nhà ở hai tháng, dành cho nhà có ít nhất hai con. Giữa năm 1944 xong thêm hai chục căn. Nhà nhỏ, dáng nhà vùng núi Alps bên Pháp, có sẵn đồ đạc đơn giản, người mua được chọn một trong sáu kiểu.\n\nBáo Thanh Niên kể thêm, người xây là nhà thầu Nguyễn Văn Tiếng, quê Huế, người ta quen gọi là Xu Tiếng. Theo bài báo, khu nhà dành cho công chức Pháp lương thấp mà đông con. Còn tổng cộng bao nhiêu căn thì mỗi nguồn một số: báo thời đó cộng lại năm mươi, Thanh Niên ghi năm mươi mốt, hồi ký của chính ông Decoux ghi sáu chục.\n\nBài báo Tuổi Trẻ ghi chỗ cư xá xưa nay là khu vực Đại học Yersin. Tụi em mới thấy một nguồn nói chỗ này, nên bà con nghe để biết. Mấy căn nhà xưa nay còn bao nhiêu thì chưa có nguồn nào ghi.\n\nVậy đó bà con. Giữa thành phố biệt thự, từng có một xóm nhà nhỏ làm ra cho những nhà đông con.",
     "nguon": [
      "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=biet-thu-co---hon-cua-da-lat-giu-gin-do-thi-hiem-co-tren-the-gioi_494",
      "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=bung-no-biet-thu_91",
      "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=van-hoi-trat-tu_93",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=158",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=163",
      "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=theo-dau-xua,-chuyen-cu-nguoi-xay-so-dia-du-dong-duong_1287",
      "https://www.openstreetmap.org/way/521598340"
     ],
@@ -18182,6 +18463,14 @@
        "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=van-hoi-trat-tu_93"
       ],
       "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Báo đương thời: 7/1942 cư xá vườn \"Amiral-Jean-Decoux\" xây trên đất cũ concession Borel, 20 biệt thự đã khởi công, kỹ sư Longeaux và kiến trúc sư Lagisquet (L'Écho annamite 6/7/1942, tập trích entreprises-coloniales.fr tr. 158); khởi công đầu 7/1942, Tết 1943 xong 30 nhà có đồ gỗ, cho thuê từ 1/2/1943, mỗi lượt 2 tháng, cho gia đình ít nhất hai con; đợt hai 20 nhà xong giữa 1944 (La Volonté indochinoise 11/1 và 20/1/1943; Indochine hebdomadaire 20/7/1944; tr. 163). Tổng số lệch: 50 (báo 1943–44), 51 (Thanh Niên 2016–17), 60 (hồi ký Decoux 1949) → bài nêu cả ba. Tuổi Trẻ ghi \"cuối 1942 ~30 căn\" — lệch vài tuần với Tết 1943 (soát 04/12/2026)",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=158",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=163"
+      ],
+      "do_chac": "cao"
      },
      {
       "du_kien": "Năm 1942 nhà thầu Nguyễn Văn Tiếng (\"Xu Tiếng\", sinh 1900 ở Huế) xây khu Cité Decoux 51 căn cho công chức Pháp lương thấp, đông con [Thanh Niên 2017] — khớp số ~50 căn của Tuổi Trẻ → hai nguồn khớp về năm, cỡ khu",
@@ -18305,6 +18594,98 @@
    "anh": [],
    "loai": "chuyen_xua",
    "chu_de": "đường sắt răng cưa",
+   "duong": null
+  },
+  {
+   "id": "xua5_cu_xa_ngoan_muc_bellevue",
+   "ten_nay": "Cư xá Ngoạn Mục (Cité Bellevue), đường Lê Lai",
+   "ten_cu": "Domaine des Belles-Vues / Cité David / Cité Bellevue",
+   "lat": 11.9453394,
+   "lon": 108.4234233,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Ngọn đồi mang tên cảnh đẹp",
+    "cau_mo": "Đường Lê Lai đây bà con. Mấy căn biệt thự cũ rải trên đồi thông này, người Đà Lạt xưa gọi chung là cư xá Ngoạn Mục.",
+    "bai_ke": "Bà con mình ơi, ngọn đồi thông dọc đường Lê Lai có một cái tên xưa nghe đẹp lắm: cư xá Ngoạn Mục. Tiếng Pháp là Cité Bellevue, nghĩa là khu cảnh đẹp. Bản đồ OpenStreetMap bây giờ vẫn ghi cả vùng này là Cư xá Ngoạn Mục.\n\nKhu này lập ra lúc nào? Báo nay ghi biệt thự ở đây có từ những năm hai mươi. Còn tập tài liệu Pháp gom báo xưa thì ghi khoảng năm 1937, ông Achille David, chủ một đồn điền cao su ở Nam Kỳ, lập khu đất tên Domaine des Belles-Vues, tức điền trang Cảnh Đẹp, có lúc gọi là Cité David. Một phần đất trồng cà phê, nuôi ngựa.\n\nĐất được chia lô cất biệt thự. Một bản vẽ của kiến trúc sư còn ghi căn nhà cho lô số mười bốn. Trên đỉnh đồi có một khối nhà bê tông có lầu, xây vài năm sau.\n\nGiữa năm 1942, viên toàn quyền ghé xem. Báo L'Écho annamite viết khu mới chia lô có gu, đã có nhiều biệt thự nằm giữa cảnh đẹp, đường đang làm, cây đang trồng.\n\nMấy con đường trong cư xá hồi đó mang tên người Pháp. Tài liệu đối chiếu ghi đường Carnivey nay là Lê Lai, đường Robelin nay là Lê Thánh Tôn, đường Fernand Millet nay là Dã Tượng.\n\nBáo nay đếm biệt thự dọc Lê Lai mỗi bài một số, mười lăm, mười bảy, có bài ghi mười chín. Báo còn kể có một căn trên tường khắc chữ PAX, tiếng La-tinh nghĩa là bình an.\n\nBây giờ dãy biệt thự đó được sửa lại làm chỗ nghỉ cho khách, mang tên mới.\n\nVậy đó bà con. Nhà đổi chủ, đường đổi tên, mà cái tên Ngoạn Mục vẫn nằm trên bản đồ, nhắc một ngọn đồi từng được đặt tên theo cảnh đẹp.",
+    "nguon": [
+     "https://baohatinh.vn/lang-phap-gan-mot-the-ky-o-trung-tam-da-lat-post141429.html",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=1",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=11",
+     "https://www.openstreetmap.org/way/1307493492",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=7",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=4",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=5",
+     "https://vnexpress.net/biet-thu-co-giua-ngan-thong-2935144.html",
+     "https://e.vnexpress.net/news/travel/places/find-that-je-ne-sais-quoi-in-vietnam-s-city-of-love-3650364.html"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Người Đà Lạt gọi khu biệt thự đường Lê Lai là cư xá Ngoạn Mục, tiếng Pháp Cité Bellevue, nay là khu nghỉ Ana Mandara Villas [Báo Hà Tĩnh 3/10/2017, theo VnExpress]; tập trích entreprises-coloniales.fr ghi \"Cité Bellevue – cư xá Ngoạn Mục\", đường Carnivey (Lê Lai) 15 biệt thự, sửa giữa thập niên 2000 thành khu nghỉ Ana Mandara [PDF tr. 1, 11]; OSM ghi khu dân cư \"Cư xá Ngoạn Mục\" (Nominatim 04/12/2026) → ba nguồn",
+      "nguon": [
+       "https://baohatinh.vn/lang-phap-gan-mot-the-ky-o-trung-tam-da-lat-post141429.html",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=1",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=11",
+       "https://www.openstreetmap.org/way/1307493492"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Năm lập lệch: báo nay \"người Pháp xây từ những năm 1920\" [Báo Hà Tĩnh/VnExpress 2017]; tập trích: Domaine des Belles-Vues (Cité David) do Achille David (chủ đồn điền cao su An Phước, chủ rạp Casino Sài Gòn) lập khoảng 1937, một phần trồng cà phê, nuôi ngựa [ghi chú biên soạn, PDF tr. 1] → bài kể cả hai. Bỏ tên bà Haffner-Vielle và người được phỏng vấn (có thể còn sống); bỏ chuyện rạp, cao su",
+      "nguon": [
+       "https://baohatinh.vn/lang-phap-gan-mot-the-ky-o-trung-tam-da-lat-post141429.html",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=1"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Bản vẽ Léonard & Veysseyre 2/5/1939 cho lô số 14; \"villa Provence\" 1941 [PDF tr. 7]. Biệt thự bê tông có lầu ~5 ha trên đỉnh Domaine des Belles-Vues, xây 1939–1940 [Bulletin administratif de l'Annam 1/12/1940 kèm chú thích, PDF tr. 4] — bài không nêu tên biệt thự (ghép từ tên người trong gia đình)",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=7",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=4"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Ngày 17/6/1942 Toàn quyền Decoux xem \"Cité des Belles-Vues\" do ông David dẫn: \"lotissement … effectué avec goût, compte déjà un grand nombre de villas\", đang làm đường, trồng cây [L'Écho annamite 19/6/1942, PDF tr. 7]; dụ 3/2/1941 đã lấy \"Domaine des Belles-Vues\" làm ranh khu Đa Nghĩa [BAA 5/3/1941, PDF tr. 5] → hai văn bản đương thời cho thấy khu có thật 1941–42",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=7",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=5"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Tên đường xưa – nay: Carnivey → Lê Lai, Robelin → Lê Thánh Tôn, Fernand Millet → Dã Tượng (cùng Mgr Cassaigne → Mai Hắc Đế, Henri Maitre → Yết Kiêu, Mossard → Hàn Thuyên) [bảng đối chiếu của trang biên soạn, dựa thư thị trưởng 18/4/1951 và bản đồ cư xá 4/1954, PDF tr. 11] — một nguồn biên soạn",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=11"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Số biệt thự lệch: 15 (entreprises-coloniales.fr; Báo Hà Tĩnh), 17 (Báo Hà Tĩnh cùng bài, VnExpress quốc tế), 19 (VnExpress 26/9/2007 khi mở khu nghỉ) → bài nêu cả ba, không chọn. Chữ PAX khắc trên tường một căn [Báo Hà Tĩnh/VnExpress 2017] — một nguồn → \"báo còn kể\". Bỏ chuyện nhà hư năm 1945 (chiến tranh); không khen, không nêu giá, tên khu nghỉ chỉ ghi ở ten_noi/nguồn",
+      "nguon": [
+       "https://baohatinh.vn/lang-phap-gan-mot-the-ky-o-trung-tam-da-lat-post141429.html",
+       "https://vnexpress.net/biet-thu-co-giua-ngan-thong-2935144.html",
+       "https://e.vnexpress.net/news/travel/places/find-that-je-ne-sais-quoi-in-vietnam-s-city-of-love-3650364.html",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=11"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Toạ độ: Nominatim \"Ana Mandara Dalat\" → OSM way 1307493492 (11.9453394, 108.4234233), địa chỉ \"Cư xá Ngoạn Mục, Phường Cam Ly - Đà Lạt\"",
+      "nguon": [
+       "https://www.openstreetmap.org/way/1307493492"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-04",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "biệt thự",
    "duong": null
   },
   {

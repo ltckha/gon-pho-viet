@@ -1,0 +1,59 @@
+{
+ "slug": "xua5-ap-da-loi-sau-khu-pho-1941",
+ "ten": "Ấp Đa Lợi – Trại Hầm",
+ "ten_cu": "Trại Hầm",
+ "ten_noi": "Ấp Đa Lợi – Trại Hầm",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt xưa",
+ "tieu_de": "Sáu khu phố cùng mang chữ Đa",
+ "cau_mo": "Ở Đà Lạt có nhiều nơi tên bắt đầu bằng chữ Đa. Riêng cái tên Đa Lợi của xóm Trại Hầm thì có giấy tờ ghi rõ ngày ra đời đó bà con.",
+ "bai_ke": "Bà con mình ơi, người Đà Lạt quen gọi xóm này là Trại Hầm. Còn cái tên Đa Lợi thì có giấy tờ ghi rõ ra đời lúc nào.\n\nHồi đó người Việt ở Đà Lạt thuộc một làng chung, gọi là làng Đà Lạt, gồm mười một xóm. Xóm nào tới đâu cũng không có ranh rõ ràng.\n\nCông báo xứ Trung Kỳ năm 1941 in một đạo dụ ký ngày 3 tháng 2. Dụ bỏ cái làng mười một xóm đó, chia lại thành sáu khu, khu nào cũng bắt đầu bằng chữ Đa: Đa Hòa, Đa Nghĩa, Đa Thành, Đa Lợi, Đa Phước, Đa Thọ.\n\nMỗi khu được vạch ranh theo đường sá, suối, chợ. Bản dụ ghi khu Đa Lợi gồm luôn xóm cũ Trại Hầm. Khu Đa Phước gồm Trại Mát với khu chia lô trồng rau. Khu Đa Thọ chạy dọc đường số 11, cạnh đường xe lửa.\n\nMấy cái tên đó sống lâu hơn tờ dụ. Tạp chí Xưa và Nay kể năm 1953 Đà Lạt có các ấp rau hoa như Đa Thành, Đa Lợi. Cuốn Cao nguyên miền Thượng in cuối thập niên 1960 còn nhắc thánh thất Cao Đài Đa Phước, Đa Thành. Trang đường phố của tỉnh ghi thời Pháp có đường Đệ nhị lộ Đa Thành, nay là đường Nguyễn Siêu.\n\nVậy là trên giấy, Trại Hầm thành Đa Lợi. Còn người trong vùng thì vẫn quen gọi tên cũ, nên tới giờ một xóm vẫn có hai tên.\n\nVậy đó bà con. Lần tới nghe ai nói Đa Lợi, Đa Thành, Đa Phước, mình biết mấy cái tên đó cùng ra đời một ngày, trong một tờ dụ.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Dụ 3/2/1941 bỏ \"làng Đà Lạt\" gồm 11 xóm không ranh rõ (Le village de Dalat … avec ses onze hameaux sans limites définies est supprimé), lập sáu khu Đa Hòa, Đa Nghĩa, Đa Thành, Đa Lợi (gồm xóm cũ Trại Hầm), Đa Phước (gồm Trại Mát và khu chia lô trồng rau), Đa Thọ (dọc đường số 11 cạnh đường sắt, quanh km 96) [Bulletin administratif de l'Annam 5/3/1941, tr. 328–331, in lại trong tập trích entreprises-coloniales.fr \"Domaine des Belles-Vues\", PDF tr. 5] — công báo (nguồn chính thức)",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=5"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Ranh các khu theo đường, suối Cầu Quẹo, chợ Đa Nghĩa, Domaine des Belles-Vues… [cùng bản dụ, PDF tr. 5] — bài chỉ nói chung \"đường sá, suối, chợ\"",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=5"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Năm 1953 các ấp rau hoa người Việt: Ánh Sáng, Đa Thành, Đa Lợi, Đa Thiện… [Xưa & Nay số 150, 10/2003, tr. 24–25, đăng lại TVLĐ]",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat-nam-1953_219"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Thánh thất Cao Đài Đa Phước, Đa Thành [Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng, 1969, đăng lại TVLĐ]",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Thời Pháp gọi Đệ nhị lộ Đa Thành, năm 1953 đổi là Nguyễn Siêu [cổng tỉnh Lâm Đồng \"Đường phố Đà Lạt\", qua docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json; trang gốc nay 404]",
+   "nguon": [
+    "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/nguyen-sieu.aspx"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Xóm hai tên Đa Lợi / Trại Hầm, người Đà Lạt quen gọi Trại Hầm [chuyện ap-da-loi-trai-ham.json]. Ba nguồn sau (1953, 1969, đường phố) cùng cho thấy tên các khu 1941 còn dùng → ý \"sống lâu hơn tờ dụ\" có hơn 2 nguồn. Không đoán chữ \"Đa\" lấy từ đâu. Đa Thiện, Đa Phú KHÔNG thuộc sáu khu 1941 → bài không nêu",
+   "nguon": [
+    "docs/research/chuyen_pho/ap-da-loi-trai-ham.json"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.9338005,
+ "lon": 108.4652318,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false
+}

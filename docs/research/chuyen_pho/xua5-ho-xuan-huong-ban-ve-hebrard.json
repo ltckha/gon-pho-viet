@@ -1,0 +1,74 @@
+{
+ "slug": "xua5-ho-xuan-huong-ban-ve-hebrard",
+ "ten": "Hồ Xuân Hương",
+ "ten_cu": "Grand Lac",
+ "ten_noi": "Hồ Xuân Hương",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt xưa",
+ "tieu_de": "Bản vẽ năm 1923 quanh cái hồ",
+ "cau_mo": "Quanh hồ Xuân Hương có trường học, có sân golf, có nhà Thủy Tạ. Gần trăm năm trước, mấy thứ này đã nằm trên một tấm bản vẽ, cùng nhiều thứ không bao giờ được xây.",
+ "bai_ke": "Bà con mình ơi, năm 1923 kiến trúc sư Ernest Hébrard vẽ đồ án cho Đà Lạt. Báo Tuổi Trẻ, theo nhà nghiên cứu Trần Đức Tài, kể đồ án tính cho một thủ phủ ba trăm ngàn dân, trong khi Đà Lạt lúc đó mới chừng một ngàn rưỡi người. Báo Pháp cùng năm đưa tin đồ án được duyệt.\n\nTrước khi vẽ, ông xin đi coi Baguio, thành phố nghỉ mát của người Mỹ bên Philippines, cũng cao, cũng rừng thông.\n\nTâm của bản vẽ là cái hồ. Báo Pháp thuật lại: sát mép nước có một sòng bài nối với khách sạn lớn, dưới chân có một nhà trà ngay trên mặt nước. Trên hồ có vài đảo nhỏ, mỗi đảo một cái chòi. Phía đông bắc hồ là trường trai cho bốn trăm rưỡi học trò, một khu thể thao, một câu lạc bộ giữa sân golf. Trên mỏm đồi phía đông bắc còn tính bảy tòa nhà cho chính phủ Đông Dương.\n\nVậy cái nào thành thật? Phía đông bắc hồ, về sau có trường Lycée Yersin. Sân golf Đồi Cù, sân vận động cũng nằm phía bắc hồ. Sòng bài thì không có. Đảo chỉ có một, là cái đảo nhà Thủy Tạ. Bảy tòa nhà chính phủ thì chưa bao giờ xây.\n\nĐồ án cũng bị chọc. Một tờ báo nhỏ ở Đà Lạt đăng mục tin bịa, chế bản vẽ có \"tám mươi ba cái hồ tự rút cạn\". Trần Đức Tài kể vài năm sau đồ án bị gác lại, biệt thự đủ kiểu mọc lên.\n\nVậy đó bà con. Đi một vòng hồ là mình đi giữa một bản vẽ cũ, phần thành thật, phần nằm lại trên giấy.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Đồ án Hébrard 1923 tính cho thủ phủ 300.000 dân khi Đà Lạt ~1.500 người [Trần Đức Tài, Tuổi Trẻ 2014 kỳ 3, đăng lại TVLĐ]; cuối 9/1923 đồ án được duyệt [L'Éveil économique de l'Indochine 30/9/1923, tập trích entreprises-coloniales.fr PDF tr. 60] → hai nguồn về đồ án 1923",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=nguoi-viet-len-tieng_90",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=60"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Trước khi vẽ, Hébrard xin đi xem Baguio (Philippines) [L'Éveil économique 12/8/1923, PDF tr. 54]",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=54"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Đồ án lấy Hồ làm tâm; casino sát hồ ngang mặt nước, nối với Palace, dưới chân hiên và nhà trà trên mặt nước; trường trai đông bắc hồ cho 450 học trò; câu lạc bộ thể thao giữa sân golf, khu thể thao đông bắc hồ; 7 tòa nhà chính phủ trên mỏm đồi đông bắc hồ [L'Éveil économique 21/10/1923, PDF tr. 67, 69, 70]; đường quanh hồ, vài đảo có chòi [7/10/1923, tr. 62]. Đây là bài báo thuật chính đồ án (nguồn gốc) — kể là \"báo Pháp thuật lại\"",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=67",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=69",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=70",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=62"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Cái thành: Lycée Yersin ở phía đông bắc hồ (quyết xây 1927, bài 1954, PDF tr. 187); sân golf đối diện Grenouillère làm từ ~1930 (tr. 112); sân vận động mới gần sân golf 1943 (tr. 162); một đảo Thủy Tạ (chuyện thuy-ta.json). Bài KHÔNG nói các công trình này làm theo đồ án Hébrard, chỉ đặt cạnh nhau. Casino và khu chính phủ không xây (trang biên soạn ghi \"dự định, không làm\")",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=187",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=112",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=162",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=70"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Báo Le Camly (Đà Lạt) số 22/3/1924 mục \"Tin bịa\" châm đồ án Hébrard với \"83 hồ tự rút cạn\" [Trần Đức Tài, Tuổi Trẻ 2014 kỳ 2] — một nguồn",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---do-thi-hoang-vu_89"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Từ 1930 đồ án bị gác, biệt thự đủ kiểu mọc lên [Trần Đức Tài, Tuổi Trẻ 2014 kỳ 4]; năm 1933 Pineau vẽ bộ đồ án mới [L'Avenir du Tonkin 27/4/1937, PDF tr. 132] → hai nguồn khớp ý đồ án 1923 không theo tới cùng. Bài nói \"vài năm sau\", không nêu năm",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=bung-no-biet-thu_91",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=132"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Không lặp chuyện \"Ai nghĩ ra cái hồ giữa phố\" (Cunhac/O'Neill, Pineau 1932) — chuyện này chỉ kể đồ án 1923",
+   "nguon": [
+    "docs/research/chuyen_pho/xua3-ho-xuan-huong-ai-nghi-ra-ho.json"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.942,
+ "lon": 108.442,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false
+}

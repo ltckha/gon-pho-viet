@@ -1,0 +1,75 @@
+{
+ "slug": "xua5-cu-xa-ngoan-muc-bellevue",
+ "ten": "Cư xá Ngoạn Mục (Cité Bellevue), đường Lê Lai",
+ "ten_cu": "Domaine des Belles-Vues / Cité David / Cité Bellevue",
+ "ten_noi": "Cư xá Ngoạn Mục (Cité Bellevue), đường Lê Lai",
+ "loai": "chuyen_xua",
+ "chu_de": "biệt thự",
+ "tieu_de": "Ngọn đồi mang tên cảnh đẹp",
+ "cau_mo": "Đường Lê Lai đây bà con. Mấy căn biệt thự cũ rải trên đồi thông này, người Đà Lạt xưa gọi chung là cư xá Ngoạn Mục.",
+ "bai_ke": "Bà con mình ơi, ngọn đồi thông dọc đường Lê Lai có một cái tên xưa nghe đẹp lắm: cư xá Ngoạn Mục. Tiếng Pháp là Cité Bellevue, nghĩa là khu cảnh đẹp. Bản đồ OpenStreetMap bây giờ vẫn ghi cả vùng này là Cư xá Ngoạn Mục.\n\nKhu này lập ra lúc nào? Báo nay ghi biệt thự ở đây có từ những năm hai mươi. Còn tập tài liệu Pháp gom báo xưa thì ghi khoảng năm 1937, ông Achille David, chủ một đồn điền cao su ở Nam Kỳ, lập khu đất tên Domaine des Belles-Vues, tức điền trang Cảnh Đẹp, có lúc gọi là Cité David. Một phần đất trồng cà phê, nuôi ngựa.\n\nĐất được chia lô cất biệt thự. Một bản vẽ của kiến trúc sư còn ghi căn nhà cho lô số mười bốn. Trên đỉnh đồi có một khối nhà bê tông có lầu, xây vài năm sau.\n\nGiữa năm 1942, viên toàn quyền ghé xem. Báo L'Écho annamite viết khu mới chia lô có gu, đã có nhiều biệt thự nằm giữa cảnh đẹp, đường đang làm, cây đang trồng.\n\nMấy con đường trong cư xá hồi đó mang tên người Pháp. Tài liệu đối chiếu ghi đường Carnivey nay là Lê Lai, đường Robelin nay là Lê Thánh Tôn, đường Fernand Millet nay là Dã Tượng.\n\nBáo nay đếm biệt thự dọc Lê Lai mỗi bài một số, mười lăm, mười bảy, có bài ghi mười chín. Báo còn kể có một căn trên tường khắc chữ PAX, tiếng La-tinh nghĩa là bình an.\n\nBây giờ dãy biệt thự đó được sửa lại làm chỗ nghỉ cho khách, mang tên mới.\n\nVậy đó bà con. Nhà đổi chủ, đường đổi tên, mà cái tên Ngoạn Mục vẫn nằm trên bản đồ, nhắc một ngọn đồi từng được đặt tên theo cảnh đẹp.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Người Đà Lạt gọi khu biệt thự đường Lê Lai là cư xá Ngoạn Mục, tiếng Pháp Cité Bellevue, nay là khu nghỉ Ana Mandara Villas [Báo Hà Tĩnh 3/10/2017, theo VnExpress]; tập trích entreprises-coloniales.fr ghi \"Cité Bellevue – cư xá Ngoạn Mục\", đường Carnivey (Lê Lai) 15 biệt thự, sửa giữa thập niên 2000 thành khu nghỉ Ana Mandara [PDF tr. 1, 11]; OSM ghi khu dân cư \"Cư xá Ngoạn Mục\" (Nominatim 04/12/2026) → ba nguồn",
+   "nguon": [
+    "https://baohatinh.vn/lang-phap-gan-mot-the-ky-o-trung-tam-da-lat-post141429.html",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=1",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=11",
+    "https://www.openstreetmap.org/way/1307493492"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Năm lập lệch: báo nay \"người Pháp xây từ những năm 1920\" [Báo Hà Tĩnh/VnExpress 2017]; tập trích: Domaine des Belles-Vues (Cité David) do Achille David (chủ đồn điền cao su An Phước, chủ rạp Casino Sài Gòn) lập khoảng 1937, một phần trồng cà phê, nuôi ngựa [ghi chú biên soạn, PDF tr. 1] → bài kể cả hai. Bỏ tên bà Haffner-Vielle và người được phỏng vấn (có thể còn sống); bỏ chuyện rạp, cao su",
+   "nguon": [
+    "https://baohatinh.vn/lang-phap-gan-mot-the-ky-o-trung-tam-da-lat-post141429.html",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=1"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Bản vẽ Léonard & Veysseyre 2/5/1939 cho lô số 14; \"villa Provence\" 1941 [PDF tr. 7]. Biệt thự bê tông có lầu ~5 ha trên đỉnh Domaine des Belles-Vues, xây 1939–1940 [Bulletin administratif de l'Annam 1/12/1940 kèm chú thích, PDF tr. 4] — bài không nêu tên biệt thự (ghép từ tên người trong gia đình)",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=7",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=4"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Ngày 17/6/1942 Toàn quyền Decoux xem \"Cité des Belles-Vues\" do ông David dẫn: \"lotissement … effectué avec goût, compte déjà un grand nombre de villas\", đang làm đường, trồng cây [L'Écho annamite 19/6/1942, PDF tr. 7]; dụ 3/2/1941 đã lấy \"Domaine des Belles-Vues\" làm ranh khu Đa Nghĩa [BAA 5/3/1941, PDF tr. 5] → hai văn bản đương thời cho thấy khu có thật 1941–42",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=7",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=5"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Tên đường xưa – nay: Carnivey → Lê Lai, Robelin → Lê Thánh Tôn, Fernand Millet → Dã Tượng (cùng Mgr Cassaigne → Mai Hắc Đế, Henri Maitre → Yết Kiêu, Mossard → Hàn Thuyên) [bảng đối chiếu của trang biên soạn, dựa thư thị trưởng 18/4/1951 và bản đồ cư xá 4/1954, PDF tr. 11] — một nguồn biên soạn",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=11"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Số biệt thự lệch: 15 (entreprises-coloniales.fr; Báo Hà Tĩnh), 17 (Báo Hà Tĩnh cùng bài, VnExpress quốc tế), 19 (VnExpress 26/9/2007 khi mở khu nghỉ) → bài nêu cả ba, không chọn. Chữ PAX khắc trên tường một căn [Báo Hà Tĩnh/VnExpress 2017] — một nguồn → \"báo còn kể\". Bỏ chuyện nhà hư năm 1945 (chiến tranh); không khen, không nêu giá, tên khu nghỉ chỉ ghi ở ten_noi/nguồn",
+   "nguon": [
+    "https://baohatinh.vn/lang-phap-gan-mot-the-ky-o-trung-tam-da-lat-post141429.html",
+    "https://vnexpress.net/biet-thu-co-giua-ngan-thong-2935144.html",
+    "https://e.vnexpress.net/news/travel/places/find-that-je-ne-sais-quoi-in-vietnam-s-city-of-love-3650364.html",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=11"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Toạ độ: Nominatim \"Ana Mandara Dalat\" → OSM way 1307493492 (11.9453394, 108.4234233), địa chỉ \"Cư xá Ngoạn Mục, Phường Cam Ly - Đà Lạt\"",
+   "nguon": [
+    "https://www.openstreetmap.org/way/1307493492"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.9453394,
+ "lon": 108.4234233,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false
+}

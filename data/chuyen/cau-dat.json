@@ -49,12 +49,16 @@
    "mot_nguon": false
   },
   {
-   "nam": "1931",
-   "su_kien": "Sở trà Cầu Đất trồng và khai thác trên 600 ha.",
+   "nam": "1930–1941",
+   "su_kien": "Báo cáo của công ty chủ đồn điền chè Arbre-Broyé (Cầu Đất) ghi diện tích chè 425 ha năm 1930, chừng 460 ha năm 1934 và 1941; một bài báo nay ghi \"trên 600 ha\" năm 1931.",
    "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=28",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=4",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=22",
     "https://www.vietnamplus.vn/kham-pha-vung-trong-tra-gan-100-nam-tuoi-tai-da-lat-post613650.vnp"
    ],
-   "mot_nguon": true
+   "mot_nguon": false,
+   "ghi_chu": "Báo đương thời (tập trích của entreprises-coloniales.fr): 425 ha năm 1930 (Le Monde des affaires 1952, PDF tr. 28), 461 ha năm 1934 (L'Information d'Indochine 13/10/1934, tr. 4), 460 ha chè, 425 ha đang hái năm 1941 (La Dépêche d'Indochine 19/6/1941, tr. 22), 411 ha năm 1947 (tr. 27). Niên giám 1933 ghi cả đồn điền 950 ha, 800 ha đã trồng (tính cả cây khác, tr. 1). \"Trên 600 ha\" năm 1931 chỉ Vietnam+ (CAND 2016 ghi 600 ha, không năm) — chưa thấy báo xưa nào ghi số này cho diện tích chè. Đồn điền do công ty SICT lập năm 1927. Soát 04/12/2026."
   },
   {
    "nam": "1931",

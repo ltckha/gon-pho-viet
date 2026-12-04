@@ -8,7 +8,7 @@
  "chu_de": "công trình cấp nước",
  "tieu_de": "Cái hồ nhỏ giữ tên nhà máy nước",
  "cau_mo": "Phía bắc hồ Xuân Hương, gần đường Đinh Tiên Hoàng, có một cái hồ nhỏ mang cái tên nghe lạ: Hồ Nhà Máy Nước. Cái tên đó là dấu của nhà máy nước thứ hai của Đà Lạt đó bà con.",
- "bai_ke": "Bà con mình ơi, hồi trước nước máy Đà Lạt lấy từ nhà máy bên hồ Than Thở. Phố đông dần, một nhà máy không đủ nữa.\n\nNăm 1949, thành phố xây thêm nhà máy nước thứ hai, ngay bên hồ Xuân Hương. Sách Địa chí Đà Lạt ghi năm này. Báo cáo của công ty cấp nước Lâm Đồng cũng ghi y vậy, và gọi nó là Nhà máy nước số 2.\n\nCách làm thì vầy. Một cái ống gang to cỡ ba tấc, gác trên mấy cái cầu đỡ bằng bê tông, dẫn nước hồ vô nhà máy. Trong nhà máy có trạm bơm, chỗ châm hóa chất, hai bể lắng cho đất cát chìm xuống, ba bể lọc cát để hở, rồi một bể chứa nước sạch.\n\nSách Địa chí kể tiếp, từ đầu những năm tám mươi, nhà máy thôi hút nước hồ Xuân Hương mà chuyển qua lấy nước thô từ hồ Chiến Thắng. Cái ống gang trên cầu bê tông từ đó bỏ không. Về sau nhà máy còn được nâng cấp.\n\nBáo cáo của công ty cấp nước ghi, rốt cuộc nhà máy nước hồ Xuân Hương ngừng chạy, vì khu đất nằm trong vùng giải tỏa để làm công viên đô thị Gold Valley.\n\nBây giờ trên bản đồ OpenStreetMap, sát chỗ bản đồ năm 1963 ghi Nhà Máy Nước, vẫn còn một cái hồ nhỏ mang tên Hồ Nhà Máy Nước.\n\nVậy đó bà con. Nhà máy không còn chạy nữa, mà cái tên thì nằm lại trên mặt một cái hồ nhỏ, nhắc người ta chỗ này từng lọc nước cho cả phố.",
+ "bai_ke": "Bà con mình ơi, nước máy Đà Lạt có từ sớm lắm. Báo xưa kể ống dẫn nước đã đặt từ đầu những năm hai mươi. Về sau có thêm nhà máy bên hồ Than Thở. Phố đông dần, mấy chỗ lấy nước cũ không đủ nữa.\n\nNăm 1949, thành phố xây thêm nhà máy nước thứ hai, ngay bên hồ Xuân Hương. Sách Địa chí Đà Lạt ghi năm này. Báo cáo của công ty cấp nước Lâm Đồng cũng ghi y vậy, và gọi nó là Nhà máy nước số 2.\n\nCách làm thì vầy. Một cái ống gang to cỡ ba tấc, gác trên mấy cái cầu đỡ bằng bê tông, dẫn nước hồ vô nhà máy. Trong nhà máy có trạm bơm, chỗ châm hóa chất, hai bể lắng cho đất cát chìm xuống, ba bể lọc cát để hở, rồi một bể chứa nước sạch.\n\nSách Địa chí kể tiếp, từ đầu những năm tám mươi, nhà máy thôi hút nước hồ Xuân Hương mà chuyển qua lấy nước thô từ hồ Chiến Thắng. Cái ống gang trên cầu bê tông từ đó bỏ không. Về sau nhà máy còn được nâng cấp.\n\nBáo cáo của công ty cấp nước ghi, rốt cuộc nhà máy nước hồ Xuân Hương ngừng chạy, vì khu đất nằm trong vùng giải tỏa để làm công viên đô thị Gold Valley.\n\nBây giờ trên bản đồ OpenStreetMap, sát chỗ bản đồ năm 1963 ghi Nhà Máy Nước, vẫn còn một cái hồ nhỏ mang tên Hồ Nhà Máy Nước.\n\nVậy đó bà con. Nhà máy không còn chạy nữa, mà cái tên thì nằm lại trên mặt một cái hồ nhỏ, nhắc người ta chỗ này từng lọc nước cho cả phố.",
  "nguon_du_kien": [
   {
    "du_kien": "Nhà máy nước hồ Xuân Hương xây năm 1949: Địa chí Đà Lạt (chương Cấp nước); báo cáo thường niên 2022 Công ty CP Cấp thoát nước Lâm Đồng (LDW) ghi '1949 – Xây dựng Nhà máy nước số 2 (Nhà máy Hồ Xuân Hương)'; Biên niên sử Đà Lạt (dẫn Trần Sỹ Thứ 2008) cũng ghi 1949. Công suất ban đầu lệch nhau (Địa chí 8.400 m³/ngày, LDW 2.700 m³/ngày) → bài không nêu",
@@ -20,10 +20,14 @@
    "do_chac": "cao"
   },
   {
-   "du_kien": "Trước đó nước máy lấy từ nhà máy hồ Than Thở (xây 1938), sách gọi là nhà máy nước cũ",
+   "du_kien": "Trước nhà máy hồ Xuân Hương có nhà máy hồ Than Thở (xây 1938), sách gọi là nhà máy nước cũ. Nhưng nước máy có từ trước nữa: dự án lấy nước suối Cam Ly của sở Công chánh năm 1921, ống đã sẵn (L'Éveil économique 21/10/1923, tập trích entreprises-coloniales.fr tr. 71); 12/1925 \"ống đã đặt từ ba năm\", bể chứa chưa xong (L'Écho annamite 11/12/1925, tr. 83); 3/1931 hội nghị ở Đà Lạt quyết làm bể cấp 4.000 m³/ngày (tr. 103); bài 1954 ghi \"nhà máy nước 1920\" (tr. 186) → bài chỉ nói ống đặt đầu thập niên 1920, không nói Than Thở là nhà máy đầu tiên (soát 04/12/2026)",
    "nguon": [
     "https://dalatarchi-tranconghoakts.blogspot.com/2012/12/ia-chi-lat_9.html",
-    "https://tuoitre.vn/nguoi-da-lat-giu-nuoc-dau-nguon-20191019212924314.htm"
+    "https://tuoitre.vn/nguoi-da-lat-giu-nuoc-dau-nguon-20191019212924314.htm",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=71",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=83",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=103",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=186"
    ],
    "do_chac": "cao"
   },
@@ -74,6 +78,6 @@
  ],
  "lat": 11.94346,
  "lon": 108.44152,
- "ngay_kiem": "2026-12-03",
+ "ngay_kiem": "2026-12-04",
  "chua_chac": false
 }

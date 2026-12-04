@@ -247,6 +247,21 @@
     "dong": "Nay dinh bày hơn một nghìn kỷ vật kể chuyện Đà Lạt xưa.",
     "nguon": "https://www.sggp.org.vn/dau-an-nhung-ky-vat-post646688.html",
     "chua_chac": false
+   },
+   {
+    "dong": "Có lối hẻm từ cổng trường Bồ Đề đi ngang Lữ quán Thanh niên, lên tới cổng dinh.",
+    "nguon": "https://www.muctimsonden.com/2021/11/nha-toi-con-doc-nho.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Trên đồi dinh có ba bể nước thông nhau, chứa nước máy lọc từ hồ Xuân Hương rồi cho chảy về phố.",
+    "nguon": "https://dalatarchi-tranconghoakts.blogspot.com/2011/08/ky-uc-lat.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Đứng sau lưng chợ Mới ngó lên, thấy rừng thông bên phải, chỗ dinh thị trưởng.",
+    "nguon": "https://www.muctimsonden.com/2019/12/cho-alat-qua-hinh-anh-xua.html",
+    "chua_chac": true
    }
   ],
   "tu_lieu": [
@@ -731,6 +746,11 @@
     "dong": "Đà Lạt đã lập quy hoạch khu du lịch hồ Mê Linh, muốn giữ nét văn hoá từ thuở hồ mới hình thành.",
     "nguon": "https://baodautu.vn/da-lat-trinh-quy-hoach-chi-tiet-khu-dich-vu-du-lich-canh-quan-ho-me-linh-d211874.html",
     "chua_chac": false
+   },
+   {
+    "dong": "Một gia đình người Pháp có trại nuôi cừu ở Chi Lăng, gần hồ Mê Linh.",
+    "nguon": "https://www.muctimsonden.com/2024/03/lafaro-va-faraut-lat.html",
+    "chua_chac": true
    }
   ],
   "tu_lieu": [
@@ -1294,6 +1314,21 @@
     "dong": "Thủy điện Ankroet phát điện khoảng 1946; năm 1960 người Nhật nâng công suất.",
     "nguon": "https://e.vnexpress.net/news/travel/places/french-colonial-era-power-plant-near-da-lat-now-a-tourist-attraction-3902423.html",
     "chua_chac": true
+   },
+   {
+    "dong": "Người Đà Lạt gọi là nhà đèn: điện từ Cam Ly về, hạ thế ở đây rồi chia đi khắp phố; cạnh có thủy đài.",
+    "nguon": "https://www.muctimsonden.com/2024/04/tam-anh-xua.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Mùa mưa nước xả từ hồ Xuân Hương chảy xiết dưới cầu Nhà Đèn về Cam Ly, ngập vườn rau ấp Ánh Sáng.",
+    "nguon": "https://www.muctimsonden.com/2019/09/mua-lat-xua-nay.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Thợ nhà đèn hay leo thang thay bóng đèn đường bị con nít bắn ná làm bể.",
+    "nguon": "https://www.muctimsonden.com/2019/11/cu-xa-cong-chanh-alat-xua-minh-ke-tim.html",
+    "chua_chac": true
    }
   ],
   "tu_lieu": [
@@ -1544,5 +1579,179 @@
     "vi_sao": "Cité-Jardin Decoux, số căn, kiểu nhà"
    }
   ]
+ },
+ {
+  "ten": "Chùa Linh Phong",
+  "so_1963": 67,
+  "anh": [],
+  "ky_uc": [
+   {
+    "dong": "Chùa Sư Nữ nằm bên con đèo cũ bỏ hoang, đường đá loang lổ, có mấy cây mít già và vườn mận trái ngọt.",
+    "nguon": "https://dalatarchi-tranconghoakts.blogspot.com/2012/12/nhung-khoanh-khac-vang-ve-lat-xua.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Quanh chùa là ấp Trại Hầm, nổi tiếng vườn mận ngọt lịm, trái chín vàng ươm hoặc tím sẫm.",
+    "nguon": "https://dalatarchi-tranconghoakts.blogspot.com/2012/12/nhung-khoanh-khac-vang-ve-lat-xua.html",
+    "chua_chac": true
+   }
+  ],
+  "tu_lieu": []
+ },
+ {
+  "ten": "Lữ quán Thanh niên",
+  "so_1963": 4,
+  "anh": [],
+  "ky_uc": [
+   {
+    "dong": "Lữ quán có quán cơm cho sinh viên; một người ăn thử kể gạo mua bằng sổ gia đình, cơm dở.",
+    "nguon": "https://www.muctimsonden.com/2020/11/alat-qua-tam-khong-anh-xua.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Dãy nhà dọc đường Võ Tánh trước lữ quán có quán nhạc Lục Huyền Cầm.",
+    "nguon": "https://www.muctimsonden.com/2020/11/alat-qua-tam-khong-anh-xua.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Có lối hẻm từ cổng trường Bồ Đề đi ngang lữ quán, lên tới cổng dinh Tỉnh trưởng.",
+    "nguon": "https://www.muctimsonden.com/2021/11/nha-toi-con-doc-nho.html",
+    "chua_chac": true
+   }
+  ],
+  "tu_lieu": []
+ },
+ {
+  "ten": "Nhà máy nước hồ Xuân Hương",
+  "so_1963": 109,
+  "anh": [],
+  "ky_uc": [
+   {
+    "dong": "Con một người làm ở nhà máy nhớ vào trong thấy máy lọc nước to đùng, chạy kêu ò ò.",
+    "nguon": "https://www.muctimsonden.com/2025/11/ho-xuan-huong.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Cạnh nhà máy là hồ Đội Có, hứng nước mưa từ đồi Cù và đường Võ Tánh chảy xuống.",
+    "nguon": "https://www.muctimsonden.com/2026/07/vet-ap-xua-cua-ho-xuan-huong.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Có lần mưa lũ cuốn thuốc sâu vườn rau ra hồ, cá chết nổi; nhà máy phải lọc thật kỹ mới bơm nước.",
+    "nguon": "https://www.muctimsonden.com/2021/05/alat-suoi-vang-2021.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Nước lọc xong được bơm lên ba bể chứa thông nhau trên đồi dinh Thị trưởng, rồi chảy về phố.",
+    "nguon": "https://dalatarchi-tranconghoakts.blogspot.com/2011/08/ky-uc-lat.html",
+    "chua_chac": true
+   }
+  ],
+  "tu_lieu": []
+ },
+ {
+  "ten": "Nhà máy nước hồ Than Thở",
+  "so_1963": 108,
+  "anh": [],
+  "ky_uc": [
+   {
+    "dong": "Nước hồ Than Thở được lắng, lọc, khử trùng, rồi bơm lên bể ở dinh Toàn quyền, dinh Thị trưởng và Viện Pasteur.",
+    "nguon": "https://dalatarchi-tranconghoakts.blogspot.com/2011/08/ky-uc-lat.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Phúc trình Nha Cấp thủy 12/1972: nhà máy hút nước hồ, xử lý rồi đưa qua các hồ chứa về cho dân dùng.",
+    "nguon": "https://tuoitre.vn/nguoi-da-lat-giu-nuoc-dau-nguon-20191019212924314.htm",
+    "chua_chac": false
+   }
+  ],
+  "tu_lieu": []
+ },
+ {
+  "ten": "Nhà nguyện Biển Đức (tu viện Franciscaines)",
+  "so_1963": 45,
+  "anh": [],
+  "ky_uc": [
+   {
+    "dong": "Lúc các sơ Franciscaines mới nhận nhà, cửa, cửa sổ, đồ đạc đều sơn đen, dấu đời ẩn tu của các đan sĩ cũ.",
+    "nguon": "https://thanhnien.vn/bi-an-tu-vien-co-bo-hoang-o-da-lat-dau-an-kien-truc-su-pham-khanh-chu-1851046378.htm",
+    "chua_chac": false
+   },
+   {
+    "dong": "Học trò nội trú nhớ các sơ rất nghiêm, dạy đan áo, tất, mũ, dẫn đi thăm nhà nghèo quanh trường.",
+    "nguon": "https://thanhnien.vn/bi-an-tu-vien-co-bo-hoang-o-da-lat-dau-an-kien-truc-su-pham-khanh-chu-1851046378.htm",
+    "chua_chac": false
+   },
+   {
+    "dong": "Trường Thương mãi Franciscaines dạy nữ sinh thương mại, ngoại ngữ, kế toán; có lưu xá cho 50 nữ sinh.",
+    "nguon": "https://thanhnien.vn/bi-an-tu-vien-co-bo-hoang-o-da-lat-dau-an-kien-truc-su-pham-khanh-chu-1851046378.htm",
+    "chua_chac": false
+   }
+  ],
+  "tu_lieu": []
+ },
+ {
+  "ten": "Nhà thương Đà Lạt (Dân Y Viện)",
+  "so_1963": 41,
+  "anh": [],
+  "ky_uc": [
+   {
+    "dong": "Trời mưa, nước đất đỏ chảy ào ào xuống cầu thang lên nhà thương như thác, ngập lỏng bỏng khúc dưới.",
+    "nguon": "https://www.muctimsonden.com/2019/09/mua-lat-xua-nay.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Trong khuôn viên nhà thương có nhà thờ nhỏ; có cô học trò sáng chiều đều đi bộ lên đó.",
+    "nguon": "https://www.muctimsonden.com/2021/11/nha-toi-con-doc-nho.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Nhà thương Nhi Đồng nằm dọc hàng rào đường Calmette; con nít xóm Hai Bà Trưng leo dốc qua Thi Sách để lên.",
+    "nguon": "https://www.muctimsonden.com/2020/03/con-doc-noi-lien-3-con-uong-alat.html",
+    "chua_chac": true
+   }
+  ],
+  "tu_lieu": []
+ },
+ {
+  "ten": "Tòa Hành chánh tỉnh Tuyên Đức",
+  "so_1963": 37,
+  "anh": [],
+  "ky_uc": [
+   {
+    "dong": "Ngó từ phía khách sạn Palace thấy tòa tỉnh to đùng trên đồi, đường xe hơi chạy vào uốn vòng cung.",
+    "nguon": "https://www.muctimsonden.com/2024/04/mot-chut-huong-xua.html",
+    "chua_chac": true
+   }
+  ],
+  "tu_lieu": []
+ },
+ {
+  "ten": "Trường Tiểu học Đoàn Thị Điểm",
+  "so_1963": 89,
+  "anh": [],
+  "ky_uc": [
+   {
+    "dong": "Buổi tối, Hội Việt Mỹ mướn lớp trường Đoàn Thị Điểm để dạy tiếng Anh cho học trò cả phố.",
+    "nguon": "https://www.muctimsonden.com/2026/08/thu-vien-va-trung-tam-van-hoa-my-lat-xua.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Từ đường Thành Thái có mấy thang cấp đi xuống đường Trương Vĩnh Ký, tới ngay trường.",
+    "nguon": "https://www.muctimsonden.com/2019/08/khu-hoa-binh.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Đường Trương Vĩnh Ký sau trường có quán bánh xèo của hai ông bà người Huế, ai cũng nhớ.",
+    "nguon": "https://www.muctimsonden.com/2019/08/khu-hoa-binh.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Đầu đường Trương Vĩnh Ký có dãy quán mái che bán cháo, xôi, bún từ chiều tới hai ba giờ sáng.",
+    "nguon": "https://www.muctimsonden.com/2019/11/khu-hoa-binh-alat-xua-tam-anh-nay-1.html",
+    "chua_chac": true
+   }
+  ],
+  "tu_lieu": []
  }
 ]

@@ -809,6 +809,21 @@
     "dong": "Học trò xóm Hùng Vương nhớ trường nữ tu Nazareth khuất sau rừng thông, gần nhà thờ Con Gà.",
     "nguon": "https://www.muctimsonden.com/2026/10/a-lat-nam-1919-tu-mot-buc-anh-en-nhung.html",
     "chua_chac": false
+   },
+   {
+    "dong": "Xưa rừng thông chạy liền một dải từ trường Nazareth tới đường Bà Triệu.",
+    "nguon": "https://www.muctimsonden.com/2019/08/nhung-con-hem-khi-xua.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Các bà sơ Nazareth dạy con nít tiểu học, cổng trường ngó qua đường Yersin.",
+    "nguon": "https://www.muctimsonden.com/2025/10/cu-xa-canh-sat-quoc-gia-lat-xua.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Bãi đất trống cạnh trường làm hội chợ Tết, có rao lô tô; cha mẹ hay dắt con nít tới chơi.",
+    "nguon": "https://www.muctimsonden.com/2020/09/uong-yersin-alat-xua.html",
+    "chua_chac": true
    }
   ],
   "tu_lieu": [
@@ -853,6 +868,11 @@
    },
    {
     "dong": "Sau 1975 thành nơi nghiên cứu; nay tầng hai là bảo tàng sinh học.",
+    "nguon": "https://e.vnexpress.net/news/travel/places/da-lat-s-old-french-monastery-now-a-biological-museum-3902915.html",
+    "chua_chac": false
+   },
+   {
+    "dong": "Cầu thang phủ rêu, tường đá giữa rừng thông; nay ngày nào cũng có cả chục cặp cô dâu chú rể tới chụp hình.",
     "nguon": "https://e.vnexpress.net/news/travel/places/da-lat-s-old-french-monastery-now-a-biological-museum-3902915.html",
     "chua_chac": false
    }
@@ -1102,6 +1122,16 @@
     "dong": "Tháng 3/1975 nhiên liệu được tháo đưa đi; ngày 20/3/1984 lò chạy lại với công suất 500 kW.",
     "nguon": "https://vi.wikipedia.org/wiki/Vi%E1%BB%87n_Nghi%C3%AAn_c%E1%BB%A9u_H%E1%BA%A1t_nh%C3%A2n_%C4%90%C3%A0_L%E1%BA%A1t",
     "chua_chac": false
+   },
+   {
+    "dong": "Nhìn xuống bể nước quanh lõi lò thấy ánh xanh lam, người trong viện gọi là \"ngọn lửa xanh\".",
+    "nguon": "https://www.sggp.org.vn/tiep-noi-giac-mo-ngon-lua-xanh-post853651.html",
+    "chua_chac": false
+   },
+   {
+    "dong": "Sáng sớm khuôn viên viện lặng như tờ; đêm có ca trực lặng lẽ trong các tòa nhà vận hành lò.",
+    "nguon": "https://www.sggp.org.vn/tiep-noi-giac-mo-ngon-lua-xanh-post853651.html",
+    "chua_chac": false
    }
   ],
   "tu_lieu": [
@@ -1153,6 +1183,16 @@
    {
     "dong": "Năm 1973 có đại hội Nhạc Trẻ liên trường: ban nhạc chơi trên tầng hai, học trò đứng dưới sân nghe.",
     "nguon": "https://www.muctimsonden.com/2025/10/cu-xa-canh-sat-quoc-gia-lat-xua.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Trước cổng trường Trí Đức có mấy quán bán đồ ăn cho học trò, bảng tên trường to đùng.",
+    "nguon": "https://www.muctimsonden.com/2025/10/hinh-anh-xua-moi-tim-uoc.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Nghe kể nhà thờ đầu tiên của Đà Lạt nằm trên đường Nhà Chung, sau bị phá để nới rộng trường Trí Đức.",
+    "nguon": "https://www.muctimsonden.com/2021/08/nha-tho-au-tien-alat.html",
     "chua_chac": true
    }
   ],

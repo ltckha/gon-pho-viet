@@ -5,7 +5,7 @@
  "loai": "chuyen_xua",
  "tieu_de": "Từ nhà trạm gỗ tới bốn khách sạn",
  "cau_mo": "Mấy ngọn đồi quanh hồ bây giờ đầy khách sạn. Hồi đầu, khách lên Đà Lạt có khi chẳng biết ngủ chỗ nào cho đàng hoàng.",
- "bai_ke": "Bà con mình ơi, Đà Lạt bây giờ khách sạn nhiều không đếm xuể. Mà hồi đầu, khách lên tới nơi có khi chẳng biết ngủ chỗ nào cho đàng hoàng.\n\nBuổi đầu, chỗ nghỉ cho khách là một căn nhà trạm lớn bằng gỗ, người ta gọi là sala, dùng làm khách sạn. Báo xưa kể, ông Desanti, người Pháp, giữ một nhà trạm rồi mở luôn khách sạn đầu tiên: một dãy nhà gỗ dài, xe khách đỗ ngay trước cửa, trước sân trồng hoa hồng, cẩm chướng. Tới lúc bị bắt dỡ vì che mất tầm nhìn của khách sạn Palace, nó đã đứng chừng hai chục năm. Có báo nay lại ghi khách sạn đầu tiên tên Hôtel du Lac, mở muộn hơn vài năm. Mỗi nguồn ghi một kiểu, mình nghe cả hai.\n\nCòn một ông khách Pháp đi ngang ít năm sau lại viết: dưới Di Linh đang dựng một khách sạn nhỏ, còn trên Đà Lạt người ta đang cố mở thêm một cái. Nghĩa là Đà Lạt khi ấy vẫn chưa có khách sạn ra hồn.\n\nPhải tới năm 1922, sách ghi Đà Lạt mở hai khách sạn, cộng lại sáu chục phòng, để người ta đem cả nhà lên ở dài ngày.\n\nRồi biệt thự, khách sạn mọc lên nhanh lắm. Tới năm 1938, một cuốn sách du lịch liệt kê bốn khách sạn ở Đà Lạt. Lớn nhất là khách sạn Du Parc, bảy chục phòng. Rồi tới Langbian Palace ba mươi tám phòng, Grand Hôtel ba chục phòng, và Hôtel d'Annam nhỏ xíu, mười hai phòng.\n\nVậy đó bà con. Từ một căn nhà trạm bằng gỗ, chưa tới bốn chục năm, Đà Lạt đã thành nơi khách sạn nằm khắp các ngọn đồi.",
+ "bai_ke": "Bà con mình ơi, Đà Lạt bây giờ khách sạn nhiều không đếm xuể. Mà hồi đầu, khách lên tới nơi có khi chẳng biết ngủ chỗ nào cho đàng hoàng.\n\nBuổi đầu, chỗ nghỉ cho khách là một căn nhà trạm lớn bằng gỗ, người ta gọi là sala, dùng làm khách sạn. Báo xưa kể, ông Desanti, người Pháp, giữ một nhà trạm rồi mở luôn khách sạn đầu tiên: một dãy nhà gỗ dài, xe khách đỗ ngay trước cửa, trước sân trồng hoa hồng, cẩm chướng. Tới lúc bị bắt dỡ vì che mất tầm nhìn của khách sạn Palace, nó đã đứng chừng hai chục năm. Năm 1914 một tờ báo Pháp kể nhà trạm Sala có mười hai phòng với phòng ăn rộng, chạy như khách sạn do ông Desanti trông, khách ở được lo chu đáo. Báo nay thì gọi khách sạn đầu tiên là Hôtel du Lac, và một bài báo Pháp năm 1954 cũng ghi nhà trạm ấy sau thành Hôtel du Lac. Báo xưa cho thấy nhiều phần là cùng một nhà, nhưng chưa có giấy tờ nói thẳng.\n\nCòn một ông khách Pháp đi ngang ít năm sau lại viết: dưới Di Linh đang dựng một khách sạn nhỏ, còn trên Đà Lạt người ta đang cố mở thêm một cái. Nghĩa là ngoài căn nhà trạm ấy, Đà Lạt khi đó chưa có khách sạn thứ hai.\n\nPhải tới năm 1922, sách ghi Đà Lạt mở hai khách sạn, cộng lại sáu chục phòng, để người ta đem cả nhà lên ở dài ngày.\n\nRồi biệt thự, khách sạn mọc lên nhanh lắm. Tới năm 1938, một cuốn sách du lịch liệt kê bốn khách sạn ở Đà Lạt. Lớn nhất là khách sạn Du Parc, bảy chục phòng. Rồi tới Langbian Palace ba mươi tám phòng, Grand Hôtel ba chục phòng, và Hôtel d'Annam nhỏ xíu, mười hai phòng.\n\nVậy đó bà con. Từ một căn nhà trạm bằng gỗ, chưa tới bốn chục năm, Đà Lạt đã thành nơi khách sạn nằm khắp các ngọn đồi.",
  "nguon_du_kien": [
   {
    "du_kien": "Năm 1901 Đà Lạt có một nhà gỗ lớn 'Sala' dùng làm khách sạn (EFEO); nhà trạm lớn (sala) sửa thành khách sạn [Eberhardt 1914, tr. 24]",
@@ -32,10 +32,21 @@
    "do_chac": "vừa"
   },
   {
-   "du_kien": "Khoảng 1910–1912: Di Linh đang dựng khách sạn nhỏ, Đà Lạt đang cố mở thêm một khách sạn [Rondet-Saint 1916, tr. 228]. Ghi cả ba, các nguồn lệch nhau: (a) Báo Lâm Đồng / Wikipedia: khách sạn đầu tiên Hôtel du Lac 1907; (b) báo L'Impartial 13/6/1925: khách sạn gỗ của ông Desanti bị bắt dỡ 6/1925 'sau hai mươi năm', tức có từ khoảng 1905; (c) Rondet-Saint: khoảng 1911 Đà Lạt chưa có khách sạn ra hồn. Chưa rõ Hôtel du Lac và khách sạn Desanti có phải một",
+   "du_kien": "Khoảng 1910–1912: Di Linh đang dựng khách sạn nhỏ, Đà Lạt đang cố mở thêm một khách sạn [Rondet-Saint 1916, tr. 228]. Ghi cả ba, các nguồn lệch nhau: (a) Báo Lâm Đồng / Wikipedia: khách sạn đầu tiên Hôtel du Lac 1907; (b) báo L'Impartial 13/6/1925: khách sạn gỗ của ông Desanti bị bắt dỡ 6/1925 'sau hai mươi năm', tức có từ khoảng 1905; (c) Rondet-Saint: khoảng 1911 Đà Lạt đang cố mở thêm một khách sạn. Từ 04/12 bài kể bỏ câu 'chưa có khách sạn ra hồn' (báo 1914 kể nhà Sala đã chạy như khách sạn, đón khách tốt) → kể là 'chưa có khách sạn thứ hai'. Hôtel du Lac và khách sạn Desanti: nhiều phần là một (xem dòng dưới), chưa có giấy tờ nói thẳng",
    "nguon": [
     "https://archive.org/details/bnf-bpt6k6101537h",
     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=4"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Báo xưa (04/12): (1) đầu 1901 'On édifie en ce moment un hôtel qui pourra être livré incessamment aux voyageurs. Il contiendra vingt chambres.' (L'Avenir du Tonkin 2/3/1901, PDF tr. 9) — không nói ở Đà Lạt hay Đankia, 20 phòng ≠ 12 phòng Sala → không đưa vào bài kể; (2) 'la « Sala », avec ses douze chambres et sa vaste salle à manger, fonctionne comme hôtel sous la direction de M. Desanti, et je sais par expérience que les villégiatures y sont fort bien traités pour 4 ou 5 piastres par jour' (La Dépêche coloniale 7/7/1914, Jacques Altar, PDF tr. 29; đoạn sau dấu phẩy so với chữ PDF tải 04/12); (3) 'Une sala (le futur Hôtel du Lac) fut installée en 1907.' (Indochine–Sud-Est asiatique 1954, PDF tr. 186) → Sala = khách sạn Desanti, Sala = Hôtel du Lac: nhiều phần là một nhà, chưa nguồn nào nói thẳng → bài kể nói 'nhiều phần'. Bỏ câu cũ 'Hôtel du Lac mở muộn hơn vài năm'",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=9",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=29",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=186",
+    "docs/research/tu_lieu_xua/ec_tram_nghi_mat_da_lat_1898_1916.json",
+    "docs/research/tu_lieu_xua/ec_tram_nghi_mat_da_lat_1917_1954.json"
    ],
    "do_chac": "vừa"
   },
@@ -70,6 +81,6 @@
  ],
  "lat": 11.9376,
  "lon": 108.4404,
- "ngay_kiem": "2026-12-03",
+ "ngay_kiem": "2026-12-04",
  "chua_chac": false
 }

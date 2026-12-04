@@ -120,3 +120,4 @@ Quy ước:
 - Ứng viên còn lại trên Internet Archive (công cộng, chưa đọc): *Bulletin économique de l'Indochine* 1898, các bản *Directory and Chronicle* 1917–1923, Robinson 1919 (chim Nam Trung Kỳ, chuyến khảo sát Lang Biang).
 
 - Soát năm lệch giữa các nguồn (04/12/2026): xem `docs/research/soat_nam_lech.md`.
+- 04/12 (sau soát): đã sửa chuyện `xua-khi-hau-so-do` (thêm −3° năm 1899), `da-lat-thuo-ban-dau` và `xua-khach-san-buoi-dau` (Sala / Desanti / Hôtel du Lac nhiều phần là một nhà, chưa có giấy tờ nói thẳng), `xua7-dankia-hay-da-lat` (khoảng cách "mười mấy cây số").

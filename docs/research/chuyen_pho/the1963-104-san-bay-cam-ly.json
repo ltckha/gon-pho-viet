@@ -1,0 +1,55 @@
+{
+ "slug": "the1963-san-bay-cam-ly",
+ "the_1963": "104",
+ "ten_noi": "Sân Bay Cam Ly (bản đồ 1963) — nay sân bay bỏ không, phía tây Đà Lạt",
+ "ten": "Sân bay Cam Ly",
+ "ten_cu": "Phi trường Cam Ly",
+ "loai": "chuyen_xua",
+ "chu_de": "sân bay",
+ "tieu_de": "Đường băng giữa sương mù",
+ "cau_mo": "Phía tây thành phố, bản đồ năm 1963 ghi Sân Bay Cam Ly. Giờ đường băng cũ thành lối đi của bà con quanh vùng đó.",
+ "bai_ke": "Bà con mình ơi, ít ai nghĩ giữa đồi núi Đà Lạt lại có một đường băng máy bay. Mà có thiệt, ở phía tây thành phố, chừng năm cây số từ trung tâm.\n\nTừ năm 1933, báo Pháp đã đưa tin trại Cam Ly đổi một khoảnh cao nguyên đẹp để làm bãi đáp máy bay, khen đó sẽ là bãi đáp tốt nhất vùng Lang Biang. Báo không ghi rõ là bãi nào, nhưng nhiều phần là chỗ này.\n\nĐường băng không dài, chừng một cây số rưỡi. Sương Đà Lạt lại dày. Nghe kể người ta sơn chữ “Cam Ly” thiệt to trên mái tôn nhà sân bay, để người lái máy bay nhìn thấy từ xa giữa sương.\n\nHồi thời bản đồ này, sân bay không phải chỗ bà con ra vô tự do. Một người Đà Lạt cũ kể suốt thời nhỏ chưa từng được bước vô. Nhưng nó gắn với nghề của bà con: một cuốn sách về Đà Lạt viết sân bay Cam Ly còn dùng để chở rau đi bán. Rau từ vườn được cân, đóng thùng, rồi chất lên máy bay.\n\nKhoảng giữa thập niên chín mươi, có những chuyến máy bay cánh quạt chở khách Sài Gòn lên đáp ở đây. Nhưng đường băng ngắn, không nâng cấp được, nên sau đó ngưng hẳn.\n\nGiờ đường băng thành lối đi của bà con quanh vùng, bãi cỏ là chỗ thả bò, thỉnh thoảng có khách ghé chụp hình.\n\nVậy đó bà con. Một đường băng ngắn giữa sương, từng chở rau Đà Lạt bay đi, nay nằm yên dưới chân đồi.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "La Dépêche d'Indochine 12/12/1933: trại Cam Ly đổi khu cao nguyên đẹp trong đất của mình lấy đất khác để làm \"le meilleur terrain d'atterrissage du Langbian\"; việc đây là sân bay Cam Ly là suy ra → bài nói \"nhiều phần là chỗ này\"",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=6"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Sân bay cách trung tâm ~5 km về phía tây; ngoài việc quân sự còn dùng như sân bay thương mại chở rau (sách Võ Lê Hồng, Dalat Langbiang, 1992)",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=17"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Rau được cân, đóng thùng, chất lên máy bay; mái tôn sơn chữ \"Cam Ly\" để phi công thấy từ xa; tác giả chưa từng vào phi trường (hồi ức một blog → \"nghe kể\")",
+   "nguon": [
+    "https://www.muctimsonden.com/2025/11/phi-truong-cam-ly.html"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Đường băng 1.390 m; 1995 sửa để chở khách TP.HCM – Đà Lạt bằng máy bay cánh quạt; đường băng ngắn không nâng cấp được nên ngưng; nay đường băng thành lối đi, bãi cỏ thả bò, khách ghé chụp ảnh",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_Cam_Ly",
+    "http://redsvn.net/chum-anh-san-bay-cam-ly-duong-bang-bo-khong-giua-long-da-lat/",
+    "https://kienthuc.net.vn/di-san/kham-pha-ba-dia-diem-mang-ten-cam-ly-cuc-hot-cua-da-lat-1896885.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Toạ độ: thẻ 1963 số 104; OSM \"Phi trường Cam Ly\" way/103362831 cách ~15 m",
+   "nguon": [
+    "https://www.openstreetmap.org/way/103362831"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.9504,
+ "lon": 108.41025,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false
+}

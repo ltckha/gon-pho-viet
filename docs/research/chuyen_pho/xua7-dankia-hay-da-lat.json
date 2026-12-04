@@ -1,0 +1,68 @@
+{
+ "slug": "xua7-dankia-hay-da-lat",
+ "ten": "Đà Lạt thuở ban đầu",
+ "ten_cu": "Dalat · Dankia (Dang-hia)",
+ "ten_noi": "Đà Lạt thuở ban đầu (dùng chung khi đi qua trung tâm)",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt xưa",
+ "tieu_de": "Đankia hay Đà Lạt?",
+ "cau_mo": "Thành phố mình đang đi qua suýt nữa đã không nằm ở đây, mà nằm dưới chân núi Lang Biang.",
+ "bai_ke": "Bà con mình ơi, hồi người Pháp mới lên cao nguyên này tìm chỗ dựng nơi nghỉ dưỡng, chỗ họ dựng trại trước tiên không phải Đà Lạt, mà là Đankia, dưới chân núi Lang Biang. Ở đó có trạm đo mưa đo nắng, có trại thử trồng trọt.\n\nMột cuốn niên giám năm 1901 ghi: bác sĩ Yersin chủ trương đặt nơi nghỉ dưỡng ở Đankia, nép dưới ba đỉnh núi. Có điều chỗ ấy cách xa điểm con đường từ biển leo lên tới cao nguyên. Ông đại úy cầm đầu đoàn làm đường thì thấy Đà Lạt, chỗ đường lên tới nơi, mới là chỗ hợp nhất. Có sách sau này lại ghi người đề nghị là bác sĩ Tardif đi cùng đoàn. Mỗi nguồn ghi một người, mình nghe cả hai.\n\nĐầu năm đó, một tờ báo ở Hà Nội đưa tin: chính quyền đã chọn Đà Lạt, cách Đankia chừng mười lăm cây số, làm chỗ đặt nơi nghỉ dưỡng. Báo kể ba lý do: gần rừng thông, nhiều nước, và thế đất nằm đẹp. Còn Đankia thì giữ lại trại trồng trọt, nuôi bò.\n\nCuốn niên giám cũng tả: cao nguyên chỗ Đà Lạt khi ấy trọc cây, có thể trồng rừng lại từng phần, mà đủ chỗ cho cả mấy trăm biệt thự.\n\nChọn rồi mà vẫn có người bàn ra tán vào. Mấy năm sau, một nhà báo còn viết: trạm đo đặt ở Đankia là chưa khéo, muốn lập thành phố thì phải lên Đà Lạt mới đúng.\n\nVậy đó bà con. Đankia thành vườn thử rau, hoa, bò giống của cả vùng. Còn khoảng đồi trọc gần rừng thông, nhiều nước kia thì thành thành phố mình đang đi.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Người Pháp ở Đankia trước: trạm khí tượng 'Dang-hia' chạy từ khoảng đầu 1898 (Annales de géographie 1899, tr. 476); trại nông nghiệp của ông André ở Đankia (L'Avenir du Tonkin 2/3/1901, PDF tr. 9); diễn văn 1935 kể 1/11/1898 giám binh Canivey được đưa tới Đankia dựng trung tâm đầu tiên (tệp ec_lycee_yersin_1923_1941) → nhiều nguồn; 'dựng trại trước tiên' là suy từ thứ tự các mốc này",
+   "nguon": [
+    "https://www.persee.fr/doc/geo_0003-4010_1899_num_8_42_6166",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=9",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=10"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "'Le docteur Yersin préconisait Dankiat pour la création du sanatorium' — Đankia dưới chân ba đỉnh Lang Biang nhưng xa điểm đường lên tới cao nguyên là Đà Lạt; đại úy Guynet thấy Đà Lạt là chỗ hợp nhất (Annuaire général de l'Indochine 1901, tr. 1103, PDF tr. 10). Ý 'ban đầu định đặt ở Đankia, sau chọn Đà Lạt' khớp Wikipedia (Tardif đề nghị) và EFEO (chốt chọn Đà Lạt thay Đăng Kia năm 1901) → kể cả hai tên Guynet / Tardif. Guynet là trưởng đoàn làm đường Phan Rang – Đà Lạt 1899–1900, Tardif là bác sĩ trong đoàn (danh sách theo Tardif 1946, PDF tr. 8)",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=10",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=8",
+    "https://en.wikipedia.org/wiki/Da_Lat",
+    "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Đầu 1901 Phủ Toàn quyền chọn Đà Lạt, cách Dang-hia 15 km, làm chỗ đặt sanatorium; lý do: gần rừng thông, nước dồi dào, 'son exposition particulière' (kể là 'thế đất nằm đẹp'); trại nông nghiệp vẫn ở Đankia (L'Avenir du Tonkin, báo Hà Nội, 2/3/1901, PDF tr. 9). Cùng năm 1901 quyết xây sanatorium ở Đà Lạt (Les Annales coloniales 28/6/1906, PDF tr. 22) → hai nguồn",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=9",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=22",
+    "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Cao nguyên 'entièrement déboisé, pourra être facilement reboisé en certaines parties. Il y a place pour des centaines de villas' (Annuaire 1901, PDF tr. 10); luận án 1932 cũng tả Đà Lạt đồi trọc, quanh là rừng thông → hai nguồn",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=10",
+    "https://archive.org/details/IA41547122_0020"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Năm 1904 một bài báo viết trạm đo ở Đankia 'dans un emplacement mal choisi, affirment quelques-uns' và 'c'est à Dalat … qu'il faudrait s'installer' (La Dépêche coloniale 12/11/1904, PDF tr. 13) — 1 nguồn → 'một nhà báo còn viết'; không nêu năm",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=13"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Đankia sau thành trạm thử rau, hoa, bò (xem chuyện 'Vườn dâu tây dưới chân núi', Vassal 1910; báo 1906 tả dâu tây, hoa hồng, bò lai Bretagne, PDF tr. 16)",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=16",
+    "https://archive.org/details/onoffdutyinannam00vassiala"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.94,
+ "lon": 108.438,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false
+}

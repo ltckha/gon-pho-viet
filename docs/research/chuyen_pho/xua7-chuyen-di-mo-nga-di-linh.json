@@ -1,0 +1,59 @@
+{
+ "slug": "xua7-chuyen-di-mo-nga-di-linh",
+ "ten": "Đường lên Đà Lạt xưa qua Phan Thiết – Di Linh",
+ "ten_cu": "Route Dalat – Krau – Djiring",
+ "ten_noi": "Đường lên Đà Lạt xưa qua Phan Thiết – Di Linh",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt xưa",
+ "tieu_de": "Chuyến đi thử mở ngả Di Linh",
+ "cau_mo": "Ngả Di Linh lên Đà Lạt bây giờ xe chạy ào ào. Hơn trăm năm trước, có một đoàn người đi thử xuống con đường này, tối ngủ lều bên sông.",
+ "bai_ke": "Bà con mình ơi, hồi đầu, ngả Di Linh lên Đà Lạt chưa phải đường cái. Đầu tháng Giêng năm 1906, quan Toàn quyền cùng một đoàn người đi thử từ Đà Lạt xuống Di Linh, coi đường này có làm được không.\n\nRa khỏi Đà Lạt là một con đường xe bò vạch sẵn, men theo thung lũng suối Đa Tam, tới một chỗ tên Krau, chừng hai chục cây số. Đoàn dừng ăn trưa ở đó.\n\nTừ Krau trở đi chỉ còn đường mòn, tới chỗ qua sông Đa Nhim, cách Đà Lạt bốn mươi lăm cây số. Tối đó cả đoàn ngủ bên bờ sông trong mấy cái lều dựng tạm, giữa rừng vắng. Đường đi qua rừng thông, qua ruộng lúa của bà con người Thượng. Báo kể dọc đường bà con tiếp đoàn rất tử tế. Sáng hôm sau đi thêm chừng sáu tiếng thì tới Di Linh.\n\nMột người viết báo đi cùng đoàn khen: ngả này dễ chịu hơn ngả Phan Rang nhiều, dốc xuống đều, đất tốt. Ông tính nếu làm được đường tốt cho ô tô, từ Sài Gòn lên Đà Lạt chừng ba trăm cây số chỉ mất tám, mười tiếng.\n\nÍt lâu sau có lệnh bắt đầu làm đường Đà Lạt – Phan Thiết qua Di Linh. Ông Garnier, quan cai trị tỉnh, cho làm dần bằng sức địa phương. Mấy năm đầu đường còn tạm bợ lắm. Một ông khách đi ô tô lên kể: cầu thì làm tạm, khúc men theo vực mặt đường chỉ vừa lọt bánh xe.\n\nVậy đó bà con. Ngả Di Linh mình chạy một buổi bây giờ bắt đầu từ một chuyến đi thử, ăn trưa ở Krau, ngủ lều bên sông hơn trăm năm trước.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Toàn quyền Beau rời Đà Lạt ngày 7/1/1906 đi Di Linh – Phan Thiết: 'la route charretière bien tracée jusqu'à Kréau, situé à une vingtaine de kilomètres de Dalat', rồi đường mòn tới chỗ qua sông Đa Nhim cách Đà Lạt 45 km, nghỉ đêm ở trạm Đa Nhim; 8/1 tới Di Linh sau 30 km, 6 giờ (thông cáo chính thức, La Dépêche coloniale 8/2/1906, in lại Les Annales coloniales 22/2/1906, PDF tr. 14–15); P. Delisle tả cùng chuyến: đường xe bò theo suối Da Tam, ăn trưa ở Krau 20 km, ngủ bên sông 'sous des abris improvisés', tới Di Linh khoảng trưa 8/1 (La Dépêche coloniale 21/2/1906, PDF tr. 17) → hai nguồn. Mục đích chuyến đi (trại lính) bỏ, theo luật không kể quân sự; lời kể chỉ nói 'coi đường này có làm được không' (thông cáo: 'se rendre compte … de la possibilité d'établir une bonne route', PDF tr. 16)",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=14",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=15",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=16",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=17"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Đi qua rừng thông và ruộng lúa người Thượng; dân tiếp đoàn 'le meilleur accueil' (thông cáo PDF tr. 14 và Delisle PDF tr. 17) → hai nguồn. Sách xưa dùng chữ 'Moïs' (miệt thị) → kể 'bà con người Thượng'",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=14",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=17"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "'La route Dalat, Krau, Djiring est bien plus agréable que la route Dabang, Dran, Dalat'; dốc đều, đất tốt; có đường tốt thì ô tô 'huit à dix heures pour franchir les 300 kilomètres environ qui séparent Saïgon de Dalat' (Delisle, PDF tr. 17) — 1 nguồn → 'một người viết báo … ông tính'",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=17"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Lệnh 'commencer la construction de la route … de Dalat à Phantiêt par Djirinh' (La Dépêche coloniale 26/3/1906, PDF tr. 21); năm 1913 đường Phan Thiết – Di Linh – Đà Lạt do Garnier cho làm, ô tô đã tới Di Linh (La Dépêche coloniale 24/2/1913, PDF tr. 26); Rondet-Saint 3/1916: Garnier và Cunhac 'avec les seules ressources locales' mở con đường dài lên Đà Lạt (PDF tr. 35) → nhiều nguồn",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=21",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=26",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=35"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Đường mới mở 'avec des moyens de fortune, des ponts précaires et une chaussée dont la largeur avait juste au-dessus du ravin l'empattement d'une voiture' (M. Rondet-Saint, La Dépêche coloniale 3/3/1916, PDF tr. 35) — 1 nguồn, lời người đi → 'một ông khách … kể'. Bỏ câu 'suýt gãy mặt' cho khỏi chuyện tai nạn. Sách Rondet-Saint 1916 cũng kể làm đường Di Linh – Đà Lạt bằng ray Decauville (đã có ở chuyện chính)",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=35",
+    "https://archive.org/details/bnf-bpt6k6101537h"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": null,
+ "lon": null,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false
+}

@@ -3347,7 +3347,177 @@
     "ngay_kiem": "2026-12-03",
     "chua_chac": false
    },
-   "anh": []
+   "anh": [],
+   "chuyen_them": [
+    {
+     "tieu_de": "Đankia hay Đà Lạt?",
+     "cau_mo": "Thành phố mình đang đi qua suýt nữa đã không nằm ở đây, mà nằm dưới chân núi Lang Biang.",
+     "bai_ke": "Bà con mình ơi, hồi người Pháp mới lên cao nguyên này tìm chỗ dựng nơi nghỉ dưỡng, chỗ họ dựng trại trước tiên không phải Đà Lạt, mà là Đankia, dưới chân núi Lang Biang. Ở đó có trạm đo mưa đo nắng, có trại thử trồng trọt.\n\nMột cuốn niên giám năm 1901 ghi: bác sĩ Yersin chủ trương đặt nơi nghỉ dưỡng ở Đankia, nép dưới ba đỉnh núi. Có điều chỗ ấy cách xa điểm con đường từ biển leo lên tới cao nguyên. Ông đại úy cầm đầu đoàn làm đường thì thấy Đà Lạt, chỗ đường lên tới nơi, mới là chỗ hợp nhất. Có sách sau này lại ghi người đề nghị là bác sĩ Tardif đi cùng đoàn. Mỗi nguồn ghi một người, mình nghe cả hai.\n\nĐầu năm đó, một tờ báo ở Hà Nội đưa tin: chính quyền đã chọn Đà Lạt, cách Đankia chừng mười lăm cây số, làm chỗ đặt nơi nghỉ dưỡng. Báo kể ba lý do: gần rừng thông, nhiều nước, và thế đất nằm đẹp. Còn Đankia thì giữ lại trại trồng trọt, nuôi bò.\n\nCuốn niên giám cũng tả: cao nguyên chỗ Đà Lạt khi ấy trọc cây, có thể trồng rừng lại từng phần, mà đủ chỗ cho cả mấy trăm biệt thự.\n\nChọn rồi mà vẫn có người bàn ra tán vào. Mấy năm sau, một nhà báo còn viết: trạm đo đặt ở Đankia là chưa khéo, muốn lập thành phố thì phải lên Đà Lạt mới đúng.\n\nVậy đó bà con. Đankia thành vườn thử rau, hoa, bò giống của cả vùng. Còn khoảng đồi trọc gần rừng thông, nhiều nước kia thì thành thành phố mình đang đi.",
+     "nguon": [
+      "https://www.persee.fr/doc/geo_0003-4010_1899_num_8_42_6166",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=9",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=10",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=10",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=8",
+      "https://en.wikipedia.org/wiki/Da_Lat",
+      "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=22",
+      "https://archive.org/details/IA41547122_0020",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=13",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=16",
+      "https://archive.org/details/onoffdutyinannam00vassiala"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Người Pháp ở Đankia trước: trạm khí tượng 'Dang-hia' chạy từ khoảng đầu 1898 (Annales de géographie 1899, tr. 476); trại nông nghiệp của ông André ở Đankia (L'Avenir du Tonkin 2/3/1901, PDF tr. 9); diễn văn 1935 kể 1/11/1898 giám binh Canivey được đưa tới Đankia dựng trung tâm đầu tiên (tệp ec_lycee_yersin_1923_1941) → nhiều nguồn; 'dựng trại trước tiên' là suy từ thứ tự các mốc này",
+       "nguon": [
+        "https://www.persee.fr/doc/geo_0003-4010_1899_num_8_42_6166",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=9",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=10"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "'Le docteur Yersin préconisait Dankiat pour la création du sanatorium' — Đankia dưới chân ba đỉnh Lang Biang nhưng xa điểm đường lên tới cao nguyên là Đà Lạt; đại úy Guynet thấy Đà Lạt là chỗ hợp nhất (Annuaire général de l'Indochine 1901, tr. 1103, PDF tr. 10). Ý 'ban đầu định đặt ở Đankia, sau chọn Đà Lạt' khớp Wikipedia (Tardif đề nghị) và EFEO (chốt chọn Đà Lạt thay Đăng Kia năm 1901) → kể cả hai tên Guynet / Tardif. Guynet là trưởng đoàn làm đường Phan Rang – Đà Lạt 1899–1900, Tardif là bác sĩ trong đoàn (danh sách theo Tardif 1946, PDF tr. 8)",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=10",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=8",
+        "https://en.wikipedia.org/wiki/Da_Lat",
+        "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Đầu 1901 Phủ Toàn quyền chọn Đà Lạt, cách Dang-hia 15 km, làm chỗ đặt sanatorium; lý do: gần rừng thông, nước dồi dào, 'son exposition particulière' (kể là 'thế đất nằm đẹp'); trại nông nghiệp vẫn ở Đankia (L'Avenir du Tonkin, báo Hà Nội, 2/3/1901, PDF tr. 9). Cùng năm 1901 quyết xây sanatorium ở Đà Lạt (Les Annales coloniales 28/6/1906, PDF tr. 22) → hai nguồn",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=9",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=22",
+        "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Cao nguyên 'entièrement déboisé, pourra être facilement reboisé en certaines parties. Il y a place pour des centaines de villas' (Annuaire 1901, PDF tr. 10); luận án 1932 cũng tả Đà Lạt đồi trọc, quanh là rừng thông → hai nguồn",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=10",
+        "https://archive.org/details/IA41547122_0020"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Năm 1904 một bài báo viết trạm đo ở Đankia 'dans un emplacement mal choisi, affirment quelques-uns' và 'c'est à Dalat … qu'il faudrait s'installer' (La Dépêche coloniale 12/11/1904, PDF tr. 13) — 1 nguồn → 'một nhà báo còn viết'; không nêu năm",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=13"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Đankia sau thành trạm thử rau, hoa, bò (xem chuyện 'Vườn dâu tây dưới chân núi', Vassal 1910; báo 1906 tả dâu tây, hoa hồng, bò lai Bretagne, PDF tr. 16)",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=16",
+        "https://archive.org/details/onoffdutyinannam00vassiala"
+       ],
+       "do_chac": "cao"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    },
+    {
+     "tieu_de": "Mười lăm năm thành phố nằm trên giấy",
+     "cau_mo": "Đà Lạt được chọn làm nơi nghỉ dưỡng từ đầu thế kỷ trước, mà mười mấy năm sau phố vẫn chưa thành. Em kể bà con nghe khoảng thời gian chờ đó.",
+     "bai_ke": "Bà con mình ơi, chọn được chỗ rồi, tưởng phố mọc liền. Vậy mà Đà Lạt phải chờ mười lăm năm.\n\nNăm 1901, ông Champoudry, một kỹ sư đo đạc người Pháp, được cử lên làm quản trị khu người Âu ở Đà Lạt. Mấy năm sau có thêm hai nhân viên địa chính lên đo vẽ cùng ông. Bản vẽ thành phố tính đủ thứ: phố xá, công sở, khách sạn, trường học, công viên, đài nước.\n\nMà tiền thì không có. Một người đi theo đoàn quan Toàn quyền lên Đà Lạt kể: bản vẽ ấy nằm ngủ trong ngăn hồ sơ đã mấy năm rồi.\n\nTrên đồi khi ấy chỉ có mấy căn nhà gỗ dựng từ hồi đầu, với một căn nhà trạm lớn tên Sala dùng làm khách sạn. Một ông bác sĩ kể có chừng mười, mười hai căn, vài căn có người ở quanh năm. Có tờ báo bên Pháp còn trêu: thành phố người Âu hứa hẹn chỉ có ông Champoudry, gia đình ông với một anh bưu điện. Câu đó là chọc ghẹo cho vui thôi.\n\nÔng Champoudry thì vẫn ở lại, tuổi đã cao, giữ lấy tấm bản vẽ.\n\nTới năm 1916, quan Toàn quyền mới cấp tiền làm đường, dựng nơi nghỉ, và ra nghị định mở Lang Biang cho người cần nghỉ ngơi và khách du lịch. Báo kể ngay sau đó, một chàng trai Sài Gòn cùng một họa sĩ in cuốn sách hướng dẫn có tranh cho khách lên chơi. Một người viết báo hồi ấy than: mình đã mất mười lăm, mười sáu năm.\n\nVậy đó bà con. Phố Đà Lạt bắt đầu từ một tấm bản vẽ nằm chờ trong ngăn tủ, và một ông kỹ sư già ở lại giữ nó suốt mười lăm năm.",
+     "nguon": [
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=11",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=12",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=38",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=13",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=62",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=16",
+      "https://archive.org/details/guidedelannam00eber",
+      "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---dua-con-cua-tham-vong-tuong-lai-tuong-tuong_88",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=29",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=36",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=34",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=35",
+      "https://archive.org/details/IA41547122_0020",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=32",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=37"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Paul Champoudry (sinh 1847), kỹ sư trắc địa (lời kể bỏ chức vụ chính trị cũ ở Paris), 'Administrateur du centre européen de Dalat (1901-1916). Il dresse les plans de la station' (ghi chú tiểu sử của trang biên soạn, PDF tr. 11); công báo 11/1901 gọi ông là 'administrateur du centre européen de Da-Lat' (Bulletin officiel de l'Indochine 1901, PDF tr. 12); báo 1916 kể ông được Doumer cử làm quản trị và 'maire' Đà Lạt (Le Carnet de la semaine 11/6/1916, PDF tr. 38) → nhiều nguồn. Bỏ chuyện chính trị của ông",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=11",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=12",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=38"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Cuối 1904 phái hai 'géomètres du cadastre' lên Đà Lạt vẽ bản đồ thành phố tương lai dưới quyền Champoudry (La Dépêche coloniale 12/11/1904, PDF tr. 13); đồ án 1905 của Champoudry với hai trắc địa viên Puyt, Chabellard có khách sạn – sòng bài, tòa thị chính, trường lớn, trường tiểu học… (L'Éveil économique 30/9/1923, PDF tr. 62) → hai nguồn. Danh mục 'phố, công sở, khách sạn, công viên, đài nước' theo Delisle 1906 ('les rues, les bâtiments administratifs, les hôtels … les parcs … et les fontaines', PDF tr. 16), 'trường học' theo bài 1923",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=13",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=62",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=16"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "'depuis plusieurs années déjà dorment dans des cartons administratifs les plans d'une ville à créer à Dalat, plans tracés par M. Champoudry' … 'Mais l'argent manquait' (P. Delisle đi theo đoàn Toàn quyền Beau 1/1906, La Dépêche coloniale 21/2/1906, PDF tr. 16); chuyện 'Ông thị trưởng vẽ phố không tiền' (le-hong-phong) cũng kể hội đồng gần như không có ngân sách → hai nguồn ý 'thiếu tiền'; không nêu năm 1906 cho đủ 2 mốc năm",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=16"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Mấy nhà gỗ đầu tiên và nhà trạm lớn (sala) làm khách sạn: Eberhardt 1914 tr. 24 ('Quelques chalets en bois dont une grande sala transformée en hôtel'); Trần Đức Tài 2014 (Đà Lạt 1901 có 19 nhà gỗ, lớn nhất là nhà Sala làm lữ quán) → hai nguồn. Con số 'mười, mười hai căn … quelques-uns le sont en permanence', Sala 12 phòng do Desanti trông (Jacques Altar = bác sĩ Reboul-Lachaux, La Dépêche coloniale 7/7/1914, PDF tr. 29) — 1 nguồn → 'một ông bác sĩ kể'",
+       "nguon": [
+        "https://archive.org/details/guidedelannam00eber",
+        "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---dua-con-cua-tham-vong-tuong-lai-tuong-tuong_88",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=29"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "'la ville européenne promise ne compta que lui, sa famille et un employé des postes' (Le Carnet de la semaine 11/6/1916, PDF tr. 38) — giọng châm biếm, 1 nguồn, trái với Altar 1914 → kể là lời trêu. Bỏ đoạn đời tư (con gái lấy chồng) cùng bài",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=38",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=29"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Champoudry ở lại dù 'malgré son grand âge … pendant quinze ans le gardien vigilant des possibilités futures', sắp về hưu (La Dépêche coloniale 26/4/1916, PDF tr. 36); Rondet-Saint 3/1916: ông làm đại diện tòa Công sứ ở Đà Lạt 'depuis de longues années' (PDF tr. 34) → hai nguồn",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=36",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=34"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "1916 Toàn quyền Roume cấp tiền: diễn văn ngân sách 1916 dành tiền cho đường lên và sửa sang sanatorium Lang Biang (Les Annales coloniales 8/1/1916, PDF tr. 35–36); 'Ce n'est qu'en 1916, que le gouverneur Roume a accordé les crédits nécessaires' (luận án Nguyen-Van Nguyen 1932, tờ quét 30) → hai nguồn. Nghị định 6/1/1916: 'le Langbian est ouvert aux Indochinois qui ont besoin de repos, ainsi qu'aux touristes' (Les Annales coloniales 19/2/1916, PDF tr. 32)",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=35",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=36",
+        "https://archive.org/details/IA41547122_0020",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=32"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Bouvard (chàng trai Sài Gòn) cùng họa sĩ André Joyeux in sách hướng dẫn có tranh về Lang Biang ngay sau nghị định (Les Annales coloniales 19/2/1916, PDF tr. 32) — 1 nguồn → 'báo kể'. 'Nous avons perdu quinze ou seize ans' (Jacques Altar, La Dépêche coloniale 26/4/1916, PDF tr. 37)",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=32",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=37"
+       ],
+       "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    }
+   ]
   },
   {
    "id": "duong_tran_hung_dao",
@@ -17198,7 +17368,70 @@
    ],
    "loai": "chuyen_xua",
    "chu_de": null,
-   "duong": null
+   "duong": null,
+   "chuyen_them": [
+    {
+     "tieu_de": "Chuyến đi thử mở ngả Di Linh",
+     "cau_mo": "Ngả Di Linh lên Đà Lạt bây giờ xe chạy ào ào. Hơn trăm năm trước, có một đoàn người đi thử xuống con đường này, tối ngủ lều bên sông.",
+     "bai_ke": "Bà con mình ơi, hồi đầu, ngả Di Linh lên Đà Lạt chưa phải đường cái. Đầu tháng Giêng năm 1906, quan Toàn quyền cùng một đoàn người đi thử từ Đà Lạt xuống Di Linh, coi đường này có làm được không.\n\nRa khỏi Đà Lạt là một con đường xe bò vạch sẵn, men theo thung lũng suối Đa Tam, tới một chỗ tên Krau, chừng hai chục cây số. Đoàn dừng ăn trưa ở đó.\n\nTừ Krau trở đi chỉ còn đường mòn, tới chỗ qua sông Đa Nhim, cách Đà Lạt bốn mươi lăm cây số. Tối đó cả đoàn ngủ bên bờ sông trong mấy cái lều dựng tạm, giữa rừng vắng. Đường đi qua rừng thông, qua ruộng lúa của bà con người Thượng. Báo kể dọc đường bà con tiếp đoàn rất tử tế. Sáng hôm sau đi thêm chừng sáu tiếng thì tới Di Linh.\n\nMột người viết báo đi cùng đoàn khen: ngả này dễ chịu hơn ngả Phan Rang nhiều, dốc xuống đều, đất tốt. Ông tính nếu làm được đường tốt cho ô tô, từ Sài Gòn lên Đà Lạt chừng ba trăm cây số chỉ mất tám, mười tiếng.\n\nÍt lâu sau có lệnh bắt đầu làm đường Đà Lạt – Phan Thiết qua Di Linh. Ông Garnier, quan cai trị tỉnh, cho làm dần bằng sức địa phương. Mấy năm đầu đường còn tạm bợ lắm. Một ông khách đi ô tô lên kể: cầu thì làm tạm, khúc men theo vực mặt đường chỉ vừa lọt bánh xe.\n\nVậy đó bà con. Ngả Di Linh mình chạy một buổi bây giờ bắt đầu từ một chuyến đi thử, ăn trưa ở Krau, ngủ lều bên sông hơn trăm năm trước.",
+     "nguon": [
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=14",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=15",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=16",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=17",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=21",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=26",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=35",
+      "https://archive.org/details/bnf-bpt6k6101537h"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Toàn quyền Beau rời Đà Lạt ngày 7/1/1906 đi Di Linh – Phan Thiết: 'la route charretière bien tracée jusqu'à Kréau, situé à une vingtaine de kilomètres de Dalat', rồi đường mòn tới chỗ qua sông Đa Nhim cách Đà Lạt 45 km, nghỉ đêm ở trạm Đa Nhim; 8/1 tới Di Linh sau 30 km, 6 giờ (thông cáo chính thức, La Dépêche coloniale 8/2/1906, in lại Les Annales coloniales 22/2/1906, PDF tr. 14–15); P. Delisle tả cùng chuyến: đường xe bò theo suối Da Tam, ăn trưa ở Krau 20 km, ngủ bên sông 'sous des abris improvisés', tới Di Linh khoảng trưa 8/1 (La Dépêche coloniale 21/2/1906, PDF tr. 17) → hai nguồn. Mục đích chuyến đi (trại lính) bỏ, theo luật không kể quân sự; lời kể chỉ nói 'coi đường này có làm được không' (thông cáo: 'se rendre compte … de la possibilité d'établir une bonne route', PDF tr. 16)",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=14",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=15",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=16",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=17"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Đi qua rừng thông và ruộng lúa người Thượng; dân tiếp đoàn 'le meilleur accueil' (thông cáo PDF tr. 14 và Delisle PDF tr. 17) → hai nguồn. Sách xưa dùng chữ 'Moïs' (miệt thị) → kể 'bà con người Thượng'",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=14",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=17"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "'La route Dalat, Krau, Djiring est bien plus agréable que la route Dabang, Dran, Dalat'; dốc đều, đất tốt; có đường tốt thì ô tô 'huit à dix heures pour franchir les 300 kilomètres environ qui séparent Saïgon de Dalat' (Delisle, PDF tr. 17) — 1 nguồn → 'một người viết báo … ông tính'",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=17"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Lệnh 'commencer la construction de la route … de Dalat à Phantiêt par Djirinh' (La Dépêche coloniale 26/3/1906, PDF tr. 21); năm 1913 đường Phan Thiết – Di Linh – Đà Lạt do Garnier cho làm, ô tô đã tới Di Linh (La Dépêche coloniale 24/2/1913, PDF tr. 26); Rondet-Saint 3/1916: Garnier và Cunhac 'avec les seules ressources locales' mở con đường dài lên Đà Lạt (PDF tr. 35) → nhiều nguồn",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=21",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=26",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=35"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Đường mới mở 'avec des moyens de fortune, des ponts précaires et une chaussée dont la largeur avait juste au-dessus du ravin l'empattement d'une voiture' (M. Rondet-Saint, La Dépêche coloniale 3/3/1916, PDF tr. 35) — 1 nguồn, lời người đi → 'một ông khách … kể'. Bỏ câu 'suýt gãy mặt' cho khỏi chuyện tai nạn. Sách Rondet-Saint 1916 cũng kể làm đường Di Linh – Đà Lạt bằng ray Decauville (đã có ở chuyện chính)",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=35",
+        "https://archive.org/details/bnf-bpt6k6101537h"
+       ],
+       "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    }
+   ]
   },
   {
    "id": "xua_duong_so_11_hai_con_doc",
@@ -17712,7 +17945,63 @@
    "anh": [],
    "loai": "chuyen_xua",
    "chu_de": null,
-   "duong": null
+   "duong": null,
+   "chuyen_them": [
+    {
+     "tieu_de": "Sương giá phủ dấu chân thú",
+     "cau_mo": "Đà Lạt có những buổi sáng mùa khô lạnh buốt. Hơn trăm năm trước, có người đã ghi lại một đợt lạnh còn hơn thế nhiều.",
+     "bai_ke": "Bà con mình ơi, Đà Lạt tiếng là mát quanh năm, mà mấy đêm mùa khô thì lạnh thiệt. Lạnh tới cỡ nào, sổ sách xưa có ghi.\n\nÔng Garnier, quan cai trị tỉnh Bình Thuận, hồi đó cai luôn cả vùng Lang Biang, có soạn một cuốn sách hướng dẫn nhỏ. Sách ghi: nửa cuối tháng Giêng năm 1899, nhiệt kế ở Đà Lạt xuống tới âm ba độ hai. Sương giá phủ lên cây cỏ, phủ luôn cả mấy dấu chân thú in trên mặt đất.\n\nMười mấy năm sau, một ông Toàn quyền cũ viết thư cho báo cũng nhắc con số âm ba độ. Ông nói trong cùng một ngày, Đà Lạt có thể từ hai mươi lăm độ tụt xuống không độ.\n\nKhách lên chơi cũng thấy lạnh. Một người đi theo đoàn quan Toàn quyền kể: đoàn tới Đà Lạt vào một tối đầu tháng Giêng, lạnh suốt đêm, phải lấy chăn len ra đắp. Sáu giờ sáng nhiệt kế chỉ chín độ, tám giờ mới lên mười bốn độ.\n\nCó lúc lại có lời đồn quá tay. Một nhà báo từng viết Đà Lạt mưa chín tháng một năm. Trong khi sổ đo ở trạm Đankia chỉ ghi chừng một trăm bốn mươi ngày mưa mỗi năm.\n\nCòn ông Garnier thì khuyên người ngoài Bắc muốn lên nghỉ nên đi vào cuối mùa hè. Đêm chừng mười hai tới mười sáu độ, ngày mười lăm tới mười tám độ, mà không có muỗi.\n\nVậy đó bà con. Cái lạnh Đà Lạt có người ghi lại từ hơn trăm năm trước, có hôm lạnh tới đóng sương giá trên cỏ.",
+     "nguon": [
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=25",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=27",
+      "https://archive.org/details/IA41547122_0020",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=15",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=13",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=26"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Sách hướng dẫn nhỏ của Garnier, 'administrateur de la province du Binh Thuan où est situe le Lang-Bian': 'dans la seconde quinzaine de janvier 1899, on a relevé au thermomètre - 3° 2. Du givre couvrait les plantes et les traces de pieds d'animaux sur le sol' (H. Durieu trích, La Dépêche coloniale 24/2/1913, PDF tr. 25) — một nguồn ghi số đo",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=25"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Thư cựu Toàn quyền Beau (Berne 26/2/1913): nhiệt độ trong một ngày 'de 25° à 0° et même moins, puisqu'on a observé - 3°' (La Dépêche coloniale 1/3/1913, PDF tr. 27) → nguồn thứ hai cho mức −3° (có thể cùng gốc số đo); luận án 1932 ghi thấp nhất −2° tháng Hai (số đo 1898–1911) — cùng cỡ dưới 0°",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=27",
+        "https://archive.org/details/IA41547122_0020"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Tối 4/1/1906 đoàn Toàn quyền Beau tới Đà Lạt: 'Nous avons eu froid toute la nuit … couvertures de laine. À six heures du matin, le 5 janvier, le thermomètre marquait seulement 9 degrés et 14 à huit heures' (P. Delisle, La Dépêche coloniale 21/2/1906, PDF tr. 15) — 1 nguồn → 'một người … kể'; không nêu năm",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=15"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "'Il y pleut, en particulier, neuf mois de l'année' (La Dépêche coloniale 12/11/1904, PDF tr. 13) — lời đồn; sổ đo Đankia 1898–1911 ~143 ngày mưa/năm (luận án Nguyen-Van Nguyen 1932, tờ quét 33; chuyện 'Mùa xuân quanh năm có sổ đo')",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=13",
+        "https://archive.org/details/IA41547122_0020"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Garnier khuyên người Bắc Kỳ lên cuối mùa hè: 'températures moyennes minima de 12° à 16° la nuit et de 15° à 18° le jour.., et pas de moustiques' (La Dépêche coloniale 24/2/1913, PDF tr. 26) — 1 nguồn, kể là lời ông Garnier",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=26"
+       ],
+       "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    }
+   ]
   },
   {
    "id": "xua_rung_thong_canh_lua",

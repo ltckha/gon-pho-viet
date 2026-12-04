@@ -13829,7 +13829,71 @@
    "anh": [],
    "loai": "chuyen_xua",
    "chu_de": "bệnh viện",
-   "duong": null
+   "duong": null,
+   "chuyen_them": [
+    {
+     "tieu_de": "Nhà thương trong nhà ông Công sứ",
+     "cau_mo": "Bệnh viện lớn của tỉnh đây bà con. Mà nhà thương buổi đầu của Đà Lạt chỉ là một căn nhà gỗ cũ trên đồi.",
+     "bai_ke": "Bà con mình ơi, buổi đầu Đà Lạt chưa có một nhà thương cho ra hồn. Người ta lấy nhà cũ của mấy ông quan mà làm.\n\nMột bài báo năm 1923 kể: ông Công sứ, người cai quản vùng Lang Biang, trước ở trong một căn nhà trên mỏm đồi phía đông bắc xóm người Việt. Mỏm đồi xa hơn về phía bắc là nhà ông phó thu thuế. Tới năm trước đó, trạm cứu thương nằm cạnh nhà ông bác sĩ, phía dưới chân đồi. Rồi mấy tháng trước khi bài báo in, nhà ông Công sứ được đổi thành nhà thương cho người Âu, nhà ông thu thuế thành nhà thương cho người Việt.\n\nHai năm sau, một người viết báo ở Đà Lạt lại tả khác. Nhà thương vẫn nằm trong căn nhà gỗ cũ từng là nhà ở và văn phòng ông Công sứ, trên chỗ cao, gió lùa bốn phía. Mái rách, ván mục, hở kẽ. Người nằm đó phần đông là phu ở các công trường. Báo viết nhà thương chỉ dành cho người Việt nghèo. Người Âu ốm thì phải về Sài Gòn hoặc nằm chữa ở khách sạn. Nhà nước có dựng tạm hai trại gỗ lợp tôn, mỗi trại bốn mươi tám giường, mà xong rồi vẫn để không vì thiếu nước.\n\nCuối những năm 1920, nhà nước quyết xây một bệnh viện mới thay cái trạm cứu thương tồi tàn. Báo kể quan Toàn quyền tới coi việc nới rộng nhà thương, lo đồ đạc, đồ mổ cho một dãy mười sáu giường. Tới năm 1932, nhà thương người Âu mười bốn phòng được khánh thành. Hôm đó, bà sơ coi nhà thương được tặng Kim Bội.\n\nCăn nhà gỗ của ông Công sứ có nằm đúng chỗ bệnh viện tỉnh bây giờ hay không thì tụi em chưa tìm được giấy tờ nói chắc.\n\nVậy đó bà con. Từ căn nhà gỗ dột trên đồi tới nhà thương có phòng ốc đàng hoàng, Đà Lạt đi mất gần chục năm.",
+     "nguon": [
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=63",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=82",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=97",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=102",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=109",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=114",
+      "https://www.openstreetmap.org/way/473556887"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Năm 1923: Công sứ (Résident, commissaire délégué) từng ở một nhà trên mỏm đồi đông bắc xóm Việt; mỏm đồi xa hơn về phía bắc là nhà phó thu thuế (percepteur-adjoint); phía dưới, phía nam là nhà kiểm lâm và bác sĩ; tới năm trước trạm cứu thương ở cạnh nhà bác sĩ; vài tháng trước, nhà Công sứ đổi thành bệnh viện người Âu, nhà viên thu thuế thành bệnh viện người Việt [L'Éveil économique de l'Indochine 7/10/1923, PDF tr. 63]",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=63"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Cuối 1925: bệnh viện ở trong nhà gỗ cũ từng là nhà ở và văn phòng của Công sứ Lang Biang, trên chỗ cao, gió lùa; mái rách, ván mục, hở; người bệnh phần lớn là phu từ các công trường; bệnh viện chỉ dành cho người Việt nghèo, người Âu phải về Sài Gòn hoặc chữa ở khách sạn; hai trại gỗ lợp tôn 48 giường mỗi trại xong mấy tháng mà chưa dùng vì thiếu nước và nhà phụ [L'Écho annamite 7/12/1925, PDF tr. 82]. Cùng với bài 1923 → hai nguồn cho việc nhà thương đặt trong nhà cũ của Công sứ (cao); dành cho người Âu hay người Việt thì hai bài lệch → lời kể nói 'lại tả khác'. Bỏ các chữ tả người bệnh nặng nề của báo",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=82",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=63"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Tháng 6/1929: 'Pour remplacer l'ambulance misérable, la construction d'un hôpital a été décidée' [L'Éveil économique 9/6/1929, PDF tr. 97]. Bỏ số tiền",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=97"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Tháng 3/1931 Toàn quyền Robin xem công trình nới rộng bệnh viện, định ngân sách mua đồ đạc và dụng cụ mổ cho dãy (pavillon) 16 giường dành cho người Âu [L'Avenir du Tonkin 19/3/1931, PDF tr. 102]",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=102"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Tháng 8/1932 Toàn quyền Pasquier khánh thành bệnh viện người Âu ở Đà Lạt (14 phòng); trao Kim Bội cho nữ tu Saint-Jean, bề trên coi cơ sở y tế Đà Lạt [L'Avenir du Tonkin 26/8/1932, PDF tr. 109]; năm 1933 sách hướng dẫn ghi Đà Lạt có bệnh viện 14 phòng và nhà hộ sinh [L'Avenir du Tonkin 22/6/1933, PDF tr. 114] → hai nguồn cho 14 phòng",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=109",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=114"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Chỗ nhà Công sứ xưa so với Bệnh viện Đa khoa tỉnh nay (1 Phạm Ngọc Thạch, thẻ 1963 số 41): chưa có nguồn nối hai nơi → lời kể nói chưa chắc",
+       "nguon": [
+        "https://www.openstreetmap.org/way/473556887"
+       ],
+       "do_chac": "chưa chắc"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    }
+   ]
   },
   {
    "id": "petit_lycee",
@@ -16353,7 +16417,71 @@
    "anh": [],
    "loai": "chuyen_xua",
    "chu_de": "bưu điện",
-   "duong": null
+   "duong": null,
+   "chuyen_them": [
+    {
+     "tieu_de": "Bưu điện trong căn nhà lá",
+     "cau_mo": "Khu bưu điện trên đường Trần Phú đây bà con. Trăm năm trước, bưu điện Đà Lạt còn chưa có nổi một căn nhà đàng hoàng.",
+     "bai_ke": "Bà con mình ơi, giờ bưu điện Đà Lạt có nhà lớn, có cây tháp ăng-ten. Chứ hồi phố mới mọc, chỗ gửi thư của cả thành phố có lúc chỉ là một căn nhà lá.\n\nMột cuốn sách du lịch xưa có nhắc một nhà bưu điện bên bờ suối Cam Ly, gần mấy căn nhà gỗ đầu tiên của Đà Lạt.\n\nTháng 4 năm 1920, một dân biểu Nam Kỳ lên Đà Lạt rồi viết thư ngỏ gửi quan Toàn quyền. Ông kể bưu điện mới chỉ có một khu đất chọn sẵn với bản dự toán. Căn nhà tính cất cho bưu điện thì ông chê chật quá, không đủ chỗ cho một nhân viên ở, mà phố thì đang lớn.\n\nBa năm sau, năm 1923, một bài báo tả Đà Lạt từng khu một. Bài viết bưu điện vẫn đặt tạm trong một căn nhà lá, ở phía bắc khách sạn lớn, tức khách sạn Palace bây giờ.\n\nCũng năm đó, kiến trúc sư Hébrard vẽ đồ án cho thành phố. Trên giấy, bưu điện sẽ nằm quanh một quảng trường có tháp đồng hồ, chung với tòa thị chính, kho bạc, bót cảnh sát, thư viện.\n\nBưu điện có nhà riêng từ năm nào thì tụi em chưa tìm được giấy tờ ghi chắc. Một bài viết ba chục năm sau chỉ nói tòa bưu điện lúc ấy được dựng trong mấy năm Đà Lạt mới lớn lên. Tới những năm 1960, ty bưu điện đã nằm trên đường Trần Phú, đối diện nhà thờ Con Gà.\n\nVậy đó bà con. Lá thư gửi từ phố núi buổi đầu đi ra từ một căn nhà lá, rồi mới có tòa nhà bên con đường lớn như bây giờ.",
+     "nguon": [
+      "https://archive.org/details/guidedelannam00eber",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=41",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=63",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=67",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=186",
+      "https://www.muctimsonden.com/2022/09/buu-ien-lat.html",
+      "https://www.openstreetmap.org/node/1152319272"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Bên bờ trái suối Cam Ly có vài nhà gỗ, nhà trạm, rồi bưu điện (bureau de poste) [Eberhardt, Guide de l'Annam 1914, tr. 24 — như chuyện 'Phố đầu tiên mọc bên suối Cam Ly']",
+       "nguon": [
+        "https://archive.org/details/guidedelannam00eber"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Thư ngỏ của dân biểu Nam Kỳ Ernest Outrey (viết ở Đà Lạt 2/4/1920): bảo Toàn quyền đi xem 'l'emplacement du futur bureau des Postes et Télégraphes' và xin bản dự toán; nhà dự tính quá chật, không giao cho một người Âu quản lý được vì chỗ ở quá hẹp, đã không còn đủ cho nhu cầu hiện tại [L'Impartial 6/4/1920, PDF tr. 41]. Bỏ số tiền dự toán (luật không nêu giá)",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=41"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Năm 1923 'La poste a été établie provisoirement dans une paillote au nord de l'hôtel' — khách sạn trong bài là Hôtel-Palace (Langbian Palace, nay Dalat Palace) [L'Éveil économique de l'Indochine 7/10/1923, PDF tr. 63]. Hai nguồn (thư 1920 + bài 1923) cùng cho thấy đầu thập niên 1920 bưu điện chưa có nhà riêng",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=63",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=41"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Đồ án Hébrard 1923: quanh một quảng trường có tháp đồng hồ đặt văn phòng tòa thị chính, kho bạc, bưu điện, bót cảnh sát, thư viện, phòng họp – chiếu bóng [L'Éveil économique 1923, PDF tr. 67]. Không có nguồn nói quảng trường có làm hay không → lời kể chỉ nói 'trên giấy'",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=67"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Bài 'Lịch sử thành phố Đà Lạt' năm 1954: 'La Poste actuelle … furent alors édifiés' (sau khi đường Phan Rang – Bellevue – Dran đi được, từ khoảng 1920), không nêu năm chắc; bài này ghi vài năm khác lệch báo đương thời (Palace 1922) [Indochine–Sud-Est asiatique 1954, PDF tr. 186] → lời kể nói 'chưa tìm được giấy tờ ghi chắc'",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=186"
+       ],
+       "do_chac": "chưa chắc"
+      },
+      {
+       "du_kien": "Ty bưu điện đối diện nhà thờ Con Gà, đường Trần Phú (thẻ bản đồ 1963 số 23; hồi ức Mực Tím Sơn Đen) — như chuyện chính 'Ra bưu điện để nói chuyện xa'. Căn nhà lá 1923 ở đâu so với tòa nay: chưa rõ, lời kể không nói là cùng chỗ",
+       "nguon": [
+        "https://www.muctimsonden.com/2022/09/buu-ien-lat.html",
+        "https://www.openstreetmap.org/node/1152319272"
+       ],
+       "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    }
+   ]
   },
   {
    "id": "xua_ben_suoi_cam_ly",
@@ -16424,7 +16552,63 @@
    "anh": [],
    "loai": "chuyen_xua",
    "chu_de": null,
-   "duong": null
+   "duong": null,
+   "chuyen_them": [
+    {
+     "tieu_de": "Xóm Việt bên kia suối Cam Ly",
+     "cau_mo": "Gần tới suối Cam Ly rồi bà con. Trăm năm trước, bên kia dòng suối này là xóm của người Việt mới lên làm thợ, làm phu.",
+     "bai_ke": "Bà con mình ơi, hồi Đà Lạt mới lên phố, người Việt lên làm thợ, làm phu thì dựng nhà ở bên bờ phải suối Cam Ly. Báo Pháp hồi đó gọi chỗ này là làng An Nam.\n\nTháng 5 năm 1923, một nhà báo ở Sài Gòn lên coi rồi viết rất gắt. Lối đi trong xóm là đất sét đỏ, mưa xuống là lội bùn. Qua suối có mấy cây cầu gỗ ván lung lay, vài cây gãy rồi chưa ai làm lại. Trong xóm không có nước, không có đèn. Nhà cất chen chúc, xen giữa mấy hàng rào hoa hồng.\n\nCũng năm đó, một tờ báo khác tả xóm đang lớn nhanh, vì công trình mở ra nhiều, người tới làm rồi ở luôn. Vài người Hoa dựng tiệm dưới đáy thung, thành một khu buôn bán nhỏ. Xóm có nhà ông phủ, một ngôi chùa, trường học, một rạp hát. Nhà ở cất trên sườn đồi. Còn chợ cho người Thượng quanh vùng tới mua bán thì nằm ở sườn phía đông bắc.\n\nTới cuối năm 1925, một tờ báo ước Đà Lạt có chừng bốn ngàn người Việt, bảy phần mười là thợ, là phu. Có bài viết sau này đưa số thấp hơn nhiều, nên con số đó mình nghe cho biết. Một bài báo khác cùng tháng kể con nít người Việt ở Đà Lạt học trong một căn nhà lá chỉ có một phòng, ba thầy chia nhau dạy ba lớp. Trận bão tháng mười một năm đó suýt cuốn mất lớp học.\n\nXóm ấy nay đúng là khu nào thì tụi em chưa thấy tài liệu nào nói chắc.\n\nVậy đó bà con. Phố núi mình có một phần bắt đầu từ cái xóm lội bùn bên suối, nơi người thợ, người phu dựng nhà, mở tiệm, cất chùa giữa những lối đất đỏ.",
+     "nguon": [
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=50",
+      "https://archive.org/details/guidedelannam00eber",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=63",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=85",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=187",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=83"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Tháng 5/1923 'village annamite' của Đà Lạt nằm bờ phải suối Cam Ly (\"située sur la rive droite du Camly\"): lối đi đất sét đỏ, mưa là lội bùn; cầu gỗ ván lung lay, vài cầu gãy chưa làm lại; không nước, không đèn; nhà chen chúc, có hàng rào hoa hồng [L'Impartial 11/5/1923, H. de Lachevrotière viết ở Đà Lạt, PDF tr. 50]. Sách Eberhardt 1914 cũng ghi bờ phải suối có xóm người Việt mới tới → hai nguồn cùng chỗ (bờ phải Cam Ly). Bài kể bỏ các chữ chê nặng của nhà báo",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=50",
+        "https://archive.org/details/guidedelannam00eber"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Năm 1923 xóm Việt lớn nhanh nhờ người tới làm công trình; vài người Hoa dựng tiệm ở đáy thung thành khu buôn bán nhỏ; có nhà ông phủ (phu), một ngôi chùa, trường học (\"des écoles\") và một rạp hát; nhà ở trên sườn đồi; chợ người Thượng ở sườn đông bắc [L'Éveil économique de l'Indochine 7/10/1923, PDF tr. 63] — một nguồn → 'một tờ báo khác tả'",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=63"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Cuối 1925 khoảng 4.000 người Việt ở Đà Lạt, 7/10 là thợ, phu [L'Écho annamite 24/12/1925, PDF tr. 85]. Bài 1954 (Indochine–Sud-Est asiatique) lại ghi dân Việt các khu tây bắc và nam thành phố 1.500 người năm 1932 [PDF tr. 187] → lệch, bài kể nói rõ là ước của một tờ báo",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=85",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=187"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Năm 1925 trẻ em người Việt ở Đà Lạt học trong một nhà lá (paillote) một phòng, ba thầy dạy ba lớp (ấu, dự bị, sơ đẳng); trận bão (typhon) 11/11/1925 suýt cuốn mất [L'Écho annamite 7/12/1925, PDF tr. 83]. Bài báo không nói lớp nằm trong xóm bờ phải Cam Ly → lời kể chỉ nói 'ở Đà Lạt'. Bỏ chuyện tiền thuê nhà (luật không nêu giá)",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=83"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Vị trí xóm ngày nay: chưa nguồn nào nói chắc (giống chuyện 'Phố đầu tiên mọc bên suối Cam Ly'); gắn thêm vào nơi 'Đà Lạt đầu tiên bên suối Cam Ly', không gắn chợ cũ / ấp nào",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=50"
+       ],
+       "do_chac": "chưa chắc"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    }
+   ]
   },
   {
    "id": "xua_cay_trai_dankia",
@@ -17110,7 +17294,81 @@
    "anh": [],
    "loai": "chuyen_xua",
    "chu_de": null,
-   "duong": null
+   "duong": null,
+   "chuyen_them": [
+    {
+     "tieu_de": "Từ xe nhà nước tới xe khách người Việt",
+     "cau_mo": "Con đường bà con đang đi từng là đường của mấy chiếc xe tải đầu tiên chở người, chở hàng lên Đà Lạt.",
+     "bai_ke": "Bà con mình ơi, hồi tàu chưa lên tới Đà Lạt, khách từ Sài Gòn đi tàu tới ga Krông Pha dưới chân núi, rồi đổi sang xe hơi leo đèo.\n\nĐầu năm 1916, nhà nước ra nghị định về một dịch vụ công đưa khách từ đường sắt lên trạm nghỉ mát Lang Biang. Mấy năm sau, báo nhắc tới dịch vụ xe công tên S.C.A.L., thuộc sở hỏa xa miền Nam. Xe tải của S.C.A.L. chở thư, chở khách, chở hàng nuôi cả Đà Lạt, chạy quanh năm trên con đường qua đèo Bellevue, tức đèo Ngoạn Mục, rồi qua Dran.\n\nĐi xe hồi đó không sướng đâu. Một người viết báo ở Đà Lạt kể lần đầu lên núi: phải giành một chỗ trên sàn xe tải giữa đống hàng ở ga Krông Pha, che tấm bạt ướt, không có ghế ngồi. Xe leo dốc mất ba tiếng rưỡi.\n\nĐường đèo hẹp, cua gắt, nên nhà nước đặt giờ chạy. Xe tải từ Đà Lạt xuống phải dừng ở Bellevue, chờ xe S.C.A.L. lên qua rồi mới được đi tiếp. Xe lên thì không được rời Krông Pha trước bảy giờ rưỡi sáng.\n\nRồi đầu những năm 1920, vài người Việt mua xe tải, sửa lại cho chở cả khách lẫn hàng, chạy Phan Rang – Đà Lạt, giá rẻ hơn xe nhà nước. Người Việt, người Hoa đua nhau mở thêm. Hàng hóa lên chợ Đà Lạt nhiều hơn.\n\nTới tháng 5 năm 1926, báo đưa tin S.C.A.L. đã đóng cửa, chỉ còn một nhà thầu lo chở thư. Mỗi ngày có năm, sáu hãng xe chạy đều giữa Đà Lạt và Phan Rang.\n\nVậy đó bà con. Trên con dốc này, xe nhà nước chạy trước, rồi tới lượt những chiếc xe tải chở khách của người Việt, người Hoa đưa bà con mình lên phố núi.",
+     "nguon": [
+      "https://www.entreprises-coloniales.fr/inde-indochine/Service_correspondances_automobiles_Langbian.pdf#page=1",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Service_correspondances_automobiles_Langbian.pdf#page=2",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=56",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=85",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Service_correspondances_automobiles_Langbian.pdf#page=3",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=63"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Nghị định 6/1/1916 của Toàn quyền quy định dịch vụ công nối đường sắt với trạm nghỉ mát Lang Biang [Les Annales coloniales 19/2/1916, PDF S.C.A.L. tr. 1]; trang biên soạn coi đây là tiền thân S.C.A.L. → lời kể nói 'báo những năm sau gọi dịch vụ này là S.C.A.L.'. S.C.A.L. thuộc 'arrondissement des chemins de fer du Sud', trước 1922 một mình chở thư, khách, hàng Krông Pha – Đà Lạt [L'Écho annamite 14/5/1926, PDF S.C.A.L. tr. 2]",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Service_correspondances_automobiles_Langbian.pdf#page=1",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Service_correspondances_automobiles_Langbian.pdf#page=2"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Năm 1923: tàu tới Krông Pha rồi ô tô leo lên đèo Bellevue (900 m), qua đồn Dran; đường dùng quanh năm ('en tout temps') cho xe khách và xe tải 'service du Scal' chở hàng nuôi Đà Lạt [Les Annales coloniales 30/8/1923, Pierre Valude, PDF Station tr. 56]; biểu cước 1922 cho gói nhỏ chở bằng xe tải S.C.A.L. [L'Impartial 5/10/1922, PDF S.C.A.L. tr. 1] → hai nguồn",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=56",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Service_correspondances_automobiles_Langbian.pdf#page=1"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Người viết (ở Đà Lạt vài năm) kể lúc mới tới: tìm chỗ trên sàn xe tải giữa hàng hóa ở ga Krông Pha, bạt ướt bẩn, không ghế, đi ba tiếng rưỡi [L'Écho annamite 24/12/1925, PDF Station tr. 85]. Bài không nói xe của ai → lời kể chỉ nói 'xe tải'",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=85"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Nghị định 1924 của Khâm sứ Trung Kỳ: xe tải xuống từ Đà Lạt lúc 7 giờ phải dừng ở Bellevue, chờ xe S.C.A.L. lên, không rời Bellevue trước 10 giờ 30; xe lên không rời Krông Pha trước 7 giờ 30; lý do: đường hẹp, cua gắt, dốc, sát vực [L'Écho annamite 14/5/1926, PDF S.C.A.L. tr. 3]. Lời kể bỏ phần tai nạn",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Service_correspondances_automobiles_Langbian.pdf#page=3"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Từ 1923 vài người Việt chạy xe tải chở cả khách lẫn hàng Phan Rang – Đà Lạt, giá thấp hơn cước nhà nước; người Việt, người Hoa đua nhau mua xe; S.C.A.L. chỉ còn chở thư và hàng công; hàng lên chợ Đà Lạt nhiều hơn [L'Écho annamite 24/12/1925, PDF Station tr. 85]. Bài 14/5/1926 ghi xe tư có 'từ 1922' [PDF S.C.A.L. tr. 2] → lệch một năm, lời kể nói 'đầu những năm 1920'. Bỏ giá vé, cước",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=85",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Service_correspondances_automobiles_Langbian.pdf#page=2"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Tháng 5/1926 S.C.A.L. vừa đóng cửa, để một nhà thầu chở thư có trợ giá; năm–sáu hãng xe chạy đều Đà Lạt – Phan Rang, mỗi ngày có xe tải chở hàng [L'Écho annamite 14/5/1926, PDF S.C.A.L. tr. 2–3]; bài 24/12/1925 đã ghi S.C.A.L. chỉ còn chở thư, hàng công [PDF Station tr. 85] → hai bài cùng hướng",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Service_correspondances_automobiles_Langbian.pdf#page=2",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Service_correspondances_automobiles_Langbian.pdf#page=3",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=85"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Gắn thêm vào nơi 'Đường thuộc địa số 11' (route coloniale no 11 là tên con đường Đà Lạt – Krông Pha trong bài 1926). Garage S.C.A.L. ở Đà Lạt năm 1923 'dans les environs' trên khu đất sẽ lấy lại khi làm đường sắt [PDF Station tr. 63] — chưa định được chỗ nay, không kể",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Service_correspondances_automobiles_Langbian.pdf#page=3",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=63"
+       ],
+       "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    }
+   ]
   },
   {
    "id": "xua_hoi_cho_rau_ben_ho_1931",
@@ -17318,6 +17576,62 @@
         "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=12"
        ],
        "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    },
+    {
+     "tieu_de": "Hai biệt thự thành khách sạn An Nam",
+     "cau_mo": "Phố khách sạn đây bà con. Có một thời, người Việt lên Đà Lạt nghỉ mát mà không có lấy một chỗ trọ dành cho mình.",
+     "bai_ke": "Bà con mình ơi, trăm năm trước, khách sạn ở Đà Lạt dựng lên cho người Âu tới nghỉ mát. Người Việt lên chơi cũng khó tìm chỗ ngủ.\n\nNăm 1923, một nhà báo tờ L'Impartial ở Sài Gòn lên Đà Lạt, gặp hai nhân sĩ Nam Kỳ dắt cả nhà lên nghỉ mà phải ở khách sạn Pháp, vì không có chỗ nào lo cho người Việt. Ông viết bài đề nghị nhà nước xây một khách sạn cho người Việt, có nhiều phòng, có phòng ăn. Tờ báo khác bàn theo. Vậy mà mấy năm trôi qua, vẫn chưa có.\n\nRồi có một người tự làm. Báo L'Écho annamite kể ông Nguyễn Ngọc Chúc, nhà buôn ở Mỹ Tho, lên Đà Lạt dưỡng bệnh. Ông mua một căn nhà gỗ nhỏ trong xóm người Việt, rồi xin đất cất biệt thự trên một quả đồi trước đó chỉ có mấy căn nhà lá. Quanh nhà trồng hoa hồng, cẩm chướng, cẩm tú cầu.\n\nTheo báo, ngày 22 tháng 1 năm 1928, hai căn biệt thự của ông mở cửa đón khách, mang tên Hôtel d'Annam, tức khách sạn An Nam. Có bốn phòng, thêm ba phòng đôi. Mỗi nhà có phòng ăn, phòng khách riêng. Nước tắm lấy từ bể chứa, điện thì sắp kéo tới. Báo gọi đây là chỗ để người Việt lên Đà Lạt có một cái nhà của mình.\n\nKhách sạn còn chạy hơn chục năm sau, đổi người quản lý mấy lần. Số phòng mỗi nguồn ghi một khác: có nguồn ghi hai mươi lăm, có sách ghi mười hai. Khách sạn nằm trên đồi nào thì báo không ghi, nên tụi em chưa biết nay là chỗ nào.\n\nVậy đó bà con. Chỗ trọ đầu tiên dành cho người Việt ở phố núi không do nhà nước xây, mà là hai căn biệt thự của một người lên đây dưỡng bệnh.",
+     "nguon": [
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=51",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_Annam_Chuc.pdf#page=1",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_Annam_Chuc.pdf#page=2",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_Annam_Chuc.pdf#page=3",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_Annam_Chuc.pdf#page=4",
+      "https://archive.org/details/IA41547122_0020"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Tháng 5/1923 nhà báo L'Impartial gặp ở Đà Lạt hai nhân sĩ Nam Kỳ (Nguyễn Văn Của, Trương Văn Ngân) phải ở cùng gia đình trong một khách sạn Pháp vì 'rien n'ayant été prévu pour la population indigène'; đề nghị một 'hôtel indigène' nhiều phòng, có phòng ăn [L'Impartial 11/5/1923, PDF Station tr. 51]. La Tribune indigène (trích lại trong L'Éveil économique 3/6/1923) tán thành nguyên tắc [PDF Hôtel d'Annam tr. 1]. Lời kể không nêu tên hai nhân sĩ",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=51",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_Annam_Chuc.pdf#page=1"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "L'Écho annamite 2/2/1928 (bài của LAN): 5 năm trước đã bàn chuyện khách sạn cho người Việt, đầu 1926 báo lại nêu cần khách sạn cho người Việt; khách sạn Annam khánh thành 22/1/1928; chủ Nguyễn Ngọc Chúc, nhà buôn lớn ở Mỹ Tho, lên Đà Lạt ba năm trước để chữa bệnh; mua nhà gỗ nhỏ ở xóm Việt, xin đất cất một rồi hai, ba biệt thự trên mỏm đồi trước có nhà lá, trồng hồng, cẩm chướng, cẩm tú cầu; hai biệt thự thành khách sạn: 4 phòng 4 × 7 m, 3 phòng đôi 4,5 × 8 m; mỗi nhà có phòng ăn, phòng khách; nước tắm từ bể chứa; điện sắp có; 'notre « chez nous » à Dalat' [PDF Hôtel d'Annam tr. 2] — một nguồn cho ngày khai trương → lời kể ghi 'theo báo'. 'Đầu tiên' dựa vào bài 1923 (chưa có) và bài 1928 (nay mới có) → hai nguồn",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_Annam_Chuc.pdf#page=2",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=51"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Quảng cáo 'Hôtel de M. Nguyen Ngoc Chuc à Dalat' [L'Écho annamite 31/3/1928, PDF Hôtel d'Annam tr. 3]; 3/1931 đóng mấy hôm rồi mở lại, quản lý mới Nguyễn Hữu Sô [La Dépêche d'Indochine 7/3/1931]; niên giám 1933 ghi quản lý Laugié; 1943 quản lý Nguyễn Ngọc Út [Bulletin administratif de l'Annam 16/5/1943] [PDF Hôtel d'Annam tr. 4] → khách sạn còn hoạt động 1928–1943, đổi quản lý nhiều lần",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_Annam_Chuc.pdf#page=3",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_Annam_Chuc.pdf#page=4"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Số phòng lệch: 25 phòng [L'Avenir du Tonkin 22/6/1933, PDF Hôtel d'Annam tr. 4]; 12 phòng [Glimpses of a great tourist country 1938, tr. 64 — như chuyện 'Từ nhà trạm gỗ tới bốn khách sạn'] → lời kể nêu cả hai",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_Annam_Chuc.pdf#page=4",
+        "https://archive.org/details/IA41547122_0020"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Bài 1928 không nói đồi nào ('un mamelon') → vị trí nay chưa rõ; gắn thêm vào nơi chung 'Khách sạn Đà Lạt buổi đầu'. Không khen, không nêu giá; bỏ chuyện con gái chủ khách sạn (đời tư)",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_Annam_Chuc.pdf#page=2"
+       ],
+       "do_chac": "chưa chắc"
       }
      ],
      "ngay_kiem": "2026-12-04",

@@ -4,7 +4,7 @@
  "ten_cu": null,
  "tieu_de": "Bảy cây số còn lại",
  "cau_mo": "Nếu bà con nghe tiếng còi tàu quanh đây, thì đó là chuyến tàu nhỏ đang về ga Trại Mát.",
- "bai_ke": "Bà con mình biết không, ngày xưa có một tuyến xe lửa leo núi, chạy từ Tháp Chàm dưới đồng bằng lên tới Đà Lạt. Dài chừng tám mươi tư cây số, có đoạn phải gắn răng cưa cho tàu bám mà leo dốc. Năm 1932 thì tuyến này làm xong.\n\nTrên tuyến đó, Trại Mát là ga ngay trước ga Đà Lạt.\n\nRồi tuyến đường dài ấy ngưng chạy. Đường ray bị tháo gần hết. Chỉ còn lại một khúc ngắn chừng bảy cây số, nối ga Đà Lạt với ga Trại Mát.\n\nNghe kể từ năm 1991, khúc đường ray ngắn ấy được dùng để chạy tàu du lịch. Đi chừng nửa tiếng là tới Trại Mát. Tàu dừng một lúc cho khách đi bộ sang chùa, ra chợ, rồi đổi đầu máy quay về.\n\nChợ Trại Mát nằm cách nhà ga không xa, nên nhiều người chọn làm điểm dừng cuối: ngắm hàng hoa trái, uống ly cà phê, vẫn đủ gần để nghe còi tàu gọi về. Ban đêm, nhà kính trồng rau, trồng hoa quanh vùng bật đèn cho cây lớn. Nhìn xuống, cả thung lũng sáng lấp lánh.\n\nCòn vì sao chỗ này tên là Trại Mát? Có người kể xưa ở đây có trại nghỉ mát, có người kể là trại nghỉ của thợ làm đường. Tới giờ chưa có tài liệu nào ghi chắc, nên mình chỉ nghe cho biết.\n\nVậy đó bà con. Cả tuyến đường sắt dài ngày xưa, giờ chỉ còn bảy cây số. Mà bảy cây số ấy vẫn đủ để mình ngồi tàu, nghe tiếng bánh sắt, ngắm Đà Lạt chậm lại một chút.",
+ "bai_ke": "Bà con mình biết không, ngày xưa có một tuyến xe lửa leo núi, chạy từ Tháp Chàm dưới đồng bằng lên tới Đà Lạt. Dài chừng tám mươi tư cây số, có đoạn phải gắn răng cưa cho tàu bám mà leo dốc. Năm 1932 thì tuyến này làm xong.\n\nTrên tuyến đó, Trại Mát là ga ngay trước ga Đà Lạt.\n\nRồi tuyến đường dài ấy ngưng chạy. Đường ray bị tháo gần hết. Chỉ còn lại một khúc ngắn chừng bảy cây số, nối ga Đà Lạt với ga Trại Mát.\n\nTừ năm 1991, khúc đường ray ngắn ấy được dùng để chạy tàu du lịch. Đi chừng nửa tiếng là tới Trại Mát. Tàu dừng một lúc cho khách đi bộ sang chùa, ra chợ, rồi đổi đầu máy quay về.\n\nChợ Trại Mát nằm cách nhà ga không xa, nên nhiều người chọn làm điểm dừng cuối: ngắm hàng hoa trái, uống ly cà phê, vẫn đủ gần để nghe còi tàu gọi về. Ban đêm, nhà kính trồng rau, trồng hoa quanh vùng bật đèn cho cây lớn. Nhìn xuống, cả thung lũng sáng lấp lánh.\n\nCòn vì sao chỗ này tên là Trại Mát? Có người kể xưa ở đây có trại nghỉ mát, có người kể là trại nghỉ của thợ làm đường. Tới giờ chưa có tài liệu nào ghi chắc, nên mình chỉ nghe cho biết.\n\nVậy đó bà con. Cả tuyến đường sắt dài ngày xưa, giờ chỉ còn bảy cây số. Mà bảy cây số ấy vẫn đủ để mình ngồi tàu, nghe tiếng bánh sắt, ngắm Đà Lạt chậm lại một chút.",
  "nguon_du_kien": [
   {
    "du_kien": "Tuyến răng cưa Tháp Chàm – Đà Lạt dài khoảng 84 km, xong năm 1932. Bổ sung 03/12: Les Annales coloniales 8/12/1932 ghi ngày 1/12/1932 thông đoạn cuối, toàn tuyến 84 km",
@@ -33,10 +33,11 @@
    "do_chac": "cao"
   },
   {
-   "du_kien": "Từ năm 1991 chạy tàu du lịch, khoảng 30 phút; tàu dừng cho khách sang chùa, ra chợ rồi đổi đầu máy quay về",
+   "du_kien": "Từ năm 1991 chạy tàu du lịch, khoảng 30 phút; tàu dừng cho khách sang chùa, ra chợ rồi đổi đầu máy quay về. Soát 04/12: đề xuất của tỉnh Lâm Đồng (Báo Đầu tư) ghi tuyến \"được khôi phục lại từ năm 1991 (gồm 6,724km đường chính; 0,81 km đường ga)\" → 7 km là làm tròn 6,7 km. Luận án Lê Anh Thư 2020 ghi \"1990, 5 km\" — không thấy nguồn nào khác → không theo",
    "nguon": [
     "https://tuoitre.vn/tren-7km-duong-ray-539282.htm",
-    "https://daidoanket.vn/trai-nghiem-hoa-xa-da-lat-10291022.html"
+    "https://daidoanket.vn/trai-nghiem-hoa-xa-da-lat-10291022.html",
+    "https://baodautu.vn/lam-dong-de-xuat-som-nang-cap-ha-tang-tuyen-duong-sat-da-lat---trai-mat-d203500.html"
    ],
    "do_chac": "vừa"
   },
@@ -64,6 +65,6 @@
    "do_chac": "chưa chắc"
   }
  ],
- "ngay_kiem": "2026-12-03",
+ "ngay_kiem": "2026-12-04",
  "chua_chac": false
 }

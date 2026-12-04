@@ -133,3 +133,4 @@ Quy ước:
 
 - Soát năm lệch giữa các nguồn (04/12/2026): xem `docs/research/soat_nam_lech.md`.
 - 04/12 (sau soát): đã sửa chuyện `xua-khi-hau-so-do` (thêm −3° năm 1899), `da-lat-thuo-ban-dau` và `xua-khach-san-buoi-dau` (Sala / Desanti / Hôtel du Lac nhiều phần là một nhà, chưa có giấy tờ nói thẳng), `xua7-dankia-hay-da-lat` (khoảng cách "mười mấy cây số").
+- Đợt học thuật (hal_*, oe_*) đã soát 04/12: xem `docs/research/soat_nam_lech.md` mục "Soát lần 2".

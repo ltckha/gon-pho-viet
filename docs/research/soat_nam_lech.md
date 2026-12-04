@@ -40,3 +40,33 @@ Soát 8 chỗ lệch năm ghi trong `docs/research/tu_lieu_xua/README.md` (mục
 - https://tuoitre.vn/khoi-cong-duong-cao-toc-lien-khuong---prenn-18068.htm · https://vnexpress.net/thong-xe-duong-cao-toc-dau-tien-cua-da-lat-2107258.html
 - https://tuoitre.vn/da-lat-nao-vet-ho-xuan-huong-lam-kho-nguoi-dan-20815.htm · https://vnexpress.net/nguoi-da-lat-do-xo-ra-ho-xuan-huong-bat-ca-2154127.html (24/1/2010)
 - https://tapchicongthuong.vn/kham-pha-thuy-dien-co-nhat-viet-nam-110870.htm (khánh thành 1945, phát điện 1946 — bài nay, dùng để đối chiếu)
+
+# Soát lần 2: đợt học thuật `hal_*` / `oe_*` (04/12/2026)
+
+Đối chiếu các chỗ lệch ghi ở `docs/research/tu_lieu_xua/README.md` (dòng "Đợt học thuật `hal_*`/`oe_*`/`tckh_*`…") với chuyện trong `docs/research/chuyen_pho/`. Ưu tiên trang chính thức (UNESCO, báo Phật giáo), đề xuất của tỉnh, báo đăng đúng lúc. Luận án / bài tạp chí viết sau không thắng được nguồn chính thức hay báo đương thời.
+
+| Chuyện | Kho ghi | Đợt học thuật ghi | Bằng chứng tốt nhất | Kết luận | Sửa |
+|---|---|---|---|---|---|
+| `truc-lam` | khởi công 1993, xong 1994 | "hoàn thành 1997" (Trương Thị Lan Hương, Via 2020) | phatgiao.vn: *"Lễ đặt đá … ngày 28–5–1993 (8 – 4 năm Quý Dậu)"*, *"lễ khánh thành Thiền viện Trúc Lâm ngày 19 – 3 – 1994 (8 – 2 năm Giáp Tuất)"*, hơn một vạn người dự. Giác Ngộ: cùng hai ngày theo âm lịch (8-4-1993, 8-2-1994); *"Đến năm 1999, thiền viện có sửa chữa và xây dựng thêm một số công trình"*. Wikipedia tiếng Anh (theo Võ Văn Tường) ghi 13/3/1994 | **Đã rõ: 1993–1994.** Không nguồn nào ghi 1997; các công trình xây thêm là năm 1999 | Không đổi chữ bài kể; thêm bằng chứng vào `nguon_du_kien` |
+| `trai-mat` | gần 7 km, từ 1991 | 5 km, mở lại 1990 (Lê Anh Thư 2020) | Đề xuất của tỉnh Lâm Đồng (Báo Đầu tư): tuyến *"được khôi phục lại từ năm 1991 (gồm 6,724km đường chính; 0,81 km đường ga)"*; báo khác: đầu tư 11 tỷ đồng năm 1991. Không thấy nguồn nào ghi 1990 hay 5 km | **Đã rõ: 1991, 6,7 km** (≈ 7 km) | "Nghe kể từ năm 1991," → "Từ năm 1991," |
+| `thac-cam-ly` | "phần chính chừng mười mét" | cao 30 m (Lê Anh Thư 2020) | Không có số đo chính thức (hồ sơ di tích quốc gia 1998, trang tỉnh, Báo Văn Hoá 2021 không ghi). 10 m: kienthuc.net.vn, vietnamdrive.com; 30 m: luận án, thingsasian 2010. Có thể hai số đo khác phạm vi (phần chính / cả dải thác) — chưa rõ | **Chưa rõ** → nêu cả hai | "Thác không cao, phần chính chừng mười mét, nước xô…" → "Có nguồn ghi phần thác chính chỉ chừng mười mét, có nguồn ghi cả con thác cao ba chục mét. Nước xô…" |
+| `lang-biang` | núi Bà "chừng 2.160 m" | 2.124 m / 2.167 m (cùng tác giả, Via 2020) | vi.wikipedia và các trang du lịch: núi Bà 2.167 m, núi Ông 2.124 m, đồi Ra Đa 1.929 m. Chưa tìm được trang Vườn quốc gia Bidoup – Núi Bà / Ban quản lý khu dự trữ sinh quyển ghi số (tờ giới thiệu JICA của Ban quản lý không ghi) | **Gần như rõ**: 2.167 m là núi Bà, 2.124 m là núi Ông — bài Via lấy nhầm số núi Ông cho "núi Langbiang" | "cao chừng hai ngàn một trăm sáu mươi mét. Đỉnh bên cạnh là núi Ông." → "cao hai ngàn một trăm sáu mươi bảy mét. Đỉnh bên cạnh là núi Ông, thấp hơn chút, chừng hai ngàn một trăm hai mươi mét." |
+| `cong-chieng-chan-lang-biang` | UNESCO 2005 | 2008 (Via 2020) | ich.unesco.org (Space of gong culture, 00120): *"originally proclaimed in 2005"*, ghi vào Danh sách đại diện năm 2008 (kỳ họp 3.COM) | **Đã rõ, cả hai đúng**: 25/11/2005 tuyên bố Kiệt tác; 2008 ghi vào Danh sách di sản văn hóa phi vật thể đại diện của nhân loại | Thêm câu "Tới năm 2008, di sản này được ghi vào danh sách di sản văn hóa phi vật thể đại diện của nhân loại." sau câu năm 2005 |
+| `xua-khach-san-buoi-dau` | Glimpses 1938: 4 khách sạn | 5 khách sạn, 154 phòng (chú thích 1937, kể cả Mostini 4 phòng — Nguyễn Thị Thanh Nga 2019, tr. 187) | 38 + 70 + 30 + 12 = 150 (Glimpses) + 4 (Mostini) = 154. Mostini là nhà trọ – nhà hàng (quảng cáo 1934, `ec_pension_mostini_1931_1934.json`) | **Không chọi nhau**, khác cách đếm (có tính nhà trọ nhỏ hay không) | Thêm sau câu Hôtel d'Annam: "Có người đếm là năm, vì tính thêm nhà trọ Mostini chỉ có bốn phòng." |
+
+Mọi tệp trên: `ngay_kiem` → 2026-12-04, thêm nguồn / ghi chú vào `nguon_du_kien`.
+
+## Đợt học thuật nói khác về Palace, ga, Dinh I, Du Parc — không sửa
+
+Giữ kết luận ở bảng trên cùng (báo đương thời thắng luận án viết sau). Chỉ ghi lại:
+- **Langbian Palace**: Trương Thị Lan Hương 2019 ghi "khánh thành 1922, 30 phòng"; luận án Nguyễn Thị Thanh Nga có chỗ ghi mở lại 1/3/1923. Báo 1922–1923 ghi khánh thành cuối mùa 1921, 32 phòng (1922), mở lại 1/2/1923 (Les Annales coloniales 23/3/1923). "30 phòng" có thể là số phòng có buồng tắm (báo 1933) — không đổi.
+- **Ga Đà Lạt**: Lê Anh Thư 2020 ghi đồ án duyệt 1935, xây ba năm. Không chọi với báo: 9/1936 bày mô hình, 21/11/1936 mở thầu, khánh thành cuối 11/1938. "Duyệt đồ án 1935" vẫn chưa có giấy tờ gốc.
+- **Dinh I**: Trương 2019 ghi "xây thập niên 1920, bán Bảo Đại 1949". Báo 1928–1942 chỉ cho thấy Bourgery lên Đà Lạt 1928, có nhà ở từ trước 1931; không nói biệt thự lớn có từ thập niên 1920 → giữ "chưa rõ 1933–37 hay ~1940".
+- **Du Parc**: Trương 2019 ghi "khởi công 1922"; tập báo `ec_hotel_du_parc` ghi xây 1929–31 — không thuộc lần soát này, chưa đổi.
+
+## Nguồn đã đọc (lần 2)
+- https://ich.unesco.org/en/RL/space-of-gong-culture-00120
+- https://phatgiao.vn/bai-viet/thien-vien-truc-lam.html · https://giacngo.vn/ky-hoa-thien-vien-truc-lam-da-lat-post78915.html · https://en.wikipedia.org/wiki/Tr%C3%BAc_L%C3%A2m_Monastery_of_Da_Lat (thuongchieu.net trả lỗi 503)
+- https://baodautu.vn/lam-dong-de-xuat-som-nang-cap-ha-tang-tuyen-duong-sat-da-lat---trai-mat-d203500.html
+- https://baovanhoa.vn/di-san/danh-thang-quoc-gia-thac-cam-ly-dang-bi-buc-tu-63440.html (không ghi độ cao) · https://vietnamdrive.com/waterfalls-in-dalat · https://thingsasian.com/node/3249.html
+- https://vi.wikipedia.org/wiki/N%C3%BAi_Lang_Biang (không chú thích nguồn cho độ cao) · tờ giới thiệu JICA leaflet_06 của Ban quản lý khu dự trữ sinh quyển Lang Biang (không ghi độ cao)

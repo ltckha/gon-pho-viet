@@ -5,7 +5,7 @@
  "ten_cu": "Liêng Tô Sra (tên người Lạch, Cơ Ho)",
  "tieu_de": "Con thác giữ tên một tù trưởng",
  "cau_mo": "Nghe tiếng nước chảy phía dưới kia không bà con? Đó là thác Cam Ly, con thác nằm cách trung tâm Đà Lạt chỉ chừng hai cây số.",
- "bai_ke": "Bà con mình ơi, thác Cam Ly nằm cách trung tâm Đà Lạt chừng hai cây số thôi. Thác không cao, phần chính chừng mười mét, nước xô qua mấy phiến đá lớn.\n\nCái tên Cam Ly nghe như tiếng Việt, mà gốc lại là chuyện của người bản địa.\n\nThuở trước, người Lạch, một nhóm của người Cơ Ho, gọi con thác là Liêng Tô Sra. Tương truyền ngày xưa ở đây có một vị tù trưởng tên K'Mly, có nhiều công với dân làng. Để nhớ ơn ông, bà con lấy tên ông đặt cho dòng suối. Về sau người Việt đọc trại đi, K'Mly thành Cam Ly. Lại có người giải thích theo chữ Hán: cam là ngọt, ly là thấm, Cam Ly là dòng suối nước ngọt. Cách nào đúng thì chưa ai dám chắc.\n\nNước thác đến từ chính trung tâm phố. Nước hồ Xuân Hương với mấy nhánh suối trong phố chảy về đây, gặp chỗ dốc, đá lớn, thế là thành thác.\n\nTừ đầu thế kỷ hai mươi, thác Cam Ly đã là chỗ dạo chơi quen thuộc của người Pháp và dân phố. Còn có ảnh chụp con thác từ khoảng năm 1925. Báo Pháp cũng kể giữa những năm 1920, ông O'Neill đắp đập trên suối ngay phía dưới thác, lấy nước tưới một trại rau lớn.\n\nPhải nói thật với bà con: mấy năm nay nước thác không còn trong như xưa, vì nước thải trong phố cũng đổ về đây. Người ta đang tìm cách làm sạch lại dòng suối.\n\nVậy đó bà con. Một con thác nhỏ mang tên một vị tù trưởng, gom nước của cả phố núi. Mong có ngày nước Cam Ly lại trong như hồi người xưa đặt tên.",
+ "bai_ke": "Bà con mình ơi, thác Cam Ly nằm cách trung tâm Đà Lạt chừng hai cây số thôi. Có nguồn ghi phần thác chính chỉ chừng mười mét, có nguồn ghi cả con thác cao ba chục mét. Nước xô qua mấy phiến đá lớn.\n\nCái tên Cam Ly nghe như tiếng Việt, mà gốc lại là chuyện của người bản địa.\n\nThuở trước, người Lạch, một nhóm của người Cơ Ho, gọi con thác là Liêng Tô Sra. Tương truyền ngày xưa ở đây có một vị tù trưởng tên K'Mly, có nhiều công với dân làng. Để nhớ ơn ông, bà con lấy tên ông đặt cho dòng suối. Về sau người Việt đọc trại đi, K'Mly thành Cam Ly. Lại có người giải thích theo chữ Hán: cam là ngọt, ly là thấm, Cam Ly là dòng suối nước ngọt. Cách nào đúng thì chưa ai dám chắc.\n\nNước thác đến từ chính trung tâm phố. Nước hồ Xuân Hương với mấy nhánh suối trong phố chảy về đây, gặp chỗ dốc, đá lớn, thế là thành thác.\n\nTừ đầu thế kỷ hai mươi, thác Cam Ly đã là chỗ dạo chơi quen thuộc của người Pháp và dân phố. Còn có ảnh chụp con thác từ khoảng năm 1925. Báo Pháp cũng kể giữa những năm 1920, ông O'Neill đắp đập trên suối ngay phía dưới thác, lấy nước tưới một trại rau lớn.\n\nPhải nói thật với bà con: mấy năm nay nước thác không còn trong như xưa, vì nước thải trong phố cũng đổ về đây. Người ta đang tìm cách làm sạch lại dòng suối.\n\nVậy đó bà con. Một con thác nhỏ mang tên một vị tù trưởng, gom nước của cả phố núi. Mong có ngày nước Cam Ly lại trong như hồi người xưa đặt tên.",
  "nguon_du_kien": [
   {
    "du_kien": "Thác cách trung tâm khoảng 2 km về phía tây",
@@ -16,9 +16,12 @@
    "do_chac": "cao"
   },
   {
-   "du_kien": "Phần thác chính cao khoảng 10 m, nước chảy qua nhiều phiến đá",
+   "du_kien": "Độ cao thác lệch: phần thác chính khoảng 10 m (kienthuc.net.vn; vietnamdrive.com cũng ghi 10 m) / thác cao 30 m (luận án Lê Anh Thư 2020, HAL; thingsasian 2010). Soát 04/12 không tìm được số đo chính thức (hồ sơ di tích 1998, trang tỉnh) → bài kể nêu cả hai; nước chảy qua nhiều phiến đá",
    "nguon": [
-    "https://kienthuc.net.vn/di-san/kham-pha-ba-dia-diem-mang-ten-cam-ly-cuc-hot-cua-da-lat-1896885.html"
+    "https://kienthuc.net.vn/di-san/kham-pha-ba-dia-diem-mang-ten-cam-ly-cuc-hot-cua-da-lat-1896885.html",
+    "https://vietnamdrive.com/waterfalls-in-dalat",
+    "docs/research/tu_lieu_xua/hal_le_anh_thu_2020_kitsch.json",
+    "https://thingsasian.com/node/3249.html"
    ],
    "do_chac": "vừa"
   },
@@ -78,6 +81,6 @@
    "do_chac": "vừa"
   }
  ],
- "ngay_kiem": "2026-12-03",
+ "ngay_kiem": "2026-12-04",
  "chua_chac": false
 }

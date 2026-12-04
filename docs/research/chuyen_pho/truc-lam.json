@@ -40,12 +40,14 @@
    "do_chac": "vừa"
   },
   {
-   "du_kien": "Thiền viện khởi công 1993 trên núi Phụng Hoàng, xong 1994; cách trung tâm khoảng 5 km, nhìn xuống hồ",
+   "du_kien": "Thiền viện khởi công 1993 trên núi Phụng Hoàng, xong 1994; cách trung tâm khoảng 5 km, nhìn xuống hồ. Soát 04/12: Phật giáo Việt Nam (phatgiao.vn) ghi lễ đặt đá 28/5/1993 (8/4 Quý Dậu), khánh thành 19/3/1994 (8/2 Giáp Tuất), hơn một vạn người dự; Giác Ngộ ghi cùng hai ngày theo âm lịch (8-4-1993, 8-2-1994) và \"đến năm 1999 thiền viện có sửa chữa và xây dựng thêm một số công trình\". Năm \"hoàn thành 1997\" (Trương Thị Lan Hương, Via 2020) không thấy nguồn nào khác → không theo; xem docs/research/soat_nam_lech.md",
    "nguon": [
     "https://vi.wikipedia.org/wiki/Thi%E1%BB%81n_vi%E1%BB%87n_Tr%C3%BAc_L%C3%A2m_(%C4%90%C3%A0_L%E1%BA%A1t)",
     "https://en.wikipedia.org/wiki/Tr%C3%BAc_L%C3%A2m_Monastery_of_Da_Lat",
     "https://www.vietnamtourism.com/vi/thien-vien-truc-lam-da-lat-lich-su-diem-tham-quan-va-cach",
-    "https://voh.com.vn/du-lich/thien-vien-truc-lam-da-lat-noi-tim-thay-binh-yen-giua-bon-be-cuoc-song-331987.html"
+    "https://voh.com.vn/du-lich/thien-vien-truc-lam-da-lat-noi-tim-thay-binh-yen-giua-bon-be-cuoc-song-331987.html",
+    "https://phatgiao.vn/bai-viet/thien-vien-truc-lam.html",
+    "https://giacngo.vn/ky-hoa-thien-vien-truc-lam-da-lat-post78915.html"
    ],
    "do_chac": "cao"
   },
@@ -66,6 +68,6 @@
    "do_chac": "cao"
   }
  ],
- "ngay_kiem": "2026-12-02",
+ "ngay_kiem": "2026-12-04",
  "chua_chac": false
 }

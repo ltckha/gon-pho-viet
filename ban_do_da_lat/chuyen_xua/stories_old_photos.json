@@ -6350,11 +6350,14 @@
    "chuyen_ke": {
     "tieu_de": "Con thác giữ tên một tù trưởng",
     "cau_mo": "Nghe tiếng nước chảy phía dưới kia không bà con? Đó là thác Cam Ly, con thác nằm cách trung tâm Đà Lạt chỉ chừng hai cây số.",
-    "bai_ke": "Bà con mình ơi, thác Cam Ly nằm cách trung tâm Đà Lạt chừng hai cây số thôi. Thác không cao, phần chính chừng mười mét, nước xô qua mấy phiến đá lớn.\n\nCái tên Cam Ly nghe như tiếng Việt, mà gốc lại là chuyện của người bản địa.\n\nThuở trước, người Lạch, một nhóm của người Cơ Ho, gọi con thác là Liêng Tô Sra. Tương truyền ngày xưa ở đây có một vị tù trưởng tên K'Mly, có nhiều công với dân làng. Để nhớ ơn ông, bà con lấy tên ông đặt cho dòng suối. Về sau người Việt đọc trại đi, K'Mly thành Cam Ly. Lại có người giải thích theo chữ Hán: cam là ngọt, ly là thấm, Cam Ly là dòng suối nước ngọt. Cách nào đúng thì chưa ai dám chắc.\n\nNước thác đến từ chính trung tâm phố. Nước hồ Xuân Hương với mấy nhánh suối trong phố chảy về đây, gặp chỗ dốc, đá lớn, thế là thành thác.\n\nTừ đầu thế kỷ hai mươi, thác Cam Ly đã là chỗ dạo chơi quen thuộc của người Pháp và dân phố. Còn có ảnh chụp con thác từ khoảng năm 1925. Báo Pháp cũng kể giữa những năm 1920, ông O'Neill đắp đập trên suối ngay phía dưới thác, lấy nước tưới một trại rau lớn.\n\nPhải nói thật với bà con: mấy năm nay nước thác không còn trong như xưa, vì nước thải trong phố cũng đổ về đây. Người ta đang tìm cách làm sạch lại dòng suối.\n\nVậy đó bà con. Một con thác nhỏ mang tên một vị tù trưởng, gom nước của cả phố núi. Mong có ngày nước Cam Ly lại trong như hồi người xưa đặt tên.",
+    "bai_ke": "Bà con mình ơi, thác Cam Ly nằm cách trung tâm Đà Lạt chừng hai cây số thôi. Có nguồn ghi phần thác chính chỉ chừng mười mét, có nguồn ghi cả con thác cao ba chục mét. Nước xô qua mấy phiến đá lớn.\n\nCái tên Cam Ly nghe như tiếng Việt, mà gốc lại là chuyện của người bản địa.\n\nThuở trước, người Lạch, một nhóm của người Cơ Ho, gọi con thác là Liêng Tô Sra. Tương truyền ngày xưa ở đây có một vị tù trưởng tên K'Mly, có nhiều công với dân làng. Để nhớ ơn ông, bà con lấy tên ông đặt cho dòng suối. Về sau người Việt đọc trại đi, K'Mly thành Cam Ly. Lại có người giải thích theo chữ Hán: cam là ngọt, ly là thấm, Cam Ly là dòng suối nước ngọt. Cách nào đúng thì chưa ai dám chắc.\n\nNước thác đến từ chính trung tâm phố. Nước hồ Xuân Hương với mấy nhánh suối trong phố chảy về đây, gặp chỗ dốc, đá lớn, thế là thành thác.\n\nTừ đầu thế kỷ hai mươi, thác Cam Ly đã là chỗ dạo chơi quen thuộc của người Pháp và dân phố. Còn có ảnh chụp con thác từ khoảng năm 1925. Báo Pháp cũng kể giữa những năm 1920, ông O'Neill đắp đập trên suối ngay phía dưới thác, lấy nước tưới một trại rau lớn.\n\nPhải nói thật với bà con: mấy năm nay nước thác không còn trong như xưa, vì nước thải trong phố cũng đổ về đây. Người ta đang tìm cách làm sạch lại dòng suối.\n\nVậy đó bà con. Một con thác nhỏ mang tên một vị tù trưởng, gom nước của cả phố núi. Mong có ngày nước Cam Ly lại trong như hồi người xưa đặt tên.",
     "nguon": [
      "https://vi.wikipedia.org/wiki/Th%C3%A1c_Cam_Ly",
      "https://vinwonders.com/en/wonderpedia/news/cam-ly-waterfall-da-lat/",
      "https://kienthuc.net.vn/di-san/kham-pha-ba-dia-diem-mang-ten-cam-ly-cuc-hot-cua-da-lat-1896885.html",
+     "https://vietnamdrive.com/waterfalls-in-dalat",
+     "docs/research/tu_lieu_xua/hal_le_anh_thu_2020_kitsch.json",
+     "https://thingsasian.com/node/3249.html",
      "https://baolamdong.vn/tra-lai-su-trong-lanh-cho-thac-cam-ly-435065.html",
      "https://www.muctimsonden.com/2026/11/cau-ong-ao-va-chuyen-hinh-thanh-ho-xuan.html",
      "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=2",
@@ -6371,9 +6374,12 @@
       "do_chac": "cao"
      },
      {
-      "du_kien": "Phần thác chính cao khoảng 10 m, nước chảy qua nhiều phiến đá",
+      "du_kien": "Độ cao thác lệch: phần thác chính khoảng 10 m (kienthuc.net.vn; vietnamdrive.com cũng ghi 10 m) / thác cao 30 m (luận án Lê Anh Thư 2020, HAL; thingsasian 2010). Soát 04/12 không tìm được số đo chính thức (hồ sơ di tích 1998, trang tỉnh) → bài kể nêu cả hai; nước chảy qua nhiều phiến đá",
       "nguon": [
-       "https://kienthuc.net.vn/di-san/kham-pha-ba-dia-diem-mang-ten-cam-ly-cuc-hot-cua-da-lat-1896885.html"
+       "https://kienthuc.net.vn/di-san/kham-pha-ba-dia-diem-mang-ten-cam-ly-cuc-hot-cua-da-lat-1896885.html",
+       "https://vietnamdrive.com/waterfalls-in-dalat",
+       "docs/research/tu_lieu_xua/hal_le_anh_thu_2020_kitsch.json",
+       "https://thingsasian.com/node/3249.html"
       ],
       "do_chac": "vừa"
      },
@@ -6433,7 +6439,7 @@
       "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-03",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -7148,7 +7154,7 @@
    "chuyen_ke": {
     "tieu_de": "Ngọn núi mang tên đôi tình nhân",
     "cau_mo": "Hai đỉnh núi xanh thẫm phía bắc kia là Lang Biang đó bà con. Tên của núi là tên của hai con người.",
-    "bai_ke": "Bà con mình nhìn về phía bắc Đà Lạt sẽ thấy hai đỉnh núi đứng cạnh nhau. Đỉnh cao hơn người ta gọi là núi Bà, cao chừng hai ngàn một trăm sáu mươi mét. Đỉnh bên cạnh là núi Ông.\n\nCái tên Lang Biang, tương truyền, ghép từ tên của một đôi trai gái người K'Ho.\n\nChàng tên K'Lang, ở bộ tộc Lát. Nàng tên H'Biang, ở bộ tộc Chil. Hai người gặp nhau lúc đi hái trái trong rừng, rồi thương nhau. Nhưng hai bên không cho lấy nhau.\n\nTương truyền, có lần người ta nhắm bắn K'Lang, nàng H'Biang đứng ra đỡ cho chàng, rồi nàng mất. Chàng khóc thương nàng mãi, nước mắt chảy thành dòng suối lớn, nay gọi là Đạ Nhim. Cha của nàng hối hận lắm. Ông đứng ra gom các bộ tộc lại thành một dân tộc chung, là dân tộc K'Ho. Còn mộ của hai người, người ta nói đã hóa thành hai ngọn núi.\n\nChuyện này còn có cách kể khác. Một già làng ở xã Lát kể cho nhóm nghiên cứu Đại học Đà Lạt rằng K'Lang mới là cô gái, chính nàng xin cha mẹ cho cưới chàng trai mình thương. Cái lõi vẫn là một mối tình không thành.\n\nNgày nay, dưới chân núi vẫn là những bản làng của người K'Ho. Nghe kể, khi Đà Lạt mọc lên, họ dời dần lên phía bắc, về chân núi này. Bản Lát là chỗ dừng chân đầu tiên.\n\nVậy đó bà con. Mỗi lần ngó lên hai đỉnh núi xanh kia, mình nhớ rằng nó mang tên hai con người đã thương nhau rất mực.",
+    "bai_ke": "Bà con mình nhìn về phía bắc Đà Lạt sẽ thấy hai đỉnh núi đứng cạnh nhau. Đỉnh cao hơn người ta gọi là núi Bà, cao hai ngàn một trăm sáu mươi bảy mét. Đỉnh bên cạnh là núi Ông, thấp hơn chút, chừng hai ngàn một trăm hai mươi mét.\n\nCái tên Lang Biang, tương truyền, ghép từ tên của một đôi trai gái người K'Ho.\n\nChàng tên K'Lang, ở bộ tộc Lát. Nàng tên H'Biang, ở bộ tộc Chil. Hai người gặp nhau lúc đi hái trái trong rừng, rồi thương nhau. Nhưng hai bên không cho lấy nhau.\n\nTương truyền, có lần người ta nhắm bắn K'Lang, nàng H'Biang đứng ra đỡ cho chàng, rồi nàng mất. Chàng khóc thương nàng mãi, nước mắt chảy thành dòng suối lớn, nay gọi là Đạ Nhim. Cha của nàng hối hận lắm. Ông đứng ra gom các bộ tộc lại thành một dân tộc chung, là dân tộc K'Ho. Còn mộ của hai người, người ta nói đã hóa thành hai ngọn núi.\n\nChuyện này còn có cách kể khác. Một già làng ở xã Lát kể cho nhóm nghiên cứu Đại học Đà Lạt rằng K'Lang mới là cô gái, chính nàng xin cha mẹ cho cưới chàng trai mình thương. Cái lõi vẫn là một mối tình không thành.\n\nNgày nay, dưới chân núi vẫn là những bản làng của người K'Ho. Nghe kể, khi Đà Lạt mọc lên, họ dời dần lên phía bắc, về chân núi này. Bản Lát là chỗ dừng chân đầu tiên.\n\nVậy đó bà con. Mỗi lần ngó lên hai đỉnh núi xanh kia, mình nhớ rằng nó mang tên hai con người đã thương nhau rất mực.",
     "nguon": [
      "https://vi.wikipedia.org/wiki/N%C3%BAi_Lang_Biang",
      "https://www.vjol.info.vn/dhdl/en/article/download/146069/119519/264438",
@@ -7182,7 +7188,7 @@
       "do_chac": "vừa"
      },
      {
-      "du_kien": "Núi Bà cao 2.167 m, bên cạnh là núi Ông",
+      "du_kien": "Núi Bà cao 2.167 m, núi Ông bên cạnh 2.124 m (vi.wikipedia; nhiều trang du lịch ghi giống). Soát 04/12: số 2.124 m Trương Thị Lan Hương (Via 2020) gán cho \"núi Langbiang\" là độ cao núi Ông; cùng bài có bảng ghi 2.167 m. Chưa tìm được trang chính thức (Vườn quốc gia Bidoup – Núi Bà, Ban quản lý khu dự trữ sinh quyển) ghi số đo",
       "nguon": [
        "https://vi.wikipedia.org/wiki/N%C3%BAi_Lang_Biang",
        "https://vi.wikipedia.org/wiki/Núi_Langbiang"
@@ -7198,7 +7204,7 @@
       "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -7273,7 +7279,7 @@
    "chuyen_ke": {
     "tieu_de": "Bảy cây số còn lại",
     "cau_mo": "Nếu bà con nghe tiếng còi tàu quanh đây, thì đó là chuyến tàu nhỏ đang về ga Trại Mát.",
-    "bai_ke": "Bà con mình biết không, ngày xưa có một tuyến xe lửa leo núi, chạy từ Tháp Chàm dưới đồng bằng lên tới Đà Lạt. Dài chừng tám mươi tư cây số, có đoạn phải gắn răng cưa cho tàu bám mà leo dốc. Năm 1932 thì tuyến này làm xong.\n\nTrên tuyến đó, Trại Mát là ga ngay trước ga Đà Lạt.\n\nRồi tuyến đường dài ấy ngưng chạy. Đường ray bị tháo gần hết. Chỉ còn lại một khúc ngắn chừng bảy cây số, nối ga Đà Lạt với ga Trại Mát.\n\nNghe kể từ năm 1991, khúc đường ray ngắn ấy được dùng để chạy tàu du lịch. Đi chừng nửa tiếng là tới Trại Mát. Tàu dừng một lúc cho khách đi bộ sang chùa, ra chợ, rồi đổi đầu máy quay về.\n\nChợ Trại Mát nằm cách nhà ga không xa, nên nhiều người chọn làm điểm dừng cuối: ngắm hàng hoa trái, uống ly cà phê, vẫn đủ gần để nghe còi tàu gọi về. Ban đêm, nhà kính trồng rau, trồng hoa quanh vùng bật đèn cho cây lớn. Nhìn xuống, cả thung lũng sáng lấp lánh.\n\nCòn vì sao chỗ này tên là Trại Mát? Có người kể xưa ở đây có trại nghỉ mát, có người kể là trại nghỉ của thợ làm đường. Tới giờ chưa có tài liệu nào ghi chắc, nên mình chỉ nghe cho biết.\n\nVậy đó bà con. Cả tuyến đường sắt dài ngày xưa, giờ chỉ còn bảy cây số. Mà bảy cây số ấy vẫn đủ để mình ngồi tàu, nghe tiếng bánh sắt, ngắm Đà Lạt chậm lại một chút.",
+    "bai_ke": "Bà con mình biết không, ngày xưa có một tuyến xe lửa leo núi, chạy từ Tháp Chàm dưới đồng bằng lên tới Đà Lạt. Dài chừng tám mươi tư cây số, có đoạn phải gắn răng cưa cho tàu bám mà leo dốc. Năm 1932 thì tuyến này làm xong.\n\nTrên tuyến đó, Trại Mát là ga ngay trước ga Đà Lạt.\n\nRồi tuyến đường dài ấy ngưng chạy. Đường ray bị tháo gần hết. Chỉ còn lại một khúc ngắn chừng bảy cây số, nối ga Đà Lạt với ga Trại Mát.\n\nTừ năm 1991, khúc đường ray ngắn ấy được dùng để chạy tàu du lịch. Đi chừng nửa tiếng là tới Trại Mát. Tàu dừng một lúc cho khách đi bộ sang chùa, ra chợ, rồi đổi đầu máy quay về.\n\nChợ Trại Mát nằm cách nhà ga không xa, nên nhiều người chọn làm điểm dừng cuối: ngắm hàng hoa trái, uống ly cà phê, vẫn đủ gần để nghe còi tàu gọi về. Ban đêm, nhà kính trồng rau, trồng hoa quanh vùng bật đèn cho cây lớn. Nhìn xuống, cả thung lũng sáng lấp lánh.\n\nCòn vì sao chỗ này tên là Trại Mát? Có người kể xưa ở đây có trại nghỉ mát, có người kể là trại nghỉ của thợ làm đường. Tới giờ chưa có tài liệu nào ghi chắc, nên mình chỉ nghe cho biết.\n\nVậy đó bà con. Cả tuyến đường sắt dài ngày xưa, giờ chỉ còn bảy cây số. Mà bảy cây số ấy vẫn đủ để mình ngồi tàu, nghe tiếng bánh sắt, ngắm Đà Lạt chậm lại một chút.",
     "nguon": [
      "https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html",
      "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t",
@@ -7282,6 +7288,7 @@
      "https://vtcnews.vn/tai-nan-hy-huu-giua-tau-du-lich-co-o-da-lat-va-oto-con-ar1037422.html",
      "https://tuoitre.vn/tren-7km-duong-ray-539282.htm",
      "https://daidoanket.vn/trai-nghiem-hoa-xa-da-lat-10291022.html",
+     "https://baodautu.vn/lam-dong-de-xuat-som-nang-cap-ha-tang-tuyen-duong-sat-da-lat---trai-mat-d203500.html",
      "https://nhandan.vn/cung-duong-hoai-niem-post371581.html",
      "https://vietnamcoracle.com/19-coffee-shops-in-da-lat-with-a-view",
      "https://mia.vn/cam-nang-du-lich/trai-mat-da-lat-co-gi-18974"
@@ -7314,10 +7321,11 @@
       "do_chac": "cao"
      },
      {
-      "du_kien": "Từ năm 1991 chạy tàu du lịch, khoảng 30 phút; tàu dừng cho khách sang chùa, ra chợ rồi đổi đầu máy quay về",
+      "du_kien": "Từ năm 1991 chạy tàu du lịch, khoảng 30 phút; tàu dừng cho khách sang chùa, ra chợ rồi đổi đầu máy quay về. Soát 04/12: đề xuất của tỉnh Lâm Đồng (Báo Đầu tư) ghi tuyến \"được khôi phục lại từ năm 1991 (gồm 6,724km đường chính; 0,81 km đường ga)\" → 7 km là làm tròn 6,7 km. Luận án Lê Anh Thư 2020 ghi \"1990, 5 km\" — không thấy nguồn nào khác → không theo",
       "nguon": [
        "https://tuoitre.vn/tren-7km-duong-ray-539282.htm",
-       "https://daidoanket.vn/trai-nghiem-hoa-xa-da-lat-10291022.html"
+       "https://daidoanket.vn/trai-nghiem-hoa-xa-da-lat-10291022.html",
+       "https://baodautu.vn/lam-dong-de-xuat-som-nang-cap-ha-tang-tuyen-duong-sat-da-lat---trai-mat-d203500.html"
       ],
       "do_chac": "vừa"
      },
@@ -7345,7 +7353,7 @@
       "do_chac": "chưa chắc"
      }
     ],
-    "ngay_kiem": "2026-12-03",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -7567,6 +7575,8 @@
      "https://en.wikipedia.org/wiki/Tr%C3%BAc_L%C3%A2m_Monastery_of_Da_Lat",
      "https://www.vietnamtourism.com/vi/thien-vien-truc-lam-da-lat-lich-su-diem-tham-quan-va-cach",
      "https://voh.com.vn/du-lich/thien-vien-truc-lam-da-lat-noi-tim-thay-binh-yen-giua-bon-be-cuoc-song-331987.html",
+     "https://phatgiao.vn/bai-viet/thien-vien-truc-lam.html",
+     "https://giacngo.vn/ky-hoa-thien-vien-truc-lam-da-lat-post78915.html",
      "https://mia.vn/cam-nang-du-lich/thien-vien-truc-lam-da-lat-20040",
      "https://mia.vn/cam-nang-du-lich/cap-treo-da-lat-co-gi-dac-sac-19550",
      "https://localvietnam.com/blog/truc-lam-pagoda-dalat-cable-car/"
@@ -7606,12 +7616,14 @@
       "do_chac": "vừa"
      },
      {
-      "du_kien": "Thiền viện khởi công 1993 trên núi Phụng Hoàng, xong 1994; cách trung tâm khoảng 5 km, nhìn xuống hồ",
+      "du_kien": "Thiền viện khởi công 1993 trên núi Phụng Hoàng, xong 1994; cách trung tâm khoảng 5 km, nhìn xuống hồ. Soát 04/12: Phật giáo Việt Nam (phatgiao.vn) ghi lễ đặt đá 28/5/1993 (8/4 Quý Dậu), khánh thành 19/3/1994 (8/2 Giáp Tuất), hơn một vạn người dự; Giác Ngộ ghi cùng hai ngày theo âm lịch (8-4-1993, 8-2-1994) và \"đến năm 1999 thiền viện có sửa chữa và xây dựng thêm một số công trình\". Năm \"hoàn thành 1997\" (Trương Thị Lan Hương, Via 2020) không thấy nguồn nào khác → không theo; xem docs/research/soat_nam_lech.md",
       "nguon": [
        "https://vi.wikipedia.org/wiki/Thi%E1%BB%81n_vi%E1%BB%87n_Tr%C3%BAc_L%C3%A2m_(%C4%90%C3%A0_L%E1%BA%A1t)",
        "https://en.wikipedia.org/wiki/Tr%C3%BAc_L%C3%A2m_Monastery_of_Da_Lat",
        "https://www.vietnamtourism.com/vi/thien-vien-truc-lam-da-lat-lich-su-diem-tham-quan-va-cach",
-       "https://voh.com.vn/du-lich/thien-vien-truc-lam-da-lat-noi-tim-thay-binh-yen-giua-bon-be-cuoc-song-331987.html"
+       "https://voh.com.vn/du-lich/thien-vien-truc-lam-da-lat-noi-tim-thay-binh-yen-giua-bon-be-cuoc-song-331987.html",
+       "https://phatgiao.vn/bai-viet/thien-vien-truc-lam.html",
+       "https://giacngo.vn/ky-hoa-thien-vien-truc-lam-da-lat-post78915.html"
       ],
       "do_chac": "cao"
      },
@@ -7632,7 +7644,7 @@
       "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -9383,8 +9395,9 @@
    "chuyen_ke": {
     "tieu_de": "Mỗi cái chiêng có một vị thần",
     "cau_mo": "Mình đang tới vùng chân núi Lang Biang, nơi các bon làng người Cơ Ho. Tối tối ở đây hay vang tiếng cồng chiêng đó bà con.",
-    "bai_ke": "Bà con mình ơi, tới chân núi Lang Biang mà nghe tiếng cồng chiêng vọng ra từ một ngôi nhà dài, là mình đang nghe một thứ di sản của cả thế giới.\n\nNăm 2005, UNESCO công nhận Không gian văn hóa cồng chiêng Tây Nguyên là kiệt tác di sản truyền khẩu và phi vật thể của nhân loại. Lâm Đồng nằm trong không gian đó, và người Lạch, một nhóm của dân tộc Cơ Ho ở đây, cũng có tên trong số các dân tộc giữ di sản.\n\nVới đồng bào, cái chiêng không chỉ để đánh cho vui. Người ta tin mỗi cái chiêng có một vị thần ở trong. Chiêng càng xưa, thần càng mạnh.\n\nTiếng chiêng có mặt trong những dịp lớn của bon làng, của dòng họ. Lễ cầu mùa, lễ mừng lúa mới. Rồi trong nhà thì lúc dựng nhà dài, lúc đặt tên cho con, lúc cưới hỏi. Một đời người, đi tới đâu cũng có tiếng chiêng theo.\n\nỞ Bon Đưng dưới chân núi, có câu lạc bộ cồng chiêng lập từ năm 1998, ban đầu là mấy chục cặp vợ chồng trong một dòng họ. Họ tập trong ngôi nhà dài nép dưới tán thông. Người già dạy đánh chiêng, múa xoang, hát dân ca cho lớp trẻ, không cần sách vở gì hết, cứ nghe rồi nhớ.\n\nBây giờ vùng chân núi có hơn chục đội chiêng. Tối tối, bên đống lửa, các đội đánh chiêng cho khách phương xa nghe.\n\nVậy đó bà con. Tiếng chiêng ở chân núi Lang Biang là tiếng của những vị thần nhỏ, được truyền từ ông bà qua con cháu bằng chính đôi tai.",
+    "bai_ke": "Bà con mình ơi, tới chân núi Lang Biang mà nghe tiếng cồng chiêng vọng ra từ một ngôi nhà dài, là mình đang nghe một thứ di sản của cả thế giới.\n\nNăm 2005, UNESCO công nhận Không gian văn hóa cồng chiêng Tây Nguyên là kiệt tác di sản truyền khẩu và phi vật thể của nhân loại. Tới năm 2008, di sản này được ghi vào danh sách di sản văn hóa phi vật thể đại diện của nhân loại. Lâm Đồng nằm trong không gian đó, và người Lạch, một nhóm của dân tộc Cơ Ho ở đây, cũng có tên trong số các dân tộc giữ di sản.\n\nVới đồng bào, cái chiêng không chỉ để đánh cho vui. Người ta tin mỗi cái chiêng có một vị thần ở trong. Chiêng càng xưa, thần càng mạnh.\n\nTiếng chiêng có mặt trong những dịp lớn của bon làng, của dòng họ. Lễ cầu mùa, lễ mừng lúa mới. Rồi trong nhà thì lúc dựng nhà dài, lúc đặt tên cho con, lúc cưới hỏi. Một đời người, đi tới đâu cũng có tiếng chiêng theo.\n\nỞ Bon Đưng dưới chân núi, có câu lạc bộ cồng chiêng lập từ năm 1998, ban đầu là mấy chục cặp vợ chồng trong một dòng họ. Họ tập trong ngôi nhà dài nép dưới tán thông. Người già dạy đánh chiêng, múa xoang, hát dân ca cho lớp trẻ, không cần sách vở gì hết, cứ nghe rồi nhớ.\n\nBây giờ vùng chân núi có hơn chục đội chiêng. Tối tối, bên đống lửa, các đội đánh chiêng cho khách phương xa nghe.\n\nVậy đó bà con. Tiếng chiêng ở chân núi Lang Biang là tiếng của những vị thần nhỏ, được truyền từ ông bà qua con cháu bằng chính đôi tai.",
     "nguon": [
+     "https://ich.unesco.org/en/RL/space-of-gong-culture-00120",
      "https://en.wikipedia.org/wiki/Space_of_gong_culture",
      "https://baovanhoa.vn/dan-toc-ton-giao/cong-chieng-bau-vat-giua-dai-ngan-tay-nguyen-108331.html",
      "https://tienphong.vn/mach-nguon-van-hoa-duoi-chan-lang-biang-post1858380.tpo",
@@ -9393,8 +9406,9 @@
     ],
     "nguon_du_kien": [
      {
-      "du_kien": "Ngày 25/11/2005 UNESCO công nhận Không gian văn hóa cồng chiêng Tây Nguyên là Kiệt tác di sản truyền khẩu và phi vật thể của nhân loại; Lâm Đồng nằm trong không gian này",
+      "du_kien": "Ngày 25/11/2005 UNESCO công nhận Không gian văn hóa cồng chiêng Tây Nguyên là Kiệt tác di sản truyền khẩu và phi vật thể của nhân loại; Lâm Đồng nằm trong không gian này. Soát 04/12, trang UNESCO: \"originally proclaimed in 2005\", ghi vào Danh sách di sản văn hóa phi vật thể đại diện của nhân loại năm 2008 (kỳ họp thứ 3 Ủy ban). Bài Trương Thị Lan Hương (Via 2020) ghi \"2008\" là năm ghi danh sách, không sai → bài kể nêu cả hai năm",
       "nguon": [
+       "https://ich.unesco.org/en/RL/space-of-gong-culture-00120",
        "https://en.wikipedia.org/wiki/Space_of_gong_culture",
        "https://baovanhoa.vn/dan-toc-ton-giao/cong-chieng-bau-vat-giua-dai-ngan-tay-nguyen-108331.html"
       ],
@@ -9436,7 +9450,7 @@
       "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [],
@@ -17694,7 +17708,7 @@
    "chuyen_ke": {
     "tieu_de": "Từ nhà trạm gỗ tới bốn khách sạn",
     "cau_mo": "Mấy ngọn đồi quanh hồ bây giờ đầy khách sạn. Hồi đầu, khách lên Đà Lạt có khi chẳng biết ngủ chỗ nào cho đàng hoàng.",
-    "bai_ke": "Bà con mình ơi, Đà Lạt bây giờ khách sạn nhiều không đếm xuể. Mà hồi đầu, khách lên tới nơi có khi chẳng biết ngủ chỗ nào cho đàng hoàng.\n\nBuổi đầu, chỗ nghỉ cho khách là một căn nhà trạm lớn bằng gỗ, người ta gọi là sala, dùng làm khách sạn. Báo xưa kể, ông Desanti, người Pháp, giữ một nhà trạm rồi mở luôn khách sạn đầu tiên: một dãy nhà gỗ dài, xe khách đỗ ngay trước cửa, trước sân trồng hoa hồng, cẩm chướng. Tới lúc bị bắt dỡ vì che mất tầm nhìn của khách sạn Palace, nó đã đứng chừng hai chục năm. Năm 1914 một tờ báo Pháp kể nhà trạm Sala có mười hai phòng với phòng ăn rộng, chạy như khách sạn do ông Desanti trông, khách ở được lo chu đáo. Báo nay thì gọi khách sạn đầu tiên là Hôtel du Lac, và một bài báo Pháp năm 1954 cũng ghi nhà trạm ấy sau thành Hôtel du Lac. Báo xưa cho thấy nhiều phần là cùng một nhà, nhưng chưa có giấy tờ nói thẳng.\n\nCòn một ông khách Pháp đi ngang ít năm sau lại viết: dưới Di Linh đang dựng một khách sạn nhỏ, còn trên Đà Lạt người ta đang cố mở thêm một cái. Nghĩa là ngoài căn nhà trạm ấy, Đà Lạt khi đó chưa có khách sạn thứ hai.\n\nPhải tới năm 1922, sách ghi Đà Lạt mở hai khách sạn, cộng lại sáu chục phòng, để người ta đem cả nhà lên ở dài ngày.\n\nRồi biệt thự, khách sạn mọc lên nhanh lắm. Tới năm 1938, một cuốn sách du lịch liệt kê bốn khách sạn ở Đà Lạt. Lớn nhất là khách sạn Du Parc, bảy chục phòng. Rồi tới Langbian Palace ba mươi tám phòng, Grand Hôtel ba chục phòng, và Hôtel d'Annam nhỏ xíu, mười hai phòng.\n\nVậy đó bà con. Từ một căn nhà trạm bằng gỗ, chưa tới bốn chục năm, Đà Lạt đã thành nơi khách sạn nằm khắp các ngọn đồi.",
+    "bai_ke": "Bà con mình ơi, Đà Lạt bây giờ khách sạn nhiều không đếm xuể. Mà hồi đầu, khách lên tới nơi có khi chẳng biết ngủ chỗ nào cho đàng hoàng.\n\nBuổi đầu, chỗ nghỉ cho khách là một căn nhà trạm lớn bằng gỗ, người ta gọi là sala, dùng làm khách sạn. Báo xưa kể, ông Desanti, người Pháp, giữ một nhà trạm rồi mở luôn khách sạn đầu tiên: một dãy nhà gỗ dài, xe khách đỗ ngay trước cửa, trước sân trồng hoa hồng, cẩm chướng. Tới lúc bị bắt dỡ vì che mất tầm nhìn của khách sạn Palace, nó đã đứng chừng hai chục năm. Năm 1914 một tờ báo Pháp kể nhà trạm Sala có mười hai phòng với phòng ăn rộng, chạy như khách sạn do ông Desanti trông, khách ở được lo chu đáo. Báo nay thì gọi khách sạn đầu tiên là Hôtel du Lac, và một bài báo Pháp năm 1954 cũng ghi nhà trạm ấy sau thành Hôtel du Lac. Báo xưa cho thấy nhiều phần là cùng một nhà, nhưng chưa có giấy tờ nói thẳng.\n\nCòn một ông khách Pháp đi ngang ít năm sau lại viết: dưới Di Linh đang dựng một khách sạn nhỏ, còn trên Đà Lạt người ta đang cố mở thêm một cái. Nghĩa là ngoài căn nhà trạm ấy, Đà Lạt khi đó chưa có khách sạn thứ hai.\n\nPhải tới năm 1922, sách ghi Đà Lạt mở hai khách sạn, cộng lại sáu chục phòng, để người ta đem cả nhà lên ở dài ngày.\n\nRồi biệt thự, khách sạn mọc lên nhanh lắm. Tới năm 1938, một cuốn sách du lịch liệt kê bốn khách sạn ở Đà Lạt. Lớn nhất là khách sạn Du Parc, bảy chục phòng. Rồi tới Langbian Palace ba mươi tám phòng, Grand Hôtel ba chục phòng, và Hôtel d'Annam nhỏ xíu, mười hai phòng. Có người đếm là năm, vì tính thêm nhà trọ Mostini chỉ có bốn phòng.\n\nVậy đó bà con. Từ một căn nhà trạm bằng gỗ, chưa tới bốn chục năm, Đà Lạt đã thành nơi khách sạn nằm khắp các ngọn đồi.",
     "nguon": [
      "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf",
      "https://archive.org/details/guidedelannam00eber",
@@ -17710,6 +17724,9 @@
      "https://archive.org/details/lamiseenvaleurde00sarr",
      "https://archive.org/details/IA41547122_0020",
      "https://archive.org/details/ldpd_6345193_000",
+     "https://theses.hal.science/tel-03477977/document#page=189",
+     "docs/research/tu_lieu_xua/hal_nguyen_thi_thanh_nga_2019_du_lich_trung_ky.json",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Pension_Mostini.pdf#page=3",
      "https://archive.org/details/VisitFascinatingVietnam"
     ],
     "nguon_du_kien": [
@@ -17771,9 +17788,12 @@
       "do_chac": "vừa"
      },
      {
-      "du_kien": "Danh sách 1938: Langbian Palace 38 phòng, Hôtel d'Annam 12, Hôtel du Parc 70, Grand Hôtel de Dalat 30; Hôtel de Bellevue gần Dran 4 phòng [Glimpses 1938, tr. 64]. Từ 03/12 bài kể bỏ câu Bellevue cho gọn",
+      "du_kien": "Danh sách 1938: Langbian Palace 38 phòng, Hôtel d'Annam 12, Hôtel du Parc 70, Grand Hôtel de Dalat 30; Hôtel de Bellevue gần Dran 4 phòng [Glimpses 1938, tr. 64]. Từ 03/12 bài kể bỏ câu Bellevue cho gọn. Đối chiếu 04/12: luận án Nguyễn Thị Thanh Nga 2019 (HAL, tr. 187) đếm cuối thập niên 1930 có 5 khách sạn, 154 phòng — bốn khách sạn trên cộng Hôtel Mostini 4 phòng (nhà trọ – nhà hàng Mostini, quảng cáo 1934) → hai bên không chọi nhau, khác cách đếm; bài kể nhắc thêm nhà Mostini",
       "nguon": [
-       "https://archive.org/details/ldpd_6345193_000"
+       "https://archive.org/details/ldpd_6345193_000",
+       "https://theses.hal.science/tel-03477977/document#page=189",
+       "docs/research/tu_lieu_xua/hal_nguyen_thi_thanh_nga_2019_du_lich_trung_ky.json",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Pension_Mostini.pdf#page=3"
       ],
       "do_chac": "vừa"
      },

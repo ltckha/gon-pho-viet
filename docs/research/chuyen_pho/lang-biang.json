@@ -4,7 +4,7 @@
  "ten_cu": null,
  "tieu_de": "Ngọn núi mang tên đôi tình nhân",
  "cau_mo": "Hai đỉnh núi xanh thẫm phía bắc kia là Lang Biang đó bà con. Tên của núi là tên của hai con người.",
- "bai_ke": "Bà con mình nhìn về phía bắc Đà Lạt sẽ thấy hai đỉnh núi đứng cạnh nhau. Đỉnh cao hơn người ta gọi là núi Bà, cao chừng hai ngàn một trăm sáu mươi mét. Đỉnh bên cạnh là núi Ông.\n\nCái tên Lang Biang, tương truyền, ghép từ tên của một đôi trai gái người K'Ho.\n\nChàng tên K'Lang, ở bộ tộc Lát. Nàng tên H'Biang, ở bộ tộc Chil. Hai người gặp nhau lúc đi hái trái trong rừng, rồi thương nhau. Nhưng hai bên không cho lấy nhau.\n\nTương truyền, có lần người ta nhắm bắn K'Lang, nàng H'Biang đứng ra đỡ cho chàng, rồi nàng mất. Chàng khóc thương nàng mãi, nước mắt chảy thành dòng suối lớn, nay gọi là Đạ Nhim. Cha của nàng hối hận lắm. Ông đứng ra gom các bộ tộc lại thành một dân tộc chung, là dân tộc K'Ho. Còn mộ của hai người, người ta nói đã hóa thành hai ngọn núi.\n\nChuyện này còn có cách kể khác. Một già làng ở xã Lát kể cho nhóm nghiên cứu Đại học Đà Lạt rằng K'Lang mới là cô gái, chính nàng xin cha mẹ cho cưới chàng trai mình thương. Cái lõi vẫn là một mối tình không thành.\n\nNgày nay, dưới chân núi vẫn là những bản làng của người K'Ho. Nghe kể, khi Đà Lạt mọc lên, họ dời dần lên phía bắc, về chân núi này. Bản Lát là chỗ dừng chân đầu tiên.\n\nVậy đó bà con. Mỗi lần ngó lên hai đỉnh núi xanh kia, mình nhớ rằng nó mang tên hai con người đã thương nhau rất mực.",
+ "bai_ke": "Bà con mình nhìn về phía bắc Đà Lạt sẽ thấy hai đỉnh núi đứng cạnh nhau. Đỉnh cao hơn người ta gọi là núi Bà, cao hai ngàn một trăm sáu mươi bảy mét. Đỉnh bên cạnh là núi Ông, thấp hơn chút, chừng hai ngàn một trăm hai mươi mét.\n\nCái tên Lang Biang, tương truyền, ghép từ tên của một đôi trai gái người K'Ho.\n\nChàng tên K'Lang, ở bộ tộc Lát. Nàng tên H'Biang, ở bộ tộc Chil. Hai người gặp nhau lúc đi hái trái trong rừng, rồi thương nhau. Nhưng hai bên không cho lấy nhau.\n\nTương truyền, có lần người ta nhắm bắn K'Lang, nàng H'Biang đứng ra đỡ cho chàng, rồi nàng mất. Chàng khóc thương nàng mãi, nước mắt chảy thành dòng suối lớn, nay gọi là Đạ Nhim. Cha của nàng hối hận lắm. Ông đứng ra gom các bộ tộc lại thành một dân tộc chung, là dân tộc K'Ho. Còn mộ của hai người, người ta nói đã hóa thành hai ngọn núi.\n\nChuyện này còn có cách kể khác. Một già làng ở xã Lát kể cho nhóm nghiên cứu Đại học Đà Lạt rằng K'Lang mới là cô gái, chính nàng xin cha mẹ cho cưới chàng trai mình thương. Cái lõi vẫn là một mối tình không thành.\n\nNgày nay, dưới chân núi vẫn là những bản làng của người K'Ho. Nghe kể, khi Đà Lạt mọc lên, họ dời dần lên phía bắc, về chân núi này. Bản Lát là chỗ dừng chân đầu tiên.\n\nVậy đó bà con. Mỗi lần ngó lên hai đỉnh núi xanh kia, mình nhớ rằng nó mang tên hai con người đã thương nhau rất mực.",
  "nguon_du_kien": [
   {
    "du_kien": "Tương truyền tên núi ghép từ K'Lang (bộ tộc Lát) và H'Biang (bộ tộc Chil); gặp nhau khi hái trái trong rừng",
@@ -31,7 +31,7 @@
    "do_chac": "vừa"
   },
   {
-   "du_kien": "Núi Bà cao 2.167 m, bên cạnh là núi Ông",
+   "du_kien": "Núi Bà cao 2.167 m, núi Ông bên cạnh 2.124 m (vi.wikipedia; nhiều trang du lịch ghi giống). Soát 04/12: số 2.124 m Trương Thị Lan Hương (Via 2020) gán cho \"núi Langbiang\" là độ cao núi Ông; cùng bài có bảng ghi 2.167 m. Chưa tìm được trang chính thức (Vườn quốc gia Bidoup – Núi Bà, Ban quản lý khu dự trữ sinh quyển) ghi số đo",
    "nguon": [
     "https://vi.wikipedia.org/wiki/N%C3%BAi_Lang_Biang",
     "https://vi.wikipedia.org/wiki/Núi_Langbiang"
@@ -47,6 +47,6 @@
    "do_chac": "cao"
   }
  ],
- "ngay_kiem": "2026-12-02",
+ "ngay_kiem": "2026-12-04",
  "chua_chac": false
 }

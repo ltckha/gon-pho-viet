@@ -1,0 +1,67 @@
+{
+ "tai_lieu": {
+  "ten": "Trương Thị Lan Hương, « Vị trí của các khu vực nông thôn ngoại vi trong việc xây dựng bản sắc bởi và vì du lịch của vùng Đà Lạt (Việt Nam) » (Via Tourism Review số 17, 2020; bản tiếng Việt, dịch Pierre Dérioz và tác giả)",
+  "tac_gia": "Trương Thị Lan Hương",
+  "nam": 2020,
+  "link": "https://journals.openedition.org/viatourism/8325",
+  "ban_quyen": "OpenEdition Journals, truy cập mở (CC BY-NC-ND theo tạp chí); tác giả giữ bản quyền — chỉ trích ngắn.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Bài rút từ luận án 2019 của cùng tác giả (xem hal_truong_thi_lan_huong_2019_typicite.json); chỉ lấy dữ kiện không có trong luận án. Trang = số đoạn (§) trên trang OpenEdition."
+ },
+ "du_kien": [
+  {
+   "noi": "Thiền viện Trúc Lâm",
+   "nam": 1997,
+   "trich_goc": "Thiền viện Trúc Lâm (hoàn thành năm 1997) và hệ thống cáp treo",
+   "dien_giai": "Bài ghi Thiền viện Trúc Lâm hoàn thành năm 1997.",
+   "trang": "§23",
+   "link_trang": "https://journals.openedition.org/viatourism/8325",
+   "do_chac": "chưa chắc — lệch chuyện truc-lam (xây 1993, xong 1994)"
+  },
+  {
+   "noi": "Xã Lát (cồng chiêng cho khách)",
+   "nam": 2006,
+   "trich_goc": "ban đầu được coi là hoạt động giải trí ban đêm bổ trợ của các tour du lịch tổ chức tại Đà Lạt từ năm 2006",
+   "dien_giai": "Biểu diễn cồng chiêng cho khách ở Xã Lát (Lạc Dương) bắt đầu từ năm 2006 như trò vui buổi tối của tour Đà Lạt; bài ghi UNESCO công nhận không gian cồng chiêng năm 2008 (đúng ra: tuyên bố 2005, ghi vào danh sách đại diện 2008).",
+   "trang": "§30",
+   "link_trang": "https://journals.openedition.org/viatourism/8325",
+   "do_chac": "khá chắc (năm 2006); năm UNESCO xem chú thích"
+  },
+  {
+   "noi": "Đường 723 Đà Lạt – Nha Trang; Vườn quốc gia Bidoup – Núi Bà",
+   "nam": 2007,
+   "trich_goc": "với việc hình thành tuyến đường 723 đến Nha Trang (2007) và của Vườn quốc gia Bidoup-Nuiba (2004)",
+   "dien_giai": "Vườn quốc gia Bidoup – Núi Bà lập năm 2004; đường 723 Đà Lạt – Nha Trang mở năm 2007.",
+   "trang": "§24",
+   "link_trang": "https://journals.openedition.org/viatourism/8325",
+   "do_chac": "khá chắc"
+  },
+  {
+   "noi": "Tour 'Ngoại ô Đà Lạt' (làng hoa Vạn Thành, đèo Tà Nung)",
+   "nam": 2000,
+   "trich_goc": "Được mở ra cách đây 20 năm, “ Tour du lịch Ngoại ô Đà Lạt ”",
+   "dien_giai": "Tour 'Ngoại ô Đà Lạt' mở chừng năm 2000: làng hoa Vạn Thành, đèo Tà Nung, vườn cà phê, xưởng tơ, trại dế, lò rượu (19–27 km), thác Voi, chùa Linh Ẩn (28 km), chợ Nam Ban.",
+   "trang": "§23",
+   "link_trang": "https://journals.openedition.org/viatourism/8325",
+   "do_chac": "chưa chắc ('cách đây 20 năm' tính từ 2020)"
+  },
+  {
+   "noi": "Núi Lang Biang",
+   "nam": 2020,
+   "trich_goc": "Núi Langbiang (2124 m), cách trung tâm thành phố 12 km, vẫn là một điểm tham quan nổi tiếng.",
+   "dien_giai": "Bài ghi núi Lang Biang cao 2.124 m, cách trung tâm 12 km — cùng tác giả, bảng khác ghi 2.167 m; độ cao đỉnh mỗi nguồn một khác.",
+   "trang": "§23",
+   "link_trang": "https://journals.openedition.org/viatourism/8325",
+   "do_chac": "chưa chắc về độ cao"
+  },
+  {
+   "noi": "Đà Lạt (khách du lịch 2005–2018)",
+   "nam": 2018,
+   "trich_goc": "từ 1,069 triệu năm 2005 7 lên 6,5 triệu (trong đó 92,5% là khách nội địa) vào năm 2018",
+   "dien_giai": "Khách du lịch đến Đà Lạt tăng từ 1,069 triệu (2005) lên 6,5 triệu (2018), 92,5% là khách trong nước.",
+   "trang": "§14",
+   "link_trang": "https://journals.openedition.org/viatourism/8325",
+   "do_chac": "khá chắc (niên giám thống kê); số '7' trong câu là số chú thích"
+  }
+ ]
+}

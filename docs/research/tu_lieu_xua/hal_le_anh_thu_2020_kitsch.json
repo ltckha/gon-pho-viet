@@ -1,0 +1,157 @@
+{
+ "tai_lieu": {
+  "ten": "Lê Anh Thư, « Le Vietnam : une destination touristique kitsch ? Exemple de la station climatique : Dalat » (luận án tiến sĩ Địa lý, Université d'Avignon, 2020; HAL tel-02972839)",
+  "tac_gia": "Lê Anh Thư",
+  "nam": 2020,
+  "link": "https://theses.hal.science/tel-02972839/document",
+  "ban_quyen": "Luận án để mở trên HAL, đọc tự do; tác giả giữ bản quyền — chỉ trích ngắn.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Trang = số trang in ở chân trang (= trang PDF − 3). Phần lịch sử chủ yếu dẫn lại Jennings, Herbelin, Berjoan; phần nay (2012–2019) là điều tra thực địa của tác giả. Bỏ phần chính trị."
+ },
+ "du_kien": [
+  {
+   "noi": "Ga Đà Lạt",
+   "nam": 1938,
+   "trich_goc": "Paul Reveron s'inspira de la gare normande de Deauville-Trouville dans son plan de la Gare de Dalat en ajoutant des motifs Art déco, des vitres de couleurs vives",
+   "dien_giai": "Ba mái nhọn của ga không phải vẽ theo núi Lang Biang như du khách hay nghĩ, mà theo ga Deauville–Trouville (Normandie, 1931), thêm hoa văn Art déco và kính màu.",
+   "trang": "110",
+   "link_trang": "https://theses.hal.science/tel-02972839/document#page=113",
+   "do_chac": "khá chắc (so ảnh hai ga); Nguyễn Thị Thanh Nga 2019 lại ghi 'gợi Deauville nhưng diễn ý núi Lang Biang'"
+  },
+  {
+   "noi": "Ga Đà Lạt – Trại Mát",
+   "nam": 1972,
+   "trich_goc": "Elle a été désaffectée en 1972 à cause de la guerre. En 1990, une partie de l'ancienne voie ferrée a été réouverte comme attraction touristique",
+   "dien_giai": "Ga dùng 34 năm, ngưng năm 1972 vì chiến tranh; năm 1990 mở lại một khúc đường cũ dài 5 km tới Trại Mát làm tàu du lịch.",
+   "trang": "111",
+   "link_trang": "https://theses.hal.science/tel-02972839/document#page=114",
+   "do_chac": "chưa chắc — dẫn trang du lịch cap-vietnam; lệch với chuyện trai-mat (7 km, từ 1991)"
+  },
+  {
+   "noi": "Ga Đà Lạt – Trại Mát",
+   "nam": 2016,
+   "trich_goc": "Pour augmenter cette sensation, en 2016, deux nouveaux wagons ont été introduits",
+   "dien_giai": "Năm 2016 có thêm hai toa mới trang trí kiểu 'thuộc địa' (nội thất gỗ, ghế giả da, rèm, đèn); đầu máy hơi nước và hai toa cũ thành chỗ chụp ảnh.",
+   "trang": "112",
+   "link_trang": "https://theses.hal.science/tel-02972839/document#page=115",
+   "do_chac": "khá chắc"
+  },
+  {
+   "noi": "Biệt thự Đà Lạt (số lượng)",
+   "nam": 1945,
+   "trich_goc": "1940 – 530 villas ; 1941 – 560 villas ; 1942 – 597 villas ; 1943 – 743 villas ; 1944 – 810 villas et 1945 : 1.000 villas",
+   "dien_giai": "Theo Berjoan (1944): số biệt thự tăng gấp đôi trong 5 năm chiến tranh — 530 (1940), 560 (1941), 597 (1942), 743 (1943), 810 (1944), 1.000 (1945).",
+   "trang": "115",
+   "link_trang": "https://theses.hal.science/tel-02972839/document#page=118",
+   "do_chac": "chưa chắc — số 1945 là ước; lệch với bảng của Trương Thị Lan Hương (550 năm 1940, 730 năm 1942)"
+  },
+  {
+   "noi": "Biệt thự Ana Mandara và Cadasa",
+   "nam": 2018,
+   "trich_goc": "le groupe Cadasa a racheté une douzaine de ces villas pour les transformer en resort et cafétéria",
+   "dien_giai": "Khu Cadasa mua lại khoảng 12 biệt thự cũ làm khu nghỉ và quán cà phê; Ana Mandara giữ 17 biệt thự 'thập niên 1920–1930'; tác giả ước một nửa biệt thự Pháp còn dùng, nửa kia bỏ hoang.",
+   "trang": "122",
+   "link_trang": "https://theses.hal.science/tel-02972839/document#page=125",
+   "do_chac": "chưa chắc (năm dựng biệt thự theo quảng cáo của khu nghỉ)"
+  },
+  {
+   "noi": "Núi Lang Biang (khu du lịch)",
+   "nam": 1993,
+   "trich_goc": "a été mis en tourisme en 1993 par la compagnie Thanh Niên Xung Phong de Ho Chi Minh-ville",
+   "dien_giai": "Đỉnh Lang Biang được Công ty Thanh niên Xung phong TP.HCM đưa vào làm du lịch năm 1993; từ 1999 giao cho Công ty cổ phần Du lịch Đà Lạt, mua xe jeep chở khách lên đỉnh Radar (1.950 m).",
+   "trang": "97",
+   "link_trang": "https://theses.hal.science/tel-02972839/document#page=100",
+   "do_chac": "chưa chắc (theo trang dulichthiennhien.vn)"
+  },
+  {
+   "noi": "Thác Datanla (máng trượt)",
+   "nam": 2006,
+   "trich_goc": "En 2006, Dalattourist – une société publique gérant ce site a importé 48 luges électriques d'une entreprise allemande.",
+   "dien_giai": "Năm 2006 Dalattourist mua 48 xe trượt điện của một hãng Đức, làm đường ray 1 km từ cổng xuống thác lớn (cao 20 m); trước đó phải đi bộ 200 bậc, chừng 30 phút.",
+   "trang": "153",
+   "link_trang": "https://theses.hal.science/tel-02972839/document#page=156",
+   "do_chac": "khá chắc"
+  },
+  {
+   "noi": "Cáp treo đồi Robin – Trúc Lâm",
+   "nam": 2003,
+   "trich_goc": "Si le téléphérique reliant le sommet de la colline de Robin à la pagode de Tuyen Lam a été inauguré pour la première fois en 2003",
+   "dien_giai": "Cáp treo đồi Robin – Trúc Lâm khai trương năm 2003 — tác giả gọi đó là lần đầu tiên máy móc 'can thiệp' vào thiên nhiên Đà Lạt, máng trượt Datanla là lần thứ hai.",
+   "trang": "153",
+   "link_trang": "https://theses.hal.science/tel-02972839/document#page=156",
+   "do_chac": "chắc (khớp chuyện thoi2000-cap-treo-doi-robin)"
+  },
+  {
+   "noi": "Thác Cam Ly",
+   "nam": 1998,
+   "trich_goc": "une cascade de 30 mètres de hauteur qui porte le même nom Cam Ly et a été classée en Patrimoine National du Vietnam en 1998",
+   "dien_giai": "Thác Cam Ly được xếp hạng di tích quốc gia năm 1998; luận án ghi cao 30 m và bị ô nhiễm nặng từ đầu 2011.",
+   "trang": "158",
+   "link_trang": "https://theses.hal.science/tel-02972839/document#page=161",
+   "do_chac": "năm 1998 khá chắc; chiều cao 30 m lệch chuyện thac-cam-ly ('phần chính chừng mười mét')"
+  },
+  {
+   "noi": "Hồ Tuyền Lâm (dự án nghỉ dưỡng)",
+   "nam": 2004,
+   "trich_goc": "En 2004, nous dénombrons 37 projets au bord de ce lac approuvés par le Comité populaire de Lam Dong.",
+   "dien_giai": "Năm 2004 tỉnh duyệt 37 dự án quanh hồ Tuyền Lâm; 12 năm sau chỉ 8 dự án chạy, 29 dự án dở dang vì thiếu vốn.",
+   "trang": "159",
+   "link_trang": "https://theses.hal.science/tel-02972839/document#page=162",
+   "do_chac": "khá chắc (theo báo CAND)"
+  },
+  {
+   "noi": "Quảng trường Lâm Viên (Big C, nụ hoa atisô)",
+   "nam": 2013,
+   "trich_goc": "le projet de construction a été lancé en 2010 et achevé en 2013.",
+   "dien_giai": "Siêu thị Big C dưới Quảng trường Lâm Viên khởi công 2010, xong 2013; bên trên là hai khối kính hình nụ atisô và hoa dã quỳ (tác giả gọi là cyclamen), nhanh chóng thành biểu tượng chụp ảnh.",
+   "trang": "165",
+   "link_trang": "https://theses.hal.science/tel-02972839/document#page=168",
+   "do_chac": "khá chắc"
+  },
+  {
+   "noi": "Biệt thự Hằng Nga (Crazy House)",
+   "nam": 1990,
+   "trich_goc": "Cette Maison Folle (ou Maison de Folie) a été construite en 1990 par l'architecte Viet Nga Dang",
+   "dien_giai": "Biệt thự Hằng Nga xây từ năm 1990 do kiến trúc sư Đặng Việt Nga; khoảng 100.000 khách/năm.",
+   "trang": "139",
+   "link_trang": "https://theses.hal.science/tel-02972839/document#page=142",
+   "do_chac": "chắc (khớp chuyện hang-nga)"
+  },
+  {
+   "noi": "Thung lũng Tình Yêu và Hồ Than Thở",
+   "nam": 1960,
+   "trich_goc": "La Vallée de l'Amour et le Lac des Soupirs ont été reconnus comme des sites d'escapades romantiques de cette époque.",
+   "dien_giai": "Thập niên 1955–1975, Thung lũng Tình Yêu và Hồ Than Thở đã là chỗ hẹn hò nổi tiếng; áp phích du lịch thời đó vẽ rừng thông, suối, thú rừng, người Thượng.",
+   "trang": "80",
+   "link_trang": "https://theses.hal.science/tel-02972839/document#page=83",
+   "do_chac": "khá chắc"
+  },
+  {
+   "noi": "Làng Pháp Bình An (hồ Tuyền Lâm)",
+   "nam": 2017,
+   "trich_goc": "celui du Village français Binh An. C'est un resort quatre étoiles se situant au bord du lac Tuyen Lam.",
+   "dien_giai": "Sau 2012 có thêm khu nghỉ 4 sao 'Làng Pháp Bình An' bên hồ Tuyền Lâm, biệt thự nhái kiểu Pháp thêm mái nhọn kiểu nhà dài.",
+   "trang": "105",
+   "link_trang": "https://theses.hal.science/tel-02972839/document#page=108",
+   "do_chac": "khá chắc (tác giả khảo sát 2012–2017)"
+  },
+  {
+   "noi": "Dinh I",
+   "nam": 2015,
+   "trich_goc": "C'est la mise en tourisme du Palais I de Bao Dai",
+   "dien_giai": "Dinh I mới mở cho khách tham quan khoảng năm 2015 (bảng thống kê ghi 'vừa mở năm 2015').",
+   "trang": "108",
+   "link_trang": "https://theses.hal.science/tel-02972839/document#page=111",
+   "do_chac": "khá chắc"
+  },
+  {
+   "noi": "Đà Lạt (khách du lịch 1925–1942)",
+   "nam": 1942,
+   "trich_goc": "Si en 1925, Dalat avait seulement 8.000 touristes, en 1940, ce chiffre est passé à 12.000, puis à 20.000 en 1942",
+   "dien_giai": "Theo Berjoan (1943): khách lên Đà Lạt 8.000 (1925), 12.000 (1940), 20.000 (1942).",
+   "trang": "81",
+   "link_trang": "https://theses.hal.science/tel-02972839/document#page=84",
+   "do_chac": "chưa chắc — số tròn, một nguồn thời chiến"
+  }
+ ]
+}

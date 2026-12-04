@@ -1,0 +1,220 @@
+{
+ "tai_lieu": {
+  "ten": "Nguyễn Thị Thanh Nga, « Émergence et développement du tourisme en Annam (1910–c.1945) » (luận án tiến sĩ Sử học, Université de La Rochelle, 2019; HAL tel-03477977)",
+  "tac_gia": "Nguyễn Thị Thanh Nga",
+  "nam": 2019,
+  "link": "https://theses.hal.science/tel-03477977/document",
+  "ban_quyen": "Luận án để mở trên HAL (theses.hal.science), đọc và tải tự do; tác giả giữ bản quyền — chỉ trích ngắn.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Trang = số trang in ở chân trang luận án (= trang PDF − 2). Chương 8 (tr. 183–200) dựa trên hồ sơ lưu trữ ANOM (GGI 48039: báo cáo thanh tra Boisson 25/3/1925) và báo L'Éveil économique — nguồn gốc khác với tập trích báo entreprises-coloniales. Luận án có vài chỗ tự mâu thuẫn hoặc sai (ví dụ ghi Sarraut quyết lập sanatorium 1911, Roume 1916; Palace mở lại 1/3/1923 rồi lại ghi 1/2/1923) — các mốc đó KHÔNG chép. Bỏ dữ kiện đã có trong ec_langbian_palace (Lutetia, quay mặt tiền 6/1920, Desanti trả hợp đồng, 32 phòng)."
+ },
+ "du_kien": [
+  {
+   "noi": "Langbian Palace (Dalat Palace)",
+   "nam": 1921,
+   "trich_goc": "L'ouverture des travaux commence le 15 décembre 1916 et s'achève le 16 septembre 1921 avec un montant de 593 976,01 $.",
+   "dien_giai": "Theo hồ sơ lưu trữ, công trường Langbian Palace mở ngày 15/12/1916 và xong ngày 16/9/1921, tốn 593.976 đồng bạc Đông Dương (chưa kể đồ đạc, cánh phụ).",
+   "trang": "188",
+   "link_trang": "https://theses.hal.science/tel-03477977/document#page=190",
+   "do_chac": "khá chắc — số liệu từ báo cáo thanh tra Boisson 1925 (ANOM GGI 48039)"
+  },
+  {
+   "noi": "Langbian Palace (Dalat Palace)",
+   "nam": 1925,
+   "trich_goc": "le Langbian Palace est construit et aménagé par le budget général représentant un montant de 925 325,85 $",
+   "dien_giai": "Tính cả xây và sắm đồ, Langbian Palace tốn ngân sách Đông Dương 925.325,85 đồng — luận án tính ra mỗi phòng tốn ~26.400 đồng, gần gấp đôi một phòng khách sạn sang ở Bắc Kinh năm 1922.",
+   "trang": "188",
+   "link_trang": "https://theses.hal.science/tel-03477977/document#page=190",
+   "do_chac": "khá chắc (báo cáo Boisson 1925)"
+  },
+  {
+   "noi": "Langbian Palace (Dalat Palace)",
+   "nam": 1925,
+   "trich_goc": "Concernant le nombre de chambres, le projet passe de 32 à 72. Ce projet établi également par M. Hébrard",
+   "dien_giai": "Năm 1925 có đồ án của Hébrard thêm hai cánh hai bên để nâng Palace từ 32 lên 72 phòng; luận án ghi dự án 70–80 phòng thêm này không bao giờ được làm.",
+   "trang": "189",
+   "link_trang": "https://theses.hal.science/tel-03477977/document#page=191",
+   "do_chac": "khá chắc"
+  },
+  {
+   "noi": "Grand Hôtel de Dalat (khách sạn gỗ Desanti)",
+   "nam": 1922,
+   "trich_goc": "La création de cet hôtel est due à l'initiative de M. Desanti qui en assure depuis le premier mars 1922 la gérance.",
+   "dien_giai": "Khách sạn gỗ 'Grand Hôtel de Dalat' (một dãy nhà gỗ tạm và vài nhà gạch nhỏ, 20 phòng nhỏ) do ông Desanti lập; từ 1/3/1922 ông nhận quản lý theo hợp đồng có trợ cấp 6.000 đồng/năm, giá trọn gói 5 đồng/ngày/người.",
+   "trang": "189",
+   "link_trang": "https://theses.hal.science/tel-03477977/document#page=191",
+   "do_chac": "khá chắc"
+  },
+  {
+   "noi": "Grand Hôtel de Dalat (khách sạn gỗ Desanti)",
+   "nam": 1922,
+   "trich_goc": "Cet hôtel est d'abord établi dans les chalets en bois, dans le terrain qui est affecté plus tard aux jardins du Langbian Palace.",
+   "dien_giai": "Khách sạn gỗ đầu tiên nằm trên khu đất về sau thành vườn của Langbian Palace — khớp với chuyện nó bị dỡ năm 1925 vì che tầm nhìn của Palace.",
+   "trang": "189",
+   "link_trang": "https://theses.hal.science/tel-03477977/document#page=191",
+   "do_chac": "khá chắc"
+  },
+  {
+   "noi": "Grand Hôtel de Dalat (khách sạn gỗ Desanti)",
+   "nam": 1925,
+   "trich_goc": "le grand hôtel de Dalat est destiné à devenir, à partir du premier juin 1925, une annexe du Langbian-Palace",
+   "dien_giai": "Hết hợp đồng Desanti, từ 1/6/1925 khách sạn gỗ được tính làm nhà phụ của Langbian Palace.",
+   "trang": "191",
+   "link_trang": "https://theses.hal.science/tel-03477977/document#page=193",
+   "do_chac": "khá chắc"
+  },
+  {
+   "noi": "Nhà Courrèges (đất sau thành Hôtel du Parc?)",
+   "nam": 1924,
+   "trich_goc": "Elle fait, en juillet 1924, l'acquisition du terrain et des immeubles Courrèges pour la somme de 55 000 $.",
+   "dien_giai": "Tháng 7/1924 chính quyền mua đất và nhà của ông Courrèges (vốn xây làm khách sạn) giá 55.000 đồng để làm 'khách sạn hạng nhì' 25 phòng; bản vẽ sửa nhà được Toàn quyền duyệt 18/3/1925. Luận án nghi đây là mầm của Hôtel du Parc nhưng nói rõ thiếu giấy tờ chứng minh.",
+   "trang": "197",
+   "link_trang": "https://theses.hal.science/tel-03477977/document#page=199",
+   "do_chac": "chắc về việc mua; 'thành Hôtel du Parc' là chưa chắc"
+  },
+  {
+   "noi": "Hôtel du Parc (Du Parc)",
+   "nam": 1931,
+   "trich_goc": "Seulement l'installation de l'eau chaude exigerait 22 000 $ et l'équipement complet de l'hôtel du Parc demanderait de 80 à 100 000 $",
+   "dien_giai": "Cuối 1931 khách sạn đã xây xong mà chưa mở vì Sở Tài chính không cấp tiền: riêng lắp nước nóng cần 22.000 đồng, sắm đủ đồ cần 80–100 nghìn đồng. Khách sạn mở năm 1934, do ông Féraudy (quản lý Palace) trông.",
+   "trang": "198",
+   "link_trang": "https://theses.hal.science/tel-03477977/document#page=200",
+   "do_chac": "khá chắc (biên bản Ủy ban Du lịch 10/12/1931)"
+  },
+  {
+   "noi": "Langbian Palace và Hôtel du Parc",
+   "nam": 1934,
+   "trich_goc": "La société fermière des hôtels du Langbian est une société anonyme, créée en 1934 au capital de 40 000 $.",
+   "dien_giai": "Công ty thuê khai thác hai khách sạn nhà nước (Palace và Du Parc) lập năm 1934, vốn 40.000 đồng, do Féraudy sáng lập và điều hành tới 1945.",
+   "trang": "199",
+   "link_trang": "https://theses.hal.science/tel-03477977/document#page=201",
+   "do_chac": "khá chắc"
+  },
+  {
+   "noi": "Các khách sạn Đà Lạt",
+   "nam": 1937,
+   "trich_goc": "À la fin des années trente, il existe à Dalat cinq hôtels offrant 154 chambres",
+   "dien_giai": "Cuối thập niên 1930 Đà Lạt có 5 khách sạn, 154 phòng (chú thích năm 1937: Langbian Palace 38, Du Parc 70, Grand Hôtel de Dalat 30, Hôtel d'Annam 12 — 'nơi giới thượng lưu người Việt tụ họp', Hôtel Mostini 4).",
+   "trang": "187",
+   "link_trang": "https://theses.hal.science/tel-03477977/document#page=189",
+   "do_chac": "khá chắc; 38+70+30+12+4 = 154 khớp"
+  },
+  {
+   "noi": "Biệt thự cho thuê ở Đà Lạt",
+   "nam": 1930,
+   "trich_goc": "C'est facile d'y trouver des villas à louer (de 80 à 200 $ par mois) en 1930.",
+   "dien_giai": "Năm 1930 thuê một biệt thự ở Đà Lạt giá 80–200 đồng/tháng.",
+   "trang": "187",
+   "link_trang": "https://theses.hal.science/tel-03477977/document#page=189",
+   "do_chac": "chưa chắc (chú thích không ghi nguồn riêng; có lẽ theo sách hướng dẫn Bon 1930)"
+  },
+  {
+   "noi": "Ga Đà Lạt",
+   "nam": 1938,
+   "trich_goc": "Même la gare de Dalat offre au premier étage des chambres aux européens.",
+   "dien_giai": "Ngoài khách sạn, ga Đà Lạt còn có phòng ngủ cho khách Âu ở tầng trên; tầng trệt có phòng chờ tách riêng cho người bản xứ và người Âu, nhà ở trưởng ga, quầy vé.",
+   "trang": "187",
+   "link_trang": "https://theses.hal.science/tel-03477977/document#page=189",
+   "do_chac": "khá chắc"
+  },
+  {
+   "noi": "Đường Sài Gòn – Đà Lạt qua Blao (QL20)",
+   "nam": 1933,
+   "trich_goc": "Une route directe construite en 1933 relie Saïgon à Dalat, par le col de Blao",
+   "dien_giai": "Năm 1933 có đường thẳng Sài Gòn – Đà Lạt qua đèo Bảo Lộc; tới cuối thập niên 1930 đi đường này 305 km, mất 5 giờ (đi đường ven biển qua Phan Thiết 380 km, 8 giờ).",
+   "trang": "185",
+   "link_trang": "https://theses.hal.science/tel-03477977/document#page=187",
+   "do_chac": "khá chắc"
+  },
+  {
+   "noi": "Tàu Sài Gòn – Đà Lạt",
+   "nam": 1937,
+   "trich_goc": "un train Saïgon-Dalat est en service quotidien depuis 1937.",
+   "dien_giai": "Từ 1937 có chuyến tàu Sài Gòn – Đà Lạt chạy hằng ngày, có toa giường nằm, tàu rời Sài Gòn mỗi tối.",
+   "trang": "185",
+   "link_trang": "https://theses.hal.science/tel-03477977/document#page=187",
+   "do_chac": "khá chắc"
+  },
+  {
+   "noi": "Tàu đêm Sài Gòn – Ma Lâm – Đà Lạt",
+   "nam": 1920,
+   "trich_goc": "Des trains de nuit, munis des couchettes confortables, partent en 1920 de Saïgon vers 22 heures. Ils correspondent au départ des autos à Malam à 4 heures et arriver à Dalat vers midi.",
+   "dien_giai": "Khoảng 1920, đi Đà Lạt bằng tàu đêm rời Sài Gòn lúc 22 giờ, xuống Ma Lâm 4 giờ sáng đổi sang ô tô, trưa tới Đà Lạt.",
+   "trang": "185",
+   "link_trang": "https://theses.hal.science/tel-03477977/document#page=187",
+   "do_chac": "chưa chắc — chú thích không ghi nguồn"
+  },
+  {
+   "noi": "Đường sắt Tháp Chàm – Đà Lạt",
+   "nam": 1931,
+   "trich_goc": "Ligne de Tour Cham à Dalat initialement de 61 km en 1931, puis 87km desservant le magnifique plateau du Langbia",
+   "dien_giai": "Bảng giờ tàu thời ấy ghi tuyến Tháp Chàm – Đà Lạt dài 61 km năm 1931 (lúc chưa tới Đà Lạt), rồi 87 km khi chạy suốt.",
+   "trang": "270",
+   "link_trang": "https://theses.hal.science/tel-03477977/document#page=272",
+   "do_chac": "khá chắc; chiều dài 84–87 km tùy nguồn"
+  },
+  {
+   "noi": "Phòng du lịch Đà Lạt (Syndicat d'initiative)",
+   "nam": 1935,
+   "trich_goc": "Le syndicat d'initiative de Dalat est fondé, sous l'impulsion de son résident-maire, M. Auger, en 1935",
+   "dien_giai": "Hội khuyến du lịch Đà Lạt lập năm 1935 do Thị trưởng Auger thúc đẩy (Glimpses 1938 ghi mở 1936); hơn 80 hội viên, có phòng hỏi đáp, in sách ảnh giới thiệu Đà Lạt bằng tiếng Pháp, Anh và Hà Lan phát khắp Viễn Đông.",
+   "trang": "95",
+   "link_trang": "https://theses.hal.science/tel-03477977/document#page=97",
+   "do_chac": "khá chắc (thư của chủ tịch hội gửi Khâm sứ, 2/6/1937)"
+  },
+  {
+   "noi": "Đà Lạt (khách nghỉ mát đầu tiên)",
+   "nam": 1915,
+   "trich_goc": "Le premier afflux d'européens en villégiature a lieu en 1915 à Dalat car la guerre les immobilise en Indochine.",
+   "dien_giai": "Đợt người Âu lên nghỉ mát đông đầu tiên là năm 1915, vì chiến tranh ở châu Âu khiến họ không về Pháp được.",
+   "trang": "186",
+   "link_trang": "https://theses.hal.science/tel-03477977/document#page=188",
+   "do_chac": "khá chắc (nhiều nguồn cùng ý)"
+  },
+  {
+   "noi": "Cao nguyên Lang Biang (săn bắn)",
+   "nam": 1917,
+   "trich_goc": "le gouverneur général de l'Indochine est amené à signer le 23 févier 1917 un arrêté règlementant la chasse dans la province de Langbian.",
+   "dien_giai": "Năm 1916 Toàn quyền Philippines lên Đà Lạt đi săn; ngày 23/2/1917 Toàn quyền Đông Dương ký nghị định quy định săn bắn ở tỉnh Lang Biang (phạt tới 100 quan và 15 ngày tù).",
+   "trang": "339",
+   "link_trang": "https://theses.hal.science/tel-03477977/document#page=341",
+   "do_chac": "khá chắc; 'févier' là lỗi gõ của luận án"
+  },
+  {
+   "noi": "Ga Đà Lạt (điểm xuất phát đi săn)",
+   "nam": 1938,
+   "trich_goc": "Dalat étant le point de départ des safaris, l'expédition des colis et bagages doit être faite pour Dalat et plusieurs jours à l'avance. On les expédie toujours à la gare de Dalat",
+   "dien_giai": "Đà Lạt là nơi khởi hành các chuyến săn lớn; đồ cắm trại, lương thực phải gửi trước nhiều ngày tới ga Đà Lạt.",
+   "trang": "357",
+   "link_trang": "https://theses.hal.science/tel-03477977/document#page=359",
+   "do_chac": "khá chắc (theo sách hướng dẫn săn Bouvard – Millet)"
+  },
+  {
+   "noi": "Đà Lạt (khách Philippines)",
+   "nam": 1936,
+   "trich_goc": "pour des voyageuses étudiantes philippines de l'alliance français à Manille en avril et mai 1936 (22 jours en Annam, dont 18 à Dalat et 3 à Hué",
+   "dien_giai": "Tháng 4–5/1936 một đoàn nữ sinh viên Philippines (Alliance française Manila) du lịch Đông Dương 36 ngày, trong đó 18 ngày ở Đà Lạt.",
+   "trang": "372",
+   "link_trang": "https://theses.hal.science/tel-03477977/document#page=374",
+   "do_chac": "khá chắc"
+  },
+  {
+   "noi": "Langbian Palace (Dalat Palace)",
+   "nam": 1928,
+   "trich_goc": "Elle se réunit tous les mois depuis juin 1928",
+   "dien_giai": "Ủy ban kiểm soát Langbian Palace (Chánh tỉnh, một bác sĩ, một kỹ sư) họp mỗi tháng từ 6/1928 để kiểm nhân viên, giá cả; phạt nhà thầu 1–20 đồng mỗi lỗi.",
+   "trang": "193",
+   "link_trang": "https://theses.hal.science/tel-03477977/document#page=195",
+   "do_chac": "khá chắc"
+  },
+  {
+   "noi": "Langbian Palace và Hôtel du Parc",
+   "nam": 1945,
+   "trich_goc": "Palace jusqu'à sa mort en 1945.",
+   "dien_giai": "Ông Féraudy (gốc quản lý khách sạn Continental Sài Gòn) trông Langbian Palace từ 1925 và Du Parc từ 1934 cho tới khi mất năm 1945; thời khủng hoảng ông chịu giảm nửa lương, nhân viên giảm 20%.",
+   "trang": "194",
+   "link_trang": "https://theses.hal.science/tel-03477977/document#page=196",
+   "do_chac": "khá chắc"
+  }
+ ]
+}

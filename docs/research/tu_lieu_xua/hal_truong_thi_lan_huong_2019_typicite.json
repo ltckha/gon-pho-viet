@@ -1,0 +1,283 @@
+{
+ "tai_lieu": {
+  "ten": "Trương Thị Lan Hương, « Quelle place pour la typicité locale et l'authenticité dans l'expérience touristique : le cas de Dalat, station de montagne au Vietnam » (luận án tiến sĩ, Université d'Angers, 2019; HAL tel-02526288)",
+  "tac_gia": "Trương Thị Lan Hương",
+  "nam": 2019,
+  "link": "https://theses.hal.science/tel-02526288/document",
+  "ban_quyen": "Luận án để mở trên HAL, đọc tự do; tác giả giữ bản quyền — chỉ trích ngắn.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Trang = số trang in (= trang PDF − 3). Phần lịch sử (tr. 172–204) tổng hợp lại Jennings (bản dịch 2013), Trần Sĩ Thứ 'Địa chí Đà Lạt' 2008, Bourdeaux 2015, Tessier 2013 — nguồn hạng hai, nhiều chỗ chưa chắc; có lỗi gõ (\"21 juin 1983\" thay 1893, \"1019-1945\"). Bỏ các đoạn chính trị, quân sự 1945–1975."
+ },
+ "du_kien": [
+  {
+   "noi": "Đà Lạt (ngôi nhà dài 52 m)",
+   "nam": 1906,
+   "trich_goc": "quatre villas en bois et deux entrepôts ainsi qu'une bâtisse de cinquante-deux mètres de long pouvant servir",
+   "dien_giai": "Những năm đầu (1901–1906) dựng 4 nhà gỗ, 2 nhà kho và một dãy nhà dài 52 m dùng làm khách sạn được.",
+   "trang": "177",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=180",
+   "do_chac": "chưa chắc về năm chính xác"
+  },
+  {
+   "noi": "Khách sạn Sala / Desanti / Hôtel du Lac",
+   "nam": 1907,
+   "trich_goc": "En 1907, le premier hôtel de Dalat est construit pour répondre aux besoins des touristes. L'hôtel s'appelait à l'origine Sala, puis est devenu Hôtel Desanti.",
+   "dien_giai": "Luận án ghi khách sạn đầu tiên dựng năm 1907, ban đầu tên Sala, rồi là Hôtel Desanti, đến khi Hồ Lớn xong năm 1919 thì đổi tên Hôtel du Lac — gồm nhiều nhà nhỏ mái rộng rải trong vườn hoa cạnh hồ.",
+   "trang": "178",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=181",
+   "do_chac": "chưa chắc (dẫn Địa chí 2008); Nguyễn Thị Thanh Nga 2019 cũng ghi sala 1907 = Hôtel du Lac = Desanti"
+  },
+  {
+   "noi": "Đồ án Champoudry",
+   "nam": 1906,
+   "trich_goc": "Ce plan définissait une ségrégation entre des zones militaire (la partie nord du plateau jusqu'au mont Langbian) et civile (partie sud du plateau)",
+   "dien_giai": "Năm 1906 Champoudry, Thị trưởng đầu tiên, vẽ bản đồ chung Đà Lạt kèm đồ án chỉnh trang: khu quân sự phía bắc tới núi Lang Biang, khu dân sự phía nam; tách khu Âu và khu người bản xứ; có chỗ cho ga, chợ, bưu điện, khách sạn–casino, lò sát sinh, các tòa sứ.",
+   "trang": "178",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=181",
+   "do_chac": "khá chắc (bản vẽ in trong Tessier 2013, tr. 55)"
+  },
+  {
+   "noi": "Hãng xe Lang Biang (SACL)",
+   "nam": 1915,
+   "trich_goc": "la société automobile de Langbian (SACL) sous l'autorité de l'Administration du chemin de fer du Sud a commencé à amener les touristes à Dalat",
+   "dien_giai": "Từ 1915 Hãng ô tô Lang Biang (SACL, thuộc Sở Hỏa xa phía Nam) chở khách lên Đà Lạt — dịch vụ du lịch đầu tiên; chừng 50 nhà gỗ được dựng gấp cho khách.",
+   "trang": "180",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=183",
+   "do_chac": "chưa chắc (con số 50 nhà lệch với 'một chục nhà gỗ năm 1918' ở trang sau)"
+  },
+  {
+   "noi": "Đồ án O'Neill",
+   "nam": 1919,
+   "trich_goc": "En 1919, Jean O'Neill propose un plan de la ville avec trois zones principales",
+   "dien_giai": "Năm 1919 đồ án của O'Neill thu nhỏ khu quân sự, dời về tây bắc và đông nam; thêm khu công sở và một khu 'làng An Nam' cho người Việt. Bản đồ 1919 ghi các nhà: chalet Champoudry, chalet Elorien, 'Sala', khách sạn đang xây, bưu điện, sở Lâm nghiệp.",
+   "trang": "181",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=184",
+   "do_chac": "khá chắc (bản đồ in trong Tessier 2013, tr. 68)"
+  },
+  {
+   "noi": "Nhà máy điện Đà Lạt",
+   "nam": 1919,
+   "trich_goc": "La première centrale électrique est créée en 1919 pour fournir de l'électricité au centre-ville.",
+   "dien_giai": "Nhà máy điện đầu tiên của Đà Lạt lập năm 1919 (Nguyễn Thị Thanh Nga 2019 ghi 1918).",
+   "trang": "181",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=184",
+   "do_chac": "chưa chắc — hai luận án lệch một năm"
+  },
+  {
+   "noi": "Langbian Palace (Dalat Palace)",
+   "nam": 1922,
+   "trich_goc": "L'Hôtel Langbian Palace est inauguré en 1922 avec 30 chambres luxueuses dont le prix varie de 13 à 22 dongs",
+   "dien_giai": "Luận án ghi Palace khánh thành 1922, 30 phòng, giá 13–22 đồng/đêm.",
+   "trang": "183",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=186",
+   "do_chac": "chưa chắc — báo đương thời ghi khánh thành cuối mùa 1921, mở lại 1/2/1923"
+  },
+  {
+   "noi": "Hội du lịch Đà Lạt",
+   "nam": 1935,
+   "trich_goc": "La compagnie du tourisme de Dalat est créée en 1935 avec 80 membres",
+   "dien_giai": "Năm 1935 lập hội du lịch Đà Lạt, 80 hội viên, in sách giới thiệu ba thứ tiếng (Anh, Pháp, Hà Lan).",
+   "trang": "186",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=189",
+   "do_chac": "khá chắc (khớp Nguyễn Thị Thanh Nga 2019)"
+  },
+  {
+   "noi": "Ga Đà Lạt",
+   "nam": 1938,
+   "trich_goc": "La mise en service de la gare de Dalat en 1938 facilitant le trajet de Hanoi à Dalat en 48 heures",
+   "dien_giai": "Ga Đà Lạt chạy từ 1938; đi tàu Hà Nội – Đà Lạt mất 48 giờ; mùa đông khách phải đặt phòng trước vài tháng.",
+   "trang": "186",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=189",
+   "do_chac": "khá chắc"
+  },
+  {
+   "noi": "Đà Lạt (khách du lịch 1933–1938)",
+   "nam": 1938,
+   "trich_goc": "Étrangers 55 190 280 210 695",
+   "dien_giai": "Bảng khách lên Đà Lạt (theo Jennings): người nước ngoài 55 (1933–34) → 695 (1937–38); người Đông Dương 460 → 3.080; người Pháp 650 → 1.170.",
+   "trang": "187",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=190",
+   "do_chac": "khá chắc (số của Jennings)"
+  },
+  {
+   "noi": "Sân golf Đà Lạt",
+   "nam": 1937,
+   "trich_goc": "club nautique, terrain de golf de dix-huit trous, un terrain de football",
+   "dien_giai": "Cuối thập niên 1930 Đà Lạt có sân tennis, đường xe đạp, chỗ cưỡi ngựa, câu lạc bộ thuyền, sân golf 18 lỗ, sân bóng đá.",
+   "trang": "187",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=190",
+   "do_chac": "chưa chắc về số lỗ golf thời đó"
+  },
+  {
+   "noi": "Đà Lạt (dân số 1923–1944)",
+   "nam": 1944,
+   "trich_goc": "passant de 1.500 habitants en 1923 à 5.500 habitants en 1930",
+   "dien_giai": "Dân Đà Lạt: 1.500 (1923), 2.400 (1925), 5.500 (1935 theo bảng; câu chữ ghi 1930), 11.500 (1939, có 600 người Pháp), 25.500 (1944).",
+   "trang": "189",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=192",
+   "do_chac": "chưa chắc — chữ và bảng lệch năm (1930/1935); theo Địa chí 2008"
+  },
+  {
+   "noi": "Biệt thự Đà Lạt (số lượng)",
+   "nam": 1945,
+   "trich_goc": "1935 1936 1937 1938 1939 1940 1942 1943 1945",
+   "dien_giai": "Bảng số biệt thự: 272 (1935), 327 (1936), 378 (1937), 398 (1938), 427 (1939), 550 (1940), 730 (1942), 810 (1943), 1.000 (1945).",
+   "trang": "189",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=192",
+   "do_chac": "chưa chắc (theo Bourdeaux 2015, Địa chí 2008); lệch số của Berjoan 1944"
+  },
+  {
+   "noi": "Đèo Dran (cà phê)",
+   "nam": 1930,
+   "trich_goc": "ou encore le café bourbon sur la route de Dalat à Don Duong à travers le col Dran",
+   "dien_giai": "Thời Pháp khách đi chơi ghé các trại ven đô mua xà lách, dâu tây, và cà phê bourbon dọc đường Đà Lạt – Đơn Dương qua đèo Dran; sách hướng dẫn săn đầu tiên về Lang Biang in năm 1912.",
+   "trang": "191",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=194",
+   "do_chac": "chưa chắc"
+  },
+  {
+   "noi": "Sân bay Liên Khương",
+   "nam": 1948,
+   "trich_goc": "Entre 1947 et 1948, l'aéroport de Lien Khuong a été construit en deuxième phase pour ouvrir des voies aériennes vers Saigon et Hanoi",
+   "dien_giai": "1947–1948 xây đợt hai sân bay Liên Khương, mở đường bay đi Sài Gòn, Hà Nội (trang trước ghi sân bay mở 1933).",
+   "trang": "192",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=195",
+   "do_chac": "chưa chắc"
+  },
+  {
+   "noi": "Đà Lạt ('thành phố mộng mơ')",
+   "nam": 1950,
+   "trich_goc": "Le nom « ville des rêves » a été attribué à Dalat en 1950",
+   "dien_giai": "Tên gọi 'thành phố mộng mơ' có từ năm 1950 (theo Tessier 2013); thời ấy thác Prenn, Thung lũng Tình Yêu được mở đường cho khách.",
+   "trang": "194",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=197",
+   "do_chac": "chưa chắc"
+  },
+  {
+   "noi": "Đường Nguyễn Du, Quang Trung, Nguyễn Đình Chiểu, Lữ Gia, Trần Bình Trọng",
+   "nam": 1960,
+   "trich_goc": "plusieurs villas construites par les fonctionnaires et les généraux de Saigon dans les rues de Nguyen Du, Quang Trung, Nguyen Dinh Chieu, Lu Gia et Tran Binh Trong.",
+   "dien_giai": "Thời 1955–1975 nhiều biệt thự của quan chức Sài Gòn mọc trên các đường Nguyễn Du, Quang Trung, Nguyễn Đình Chiểu, Lữ Gia, Trần Bình Trọng; cùng thời xây, mở rộng chợ Đà Lạt, đường quanh hồ Xuân Hương, khách sạn Mộng Đẹp, Ngọc Lan, Duy Tân.",
+   "trang": "195",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=198",
+   "do_chac": "chưa chắc"
+  },
+  {
+   "noi": "Chùa Đà Lạt (Linh Sơn, Linh Quang, Linh Phong, Chùa Tàu)",
+   "nam": 1975,
+   "trich_goc": "qui comptait en 1975 plus de 40 pagodes, dont la pagode Linh Son, la pagode Linh Quang, la pagode du moine Linh Phong, le temple Thien Vuong Co Sat (également appelé Chua Tau)",
+   "dien_giai": "Năm 1975 Đà Lạt có hơn 40 ngôi chùa, nổi tiếng có Linh Sơn, Linh Quang, Linh Phong, Thiên Vương Cổ Sát (Chùa Tàu).",
+   "trang": "195",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=198",
+   "do_chac": "chưa chắc"
+  },
+  {
+   "noi": "Đà Lạt (khách du lịch 1971–1972)",
+   "nam": 1972,
+   "trich_goc": "on dénombre ainsi 41.794 touristes en décembre 1971 et 45.733 touristes en mars 1972",
+   "dien_giai": "Tháng 12/1971 có 41.794 khách lên Đà Lạt, tháng 3/1972 có 45.733 khách (theo Jennings).",
+   "trang": "196",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=199",
+   "do_chac": "khá chắc (số của Jennings)"
+  },
+  {
+   "noi": "Hồ Đa Thiện, hồ Chiến Thắng, hồ Xuân Hương, hồ Tuyền Lâm",
+   "nam": 1984,
+   "trich_goc": "de Barrage de Da Thien I (1977), le Lac Chien Thang (1981), Lac Xuan Huong (1983-1984) et le Lac Tuyen Lam (1984)",
+   "dien_giai": "Sau 1975, để tưới rau, làm hoặc sửa các hồ: đập Đa Thiện I (1977), hồ Chiến Thắng (1981), hồ Xuân Hương (1983–1984), hồ Tuyền Lâm (1984).",
+   "trang": "198",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=201",
+   "do_chac": "chưa chắc (theo Địa chí 2008)"
+  },
+  {
+   "noi": "Khách sạn Đông Tháp, Hải Sơn",
+   "nam": 1990,
+   "trich_goc": "De nouveaux hôtels comme l'hôtel Dong Thap et l'hôtel Hai Son ont été construits.",
+   "dien_giai": "Cuối thập niên 1980 – đầu 1990 xây các khách sạn mới Đông Tháp, Hải Sơn; thác Datanla, hồ Tuyền Lâm, Thung lũng Tình Yêu, thác Cam Ly được sửa sang; năm 1992 Đà Lạt đón 261.305 khách.",
+   "trang": "200",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=203",
+   "do_chac": "chưa chắc về năm xây"
+  },
+  {
+   "noi": "Dinh I",
+   "nam": 1949,
+   "trich_goc": "Le Palais 1 (Dinh I) a été construit dans les années 1920 avec le style architectural néoclassique européen par Robert Clément Bourgery, un millionnaire français, puis vendu au roi Bao Dai en 1949.",
+   "dien_giai": "Luận án ghi Dinh I xây thập niên 1920 cho triệu phú Bourgery, bán cho Bảo Đại năm 1949, năm 1959 thành dinh của Tổng thống Diệm.",
+   "trang": "229",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=232",
+   "do_chac": "chưa chắc — năm 'thập niên 1920' sai với báo 1931–1942 (ec_dinh_1) và chuyện dinh-1"
+  },
+  {
+   "noi": "Dinh II (dinh Toàn quyền)",
+   "nam": 1937,
+   "trich_goc": "Dinh II, le Palais d'été du Gouverneur Jean Decoux a été construit de 1933 à 1937 sur une superficie de 26 ha.",
+   "dien_giai": "Dinh II xây 1933–1937 trên 26 ha, 25 phòng, trên đồi thông cạnh đường Trần Hưng Đạo nhìn xuống hồ Xuân Hương; sau 1975 là nhà khách của tỉnh.",
+   "trang": "229",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=232",
+   "do_chac": "khá chắc (khớp chuyện the1963-25-dinh-2); gọi 'dinh của Decoux' là không đúng năm — Decoux tới 1940"
+  },
+  {
+   "noi": "Biệt thự Đà Lạt (còn lại)",
+   "nam": 2019,
+   "trich_goc": "Avant 1975, Dalat possédait environ 1500 villas de différents styles architecturaux, mais il ne reste plus aujourd'hui qu'à peu près 300 villas",
+   "dien_giai": "Trước 1975 có khoảng 1.500 biệt thự; nay còn chừng 300, tập trung các đường Trần Hưng Đạo, Hùng Vương, Lê Lai, Cô Giang, Hoàng Diệu.",
+   "trang": "233",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=236",
+   "do_chac": "chưa chắc — số ước"
+  },
+  {
+   "noi": "Trung tâm Lưu trữ quốc gia IV (mộc bản triều Nguyễn)",
+   "nam": 2009,
+   "trich_goc": "conserve aussi plus de 32000 des 34555 tablettes de bois de la Dynastie des Nguyen",
+   "dien_giai": "Trung tâm Lưu trữ quốc gia IV ở Đà Lạt giữ hơn 32.000 trong số 34.555 tấm mộc bản triều Nguyễn, được UNESCO ghi vào Di sản tư liệu thế giới năm 2009.",
+   "trang": "236",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=239",
+   "do_chac": "khá chắc"
+  },
+  {
+   "noi": "Đà Lạt (số báo L'Asie nouvelle illustrée)",
+   "nam": 1937,
+   "trich_goc": "Le journal L'Asie nouvelle illustrée a réservé son n°56 sur Dalat.",
+   "dien_giai": "Năm 1937 có đợt quảng bá Đà Lạt trên báo Pháp và Đông Dương; tạp chí L'Asie nouvelle illustrée dành trọn số 56 cho Đà Lạt (nơi nghỉ mát, thể thao, săn bắn, trung tâm học đường).",
+   "trang": "187",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=190",
+   "do_chac": "khá chắc"
+  },
+  {
+   "noi": "Rừng thông quanh Đà Lạt",
+   "nam": 1977,
+   "trich_goc": "La ville a également interdit l'accès à 42.000 hectares de pinède afin de préserver la beauté du paysage et l'atmosphère de Dalat.",
+   "dien_giai": "Khoảng 1977 thành phố cấm vào 42.000 ha rừng thông để giữ cảnh quan.",
+   "trang": "198",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=201",
+   "do_chac": "chưa chắc (theo Địa chí 2008; năm theo đoạn văn)"
+  },
+  {
+   "noi": "Công ty Du lịch Lâm Đồng",
+   "nam": 1976,
+   "trich_goc": "La société de tourisme Lam Dong a été créée en 1976, en utilisant des installations préexistantes",
+   "dien_giai": "Công ty Du lịch Lâm Đồng lập năm 1976, dùng lại khách sạn, cơ sở có sẵn; khách nước ngoài khi ấy chủ yếu là đoàn Liên Xô, Đông Âu.",
+   "trang": "198",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=201",
+   "do_chac": "khá chắc"
+  },
+  {
+   "noi": "Quy hoạch Đà Lạt 1994 ('thành phố trong rừng')",
+   "nam": 1994,
+   "trich_goc": "En 1994, le Premier Ministre approuve le plan directeur de la ville de Dalat et ses environs à l'horizon de 2010 (décision n° 620/TTg du 27 octobre 1994)",
+   "dien_giai": "Quyết định 620/TTg ngày 27/10/1994 duyệt quy hoạch chung Đà Lạt tới 2010, theo ý 'thành phố trong rừng – rừng trong thành phố', sơ đồ như bàn tay xòe.",
+   "trang": "201",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=204",
+   "do_chac": "khá chắc"
+  },
+  {
+   "noi": "Đại học Đà Lạt; Giáo hoàng Học viện; Trung tâm Nguyên tử",
+   "nam": 1958,
+   "trich_goc": "Université de Dalat (1957) ; Académie du Pape, Centre de recherche atomique",
+   "dien_giai": "Sau 1957–1958 Đà Lạt có Viện Đại học Đà Lạt (1957), Giáo hoàng Học viện, Trung tâm Nguyên tử, chi nhánh Văn khố, Thư viện Đà Lạt (1958), Hội Việt Mỹ (1963); thành phố có 24 trường trung học và trường nghề.",
+   "trang": "193",
+   "link_trang": "https://theses.hal.science/tel-02526288/document#page=196",
+   "do_chac": "chưa chắc về năm từng nơi (theo Địa chí 2008)"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "tai_lieu": {
+  "ten": "Tạp chí Khoa học Đại học Đà Lạt: (a) Trần Thị Hiền, « Ảnh hưởng của điều kiện tự nhiên đến sự hình thành phong cách người Đà Lạt » (t. 10, s. 1, 2020, tr. 143–155); (b) Võ Thị Thùy Dung, Nguyễn Thanh Hoài, Lê Thị Thanh Đàm, « An assembled sketch of place names in Lac Duong District, Lam Dong Province » (t. 14, s. 4, 2024, tr. 77–88)",
+  "tac_gia": "Trần Thị Hiền; Võ Thị Thùy Dung và cộng sự",
+  "nam": 2024,
+  "link": "https://tckh.dlu.edu.vn/index.php/tckhdhdl/article/download/713/328 · https://tckh.dlu.edu.vn/index.php/tckhdhdl/article/download/1340/587",
+  "ban_quyen": "Tạp chí truy cập mở (OJS, CC BY-NC); tác giả giữ bản quyền — chỉ trích ngắn.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Trang = số trang in của tạp chí. Trang tckh.dlu.edu.vn chỉ gửi chứng chỉ máy chủ, thiếu chứng chỉ trung gian Sectigo nên lần trước 'không kết nối được'; 04/12 tải thêm chứng chỉ trung gian công khai của Sectigo vào bộ CA riêng (vẫn kiểm chứng chỉ đầy đủ) thì đọc được. Hai bài phần lớn nói chung, ít dữ kiện nơi chốn có năm."
+ },
+ "du_kien": [
+  {
+   "noi": "Đồ án Pineau",
+   "nam": 1933,
+   "trich_goc": "Pineau luôn đề cao nguyên tắc “bảo vệ vẻ đẹp tự nhiên, duy trì các danh lam thắng cảnh của Đà Lạt, mở rộng hồ nhân tạo với kiểu thành phố vây quanh hồ",
+   "dien_giai": "Đồ án Pineau 1933 đặt nguyên tắc giữ cảnh tự nhiên, mở rộng hồ nhân tạo, thành phố vây quanh hồ, nhiều vườn hoa; các đồ án Hébrard 1923, Pineau 1933, Mondet 1940, Lagisquet 1943 đều không làm trục đường thẳng xuyên tâm, nhà thưa, thấp, nấp dưới tán cây.",
+   "trang": "(a) tr. 147",
+   "link_trang": "https://tckh.dlu.edu.vn/index.php/tckhdhdl/article/download/713/328",
+   "do_chac": "khá chắc (bài dẫn Nguyễn 2018, tr. 199)"
+  },
+  {
+   "noi": "Xóm thợ người Việt ở Đà Lạt",
+   "nam": 1930,
+   "trich_goc": "từ đầu thập niên 1930, người Việt từ nhiều vùng đất nước đã đến Ðà Lạt để làm công nhân cầu đường, xây dựng nhà cửa và đồn điền của các chủ thầu Pháp",
+   "dien_giai": "Từ đầu thập niên 1930 người Việt nhiều miền lên Đà Lạt làm thợ cầu đường, xây nhà, làm đồn điền cho nhà thầu Pháp, rồi lập xóm làng.",
+   "trang": "(a) tr. 147",
+   "link_trang": "https://tckh.dlu.edu.vn/index.php/tckhdhdl/article/download/713/328",
+   "do_chac": "chưa chắc về mốc — báo 1925 đã ghi khoảng 4.000 người Việt (README)"
+  },
+  {
+   "noi": "Huyện Lạc Dương (địa danh)",
+   "nam": 1975,
+   "trich_goc": "It was only after 1975, with the establishment of Lac Duong District, that the current administrative",
+   "dien_giai": "Trước 1975 người Cơ Ho ở Lạc Dương sống theo bon (buôn), địa danh phần lớn mang chữ 'bon'; chỉ sau 1975, khi lập huyện Lạc Dương, mới có hệ thống xã, thôn như nay (nay thuộc phường Lang Biang – Đà Lạt từ 1/7/2025).",
+   "trang": "(b) tr. 81",
+   "link_trang": "https://tckh.dlu.edu.vn/index.php/tckhdhdl/article/download/1340/587",
+   "do_chac": "khá chắc"
+  },
+  {
+   "noi": "Núi Lang Biang (tên gọi)",
+   "nam": 2024,
+   "trich_goc": "Langbiang (also known as Lơmbiêng or M’Biêng) is also used to refer to the Langbiang Biosphere Reserve.",
+   "dien_giai": "Lang Biang còn gọi Lơmbiêng hay M'Biêng, là gốc của tên 'Lâm Viên'; nhóm nghiên cứu ghi một bản truyền thuyết trong đó K'Lang là cô gái, K'Biang là chàng trai (ngược với bản phổ biến).",
+   "trang": "(b) tr. 83",
+   "link_trang": "https://tckh.dlu.edu.vn/index.php/tckhdhdl/article/download/1340/587",
+   "do_chac": "khá chắc (điền dã 2023); truyền thuyết là truyện dân gian, không phải sử"
+  },
+  {
+   "noi": "Núi Bidoup và Núi Bà (tên gọi)",
+   "nam": 2024,
+   "trich_goc": "In the story of Bidoup and Núi Bà, Bidoup and Núi Bà were once a",
+   "dien_giai": "Người Cơ Ho kể Bidoup và Núi Bà vốn là cháu gái và dì; bản khác kể Bidoup bị Lang Biang tát nằm xuống nên thấp hơn — các chuyện đều giải thích vì sao Bidoup thấp hơn Lang Biang.",
+   "trang": "(b) tr. 83",
+   "link_trang": "https://tckh.dlu.edu.vn/index.php/tckhdhdl/article/download/1340/587",
+   "do_chac": "truyền thuyết (ghi theo điền dã 2023)"
+  }
+ ]
+}

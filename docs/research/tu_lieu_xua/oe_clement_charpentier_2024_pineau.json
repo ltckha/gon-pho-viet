@@ -1,0 +1,58 @@
+{
+ "tai_lieu": {
+  "ten": "Sophie Clément-Charpentier, « Louis-Georges Pineau, un architecte urbaniste en Indochine dans les années 1930-40, de la pratique au discours », trong sách *Lire la ville, éclairer la métropolisation depuis l'Asie du Sud-Est* (IRASEC, 2024)",
+  "tac_gia": "Sophie Clément-Charpentier",
+  "nam": 2024,
+  "link": "https://books.openedition.org/irasec/9931",
+  "ban_quyen": "OpenEdition Books (giấy phép OpenEdition Books), đọc tự do trên web; còn bản quyền — chỉ trích ngắn.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Thay cho đồ án Pineau trên Gallica (bị chặn). Tác giả dựa trên Fonds Pineau (Cité de l'architecture, Paris). Trang = số đoạn (§)."
+ },
+ "du_kien": [
+  {
+   "noi": "Đồ án Pineau",
+   "nam": 1932,
+   "trich_goc": "L'un des premiers plans réalisés par Pineau, datant de 1932, est celui de Dalat où on lui a demandé de reprendre le plan d'Hébrard, en en réduisant les ambitions.",
+   "dien_giai": "Đồ án Đà Lạt năm 1932 là một trong những đồ án đầu tiên của Pineau: người ta giao ông làm lại đồ án Hébrard nhưng thu nhỏ tham vọng. Ông viết bài về Đà Lạt cho hội nghị CIAM Athens 1933 (bạn ông là Van Eesteren đọc thay) và đăng một bài năm 1937.",
+   "trang": "§26",
+   "link_trang": "https://books.openedition.org/irasec/9931",
+   "do_chac": "chắc (theo hồ sơ Pineau)"
+  },
+  {
+   "noi": "Hồ Xuân Hương",
+   "nam": 1932,
+   "trich_goc": "la digue séparant les deux lacs du centre ayant été rompue par une tornade, il prend la décision de créer un seul grand lac",
+   "dien_giai": "Con đê ngăn hai hồ ở trung tâm bị một trận lốc làm vỡ, Pineau quyết định làm thành một hồ lớn duy nhất — tức hồ Xuân Hương như nay.",
+   "trang": "§26",
+   "link_trang": "https://books.openedition.org/irasec/9931",
+   "do_chac": "chưa chắc ai quyết — kho đã có lời thị trưởng Darles (ec_tram_nghi_mat_da_lat_1917_1954, bão 4/5/1932) tự nhận là người gộp hai hồ; bài này (theo hồ sơ Pineau) ghi Pineau quyết. Có thể Darles quyết, Pineau vẽ."
+  },
+  {
+   "noi": "Chợ Đà Lạt (chợ cũ)",
+   "nam": 1933,
+   "trich_goc": "il réorganise ensuite le marché en construisant un long bâtiment en béton, et aménage un jardin public dans la zone située entre la gare et le centre",
+   "dien_giai": "Pineau sắp lại chợ bằng một dãy nhà dài bê tông (chợ cũ xây lại 1934–1935) và làm vườn hoa công cộng ở khoảng giữa ga và trung tâm.",
+   "trang": "§26",
+   "link_trang": "https://books.openedition.org/irasec/9931",
+   "do_chac": "khá chắc; năm chợ xây xong không ghi trong bài"
+  },
+  {
+   "noi": "Bờ nam hồ Xuân Hương",
+   "nam": 1933,
+   "trich_goc": "il condamne l'urbanisation qui avait été prévue sur la rive sud de ce lac, laquelle en aurait gâché la vue, et ordonne des plantations de résineux",
+   "dien_giai": "Pineau bỏ việc chia lô xây nhà ở bờ nam hồ (đã có trong kế hoạch trước) vì sẽ phá cảnh, và cho trồng thông để giữ vẻ rừng.",
+   "trang": "§26",
+   "link_trang": "https://books.openedition.org/irasec/9931",
+   "do_chac": "khá chắc"
+  },
+  {
+   "noi": "Vùng phía bắc Đà Lạt (hướng Lang Biang)",
+   "nam": 1933,
+   "trich_goc": "il décrète zone non aedificandi toute la partie au nord de Dalat, et prévoit au-delà un vaste parc naturel",
+   "dien_giai": "Pineau cấm xây cả vùng phía bắc Đà Lạt và dự tính xa hơn nữa một công viên thiên nhiên rộng.",
+   "trang": "§26",
+   "link_trang": "https://books.openedition.org/irasec/9931",
+   "do_chac": "khá chắc"
+  }
+ ]
+}

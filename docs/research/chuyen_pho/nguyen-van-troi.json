@@ -4,7 +4,7 @@
  "ten_cu": "An Nam, Hàm Nghi",
  "tieu_de": "Phố kem bơ giữa trời se lạnh",
  "cau_mo": "Xe mình đang vô con đường một chiều Nguyễn Văn Trỗi. Bà con để ý mấy hàng người đứng xếp hàng, đó là chờ mua kem bơ đó.",
- "bai_ke": "Bà con mình ơi, con đường nhỏ mình đang đi là Nguyễn Văn Trỗi. Thời Pháp, đường mang tên An Nam. Sau đó đổi tên Hàm Nghi, rồi từ năm 1976 mới là Nguyễn Văn Trỗi.\n\nNhưng người đi chơi Đà Lạt bây giờ hay gọi nó bằng một cái tên khác: phố kem bơ.\n\nKem bơ là món nghe thì lạ mà ăn rồi là nhớ. Trái bơ chín được xay ngay tại quầy cho tươi, cho mịn. Bên trên phủ một lớp kem làm từ dừa tươi, mềm và thơm. Có quán kể công thức nhà mình đã giữ nguyên ba chục năm, không đổi.\n\nCon đường này gom mấy hàng kem lâu năm nhất phố núi, có hàng đã ba bốn chục năm tuổi. Có hàng kem bắt đầu từ một sạp nhỏ trong chợ Đà Lạt từ những năm 80. Mấy chục năm sau, con cháu trong nhà mở quán khang trang ngay trên con đường này.\n\nMà lạ lắm bà con. Đà Lạt lạnh như vậy, tối mùa đông có hôm chỉ mười bốn, mười lăm độ. Vậy mà người ta vẫn co ro đứng xếp hàng, chờ tới lượt mua một ly kem lạnh. Cuối tuần, có quán hết chỗ ngồi.\n\nChiều tối, dọc đường còn có thêm mấy bếp bánh tráng nướng than hồng. Ngay giữa đường, trên một ngọn đồi thấp, là chùa Linh Sơn, bậc thang dẫn lên ngắn mà dốc.\n\nVậy đó bà con. Ở phố núi, người ta ăn kem không đợi trời nóng. Cứ ghé Nguyễn Văn Trỗi, cầm ly kem bơ trên tay, hà hơi ra khói, là thấy mình đúng đang ở Đà Lạt.",
+ "bai_ke": "Bà con mình ơi, con đường nhỏ mình đang đi là Nguyễn Văn Trỗi. Thời Pháp, đường mang tên An Nam. Sau đó đổi tên Hàm Nghi, rồi từ năm 1976 mới là Nguyễn Văn Trỗi.\n\nNhưng người đi chơi Đà Lạt bây giờ hay gọi nó bằng một cái tên khác: phố kem bơ.\n\nKem bơ là món nghe thì lạ mà ăn rồi là nhớ. Trái bơ chín được xay ngay tại quầy cho tươi, cho mịn. Bên trên phủ một lớp kem làm từ dừa tươi, mềm và thơm. Năm 2022, có quán kể công thức nhà mình đã giữ nguyên ba chục năm, không đổi.\n\nCon đường này gom mấy hàng kem lâu năm nhất phố núi. Có hàng kem bắt đầu từ một sạp nhỏ trong chợ Đà Lạt từ những năm 80. Mấy chục năm sau, con cháu trong nhà mở quán khang trang ngay trên con đường này.\n\nMà lạ lắm bà con. Đà Lạt lạnh như vậy, tối mùa đông có hôm chỉ mười bốn, mười lăm độ. Vậy mà người ta vẫn co ro đứng xếp hàng, chờ tới lượt mua một ly kem lạnh. Cuối tuần, có quán hết chỗ ngồi.\n\nChiều tối, dọc đường còn có thêm mấy bếp bánh tráng nướng than hồng. Ngay giữa đường, trên một ngọn đồi thấp, là chùa Linh Sơn, bậc thang dẫn lên ngắn mà dốc.\n\nVậy đó bà con. Ở phố núi, người ta ăn kem không đợi trời nóng. Cứ ghé Nguyễn Văn Trỗi, cầm ly kem bơ trên tay, hà hơi ra khói, là thấy mình đúng đang ở Đà Lạt.",
  "nguon_du_kien": [
   {
    "du_kien": "Thời Pháp tên An Nam, 1953 đổi Hàm Nghi, từ 1976 là Nguyễn Văn Trỗi",
@@ -66,8 +66,15 @@
     "https://mia.vn/cam-nang-du-lich/chua-linh-son-vieng-tham-chon-thien-dinh-lau-doi-o-da-lat-1365"
    ],
    "do_chac": "cao"
+  },
+  {
+   "du_kien": "Soát 04/12/2026: đường một chiều — OpenStreetMap way 99660976 (Nguyễn Văn Trỗi) gắn oneway=yes; bỏ tuổi 'ba bốn chục năm' (tính theo bài 2022, sẽ cũ dần), ghi rõ lời quán kể năm 2022",
+   "nguon": [
+    "https://www.openstreetmap.org/way/99660976"
+   ],
+   "do_chac": "vừa"
   }
  ],
- "ngay_kiem": "2026-12-02",
+ "ngay_kiem": "2026-12-04",
  "chua_chac": false
 }

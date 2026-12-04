@@ -8,7 +8,7 @@
  "chu_de": "bệnh viện",
  "tieu_de": "Nhà thương các bà mẹ tìm tới",
  "cau_mo": "Bệnh viện Đa khoa tỉnh Lâm Đồng trên đường Phạm Ngọc Thạch, bản đồ năm 1963 ghi là Dân Y Viện. Người Đà Lạt xưa thì gọi gọn là nhà thương đó bà con.",
- "bai_ke": "Bà con mình ơi, chữ Dân Y Viện trên bản đồ năm 1963 nghĩa là bệnh viện dân sự, chỗ khám chữa bệnh cho người dân. Người Đà Lạt xưa thì quen miệng gọi là nhà thương.\n\nĐà Lạt có nhà thương từ rất sớm. Một bài điều tra của một bác sĩ Pháp, in năm 1927, có nhắc tới bệnh viện Đà Lạt mấy năm trước đó. Lạ là đàn bà vào viện phần lớn không phải vì bệnh, mà là để sinh con. Trong một năm, bài ghi tám mươi tám ca sinh. Có điều nhà thương thời đó có nằm đúng chỗ này hay không thì tụi em chưa tìm được giấy tờ.\n\nÍt năm sau, một luận án y khoa của một bác sĩ người Việt ghi: Đà Lạt đang xây một bệnh viện lớn. Báo Tràng An cũng đưa tin mở thầu làm thêm một nhà phát thuốc ở nhà thương Đà Lạt. Có lần hội người Việt tổ chức chạy bộ một vòng thành phố, đường chạy đi ngang nhà thương, như một cái mốc ai cũng biết.\n\nCác trang giới thiệu bệnh viện bây giờ kể, từ thời Pháp Dân Y Viện Đà Lạt đã khám chữa bệnh cho bà con các dân tộc quanh vùng. Về sau bệnh viện xây thêm khoa sản, khu mổ, phòng chụp X-quang.\n\nKhi tỉnh Lâm Đồng mới được lập, nhà thương của Đà Lạt thành bệnh viện của cả tỉnh. Bây giờ là Bệnh viện Đa khoa tỉnh Lâm Đồng, chừng tám trăm giường, lo cho người bệnh khắp tỉnh.\n\nVậy đó bà con. Từ cái nhà thương mà các bà mẹ phố núi buổi đầu tìm tới để sinh con, giờ thành bệnh viện lớn của cả tỉnh.",
+ "bai_ke": "Bà con mình ơi, chữ Dân Y Viện trên bản đồ năm 1963 nghĩa là bệnh viện dân sự, chỗ khám chữa bệnh cho người dân. Người Đà Lạt xưa thì quen miệng gọi là nhà thương.\n\nĐà Lạt có nhà thương từ rất sớm. Một bài điều tra của một bác sĩ Pháp, in năm 1927, có nhắc tới bệnh viện Đà Lạt mấy năm trước đó. Lạ là đàn bà vào viện phần lớn không phải vì bệnh, mà là để sinh con. Trong một năm, bài ghi tám mươi tám ca sinh. Có điều nhà thương thời đó có nằm đúng chỗ này hay không thì tụi em chưa tìm được giấy tờ.\n\nÍt năm sau, một luận án y khoa của một bác sĩ người Việt ghi: Đà Lạt đang xây một bệnh viện lớn. Báo Tràng An cũng đưa tin mở thầu làm thêm một nhà phát thuốc ở nhà thương Đà Lạt. Có lần hội người Việt tổ chức chạy bộ một vòng thành phố, đường chạy đi ngang nhà thương, như một cái mốc ai cũng biết.\n\nCác trang giới thiệu bệnh viện bây giờ kể, từ thời Pháp Dân Y Viện Đà Lạt đã khám chữa bệnh cho bà con các dân tộc quanh vùng. Về sau bệnh viện xây thêm khoa sản, khu mổ, phòng chụp X-quang.\n\nNăm 1976, Đà Lạt nhập vào tỉnh Lâm Đồng, nhà thương của Đà Lạt thành bệnh viện của cả tỉnh. Bây giờ là Bệnh viện Đa khoa tỉnh Lâm Đồng, chừng tám trăm giường, lo cho người bệnh khắp tỉnh.\n\nVậy đó bà con. Từ cái nhà thương mà các bà mẹ phố núi buổi đầu tìm tới để sinh con, giờ thành bệnh viện lớn của cả tỉnh.",
  "nguon_du_kien": [
   {
    "du_kien": "Dân Y Viện Đà Lạt (thập niên 1930) là tiền thân Bệnh viện Đa khoa tỉnh Lâm Đồng; phục vụ nhân dân các dân tộc; năm 1976 thành bệnh viện tỉnh khi nhập tỉnh",
@@ -62,10 +62,18 @@
     "https://www.openstreetmap.org/way/473556887"
    ],
    "do_chac": "cao"
+  },
+  {
+   "du_kien": "Soát 04/12/2026: tỉnh Lâm Đồng có từ trước (1958 đã có tỉnh Lâm Đồng và Tuyên Đức); năm 1976 hợp nhất Lâm Đồng, Tuyên Đức, Đà Lạt → bài ghi 'Năm 1976, Đà Lạt nhập vào tỉnh Lâm Đồng' thay 'khi tỉnh Lâm Đồng mới được lập'",
+   "nguon": [
+    "https://hellobacsi.com/care/benh-vien/benh-vien-da-khoa-tinh-lam-dong-2247/",
+    "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t"
+   ],
+   "do_chac": "cao"
   }
  ],
  "lat": 11.94607,
  "lon": 108.43048,
- "ngay_kiem": "2026-12-02",
+ "ngay_kiem": "2026-12-04",
  "chua_chac": false
 }

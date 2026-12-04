@@ -4,8 +4,8 @@
  "ten_cu": null,
  "loai": "chuyen_xua",
  "tieu_de": "Thành phố đang xây, con nít má đỏ",
- "cau_mo": "Phố xá mình đang đi, đúng trăm năm trước còn ngổn ngang hố đất, lò gạch. Có một ông bác sĩ đã đi soi từng vũng nước ở đây.",
- "bai_ke": "Bà con mình ơi, năm 1926 có một ông bác sĩ người Pháp lên Đà Lạt với một việc lạ: đi tìm lăng quăng, tìm muỗi, coi thành phố mới này có sợ bệnh sốt rét không. Nhờ vậy mình biết Đà Lạt năm ấy trông ra sao.\n\nÔng gọi Đà Lạt là một thành phố đang xây. Chỗ nào cũng đào đất, đắp đất, mở đường. Lò gạch có ở nhiều nơi. Thợ gạch đào đất làm gạch thành những cái hố rộng mà nông, mưa xuống là đọng nước. Đà Lạt cũng đã có nhà máy điện, nằm gần một con suối có bóng cây.\n\nNgười Âu ở hẳn trên này còn ít. Dân trong phố phần lớn là người Việt từ dưới xuôi lên. Có người lên làm thợ, rồi nông dân, người buôn bán tới ở luôn. Họ đi lại với miền biển, với Dran, Di Linh bằng xe khách, xe tải, đều đặn lắm.\n\nÔng thấy nhiều nhà trữ nước ăn trong lu có đậy nắp đàng hoàng. Ông ghé một ngôi trường có chừng sáu chục em nhỏ, sạch sẽ, quần áo tươm tất, má hồng hào. Ông viết, trẻ em Đà Lạt khỏe mạnh lạ thường, đi khắp Nam Trung Kỳ và Nam Kỳ chưa thấy ở đâu như vậy.\n\nCũng năm đó, có người đắp thêm một cái hồ mới cách phố chừng ba cây số về phía tây. Nhiều khả năng đó là hồ của ông O'Neill, đắp đập chặn suối Cam Ly phía dưới thác để tưới trại rau. Còn hồ ấy nay ra sao thì chưa ai nói chắc.\n\nVậy đó bà con. Trăm năm trước, phố núi mình còn ngổn ngang gạch đất, mà đã nổi tiếng là nơi con nít mau lớn, má đỏ hây hây.",
+ "cau_mo": "Phố xá mình đang đi, hồi năm 1926 còn ngổn ngang hố đất, lò gạch. Có một ông bác sĩ đã đi soi từng vũng nước ở đây.",
+ "bai_ke": "Bà con mình ơi, năm 1926 có một ông bác sĩ người Pháp lên Đà Lạt với một việc lạ: đi tìm lăng quăng, tìm muỗi, coi thành phố mới này có sợ bệnh sốt rét không. Nhờ vậy mình biết Đà Lạt năm ấy trông ra sao.\n\nÔng gọi Đà Lạt là một thành phố đang xây. Chỗ nào cũng đào đất, đắp đất, mở đường. Lò gạch có ở nhiều nơi. Thợ gạch đào đất làm gạch thành những cái hố rộng mà nông, mưa xuống là đọng nước. Đà Lạt cũng đã có nhà máy điện, nằm gần một con suối có bóng cây.\n\nNgười Âu ở hẳn trên này còn ít. Dân trong phố phần lớn là người Việt từ dưới xuôi lên. Có người lên làm thợ, rồi nông dân, người buôn bán tới ở luôn. Họ đi lại với miền biển, với Dran, Di Linh bằng xe khách, xe tải, đều đặn lắm.\n\nÔng thấy nhiều nhà trữ nước ăn trong lu có đậy nắp đàng hoàng. Ông ghé một ngôi trường có chừng sáu chục em nhỏ, sạch sẽ, quần áo tươm tất, má hồng hào. Ông viết, trẻ em Đà Lạt khỏe mạnh lạ thường, đi khắp Nam Trung Kỳ và Nam Kỳ chưa thấy ở đâu như vậy.\n\nCũng năm đó, có người đắp thêm một cái hồ mới cách phố chừng ba cây số về phía tây. Nhiều khả năng đó là hồ của ông O'Neill, đắp đập chặn suối Cam Ly phía dưới thác để tưới trại rau. Còn hồ ấy nay ra sao thì chưa ai nói chắc.\n\nVậy đó bà con. Năm 1926, phố núi mình còn ngổn ngang gạch đất, mà đã nổi tiếng là nơi con nít mau lớn, má đỏ hây hây.",
  "nguon_du_kien": [
   {
    "du_kien": "Bác sĩ M. Borel điều tra sốt rét ở Đà Lạt năm 1926 [Borel, Résultats d'une enquête malariologique à Dalat, Bull. Soc. Path. Exot. 1927, tr. 428–433]",
@@ -69,6 +69,6 @@
  ],
  "lat": 11.9402,
  "lon": 108.4376,
- "ngay_kiem": "2026-12-03",
+ "ngay_kiem": "2026-12-04",
  "chua_chac": false
 }

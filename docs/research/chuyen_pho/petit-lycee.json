@@ -7,8 +7,8 @@
  "loai": "chuyen_xua",
  "chu_de": "trường học xưa",
  "tieu_de": "Bốn học trò ngày khai giảng",
- "cau_mo": "Trên đồi thông đường Hoàng Văn Thụ, xưa có ngôi trường Pháp đầu tiên của Đà Lạt, gọi là Petit Lycée. Ngày khai trường, cả trường chỉ có bốn đứa học trò đó bà con.",
- "bai_ke": "Bà con mình ơi, trên bản đồ năm 1963, chỗ này ghi Trường Tiểu học Yersin. Người Pháp gọi là Petit Lycée, tức trường nhỏ, phần tiểu học của trường Lycée Đà Lạt. Đây là ngôi trường Pháp đầu tiên của thành phố. Báo Người Đô Thị ghi trường nằm trên khu đồi thông đầu đường Jean O'Neil, nay là đường Hoàng Văn Thụ.\n\nTrường lập theo nghị định của ông Toàn quyền, khai giảng giữa tháng 9 năm 1927. Lúc đầu chưa có nhà riêng. Báo xưa kể, nhà nước mua lại khách sạn của ông Courrèges cùng mười lăm héc ta đất bên cạnh, sửa lại cho học trò học.\n\nNgày khai giảng, theo một cuốn sách của Nha Học chính thời đó, trường chỉ có bốn học trò, đều là học trò đi về trong ngày. Vậy mà tới cuối năm học đã gần năm chục em, phân nửa ở nội trú.\n\nCuốn sách đó còn kể đời học trò trên đồi. Sáng nào giám thị cũng soát áo len, áo khoác trước khi cho ra khỏi phòng ngủ, vì trưa có khi nóng mà sáng tối lúc nào cũng lạnh. Thứ Năm, Chủ nhật được uống sô-cô-la sữa thay cà phê sữa. Sáng thứ Năm cả trường ngồi viết thư về nhà, thư đi luôn chuyến tàu đêm xuống Sài Gòn.\n\nHồi trường lớn bên kia thành phố chưa xong, các lớp trung học cũng phải ở nhờ trường nhỏ này. Về sau mỗi trường một đầu thành phố, có xe buýt chở học trò qua lại.\n\nBây giờ trên đồi là một cơ sở của Trường Cao đẳng Đà Lạt.\n\nVậy đó bà con. Ngôi trường Pháp đầu tiên của Đà Lạt bắt đầu bằng đúng bốn học trò.",
+ "cau_mo": "Trên đồi thông đường Hoàng Văn Thụ, xưa có ngôi trường Pháp tên Petit Lycée, chỗ khởi đầu của trường Lycée Đà Lạt. Ngày khai trường, cả trường chỉ có bốn đứa học trò đó bà con.",
+ "bai_ke": "Bà con mình ơi, trên bản đồ năm 1963, chỗ này ghi Trường Tiểu học Yersin. Người Pháp gọi là Petit Lycée, tức trường nhỏ, phần tiểu học của trường Lycée Đà Lạt. Báo Người Đô Thị gọi đây là ngôi trường Pháp đầu tiên của thành phố, dù trước đó Đà Lạt đã có trường của các bà sơ Nazareth. Báo cũng ghi trường nằm trên khu đồi thông đầu đường Jean O'Neil, nay là đường Hoàng Văn Thụ.\n\nTrường lập theo nghị định của ông Toàn quyền, khai giảng giữa tháng 9 năm 1927. Lúc đầu chưa có nhà riêng. Báo xưa kể, nhà nước mua lại khách sạn của ông Courrèges cùng mười lăm héc ta đất bên cạnh, sửa lại cho học trò học.\n\nNgày khai giảng, theo một cuốn sách của Nha Học chính thời đó, trường chỉ có bốn học trò, đều là học trò đi về trong ngày. Vậy mà tới cuối năm học đã gần năm chục em, phân nửa ở nội trú.\n\nCuốn sách đó còn kể đời học trò trên đồi. Sáng nào giám thị cũng soát áo len, áo khoác trước khi cho ra khỏi phòng ngủ, vì trưa có khi nóng mà sáng tối lúc nào cũng lạnh. Thứ Năm, Chủ nhật được uống sô-cô-la sữa thay cà phê sữa. Sáng thứ Năm cả trường ngồi viết thư về nhà, thư đi luôn chuyến tàu đêm xuống Sài Gòn.\n\nHồi trường lớn bên kia thành phố chưa xong, các lớp trung học cũng phải ở nhờ trường nhỏ này. Về sau mỗi trường một đầu thành phố, có xe buýt chở học trò qua lại.\n\nBây giờ trên đồi là một cơ sở của Trường Cao đẳng Đà Lạt.\n\nVậy đó bà con. Trường Lycée lớn của Đà Lạt bắt đầu bằng đúng bốn học trò.",
  "nguon_du_kien": [
   {
    "du_kien": "Petit Lycée (phân hiệu tiểu học Lycée de Dalat) lập theo nghị định 16/7/1927 của Toàn quyền Varenne, khai giảng giữa tháng 9/1927 (Người Đô Thị trích nghị định ghi 15/9, Wikipedia tiếng Anh ghi 16/9 → bài ghi 'giữa tháng 9'); trường Pháp đầu tiên ở Đà Lạt",
@@ -69,10 +69,18 @@
     "https://www.openstreetmap.org/way/1086020940"
    ],
    "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Soát 04/12/2026: 'trường Pháp đầu tiên' chỉ là lời Người Đô Thị; kho ghi trường Nazareth khai giảng 20/12/1919 và École française 1919 (chuyện truong-nazareth, truong-doan-thi-diem) → bài kể nói rõ là lời báo, nhắc có trường Nazareth trước",
+   "nguon": [
+    "https://nguoidothi.net.vn/ngoi-truong-phap-dau-tien-tai-da-lat-30463.html",
+    "docs/research/chuyen_pho/truong-nazareth.json (kho)"
+   ],
+   "do_chac": "cao"
   }
  ],
  "lat": 11.93882,
  "lon": 108.4278,
- "ngay_kiem": "2026-12-02",
+ "ngay_kiem": "2026-12-04",
  "chua_chac": false
 }

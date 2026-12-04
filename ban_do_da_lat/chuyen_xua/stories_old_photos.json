@@ -1498,7 +1498,7 @@
     {
      "tieu_de": "Ngủ một đêm trên tàu lên núi",
      "cau_mo": "Ngôi ga ba mái nhọn này từng đón những chuyến tàu chạy suốt đêm từ Sài Gòn lên, khách ngủ trên giường tàu, sáng ra đã tới Đà Lạt.",
-     "bai_ke": "Bà con mình ơi, ngôi ga ba mái nhọn này từng đón những chuyến tàu chạy suốt đêm từ Sài Gòn lên.\n\nTrước khi có đường sắt tới tận nơi, khách Sài Gòn muốn lên Đà Lạt nghỉ cuối tuần thì tối thứ Sáu đi tàu tới Phan Rang. Xuống ga đã có ô tô chờ sẵn, chạy thêm chừng ba tiếng qua đồi thông mới tới.\n\nRồi người ta làm khúc đường sắt leo núi, có đoạn gắn răng cưa. Một luận án thời đó viết rõ: tuyến này làm ra chỉ để khách dễ lên khu nghỉ mát trên cao nguyên. Báo xưa kể tuyến làm từng khúc. Khúc răng cưa đầu tiên leo lên đèo Bellevue, nay là đèo Ngoạn Mục, khánh thành trước đó gần sáu năm. Tới ngày 1 tháng 12 năm 1932 thì tàu chạy được tới Đà Lạt.\n\nMột cuốn sách du lịch Đông Dương in năm 1938 kể: tuyến Tháp Chàm – Đà Lạt có tàu đêm chạy hằng ngày, có giường nằm. Sách vạch luôn lịch đi cho khách: chín giờ tối lên tàu ở Sài Gòn, ngủ một giấc trên giường tàu, tám giờ ba mươi ba sáng hôm sau là tới Đà Lạt.\n\nTối còn ở Sài Gòn nóng hầm hập, sáng mở mắt ra đã thấy rừng thông, sương mù, trời se lạnh.\n\nNghe kể hồi đó mỗi ngày có hai đôi tàu chạy giữa Đà Lạt và Sài Gòn, khách lúc nào cũng đông.\n\nRồi tuyến đường dài ấy ngưng chạy. Bây giờ ở ga Đà Lạt chỉ còn tàu ngắn xuống Trại Mát. Mới đây người ta mở lại chuyến tàu đêm, mà chỉ chạy chừng bảy cây số.\n\nVậy đó bà con. Có một thời, người ta lên Đà Lạt bằng một giấc ngủ trên tàu.",
+     "bai_ke": "Bà con mình ơi, ngôi ga ba mái nhọn này từng đón những chuyến tàu chạy suốt đêm từ Sài Gòn lên.\n\nTrước khi có đường sắt tới tận nơi, khách Sài Gòn muốn lên Đà Lạt nghỉ cuối tuần thì tối thứ Sáu đi tàu tới Phan Rang. Xuống ga đã có ô tô chờ sẵn, chạy thêm chừng ba tiếng qua đồi thông mới tới.\n\nRồi người ta làm khúc đường sắt leo núi, có đoạn gắn răng cưa. Một luận án thời đó viết rõ: tuyến này làm ra chỉ để khách dễ lên khu nghỉ mát trên cao nguyên. Báo xưa kể tuyến làm từng khúc. Khúc răng cưa đầu tiên leo lên đèo Bellevue, nay là đèo Ngoạn Mục, khánh thành trước đó gần sáu năm. Tới ngày 1 tháng 12 năm 1932 thì tàu chạy được tới Đà Lạt.\n\nMột cuốn sách du lịch Đông Dương in năm 1938 kể: tuyến Tháp Chàm – Đà Lạt có tàu đêm chạy hằng ngày, có giường nằm. Sách vạch luôn lịch đi cho khách: chín giờ tối lên tàu ở Sài Gòn, ngủ một giấc trên giường tàu, tám giờ ba mươi ba sáng hôm sau là tới Đà Lạt.\n\nTối còn ở Sài Gòn nóng hầm hập, sáng mở mắt ra đã thấy rừng thông, sương mù, trời se lạnh.\n\nNghe kể hồi đó mỗi ngày có hai đôi tàu chạy giữa Đà Lạt và Sài Gòn, khách lúc nào cũng đông.\n\nRồi tuyến đường dài ấy ngưng chạy. Bây giờ ở ga Đà Lạt chỉ còn tàu ngắn xuống Trại Mát. Tháng Tư năm 2024, người ta mở thêm chuyến tàu đêm, mà chỉ chạy chừng bảy cây số.\n\nVậy đó bà con. Có một thời, người ta lên Đà Lạt bằng một giấc ngủ trên tàu.",
      "nguon": [
       "https://archive.org/details/chinadirectory1924",
       "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=19",
@@ -1563,9 +1563,16 @@
         "https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html"
        ],
        "do_chac": "vừa"
+      },
+      {
+       "du_kien": "VnExpress 12/4/2024: tàu du lịch Đà Lạt – Trại Mát khai thác thêm chuyến đêm, bán vé từ 14/4/2024 → bài ghi 'tháng Tư năm 2024' thay 'mới đây' (soát 04/12/2026)",
+       "nguon": [
+        "https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html"
+       ],
+       "do_chac": "cao"
       }
      ],
-     "ngay_kiem": "2026-12-03",
+     "ngay_kiem": "2026-12-04",
      "chua_chac": false
     },
     {
@@ -2553,7 +2560,7 @@
    "chuyen_ke": {
     "tieu_de": "Bản vẽ Dinh III về lại Đà Lạt",
     "cau_mo": "Phía trước, giữa rừng thông là Dinh III, nhà nghỉ mát của vua Bảo Đại. Ngôi dinh này còn có một xấp bản vẽ đi xa cả nửa vòng trái đất rồi mới về.",
-    "bai_ke": "Bà con mình ai lên Đà Lạt cũng ghé Dinh III. Đây là ngôi nhà nghỉ mát của vua Bảo Đại, nằm yên giữa một đồi thông.\n\nNgôi dinh do một kiến trúc sư người Pháp tên Paul Veysseyre vẽ. Ông làm cùng với thợ, với những người xây dựng Việt Nam. Tầng dưới là phòng khách, thư viện, phòng làm việc. Tầng trên là phòng ngủ của cả gia đình vua.\n\nNghe kể, mùa hè nào vua cùng hoàng hậu và các con cũng lên đây nghỉ. Về sau hoàng hậu Nam Phương đưa các con sang Pháp sống và học. Phòng của hoàng hậu, hoàng tử, công chúa vẫn được giữ lại như cũ, cho tới giờ.\n\nCòn bản vẽ của ngôi dinh thì đi đâu? Mấy chục năm trời, gia đình ông Veysseyre bên Pháp vẫn cất giữ bản vẽ gốc.\n\nĐến năm 2020, con trai ông là ông Jacques Veysseyre nhờ Đại sứ Pháp mang bản vẽ về Đà Lạt. Bản đưa về là bản sao, đã chụp lại bằng máy cho khỏi hư. Còn bản gốc bằng giấy đã cũ, dễ rách, nên gia đình còn giữ lại, mong khi nào đủ điều kiện thì gửi sang sau.\n\nBà con nghĩ coi, một ngôi nhà xây gần trăm năm trước, giờ mới có lại tờ giấy vẽ ra nó. Nhờ xấp bản vẽ này, khi cần sửa sang, người ta biết từng bức tường, từng ô cửa lúc đầu trông ra sao.\n\nVậy là sau bao nhiêu năm, ngôi dinh và bản vẽ của nó lại được đoàn tụ ở Đà Lạt.",
+    "bai_ke": "Bà con mình ai lên Đà Lạt cũng ghé Dinh III. Đây là ngôi nhà nghỉ mát của vua Bảo Đại, nằm yên giữa một đồi thông.\n\nNgôi dinh do một kiến trúc sư người Pháp tên Paul Veysseyre vẽ. Ông làm cùng với thợ, với những người xây dựng Việt Nam. Tầng dưới là phòng khách, thư viện, phòng làm việc. Tầng trên là phòng ngủ của cả gia đình vua.\n\nNghe kể, mùa hè nào vua cùng hoàng hậu và các con cũng lên đây nghỉ. Về sau hoàng hậu Nam Phương đưa các con sang Pháp sống và học. Phòng của hoàng hậu, hoàng tử, công chúa vẫn được giữ lại như cũ, cho tới giờ.\n\nCòn bản vẽ của ngôi dinh thì đi đâu? Mấy chục năm trời, gia đình ông Veysseyre bên Pháp vẫn cất giữ bản vẽ gốc.\n\nĐến năm 2020, con trai ông nhờ Đại sứ Pháp mang bản vẽ về Đà Lạt. Bản đưa về là bản sao, đã chụp lại bằng máy cho khỏi hư. Còn bản gốc bằng giấy đã cũ, dễ rách, nên gia đình còn giữ lại, mong khi nào đủ điều kiện thì gửi sang sau.\n\nBà con nghĩ coi, một ngôi nhà xây từ thời Pháp, tới năm 2020 mới có lại tờ giấy vẽ ra nó. Nhờ xấp bản vẽ này, khi cần sửa sang, người ta biết từng bức tường, từng ô cửa lúc đầu trông ra sao.\n\nVậy là sau bao nhiêu năm, ngôi dinh và bản vẽ của nó lại được đoàn tụ ở Đà Lạt.",
     "nguon": [
      "https://vi.wikipedia.org/wiki/Dinh_III",
      "https://kienthuc.net.vn/kho-tri-thuc/loat-cong-trinh-khien-da-lat-duoc-menh-danh-la-bao-tang-kien-truc-co-1897060.html",
@@ -2617,7 +2624,7 @@
       "do_chac": "chưa chắc"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -2873,7 +2880,7 @@
    "chuyen_ke": {
     "tieu_de": "Vắc xin cần trời mát Đà Lạt",
     "cau_mo": "Tòa nhà trắng có chân dung một ông bác sĩ trên mặt tiền kia là Viện Pasteur Đà Lạt. Nơi này lên Đà Lạt chỉ vì một lý do: trời ở đây mát.",
-    "bai_ke": "Bà con có biết vì sao người ta làm vắc xin trên Đà Lạt không? Câu trả lời đơn giản lắm: vì trời mát.\n\nHồi đó, vắc xin làm ở Sài Gòn, Nha Trang hay gặp khó. Trời nóng, trời ẩm, thuốc khó làm mà cũng khó giữ. Bác sĩ Yersin, người đi tìm ra cao nguyên Lang Biang, mới đề nghị lập một viện trên Đà Lạt. Lúc đó dịch tả đang hoành hành nhiều nơi, cần vắc xin lắm.\n\nThế là một tòa nhà được dựng lên ở đây. Theo lời ông giám đốc đầu tiên, nhà xây mất hai năm, thêm một năm sắp đặt bên trong. Ngày đầu năm 1936, viện mở cửa. Phòng làm vắc xin của Viện Pasteur Sài Gòn được dời hẳn lên Đà Lạt, vì khí trời ở đây hợp hơn.\n\nBà con biết năm đầu làm được bao nhiêu không? Hơn ba triệu liều vắc xin. Phần lớn là vắc xin ngừa bệnh tả. Từ một thị trấn nhỏ trên núi, thuốc theo đường xe đi khắp nơi.\n\nBà con nhìn lên mặt tiền tòa nhà coi. Nhà hai tầng, gần như cân đối hai bên, đường nét gọn gàng. Ngay giữa có đắp nổi chân dung ông Louis Pasteur, nhà khoa học người Pháp mà viện mang tên. Phía trên là dòng chữ Viện Pasteur Việt Nam, Chi nhánh Đà Lạt. Quanh viện còn mấy căn biệt thự xưa, chỗ các bác sĩ ở ngày trước.\n\nGần trăm năm rồi, chỗ này vẫn làm vắc xin. Bây giờ là vắc xin thương hàn.\n\nVậy đó bà con. Cái lạnh Đà Lạt mà mình hay xuýt xoa, có thời là thứ quý giá để làm thuốc cứu người.",
+    "bai_ke": "Bà con có biết vì sao người ta làm vắc xin trên Đà Lạt không? Câu trả lời đơn giản lắm: vì trời mát.\n\nHồi đó, vắc xin làm ở Sài Gòn, Nha Trang hay gặp khó. Trời nóng, trời ẩm, thuốc khó làm mà cũng khó giữ. Bác sĩ Yersin, người đi tìm ra cao nguyên Lang Biang, mới đề nghị lập một viện trên Đà Lạt. Lúc đó dịch tả đang hoành hành nhiều nơi, cần vắc xin lắm.\n\nThế là một tòa nhà được dựng lên ở đây. Theo lời ông giám đốc đầu tiên, nhà xây mất hai năm, thêm một năm sắp đặt bên trong. Ngày đầu năm 1936, viện mở cửa. Phòng làm vắc xin của Viện Pasteur Sài Gòn được dời hẳn lên Đà Lạt, vì khí trời ở đây hợp hơn.\n\nBà con biết năm đầu làm được bao nhiêu không? Hơn ba triệu liều vắc xin. Phần lớn là vắc xin ngừa bệnh tả. Từ một thị trấn nhỏ trên núi, thuốc theo đường xe đi khắp nơi.\n\nBà con nhìn lên mặt tiền tòa nhà coi. Nhà hai tầng, gần như cân đối hai bên, đường nét gọn gàng. Ngay giữa có đắp nổi chân dung ông Louis Pasteur, nhà khoa học người Pháp mà viện mang tên. Phía trên là dòng chữ Viện Pasteur Việt Nam, Chi nhánh Đà Lạt. Quanh viện còn mấy căn biệt thự xưa, chỗ các bác sĩ ở ngày trước.\n\nTừ năm 1936 tới giờ, chỗ này vẫn làm vắc xin. Bây giờ là vắc xin thương hàn.\n\nVậy đó bà con. Cái lạnh Đà Lạt mà mình hay xuýt xoa, có thời là thứ quý giá để làm thuốc cứu người.",
     "nguon": [
      "https://www.entreprises-coloniales.fr/inde-indochine/Institut_Pasteur_Dalat.pdf",
      "https://baolamdong.vn/da-lat-nam-1937-tiep-theo-va-het-283844.html",
@@ -2937,7 +2944,7 @@
       "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-03",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -4514,14 +4521,15 @@
     {
      "tieu_de": "Con đường từng tên Cầu Quẹo",
      "cau_mo": "Xe mình đang chạy vô đường Phan Đình Phùng, con phố buôn bán lâu đời của Đà Lạt. Ngày xưa người ta không gọi nó bằng cái tên này đâu bà con.",
-     "bai_ke": "Bà con mình ơi, con phố dài, đông đúc mình đang đi là đường Phan Đình Phùng. Hai bên là tiệm thuốc, nhà sách, quán bún, quán phở, nhà nối nhà san sát.\n\nMà hồi xưa, người Đà Lạt gọi con đường này bằng một cái tên dễ thương hơn nhiều: đường Cầu Quẹo.\n\nVì sao lại là Cầu Quẹo? Theo trang đường phố của tỉnh, ngày đầu, ngay khúc cua từ con dốc phía chợ đổ xuống con đường này, có một chiếc cầu gỗ bắc qua. Đường quẹo, có cầu, thế là dân đi qua đi lại quen miệng gọi luôn là Cầu Quẹo.\n\nCó một người Đà Lạt viết hồi ức thì kể hơi khác. Ông nhớ cây cầu nằm gần cây xăng ở ngã ba, xe chạy vòng một chiều tới đó là phải quẹo lại. Ông còn nhớ cây cầu gỗ về sau được làm lại bằng xi măng, bên dưới đặt ống cống lớn. Mỗi người nhớ một chút, nhưng ai cũng nhớ có cây cầu và có khúc quẹo.\n\nĐến năm 1953, đường Cầu Quẹo được đổi tên thành Phan Đình Phùng như bây giờ.\n\nHơn sáu mươi năm trước, có nhiếp ảnh gia người Mỹ tới Đà Lạt chụp đời sống thường ngày trên con phố này. Nhìn ảnh mới thấy, từ hồi đó Phan Đình Phùng đã là phố buôn bán đông người.\n\nVậy đó bà con. Lần sau đi ngang khúc cua đầu đường, mình thử tưởng tượng một chiếc cầu gỗ nhỏ, xe ngựa, xe đạp chậm chậm quẹo qua. Cái tên Cầu Quẹo mất rồi, mà cái khúc quẹo thì vẫn còn đó.",
+     "bai_ke": "Bà con mình ơi, con phố dài, đông đúc mình đang đi là đường Phan Đình Phùng. Hai bên là tiệm thuốc, nhà sách, quán bún, quán phở, nhà nối nhà san sát.\n\nMà hồi xưa, người Đà Lạt gọi con đường này bằng một cái tên dễ thương hơn nhiều: đường Cầu Quẹo.\n\nVì sao lại là Cầu Quẹo? Theo trang đường phố của tỉnh, ngày đầu, ngay khúc cua từ con dốc phía chợ đổ xuống con đường này, có một chiếc cầu gỗ bắc qua. Đường quẹo, có cầu, thế là dân đi qua đi lại quen miệng gọi luôn là Cầu Quẹo.\n\nCó một người Đà Lạt viết hồi ức thì kể hơi khác. Ông nhớ cây cầu nằm gần cây xăng ở ngã ba, xe chạy vòng một chiều tới đó là phải quẹo lại. Ông còn nhớ cây cầu gỗ về sau được làm lại bằng xi măng, bên dưới đặt ống cống lớn. Mỗi người nhớ một chút, nhưng ai cũng nhớ có cây cầu và có khúc quẹo.\n\nĐến năm 1953, đường Cầu Quẹo được đổi tên thành Phan Đình Phùng như bây giờ.\n\nNăm 1961, nhiếp ảnh gia người Mỹ John Dominis tới Đà Lạt chụp đời sống thường ngày trên con phố này. Nhìn ảnh mới thấy, từ hồi đó Phan Đình Phùng đã là phố buôn bán đông người.\n\nVậy đó bà con. Lần sau đi ngang khúc cua đầu đường, mình thử tưởng tượng một chiếc cầu gỗ nhỏ, xe ngựa, xe đạp chậm chậm quẹo qua. Cái tên Cầu Quẹo mất rồi, mà cái khúc quẹo thì vẫn còn đó.",
      "nguon": [
       "https://tinbds.com/lam-dong/da-lat/duong-phan-dinh-phung",
       "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
       "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
       "https://www.muctimsonden.com/2026/08/cau-queo-lat-xua.html",
       "https://vnexpress.net/da-lat-trong-mat-nhiep-anh-gia-my-hon-60-nam-truoc-4962597.html",
-      "https://znews.vn/anh-da-lat-xua-post1602502.html"
+      "https://znews.vn/anh-da-lat-xua-post1602502.html",
+      "https://e.vnexpress.net/photo/places/da-lat-in-the-1960s-through-american-photographers-lens-4963376.html"
      ],
      "nguon_du_kien": [
       {
@@ -4559,9 +4567,17 @@
        "du_kien": "Chi tiết 'xe ngựa, xe đạp' trong câu kết là hình dung để kể, không phải dữ kiện",
        "nguon": [],
        "do_chac": "chưa chắc"
+      },
+      {
+       "du_kien": "Soát 04/12/2026: ảnh của John Dominis chụp năm 1961 (VnExpress: chú thích 'Khung cảnh đời sống thường nhật trên phố Phan Đình Phùng 60 năm trước'; bản tiếng Anh ghi ảnh 1961) → bỏ 'hơn sáu mươi năm trước', ghi năm 1961",
+       "nguon": [
+        "https://vnexpress.net/da-lat-trong-mat-nhiep-anh-gia-my-hon-60-nam-truoc-4962597.html",
+        "https://e.vnexpress.net/photo/places/da-lat-in-the-1960s-through-american-photographers-lens-4963376.html"
+       ],
+       "do_chac": "cao"
       }
      ],
-     "ngay_kiem": "2026-12-02",
+     "ngay_kiem": "2026-12-04",
      "chua_chac": false
     }
    ]
@@ -4928,7 +4944,7 @@
    "chuyen_ke": {
     "tieu_de": "Con đường đổi tên, ngôi trường gạch đỏ",
     "cau_mo": "Mình đang lên dốc Yersin rồi bà con. Nhìn qua bên kia, dãy nhà gạch đỏ uốn cong theo sườn đồi chính là ngôi trường xưa nhất của con đường này.",
-    "bai_ke": "Bà con mình nghe tên đường Yersin, chắc nghĩ con đường này mang tên ông Yersin từ thời Pháp. Mà không phải đâu nha.\n\nÔng Yersin là bác sĩ người Pháp, người đi tìm ra cao nguyên Lang Biang. Hồi đó, cái tên Yersin được đặt cho một con đường khác ở trung tâm, con đường nay là Trần Phú.\n\nCòn con dốc mình đang đi thì sao? Nghe kể thời Pháp nó mang tên Albert Sarraut. Tới năm 1953 đổi thành đường Thống Nhất. Tới bảng giá đất của tỉnh bây giờ vẫn còn ghi: Yersin, Thống Nhất cũ. Phải đến năm 1993, dịp Đà Lạt tròn một trăm năm, con dốc này mới được mang tên Yersin. Vậy là tên ông bác sĩ đi một vòng, rồi về đúng con đường có ngôi trường mang tên ông.\n\nNgôi trường đó đây. Người Pháp dựng trường cho con em ở Đà Lạt, sau đặt tên là Lycée Yersin. Dãy lớp học uốn cong thành hình vòng cung, ôm theo sườn đồi. Một phía nhìn xuống hồ Xuân Hương, phía kia nhìn qua thung lũng nhà ga.\n\nBà con nhìn kỹ màu tường coi. Gạch trần màu đỏ, mái ngói đá màu xanh đen. Nghe nói gạch với ngói này chở từ bên Pháp qua. Giữa trường có một ngọn tháp chuông cao.\n\nBây giờ ngôi trường là Trường Cao đẳng Đà Lạt, vẫn có học trò lên lớp mỗi ngày. Tòa nhà còn được xếp hạng di tích kiến trúc cấp quốc gia.\n\nMột con đường đổi mấy lần tên. Còn dãy gạch đỏ thì vẫn đứng nguyên trên đồi, nhìn xuống hồ như cả trăm năm nay.",
+    "bai_ke": "Bà con mình nghe tên đường Yersin, chắc nghĩ con đường này mang tên ông Yersin từ thời Pháp. Mà không phải đâu nha.\n\nÔng Yersin là bác sĩ người Pháp, người đi tìm ra cao nguyên Lang Biang. Hồi đó, cái tên Yersin được đặt cho một con đường khác ở trung tâm, con đường nay là Trần Phú.\n\nCòn con dốc mình đang đi thì sao? Nghe kể thời Pháp nó mang tên Albert Sarraut. Tới năm 1953 đổi thành đường Thống Nhất. Tới bảng giá đất của tỉnh bây giờ vẫn còn ghi: Yersin, Thống Nhất cũ. Phải đến năm 1993, dịp Đà Lạt tròn một trăm năm, con dốc này mới được mang tên Yersin. Vậy là tên ông bác sĩ đi một vòng, rồi về đúng con đường có ngôi trường mang tên ông.\n\nNgôi trường đó đây. Người Pháp dựng trường cho con em ở Đà Lạt, sau đặt tên là Lycée Yersin. Dãy lớp học uốn cong thành hình vòng cung, ôm theo sườn đồi. Một phía nhìn xuống hồ Xuân Hương, phía kia nhìn qua thung lũng nhà ga.\n\nBà con nhìn kỹ màu tường coi. Gạch trần màu đỏ, mái ngói đá màu xanh đen. Nghe nói gạch với ngói này chở từ bên Pháp qua. Giữa trường có một ngọn tháp chuông cao.\n\nBây giờ ngôi trường là Trường Cao đẳng Đà Lạt, vẫn có học trò lên lớp mỗi ngày. Tòa nhà còn được xếp hạng di tích kiến trúc cấp quốc gia.\n\nMột con đường đổi mấy lần tên. Còn dãy gạch đỏ thì vẫn đứng nguyên trên đồi, nhìn xuống hồ từ thời Pháp tới giờ.",
     "nguon": [
      "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
      "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/yersin.aspx",
@@ -5003,7 +5019,7 @@
       "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -5189,7 +5205,7 @@
    "chuyen_ke": {
     "tieu_de": "Con dốc nơi cà phê Tùng ra đời",
     "cau_mo": "Xe mình đang leo con dốc Nguyễn Chí Thanh lên phía chợ. Một quán cà phê nổi tiếng của Đà Lạt đã bắt đầu ngay trên con dốc này đó bà con.",
-    "bai_ke": "Bà con mình ơi, con dốc mình đang leo là đường Nguyễn Chí Thanh. Dốc nối từ phía hồ lên khu chợ, hai bên toàn quán cà phê, tiệm trà, tiệm bánh.\n\nTrước năm 1975, con dốc này từng mang tên hai ông vua: Đồng Khánh và Thành Thái. Sau giải phóng mới đổi thành Nguyễn Chí Thanh như bây giờ.\n\nChuyện đáng kể nhất của con dốc là chuyện một ly cà phê. Những năm 40 của thế kỷ trước, có ông Trần Đình Tùng từ Hà Nội vào Đà Lạt sinh sống. Để lo cho gia đình, ông mở một tiệm cà phê nhỏ. Tiệm đầu tiên ấy nằm trên đường Thành Thái, tức là chính con dốc mình đang đi.\n\nĐược vài ba năm thì khu trung tâm đổi quy hoạch. Ông Tùng phải dời quán ra một dãy ki-ốt bên hông chợ cũ. Rồi năm 1960, chợ mới khánh thành, dãy ki-ốt bị giải tỏa, quán lại dời thêm một lần nữa, về chỗ mà nhiều người Đà Lạt còn nhớ tới bây giờ.\n\nQuán đi rồi, nhưng thói quen cà phê thì ở lại trên con dốc. Đầu dốc hôm nay vẫn có quán cà phê kiểu xưa mở từ sáng sớm, đã hơn hai chục năm, khách quen phần nhiều là người lớn tuổi trong phố. Xen giữa là mấy tiệm trà, tiệm bánh kiểu mới của người trẻ.\n\nVậy đó bà con. Ly cà phê nóng mình cầm trên tay sáng nay, có khi cũng là nối dài một câu chuyện đã bắt đầu từ con dốc này, gần tám mươi năm về trước.",
+    "bai_ke": "Bà con mình ơi, con dốc mình đang leo là đường Nguyễn Chí Thanh. Dốc nối từ phía hồ lên khu chợ, hai bên toàn quán cà phê, tiệm trà, tiệm bánh.\n\nTrước năm 1975, con dốc này từng mang tên hai ông vua: Đồng Khánh và Thành Thái. Sau giải phóng mới đổi thành Nguyễn Chí Thanh như bây giờ.\n\nChuyện đáng kể nhất của con dốc là chuyện một ly cà phê. Những năm 40 của thế kỷ trước, có ông Trần Đình Tùng từ Hà Nội vào Đà Lạt sinh sống. Để lo cho gia đình, ông mở một tiệm cà phê nhỏ. Tiệm đầu tiên ấy nằm trên đường Thành Thái, tức là chính con dốc mình đang đi.\n\nĐược vài ba năm thì khu trung tâm đổi quy hoạch. Ông Tùng phải dời quán ra một dãy ki-ốt bên hông chợ cũ. Rồi năm 1960, chợ mới khánh thành, dãy ki-ốt bị giải tỏa, quán lại dời thêm một lần nữa, về chỗ mà nhiều người Đà Lạt còn nhớ tới bây giờ.\n\nQuán đi rồi, nhưng thói quen cà phê thì ở lại trên con dốc. Đầu dốc hôm nay vẫn có quán cà phê kiểu xưa, khách quen phần nhiều là người lớn tuổi trong phố. Xen giữa là mấy tiệm trà, tiệm bánh kiểu mới của người trẻ.\n\nVậy đó bà con. Ly cà phê nóng mình cầm trên tay sáng nay, có khi cũng là nối dài một câu chuyện đã bắt đầu từ con dốc này, từ những năm bốn mươi của thế kỷ trước.",
     "nguon": [
      "https://tinbds.com/lam-dong/da-lat/duong-nguyen-chi-thanh",
      "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
@@ -5249,7 +5265,7 @@
       "do_chac": "chưa chắc"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [],
@@ -5630,7 +5646,7 @@
    "chuyen_ke": {
     "tieu_de": "Ngày xưa là đường Hoa Lay-ơn",
     "cau_mo": "Con đường nhỏ này là Nguyễn Viết Xuân, gần Viện Pasteur. Thời Pháp, nó mang tên một loài hoa mà người Đà Lạt trồng từ rất sớm: hoa lay-ơn.",
-    "bai_ke": "Bà con mình ơi, đường Nguyễn Viết Xuân là con đường nhỏ, yên tĩnh, nằm gần Viện Pasteur. Nhìn thì bình thường vậy thôi, mà nó có một cái tên xưa rất đẹp.\n\nThời Pháp, con đường này tên là Rue des Glaïeuls. Glaïeul là tiếng Pháp của hoa lay-ơn. Vậy là ngày xưa, đây là đường Hoa Lay-ơn.\n\nHoa lay-ơn là loài hoa cành dài, bông mọc thành chùm từ dưới lên trên, đủ màu đỏ, hồng, trắng, vàng. Ngày Tết, nhiều nhà cắm một bình lay-ơn trên bàn thờ. Ở Đà Lạt, lay-ơn là một trong những thứ hoa được trồng sớm nhất. Những củ lay-ơn đầu tiên do người trồng hoa từ ngoài Bắc mang lên.\n\nHồi đó, người Pháp đặt tên hoa cho mấy con đường quanh khu này. Có đường Hoa Lay-ơn, có đường Hoa Hồng. Một bài báo kể, khi Đà Lạt lớn dần, những căn biệt thự xinh xắn lần lượt mọc lên trên các con đường mang tên hoa ấy, đường Hoa Lay-ơn được nhắc đầu tiên.\n\nVề sau, Đà Lạt đổi tên đường mấy đợt, đường Hoa Lay-ơn thành đường Nguyễn Viết Xuân như bây giờ. Cái tên hoa chỉ còn nằm trong bảng tên đường cũ.\n\nChuyện xưa của riêng con đường này, tụi em chỉ tìm được tới đó. Căn biệt thự nào có từ thời đường Hoa Lay-ơn, ai từng ở, thì chưa có nguồn nào ghi rõ, nên tụi em không đoán.\n\nVậy đó bà con. Lần sau thấy bình lay-ơn ngày Tết, nhớ là ở Đà Lạt từng có cả một con đường mang tên loài hoa ấy.",
+    "bai_ke": "Bà con mình ơi, đường Nguyễn Viết Xuân là con đường nhỏ, yên tĩnh, nằm gần Viện Pasteur. Nhìn thì bình thường vậy thôi, mà nó có một cái tên xưa rất đẹp.\n\nThời Pháp, con đường này tên là Rue des Glaïeuls. Glaïeul là tiếng Pháp của hoa lay-ơn. Vậy là ngày xưa, đây là đường Hoa Lay-ơn.\n\nHoa lay-ơn là loài hoa cành dài, bông mọc thành chùm từ dưới lên trên, đủ màu đỏ, hồng, trắng, vàng. Ngày Tết, nhiều nhà cắm một bình lay-ơn trên bàn thờ. Ở Đà Lạt, lay-ơn là một trong những thứ hoa được trồng sớm nhất. Những củ lay-ơn đầu tiên do người trồng hoa từ ngoài Bắc mang lên.\n\nHồi đó, người Pháp đặt tên hoa cho mấy con đường ở Đà Lạt. Có đường Hoa Lay-ơn, có đường Hoa Hồng. Một bài báo kể, khi Đà Lạt lớn dần, những căn biệt thự xinh xắn lần lượt mọc lên trên các con đường mang tên hoa ấy, đường Hoa Lay-ơn được nhắc đầu tiên.\n\nVề sau, Đà Lạt đổi tên đường mấy đợt, đường Hoa Lay-ơn thành đường Nguyễn Viết Xuân như bây giờ. Cái tên hoa chỉ còn nằm trong bảng tên đường cũ.\n\nChuyện xưa của riêng con đường này, tụi em chỉ tìm được tới đó. Căn biệt thự nào có từ thời đường Hoa Lay-ơn, ai từng ở, thì chưa có nguồn nào ghi rõ, nên tụi em không đoán.\n\nVậy đó bà con. Lần sau thấy bình lay-ơn ngày Tết, nhớ là ở Đà Lạt từng có cả một con đường mang tên loài hoa ấy.",
     "nguon": [
      "https://baophapluat.vn/nhan-sac-cua-thoi-gian-post74747.html",
      "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
@@ -5684,7 +5700,7 @@
       "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -8522,8 +8538,8 @@
    "chuyen_them": [
     {
      "tieu_de": "Hai năm, dân phố núi tăng gấp đôi",
-     "cau_mo": "Mấy làng rau, làng hoa ven Đà Lạt, nhiều làng mới chừng bảy chục năm tuổi. Chúng mọc lên sau một đợt người từ xa kéo tới.",
-     "bai_ke": "Bà con mình ơi, mấy làng rau, làng hoa quanh Đà Lạt, nhiều làng mới chừng bảy chục năm tuổi thôi. Chúng mọc lên sau một đợt người từ xa kéo tới.\n\nGiữa những năm 1950, người từ miền Bắc, miền Trung lên Đà Lạt rất đông. Sách sử chép chỉ trong hơn hai năm, dân thành phố từ hơn hai mươi lăm ngàn lên gần năm mươi chín ngàn người, tức là gấp đôi.\n\nSử gia Eric Jennings kể tới năm 1956 có hơn mười ba ngàn người mới tới định cư quanh Đà Lạt, trong đó có chừng bốn ngàn người dân tộc từ miền Bắc vô. Họ khai thêm năm trăm héc ta đất quanh thành phố. Ngay năm đầu, ruộng mới đã cho chừng hai trăm tấn lúa, rau, trái.\n\nNgười tới thì lập ấp. Như ấp Vạn Thành, báo kể là do bà con gốc Hà Nam lên lập. Cũng thời đó có thêm những ấp mới như Thái Phiên, Phát Chi.\n\nNhà thờ, tu viện cũng nhiều lên. Sách Jennings đếm: đầu thập niên 1950 Đà Lạt có chừng sáu ngàn người Công giáo, mấy năm sau đã hơn mười bốn ngàn. Một cuốn sách du lịch khác ghi sau đợt người tới, Đà Lạt có tới mấy chục dòng tu. Con số mỗi sách một khác, vì đếm vào những năm khác nhau.\n\nĐất mới khai, lúc đầu bà con trồng rau là chính. Về sau nhiều làng chuyển dần qua trồng hoa, thành mấy làng hoa bà con thấy bây giờ.\n\nVậy đó bà con. Những mái nhà kính trải dài ngoài ven phố có gốc từ mấy ngàn gia đình xa quê, lên đây cầm cuốc khai đất đồi.",
+     "cau_mo": "Mấy làng rau, làng hoa ven Đà Lạt, nhiều làng mới có từ giữa những năm 1950. Chúng mọc lên sau một đợt người từ xa kéo tới.",
+     "bai_ke": "Bà con mình ơi, mấy làng rau, làng hoa quanh Đà Lạt, nhiều làng mới có từ giữa những năm 1950 thôi. Chúng mọc lên sau một đợt người từ xa kéo tới.\n\nGiữa những năm 1950, người từ miền Bắc, miền Trung lên Đà Lạt rất đông. Sách sử chép chỉ trong hơn hai năm, dân thành phố từ hơn hai mươi lăm ngàn lên gần năm mươi chín ngàn người, tức là gấp đôi.\n\nSử gia Eric Jennings kể tới năm 1956 có hơn mười ba ngàn người mới tới định cư quanh Đà Lạt, trong đó có chừng bốn ngàn người dân tộc từ miền Bắc vô. Họ khai thêm năm trăm héc ta đất quanh thành phố. Ngay năm đầu, ruộng mới đã cho chừng hai trăm tấn lúa, rau, trái.\n\nNgười tới thì lập ấp. Như ấp Vạn Thành, báo kể là do bà con gốc Hà Nam lên lập. Cũng thời đó có thêm những ấp mới như Thái Phiên, Phát Chi.\n\nNhà thờ, tu viện cũng nhiều lên. Sách Jennings đếm: đầu thập niên 1950 Đà Lạt có chừng sáu ngàn người Công giáo, mấy năm sau đã hơn mười bốn ngàn. Một cuốn sách du lịch khác ghi sau đợt người tới, Đà Lạt có tới mấy chục dòng tu. Con số mỗi sách một khác, vì đếm vào những năm khác nhau.\n\nĐất mới khai, lúc đầu bà con trồng rau là chính. Về sau nhiều làng chuyển dần qua trồng hoa, thành mấy làng hoa bà con thấy bây giờ.\n\nVậy đó bà con. Những mái nhà kính trải dài ngoài ven phố có gốc từ mấy ngàn gia đình xa quê, lên đây cầm cuốc khai đất đồi.",
      "nguon": [
       "https://vi.wikipedia.org/w/index.php?title=L%E1%BB%8Bch_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75842377",
       "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375",
@@ -8584,7 +8600,7 @@
        "do_chac": "cao"
       }
      ],
-     "ngay_kiem": "2026-12-03",
+     "ngay_kiem": "2026-12-04",
      "chua_chac": false
     }
    ]
@@ -13774,7 +13790,7 @@
    "chuyen_ke": {
     "tieu_de": "Phố kem bơ giữa trời se lạnh",
     "cau_mo": "Xe mình đang vô con đường một chiều Nguyễn Văn Trỗi. Bà con để ý mấy hàng người đứng xếp hàng, đó là chờ mua kem bơ đó.",
-    "bai_ke": "Bà con mình ơi, con đường nhỏ mình đang đi là Nguyễn Văn Trỗi. Thời Pháp, đường mang tên An Nam. Sau đó đổi tên Hàm Nghi, rồi từ năm 1976 mới là Nguyễn Văn Trỗi.\n\nNhưng người đi chơi Đà Lạt bây giờ hay gọi nó bằng một cái tên khác: phố kem bơ.\n\nKem bơ là món nghe thì lạ mà ăn rồi là nhớ. Trái bơ chín được xay ngay tại quầy cho tươi, cho mịn. Bên trên phủ một lớp kem làm từ dừa tươi, mềm và thơm. Có quán kể công thức nhà mình đã giữ nguyên ba chục năm, không đổi.\n\nCon đường này gom mấy hàng kem lâu năm nhất phố núi, có hàng đã ba bốn chục năm tuổi. Có hàng kem bắt đầu từ một sạp nhỏ trong chợ Đà Lạt từ những năm 80. Mấy chục năm sau, con cháu trong nhà mở quán khang trang ngay trên con đường này.\n\nMà lạ lắm bà con. Đà Lạt lạnh như vậy, tối mùa đông có hôm chỉ mười bốn, mười lăm độ. Vậy mà người ta vẫn co ro đứng xếp hàng, chờ tới lượt mua một ly kem lạnh. Cuối tuần, có quán hết chỗ ngồi.\n\nChiều tối, dọc đường còn có thêm mấy bếp bánh tráng nướng than hồng. Ngay giữa đường, trên một ngọn đồi thấp, là chùa Linh Sơn, bậc thang dẫn lên ngắn mà dốc.\n\nVậy đó bà con. Ở phố núi, người ta ăn kem không đợi trời nóng. Cứ ghé Nguyễn Văn Trỗi, cầm ly kem bơ trên tay, hà hơi ra khói, là thấy mình đúng đang ở Đà Lạt.",
+    "bai_ke": "Bà con mình ơi, con đường nhỏ mình đang đi là Nguyễn Văn Trỗi. Thời Pháp, đường mang tên An Nam. Sau đó đổi tên Hàm Nghi, rồi từ năm 1976 mới là Nguyễn Văn Trỗi.\n\nNhưng người đi chơi Đà Lạt bây giờ hay gọi nó bằng một cái tên khác: phố kem bơ.\n\nKem bơ là món nghe thì lạ mà ăn rồi là nhớ. Trái bơ chín được xay ngay tại quầy cho tươi, cho mịn. Bên trên phủ một lớp kem làm từ dừa tươi, mềm và thơm. Năm 2022, có quán kể công thức nhà mình đã giữ nguyên ba chục năm, không đổi.\n\nCon đường này gom mấy hàng kem lâu năm nhất phố núi. Có hàng kem bắt đầu từ một sạp nhỏ trong chợ Đà Lạt từ những năm 80. Mấy chục năm sau, con cháu trong nhà mở quán khang trang ngay trên con đường này.\n\nMà lạ lắm bà con. Đà Lạt lạnh như vậy, tối mùa đông có hôm chỉ mười bốn, mười lăm độ. Vậy mà người ta vẫn co ro đứng xếp hàng, chờ tới lượt mua một ly kem lạnh. Cuối tuần, có quán hết chỗ ngồi.\n\nChiều tối, dọc đường còn có thêm mấy bếp bánh tráng nướng than hồng. Ngay giữa đường, trên một ngọn đồi thấp, là chùa Linh Sơn, bậc thang dẫn lên ngắn mà dốc.\n\nVậy đó bà con. Ở phố núi, người ta ăn kem không đợi trời nóng. Cứ ghé Nguyễn Văn Trỗi, cầm ly kem bơ trên tay, hà hơi ra khói, là thấy mình đúng đang ở Đà Lạt.",
     "nguon": [
      "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/nguyen-van-troi.aspx",
      "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
@@ -13783,7 +13799,8 @@
      "https://vinwonders.com/vi/wonderpedia/news/kem-bo-da-lat/",
      "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/banh-trang-nuong-da-lat",
      "https://en.wikipedia.org/wiki/Linh_Son_Pagoda",
-     "https://mia.vn/cam-nang-du-lich/chua-linh-son-vieng-tham-chon-thien-dinh-lau-doi-o-da-lat-1365"
+     "https://mia.vn/cam-nang-du-lich/chua-linh-son-vieng-tham-chon-thien-dinh-lau-doi-o-da-lat-1365",
+     "https://www.openstreetmap.org/way/99660976"
     ],
     "nguon_du_kien": [
      {
@@ -13846,9 +13863,16 @@
        "https://mia.vn/cam-nang-du-lich/chua-linh-son-vieng-tham-chon-thien-dinh-lau-doi-o-da-lat-1365"
       ],
       "do_chac": "cao"
+     },
+     {
+      "du_kien": "Soát 04/12/2026: đường một chiều — OpenStreetMap way 99660976 (Nguyễn Văn Trỗi) gắn oneway=yes; bỏ tuổi 'ba bốn chục năm' (tính theo bài 2022, sẽ cũ dần), ghi rõ lời quán kể năm 2022",
+      "nguon": [
+       "https://www.openstreetmap.org/way/99660976"
+      ],
+      "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -14276,7 +14300,7 @@
    "chuyen_ke": {
     "tieu_de": "Nhà thờ trên đồi và chữ K'Ho",
     "cau_mo": "Trên ngọn đồi ở đường Nguyễn Văn Trỗi là nhà thờ Tin Lành Đà Lạt. Ngôi nhà thờ này gắn với một chuyện ít ai biết: những con chữ đầu tiên của tiếng K'Ho đó bà con.",
-    "bai_ke": "Bà con mình ơi, ngôi nhà thờ mái nhọn trên đồi này là nhà thờ Tin Lành đầu tiên của Đà Lạt.\n\nChuyện bắt đầu từ một căn nhà nhỏ. Những tín hữu Tin Lành đầu tiên ở Đà Lạt nhóm nhau trong một căn nhà trên đường Minh Mạng, nay là đường Trương Công Định. Có vợ chồng giáo sĩ Jackson cùng mục sư Lê Văn Quế lo việc giảng đạo.\n\nRồi tới một chuyện ít ai biết. Có một người K'Ho tên K'Sol, biết ba thứ tiếng: K'Ho, Pháp và Việt. Ông cùng giáo sĩ Jackson và mục sư Nguyễn Văn Tầm ngồi làm chữ viết cho tiếng K'Ho, rồi dịch Kinh Thánh, dịch Thánh ca. Báo Thanh Niên kể, trước khi nhà thờ xây xong, Đà Lạt đã có một trường Kinh Thánh cho người K'Ho.\n\nNăm 1942, nhà thờ khánh thành trên ngọn đồi cạnh đường Hàm Nghi, nay là Nguyễn Văn Trỗi. Ảnh cũ cho thấy đó là một nhà nguyện nhỏ, mái dốc, cổng và cửa sổ vòm nhọn.\n\nMấy chục năm sau, ngôi nhà cũ được thay bằng nhà thờ mới, mái chữ A dựng cao, cửa sổ mái lớn, nhìn gợi dáng nhà rông Tây Nguyên. Nhiều người tưởng đây vẫn là ngôi nhà năm 1942, nhưng Hội Thánh nói rõ đây là nhà thờ xây mới. Bên trong không có tượng thánh, chỉ có một cây thập tự.\n\nCòn mấy trang chữ K'Ho thì đã thành sách. Tới cuối những năm 1960, người K'Ho đã đọc được Tân Ước bằng chính tiếng của mình, in ra năm ngàn cuốn.\n\nVậy đó bà con. Một ngọn đồi, một ngôi nhà thờ, và những con chữ đầu tiên cho tiếng nói của người K'Ho.",
+    "bai_ke": "Bà con mình ơi, ngôi nhà thờ mái nhọn trên đồi này là nhà thờ Tin Lành đầu tiên của Đà Lạt.\n\nChuyện bắt đầu từ một căn nhà nhỏ. Những tín hữu Tin Lành đầu tiên ở Đà Lạt nhóm nhau trong một căn nhà trên đường Minh Mạng, nay là đường Trương Công Định. Có vợ chồng giáo sĩ Jackson cùng mục sư Lê Văn Quế lo việc giảng đạo.\n\nRồi tới một chuyện ít ai biết. Có một người K'Ho tên K'Sol, biết ba thứ tiếng: K'Ho, Pháp và Việt. Ông cùng giáo sĩ Jackson và mục sư Nguyễn Văn Tầm ngồi làm chữ viết cho tiếng K'Ho, rồi dịch Kinh Thánh, dịch Thánh ca. Báo Thanh Niên kể, trước khi nhà thờ xây xong, Đà Lạt đã có một trường Kinh Thánh cho người K'Ho.\n\nNăm 1942, nhà thờ khánh thành trên ngọn đồi cạnh đường Hàm Nghi, nay là Nguyễn Văn Trỗi. Ảnh cũ cho thấy đó là một nhà nguyện nhỏ, mái dốc, cổng và cửa sổ vòm nhọn.\n\nMấy chục năm sau, ngôi nhà cũ được thay bằng nhà thờ mới, mái chữ A dựng cao, cửa sổ mái lớn, nhìn gợi dáng nhà rông Tây Nguyên. Nhiều người tưởng đây vẫn là ngôi nhà năm 1942, nhưng Hội Thánh nói rõ đây là nhà thờ xây mới. Bên trong không có tượng thánh, chỉ có một cây thập tự.\n\nCòn mấy trang chữ K'Ho thì đã thành sách. Báo Thanh Niên kể, tới cuối những năm 1960, người K'Ho đã đọc được Tân Ước bằng chính tiếng của mình, in ra năm ngàn cuốn.\n\nVậy đó bà con. Một ngọn đồi, một ngôi nhà thờ, và những con chữ đầu tiên cho tiếng nói của người K'Ho.",
     "nguon": [
      "https://thanhnien.vn/nha-tho-tin-lanh-dau-tien-o-da-lat-va-5000-tan-uoc-kho-18526101022112103.htm",
      "https://lamdong360.net/post/nha-tho-hoi-thanh-tin-lanh-da-lat",
@@ -14324,7 +14348,7 @@
       "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -14373,7 +14397,7 @@
    "chuyen_ke": {
     "tieu_de": "Nhà thương các bà mẹ tìm tới",
     "cau_mo": "Bệnh viện Đa khoa tỉnh Lâm Đồng trên đường Phạm Ngọc Thạch, bản đồ năm 1963 ghi là Dân Y Viện. Người Đà Lạt xưa thì gọi gọn là nhà thương đó bà con.",
-    "bai_ke": "Bà con mình ơi, chữ Dân Y Viện trên bản đồ năm 1963 nghĩa là bệnh viện dân sự, chỗ khám chữa bệnh cho người dân. Người Đà Lạt xưa thì quen miệng gọi là nhà thương.\n\nĐà Lạt có nhà thương từ rất sớm. Một bài điều tra của một bác sĩ Pháp, in năm 1927, có nhắc tới bệnh viện Đà Lạt mấy năm trước đó. Lạ là đàn bà vào viện phần lớn không phải vì bệnh, mà là để sinh con. Trong một năm, bài ghi tám mươi tám ca sinh. Có điều nhà thương thời đó có nằm đúng chỗ này hay không thì tụi em chưa tìm được giấy tờ.\n\nÍt năm sau, một luận án y khoa của một bác sĩ người Việt ghi: Đà Lạt đang xây một bệnh viện lớn. Báo Tràng An cũng đưa tin mở thầu làm thêm một nhà phát thuốc ở nhà thương Đà Lạt. Có lần hội người Việt tổ chức chạy bộ một vòng thành phố, đường chạy đi ngang nhà thương, như một cái mốc ai cũng biết.\n\nCác trang giới thiệu bệnh viện bây giờ kể, từ thời Pháp Dân Y Viện Đà Lạt đã khám chữa bệnh cho bà con các dân tộc quanh vùng. Về sau bệnh viện xây thêm khoa sản, khu mổ, phòng chụp X-quang.\n\nKhi tỉnh Lâm Đồng mới được lập, nhà thương của Đà Lạt thành bệnh viện của cả tỉnh. Bây giờ là Bệnh viện Đa khoa tỉnh Lâm Đồng, chừng tám trăm giường, lo cho người bệnh khắp tỉnh.\n\nVậy đó bà con. Từ cái nhà thương mà các bà mẹ phố núi buổi đầu tìm tới để sinh con, giờ thành bệnh viện lớn của cả tỉnh.",
+    "bai_ke": "Bà con mình ơi, chữ Dân Y Viện trên bản đồ năm 1963 nghĩa là bệnh viện dân sự, chỗ khám chữa bệnh cho người dân. Người Đà Lạt xưa thì quen miệng gọi là nhà thương.\n\nĐà Lạt có nhà thương từ rất sớm. Một bài điều tra của một bác sĩ Pháp, in năm 1927, có nhắc tới bệnh viện Đà Lạt mấy năm trước đó. Lạ là đàn bà vào viện phần lớn không phải vì bệnh, mà là để sinh con. Trong một năm, bài ghi tám mươi tám ca sinh. Có điều nhà thương thời đó có nằm đúng chỗ này hay không thì tụi em chưa tìm được giấy tờ.\n\nÍt năm sau, một luận án y khoa của một bác sĩ người Việt ghi: Đà Lạt đang xây một bệnh viện lớn. Báo Tràng An cũng đưa tin mở thầu làm thêm một nhà phát thuốc ở nhà thương Đà Lạt. Có lần hội người Việt tổ chức chạy bộ một vòng thành phố, đường chạy đi ngang nhà thương, như một cái mốc ai cũng biết.\n\nCác trang giới thiệu bệnh viện bây giờ kể, từ thời Pháp Dân Y Viện Đà Lạt đã khám chữa bệnh cho bà con các dân tộc quanh vùng. Về sau bệnh viện xây thêm khoa sản, khu mổ, phòng chụp X-quang.\n\nNăm 1976, Đà Lạt nhập vào tỉnh Lâm Đồng, nhà thương của Đà Lạt thành bệnh viện của cả tỉnh. Bây giờ là Bệnh viện Đa khoa tỉnh Lâm Đồng, chừng tám trăm giường, lo cho người bệnh khắp tỉnh.\n\nVậy đó bà con. Từ cái nhà thương mà các bà mẹ phố núi buổi đầu tìm tới để sinh con, giờ thành bệnh viện lớn của cả tỉnh.",
     "nguon": [
      "https://hellobacsi.com/care/benh-vien/benh-vien-da-khoa-tinh-lam-dong-2247/",
      "https://nhathuoclongchau.com.vn/bai-viet/gioi-thieu-tong-quan-ve-benh-vien-da-khoa-lam-dong.html",
@@ -14439,9 +14463,17 @@
        "https://www.openstreetmap.org/way/473556887"
       ],
       "do_chac": "cao"
+     },
+     {
+      "du_kien": "Soát 04/12/2026: tỉnh Lâm Đồng có từ trước (1958 đã có tỉnh Lâm Đồng và Tuyên Đức); năm 1976 hợp nhất Lâm Đồng, Tuyên Đức, Đà Lạt → bài ghi 'Năm 1976, Đà Lạt nhập vào tỉnh Lâm Đồng' thay 'khi tỉnh Lâm Đồng mới được lập'",
+      "nguon": [
+       "https://hellobacsi.com/care/benh-vien/benh-vien-da-khoa-tinh-lam-dong-2247/",
+       "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t"
+      ],
+      "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [],
@@ -14526,8 +14558,8 @@
    "cau_ngan": [],
    "chuyen_ke": {
     "tieu_de": "Bốn học trò ngày khai giảng",
-    "cau_mo": "Trên đồi thông đường Hoàng Văn Thụ, xưa có ngôi trường Pháp đầu tiên của Đà Lạt, gọi là Petit Lycée. Ngày khai trường, cả trường chỉ có bốn đứa học trò đó bà con.",
-    "bai_ke": "Bà con mình ơi, trên bản đồ năm 1963, chỗ này ghi Trường Tiểu học Yersin. Người Pháp gọi là Petit Lycée, tức trường nhỏ, phần tiểu học của trường Lycée Đà Lạt. Đây là ngôi trường Pháp đầu tiên của thành phố. Báo Người Đô Thị ghi trường nằm trên khu đồi thông đầu đường Jean O'Neil, nay là đường Hoàng Văn Thụ.\n\nTrường lập theo nghị định của ông Toàn quyền, khai giảng giữa tháng 9 năm 1927. Lúc đầu chưa có nhà riêng. Báo xưa kể, nhà nước mua lại khách sạn của ông Courrèges cùng mười lăm héc ta đất bên cạnh, sửa lại cho học trò học.\n\nNgày khai giảng, theo một cuốn sách của Nha Học chính thời đó, trường chỉ có bốn học trò, đều là học trò đi về trong ngày. Vậy mà tới cuối năm học đã gần năm chục em, phân nửa ở nội trú.\n\nCuốn sách đó còn kể đời học trò trên đồi. Sáng nào giám thị cũng soát áo len, áo khoác trước khi cho ra khỏi phòng ngủ, vì trưa có khi nóng mà sáng tối lúc nào cũng lạnh. Thứ Năm, Chủ nhật được uống sô-cô-la sữa thay cà phê sữa. Sáng thứ Năm cả trường ngồi viết thư về nhà, thư đi luôn chuyến tàu đêm xuống Sài Gòn.\n\nHồi trường lớn bên kia thành phố chưa xong, các lớp trung học cũng phải ở nhờ trường nhỏ này. Về sau mỗi trường một đầu thành phố, có xe buýt chở học trò qua lại.\n\nBây giờ trên đồi là một cơ sở của Trường Cao đẳng Đà Lạt.\n\nVậy đó bà con. Ngôi trường Pháp đầu tiên của Đà Lạt bắt đầu bằng đúng bốn học trò.",
+    "cau_mo": "Trên đồi thông đường Hoàng Văn Thụ, xưa có ngôi trường Pháp tên Petit Lycée, chỗ khởi đầu của trường Lycée Đà Lạt. Ngày khai trường, cả trường chỉ có bốn đứa học trò đó bà con.",
+    "bai_ke": "Bà con mình ơi, trên bản đồ năm 1963, chỗ này ghi Trường Tiểu học Yersin. Người Pháp gọi là Petit Lycée, tức trường nhỏ, phần tiểu học của trường Lycée Đà Lạt. Báo Người Đô Thị gọi đây là ngôi trường Pháp đầu tiên của thành phố, dù trước đó Đà Lạt đã có trường của các bà sơ Nazareth. Báo cũng ghi trường nằm trên khu đồi thông đầu đường Jean O'Neil, nay là đường Hoàng Văn Thụ.\n\nTrường lập theo nghị định của ông Toàn quyền, khai giảng giữa tháng 9 năm 1927. Lúc đầu chưa có nhà riêng. Báo xưa kể, nhà nước mua lại khách sạn của ông Courrèges cùng mười lăm héc ta đất bên cạnh, sửa lại cho học trò học.\n\nNgày khai giảng, theo một cuốn sách của Nha Học chính thời đó, trường chỉ có bốn học trò, đều là học trò đi về trong ngày. Vậy mà tới cuối năm học đã gần năm chục em, phân nửa ở nội trú.\n\nCuốn sách đó còn kể đời học trò trên đồi. Sáng nào giám thị cũng soát áo len, áo khoác trước khi cho ra khỏi phòng ngủ, vì trưa có khi nóng mà sáng tối lúc nào cũng lạnh. Thứ Năm, Chủ nhật được uống sô-cô-la sữa thay cà phê sữa. Sáng thứ Năm cả trường ngồi viết thư về nhà, thư đi luôn chuyến tàu đêm xuống Sài Gòn.\n\nHồi trường lớn bên kia thành phố chưa xong, các lớp trung học cũng phải ở nhờ trường nhỏ này. Về sau mỗi trường một đầu thành phố, có xe buýt chở học trò qua lại.\n\nBây giờ trên đồi là một cơ sở của Trường Cao đẳng Đà Lạt.\n\nVậy đó bà con. Trường Lycée lớn của Đà Lạt bắt đầu bằng đúng bốn học trò.",
     "nguon": [
      "https://nguoidothi.net.vn/ngoi-truong-phap-dau-tien-tai-da-lat-30463.html",
      "https://en.wikipedia.org/wiki/Lyc%C3%A9e_Yersin",
@@ -14536,7 +14568,8 @@
      "https://humazur.univ-cotedazur.fr/s/humazur/item/29570",
      "https://cddl.edu.vn/pages/gioi-thieu-truong.html",
      "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Cao_%C4%91%E1%BA%B3ng_%C4%90%C3%A0_L%E1%BA%A1t",
-     "https://www.openstreetmap.org/way/1086020940"
+     "https://www.openstreetmap.org/way/1086020940",
+     "docs/research/chuyen_pho/truong-nazareth.json (kho)"
     ],
     "nguon_du_kien": [
      {
@@ -14598,9 +14631,17 @@
        "https://www.openstreetmap.org/way/1086020940"
       ],
       "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Soát 04/12/2026: 'trường Pháp đầu tiên' chỉ là lời Người Đô Thị; kho ghi trường Nazareth khai giảng 20/12/1919 và École française 1919 (chuyện truong-nazareth, truong-doan-thi-diem) → bài kể nói rõ là lời báo, nhắc có trường Nazareth trước",
+      "nguon": [
+       "https://nguoidothi.net.vn/ngoi-truong-phap-dau-tien-tai-da-lat-30463.html",
+       "docs/research/chuyen_pho/truong-nazareth.json (kho)"
+      ],
+      "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -14660,7 +14701,7 @@
    "chuyen_ke": {
     "tieu_de": "Con đường ngắn sát bên chợ",
     "cau_mo": "Mình đang chạy vô đường Phan Bội Châu, con đường ngắn ngay sát chợ Đà Lạt đó bà con.",
-    "bai_ke": "Bà con để ý nha, đường Phan Bội Châu ngắn lắm. Chỉ chừng năm trăm mét, chạy từ sát chợ Đà Lạt đổ xuống đường Bùi Thị Xuân.\n\nCon đường này mang tên cụ Phan Bội Châu, một nhà nho nổi tiếng đầu thế kỷ hai mươi của nước mình.\n\nCòn tên xưa thời Pháp là gì? Nghe kể trong một bảng tên đường cũ, chỗ này hồi đó tên là Van Vollenhoven. Cái tên nghe lạ tai, đọc muốn líu lưỡi. Nhưng tới giờ, tụi em mới thấy đúng một nguồn ghi vậy, chưa có giấy tờ nào khác để đối chiếu. Đổi qua tên Phan Bội Châu năm nào thì cũng chưa ai ghi lại. Nên bà con nghe cho biết vậy thôi nha.\n\nCái chắc chắn là: con đường nằm sát chợ, nên ai lên chơi cũng đi ngang. Hai bên đường bây giờ nhiều khách sạn, đi bộ vài phút là tới chợ, tới chợ đêm. Tối tối còn có mấy quán nướng, quán cháo mở tới khuya cho khách đi chợ đêm về.\n\nMột con đường nhỏ, lịch sử còn nhiều chỗ trống. Có khi bà con nào là người Đà Lạt lâu năm, còn nhớ chuyện xưa của con đường này, thì kể thêm cho mọi người nghe với.",
+    "bai_ke": "Bà con để ý nha, đường Phan Bội Châu ngắn lắm. Chỉ chừng năm trăm mét, chạy từ sát chợ Đà Lạt đổ xuống đường Bùi Thị Xuân.\n\nCon đường này mang tên cụ Phan Bội Châu, một nhà nho nổi tiếng đầu thế kỷ hai mươi của nước mình.\n\nCòn tên xưa thời Pháp là gì? Nghe kể trong một bảng tên đường cũ, chỗ này hồi đó tên là Van Vollenhoven. Cái tên nghe lạ tai, đọc muốn líu lưỡi. Nhưng tới giờ, tụi em mới thấy đúng một nguồn ghi vậy, chưa có giấy tờ nào khác để đối chiếu. Đổi qua tên Phan Bội Châu năm nào thì cũng chưa ai ghi lại. Nên bà con nghe cho biết vậy thôi nha.\n\nCái chắc chắn là: con đường nằm sát chợ, nên ai lên chơi cũng đi ngang. Hai bên đường bây giờ nhiều khách sạn, đi bộ vài phút là tới chợ, tới chợ đêm. Tối tối còn có mấy quán nướng, quán cháo cho khách đi chợ đêm về.\n\nMột con đường nhỏ, lịch sử còn nhiều chỗ trống. Có khi bà con nào là người Đà Lạt lâu năm, còn nhớ chuyện xưa của con đường này, thì kể thêm cho mọi người nghe với.",
     "nguon": [
      "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
      "https://www.openstreetmap.org/",
@@ -14714,7 +14755,7 @@
       "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": true
    },
    "anh": [
@@ -17239,7 +17280,7 @@
    "cau_ngan": [],
    "chuyen_ke": {
     "tieu_de": "Một ngàn cây giống đi bốn tháng",
-    "cau_mo": "Mùa này mà thấy hồng chín đỏ cây, đào mận trổ bông, thì nhớ mấy cây trái xứ lạnh ấy từng đi một chặng đường rất xa mới lên tới núi.",
+    "cau_mo": "Hễ thấy hồng chín đỏ cây, đào mận trổ bông, thì nhớ mấy cây trái xứ lạnh ấy từng đi một chặng đường rất xa mới lên tới núi.",
     "bai_ke": "Bà con mình ơi, hồng, đào, mận xứ lạnh ở Đà Lạt từ đâu mà có? Một bài báo khoa học tiếng Pháp in hơn trăm năm trước kể lại một đoạn.\n\nTháng Giêng năm 1920, người ta để dành một ngàn không trăm hai mươi tám cây ăn trái, gửi lên trạm Đankia dưới chân núi Lang Biang. Ngặt nỗi đường xá hồi đó xa xôi, cây gửi đi bốn tháng mới tới nơi. Chỉ cứu được một phần. Sống khỏe nhất là mấy cây đào lai, đã ra trái, chín vào khoảng tháng Chín tới tháng Mười Một.\n\nCũng trong mấy năm đó, một trạm ở Trấn Ninh bên Lào, cũng là vùng núi cao, gửi sang Đankia cả trăm cây ghép: đào, mận, lê, mơ, táo tây, hạt dẻ Nhật, và bốn chục cây hồng Nhật. Kèm theo là mấy trăm cây đào Lào mọc từ hột.\n\nTác giả bài báo còn để ý một chuyện: trên cao nguyên Lang Biang có sẵn một loài táo dại. Ông đề nghị đem trồng dọc đường đi, vừa có trái vừa làm cảnh. Ông còn tin đồi thoai thoải quanh Đà Lạt mà chịu bón phân thì thành vườn cây trái, chở xuống Sài Gòn bán.\n\nNghe kể, cây hồng tới Đà Lạt bằng nhiều đường, mà một đường là vườn ươm của người Pháp ở Đankia. Còn bốn chục cây hồng Nhật năm ấy có phải là tổ tiên của vườn hồng bây giờ không, thì chưa có tài liệu nào nói chắc.\n\nVậy đó bà con. Ăn trái hồng Đà Lạt, nhớ có những cây giống từng đi bốn tháng đường mới lên tới núi.",
     "nguon": [
      "https://archive.org/details/revue-int-de-botanique-appliquee-et-agriculture-tropicale_1923-01-31_3",
@@ -17297,7 +17338,7 @@
       "do_chac": "chưa chắc"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [],
@@ -17560,7 +17601,7 @@
    "cau_ngan": [],
    "chuyen_ke": {
     "tieu_de": "Đèn điện trên cột gỗ",
-    "cau_mo": "Đà Lạt bây giờ đêm nào cũng sáng đèn khắp các ngả. Gần trăm năm trước, có điện rồi mà nhiều góc phố vẫn còn tối om.",
+    "cau_mo": "Đà Lạt bây giờ đêm nào cũng sáng đèn khắp các ngả. Hơn trăm năm trước, có điện rồi mà nhiều góc phố vẫn còn tối om.",
     "bai_ke": "Bà con mình ơi, đèn đường Đà Lạt bây giờ sáng khắp. Mà hồi đầu, có điện rồi cũng chưa sáng được hết phố đâu.\n\nNăm 1925, một tờ báo ở Sài Gòn tả: điện mới thắp sáng khu người Âu với vài con phố bên khu người Việt. Nhiều góc phố còn tối om. Cột điện hồi đó còn làm bằng gỗ.\n\nChừng một năm sau, có ông bác sĩ lên Đà Lạt ghi lại: thành phố đã có nhà máy điện, nằm gần một con suối có bóng cây.\n\nÍt lâu sau, Hà Thành ngọ báo đưa tin nhà nước vừa đặt ở Đà Lạt một nhà máy điện mới, có hai động cơ, để phát điện khắp tỉnh thành.\n\nTới đầu những năm 1930, một cuốn sách về xứ Trung Kỳ kể Đà Lạt là một trong mấy đô thị đã có điện, dùng để thắp đèn, chạy quạt, làm nước đá. Cũng cuốn đó ghi Đà Lạt là một trong ba đô thị Trung Kỳ có nước máy. Cuối những năm 1930, sách du lịch đã khoe Đà Lạt có đại lộ trải nhựa, có điện ban đêm, trông như một thành phố lớn.\n\nCó điều, điện hồi ấy chạy bằng máy dầu. Phố lớn nhanh, máy theo không kịp. Đầu những năm 1940, báo kể nhà máy cũ chạy dầu chỉ được chừng bốn trăm ki-lô-oát. Người ta phải tính tới chuyện lấy sức nước thác Ankroët để làm điện.\n\nVậy đó bà con. Ánh đèn vàng của phố núi bây giờ bắt đầu từ mấy ngọn đèn trên cột gỗ, giữa những con phố còn nhiều góc tối.",
     "nguon": [
      "https://entreprises-coloniales.fr/inde-indochine/Barrage_d_Ankroet.pdf#page=1",
@@ -17625,7 +17666,7 @@
       "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-03",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [],
@@ -17934,7 +17975,7 @@
    "cau_ngan": [],
    "chuyen_ke": {
     "tieu_de": "Hai con dốc của đường số 11",
-    "cau_mo": "Gần trăm năm trước, xe hơi từ biển Phan Rang lên Đà Lạt phải leo hai con dốc lớn. Con dốc sau có một cái tên Tây nghe rất lạ: Arbre-Broyé.",
+    "cau_mo": "Hồi những năm 1930, xe hơi từ biển Phan Rang lên Đà Lạt phải leo hai con dốc lớn. Con dốc sau có một cái tên Tây nghe rất lạ: Arbre-Broyé.",
     "bai_ke": "Bà con mình ơi, thời ông bà mình, từ biển Phan Rang lên Đà Lạt đã có đường cho xe hơi chạy. Người Pháp gọi là đường thuộc địa số 11.\n\nMột cuốn sách năm 1931 tả con đường này khá kỹ. Đường dài một trăm lẻ bảy cây số, từ Phan Rang qua Dran, tức Đơn Dương bây giờ, rồi lên Đà Lạt. Cả tuyến rải đá, sách gọi là con đường du lịch lên cao nguyên.\n\nKhó nhất là hai con dốc. Dốc thứ nhất là dốc Bellevue ở vùng Sông Pha, nay là đèo Ngoạn Mục, leo lên cao nguyên Đơn Dương. Dốc thứ hai là dốc Arbre-Broyé, leo tiếp từ Đơn Dương lên Đà Lạt.\n\nArbre-Broyé, tiếng Pháp, nghĩa là cái cây bị nghiền nát. Báo xưa kể cái tên ấy để nhớ một cây cổ thụ to tới mức phải cưa từng khúc mới hạ được. Thực hư ra sao thì chưa có giấy tờ nào nói chắc.\n\nHồi đó đường sắt răng cưa còn làm dở, tàu mới chạy tới Arbre-Broyé là hết. Khách phải xuống, sang xe hơi đi nốt. Sách kể khúc đường bộ từ Arbre-Broyé lên Đà Lạt xe tải từ Tháp Chàm chạy nườm nượp.\n\nĐường xa thì phải có chỗ nghỉ chân. Báo kể ở Dran và ở Bellevue có quán trọ cho khách ghé ăn trưa. Một cuốn sách du lịch năm 1938 còn ghi một khách sạn nhỏ tên Bellevue, chỉ có bốn phòng.\n\nBáo xưa cũng kể đỉnh dốc Bellevue là chỗ giáp ranh giữa tỉnh Phan Rang và Đà Lạt. Có khách quý lên, người Đà Lạt ra tận đó đón.\n\nVậy đó bà con. Lần sau xe mình leo dốc lên phố núi, thử nhớ hai cái tên xưa: Bellevue và Arbre-Broyé.",
     "nguon": [
      "https://archive.org/download/40BAVH/31_12BVH.PDF#page=242",
@@ -18011,7 +18052,7 @@
       "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-03",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [],
@@ -18680,7 +18721,7 @@
    "chuyen_ke": {
     "tieu_de": "Cả Đà Lạt trên một tấm mạt cưa",
     "cau_mo": "Có một năm, người ta nặn nguyên cả Đà Lạt thu nhỏ lại, chỉ rộng chừng hai mét, để chở qua tận Paris cho người bên đó coi.",
-    "bai_ke": "Bà con mình ơi, năm 1931, có người làm nguyên cả thành phố Đà Lạt thu nhỏ lại, để chở qua tận Paris.\n\nBáo Đông Pháp kể chuyện này. Một nhà đo đạc người Pháp làm một tấm sa bàn nổi. Mặt sa bàn ngang hai mét, dài hai mét hai lăm, mà chứa trọn một vùng ngang năm cây số, dài năm cây rưỡi quanh phố.\n\nLàm bằng gì? Bằng mạt cưa trộn với xi măng, nặn thành đồi, thành thung lũng, rồi tô màu. Núi màu đỏ nhạt, sông suối màu xanh, đường sá màu trắng, rừng thông màu xanh lục.\n\nTrên sa bàn có đủ những chỗ Đà Lạt hồi đó hãnh diện nhất. Có khách sạn Langbian Palace, khách sạn Desanti. Có trường Petit Lycée, trường Grand Lycée. Có nhà nghỉ của quan Toàn quyền, toà thị chính, cái hồ giữa phố, thác Cam Ly, nhà ga. Có cả con đường vòng chạy quanh thành phố, người Pháp gọi là đường đi săn.\n\nTấm sa bàn làm ra để đem qua cuộc đấu xảo thuộc địa ở Paris năm đó, cho người bên Pháp thấy cái thành phố trên cao nguyên trông ra sao.\n\nThử nghĩ coi: một tấm mạt cưa tô màu, mà người coi chỉ cần cúi xuống là thấy hết đồi, hết hồ, hết thác của Đà Lạt.\n\nTấm sa bàn đó bây giờ ở đâu, còn hay mất, thì tụi em chưa tìm ra.\n\nVậy đó bà con. Gần trăm năm trước, Đà Lạt đã từng được nặn bằng tay, nằm gọn trên một mặt bàn, đi xa tới Paris.",
+    "bai_ke": "Bà con mình ơi, năm 1931, có người làm nguyên cả thành phố Đà Lạt thu nhỏ lại, để chở qua tận Paris.\n\nBáo Đông Pháp kể chuyện này. Một nhà đo đạc người Pháp làm một tấm sa bàn nổi. Mặt sa bàn ngang hai mét, dài hai mét hai lăm, mà chứa trọn một vùng ngang năm cây số, dài năm cây rưỡi quanh phố.\n\nLàm bằng gì? Bằng mạt cưa trộn với xi măng, nặn thành đồi, thành thung lũng, rồi tô màu. Núi màu đỏ nhạt, sông suối màu xanh, đường sá màu trắng, rừng thông màu xanh lục.\n\nTrên sa bàn có đủ những chỗ Đà Lạt hồi đó hãnh diện nhất. Có khách sạn Langbian Palace, khách sạn Desanti. Có trường Petit Lycée, trường Grand Lycée. Có nhà nghỉ của quan Toàn quyền, toà thị chính, cái hồ giữa phố, thác Cam Ly, nhà ga. Có cả con đường vòng chạy quanh thành phố, người Pháp gọi là đường đi săn.\n\nTấm sa bàn làm ra để đem qua cuộc đấu xảo thuộc địa ở Paris năm đó, cho người bên Pháp thấy cái thành phố trên cao nguyên trông ra sao.\n\nThử nghĩ coi: một tấm mạt cưa tô màu, mà người coi chỉ cần cúi xuống là thấy hết đồi, hết hồ, hết thác của Đà Lạt.\n\nTấm sa bàn đó bây giờ ở đâu, còn hay mất, thì tụi em chưa tìm ra.\n\nVậy đó bà con. Năm 1931, Đà Lạt đã từng được nặn bằng tay, nằm gọn trên một mặt bàn, đi xa tới Paris.",
     "nguon": [
      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfT19310409.2.23",
      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19380426.2.18"
@@ -18713,7 +18754,7 @@
       "do_chac": "chưa chắc"
      }
     ],
-    "ngay_kiem": "2026-12-03",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [],
@@ -18821,8 +18862,8 @@
    "cau_ngan": [],
    "chuyen_ke": {
     "tieu_de": "Thành phố đang xây, con nít má đỏ",
-    "cau_mo": "Phố xá mình đang đi, đúng trăm năm trước còn ngổn ngang hố đất, lò gạch. Có một ông bác sĩ đã đi soi từng vũng nước ở đây.",
-    "bai_ke": "Bà con mình ơi, năm 1926 có một ông bác sĩ người Pháp lên Đà Lạt với một việc lạ: đi tìm lăng quăng, tìm muỗi, coi thành phố mới này có sợ bệnh sốt rét không. Nhờ vậy mình biết Đà Lạt năm ấy trông ra sao.\n\nÔng gọi Đà Lạt là một thành phố đang xây. Chỗ nào cũng đào đất, đắp đất, mở đường. Lò gạch có ở nhiều nơi. Thợ gạch đào đất làm gạch thành những cái hố rộng mà nông, mưa xuống là đọng nước. Đà Lạt cũng đã có nhà máy điện, nằm gần một con suối có bóng cây.\n\nNgười Âu ở hẳn trên này còn ít. Dân trong phố phần lớn là người Việt từ dưới xuôi lên. Có người lên làm thợ, rồi nông dân, người buôn bán tới ở luôn. Họ đi lại với miền biển, với Dran, Di Linh bằng xe khách, xe tải, đều đặn lắm.\n\nÔng thấy nhiều nhà trữ nước ăn trong lu có đậy nắp đàng hoàng. Ông ghé một ngôi trường có chừng sáu chục em nhỏ, sạch sẽ, quần áo tươm tất, má hồng hào. Ông viết, trẻ em Đà Lạt khỏe mạnh lạ thường, đi khắp Nam Trung Kỳ và Nam Kỳ chưa thấy ở đâu như vậy.\n\nCũng năm đó, có người đắp thêm một cái hồ mới cách phố chừng ba cây số về phía tây. Nhiều khả năng đó là hồ của ông O'Neill, đắp đập chặn suối Cam Ly phía dưới thác để tưới trại rau. Còn hồ ấy nay ra sao thì chưa ai nói chắc.\n\nVậy đó bà con. Trăm năm trước, phố núi mình còn ngổn ngang gạch đất, mà đã nổi tiếng là nơi con nít mau lớn, má đỏ hây hây.",
+    "cau_mo": "Phố xá mình đang đi, hồi năm 1926 còn ngổn ngang hố đất, lò gạch. Có một ông bác sĩ đã đi soi từng vũng nước ở đây.",
+    "bai_ke": "Bà con mình ơi, năm 1926 có một ông bác sĩ người Pháp lên Đà Lạt với một việc lạ: đi tìm lăng quăng, tìm muỗi, coi thành phố mới này có sợ bệnh sốt rét không. Nhờ vậy mình biết Đà Lạt năm ấy trông ra sao.\n\nÔng gọi Đà Lạt là một thành phố đang xây. Chỗ nào cũng đào đất, đắp đất, mở đường. Lò gạch có ở nhiều nơi. Thợ gạch đào đất làm gạch thành những cái hố rộng mà nông, mưa xuống là đọng nước. Đà Lạt cũng đã có nhà máy điện, nằm gần một con suối có bóng cây.\n\nNgười Âu ở hẳn trên này còn ít. Dân trong phố phần lớn là người Việt từ dưới xuôi lên. Có người lên làm thợ, rồi nông dân, người buôn bán tới ở luôn. Họ đi lại với miền biển, với Dran, Di Linh bằng xe khách, xe tải, đều đặn lắm.\n\nÔng thấy nhiều nhà trữ nước ăn trong lu có đậy nắp đàng hoàng. Ông ghé một ngôi trường có chừng sáu chục em nhỏ, sạch sẽ, quần áo tươm tất, má hồng hào. Ông viết, trẻ em Đà Lạt khỏe mạnh lạ thường, đi khắp Nam Trung Kỳ và Nam Kỳ chưa thấy ở đâu như vậy.\n\nCũng năm đó, có người đắp thêm một cái hồ mới cách phố chừng ba cây số về phía tây. Nhiều khả năng đó là hồ của ông O'Neill, đắp đập chặn suối Cam Ly phía dưới thác để tưới trại rau. Còn hồ ấy nay ra sao thì chưa ai nói chắc.\n\nVậy đó bà con. Năm 1926, phố núi mình còn ngổn ngang gạch đất, mà đã nổi tiếng là nơi con nít mau lớn, má đỏ hây hây.",
     "nguon": [
      "https://archive.org/details/bulletin-de-la-societe-de-pathologie-exotique_1927_20_5",
      "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf",
@@ -18890,7 +18931,7 @@
       "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-03",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -18936,7 +18977,7 @@
    "cau_ngan": [],
    "chuyen_ke": {
     "tieu_de": "Trại bò sữa dưới thác Cam Ly",
-    "cau_mo": "Xuôi suối Cam Ly qua khỏi thác, gần trăm năm trước có một cái trại rau, trại bò lớn. Trại có đập nước, có điện riêng, lại làm được cả nước đá.",
+    "cau_mo": "Xuôi suối Cam Ly qua khỏi thác, hồi những năm 1920 có một cái trại rau, trại bò lớn. Trại có đập nước, có điện riêng, lại làm được cả nước đá.",
     "bai_ke": "Bà con mình ơi, xuôi suối Cam Ly qua khỏi thác một quãng, xưa có một cái trại mà báo Pháp gọi là trại kiểu mẫu Cam Ly.\n\nChủ trại là một ông người Pháp tên Jean O'Neill. Năm 1924 ông được phép lấy nước suối Cam Ly. Ông đắp một con đập phía dưới khu phố, dưới con thác, để có nước tưới. Đất trại rộng mấy trăm héc-ta, trên một cao nguyên đất đỏ, cách phố chừng ba, bốn cây số.\n\nNước từ đập theo kênh chảy tới một nhà máy nhỏ, đổ xuống quay tua-bin. Tua-bin vừa bơm nước lên đồi để tưới, vừa chạy máy phát điện. Điện thắp sáng cả trại, chạy xưởng cưa, xưởng sửa máy, chạy máy làm bơ. Lại có một cái máy làm nước đá, đá đem cấp cho mấy khách sạn Đà Lạt.\n\nTrong chuồng là bò sữa giống Ayr chở từ nước Úc qua. Người ta còn cho bò đực Úc lai với bò ta, mong có bò nhiều sữa. Ngoài vườn có măng tây, atisô, bắp cải, xà lách, cà rốt, khoai tây, có dâu tây, có hoa cẩm chướng, hoa hồng. Rau hoa bán cho khách sạn trong phố, tuần nào cũng gửi xuống Sài Gòn.\n\nKhông phải báo nào cũng khen. Có tờ kể người ta thử vắt sữa bằng máy cho khách coi, con bò sợ quá, phải thôi ngay.\n\nKhoảng năm 1928 trại trồng thêm cà phê. Ít năm sau, báo Sài Gòn còn đăng quảng cáo một thứ cà phê mang tên Cam Ly, nói là đã được giải ở nước ngoài.\n\nVậy đó bà con. Dưới con thác quen thuộc này, Đà Lạt từng có một cái trại tự làm ra điện, ra nước đá, ra sữa.",
     "nguon": [
      "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=2",
@@ -19035,7 +19076,7 @@
       "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-03",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [],
@@ -19874,8 +19915,8 @@
    "cau_ngan": [],
    "chuyen_ke": {
     "tieu_de": "Lay ơn Đà Lạt ra Hà Nội ăn Tết",
-    "cau_mo": "Tết nào hoa Đà Lạt cũng đi khắp nước. Mà chuyện hoa phố núi bay ra Bắc ăn Tết, báo đã viết từ gần năm chục năm trước.",
-    "bai_ke": "Bà con mình ơi, giờ Tết nào hoa Đà Lạt cũng đi khắp nước. Mà chuyện hoa phố núi bay ra Bắc ăn Tết, báo đã viết từ gần năm chục năm trước.\n\nTết năm 1979, báo Lao Động có bài kể: dịp này hoa Đà Lạt thường lên ô tô, lên máy bay, về Sài Gòn, ra Huế, ra tận Hà Nội. Hoa hồng thì cả chục thứ, lay ơn năm bảy màu, rồi phong lan.\n\nCùng số báo, một lá thư Tết kể chuyện phố Hà Nội: nghe đâu năm nay, bên mấy thứ hoa của làng Ngọc Hà, còn có lay ơn Đà Lạt nữa đó. Báo Hà Nội Mới thì đưa tin Hội hoa xuân ở công viên Thống Nhất năm ấy có hoa của mấy thành phố, trong đó có Đà Lạt.\n\nNgọc Hà là một trong mấy làng hoa ngoài Bắc, mà mấy chục năm trước đã có người được tuyển từ đó lên Đà Lạt lập ấp trồng hoa. Giờ hoa Đà Lạt lại bay ngược ra, bày ngay cạnh hoa Ngọc Hà.\n\nCũng Tết đó, có bạn đọc viết thư lên báo Nhân Dân, đề nghị lập một vườn lan lớn ở Đà Lạt để trồng lan bán ra nước ngoài. Hơn chục năm sau, một cuốn sách du lịch kể trong Vườn hoa thành phố, phần phía trong đã dành trồng hoa ly để xuất khẩu. Sách còn kể đủ thứ hồng Đà Lạt: hồng vàng, hồng trắng, hồng phấn, và hồng B.B, đặt tên theo màu son môi của một cô đào điện ảnh Pháp.\n\nVậy đó bà con. Mấy bông lay ơn ra Bắc ăn Tết năm nào giờ đã thành cả một nghề hoa đi khắp nơi.",
+    "cau_mo": "Tết nào hoa Đà Lạt cũng đi khắp nước. Mà chuyện hoa phố núi bay ra Bắc ăn Tết, báo đã viết từ cuối những năm 1970.",
+    "bai_ke": "Bà con mình ơi, giờ Tết nào hoa Đà Lạt cũng đi khắp nước. Mà chuyện hoa phố núi bay ra Bắc ăn Tết, báo đã viết từ cuối những năm 1970.\n\nTết năm 1979, báo Lao Động có bài kể: dịp này hoa Đà Lạt thường lên ô tô, lên máy bay, về Sài Gòn, ra Huế, ra tận Hà Nội. Hoa hồng thì cả chục thứ, lay ơn năm bảy màu, rồi phong lan.\n\nCùng số báo, một lá thư Tết kể chuyện phố Hà Nội: nghe đâu năm nay, bên mấy thứ hoa của làng Ngọc Hà, còn có lay ơn Đà Lạt nữa đó. Báo Hà Nội Mới thì đưa tin Hội hoa xuân ở công viên Thống Nhất năm ấy có hoa của mấy thành phố, trong đó có Đà Lạt.\n\nNgọc Hà là một trong mấy làng hoa ngoài Bắc, mà mấy chục năm trước đã có người được tuyển từ đó lên Đà Lạt lập ấp trồng hoa. Giờ hoa Đà Lạt lại bay ngược ra, bày ngay cạnh hoa Ngọc Hà.\n\nCũng Tết đó, có bạn đọc viết thư lên báo Nhân Dân, đề nghị lập một vườn lan lớn ở Đà Lạt để trồng lan bán ra nước ngoài. Hơn chục năm sau, một cuốn sách du lịch kể trong Vườn hoa thành phố, phần phía trong đã dành trồng hoa ly để xuất khẩu. Sách còn kể đủ thứ hồng Đà Lạt: hồng vàng, hồng trắng, hồng phấn, và hồng B.B, đặt tên theo màu son môi của một cô đào điện ảnh Pháp.\n\nVậy đó bà con. Mấy bông lay ơn ra Bắc ăn Tết năm nào giờ đã thành cả một nghề hoa đi khắp nơi.",
     "nguon": [
      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qio19790125.2.9",
      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qio19790125.2.28",
@@ -19924,7 +19965,7 @@
       "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-03",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [],

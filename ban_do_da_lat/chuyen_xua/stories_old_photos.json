@@ -71,6 +71,19 @@
    },
    "anh": [
     {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ho_xuan_huong_1919_humazur_6291.webp",
+     "nam": "1917–1919",
+     "nam_so": "1917",
+     "thay_gi": "\"Hồ Đà Lạt\" thuở đầu: mặt hồ phẳng giữa rừng thưa, cây chết đứng trong nước (đất mới ngập), một em bé người bản địa đứng nhìn ra hồ. Chú thích gốc \"Le lac de Dalat dans un site d'une grandeur sauvage\".",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur; album \"L'Indochine française. I, Annam\", Gouvernement général de l'Indochine, clichés 1917–1919)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/6291",
+     "tac_gia": "Không rõ (Hum@zur ghi \"Inconnu\")",
+     "co": "1280×886",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ho_xuan_huong_1925_xuan_huong_lake_1920s.webp",
      "nam": "khoảng 1925",
      "nam_so": "1925",
@@ -7012,6 +7025,19 @@
    },
    "anh": [
     {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_thac_cam_ly_1919_humazur_6290.webp",
+     "nam": "1917–1919",
+     "nam_so": "1917",
+     "thay_gi": "Thác Cam Ly: dòng nước trắng đổ qua bậc đá vào vũng rộng, rừng thông hai bên, một chòi lá bên phải; thân thông lớn tiền cảnh. Chú thích gốc \"Chutes de Cam-Ly\".",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur; album \"L'Indochine française. I, Annam\", Gouvernement général de l'Indochine, clichés 1917–1919)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/6290",
+     "tac_gia": "Không rõ (Hum@zur ghi \"Inconnu\"; mission photo-cinématographique du Gouvernement général de l'Indochine)",
+     "co": "1280×893",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_thac_cam_ly_2006_thac_cam_ly.webp",
      "nam": "01/2006",
      "nam_so": "2006",
@@ -11696,6 +11722,32 @@
      "trang": "https://commons.wikimedia.org/wiki/File:A_well-made_moi_dwelling_-_photogr._Gabrielle_Vassal_-_btv1b530853423.jpg",
      "tac_gia": "Gabrielle Maud Vassal (1880–1959)",
      "co": "1280×1274",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_lang_dankia_nguoi_lach_1904_vassal_btv1b530853440.webp",
+     "nam": "1904–1907",
+     "nam_so": "1904",
+     "thay_gi": "Bà Gabrielle Vassal (áo trắng, mũ) đứng trước hai nếp nhà sàn mái lá ở vùng Đankia; một người đàn ông bản địa đứng phía trước, vài phụ nữ, trẻ em sau lưng.",
+     "goc_chup": "",
+     "giay_phep": "Public domain (PD-old-60-expired, PD France, PD US expired)",
+     "trang": "https://commons.wikimedia.org/wiki/File:17_(Annam)_-_photogr._Joseph_Vassal_-_btv1b530853440.jpg",
+     "tac_gia": "Joseph Vassal (1867–1957), kính dương bản; Bibliothèque nationale de France (Gallica btv1b530853440)",
+     "co": "844×840",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_lang_dankia_nguoi_lach_1919_humazur_6295.webp",
+     "nam": "1917–1919",
+     "nam_so": "1917",
+     "thay_gi": "Nhà sàn mái tranh của người bản địa vùng Lang Biang: hai đứa trẻ ngồi trên sàn, thang tre dựa vào, người mẹ địu con đi phía trước, núi xa phía sau. Chú thích gốc \"Une habitation des indigènes du Langbian\".",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur; album \"L'Indochine française. I, Annam\", Gouvernement général de l'Indochine, clichés 1917–1919)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/6295",
+     "tac_gia": "Không rõ (Hum@zur ghi \"Inconnu\")",
+     "co": "888×1280",
      "loai": "anh",
      "khong_ro_cho": false
     }
@@ -20023,7 +20075,21 @@
     "ngay_kiem": "2026-12-03",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_tram_dankia_1919_humazur_6281.webp",
+     "nam": "1917–1919",
+     "nam_so": "1917",
+     "thay_gi": "Làm đất ở vùng Đankia: hàng chục người dân bản địa cuốc đất, trâu kéo phía sau, đồi trọc thoai thoải, xa xa bên phải vài mái nhà. Chú thích gốc \"Travaux des champs dans la région de Dankia\".",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur; album \"L'Indochine française. I, Annam\", Gouvernement général de l'Indochine, clichés 1917–1919)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/6281",
+     "tac_gia": "René Tétart (Hum@zur gắn tên người chụp)",
+     "co": "1280×894",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": null,
    "duong": null

@@ -42,11 +42,6 @@
   ],
   "ky_uc": [
    {
-    "dong": "Báo năm 1927 viết: Lycée Đà Lạt chủ yếu nội trú, cha mẹ ở xa cả ngày đường, thầy trò sống như một nhà.",
-    "nguon": "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf",
-    "chua_chac": false
-   },
-   {
     "dong": "Ngày 10/5/1935 trường được mang tên Yersin; lễ phát thưởng 28/6/1935 có chính bác sĩ Yersin dự.",
     "nguon": "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf",
     "chua_chac": false
@@ -62,9 +57,10 @@
     "chua_chac": false
    },
    {
-    "dong": "Tết Mậu Thân 1968, tháp chuông và hành lang lầu ba trúng đạn; mái đá đen sau vá bằng ngói đỏ Đà Lạt.",
+    "dong": "Sau năm 1968, chỗ mái đá đen bị hư được vá bằng ngói đỏ Đà Lạt.",
     "nguon": "https://www.muctimsonden.com/2021/09/truong-grand-lycee-yersin-va-nam-mau.html",
-    "chua_chac": false
+    "chua_chac": false,
+    "ghi_chu": "Soát 04/12/2026 (bỏ chuyện trúng đạn Tết Mậu Thân — luật không quân sự). Câu cũ: \"Tết Mậu Thân 1968, tháp chuông và hành lang lầu ba trúng đạn; mái đá đen sau vá bằng ngói đỏ Đà Lạt.\""
    },
    {
     "dong": "Cuối thập niên 1960 có thầy Pháp trẻ sang dạy thay nghĩa vụ quân sự, ngày ngày đạp xe lên trường.",
@@ -140,6 +136,12 @@
   ],
   "ky_uc": [
    {
+    "dong": "Báo năm 1927 viết: Lycée Đà Lạt chủ yếu nội trú, cha mẹ ở xa cả ngày đường, thầy trò sống như một nhà.",
+    "nguon": "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf",
+    "chua_chac": false,
+    "ghi_chu": "Soát 04/12/2026: chuyển từ thẻ số 102 sang — năm 1927 Lycée Đà Lạt học ở nhà Courrèges (Petit Lycée, số 103); Grand Lycée giao thầu đầu 1931 (ec_lycee_yersin_1923_1941.json). Giống BO_MOC (102, 1927) trong tools/build_1963_dia_diem.py."
+   },
+   {
     "dong": "Khai giảng 16/9/1927 chỉ có 4 học trò ngoại trú; cuối năm học đã 49 em, 25 em ở nội trú.",
     "nguon": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
     "chua_chac": false
@@ -206,31 +208,13 @@
   "so_1963": 86,
   "anh": [
    {
+    "nam": "1939–1949",
+    "tac_gia": "Coll. famille Marcel Biaille de Langibaudière",
+    "mo_ta": "Ảnh trường năm 1939 (lớp học, phòng nội trú), nữ sinh chạy bộ 1942, lớp học 1948–1949",
     "trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf",
     "anh": "",
-    "nam": "1939",
-    "tac_gia": "Coll. famille Marcel Biaille de Langibaudière",
     "giay_phep": "Không rõ",
-    "dung": "chi_link",
-    "mo_ta": "Trường năm 1939, lớp học, phòng nội trú"
-   },
-   {
-    "trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf",
-    "anh": "",
-    "nam": "1942",
-    "tac_gia": "Coll. famille Marcel Biaille de Langibaudière",
-    "giay_phep": "Không rõ",
-    "dung": "chi_link",
-    "mo_ta": "Nữ sinh chạy bộ năm 1942"
-   },
-   {
-    "trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf",
-    "anh": "",
-    "nam": "1948–1949",
-    "tac_gia": "Coll. famille Marcel Biaille de Langibaudière",
-    "giay_phep": "Không rõ",
-    "dung": "chi_link",
-    "mo_ta": "Một lớp học khoảng 1948, cô giáo và học trò 1949"
+    "dung": "chi_link"
    }
   ],
   "ky_uc": [
@@ -300,22 +284,13 @@
   "so_1963": 79,
   "anh": [
    {
-    "trang": "https://www.muctimsonden.com/2020/12/truong-lasan-adran-alat.html",
-    "anh": "",
     "nam": "trước 1975",
-    "tac_gia": "Không ghi",
-    "giay_phep": "Không rõ",
-    "dung": "chi_link",
-    "mo_ta": "Rừng Ái Ân và trường Lasan Adran xưa"
-   },
-   {
+    "tac_gia": "Không ghi; ảnh cầu thang 1973 do một cựu học sinh gửi",
+    "mo_ta": "Rừng Ái Ân và trường Lasan Adran xưa; cầu thang xuống võ đường judo (1973)",
     "trang": "https://www.muctimsonden.com/2020/12/truong-lasan-adran-alat.html",
     "anh": "",
-    "nam": "1973",
-    "tac_gia": "Anh Sơn (cựu học sinh) gửi",
     "giay_phep": "Không rõ",
-    "dung": "chi_link",
-    "mo_ta": "Cầu thang xuống võ đường judo"
+    "dung": "chi_link"
    }
   ],
   "ky_uc": [
@@ -624,11 +599,6 @@
     "dong": "Mỗi năm trường cho xe nhà binh đón học sinh lớp 12 vào tham quan, mời theo nghiệp binh.",
     "nguon": "https://www.muctimsonden.com/2026/11/mua-phun-lat.html",
     "chua_chac": false
-   },
-   {
-    "dong": "Cuối tháng 3/1975 sinh viên sĩ quan được đưa xuống Phan Rang.",
-    "nguon": "https://en.wikipedia.org/wiki/Vietnamese_National_Military_Academy",
-    "chua_chac": false
    }
   ],
   "tu_lieu": [
@@ -645,16 +615,18 @@
     "vi_sao": "Tài liệu chính phủ Mỹ, có số liệu trường"
    },
    {
-    "loai": "phim",
-    "ten": "La première promotion de l'armée vietnamienne (INA, 1952)",
-    "link": "http://www.ina.fr/histoire-et-conflits/indochine-et-vietnam/video/AFE85004540/la-premiere-promotion-de-l-armee-vietnamienne.fr.html",
-    "vi_sao": "Thời sự phim khóa đầu tiên"
-   },
-   {
     "loai": "bai_viet",
     "ten": "Mưa phùn Đà Lạt (Nguyễn Hoàng Sơn)",
     "link": "https://www.muctimsonden.com/2026/11/mua-phun-lat.html",
     "vi_sao": "Hồi ức buổi học sinh tham quan trường"
+   }
+  ],
+  "ky_uc_bo": [
+   {
+    "dong": "Cuối tháng 3/1975 sinh viên sĩ quan được đưa xuống Phan Rang.",
+    "nguon": "https://en.wikipedia.org/wiki/Vietnamese_National_Military_Academy",
+    "chua_chac": false,
+    "ly_do_bo": "Soát 04/12/2026: quân sự (rút quân 1975)"
    }
   ]
  },
@@ -744,9 +716,10 @@
     "chua_chac": false
    },
    {
-    "dong": "Bà Decoux, vợ Toàn quyền, mất vì tai nạn xe năm 1944, được chôn ngay cạnh nhà thờ.",
+    "dong": "Mộ bà Decoux, vợ Toàn quyền, người đứng ra quyên tiền xây nhà nguyện, nằm phía sau nhà thờ.",
     "nguon": "https://en.wikipedia.org/wiki/Domaine_de_Marie",
-    "chua_chac": false
+    "chua_chac": false,
+    "ghi_chu": "Soát 04/12/2026 (bỏ chuyện tai nạn xe, cái chết; ý \"quyên tiền\" theo báo 1942 trong data/chuyen/domaine-de-marie.json). Câu cũ: \"Bà Decoux, vợ Toàn quyền, mất vì tai nạn xe năm 1944, được chôn ngay cạnh nhà thờ.\" Ý \"quyên tiền\": L'Écho annamite 24/8/1942 (entreprises-coloniales.fr Dalat_Station_d_altitude.pdf tr. 159)."
    },
    {
     "dong": "Gần Giáng sinh các sơ mở hội chợ kermesse gây quỹ nuôi trẻ mồ côi, trẻ lai bị bỏ rơi.",

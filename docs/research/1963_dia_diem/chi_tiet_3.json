@@ -654,15 +654,19 @@
  },
  {
   "so": 102,
-  "nam": "1929",
-  "chi_tiet": "Từ năm 1929, khu Grand Lycée được khởi công trên ngọn đồi cạnh hồ Xuân Hương, nhìn xuống thung lũng ga xe lửa. Điểm nổi bật là dãy lớp học hình vòng cung (vòng ngoài dài 90 m, vòng trong 77 m) ôm lấy sân trường, cùng tháp chuông cao 54 m. Gạch và ngói được chở từ Pháp sang. Có tài liệu ghi khu này xong năm 1935, Địa chí Đà Lạt ghi xong năm 1941.",
+  "nam": "1931",
+  "chi_tiet": "Đầu năm 1931 khu Grand Lycée được giao thầu, xây trên ngọn đồi cạnh hồ Xuân Hương, nhìn xuống thung lũng ga xe lửa; tháng 8/1931 dãy nhà đầu tiên xong nhưng tường còn ẩm, lớp lớn phải học tạm ở Petit Lycée. Các toà nhà mới của kiến trúc sư Moncet làm tiếp tới khoảng năm 1941. Điểm nổi bật là dãy lớp học hình vòng cung (vòng ngoài dài 90 m, vòng trong 77 m) ôm lấy sân trường, cùng tháp chuông cao 54 m. Gạch và ngói được chở từ Pháp sang. Có tài liệu ghi khu này xong năm 1935, Địa chí Đà Lạt ghi xong năm 1941.",
   "nguon": [
    "https://nhandan.vn/doc-dao-kien-truc-truong-cao-dang-da-lat-post958014.html",
    "https://localvietnam.com/lam-dong/dalat/da-lat-pedagogy-college/",
-   "https://en.wikipedia.org/wiki/Lyc%C3%A9e_Yersin"
+   "https://en.wikipedia.org/wiki/Lyc%C3%A9e_Yersin",
+   "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=3",
+   "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=4",
+   "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=26"
   ],
   "chua_chac": false,
-  "khong_them": false
+  "khong_them": false,
+  "ghi_chu": "Soát 04/12/2026: năm cũ \"1929\" (khởi công) không khớp báo xưa (giao thầu đầu 1931) — đổi khoá năm thành 1931 cho khớp mốc ở nhom_D."
  },
  {
   "so": 102,

@@ -224,15 +224,17 @@
   "cung_cho_ghi_chu": "Toạ độ nằm trong vùng 'Sân Golf Đà Lạt' trên OSM.",
   "moc": [
    {
-    "nam": "1922",
-    "su_kien": "Sân golf Đồi Cù mở, được gọi là sân golf đầu tiên của Việt Nam.",
+    "nam": "khoảng 1930",
+    "su_kien": "Sân golf Đồi Cù bắt đầu có, được gọi là sân golf đầu tiên của Việt Nam; tháng 6/1933 báo viết sân đã làm được ba năm.",
     "nguon": [
      "https://www.golfpass.com/courses/22024-dalat-palace-golf-club/",
      "https://vietnamnet.vn/en/the-age-of-golf-in-vietnam-2066698.html",
-     "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%93i_C%C3%B9"
+     "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%93i_C%C3%B9",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=112",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=70"
     ],
     "chua_chac": false,
-    "ghi_chu": "Người thiết kế H. S. Colt, C. H. Alison theo golfpass."
+    "ghi_chu": "Người thiết kế H. S. Colt, C. H. Alison theo golfpass. Soát 04/12/2026 (năm cũ ghi: \"1922 – Sân golf Đồi Cù mở\", theo golfpass, VietNamNet, Wikipedia): báo xưa không khớp 1922 — đồ án Hébrard 10/1923 còn đang tính làm sân golf (L'Éveil économique 21/10/1923, PDF tr. 70); L'Avenir du Tonkin 19/6/1933 viết sân đối diện la Grenouillère \"đã làm được ba năm\" (PDF tr. 112). Cùng cách sửa ở data/chuyen/ho-xuan-huong.json."
    },
    {
     "nam": "8/8/1990",

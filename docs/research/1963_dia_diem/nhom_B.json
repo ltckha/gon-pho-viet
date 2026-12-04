@@ -99,16 +99,17 @@
   "cung_cho_ghi_chu": "Toạ độ trùng điểm OSM 'Dinh Bao Dai 1' (https://www.openstreetmap.org/node/1152345096, cách ~20 m). Trong 3 'Dinh Tổng Thống' của bản đồ, đây là dinh xa nhất về phía Đông (đồi Hùng Vương / Trần Quang Diệu).",
   "moc": [
    {
-    "nam": "1940",
-    "su_kien": "Xây biệt thự trên đồi thông cho Robert Clément Bourgery, triệu phú và viên chức người Pháp.",
+    "nam": "khoảng 1940 (hoặc 1933–1937)",
+    "su_kien": "Xây biệt thự trên đồi thông cho Robert Clément Bourgery (tư liệu Pháp ghi Clément Bourgery), triệu phú người Pháp; báo nay ghi khoảng 1940, tư liệu Pháp ghi có lẽ 1933–1937.",
     "nguon": [
      "https://tuoitre.vn/dinh-i-va-nhung-thong-tin-sai-lech-20180926103022948.htm",
      "https://vi.wikipedia.org/wiki/Dinh_I",
      "https://www.vietnamplus.vn/lam-dong-thao-go-vuong-mac-dua-dinh-1-da-lat-tro-lai-hoat-dong-post1131535.vnp",
-     "https://baophapluat.vn/giac-ngu-cua-dinh-1-post529034.html"
+     "https://baophapluat.vn/giac-ngu-cua-dinh-1-post529034.html",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=10"
     ],
     "chua_chac": false,
-    "ghi_chu": "VietnamPlus ghi 'xây dựng từ năm 1940', Báo Pháp luật ghi 'thập niên 1940'. Bảng thuyết minh cũ và website dinhbaodai.com ghi 1929 → Nguyễn Đắc Xuân nói là nhầm (Tuổi Trẻ 2018)."
+    "ghi_chu": "VietnamPlus ghi 'xây dựng từ năm 1940', Báo Pháp luật ghi 'thập niên 1940'. Bảng thuyết minh cũ và website dinhbaodai.com ghi 1929 → Nguyễn Đắc Xuân nói là nhầm (Tuổi Trẻ 2018). Soát 04/12/2026 (năm cũ ghi chắc \"1940\"; su_kien cũ có \"viên chức\"): entreprises-coloniales.fr (theo Sunny Le Galloudec) viết \"La villa aurait été construite de 1933 à 1937\"; soat_nam_lech.md kết luận 1929 bị loại, 1933–37 hay ~1940 chưa rõ. Cùng cách ghi ở data/chuyen/dinh-1.json."
    },
    {
     "nam": "1949 hoặc cuối 1951",
@@ -622,13 +623,15 @@
   "cung_cho_ghi_chu": "OSM 'Bệnh viện Đa khoa tỉnh Lâm Đồng' cách toạ độ ~30 m; nguồn ghi tiền thân là Dân Y Viện Đà Lạt.",
   "moc": [
    {
-    "nam": "1922",
-    "su_kien": "Khởi công Bệnh viện Đà Lạt.",
+    "nam": "1929–1932",
+    "su_kien": "Tháng 6/1929 quyết xây bệnh viện mới thay trạm cứu thương cũ; tháng 8/1932 Toàn quyền Pasquier khánh thành bệnh viện người Âu 14 phòng.",
     "nguon": [
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=97",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=109",
      "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t"
     ],
     "chua_chac": true,
-    "ghi_chu": "EFEO có bản vẽ 'bệnh viện hiện nay, 15/12/1921'; không chắc là đúng khu Phạm Ngọc Thạch."
+    "ghi_chu": "Soát 04/12/2026 (mốc cũ: \"1922 – Khởi công Bệnh viện Đà Lạt\", chỉ Biên niên sử trên Wikipedia): báo xưa không khớp — đầu 1923 bệnh viện còn đặt tạm trong nhà cũ của Công sứ (L'Éveil économique 7/10/1923, PDF tr. 63), cuối 1925 vẫn là nhà gỗ cũ mái rách (L'Écho annamite 7/12/1925, tr. 82); 6/1929 mới quyết xây bệnh viện mới (tr. 97); 8/1932 khánh thành bệnh viện người Âu (L'Avenir du Tonkin 26/8/1932, tr. 109). Chưa chắc là đúng khu Phạm Ngọc Thạch. EFEO có bản vẽ 'bệnh viện hiện nay, 15/12/1921'; không chắc là đúng khu Phạm Ngọc Thạch."
    },
    {
     "nam": "thập niên 1930",

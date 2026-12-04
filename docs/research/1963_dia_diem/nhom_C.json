@@ -484,15 +484,6 @@
   "cung_cho_ghi_chu": "Điểm OSM \"Nhà thờ Domaine de Marie\" (way/361692265) cách toạ độ 40 m.",
   "moc": [
    {
-    "nam": "1939",
-    "su_kien": "Tháng 8: đặt viên đá đầu tiên, Đức cha Jean Cassaigne chủ trì.",
-    "nguon": [
-     "https://vinhson.net/giao-xu-mai-anh-domaine-de-marie.html"
-    ],
-    "chua_chac": true,
-    "ghi_chu": "Chỉ trang giáo xứ (vinhson.net 02/03/2020); báo và Wikipedia ghi khởi công 1940."
-   },
-   {
     "nam": "1940",
     "su_kien": "Khởi công khu nhà thờ – tu viện, bà Suzanne Humbert (phu nhân Toàn quyền Jean Decoux) vận động quyên góp.",
     "nguon": [
@@ -513,13 +504,24 @@
    },
    {
     "nam": "1942",
-    "su_kien": "Nhà nguyện xong (vinhson.net), khánh thành tháng 11 với 60 nữ tu và một linh mục (Wikipedia tiếng Anh).",
+    "su_kien": "Ngày 18/1/1942 Toàn quyền Decoux xem công trường khu tu viện của các nữ tu Bác Ái; Wikipedia tiếng Anh ghi tháng 11/1942 khánh thành tu viện với 60 nữ tu và một linh mục.",
     "nguon": [
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=155",
      "https://vinhson.net/giao-xu-mai-anh-domaine-de-marie.html",
      "https://en.wikipedia.org/wiki/Domaine_de_Marie"
     ],
     "chua_chac": false,
-    "ghi_chu": "Năm xong lệch: 1942 (vinhson.net, Wikipedia tiếng Anh) / 1944 (VnExpress 'giai đoạn 1940–1944') / 1943 (vài trang du lịch, OSM)."
+    "ghi_chu": "Soát 04/12/2026 (su_kien cũ: \"Nhà nguyện xong (vinhson.net), khánh thành tháng 11 với 60 nữ tu…\"): báo 1942 cho thấy đá nhà nguyện mới đặt 23/8/1942, nên nhà nguyện không thể xong năm 1942; năm xong 1943 (vài trang du lịch, OSM) hay 1944 (VnExpress \"giai đoạn 1940–1944\") — chưa rõ. Năm xong lệch: 1942 (vinhson.net, Wikipedia tiếng Anh) / 1944 (VnExpress 'giai đoạn 1940–1944') / 1943 (vài trang du lịch, OSM)."
+   },
+   {
+    "nam": "23/8/1942",
+    "su_kien": "Đức cha Jean Cassaigne làm phép, đặt viên đá đầu tiên nhà nguyện; bà Decoux đứng ra quyên tiền.",
+    "nguon": [
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=159",
+     "https://vinhson.net/giao-xu-mai-anh-domaine-de-marie.html"
+    ],
+    "chua_chac": false,
+    "ghi_chu": "Soát 04/12/2026 (mốc cũ: \"1939 – Tháng 8: đặt viên đá đầu tiên, Đức cha Jean Cassaigne chủ trì\", chỉ vinhson.net): L'Écho annamite 24/8/1942 (entreprises-coloniales.fr PDF tr. 159) ghi lễ đặt viên đá nhà nguyện ngày 23/8/1942 — cùng tháng 8, cùng Đức cha Cassaigne, nên \"1939\" nhiều khả năng ghi nhầm năm. Cùng cách sửa ở data/chuyen/domaine-de-marie.json."
    },
    {
     "nam": "1943",

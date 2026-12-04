@@ -548,7 +548,8 @@
    "https://vinhson.net/giao-xu-mai-anh-domaine-de-marie.html"
   ],
   "chua_chac": true,
-  "khong_them": false
+  "khong_them": true,
+  "ghi_chu": "Soát 04/12/2026: năm 1939 không khớp báo xưa (đặt đá nhà nguyện 23/8/1942) — không dùng; mốc nay ở nhom_C là 23/8/1942."
  },
  {
   "so": 71,
@@ -575,13 +576,16 @@
  {
   "so": 71,
   "nam": "1942",
-  "chi_tiet": "Sau ba năm xây, nhà nguyện hoàn thành năm 1942. Wikipedia tiếng Anh ghi lễ khánh thành tháng 11/1942, lúc đó tu viện có 60 nữ tu và một linh mục. Nhà thờ rộng 11 m, dài 33 m, mái dốc như nhà rông Tây Nguyên, tường quét vôi hồng đậm, xây bằng vôi, mật mía chứ không dùng xi măng.",
+  "chi_tiet": "Báo thời đó kể ngày 18/1/1942 Toàn quyền Decoux lên xem công trường khu tu viện, và ngày 23/8/1942 Đức cha Jean Cassaigne làm phép, đặt viên đá đầu tiên nhà nguyện; bà Decoux đứng ra quyên tiền. Wikipedia tiếng Anh ghi tháng 11/1942 khánh thành tu viện, lúc đó có 60 nữ tu và một linh mục. Nhà nguyện xong năm 1943 hay 1944 thì các nguồn chưa thống nhất. Nhà thờ rộng 11 m, dài 33 m, mái dốc như nhà rông Tây Nguyên, tường quét vôi hồng đậm, xây bằng vôi, mật mía chứ không dùng xi măng.",
   "nguon": [
+   "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=155",
+   "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=159",
    "https://vinhson.net/giao-xu-mai-anh-domaine-de-marie.html",
    "https://en.wikipedia.org/wiki/Domaine_de_Marie"
   ],
   "chua_chac": false,
-  "khong_them": false
+  "khong_them": false,
+  "ghi_chu": "Soát 04/12/2026: câu cũ \"Sau ba năm xây, nhà nguyện hoàn thành năm 1942\" không khớp báo 1942 (đá mới đặt 23/8/1942)."
  },
  {
   "so": 71,

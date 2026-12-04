@@ -601,13 +601,18 @@
     "chua_chac": false
    },
    {
-    "nam": "1929",
-    "su_kien": "Khởi công khu Grand Lycée (khối nhà vòng cung lớn).",
+    "nam": "1931–1941",
+    "su_kien": "Xây Grand Lycée trên đồi phía đông bắc hồ: đầu năm 1931 giao thầu, tháng 8/1931 dãy nhà đầu tiên xong; các toà nhà mới của kiến trúc sư Moncet làm tiếp, giữa năm 1941 sắp xong.",
     "nguon": [
      "https://nhandan.vn/doc-dao-kien-truc-truong-cao-dang-da-lat-post958014.html",
-     "https://localvietnam.com/lam-dong/dalat/da-lat-pedagogy-college/"
+     "https://localvietnam.com/lam-dong/dalat/da-lat-pedagogy-college/",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=3",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=4",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=26",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=187"
     ],
-    "chua_chac": false
+    "chua_chac": false,
+    "ghi_chu": "Soát 04/12/2026 (năm cũ ghi: \"1929 – Khởi công khu Grand Lycée (khối nhà vòng cung lớn)\", theo Nhân Dân, localvietnam): báo xưa — La Dépêche d'Indochine 6/2/1931 giao thầu Grand Lycée, L'Avenir du Tonkin 6/8/1931 nhà xong tường còn ẩm, La Dépêche 18/6/1941 toà nhà mới của Moncet sắp xong (tu_lieu_xua/ec_lycee_yersin_1923_1941.json). Chưa thấy báo nào nói khởi công 1929. Cùng cách sửa ở data/chuyen/yersin.json."
    },
    {
     "nam": "1935",

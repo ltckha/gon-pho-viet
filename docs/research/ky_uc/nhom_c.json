@@ -25,9 +25,10 @@
   "ghi_chu_anh": "Chưa tìm được ảnh xưa Dinh I có giấy phép mở (Commons chỉ có ảnh chụp gần đây).",
   "ky_uc": [
    {
-    "dong": "Năm 1940, triệu phú Pháp Bourgery dựng biệt thự trên đồi thông phía đông Đà Lạt; về sau thành Dinh I.",
+    "dong": "Triệu phú Pháp Bourgery dựng biệt thự trên đồi thông phía đông, khoảng 1940 (có tư liệu ghi 1933–1937); về sau thành Dinh I.",
     "nguon": "https://tuoitre.vn/dinh-i-va-nhung-thong-tin-sai-lech-20180926103022948.htm",
-    "chua_chac": false
+    "chua_chac": false,
+    "ghi_chu": "Soát 04/12/2026 (năm xây chưa rõ: soat_nam_lech.md, entreprises-coloniales.fr ghi có lẽ 1933–1937). Câu cũ: \"Năm 1940, triệu phú Pháp Bourgery dựng biệt thự trên đồi thông phía đông Đà Lạt; về sau thành Dinh I.\""
    },
    {
     "dong": "Bảo Đại mua khu đất rộng khoảng 60 ha, dùng làm Văn phòng Quốc trưởng thời 'Hoàng triều Cương thổ'.",
@@ -40,9 +41,10 @@
     "chua_chac": false
    },
    {
-    "dong": "Năm 1952, cậu học trò 13 tuổi Nguyễn Hữu Tranh được nhận quà trong lễ mừng sinh nhật Bảo Đại.",
+    "dong": "Năm 1952, một cậu học trò 13 tuổi được nhận quà trong lễ mừng sinh nhật Bảo Đại.",
     "nguon": "https://baolamdong.vn/ky-vang-a-lat-thoi-hoang-trieu-cuong-tho-403015.html",
-    "chua_chac": true
+    "chua_chac": true,
+    "ghi_chu": "Soát 04/12/2026 (bỏ tên người riêng (sinh ~1939, có thể còn sống)). Câu cũ: \"Năm 1952, cậu học trò 13 tuổi Nguyễn Hữu Tranh được nhận quà trong lễ mừng sinh nhật Bảo Đại.\""
    },
    {
     "dong": "Thời ông Diệm, dinh được sửa lại và đào thêm đường hầm, chuyện 'hầm bí mật' người Đà Lạt kể mãi.",
@@ -91,9 +93,10 @@
   "ghi_chu_anh": "Chưa tìm được ảnh xưa Dinh II có giấy phép mở.",
   "ky_uc": [
    {
-    "dong": "Toàn quyền Decoux cho dựng dinh nghỉ hè 26 ha trên đồi thông, xây từ 1933 đến 1937.",
+    "dong": "Dinh nghỉ hè của Toàn quyền rộng 26 ha trên đồi thông, xây 1933–1937; Toàn quyền Decoux ở từ 1940.",
     "nguon": "https://tuoitre.vn/chuyen-da-lat-khong-phai-ai-cung-biet-ky-3-buc-binh-phong-trong-dinh-2-20171226112353537.htm",
-    "chua_chac": false
+    "chua_chac": false,
+    "ghi_chu": "Soát 04/12/2026 (Decoux làm Toàn quyền từ 1940, không phải người cho xây 1933 (hal_truong_thi_lan_huong_2019, card #25 mốc 1940–1945)). Câu cũ: \"Toàn quyền Decoux cho dựng dinh nghỉ hè 26 ha trên đồi thông, xây từ 1933 đến 1937.\""
    },
    {
     "dong": "Dinh đầu tiên ở Đà Lạt ốp đá lửa tường ngoài; có 25 phòng và một đường hầm bí mật.",
@@ -109,11 +112,6 @@
     "dong": "Ai đem bình phong lên: Bảo Đại tặng Decoux, hay ông Ngô Đình Nhu chở từ Huế vào? Chưa ai chắc.",
     "nguon": "https://tuoitre.vn/chuyen-da-lat-khong-phai-ai-cung-biet-ky-3-buc-binh-phong-trong-dinh-2-20171226112353537.htm",
     "chua_chac": true
-   },
-   {
-    "dong": "Thời Đệ nhất Cộng hòa, ông Ngô Đình Nhu ở và làm việc tại dinh này.",
-    "nguon": "https://tuoitre.vn/chuyen-da-lat-khong-phai-ai-cung-biet-ky-3-buc-binh-phong-trong-dinh-2-20171226112353537.htm",
-    "chua_chac": false
    }
   ],
   "tu_lieu": [
@@ -128,6 +126,14 @@
     "ten": "Untold stories of Da Lat – P3: Royal partition (Tuoi Tre News)",
     "link": "https://news.tuoitre.vn/untold-stories-of-da-lat-p3-royal-partition-10344111.htm",
     "vi_sao": "Bản tiếng Anh, có kiến trúc sư, năm xây"
+   }
+  ],
+  "ky_uc_bo": [
+   {
+    "dong": "Thời Đệ nhất Cộng hòa, ông Ngô Đình Nhu ở và làm việc tại dinh này.",
+    "nguon": "https://tuoitre.vn/chuyen-da-lat-khong-phai-ai-cung-biet-ky-3-buc-binh-phong-trong-dinh-2-20171226112353537.htm",
+    "chua_chac": false,
+    "ly_do_bo": "Soát 04/12/2026: chính trị (ông Ngô Đình Nhu ở và làm việc)"
    }
   ]
  },
@@ -320,7 +326,7 @@
   "ghi_chu_anh": "Chưa tìm được ảnh xưa (trước 1980) của lăng.",
   "ky_uc": [
    {
-    "dong": "Tháng 9/1937 Long Mỹ Quận công mất; linh cữu đưa từ Sài Gòn lên, an táng trên ngọn đồi phía trên Cam Ly (Wikipedia ghi mất 13/9/1939, lệch với báo xưa).",
+    "dong": "Linh cữu Long Mỹ Quận công đưa từ Sài Gòn lên, an táng trên đồi phía trên Cam Ly (báo xưa ghi 1937, Wikipedia 1939).",
     "nguon": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19371001.2.12",
     "chua_chac": false,
     "nguon_them": [
@@ -328,7 +334,7 @@
      "https://humazur.univ-cotedazur.fr/s/humazur/item/29649",
      "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BB%AFu_H%C3%A0o_(%C4%91i%E1%BB%81n_ch%E1%BB%A7)"
     ],
-    "ghi_chu": "Sửa 02/12/2026 theo báo xưa (đã xem ảnh trang): Tràng An báo số 259 (28/9/1937, tr. 3) đưa tin tang lễ; số 260 (1/10/1937, tr. 3) tả lễ an táng, linh cữu 'rước lên hòn núi phía trên Camly'. Indochine số 58 (1941, Hum@zur) ghi lễ khánh thành lăng 10/9/1941 trùng giỗ thứ tư → khớp năm mất 1937. Wikipedia ghi mất 13/9/1939 và xây lăng cuối năm ấy: lệch, giữ lại để đối chiếu."
+    "ghi_chu": "Soát 04/12/2026 (câu dài 31 chữ → rút gọn, bỏ chữ \"mất\"). Câu cũ: \"Tháng 9/1937 Long Mỹ Quận công mất; linh cữu đưa từ Sài Gòn lên, an táng trên ngọn đồi phía trên Cam Ly (Wikipedia ghi mất 13/9/1939, lệch với báo xưa).\""
    },
    {
     "dong": "Lăng dựng trên đồi thông phía tây nam Đà Lạt, cách thác Cam Ly chừng 150 m.",
@@ -417,11 +423,6 @@
     "chua_chac": false
    },
    {
-    "dong": "Một phi công kể lần đầu đáp C-130 xuống Cam Ly, sương mù dày đến run tay.",
-    "nguon": "https://www.muctimsonden.com/2025/11/phi-truong-cam-ly.html",
-    "chua_chac": true
-   },
-   {
     "dong": "Người Đà Lạt cũ kể chưa từng vào phi trường, vì đó là sân bay quân sự.",
     "nguon": "https://www.muctimsonden.com/2025/11/phi-truong-cam-ly.html",
     "chua_chac": false
@@ -450,6 +451,14 @@
     "ten": "Khám phá ba địa điểm mang tên Cam Ly (Kiến Thức)",
     "link": "https://kienthuc.net.vn/di-san/kham-pha-ba-dia-diem-mang-ten-cam-ly-cuc-hot-cua-da-lat-1896885.html",
     "vi_sao": "Đường băng 1.390 m, chuyện sau 1975"
+   }
+  ],
+  "ky_uc_bo": [
+   {
+    "dong": "Một phi công kể lần đầu đáp C-130 xuống Cam Ly, sương mù dày đến run tay.",
+    "nguon": "https://www.muctimsonden.com/2025/11/phi-truong-cam-ly.html",
+    "chua_chac": true,
+    "ly_do_bo": "Soát 04/12/2026: quân sự (phi công đáp máy bay vận tải quân sự)"
    }
   ]
  },
@@ -598,16 +607,6 @@
     "chua_chac": false
    },
    {
-    "dong": "Tháng 3/1956 cô Lê Thị Thảo trầm mình ở hồ vì gia đình ngăn mối tình với Vũ Minh Tâm.",
-    "nguon": "https://e.vnexpress.net/news/travel/places/in-da-lat-a-lake-sighs-over-shakespearean-tragedies-3912853.html",
-    "chua_chac": false
-   },
-   {
-    "dong": "Chàng Tâm sau này tử trận, được đưa về Đà Lạt chôn cạnh người yêu.",
-    "nguon": "https://e.vnexpress.net/news/travel/places/in-da-lat-a-lake-sighs-over-shakespearean-tragedies-3912853.html",
-    "chua_chac": false
-   },
-   {
     "dong": "Hỏi người lớn vì sao tên Than Thở: kẻ bảo tình nhân bị cấm đoán, người bảo tiếng thông reo.",
     "nguon": "https://www.muctimsonden.com/2026/10/vallee-damour-thung-lung-tinh-yeu.html",
     "chua_chac": false
@@ -641,6 +640,20 @@
     "ten": "Tôn vinh nhưng xin đừng ngụy tạo (Nhân Dân)",
     "link": "https://nhandan.vn/ton-vinh-nhung-xin-dung-nguy-tao-post893116.html",
     "vi_sao": "Phân biệt chuyện thật và huyền thoại"
+   }
+  ],
+  "ky_uc_bo": [
+   {
+    "dong": "Tháng 3/1956 cô Lê Thị Thảo trầm mình ở hồ vì gia đình ngăn mối tình với Vũ Minh Tâm.",
+    "nguon": "https://e.vnexpress.net/news/travel/places/in-da-lat-a-lake-sighs-over-shakespearean-tragedies-3912853.html",
+    "chua_chac": false,
+    "ly_do_bo": "Soát 04/12/2026: cái chết (trầm mình)"
+   },
+   {
+    "dong": "Chàng Tâm sau này tử trận, được đưa về Đà Lạt chôn cạnh người yêu.",
+    "nguon": "https://e.vnexpress.net/news/travel/places/in-da-lat-a-lake-sighs-over-shakespearean-tragedies-3912853.html",
+    "chua_chac": false,
+    "ly_do_bo": "Soát 04/12/2026: cái chết, quân sự (tử trận)"
    }
   ]
  },
@@ -1081,9 +1094,10 @@
     "chua_chac": false
    },
    {
-    "dong": "Tháng 2/1943 nhà thầu Gross mở đèo Prenn mới, gần 9 km, 79 khúc cua, hai bên rừng thông.",
+    "dong": "Tháng 2/1943 nhà thầu Gross bắt đầu làm đèo Prenn mới, gần 9 km, 79 khúc cua, hai bên rừng thông.",
     "nguon": "https://thanhnien.vn/ky-thu-nhung-cung-deo-giai-ma-ten-goi-deo-prenn-185261124202911093.htm",
-    "chua_chac": false
+    "chua_chac": false,
+    "ghi_chu": "Soát 04/12/2026 (2/1943 là lúc khởi công, năm xong chưa rõ (data/chuyen/prenn.json)). Câu cũ: \"Tháng 2/1943 nhà thầu Gross mở đèo Prenn mới, gần 9 km, 79 khúc cua, hai bên rừng thông.\""
    },
    {
     "dong": "Đèo Prenn và thác Datanla từng lên phim Ván bài lật ngửa (1983–1984).",
@@ -1130,9 +1144,10 @@
     "chua_chac": false
    },
    {
-    "dong": "Năm 1943 đèo Prenn mới mở, con đường đi ngang thác.",
+    "dong": "Từ năm 1943 người Pháp làm đèo Prenn mới, con đường đi ngang thác.",
     "nguon": "https://thanhnien.vn/ky-thu-nhung-cung-deo-giai-ma-ten-goi-deo-prenn-185261124202911093.htm",
-    "chua_chac": false
+    "chua_chac": false,
+    "ghi_chu": "Soát 04/12/2026 (1943 là năm khởi công đèo, chưa rõ năm xong (data/chuyen/prenn.json)). Câu cũ: \"Năm 1943 đèo Prenn mới mở, con đường đi ngang thác.\""
    },
    {
     "dong": "Học trò lớp 12 bán chè gây quỹ rồi rủ nhau picnic thác Datanla, có người nhớ suốt 40 năm.",

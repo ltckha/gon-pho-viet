@@ -97,9 +97,10 @@
     "chua_chac": false
    },
    {
-    "dong": "Cậu bé theo mẹ đi chợ, được thuê rửa chén sau đám cưới, công hai đồng mua kẹo.",
+    "dong": "Cậu bé theo mẹ đi chợ, được thuê rửa chén sau đám cưới, lấy tiền công mua kẹo.",
     "nguon": "https://www.muctimsonden.com/2026/11/bon-nuoc-cho-moi-mot-goc-lat-xua.html",
-    "chua_chac": false
+    "chua_chac": false,
+    "ghi_chu": "Soát 04/12/2026 (bỏ số tiền — luật không ghi giá). Câu cũ: \"Cậu bé theo mẹ đi chợ, được thuê rửa chén sau đám cưới, công hai đồng mua kẹo.\""
    },
    {
     "dong": "Năm 1963 rau trái bày ngoài trời, quanh chợ chưa có nhà kính, đồi rau xanh nhiều sắc.",
@@ -237,11 +238,6 @@
     "dong": "Quán Tùng mở đầu tiên trên đường Thành Thái, dời ra ki-ốt chợ cũ rồi về số 6 Khu Hòa Bình.",
     "nguon": "https://mytour.vn/vi/blog/bai-viet/hoi-uc-ve-thanh-pho-hoa-gui-den-tung-da-lat.html",
     "chua_chac": false
-   },
-   {
-    "dong": "Ngày 23/10/1955 quảng trường Hòa Bình là nơi bỏ phiếu trưng cầu dân ý truất phế Bảo Đại.",
-    "nguon": "https://nguoidothi.net.vn/khu-hoa-binh-mot-khong-gian-lich-su-nhan-van-dac-thu-da-lat-17913.html",
-    "chua_chac": true
    }
   ],
   "tu_lieu": [
@@ -268,6 +264,14 @@
     "ten": "Đà Lạt, một thời hương xa (Nguyễn Vĩnh Nguyên, NXB Trẻ)",
     "link": "https://www.sggp.org.vn/da-lat-mot-thoi-huong-xa-184063.html",
     "vi_sao": "đời văn nghệ Đà Lạt 1954–1975"
+   }
+  ],
+  "ky_uc_bo": [
+   {
+    "dong": "Ngày 23/10/1955 quảng trường Hòa Bình là nơi bỏ phiếu trưng cầu dân ý truất phế Bảo Đại.",
+    "nguon": "https://nguoidothi.net.vn/khu-hoa-binh-mot-khong-gian-lich-su-nhan-van-dac-thu-da-lat-17913.html",
+    "chua_chac": true,
+    "ly_do_bo": "Soát 04/12/2026: chính trị (trưng cầu dân ý truất phế Bảo Đại)"
    }
   ]
  },
@@ -517,24 +521,9 @@
     "chua_chac": false
    },
    {
-    "dong": "Hồ hay có người chết đuối nên nhiều đứa trẻ Đà Lạt không dám xuống bơi.",
-    "nguon": "https://www.muctimsonden.com/2026/10/a-lat-nam-1919-tu-mot-buc-anh-en-nhung.html",
-    "chua_chac": false
-   },
-   {
     "dong": "Mùa mưa hồ xả nước, các vườn rau dưới chân hồ ngập trắng.",
     "nguon": "https://www.muctimsonden.com/2026/11/cau-ong-ao-va-chuyen-hinh-thanh-ho-xuan.html",
     "chua_chac": false
-   },
-   {
-    "dong": "Thời chiến có lính gác Cầu Ông Đạo, sợ mìn giấu trong đám rong trôi.",
-    "nguon": "https://www.muctimsonden.com/2026/11/cau-ong-ao-va-chuyen-hinh-thanh-ho-xuan.html",
-    "chua_chac": false
-   },
-   {
-    "dong": "Sáng 23/3/1974 một chiếc F-5 rơi gần Cầu Ông Đạo, người đi đường thiệt mạng; nhiều đám tang bày ở đầu cầu.",
-    "nguon": "https://www.muctimsonden.com/2026/10/a-lat-nam-1919-tu-mot-buc-anh-en-nhung.html",
-    "chua_chac": true
    },
    {
     "dong": "Xe ngựa chở khách quanh hồ có từ những năm 1930, tới 2025 mới dừng.",
@@ -557,15 +546,29 @@
    },
    {
     "loai": "bai_viet",
-    "ten": "ASN: tai nạn F-5A ngày 23/3/1974",
-    "link": "https://asn.flightsafety.org/wikibase/223180",
-    "vi_sao": "đối chiếu ngày vụ máy bay rơi"
-   },
-   {
-    "loai": "bai_viet",
     "ten": "Exposition virtuelle Dalat (EFEO), phần 1",
     "link": "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie1.pdf",
     "vi_sao": "ảnh tư liệu Pháp về hồ, phố"
+   }
+  ],
+  "ky_uc_bo": [
+   {
+    "dong": "Hồ hay có người chết đuối nên nhiều đứa trẻ Đà Lạt không dám xuống bơi.",
+    "nguon": "https://www.muctimsonden.com/2026/10/a-lat-nam-1919-tu-mot-buc-anh-en-nhung.html",
+    "chua_chac": false,
+    "ly_do_bo": "Soát 04/12/2026: cái chết (chết đuối)"
+   },
+   {
+    "dong": "Thời chiến có lính gác Cầu Ông Đạo, sợ mìn giấu trong đám rong trôi.",
+    "nguon": "https://www.muctimsonden.com/2026/11/cau-ong-ao-va-chuyen-hinh-thanh-ho-xuan.html",
+    "chua_chac": false,
+    "ly_do_bo": "Soát 04/12/2026: quân sự (lính gác, mìn)"
+   },
+   {
+    "dong": "Sáng 23/3/1974 một chiếc F-5 rơi gần Cầu Ông Đạo, người đi đường thiệt mạng; nhiều đám tang bày ở đầu cầu.",
+    "nguon": "https://www.muctimsonden.com/2026/10/a-lat-nam-1919-tu-mot-buc-anh-en-nhung.html",
+    "chua_chac": true,
+    "ly_do_bo": "Soát 04/12/2026: tai nạn máy bay quân sự, người chết"
    }
   ]
  },
@@ -609,16 +612,6 @@
     "chua_chac": true
    },
    {
-    "dong": "Phi công trực thăng đáp bãi trống trước Thủy Tạ để gặp bạn gái, khi đi bay sà thấp chào.",
-    "nguon": "https://www.muctimsonden.com/2026/10/a-lat-nam-1919-tu-mot-buc-anh-en-nhung.html",
-    "chua_chac": true
-   },
-   {
-    "dong": "Một đêm trực thăng quệt cột cờ trên mái Thủy Tạ rơi xuống hồ; sáng ra cả phố kéo đi xem vớt.",
-    "nguon": "https://www.muctimsonden.com/2026/10/a-lat-nam-1919-tu-mot-buc-anh-en-nhung.html",
-    "chua_chac": true
-   },
-   {
     "dong": "Học trò lớp đệ thất ngồi uống nước cam ở nhà hàng Đào Nguyên cạnh hồ, nghe kể chuyện phòng nhảy trên lầu.",
     "nguon": "https://www.muctimsonden.com/2025/01/xec-lat-xua.html",
     "chua_chac": true
@@ -642,6 +635,20 @@
     "ten": "Báo Lâm Đồng: Đất và người Lâm Đồng (Thủy Tạ)",
     "link": "https://baolamdong.vn/print/388586.html",
     "vi_sao": "gốc 'Đầm Ếch' của Thủy Tạ"
+   }
+  ],
+  "ky_uc_bo": [
+   {
+    "dong": "Phi công trực thăng đáp bãi trống trước Thủy Tạ để gặp bạn gái, khi đi bay sà thấp chào.",
+    "nguon": "https://www.muctimsonden.com/2026/10/a-lat-nam-1919-tu-mot-buc-anh-en-nhung.html",
+    "chua_chac": true,
+    "ly_do_bo": "Soát 04/12/2026: quân sự (trực thăng quân đội)"
+   },
+   {
+    "dong": "Một đêm trực thăng quệt cột cờ trên mái Thủy Tạ rơi xuống hồ; sáng ra cả phố kéo đi xem vớt.",
+    "nguon": "https://www.muctimsonden.com/2026/10/a-lat-nam-1919-tu-mot-buc-anh-en-nhung.html",
+    "chua_chac": true,
+    "ly_do_bo": "Soát 04/12/2026: tai nạn trực thăng"
    }
   ]
  },
@@ -970,9 +977,10 @@
     "chua_chac": true
    },
    {
-    "dong": "Trạm bưu điện đầu tiên ở Đà Lạt dựng năm 1915.",
-    "nguon": "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
-    "chua_chac": true
+    "dong": "Bưu điện có ở Đà Lạt từ thuở đầu; năm 1923 còn đặt tạm trong một nhà lá phía bắc khách sạn Palace.",
+    "nguon": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=63",
+    "chua_chac": false,
+    "ghi_chu": "Soát 04/12/2026 (\"đầu tiên 1915\" lệch tư liệu: Eberhardt 1914 đã tả bưu điện bên suối Cam Ly, Trần Đức Tài kể có bưu điện năm 1901; báo 1923 (entreprises-coloniales.fr PDF tr. 63)). Câu cũ: \"Trạm bưu điện đầu tiên ở Đà Lạt dựng năm 1915.\""
    }
   ],
   "tu_lieu": [
@@ -1036,14 +1044,10 @@
     "chua_chac": false
    },
    {
-    "dong": "Ông Huỳnh Quan Lâm giữ thư viện, hiểu rộng, lịch sự, quý bạn đọc trẻ.",
+    "dong": "Ông quản thủ thư viện hiểu rộng, lịch sự, quý bạn đọc trẻ.",
     "nguon": "https://doanhnhanplus.vn/thanh-pho-thu-vien-625391.html",
-    "chua_chac": false
-   },
-   {
-    "dong": "Sau đảo chính 1963, băng khẩu hiệu của ông Diệm ở cửa phòng đọc bị gỡ, thư viện vẫn mở như cũ.",
-    "nguon": "https://doanhnhanplus.vn/thanh-pho-thu-vien-625391.html",
-    "chua_chac": false
+    "chua_chac": false,
+    "ghi_chu": "Soát 04/12/2026 (bỏ tên người riêng). Câu cũ: \"Ông Huỳnh Quan Lâm giữ thư viện, hiểu rộng, lịch sự, quý bạn đọc trẻ.\""
    },
    {
     "dong": "Cậu học trò lần đầu được bạn dẫn vào thư viện mượn sách, nhớ mãi con đường Yersin.",
@@ -1057,6 +1061,14 @@
     "ten": "Thành phố thư viện (Nguyễn Vĩnh Nguyên, DoanhnhanPlus)",
     "link": "https://doanhnhanplus.vn/thanh-pho-thu-vien-625391.html",
     "vi_sao": "thư viện Đà Lạt 1958–1975"
+   }
+  ],
+  "ky_uc_bo": [
+   {
+    "dong": "Sau đảo chính 1963, băng khẩu hiệu của ông Diệm ở cửa phòng đọc bị gỡ, thư viện vẫn mở như cũ.",
+    "nguon": "https://doanhnhanplus.vn/thanh-pho-thu-vien-625391.html",
+    "chua_chac": false,
+    "ly_do_bo": "Soát 04/12/2026: chính trị (đảo chính, khẩu hiệu)"
    }
   ]
  },
@@ -1234,9 +1246,10 @@
     "chua_chac": false
    },
    {
-    "dong": "Đường tàu bị gài mìn, phá hoại nên thưa dần; chạy đều tới 1968, đến 1972 thì dừng hẳn.",
+    "dong": "Tàu thưa chuyến dần; chạy đều tới 1968, đến 1972 thì dừng hẳn.",
     "nguon": "https://en.wikipedia.org/wiki/Da_Lat%E2%80%93Thap_Cham_railway",
-    "chua_chac": false
+    "chua_chac": false,
+    "ghi_chu": "Soát 04/12/2026 (bỏ chuyện gài mìn, phá hoại — luật không quân sự). Câu cũ: \"Đường tàu bị gài mìn, phá hoại nên thưa dần; chạy đều tới 1968, đến 1972 thì dừng hẳn.\""
    },
    {
     "dong": "Sau 1975 ray, sắt tuyến răng cưa bị tháo đem sửa đường sắt Bắc – Nam; năm 1990 vài đầu máy về Thụy Sĩ.",

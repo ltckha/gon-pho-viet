@@ -17884,13 +17884,14 @@
    "chuyen_ke": {
     "tieu_de": "Mùa xuân quanh năm có sổ đo",
     "cau_mo": "Người ta hay nói Đà Lạt mùa xuân quanh năm. Câu đó không chỉ là lời khen: hơn trăm năm trước đã có người cầm nhiệt kế đo từng ngày.",
-    "bai_ke": "Bà con mình ơi, trước khi có phố, người Pháp đã đặt nhiệt kế, đặt thùng đo mưa trên cao nguyên này. Trạm đo đặt ở Đankia, dưới chân núi Lang Biang, chạy từ khoảng đầu năm 1898.\n\nMới đo được hơn một năm, một tạp chí địa lý bên Pháp đã đem số đo ra so: cao nguyên Lang Biang mát gần bằng mấy nơi nghỉ mát trên núi ở Ấn Độ, như Simla, Darjeeling. Nhiệt độ trung bình chừng mười tám độ, trong khi dưới Nha Trang chừng hai mươi sáu độ. Một bản báo cáo khác, viết sau mấy năm đo, kết luận: khí hậu trên này gần như miền Nam châu Âu.\n\nTrạm Đankia đo mưa liền hơn chục năm. Một luận án y khoa sau này tính ra: mỗi năm có chừng một trăm bốn mươi ngày mưa. Tháng Chín mưa nhiều nhất, còn tháng Chạp, tháng Giêng gần như khô ráo. Gió cũng theo mùa: nửa năm gió tây, mấy tháng cuối năm gió đông.\n\nLạnh nhất thì sao? Một cuốn sách về xứ Trung Kỳ ghi: có một ngày giữa tháng Giêng, nhiệt kế ở Đà Lạt xuống còn sáu độ. Còn nóng thì hiếm khi quá hai mươi lăm độ.\n\nCái mát ấy thành ra thước đo. Có ông kiểm lâm lên núi Bà Nà ngoài Đà Nẵng, gặp trời lạnh, viết rằng lạnh y như ở Lang Biang.\n\nVậy đó bà con. Câu mùa xuân quanh năm của Đà Lạt có từ những cuốn sổ đo nắng đo mưa hơn trăm năm trước.",
+    "bai_ke": "Bà con mình ơi, trước khi có phố, người Pháp đã đặt nhiệt kế, đặt thùng đo mưa trên cao nguyên này. Trạm đo đặt ở Đankia, dưới chân núi Lang Biang, chạy từ khoảng đầu năm 1898.\n\nMới đo được hơn một năm, một tạp chí địa lý bên Pháp đã đem số đo ra so: cao nguyên Lang Biang mát gần bằng mấy nơi nghỉ mát trên núi ở Ấn Độ, như Simla, Darjeeling. Nhiệt độ trung bình chừng mười tám độ, trong khi dưới Nha Trang chừng hai mươi sáu độ. Một bản báo cáo khác, viết sau mấy năm đo, kết luận: khí hậu trên này gần như miền Nam châu Âu.\n\nTrạm Đankia đo mưa liền hơn chục năm. Một luận án y khoa sau này tính ra: mỗi năm có chừng một trăm bốn mươi ngày mưa. Tháng Chín mưa nhiều nhất, còn tháng Chạp, tháng Giêng gần như khô ráo. Gió cũng theo mùa: nửa năm gió tây, mấy tháng cuối năm gió đông.\n\nLạnh nhất thì sao? Một cuốn sách về xứ Trung Kỳ ghi có ngày giữa tháng Giêng nhiệt kế xuống còn sáu độ. Còn sổ đo cuối tháng Giêng năm 1899 thì ghi lạnh tới âm ba độ, sương giá trắng cỏ. Còn nóng thì hiếm khi quá hai mươi lăm độ.\n\nCái mát ấy thành ra thước đo. Có ông kiểm lâm lên núi Bà Nà ngoài Đà Nẵng, gặp trời lạnh, viết rằng lạnh y như ở Lang Biang.\n\nVậy đó bà con. Câu mùa xuân quanh năm của Đà Lạt có từ những cuốn sổ đo nắng đo mưa hơn trăm năm trước.",
     "nguon": [
      "https://www.persee.fr/doc/geo_0003-4010_1899_num_8_42_6166",
      "https://archive.org/details/situationdelind00doumgoog",
      "https://archive.org/details/IA41547122_0020",
      "https://archive.org/download/40BAVH/31_12BVH.PDF#page=46",
-     "https://archive.org/download/40BAVH/24_4BAVH.PDF#page=63"
+     "https://archive.org/download/40BAVH/24_4BAVH.PDF#page=63",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=25"
     ],
     "nguon_du_kien": [
      {
@@ -17937,9 +17938,16 @@
        "https://archive.org/download/40BAVH/24_4BAVH.PDF#page=63"
       ],
       "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Cuối tháng 1/1899 nhiệt độ thấp nhất −3,2° (sách hướng dẫn Garnier, báo dẫn lại 1913); thư Beau 1913 ghi −3° (soát 04/12/2026)",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=25"
+      ],
+      "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-03",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [],

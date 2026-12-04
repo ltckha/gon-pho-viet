@@ -43,3 +43,5 @@ Cập nhật: 04/12/2026. ☑ xong · ◐ đang làm · ☐ chưa.
 - ☐ Thẻ 1963 không nguồn: 9, 13, 16, 17, 29, 34(chuyện), 48, 55, 59, 60, 62, 63, 68, 90, 92, 93; ảnh tự do còn thiếu: các ấp xưa, dốc, Adran, dinh Tỉnh trưởng
 - ☑ Ảnh chính phủ Mỹ 1955–1975 (NARA, Commons): mọi ảnh đời thường đã có sẵn trong kho. Áp-phích USIA/JUSPAO (NARA 306-VP-7, có ảnh ấp Đa Thiện, Phát Chi) là áp-phích tuyên truyền → KHÔNG cắt dùng (luật không chính trị)
 - ☑ 04/12 chiều: entreprises-coloniales +232 dữ kiện (17 tập, kho 59 tài liệu / 822 dữ kiện); chuyện xua4–xua7 (21 chuyện), soát lại 2 đợt; sửa chuyện theo báo xưa (chè Cầu Đất, Domaine de Marie, Decoux, nước máy, golf, khí hậu −3°, khách sạn Sala/Desanti/du Lac) → 164 nơi có chuyện
+- ☐ Ảnh "File:Dankia Farm.jpg" (Commons, PD, 1898–1908, chỉ 750 px): chưa tải được (cỡ thu nhỏ 500 bị từ chối, ảnh gốc bị chặn) → thử lại lần rà tháng, gắn vào `xua_tram_dankia`
+- ☑ 04/12 tối: +8 chuyện (thoi3-*, nay3-*), +5 ảnh trước 1920 (Hum@zur 1919, Vassal 1904); 1976–1999 vẫn 0 ảnh tự do (18 ảnh có chủ đã ghi danh sách)

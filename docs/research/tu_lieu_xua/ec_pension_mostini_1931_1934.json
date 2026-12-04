@@ -1,0 +1,31 @@
+{
+ "tai_lieu": {
+  "ten": "Pension Mostini, Dalat (trích báo)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1931–1934",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Pension_Mostini.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1898–1955 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-04; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết. Câu trích so máy với bản chữ của PDF (giữ cả lỗi OCR/chính tả gốc)."
+ },
+ "du_kien": [
+  {
+   "noi": "Pension Mostini",
+   "nam": 1934,
+   "trich_goc": "PENSION MOSTINI à l'entrée de Dalat par la route HOTEL-RESTAURANT à 5 minutes de la gare, à 10 minutes du grand Lycée",
+   "dien_giai": "Năm 1934 nhà trọ – nhà hàng Mostini ở đầu Đà Lạt theo đường bộ, cách ga 5 phút, cách Grand Lycée 10 phút; có vườn lớn, sân quần vợt, xe đưa đón khách ở ga (điện thoại 88).",
+   "trang": "PDF tr. 3 · Europe Asia, guide touristique et commercial, 6/1934, tr. 35",
+   "do_chac": "chắc (chưa định được nhà nay)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Pension_Mostini.pdf#page=3"
+  },
+  {
+   "noi": "Pension Mostini",
+   "nam": 1931,
+   "trich_goc": "Madame MOSTINI se charge des jeunes filles, jeunes gens, enfants non accompagnés, pendant les vacances.",
+   "dien_giai": "Từ 1931 bà Mostini nhận trông con em đi học các lycée ở Đà Lạt (đưa đón bằng xe), dạy kèm; 1932 có lớp hè 15/7–1/9 và dạy thêm violon, tiếng Việt, đánh máy.",
+   "trang": "PDF tr. 1 · L'Avenir du Tonkin, 18/8/1931 và 9/1932 (quảng cáo)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Pension_Mostini.pdf#page=1"
+  }
+ ]
+}

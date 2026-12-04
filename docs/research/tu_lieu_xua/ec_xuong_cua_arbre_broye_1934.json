@@ -1,0 +1,22 @@
+{
+ "tai_lieu": {
+  "ten": "Scieries de l'Arbre-Broyé, Dalat (trích báo)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1934",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Scieries_Arbre-Broye.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1898–1955 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-04; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết. Câu trích so máy với bản chữ của PDF (giữ cả lỗi OCR/chính tả gốc)."
+ },
+ "du_kien": [
+  {
+   "noi": "Xưởng cưa Arbre-Broyé",
+   "nam": 1934,
+   "trich_goc": "Les scieries de Dalat « Arbre-Broyé » sont en train de fermer, le bois ne se vend plus en Chine",
+   "dien_giai": "Đầu 1934 các xưởng cưa 'Arbre-Broyé' của Đà Lạt (vùng Trạm Hành) đang đóng cửa: gỗ không bán sang Trung Quốc được nữa, Nhật bán rẻ hơn.",
+   "trang": "PDF tr. 1 · Les Annales coloniales, 6/3/1934 (hầu tước de Barthélémy)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Scieries_Arbre-Broye.pdf#page=1"
+  }
+ ]
+}

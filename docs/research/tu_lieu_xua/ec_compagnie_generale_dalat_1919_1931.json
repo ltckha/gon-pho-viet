@@ -1,0 +1,40 @@
+{
+ "tai_lieu": {
+  "ten": "Compagnie générale de Dalat (trích báo)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1919–1931",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Cie_generale_de_Dalat.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1898–1955 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-04; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết. Câu trích so máy với bản chữ của PDF (giữ cả lỗi OCR/chính tả gốc)."
+ },
+ "du_kien": [
+  {
+   "noi": "Compagnie générale de Dalat (nhà gạch giá rẻ)",
+   "nam": 1919,
+   "trich_goc": "Villas à bon marché (CONSTRUCTION EN BRIQUES - COUVERTURE EN TUILES)",
+   "dien_giai": "Cuối 1919 'Compagnie générale de Dalat – công ty cổ phần phát triển Lang Biang' quảng cáo xây biệt thự giá rẻ ở Đà Lạt bằng gạch, lợp ngói ('tiện nghi tối đa, chi phí tối thiểu'); liên hệ kiến trúc sư Kropff ở Sài Gòn.",
+   "trang": "PDF tr. 1 · L'Impartial, 17/12/1919 và 2/1/1920 (quảng cáo)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Cie_generale_de_Dalat.pdf#page=1"
+  },
+  {
+   "noi": "Nhà số 518 (của thị xã Đà Lạt)",
+   "nam": 1923,
+   "trich_goc": "l'acquisition au profit du Domaine communal de Dalat de l'immeuble 518 à Dalat et appartenant à la Compagnie générale de Dalat",
+   "dien_giai": "Tháng 2/1923 thị xã Đà Lạt được phép mua nhà số 518 của Compagnie générale de Dalat với giá 10.000 đồng (ngân sách 1922).",
+   "trang": "PDF tr. 1 · Bulletin administratif de l'Annam, 1/2/1923, tr. 239",
+   "do_chac": "chắc (chưa rõ nhà nào)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Cie_generale_de_Dalat.pdf#page=1"
+  },
+  {
+   "noi": "Langbian Palace (nhà phụ)",
+   "nam": 1924,
+   "trich_goc": "les travaux en cours pour la construction des dépendances du Langbiang-Palace à Dalat […] sont exécutés par la Compagnie Générale de Dalat.",
+   "dien_giai": "Năm 1924 Compagnie générale de Dalat thầu xây nhà phụ (dépendances) của Langbian Palace; nhà nước tước thầu, tự làm (mise en régie); công ty kiện, nói sở Công chánh Lang Biang không giao bản vẽ. Hội đồng tài phán 1931 xử: tước thầu là lỗi nhà thầu nhưng sai thủ tục, trả lại tiền ký quỹ 24.500 franc.",
+   "trang": "PDF tr. 2 · L'Impartial, 27/8/1924; L'Avenir du Tonkin 15/4/1931",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Cie_generale_de_Dalat.pdf#page=2"
+  }
+ ]
+}

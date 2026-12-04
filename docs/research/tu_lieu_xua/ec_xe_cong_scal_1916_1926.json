@@ -1,0 +1,40 @@
+{
+ "tai_lieu": {
+  "ten": "Service des correspondances automobiles du Langbian (S.C.A.L.) (trích báo)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1916–1926",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Service_correspondances_automobiles_Langbian.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1898–1955 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-04; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết. Câu trích so máy với bản chữ của PDF (giữ cả lỗi OCR/chính tả gốc)."
+ },
+ "du_kien": [
+  {
+   "noi": "Xe công Krông Pha – Đà Lạt (S.C.A.L.)",
+   "nam": 1916,
+   "trich_goc": "le gouverneur général a réglé le service public de correspondance entre la voie ferrée et le sanatorium de Lang-Bian.",
+   "dien_giai": "Nghị định 6/1/1916 lập dịch vụ xe công nối ga đường sắt (Krông Pha) với trạm nghỉ mát Lang Biang — tiền thân của S.C.A.L.; năm 1920 giám đốc S.C.A.L. là ông Antipoul, lái xe Ford theo đoàn xe Toàn quyền.",
+   "trang": "PDF tr. 1 · Les Annales coloniales, 19/2/1916; L'Impartial 26/7/1920",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Service_correspondances_automobiles_Langbian.pdf#page=1"
+  },
+  {
+   "noi": "Xe công Krông Pha – Đà Lạt (S.C.A.L.)",
+   "nam": 1926,
+   "trich_goc": "Depuis 1922, des services particuliers de transport s'organisent […] et font une concurrence acharnée au S.C.A.L., qui vient de fermer ses portes",
+   "dien_giai": "Tháng 5/1926 S.C.A.L. đóng cửa vì thua xe tư (có từ 1922, như hãng của Claudius Perrin); chỉ còn một nhà thầu chở thư có trợ giá. Năm–sáu hãng xe chạy đều Đà Lạt – Phan Rang mỗi ngày.",
+   "trang": "PDF tr. 2 · L'Écho annamite, 14/5/1926",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Service_correspondances_automobiles_Langbian.pdf#page=2"
+  },
+  {
+   "noi": "Đèo Ngoạn Mục (Bellevue)",
+   "nam": 1924,
+   "trich_goc": "Les camions qui descendent de Dalat le matin à 7 heures doivent s'arrêter à Bellevue",
+   "dien_giai": "Theo nghị định 1924, xe tải xuống từ Đà Lạt lúc 7 giờ phải dừng ở Bellevue (tới 9 giờ 30–10 giờ), chờ xe S.C.A.L. lên, không được đi trước 10 giờ 30 — đường đèo hẹp chạy một chiều luân phiên; xe lên không được rời Krông Pha trước 7 giờ 30. Năm 1926 xe tư chạy cả đêm, 3 giờ sáng mới tới Đà Lạt.",
+   "trang": "PDF tr. 3 · L'Écho annamite, 14/5/1926 (V. M.)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Service_correspondances_automobiles_Langbian.pdf#page=3"
+  }
+ ]
+}

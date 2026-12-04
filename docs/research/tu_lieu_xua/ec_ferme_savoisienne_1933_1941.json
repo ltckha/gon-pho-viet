@@ -1,0 +1,49 @@
+{
+ "tai_lieu": {
+  "ten": "Ferme savoisienne, Dalat (André Grillet) (trích báo)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1933–1955",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Ferme_savoisienne.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1898–1955 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-04; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết. Câu trích so máy với bản chữ của PDF (giữ cả lỗi OCR/chính tả gốc)."
+ },
+ "du_kien": [
+  {
+   "noi": "Ferme / Auberge Savoisienne (đường Prenn cũ)",
+   "nam": 1933,
+   "trich_goc": "la concession à titre onéreux de cinquante hectares de terrains situés dans la zone suburbaine de la ville de Dalat, ancienne route de Prenn",
+   "dien_giai": "Ngày 30/1/1933 bà Raymonde Grillet (nhũ danh Duval, ở đường Léon-Garnier) xin mua 50 ha ở vùng ngoại ô phía nam Đà Lạt, bên 'đường Prenn cũ', để làm trại sữa, bơ, phô mai; đã có đàn ~100 bò lai với hai bò đực thuần Bordelais.",
+   "trang": "PDF tr. 3 · Bulletin administratif de l'Annam, 19/8/1933",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Ferme_savoisienne.pdf#page=3"
+  },
+  {
+   "noi": "Ferme / Auberge Savoisienne (đường Prenn cũ)",
+   "nam": 1936,
+   "trich_goc": "Il est fait concession définitive à Mme Grillet, née Raymonde Duval, d'un terrain […] d'une superficie de vingt neuf hectares quarante ares",
+   "dien_giai": "Sau đấu giá 14/2/1935, bà Grillet được cấp hẳn 29,4 ha (7/1936) rồi thêm 20,6 ha (9/1940) trong khu 50 ha, ranh mặt đông bắc chạy 585 m theo đường Prenn. Ông André Grillet năm 1934 ghi nghề 'chủ đồn điền', 1935 ghi 'chủ quán trọ'.",
+   "trang": "PDF tr. 5 · Bulletin administratif de l'Annam, 1/8/1936 và 25/9/1940",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Ferme_savoisienne.pdf#page=5"
+  },
+  {
+   "noi": "Ferme / Auberge Savoisienne (đường Prenn cũ)",
+   "nam": 1938,
+   "trich_goc": "Charcuterie fraîche DE LA FERME SAVOISIENNE (ÉTS GRILLET), DALAT",
+   "dien_giai": "Từ 1938 đồ nguội của Ferme Savoisienne (xúc xích, dồi kem, giò heo hầm rượu trắng, pa-tê gà…) bán ở Grands Magasins Charner Sài Gòn; 1941 trại gửi giăm bông xông khói kiểu Parma theo bưu kiện.",
+   "trang": "PDF tr. 7 · Le Nouvelliste d'Indochine, 30/10/1938 (quảng cáo); La Dépêche d'Indochine 7/8/1941",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Ferme_savoisienne.pdf#page=7"
+  },
+  {
+   "noi": "Ferme / Auberge Savoisienne (đường Prenn cũ)",
+   "nam": 1941,
+   "trich_goc": "il ouvrira un kiosque rustique au bord du ravin",
+   "dien_giai": "Đầu 1941 ông Grillet (vừa đầu bếp vừa chủ) tạm đóng 'Auberge Savoisienne' khi ốm, rồi tháng 4/1941 mở một quán chòi mộc mạc bên mép khe, sắp mở nhà nghỉ. Theo lời kể, quán ở trong nhà gỗ sàn; chạy tới giữa thập niên 1950 (năm 1961 sách du lịch còn nhắc La Savoisienne).",
+   "trang": "PDF tr. 8 · L'Avenir du Tonkin, 6/4/1941; La Dépêche d'Indochine 7/2/1941",
+   "do_chac": "chắc (chuyện nhà sàn theo lời kể 2025)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Ferme_savoisienne.pdf#page=8"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "tai_lieu": {
+  "ten": "Projet de barrage de Krongpha (thủy điện Lang Biang) (trích báo)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1942",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Projet_barrage_Krongpha.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1898–1955 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-04; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết. Câu trích so máy với bản chữ của PDF (giữ cả lỗi OCR/chính tả gốc). Phần lớn trùng tệp ec_dap_ankroet; chỉ lấy dữ kiện mới."
+ },
+ "du_kien": [
+  {
+   "noi": "Đập Ankroët",
+   "nam": 1942,
+   "trich_goc": "Dalat n'a jamais demandé aux heures de pointe plus de 400 kilowatts.",
+   "dien_giai": "Tháng 10/1942: Đà Lạt giờ cao điểm chưa bao giờ dùng quá 400 kW, nên nhà máy Ankroët 700 kW (hai tua-bin, cột nước 30 m, cách đập ~2 km, dây cao thế ~10 km về Đà Lạt) đủ cho cả tương lai; thác vẫn giữ, hồ mới sẽ cho người Đà Lạt chèo thuyền, có thể chơi thuyền buồm. Lúc ấy Đà Lạt phải hạn chế đèn vì thiếu dầu.",
+   "trang": "PDF tr. 3 · La Dépêche d'Indochine, 22/10/1942 (bài về thủy điện Lang Biang)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Projet_barrage_Krongpha.pdf#page=3"
+  }
+ ]
+}

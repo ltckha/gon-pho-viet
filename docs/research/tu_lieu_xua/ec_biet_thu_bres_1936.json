@@ -1,0 +1,22 @@
+{
+ "tai_lieu": {
+  "ten": "François Brès, entrepreneur à Dalat (trích báo)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1920–1936",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Francois_Bres-Dalat.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1898–1955 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-04; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết. Câu trích so máy với bản chữ của PDF (giữ cả lỗi OCR/chính tả gốc). Bỏ vụ án 1920 (bạo lực, chết người)."
+ },
+ "du_kien": [
+  {
+   "noi": "Biệt thự Claudet và Jean-Francis",
+   "nam": 1936,
+   "trich_goc": "deux belles villas sises à Dalat (Annam) connues l'une sous le nom de « Villa Claudet » et l'autre « Villa Jean-Francis »",
+   "dien_giai": "Tháng 12/1936 bán đấu giá hai biệt thự 'Villa Claudet' và 'Villa Jean-Francis' ở Đà Lạt, của ông Francis Brès (nhà thầu ở Đà Lạt từ ~1920); muốn xem nhà thì hỏi văn phòng nhà đất của ông Cunhac (cựu Công sứ) ở Đà Lạt.",
+   "trang": "PDF tr. 1 · L'Information d'Indochine, 12/12/1936 (rao bán)",
+   "do_chac": "chắc (chưa rõ vị trí)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Francois_Bres-Dalat.pdf#page=1"
+  }
+ ]
+}

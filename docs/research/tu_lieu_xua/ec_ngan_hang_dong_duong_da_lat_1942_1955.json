@@ -1,0 +1,49 @@
+{
+ "tai_lieu": {
+  "ten": "Banque de l'Indochine, agence de Dalat (trích báo)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1942–1955",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Bq_Indoch.-Dalat.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1898–1955 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-04; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết. Câu trích so máy với bản chữ của PDF (giữ cả lỗi OCR/chính tả gốc)."
+ },
+ "du_kien": [
+  {
+   "noi": "Ngân hàng Đông Dương – chi nhánh Đà Lạt",
+   "nam": 1942,
+   "trich_goc": "La Banque de l'Indochine est autorisée à ouvrir une agence à Dalat.",
+   "dien_giai": "Sắc lệnh ký ở Vichy ngày 20/7/1942 cho phép Ngân hàng Đông Dương mở chi nhánh ở Đà Lạt; giám đốc ở Đà Lạt năm 1942–43 là ông Desjardins.",
+   "trang": "PDF tr. 1 · Bulletin administratif de l'Annam, 9/1942, tr. 1593",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Bq_Indoch.-Dalat.pdf#page=1"
+  },
+  {
+   "noi": "Ngân hàng Đông Dương – chi nhánh Đà Lạt",
+   "nam": 1943,
+   "trich_goc": "L'installation de repli que nous avions créée à Dalat au début de la guerre a été érigée en agence",
+   "dien_giai": "Báo cáo đại hội cổ đông 12/1944: chỗ 'sơ tán' mà ngân hàng lập ở Đà Lạt đầu chiến tranh được nâng thành chi nhánh theo yêu cầu Phủ Toàn quyền, mở cửa ngày 1/3/1943, vì người Âu đổ về Đà Lạt.",
+   "trang": "PDF tr. 2 · Les Assemblées générales, 1945, tr. 23–25 (đại hội 20/12/1944)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Bq_Indoch.-Dalat.pdf#page=2"
+  },
+  {
+   "noi": "Cư xá Saint-Benoît",
+   "nam": 1944,
+   "trich_goc": "Emplacement du poste: à son domicile, Villa B3 Cité Saint-Benoît.",
+   "dien_giai": "Năm 1944 nhân viên Ngân hàng Đông Dương ở Đà Lạt sống trong cư xá Saint-Benoît (biệt thự B3) và ở biệt thự 'Tour de Chasse' — biết nhờ giấy phép giữ máy thu thanh RCA Victor.",
+   "trang": "PDF tr. 2 · Bulletin administratif de l'Annam, 25/3/1944 (tr. 606) và 18/11/1944 (tr. 2018)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Bq_Indoch.-Dalat.pdf#page=2"
+  },
+  {
+   "noi": "Ngân hàng Đông Dương – chi nhánh Đà Lạt",
+   "nam": 1955,
+   "trich_goc": "celles de Tourane et de Dalat le seront demain, 30 juin.",
+   "dien_giai": "Ngân hàng Đông Dương đóng chi nhánh Đà Lạt ngày 30/6/1955 (cùng Đà Nẵng; Cần Thơ đóng 30/4/1955) vì hết quyền phát hành tiền, không còn giữ sổ Kho bạc Pháp. Năm 1951 ông Ballard từ Hải Phòng lên làm giám đốc chi nhánh.",
+   "trang": "PDF tr. 3 · L'Information financière, économique et politique, 1/7/1955",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Bq_Indoch.-Dalat.pdf#page=3"
+  }
+ ]
+}

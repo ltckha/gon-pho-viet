@@ -10,11 +10,13 @@ Quy ước:
 - Bỏ các đoạn về quân sự, chính trị, tai nạn (theo yêu cầu).
 - Sách thời thuộc địa gọi người Thượng là "Moï", "savages" — từ miệt thị; diễn giải dùng "người Thượng", "người Lạch, Cơ Ho, Chil…".
 
-## 42 tài liệu đã đọc (590 dữ kiện)
+## 58 tài liệu đã đọc (758 dữ kiện)
 
 Đợt 03/12/2026 thêm 17 tệp (136 dữ kiện): 14 tập trích báo xưa của entreprises-coloniales.fr (`ec_*`) và 3 bài Persée (`persee_*`). Ở tệp `ec_*`, `trang` ghi "PDF tr. N · <tên báo, ngày gốc>" và có thêm `link_trang` (mở PDF đúng trang).
 
 Đợt 04/12/2026 thêm 9 tệp (143 dữ kiện) từ **trang web Thư viện tỉnh Lâm Đồng** (`tvld_*`). Kho sách số của thư viện (DSpace, cổng 84) không vào được, nên chỉ đọc được các bài báo, trích sách mà thư viện **đăng lại dạng chữ** trên trang tin. Đây là báo chí, sách sau 1954, phần lớn còn bản quyền: trích ngắn, phần nhiều "chưa chắc". `trang` ghi tên báo, số, ngày, trang in (khi bản đăng lại có ghi); `link_trang` mở đúng bài trên trang thư viện. Mọi câu trích đã so máy từng chữ với bản tải ngày 04/12.
+
+Đợt 04/12/2026 (lần 2) thêm 16 tệp `ec_*` (168 dữ kiện) từ các tập khác của entreprises-coloniales.fr, tìm bằng trang mục lục `inde-indochine/` (2.644 tệp PDF) rồi dò chữ "Dalat/Langbian" trong ~45 tập. Tập lớn nhất là *Dalat, station d'altitude* (123 dữ kiện): loạt bài 1923 tả đồ án Hébrard và Đà Lạt từng nhà, báo Việt 1925 về xóm Việt, nước, điện, trường, bệnh viện; 1931–1944 hồ, golf, sân bay Cam Ly, cư xá Decoux, đèo Prenn mới. Câu trích so máy với bản chữ PDF (giữ cả lỗi OCR gốc như "me peut", "miIle", "nordest"). Đã bỏ 3 câu trùng với tệp cũ. Các tập dò mà không có dữ kiện nơi chốn Đà Lạt mới: Levache-Cam-ly (Cam Lý ở **Bắc Giang**, không phải Đà Lạt), Thés de l'Indochine (chỉ đất Di Linh – Bobla bỏ không), Hauts-Plateaux IC, các hãng xe Bouquet / Tomasini / Bourguet, Cinémas Annam-Laos, Élevages Borel, Mario Forzinetti, Sépultures européennes (toàn mộ, bỏ), Decoux-agenda (gần như toàn chính trị, chưa dò hết).
 
 | File | Tài liệu | Năm | Bản quyền | Dùng tốt cho |
 |---|---|---|---|---|
@@ -60,6 +62,22 @@ Quy ước:
 | `tvld_cand_2016_che_cau_dat.json` (4) | Kim Ngân, *Ký ức vùng chè cổ nhất Tây Nguyên* (Công an Nhân dân) | 2016 | Có chủ | Chè Cầu Đất: Lortholary, Sở Trà 1927, máy vò Marshalls, chủ người Hoa sau 1960, còn 7 ha chè cổ |
 | `tvld_nld_2016_biet_thu_co.json` (4) | Kỳ Nam, bài biệt thự cổ (Người Lao Động, tr. 8) | 2016 | Có chủ | Số biệt thự 1923–1945 (Hãn Nguyên, Lê Phỉ); Villa Merionnet (44 Hùng Vương), 22 Nguyễn Viết Xuân |
 | `tvld_krajan_bri_2017_duong_sat.json` (3) | Krajan Bri, *Chờ bóng tàu dưới lớp sương xưa* (Khoa học Phổ thông) | 2017 | Có chủ | Tháo đường sắt răng cưa từ mùa khô 1976; còn 7 km tới Trại Mát; đầu máy bán sang Thụy Sĩ đầu 1990s |
+| `ec_tram_nghi_mat_da_lat_1917_1954.json` (123) | entreprises-coloniales.fr, *Dalat (Đà Lạt), station d'altitude (1898–1954)* | 1917–1954 | Báo xưa; phần biên soạn của trang | Đồ án Hébrard 1923 từng nơi (hồ 22 ha, Palace 34 phòng, casino – nhà trà trên hồ, tháp đồng hồ, nhà thờ 300 chỗ, chợ chia dãy, ga, dinh Toàn quyền, trường trai 450 chỗ, sân golf, khu chính phủ 7 tòa); Đà Lạt 1923 từng nhà (bưu điện nhà lá, bệnh viện trong nhà Công sứ, nhà các tỉnh, nhà dòng Saint-Paul); xóm Việt 1923–25 (4.000 người, nhà thuê, xe khách người Việt Phan Rang 1923); nước, điện, trường Pháp – Việt nhà lá 1925; thủy phi cơ đáp hồ 1929; nhà thờ 1929–32; hồ hai thành một sau bão 1932; golf 18 lỗ, sân bay Cam Ly 1934; tên đường Paul-Doumer / Yersin 1932; Cầu Quẹo 1939; Domaine de Marie 1942; cư xá Decoux, sân vận động kiểu Colombes, đèo Prenn mới 1943; Nha Địa dư 1944; dân số 1952 |
+| `ec_ngan_hang_dong_duong_da_lat_1942_1955.json` (4) | *Banque de l'Indochine, agence de Dalat* | 1942–1955 | như trên | Sắc lệnh 20/7/1942; mở chi nhánh 1/3/1943; nhân viên ở cư xá Saint-Benoît, villa Tour de Chasse; đóng 30/6/1955 |
+| `ec_khach_san_annam_1928_1933.json` (3) | *Hôtel d'Annam (Chuc), Dalat* | 1923–1933 | như trên | Khách sạn cho người Việt khai trương 22/1/1928, chủ Nguyễn Ngọc Chúc (Mỹ Tho); phòng, đồi nhà lá; đổi quản lý 1931 |
+| `ec_pension_mostini_1931_1934.json` (2) | *Pension Mostini, Dalat* | 1931–1934 | như trên | Nhà trọ đầu Đà Lạt, cách ga 5 phút; trông con em học lycée |
+| `ec_biet_thu_bres_1936.json` (1) | *François Brès, entrepreneur à Dalat* | 1936 | như trên | Bán đấu giá Villa Claudet, Villa Jean-Francis |
+| `ec_compagnie_generale_dalat_1919_1931.json` (3) | *Compagnie générale de Dalat* | 1919–1931 | như trên | Biệt thự gạch – ngói giá rẻ 1919; nhà số 518; thầu nhà phụ Langbian Palace 1924 |
+| `ec_villa_montjoie_lecna_1941.json` (1) | *Laboratoire Lecna, Dalat* | 1941 | như trên | Villa Montjoie trong trại Cam Ly (phòng làm đẹp của Blanche Ancel) |
+| `ec_xuong_cua_arbre_broye_1934.json` (1) | *Scieries de l'Arbre-Broyé* | 1934 | như trên | Xưởng cưa Arbre-Broyé đóng cửa 1934 |
+| `ec_xe_cong_scal_1916_1926.json` (3) | *Service des correspondances automobiles du Langbian* | 1916–1926 | như trên | Xe công Krông Pha – Đà Lạt lập 1916, đóng 1926; giờ chạy một chiều ở Bellevue (1924) |
+| `ec_cu_xa_bellevue_belles_vues_1937_1954.json` (6) | *Belles-Vues (Cité David / Cité Bellevue)* | 1937–1954 | như trên | Cư xá Bellevue ~1937 (nay Ana Mandara, Lê Lai), tên đường cũ → nay; biệt thự Alhemar 1939–40; **dụ 3/2/1941 lập 6 khu Đa Hòa, Đa Nghĩa, Đa Thành, Đa Lợi, Đa Phước, Đa Thọ** |
+| `ec_ferme_savoisienne_1933_1941.json` (4) | *Ferme savoisienne (Grillet)* | 1933–1941 | như trên | Trại sữa 50 ha bên đường Prenn cũ 1933; đồ nguội bán Sài Gòn 1938; quán Auberge Savoisienne 1941 |
+| `ec_grands_hotels_indochinois_1924_1934.json` (4) | *Société des Grands Hôtels Indochinois* | 1924–1934 | như trên | Palace tốn ~1,2 triệu đồng; quản lý Chaillet 1925; vốn xây khách sạn 68 phòng (Du Parc) 1928; "Grand Nouvel Hôtel" 1929 |
+| `ec_che_arbre_broye_cau_dat_1927_1961.json` (7) | *Plantations indochinoises de thé* | 1927–1961 | như trên | Chè Cầu Đất (Arbre-Broyé, Entrerays): lập 1927, 425–461 ha, sản lượng 1932–35, Bảo Đại thăm 1933, làng thợ 1938, 1.450–1.650 m, sau 1945 |
+| `ec_dien_ceei_da_lat_1925_1950.json` (4) | *Compagnie des eaux et d'électricité de l'Indochine* | 1925–1950 | như trên | Điện Đà Lạt: máy 100 kW 1925, hợp đồng 30 năm 1927, nhà máy Diesel-Körting 1928 (nay 173 đường 3 Tháng 2?), tổ 200 kW 1930, 280 kW 1939 |
+| `ec_garages_annam_saga_1927_1932.json` (1) | *Société anonyme des Garages d'Annam* | 1927–1932 | như trên | Gara SAGA lô 15 bên đường Đà Lạt – Di Linh; STACA mua lại 1932 |
+| `ec_thuy_dien_lang_biang_1942.json` (1) | *Projet de barrage de Krongpha* | 1942 | như trên | Đà Lạt cao điểm chưa quá 400 kW (1942); hồ Ankroët để chèo thuyền |
 
 ## Nơi có nhiều dữ kiện mới nhất
 
@@ -72,6 +90,9 @@ Quy ước:
 7. **Khu Hòa Bình – chợ cũ** (đợt 04/12, ~12 dữ kiện, 4 tài liệu): chợ ở ấp Ánh Sáng (Champoudry 1905) → dời lên chỗ rạp Hòa Bình (1920s) → Chợ Cây cháy 4/1931 → chợ nhà lồng 1934/35 → chợ mới 2 tầng; tiệm quanh chợ 1953, 4 rạp chiếu bóng, chợ lan Tết, xe ngựa.
 8. **Quy hoạch & biệt thự** (đợt 04/12, ~20 dữ kiện): Champoudry 1905 → O'Neill 1919 → Hébrard 1923 → Pineau 1932 → Lagisquet 1942; số biệt thự 10 (1923) → ~400 (1938–39) → >1.000 (1945); Cité-Jardin Decoux, Saint-Benoît, Dinh II, Dinh III, biệt thự Phi Ánh.
 9. **Làng, ấp người Việt** (đợt 04/12): đình Đa Lạc 1920, Hà Đông 1938, Nghệ Tĩnh 1940, Đa Thành 1942, Quảng Thừa 1960, danh sách ấp rau hoa 1953.
+10. **Hồ Xuân Hương** (đợt 04/12 lần 2, ~10 dữ kiện): dự định 1923, hồ 22 ha (10/1923), thủy phi cơ đáp 4/1929, nắn suối Cam Ly – nâng mặt hồ 1931, đê vỡ 5/1932 → hai hồ cũ làm thành một (Darles), hồ 2 km × 300 m (1933), nắn suối ở cửa hồ 1943.
+11. **Đồ án Hébrard 1923 và Đà Lạt 1923 từng nhà** (~35 dữ kiện): nơi đặt casino, nhà thờ, chợ, ga, dinh, trường, bệnh viện, golf, khu chính phủ; bưu điện nhà lá, bệnh viện trong nhà Công sứ, nhà nghỉ các tỉnh Nam Kỳ.
+12. **Nước – điện – bệnh viện** (~15 dữ kiện): động cơ nổ 1923 → máy 100 kW 1925 → nhà máy Diesel 1928 → 200/280 kW → Ankroët 1944; ống nước đặt 1922 mà bể chưa xong 1925, nước "không uống được" 1931, bể 4.000 m³; bệnh viện nhà gỗ 1925 → dãy 16 giường 1931 → bệnh viện người Âu 14 phòng 8/1932.
 
 ## Điểm cần cẩn thận
 - Vassal (1910) ghi Yersin tìm ra cao nguyên năm **1898**, luận án 1932 in "vers 1807" — đều sai; năm đúng 1893. Sarraut ghi "1898 quyết định lập sanatorium". Không dùng các năm này làm mốc.
@@ -80,6 +101,7 @@ Quy ước:
 - "Pont de Dalat" (Doumer 1902) là cầu trên **sông Phan Rang**, không ở Đà Lạt.
 - `visit_vietnam_1961.json`: bản quyền chưa rõ — dùng làm căn cứ, trích ngắn, không chép dài, không lấy ảnh.
 - Đợt `tvld_*` (04/12) lệch với tệp cũ — chưa chọn bên nào: **Palace** khánh thành 3/1922 (Trần Đức Tài) / 1921, mở lại 2/1923 (`ec_langbian_palace`); **ga Đà Lạt** "xây xong 1935" (Trần Đức Tài, là năm duyệt đồ án Reveron?) / khánh thành 11/1938 (`ec_duong_sat`); **chợ cũ** xây lại 1934 (Xưa & Nay) / 1935 (Tuổi Trẻ); **Dinh I** "biệt thự Bourgery xây 1929" (Xưa & Nay) / có lẽ 1933–37 (`ec_dinh_1`); **Ankroët** 1945–1952 (sách 1969) / đập 1942–44 (`ec_dap_ankroet`); sách 1969 ghi đường sắt răng cưa "xong 1950" — sai (tàu tới Đà Lạt 1/12/1932).
+- Đợt `ec_*` lần 2 (04/12) lệch với chuyện/tệp đã có — chưa chọn bên nào: **chè Cầu Đất** 425 ha (1930), 461 ha (1934), 460 ha (1941), 411 ha (1947) theo báo cáo công ty, trong khi `data/chuyen/cau-dat.json` ghi "1931 trên 600 ha" (một nguồn Vietnam+) và bài CAND 2016 ghi 600 ha; người lập đồn điền 1927 là công ty SICT, giám đốc 1933–36 là La Moussaye, **Lortholary chỉ làm giám đốc từ ~1936** — khác lời kể "Lortholary cho gieo những gốc chè đầu tiên"; **Domaine de Marie**: chuyện ghi khởi công 1940, báo ghi công trường "trung tâm tôn giáo tương lai" 1/1942 và đặt đá nhà nguyện 23/8/1942; **nhà thờ Con Gà**: báo 3/1932 ghi "khánh thành nhà thờ Đà Lạt" lễ Phục sinh 1932, chuyện ghi xây 1931–1942 (có thể là nhà nguyện/phần đầu — chưa rõ); **cư xá Decoux** 50 căn (báo 1943–44) / 60 (hồi ký Decoux) / 51 (Thanh Niên 2016); **số biệt thự 1945** 800 (Decoux) / 1.000 (bài 1954) / >1.000 (Trần Đức Tài); **dân Việt** ~4.000 (báo 1925) / 1.500 năm 1932 (bài 1954); **nhà máy nước** "1920" (bài 1954) / bể chưa xong 12/1925 (báo đương thời); **Langbian Palace** dự tính 56 phòng (1920) / 34 phòng (1923) / 30 phòng có buồng tắm (1933) / 38 (1938).
 - Nhất Linh ở Đà Lạt: Tuổi Trẻ 2017 nói mua biệt thự "Les Adrets" đầu đèo Prenn năm 1955; Nguyễn Vĩnh Nguyên 2016 nói ở 12 Yersin rồi 19 Đặng Thái Thân — có thể cả hai, chưa rõ.
 - Truyện Hoàng Tùng – Mai Nương (Hồ Than Thở) là truyện văn nhân đặt ra, không phải sử.
 

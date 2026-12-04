@@ -1,0 +1,49 @@
+{
+ "tai_lieu": {
+  "ten": "Société des Grands Hôtels Indochinois (trích báo)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1923–1934",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Grds_Hotels_indochinois.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1898–1955 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-04; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết. Câu trích so máy với bản chữ của PDF (giữ cả lỗi OCR/chính tả gốc). Chỉ lấy các đoạn về Đà Lạt."
+ },
+ "du_kien": [
+  {
+   "noi": "Langbian Palace",
+   "nam": 1924,
+   "trich_goc": "C'est à peu près ce qu'aura finalement coûté le grand hôtel de Dalat",
+   "dien_giai": "Cuối 1924 báo ước Langbian Palace rốt cuộc tốn khoảng 1.200.000 đồng bạc của nhà nước.",
+   "trang": "PDF tr. 15 · L'Éveil économique de l'Indochine, 2/11/1924",
+   "do_chac": "vừa (ước lượng của báo)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Grds_Hotels_indochinois.pdf#page=15"
+  },
+  {
+   "noi": "Langbian Palace",
+   "nam": 1924,
+   "trich_goc": "Langbian Palace à Dalat : G. CHAILLET, gérant",
+   "dien_giai": "Từ hợp đồng 30/1/1924, Société des Grands Hôtels Indochinois (trụ sở Continental Palace, Sài Gòn) quản lý Langbian Palace; năm 1925 quản lý tại chỗ là G. Chaillet. Công ty bị thanh lý 10/10/1930, các khách sạn (do nhà nước xây) trả về Phủ Toàn quyền.",
+   "trang": "PDF tr. 16 · Annuaire général de l'Indochine 1925, tr. I-91; L'Avenir du Tonkin 25/8/1934",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Grds_Hotels_indochinois.pdf#page=16"
+  },
+  {
+   "noi": "Khách sạn Du Parc",
+   "nam": 1928,
+   "trich_goc": "390.000 p. de crédit sont accordées à la Société pour l'édification d'un nouvel hôtel de 68 chambres au Lang-Biang.",
+   "dien_giai": "Tháng 9/1928 Société des Grands Hôtels Indochinois được cấp 390.000 đồng để xây một khách sạn mới 68 phòng ở Lang Biang, chạy kèm Palace — tức khách sạn Du Parc (khi xong 70 phòng). Cuối 1929 chỉ còn 'nhà phụ của Langbian Palace' ở Đà Lạt và khách sạn Siem Reap là chưa xong.",
+   "trang": "PDF tr. 22 · L'Avenir du Tonkin, 5/9/1928; L'Éveil économique 22/12/1929",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Grds_Hotels_indochinois.pdf#page=22"
+  },
+  {
+   "noi": "Grand Nouvel Hôtel (Đà Lạt)",
+   "nam": 1929,
+   "trich_goc": "Deux hôtels : Le Lang-Biang Palace, hôtel de premier ordre, et le Grand Nouvel Hôtel, hôtel de familles",
+   "dien_giai": "Quảng cáo 1929–1930 của Société des Grands Hôtels Indochinois: ở Đà Lạt có hai khách sạn — Lang-Biang Palace (hạng nhất) và 'Grand Nouvel Hôtel' (khách sạn gia đình); Đà Lạt cách Sài Gòn 400 km bằng tàu sang hoặc 8 giờ ô tô (quảng cáo ghi nhầm độ cao 1.990 m).",
+   "trang": "PDF tr. 25 · L'Éveil économique de l'Indochine, 17/2/1929 và 18/5/1930 (quảng cáo)",
+   "do_chac": "chưa chắc (chưa rõ 'Grand Nouvel Hôtel' là Du Parc đang xây hay khách sạn khác)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Grds_Hotels_indochinois.pdf#page=25"
+  }
+ ]
+}

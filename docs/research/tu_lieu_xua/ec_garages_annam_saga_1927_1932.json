@@ -1,0 +1,22 @@
+{
+ "tai_lieu": {
+  "ten": "Société anonyme des Garages d'Annam (SAGA) (trích báo)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1927–1932",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Garages_d_Annam.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1898–1955 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-04; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết. Câu trích so máy với bản chữ của PDF (giữ cả lỗi OCR/chính tả gốc)."
+ },
+ "du_kien": [
+  {
+   "noi": "Garage Société des Garages d'Annam (SAGA) – Đà Lạt",
+   "nam": 1927,
+   "trich_goc": "concession d'un terrain situé à Dalat, porté au plan cadastral de ladite ville sous le numéro 15, borné […] au sud, par la route de Dalat à Djiring.",
+   "dien_giai": "Tháng 6/1927 Société anonyme des Garages d'Annam (gara ở Phan Thiết, Di Linh, Đà Lạt; đại lý xe Overland-Whippet) xin đất lô địa bộ số 15 ở Đà Lạt, phía nam giáp đường Đà Lạt – Di Linh. Năm 1931 có xe buýt Cottin-Desgouttes của SAGA chạy ở Đà Lạt; 11/1932 hãng STACA mua lại gara Di Linh và Đà Lạt (đại lý Citroën).",
+   "trang": "PDF tr. 2 · Bulletin administratif de l'Indochine, 5/1/1928; La Dépêche d'Indochine 7/3/1931; L'Avenir du Tonkin 21/11/1932",
+   "do_chac": "chắc (chưa định được vị trí nay)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Garages_d_Annam.pdf#page=2"
+  }
+ ]
+}

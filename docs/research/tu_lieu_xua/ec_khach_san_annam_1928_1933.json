@@ -1,0 +1,40 @@
+{
+ "tai_lieu": {
+  "ten": "Hôtel d'Annam (Chuc), Dalat (trích báo)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1923–1933",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_Annam_Chuc.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1898–1955 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-04; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết. Câu trích so máy với bản chữ của PDF (giữ cả lỗi OCR/chính tả gốc)."
+ },
+ "du_kien": [
+  {
+   "noi": "Khách sạn Annam (Hôtel d'Annam)",
+   "nam": 1928,
+   "trich_goc": "l'Hôtel d'Annam, dont l'inauguration eut lieu le 22 janvier 1928.",
+   "dien_giai": "Khách sạn Annam khai trương ngày 22/1/1928 — chỗ trọ đầu tiên ở Đà Lạt dành cho người Việt, đáp lời báo chí đòi từ 1923. Chủ là ông Nguyễn Ngọc Chúc, nhà buôn lớn ở Mỹ Tho, lên Đà Lạt dưỡng bệnh từ ~1925.",
+   "trang": "PDF tr. 2 · L'Écho annamite, 2/2/1928 (bài của LAN)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_Annam_Chuc.pdf#page=2"
+  },
+  {
+   "noi": "Khách sạn Annam (Hôtel d'Annam)",
+   "nam": 1928,
+   "trich_goc": "gracieuses villas édifiées sur un mamelon naguère occupé par de misérables paillotes",
+   "dien_giai": "Ông Chúc ban đầu mua một nhà gỗ trong xóm Việt, rồi xin đất dựng hai – ba biệt thự trên một quả đồi trước đó toàn nhà lá; quanh nhà trồng hồng, cẩm chướng, cẩm tú cầu. Hai biệt thự thành khách sạn: 4 phòng 4 × 7 m và 3 phòng đôi 4,5 × 8 m, mỗi nhà có phòng ăn, phòng khách; nước tắm từ bể chứa, sắp có điện.",
+   "trang": "PDF tr. 2 · L'Écho annamite, 2/2/1928",
+   "do_chac": "chắc (không nói đồi nào)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_Annam_Chuc.pdf#page=2"
+  },
+  {
+   "noi": "Khách sạn Annam (Hôtel d'Annam)",
+   "nam": 1931,
+   "trich_goc": "vient de les rouvrir et la nouvelle direction est assurée par M. Nguyen-huu-So.",
+   "dien_giai": "Đầu 3/1931 khách sạn Annam đóng cửa ít hôm rồi mở lại, người quản lý mới là ông Nguyễn Hữu Sô; năm 1933 sổ niên giám ghi điện thoại số 35, quản lý Laugié, 25 phòng.",
+   "trang": "PDF tr. 4 · La Dépêche d'Indochine, 7/3/1931; Annuaire de toute l'Indochine 1933, tr. 692",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_Annam_Chuc.pdf#page=4"
+  }
+ ]
+}

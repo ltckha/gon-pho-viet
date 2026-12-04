@@ -1,0 +1,1120 @@
+{
+ "tai_lieu": {
+  "ten": "Dalat (Đà Lạt), station d'altitude (1898–1954) — tập trích báo về thành phố Đà Lạt (trích báo)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1917–1954",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1898–1955 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-04; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết. Câu trích so máy với bản chữ của PDF (giữ cả lỗi OCR/chính tả gốc). Tập lớn nhất (188 trang PDF) về chính thành phố. Đã đọc kỹ PDF tr. 39–188 (1917–1954); phần 1898–1916 (tr. 1–38) trùng nhiều với Doumer, Madrolle, Eberhardt nên chỉ dò lướt. Có loạt bài 1923 tả đồ án Hébrard và hiện trạng Đà Lạt từng nhà (tr. 59–73)."
+ },
+ "du_kien": [
+  {
+   "noi": "Đường Phan Rang – Đà Lạt (đèo Ngoạn Mục)",
+   "nam": 1918,
+   "trich_goc": "La route de Xomgon à Dalat par Bellevue et Dran, en partie empierrée, était praticable en fin de la dernière saison sèche aux automobiles, même lourdes.",
+   "dien_giai": "Cuối mùa khô 1918, đường Xóm Gòn – Bellevue (đèo Ngoạn Mục) – Đơn Dương – Đà Lạt đã rải đá một phần, ô tô kể cả xe nặng chạy được; 8 xe lu cùng làm, dự tính rải đá xong 1919.",
+   "trang": "PDF tr. 39 · L'Éveil économique de l'Indochine, 20/10/1918",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=39"
+  },
+  {
+   "noi": "Đường Phan Rang – Đà Lạt (đèo Ngoạn Mục)",
+   "nam": 1918,
+   "trich_goc": "des entrepreneurs ont, avec des camions Ford, organisé des services de transports qui ont le plus grand succès.",
+   "dien_giai": "Năm 1918 nhà thầu đã chạy xe tải Ford (chở hơn 1 tấn) lên Đà Lạt, leo trọn dốc Đa Bàn – Bellevue dài 18 km; cước chở mỗi tấn giảm từ 80 xuống 50 đồng.",
+   "trang": "PDF tr. 39 · L'Éveil économique de l'Indochine, 20/10/1918",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=39"
+  },
+  {
+   "noi": "Nhà để xe công (Đà Lạt)",
+   "nam": 1920,
+   "trich_goc": "on n'a construit qu'un garage qui me peut en abriter que sept",
+   "dien_giai": "Thư dân biểu Outrey tháng 4/1920: Đà Lạt có hơn 20 xe tải cần chỗ đậu mà nhà nước chỉ xây một nhà xe chứa được 7 chiếc.",
+   "trang": "PDF tr. 41 · L'Impartial, 6/4/1920 (thư Ernest Outrey, viết ở Đà Lạt 2/4/1920)",
+   "do_chac": "vừa (lời phê phán của một dân biểu; giữ lỗi OCR 'me peut' = 'ne peut')",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=41"
+  },
+  {
+   "noi": "Bưu điện Đà Lạt",
+   "nam": 1920,
+   "trich_goc": "Vous irez visiter l'emplacement du futur bureau des Postes et Télégraphes et vous vous en ferez remettre les devis",
+   "dien_giai": "Tháng 4/1920 bưu điện Đà Lạt mới là một khu đất dự tính; dự toán 4.000 đồng, Outrey chê nhà quá chật, không đủ chỗ cho một nhân viên người Pháp ở.",
+   "trang": "PDF tr. 41 · L'Impartial, 6/4/1920 (thư Ernest Outrey)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=41"
+  },
+  {
+   "noi": "Trạm nông nghiệp Đankia",
+   "nam": 1920,
+   "trich_goc": "la station végète faute d'argent, et que le bétail y est en péril à cause des dangers d'incendie",
+   "dien_giai": "Năm 1920 trạm Đankia do ông Dulac trông coi (vợ ông giúp không lương) thiếu tiền, chuồng bò cũ dễ cháy mà xứ Trung Kỳ không có tiền làm lại.",
+   "trang": "PDF tr. 41 · L'Impartial, 6/4/1920 (thư Ernest Outrey)",
+   "do_chac": "vừa (lời phê phán)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=41"
+  },
+  {
+   "noi": "Langbian Palace",
+   "nam": 1920,
+   "trich_goc": "terminer l'hôtel qui, avec ses 56 chambres, pourra recevoir une centaine de villégiateurs",
+   "dien_giai": "Tháng 6/1920 khách sạn lớn đang xây (sau là Langbian Palace) được tính có 56 phòng, chứa khoảng 100 khách nghỉ mát; chưa có đồ đạc, nhà xe, chỗ ở cho người làm. Khi mở cửa thực tế ít phòng hơn (32–38).",
+   "trang": "PDF tr. 43 · L'Impartial, 28/6/1920 (phỏng vấn Toàn quyền Maurice Long)",
+   "do_chac": "chắc (số dự tính, không phải số lúc mở)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=43"
+  },
+  {
+   "noi": "Trạm nông nghiệp Đankia",
+   "nam": 1920,
+   "trich_goc": "ll y a admiré un troupeau de 250 moutons et cinq ou six cents bovidés.",
+   "dien_giai": "Toàn quyền Long thăm Đankia tháng 6/1920, mang về dưa, dâu tây, atisô; trạm có đàn 250 cừu và 500–600 con bò.",
+   "trang": "PDF tr. 43 · L'Impartial, 28/6/1920",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=43"
+  },
+  {
+   "noi": "Đà Lạt (thị xã)",
+   "nam": 1920,
+   "trich_goc": "celles de maire de la commune de Dalat, récemment créée",
+   "dien_giai": "Tháng 11/1920 ông Léon Garnier được cử làm Đại biểu Toàn quyền ở Đà Lạt, kiêm Giám đốc trạm nghỉ mát Lang Biang, du lịch Nam Trung Kỳ và thị trưởng 'thị xã Đà Lạt vừa lập'.",
+   "trang": "PDF tr. 45 · L'Impartial, 24/11/1920",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=45"
+  },
+  {
+   "noi": "Lycée Yersin (ý tưởng ban đầu)",
+   "nam": 1922,
+   "trich_goc": "Il serait question aussi de créer à Dalat un lycée pour les jeunes gens européens, et un casino.",
+   "dien_giai": "Tháng 7/1922 báo đã bàn lập ở Đà Lạt một trường trung học cho con em người Âu và một sòng bài (casino); người viết đoán casino sẽ có trước. Cùng bài nói quân đội giữ 750 ha đất ở Đà Lạt.",
+   "trang": "PDF tr. 48 · L'Éveil économique de l'Indochine, 9/7/1922 (Barbisier = H. Cucherousset)",
+   "do_chac": "chắc (mới là dự định)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=48"
+  },
+  {
+   "noi": "Đà Lạt (thị xã)",
+   "nam": 1923,
+   "trich_goc": "le territoire de la commune de Dalat est divisé en zone urbaine et zone suburbaine",
+   "dien_giai": "Nghị định 17/3/1923 chia đất thị xã Đà Lạt thành vùng nội thị (theo bản đồ kèm dụ 20/4/1916) và vùng ngoại thị (các làng trên cao nguyên Lang Biang).",
+   "trang": "PDF tr. 49 · Les Annales coloniales, 8/5/1923",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=49"
+  },
+  {
+   "noi": "Xóm Việt bờ phải suối Cam Ly",
+   "nam": 1923,
+   "trich_goc": "Cette agglomération assez importante est située sur la rive droite du Camly ; sur ce ruisseau, on a jeté quelques ponts en bois",
+   "dien_giai": "Tháng 5/1923 'làng An Nam' của Đà Lạt nằm bờ phải suối Cam Ly, đường đất đỏ lầy lội, cầu gỗ ván lung lay (vài cầu gãy chưa làm lại); không nước, không đèn; nhà lẫn với hàng rào hoa hồng mọc như cỏ dại.",
+   "trang": "PDF tr. 50 · L'Impartial, 11/5/1923 (H. de Lachevrotière, viết ở Đà Lạt 6/5/1923)",
+   "do_chac": "chắc (lời một nhà báo tận mắt, giọng phê phán)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=50"
+  },
+  {
+   "noi": "Khách sạn cho người Việt (đề nghị)",
+   "nam": 1923,
+   "trich_goc": "J'estime qu'un hôtel indigène s'impose, un hôtel indigène comprenant de multiples chambres, une salle de restaurant",
+   "dien_giai": "Năm 1923 Đà Lạt chưa có chỗ trọ cho người Việt: hai nhân sĩ Nam Kỳ (Nguyễn Văn Của, Trương Văn Ngân) phải ở khách sạn Pháp; báo đề nghị nhà nước xây một khách sạn cho người Việt. Khách sạn Annam mở năm 1928.",
+   "trang": "PDF tr. 51 · L'Impartial, 11/5/1923",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=51"
+  },
+  {
+   "noi": "Đèo Prenn",
+   "nam": 1923,
+   "trich_goc": "l'appât qu'il avait placé du côté de la montée de Prenn, à 12 km environ de Dalat",
+   "dien_giai": "Tháng 3/1923 dốc Prenn, cách Đà Lạt ~12 km, còn là chỗ rình cọp: kiểm lâm Millet đặt mồi trong khe, một dân biểu Pháp bắn được hai con.",
+   "trang": "PDF tr. 51 · Les Annales coloniales, 31/5/1923",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=51"
+  },
+  {
+   "noi": "Đường sắt răng cưa Krông Pha – Đà Lạt",
+   "nam": 1923,
+   "trich_goc": "La construction de la voie ferrée à crémaillère entre Krongpha et Bellevue est commencée et devra normalement être. terminée au début de 1924.",
+   "dien_giai": "Báo cáo của Đại biểu Lang Biang (đăng 1923): đoạn răng cưa Krông Pha – Bellevue đã khởi công, dự tính xong đầu 1924; đoạn Bellevue – Đà Lạt còn đang khảo sát. Thực tế đoạn này chạy từ 1/1927.",
+   "trang": "PDF tr. 52 · Les Annales coloniales, 31/5/1923",
+   "do_chac": "chắc (dự tính, trễ 3 năm)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=52"
+  },
+  {
+   "noi": "Quy hoạch Hébrard",
+   "nam": 1923,
+   "trich_goc": "Néanmoins, M. Hébrard obtint d'être envoyé à Baguio.",
+   "dien_giai": "Năm 1923 trước khi vẽ đồ án Đà Lạt, kiến trúc sư Ernest Hébrard xin đi xem Baguio (trạm nghỉ mát của Mỹ ở Philippines, cùng độ cao, cùng rừng thông) để học cách làm.",
+   "trang": "PDF tr. 54 · L'Éveil économique de l'Indochine, 12/8/1923",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=54"
+  },
+  {
+   "noi": "Đường Sài Gòn – Đà Lạt (qua Di Linh)",
+   "nam": 1923,
+   "trich_goc": "La route de Malam (à environ six heures de Saïgon en chemin de fer) compte 160 kilomètres pour atteindre Dalat.",
+   "dien_giai": "Năm 1923 đường phía Nam từ ga Ma Lâm lên Đà Lạt dài 160 km, qua đèo Yaback (800 m), Haloum (1.030 m), Daltrum (1.230 m), Di Linh (1.000 m), Fimnon (1.100 m); mùa mưa gần như không đi được.",
+   "trang": "PDF tr. 55 · Les Annales coloniales, 30/8/1923 (Pierre Valude)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=55"
+  },
+  {
+   "noi": "Đường Phan Rang – Đà Lạt (đèo Ngoạn Mục)",
+   "nam": 1923,
+   "trich_goc": "Par cet itinéraire de Krong pha à Dalat, on compte seulement 80 kilomètres.",
+   "dien_giai": "Năm 1923 đường phía Bắc: tàu tới Krông Pha (200 m) rồi ô tô leo vách ~700 m lên đèo Bellevue (900 m), qua đồn Dran, vòng về Fimnon: 80 km; xe tải của hãng Scal chở hàng nuôi Đà Lạt chạy quanh năm.",
+   "trang": "PDF tr. 55 · Les Annales coloniales, 30/8/1923 (Pierre Valude)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=55"
+  },
+  {
+   "noi": "Đường Phan Rang – Đà Lạt (đèo Ngoạn Mục)",
+   "nam": 1923,
+   "trich_goc": "on doit arriver entre onze heures et midi à Dalat pour le déjeuner",
+   "dien_giai": "Năm 1923 rời Sài Gòn lúc 11 giờ đêm đi tàu 364 km tới Krông Pha rồi ô tô, tới Đà Lạt khoảng 11–12 giờ trưa hôm sau; đi ngả Ma Lâm thì tới lúc chạng vạng.",
+   "trang": "PDF tr. 56 · Les Annales coloniales, 30/8/1923 (Pierre Valude)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=56"
+  },
+  {
+   "noi": "Thác Ankroët",
+   "nam": 1923,
+   "trich_goc": "chutes d'Ang-Kroet, qui se tiennent au sud-ouest de Dalat et qui peuvent fournir une force d'environ 200 chevaux",
+   "dien_giai": "Năm 1923 thác Ankroët (tây nam Đà Lạt) được tính cho được khoảng 200 mã lực; báo bàn thêm chuyện dẫn nước sông Đa Nhim ở Dran đổ xuống thung Krông Pha (chênh ~700 m) để làm điện — ý của nhà máy Đa Nhim sau này.",
+   "trang": "PDF tr. 56 · Les Annales coloniales, 30/8/1923 (Pierre Valude)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=56"
+  },
+  {
+   "noi": "Đường sắt răng cưa Krông Pha – Đà Lạt",
+   "nam": 1923,
+   "trich_goc": "une voie ferrée de Krong pha à Dalat sur une longueur de 38 kilomètres 700, comprenant 11 kilomètres en crémaillère",
+   "dien_giai": "Năm 1923 dự án đường sắt Krông Pha – Đà Lạt dài 38,7 km, trong đó 11 km răng cưa, dự chi 5 triệu đồng bạc. (Luận án Lê Văn Kim 1926 ghi 45,5 km.)",
+   "trang": "PDF tr. 56 · Les Annales coloniales, 30/8/1923 (Pierre Valude)",
+   "do_chac": "vừa (số dự án, khác số đo sau)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=56"
+  },
+  {
+   "noi": "Hồ Xuân Hương",
+   "nam": 1923,
+   "trich_goc": "On a même projeté, en fermant une partie du vallon, de l'utiliser pour créer un lac",
+   "dien_giai": "Năm 1923 suối Cam Ly mùa mưa tràn ngập cả thung; người ta tính chặn một phần thung để làm hồ cho đẹp thành phố.",
+   "trang": "PDF tr. 57 · Les Annales coloniales, 21/9/1923 (Pierre Valude)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=57"
+  },
+  {
+   "noi": "Nhà gỗ Champoudry",
+   "nam": 1923,
+   "trich_goc": "La plus ancienne construction, un modeste pavillon en bois, évoque le souvenir du premier fonctionnaire français",
+   "dien_giai": "Năm 1923 ngôi nhà cổ nhất Đà Lạt là một nhà gỗ nhỏ gắn với ông Champoudry, viên chức Pháp đầu tiên lo việc dựng thành phố (từng là Chủ tịch Hội đồng tỉnh Seine).",
+   "trang": "PDF tr. 57 · Les Annales coloniales, 21/9/1923 (Pierre Valude)",
+   "do_chac": "vừa (không nói nhà ở đâu)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=57"
+  },
+  {
+   "noi": "Đà Lạt (thị xã)",
+   "nam": 1923,
+   "trich_goc": "forme le territoire de la commune de Dalat qui est érigée en commune de deuxième catégorie",
+   "dien_giai": "Công báo 1/8/1923: khu tự trị cao nguyên Lang Biang trả về Khâm sứ Trung Kỳ, thành đất của thị xã Đà Lạt hạng hai; thị trưởng là người đứng đầu sở Trạm nghỉ mát và du lịch.",
+   "trang": "PDF tr. 59 · Les Annales coloniales, 21/9/1923",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=59"
+  },
+  {
+   "noi": "Khách sạn gỗ cũ (Bungalow)",
+   "nam": 1923,
+   "trich_goc": "En dehors du petit Bungalow […], qui a présidé aux premières années de mise en valeur du sanatorium, on trouve maintenant un grand hôtel",
+   "dien_giai": "Năm 1923 ngoài 'Bungalow' nhỏ của những năm đầu (trang biên soạn đoán là khách sạn Desanti), Đà Lạt đã có một khách sạn lớn đủ tiện nghi (Langbian Palace).",
+   "trang": "PDF tr. 59 · Les Annales coloniales, 21/9/1923",
+   "do_chac": "vừa (tên Desanti là phỏng đoán của trang biên soạn)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=59"
+  },
+  {
+   "noi": "Quy hoạch Hébrard",
+   "nam": 1923,
+   "trich_goc": "Le plan de M. Hébrard vient d'être approuvé.",
+   "dien_giai": "Cuối tháng 9/1923 đồ án Hébrard được duyệt, làm gốc cho việc chia lô (chống đầu cơ), làm công viên, vườn, đại lộ, nhà công và vạch đường, điện nước. Báo hẹn in bản đồ năm màu.",
+   "trang": "PDF tr. 60 · L'Éveil économique de l'Indochine, 30/9/1923",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=60"
+  },
+  {
+   "noi": "Quy hoạch Champoudry 1905",
+   "nam": 1905,
+   "trich_goc": "un hôtel-casino ; une mairie : un commissariat de police ; un grand collège (avec cour fermée) ; une école primaire ; un marché couvert.",
+   "dien_giai": "Đồ án 1905 của Champoudry và hai trắc địa viên Puyt, Chabellard: khu chính phủ, trại lính, khách sạn – sòng bài, tòa thị chính, bót cảnh sát, trường lớn, trường tiểu học, chợ có mái; thung Cam Ly để làm vườn công cộng; lò sát sinh phía hạ lưu, về phía thác.",
+   "trang": "PDF tr. 62 · L'Éveil économique de l'Indochine, 30/9/1923",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=62"
+  },
+  {
+   "noi": "Hồ Xuân Hương",
+   "nam": 1923,
+   "trich_goc": "La construction d'un barrage au sud-ouest de la vallée de Camly […] a formé un vaste réservoir d'une superficie de 22 hectares.",
+   "dien_giai": "Tháng 10/1923 hồ chặn suối Cam Ly ở phía tây nam thung đã có, rộng 22 ha. Hébrard muốn làm đường quanh hồ có bồn hoa, bến nhỏ cho thuyền, vài đảo có chòi; phần đông bắc hồ đổi thành sân thể thao.",
+   "trang": "PDF tr. 62 · L'Éveil économique de l'Indochine, 7/10/1923",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=62"
+  },
+  {
+   "noi": "Langbian Palace",
+   "nam": 1923,
+   "trich_goc": "Dans les étages sont réparties 34 chambres, la plupart avec salles de bains.",
+   "dien_giai": "Năm 1923 Palace có tầng trệt cao 5,5 m (tiền sảnh, cầu thang giữa hội trường 'hơi tối', nhà hàng, phòng ăn riêng, bếp bánh, quán cà phê, phòng đọc sách, chỗ chơi cho trẻ) và 34 phòng ở các tầng; Hébrard chê ít phòng so với cỡ nhà.",
+   "trang": "PDF tr. 62 · L'Éveil économique de l'Indochine, 7/10/1923",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=62"
+  },
+  {
+   "noi": "Langbian Palace",
+   "nam": 1923,
+   "trich_goc": "Ce bâtiment contiendra des garages pour une vingtaine d'autos, avec ateliers de réparation",
+   "dien_giai": "Năm 1923 nhà phụ của Palace đang xây: nhà xe cho ~20 ô tô, xưởng sửa, 2 nhà cho người Âu, phòng cho bồi và tài xế, nhà giặt; mặt trước giáp đường Cam Ly để cửa hàng. Bên dưới, giữa đường cái và hồ, có các nhà (pavillon) 4 phòng của khách sạn.",
+   "trang": "PDF tr. 63 · L'Éveil économique de l'Indochine, 7/10/1923",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=63"
+  },
+  {
+   "noi": "Xóm Việt – chợ cũ Đà Lạt",
+   "nam": 1923,
+   "trich_goc": "Quelques Chinois ont construit des boutiques dans le bas de la vallée formant un petit centre commercial.",
+   "dien_giai": "Năm 1923 xóm Việt lớn nhanh nhờ người tới làm công trình; vài người Hoa dựng tiệm ở đáy thung thành một khu buôn bán nhỏ; có nhà ông phủ, một ngôi chùa, trường học và một rạp hát; nhà ở dựng trên sườn đồi.",
+   "trang": "PDF tr. 63 · L'Éveil économique de l'Indochine, 7/10/1923",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=63"
+  },
+  {
+   "noi": "Chợ người Thượng (sườn đông bắc)",
+   "nam": 1923,
+   "trich_goc": "Le marché fréquenté par les Moïs des environs, est aménagé sur le versant Nord-Est.",
+   "dien_giai": "Năm 1923 chợ có người Thượng quanh vùng tới mua bán nằm ở sườn đông bắc (của xóm Việt).",
+   "trang": "PDF tr. 63 · L'Éveil économique de l'Indochine, 7/10/1923",
+   "do_chac": "vừa (chưa định được chỗ nay)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=63"
+  },
+  {
+   "noi": "Bệnh viện Đà Lạt (buổi đầu)",
+   "nam": 1923,
+   "trich_goc": "l'on a transformé l'habitation du résident en hôpital européen et l'habitation du percepteur en hôpital indigène.",
+   "dien_giai": "Đầu 1923 nhà ông Công sứ (trên đồi đông bắc xóm Việt) đổi thành bệnh viện người Âu, nhà viên thu thuế (đồi phía bắc hơn) thành bệnh viện người Việt; trước đó trạm cứu thương ở cạnh nhà bác sĩ.",
+   "trang": "PDF tr. 63 · L'Éveil économique de l'Indochine, 7/10/1923",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=63"
+  },
+  {
+   "noi": "Bưu điện Đà Lạt",
+   "nam": 1923,
+   "trich_goc": "La poste a été établie provisoirement dans une paillote au nord de l'hôtel.",
+   "dien_giai": "Năm 1923 bưu điện Đà Lạt tạm đặt trong một nhà lá phía bắc khách sạn (Palace).",
+   "trang": "PDF tr. 63 · L'Éveil économique de l'Indochine, 7/10/1923",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=63"
+  },
+  {
+   "noi": "Đồi Công chánh",
+   "nam": 1923,
+   "trich_goc": "Les services des Travaux publics occupent un mamelon entier à l'est.",
+   "dien_giai": "Năm 1923 sở Công chánh chiếm trọn một quả đồi phía đông: nhà và văn phòng kỹ sư trưởng Lang Biang, nhà kỹ sư phó; thư ký người Việt ở nhà nhỏ dưới thung.",
+   "trang": "PDF tr. 63 · L'Éveil économique de l'Indochine, 7/10/1923",
+   "do_chac": "vừa (chưa định được đồi nào nay)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=63"
+  },
+  {
+   "noi": "Nhà nghỉ các tỉnh Nam Kỳ",
+   "nam": 1923,
+   "trich_goc": "Soctrang, Longxuyên et les municipalités de Saïgon et de Cholon ont également bâti des pavillons confortables.",
+   "dien_giai": "Năm 1923 nhiều tỉnh, thành đã xây nhà nghỉ cho công chức lên nghỉ luân phiên: Nam Kỳ có nhà từ vài năm trước và đang xong nhà lớn cho Thống đốc; Sóc Trăng, Long Xuyên, Sài Gòn, Chợ Lớn đều có nhà. Nhà của Ngân hàng Đông Dương và Banque industrielle de Chine ở xa về phía đông.",
+   "trang": "PDF tr. 63 · L'Éveil économique de l'Indochine, 7/10/1923",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=63"
+  },
+  {
+   "noi": "Nhà dòng Thánh Phaolô (Saint-Paul de Chartres)",
+   "nam": 1923,
+   "trich_goc": "Les missions et sœurs de Saint-Paul de Chartres ont construit un bâtiment avec chapelle et orphelinat dans de grands terrains à l'ouest de l'hôtel sur la route du Camly.",
+   "dien_giai": "Năm 1923 Hội truyền giáo và các nữ tu Thánh Phaolô thành Chartres đã có nhà, nhà nguyện và trại mồ côi trên khu đất rộng phía tây khách sạn, bên đường Cam Ly. Nghĩa trang tạm ở phía bắc nhà truyền giáo.",
+   "trang": "PDF tr. 63 · L'Éveil économique de l'Indochine, 7/10/1923",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=63"
+  },
+  {
+   "noi": "Garage hãng Scal",
+   "nam": 1923,
+   "trich_goc": "Le Scal a établi ses garages dans les environs, sur un très grand emplacement qui sera repris lors de la construction du chemin de fer.",
+   "dien_giai": "Năm 1923 hãng xe Scal đặt garage trên khu đất rất rộng gần đó, sẽ bị lấy lại khi làm đường sắt; khoảng 30 lô đất đã được cấp.",
+   "trang": "PDF tr. 63 · L'Éveil économique de l'Indochine, 7/10/1923",
+   "do_chac": "vừa (chỗ chính xác chưa rõ)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=63"
+  },
+  {
+   "noi": "Khách sạn gỗ cũ (Bungalow)",
+   "nam": 1923,
+   "trich_goc": "l'hôtel de second ordre actuel transporté provisoirement à l'est devant la villa nouvelle de la Cochinchine",
+   "dien_giai": "Năm 1923 khách sạn hạng hai (khách sạn gỗ cũ) được dời tạm sang phía đông, trước biệt thự mới của Nam Kỳ; cùng Palace và các nhà phụ, Đà Lạt chứa được hơn 200 khách.",
+   "trang": "PDF tr. 64 · L'Éveil économique de l'Indochine, 7/10/1923",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=64"
+  },
+  {
+   "noi": "Quy hoạch Hébrard",
+   "nam": 1923,
+   "trich_goc": "Le plan à tracer aura donc plutôt le caractère d'un grand jardin avec des routes sinueuses, suivant les mouvements du sol",
+   "dien_giai": "Đồ án 1923: Đà Lạt không vẽ thẳng hàng mà như một khu vườn lớn, đường uốn theo đồi; nhà lớn đặt trên chỗ cao, chạy dọc hồ và thung Cam Ly tới khu chính phủ.",
+   "trang": "PDF tr. 64 · L'Éveil économique de l'Indochine, 7/10/1923",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=64"
+  },
+  {
+   "noi": "Quy hoạch Hébrard",
+   "nam": 1923,
+   "trich_goc": "Le Lac sera le grand centre de l'agglomération.",
+   "dien_giai": "Đồ án 1923 lấy Hồ làm tâm: quanh thung hồ đặt khách sạn, casino, trường trai, trường nữ, câu lạc bộ thể thao (Country Club), xa hơn là khu chính phủ; ven hồ chia lô cho biệt thự lớn.",
+   "trang": "PDF tr. 67 · L'Éveil économique de l'Indochine, 21/10/1923",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=67"
+  },
+  {
+   "noi": "Casino ven hồ (dự định)",
+   "nam": 1923,
+   "trich_goc": "Au pied, le long du lac sera disposé une terrasse avec balustrades et pavillon de thé situé directement sur l'eau.",
+   "dien_giai": "Đồ án 1923 tính xây casino sát hồ, ngang mặt nước, nối với Palace; dưới chân có hiên lan can và một nhà trà ngay trên mặt nước (ý giống Thủy Tạ sau này); cạnh đó sân quần vợt, sân croquet — chỗ này đã bắt đầu làm.",
+   "trang": "PDF tr. 67 · L'Éveil économique de l'Indochine, 21/10/1923",
+   "do_chac": "chắc (dự định)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=67"
+  },
+  {
+   "noi": "Khu hành chính (dự định, tây Palace)",
+   "nam": 1923,
+   "trich_goc": "Une tour avec horloge dominera la place.",
+   "dien_giai": "Đồ án 1923: phía tây Palace là quảng trường hành chính có tháp đồng hồ, quanh là tòa thị chính, kho bạc, bưu điện, bót cảnh sát, thư viện, phòng họp – chiếu bóng, trạm cứu hỏa; gần đó khu tôn giáo, trường, khu buôn bán của người Âu.",
+   "trang": "PDF tr. 67 · L'Éveil économique de l'Indochine, 21/10/1923",
+   "do_chac": "chắc (dự định)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=67"
+  },
+  {
+   "noi": "Nhà thờ Chính tòa (dự định)",
+   "nam": 1923,
+   "trich_goc": "L'église sera assez vaste pour contenir au moins 300 fidèles.",
+   "dien_giai": "Đồ án 1923 tính nhà thờ chứa ít nhất 300 người, có phòng giáo lý, quảng trường trước mặt có hiên và thánh giá để làm lễ ngoài trời, cạnh nhà các nữ tu Thánh Phaolô. (Nhà thờ Con Gà xây 1931–1942.)",
+   "trang": "PDF tr. 68 · L'Éveil économique de l'Indochine, 21/10/1923",
+   "do_chac": "chắc (dự định)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=68"
+  },
+  {
+   "noi": "Chợ Đà Lạt (dự định 1923)",
+   "nam": 1923,
+   "trich_goc": "Je conseille d'ériger, comme cela s'est fait à Baguio plusieurs constructions : marché des légumes ; de la viande ; du poisson",
+   "dien_giai": "Hébrard 1923: chợ đặt dưới thung, phải đắp nền và dựng cao ít nhất 1 m cho khỏi ngập; chia nhiều dãy như Baguio: rau, thịt, cá, quần áo. Khu người Việt dựng nhà riêng lẻ, 'nhà phố liền' chỉ ở khu buôn bán; khu này mở rộng về phía bắc.",
+   "trang": "PDF tr. 68 · L'Éveil économique de l'Indochine, 21/10/1923",
+   "do_chac": "chắc (dự định)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=68"
+  },
+  {
+   "noi": "Ga Đà Lạt",
+   "nam": 1923,
+   "trich_goc": "La gare est située à l'est à la sortie du col au-dessous de la Banque Industrielle.",
+   "dien_giai": "Đồ án 1923 đặt ga phía đông, chỗ ra khỏi đèo, dưới nhà Banque Industrielle; ông Porte (đường sắt) xin khu 80 × 400 m cho ga hành khách và hàng; quanh ga đất bằng làm khu buôn nhỏ, kho, và một khu người Việt.",
+   "trang": "PDF tr. 68 · L'Éveil économique de l'Indochine, 21/10/1923",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=68"
+  },
+  {
+   "noi": "Dinh Toàn quyền (Dinh II, dự định)",
+   "nam": 1923,
+   "trich_goc": "L'emplacement choisi est à l'extrémité du contrefort sud-ouest du plateau du Langbian.",
+   "dien_giai": "Đồ án 1923 dời nhà Toàn quyền từ đồi gần đường vào (phía đông) sang mỏm đồi tây nam, quanh là rừng thông; có nhà xe 10 ô tô, nhà khách 4–5 phòng. Dinh II xây 1933–37 trên đồi tây nam (Trần Hưng Đạo).",
+   "trang": "PDF tr. 68 · L'Éveil économique de l'Indochine, 21/10/1923",
+   "do_chac": "vừa (khớp hướng; dinh xây sau theo bản vẽ khác)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=68"
+  },
+  {
+   "noi": "Lycée Yersin (dự định)",
+   "nam": 1923,
+   "trich_goc": "Le collège de garçons est situé au nordest du lac, sur un mamelon à la cote 1.020. Il est prévu pour 450 élèves.",
+   "dien_giai": "Đồ án 1923 đặt trường trai trên đồi phía đông bắc hồ, cho 450 học trò, kiểu trường Anh – Mỹ (nhà học tách nhà ở); trường nữ ở phía bắc trường trai. Lycée Yersin sau xây đúng phía đông bắc hồ.",
+   "trang": "PDF tr. 69 · L'Éveil économique de l'Indochine, 21/10/1923",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=69"
+  },
+  {
+   "noi": "Bệnh viện Đà Lạt (dự định)",
+   "nam": 1923,
+   "trich_goc": "L'hôpital européen sera prévu pour 80 lits avec facilité d'extension.",
+   "dien_giai": "Đồ án 1923: bệnh viện người Âu 80 giường; bệnh viện người Việt ~100 giường gần khu người Việt; nhà dưỡng bệnh 80 chỗ trên mỏm đồi đông nam dinh Toàn quyền.",
+   "trang": "PDF tr. 69 · L'Éveil économique de l'Indochine, 21/10/1923",
+   "do_chac": "chắc (dự định)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=69"
+  },
+  {
+   "noi": "Sân golf Đồi Cù (dự định)",
+   "nam": 1923,
+   "trich_goc": "Il sera au milieu d'un jardin aménagé pour le jeu de golf.",
+   "dien_giai": "Đồ án 1923: nhà câu lạc bộ thể thao đặt giữa vườn làm sân golf, có ~15 phòng cho khách; khu thể thao gần các trường, phía đông bắc hồ: khán đài, rạp ngoài trời, đường chạy, hồ bơi, sân quần vợt.",
+   "trang": "PDF tr. 70 · L'Éveil économique de l'Indochine, 21/10/1923",
+   "do_chac": "vừa (sân golf Đồi Cù ở bắc hồ, đúng hướng)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=70"
+  },
+  {
+   "noi": "Khu chính phủ (dự định)",
+   "nam": 1923,
+   "trich_goc": "Le dessin comporte sept bâtiments, dont un, celui du milieu, pourrait être un monument important",
+   "dien_giai": "Đồ án 1923: trên mỏm đồi giữa thung Cam Ly và một nhánh suối, đông bắc hồ, đặt 7 tòa nhà cho chính phủ Đông Dương (giữa là tòa hội nghị và văn phòng Toàn quyền); dưới chân đào một hồ cảnh để điều hòa suối Cam Ly.",
+   "trang": "PDF tr. 70 · L'Éveil économique de l'Indochine, 21/10/1923",
+   "do_chac": "chắc (dự định, không làm)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=70"
+  },
+  {
+   "noi": "Lò sát sinh Đà Lạt",
+   "nam": 1923,
+   "trich_goc": "Nous avons prévu l'abattoir en aval du Camly, près du village indigène.",
+   "dien_giai": "Đồ án 1923 đặt lò sát sinh ở hạ lưu suối Cam Ly gần xóm người Việt, cạnh là bãi chợ bán bò; tính cho ~10.000 dân.",
+   "trang": "PDF tr. 70 · L'Éveil économique de l'Indochine, 21/10/1923",
+   "do_chac": "chắc (dự định)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=70"
+  },
+  {
+   "noi": "Nước máy Đà Lạt",
+   "nam": 1923,
+   "trich_goc": "Uu projet fut établi en 1921 par le Service des Travaux publics et les tuyaux étaient prêts à être posés.",
+   "dien_giai": "Năm 1921 sở Công chánh đã có dự án lấy nước: đập trên suối Cam Ly (cao độ 1020 theo mốc riêng), bơm lên bể phân phối ở cao độ 1080; ống đã sẵn để đặt. Hébrard chọn cách đập suối Cam Ly ở thượng nguồn.",
+   "trang": "PDF tr. 71 · L'Éveil économique de l'Indochine, 21/10/1923",
+   "do_chac": "chắc (OCR 'Uu')",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=71"
+  },
+  {
+   "noi": "Nhà máy điện Đà Lạt (buổi đầu)",
+   "nam": 1923,
+   "trich_goc": "La force motrice est donnée par un moteur à explosion très bruyant et dégageant de mauvaises odeurs.",
+   "dien_giai": "Năm 1923 nhà máy điện Đà Lạt còn tạm bợ: chạy bằng một động cơ nổ rất ồn và bốc mùi. Đồ án khuyên dùng ngay thác Ankroët.",
+   "trang": "PDF tr. 71 · L'Éveil économique de l'Indochine, 21/10/1923 (chú thích)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=71"
+  },
+  {
+   "noi": "Thác Ankroët",
+   "nam": 1923,
+   "trich_goc": "soit au total une dénivellation de 83 mètres sur une distance de 1.000 mètres.",
+   "dien_giai": "Năm 1923 đo thác Ankroët: ghềnh, thác ~30 m, ghềnh, thác 17 m — tổng chênh 83 m trên 1 km; tính dùng thác đầu (cao 35 m, 1.500 lít/giây mùa cạn, ~700 mã lực).",
+   "trang": "PDF tr. 72 · L'Éveil économique de l'Indochine, 21/10/1923",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=72"
+  },
+  {
+   "noi": "Nghĩa trang Đà Lạt (buổi đầu)",
+   "nam": 1923,
+   "trich_goc": "Le cimetières actuel, au nord de la maison des missions, est considéré comme provisoire.",
+   "dien_giai": "Năm 1923 nghĩa trang của Đà Lạt ở phía bắc nhà truyền giáo, được coi là tạm; đồ án tính nghĩa trang Âu và Việt riêng, ở chỗ trũng xa thành phố.",
+   "trang": "PDF tr. 72 · L'Éveil économique de l'Indochine, 21/10/1923",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=72"
+  },
+  {
+   "noi": "Quy hoạch Hébrard",
+   "nam": 1923,
+   "trich_goc": "La 1re de 2.000 à 2.500 m2 La 2e de 1.000 à 1.200 m2 La 3e de 500 à 600 m2",
+   "dien_giai": "Đồ án 1923 chia đất ở ba hạng lô: 2.000–2.500 m², 1.000–1.200 m², 500–600 m²; hai hạng sau được xây nhà liền vách nhưng không quá 8 căn một dãy, để tránh kiểu 'nhà phố liền'.",
+   "trang": "PDF tr. 72 · L'Éveil économique de l'Indochine, 21/10/1923",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=72"
+  },
+  {
+   "noi": "Quy hoạch Hébrard",
+   "nam": 1923,
+   "trich_goc": "laisser encore, pendant un certain temps, la permission de construire en bois",
+   "dien_giai": "Hébrard 1923 đề nghị tạm cho xây nhà gỗ, nhờ kiểm lâm chỉ chỗ đốn trước và đặt xưởng cưa máy như ở Baguio; nhà nước nên phát mẫu nhà 'chuẩn' cho nhà thầu làm theo giá định sẵn.",
+   "trang": "PDF tr. 73 · L'Éveil économique de l'Indochine, 21/10/1923",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=73"
+  },
+  {
+   "noi": "Bệnh viện Đà Lạt (buổi đầu)",
+   "nam": 1925,
+   "trich_goc": "L'hôpital actuel est installé dans un bâtiment en bois, construit depuis on ne sait combien de temps, et qui servait de logement et de bureau au Résident du Langbian.",
+   "dien_giai": "Cuối 1925 bệnh viện Đà Lạt vẫn là nhà gỗ cũ của Công sứ Lang Biang trên đỉnh đồi, mái rách, ván mục, chỉ nhận người Việt nghèo; người Âu ốm phải về Sài Gòn. Nhà nước dựng tạm hai trại gỗ mái tôn, mỗi trại 48 giường, xong mà chưa dùng vì thiếu nước.",
+   "trang": "PDF tr. 82 · L'Écho annamite, 7/12/1925 (V. M., người ở Đà Lạt 4 năm)",
+   "do_chac": "chắc (lời phê phán của báo)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=82"
+  },
+  {
+   "noi": "Trường Pháp – Việt Đà Lạt (buổi đầu)",
+   "nam": 1925,
+   "trich_goc": "Ils s'entassent dans une paillote comprenant une unique salle de classe pas grande que se partagent trois instituteurs",
+   "dien_giai": "Năm 1925 trẻ em người Việt ở Đà Lạt học trong một nhà lá một phòng, ba thầy dạy ba lớp (ấu, dự bị, sơ đẳng); cơn bão 11/11/1925 suýt cuốn mất nhà, tường nứt, sân đất đầy bụi.",
+   "trang": "PDF tr. 83 · L'Écho annamite, 7/12/1925",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=83"
+  },
+  {
+   "noi": "Nước máy Đà Lạt",
+   "nam": 1925,
+   "trich_goc": "La canalisation a été posée depuis trois ans, mais les réservoirs restent inachevés.",
+   "dien_giai": "Tháng 12/1925 Đà Lạt vẫn uống nước suối: ống dẫn đã đặt từ ba năm trước nhưng bể chứa (Công chánh tự làm) chưa xong.",
+   "trang": "PDF tr. 83 · L'Écho annamite, 11/12/1925",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=83"
+  },
+  {
+   "noi": "Người Việt ở Đà Lạt buổi đầu (Đankia)",
+   "nam": 1898,
+   "trich_goc": "Ils s'établirent dans la région actuelle de Dankia, où ils travaillèrent aux voies de pénétration au Langbian.",
+   "dien_giai": "Báo 1925 kể: từ 1898 vài trăm người Việt theo đoàn Garnier lên làm thợ, phu, lính, ở vùng Đankia làm đường; rét, sốt, thú dữ làm chết nhiều; khi dự án bỏ dở chỉ còn vài chục người ở lại.",
+   "trang": "PDF tr. 84 · L'Écho annamite, 24/12/1925 (lời kể của người cũ)",
+   "do_chac": "vừa (kể lại sau 27 năm)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=84"
+  },
+  {
+   "noi": "Đường Phan Rang – Đà Lạt (đèo Ngoạn Mục)",
+   "nam": 1916,
+   "trich_goc": "mettait cinq à six jours pour faire le trajet de Xomgon à Dalat.",
+   "dien_giai": "Khoảng 1916 (lúc xây Langbian Palace) lên Đà Lạt phải đi bộ hoặc ngồi cáng; mỗi đoàn chở đồ đi 5–6 ngày từ Xóm Gòn tới Đà Lạt. Đà Lạt chỉ có chừng mười người Âu.",
+   "trang": "PDF tr. 84 · L'Écho annamite, 24/12/1925",
+   "do_chac": "vừa (kể lại)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=84"
+  },
+  {
+   "noi": "Người Việt ở Đà Lạt (dân số)",
+   "nam": 1925,
+   "trich_goc": "l'on peut estimer, maintenant, à 4.000 environ le nombre d'Annamites résidant à Dalat, dont les 7/10 sont constitués par la main-d'œuvre.",
+   "dien_giai": "Cuối 1925 Đà Lạt có khoảng 4.000 người Việt, 7/10 là thợ, phu. Đà Lạt không có ruộng lúa; cách 12 km về phía Đankia có ruộng của người Thượng làng B'Neurr và Bardon.",
+   "trang": "PDF tr. 85 · L'Écho annamite, 24/12/1925",
+   "do_chac": "chắc (ước lượng của báo)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=85"
+  },
+  {
+   "noi": "Xe khách Phan Rang – Đà Lạt",
+   "nam": 1923,
+   "trich_goc": "En 1923, quelques Annamites intelligents ont pris l'initiative de faire circuler des camions automobiles sur les routes de Phanrang à Dalat.",
+   "dien_giai": "Từ 1923 vài người Việt chạy xe tải chở cả khách lẫn hàng Phan Rang – Đà Lạt: vé 2,5 đồng, mỗi tấn hàng 40 đồng (rẻ hơn xe nhà nước Scal); người Việt, người Hoa đua nhau mua xe, cước xuống 30–36 đồng/tấn; Scal chỉ còn chở thư và hàng công.",
+   "trang": "PDF tr. 85 · L'Écho annamite, 24/12/1925",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=85"
+  },
+  {
+   "noi": "Xóm Việt – chợ cũ Đà Lạt",
+   "nam": 1925,
+   "trich_goc": "Un compartiment de 4m x 4m, en bois, couvert de fer blanc de touques de pétrole, pouvant servir de boutique, se loue à 40 $, 30 $et 25 $ par mois.",
+   "dien_giai": "Năm 1925 nhà thuê ở Đà Lạt đắt nhất Đông Dương: một gian gỗ 4 × 4 m lợp tôn thùng dầu hỏa, làm tiệm được, thuê 25–40 đồng/tháng; một chỗ ở nhỏ 10–15 đồng.",
+   "trang": "PDF tr. 86 · L'Écho annamite, 24/12/1925",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=86"
+  },
+  {
+   "noi": "Rạp hát An Nam (buổi đầu)",
+   "nam": 1926,
+   "trich_goc": "Le théâtre, modeste bâtiment en bois, d'ordinaire triste et sombre, revêtit son ornement de fête.",
+   "dien_giai": "Tháng 9/1926 Đà Lạt có một rạp hát người Việt là nhà gỗ nhỏ, đường vào lầy bùn; công chức người Việt diễn tuồng 'Ngũ Hổ Bình Tây' quyên tiền giúp nạn lụt Bắc Kỳ, chật kín, thu hơn 300 đồng.",
+   "trang": "PDF tr. 88 · L'Écho annamite, 12/10/1926",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=88"
+  },
+  {
+   "noi": "Langbian Palace",
+   "nam": 1926,
+   "trich_goc": "la salle de cinéma et le personnel du Langbian-Palace",
+   "dien_giai": "Ngày 19/9/1926 phòng ăn của Langbian Palace làm phòng chiếu bóng: chiếu phim 'Les Rantzau' quyên tiền giúp nạn lụt Bắc Kỳ, thu gần 400 đồng; quản lý Palace là ông Féraudy.",
+   "trang": "PDF tr. 89 · L'Écho annamite, 12/10/1926",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=89"
+  },
+  {
+   "noi": "Đường dây điện thoại Sài Gòn – Đà Lạt",
+   "nam": 1928,
+   "trich_goc": "une ligne téléphonique va être construite entre ces deux centres.",
+   "dien_giai": "Đầu 1928 nhà nước định kéo đường điện thoại Sài Gòn – Đà Lạt cho giới làm ăn; cùng lúc tính xây bệnh viện và trại lính.",
+   "trang": "PDF tr. 92 · Les Annales coloniales, 31/1/1928 (Charles Debierre)",
+   "do_chac": "vừa (mới là dự định)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=92"
+  },
+  {
+   "noi": "Trạm xăng Đà Lạt",
+   "nam": 1928,
+   "trich_goc": "On ne trouve pas d'essence dans ce pays.",
+   "dien_giai": "Tháng 2/1928 Đà Lạt hết sạch xăng vì toa tàu răng cưa bị điều đi nơi khác; dịp Tết gần 70 ô tô suýt kẹt lại ở Đà Lạt; Di Linh, Dran cũng thiếu. Báo khuyên tài xế chở theo 'cả bồn'.",
+   "trang": "PDF tr. 94 · L'Impartial, 13/2/1928 (in lại trong L'Éveil économique 11/3/1928)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=94"
+  },
+  {
+   "noi": "Hồ Xuân Hương",
+   "nam": 1929,
+   "trich_goc": "les aviateurs amerrirent sur le lac de Dalat à 8 heures 50.",
+   "dien_giai": "Ngày 28/4/1929 (Chủ nhật) phi công Robbe lái thủy phi cơ chở bà Courtinat từ Sài Gòn lúc 7 giờ, đáp xuống hồ Đà Lạt lúc 8 giờ 50 — dưới hai tiếng; chiều bay biểu diễn, cả Đà Lạt ra xem; tối tiệc ở Langbian Palace.",
+   "trang": "PDF tr. 96 · L'Avenir du Tonkin, 29/4/1929",
+   "do_chac": "chắc (ngày Chủ nhật suy ra từ ngày báo)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=96"
+  },
+  {
+   "noi": "Nhà thờ Chính tòa (Con Gà)",
+   "nam": 1929,
+   "trich_goc": "Il est question de remplacer la petite chapelle par une grande église.",
+   "dien_giai": "Tháng 6/1929 Đà Lạt mới có một nhà nguyện nhỏ; người ta bàn thay bằng một nhà thờ lớn. Cùng lúc: quyết xây bệnh viện (~75.000 đồng) thay 'trạm cứu thương tồi tàn', sửa Petit Lycée, thành phố tính trải nhựa đường phố.",
+   "trang": "PDF tr. 97 · L'Éveil économique de l'Indochine, 9/6/1929 (theo Le Courrier saïgonnais)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=97"
+  },
+  {
+   "noi": "Đường Sài Gòn – Đà Lạt (quốc lộ 20)",
+   "nam": 1929,
+   "trich_goc": "Noël Cravetto rallie Dalat à Saïgon sur Chevrolet de série en 5 h 55",
+   "dien_giai": "Ngày 6/6/1929 Noël Cravetto chạy Đà Lạt – Sài Gòn bằng xe Chevrolet thường mất 5 giờ 55 phút; ngày 16/6 Geney và Jacques Tricon phá kỷ lục bằng xe Ford. Đường số 20 làm xong sẽ bớt 80 km, khỏi vòng qua Phan Thiết.",
+   "trang": "PDF tr. 97 · Ghi chú biên soạn của entreprises-coloniales.fr (mốc 6 và 16/6/1929); L'Éveil économique 9/6/1929",
+   "do_chac": "vừa (dòng ghi chú, không trích báo gốc)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=97"
+  },
+  {
+   "noi": "Grands Magasins de Dalat (nay Nam A Bank, đường Trần Phú)",
+   "nam": 1928,
+   "trich_goc": "Ouverts en 1928, leur dépôt de bilan est annoncée le 21 janvier 1932",
+   "dien_giai": "Cửa hàng bách hóa 'Grands Magasins de Dalat' mở năm 1928, phá sản (báo ngày 21/1/1932 trong thư ông Courtinat gửi thị trưởng). Ảnh của trang biên soạn ghi tòa nhà nay là Nam A Bank (2025), tới 2021 là Café de la Poste. Năm 1930 trước cửa hàng có cột điện bên đường.",
+   "trang": "PDF tr. 100 · Ghi chú biên soạn (theo hồ sơ ANOM GGI 59873, Sunny Le Galloudec); La Dépêche d'Indochine 8/8/1930",
+   "do_chac": "vừa (vị trí nay theo chú thích ảnh của trang biên soạn)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=100"
+  },
+  {
+   "noi": "Nước máy Đà Lạt",
+   "nam": 1931,
+   "trich_goc": "Un chimiste de l'Institut Pasteur vient de procéder à l'analyse des eaux de Dalat, et celles-ci ont été reconnues impropres à la consommation.",
+   "dien_giai": "Đầu tháng 3/1931 nhà hóa học Viện Pasteur thử nước Đà Lạt: không uống được.",
+   "trang": "PDF tr. 102 · La Dépêche d'Indochine, 7/3/1931",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=102"
+  },
+  {
+   "noi": "Bệnh viện Đà Lạt",
+   "nam": 1931,
+   "trich_goc": "le pavillon de 16 lits destiné à recevoir les malades européens",
+   "dien_giai": "Tháng 3/1931 Toàn quyền Robin xem việc nới rộng bệnh viện Đà Lạt và quyết chi tiền mua đồ đạc, dụng cụ mổ cho dãy nhà 16 giường dành cho người Âu.",
+   "trang": "PDF tr. 102 · L'Avenir du Tonkin, 19/3/1931",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=102"
+  },
+  {
+   "noi": "Nước máy Đà Lạt",
+   "nam": 1931,
+   "trich_goc": "doter immédiatement ce centre de réservoirs permettant de distribuer quatre miIle mètres cubes par jour",
+   "dien_giai": "Hội nghị 18–19/3/1931 ở Đà Lạt (có Viện Pasteur) quyết làm bể chứa cấp 4.000 m³ nước/ngày cho mười năm tới, lấy từ giếng khoan thật sâu. Thị trưởng Darles nhờ hãng Layne-France báo giá.",
+   "trang": "PDF tr. 103 · L'Avenir du Tonkin, 19/3/1931; L'Écho annamite 27/3/1931; Les Annales coloniales 1/9/1931",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=103"
+  },
+  {
+   "noi": "Hồ Xuân Hương",
+   "nam": 1931,
+   "trich_goc": "préconisant la rectification du cours du Camly, le relèvement du plan d'eau et l'aménagement des bords du lac.",
+   "dien_giai": "Tháng 3/1931, để chống muỗi sốt rét quanh công trường Grand Lycée, Toàn quyền Robin duyệt dự án nắn dòng suối Cam Ly, nâng mực nước hồ và sửa bờ hồ.",
+   "trang": "PDF tr. 103 · L'Avenir du Tonkin, 19/3/1931; L'Éveil économique 17/5/1931",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=103"
+  },
+  {
+   "noi": "Đà Lạt (thị xã)",
+   "nam": 1931,
+   "trich_goc": "Déjà l'on y trouve trois grands hôtels : un palace et deux autres hôtels très confortables",
+   "dien_giai": "Tháng 7/1931 Đà Lạt có ba khách sạn lớn, Grand Lycée và Petit Lycée, bệnh viện có dãy cho người Âu, nhiều biệt thự. Từ Sài Gòn: đường Phan Thiết – Di Linh 370 km, hoặc tàu qua Phan Rang (333 km) rồi nhánh Lang Biang 87 km; đường mới 322 km sẽ mở năm 1932.",
+   "trang": "PDF tr. 105 · L'Éveil économique de l'Indochine, 12/7/1931",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=105"
+  },
+  {
+   "noi": "Nhà thờ Chính tòa (Con Gà)",
+   "nam": 1932,
+   "trich_goc": "L'inauguration de l'église de Dalat, le jour de Pâques, fut un véritable succès.",
+   "dien_giai": "Lễ Phục sinh 1932 (27/3) khánh thành 'nhà thờ Đà Lạt', chật người dự; quảng trường nhỏ trước nhà thờ mới được sửa sang trong vài ngày. Chưa rõ là phần đầu của nhà thờ Con Gà (đặt đá 7/1931) hay một nhà nguyện khác.",
+   "trang": "PDF tr. 106 · La Dépêche d'Indochine, 30/3/1932",
+   "do_chac": "chưa chắc (báo không nói nhà thờ nào)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=106"
+  },
+  {
+   "noi": "Cầu Đa Nhim (đường Di Linh – Đà Lạt)",
+   "nam": 1926,
+   "trich_goc": "Cet ouvrage d'art avait été construit en 1926 par la maison Lamorte.",
+   "dien_giai": "Cầu Đa Nhim trên đường Di Linh – Đà Lạt (cây số 47 trước Đà Lạt), dài 100 m, do hãng Lamorte xây năm 1926, giá 80.000 đồng; bị lũ bão đêm 3–4/5/1932 cuốn mất cùng cầu Bellevue.",
+   "trang": "PDF tr. 107 · L'Impartial, 7/5/1932",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=107"
+  },
+  {
+   "noi": "Lò gạch dưới Petit Lycée",
+   "nam": 1932,
+   "trich_goc": "dans la vallée, aux briqueteries, en contrebas du Petit Lycée.",
+   "dien_giai": "Năm 1932 trong thung dưới chân Petit Lycée có các lò gạch; bão đêm 3–4/5/1932 làm vỡ đê 'hồ nhỏ', nước tràn xuống đó. Cùng đêm đê của cả hai hồ ở Đà Lạt đều vỡ, cầu tạm được bắc qua suối Cam Ly ngay hôm sau.",
+   "trang": "PDF tr. 107 · L'Impartial, 7/5/1932; La Tribune indochinoise 9/5/1932",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=107"
+  },
+  {
+   "noi": "Bệnh viện Đà Lạt",
+   "nam": 1932,
+   "trich_goc": "l'hôpital européen de Dalat (14 chambres) qui est un modèle de confort et de netteté.",
+   "dien_giai": "Tháng 8/1932 Toàn quyền Pasquier khánh thành bệnh viện người Âu ở Đà Lạt (14 phòng); nữ tu Saint-Jean, bề trên coi bệnh viện, được tặng Kim Bội.",
+   "trang": "PDF tr. 109 · L'Avenir du Tonkin, 26/8/1932",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=109"
+  },
+  {
+   "noi": "Hồ Xuân Hương",
+   "nam": 1933,
+   "trich_goc": "Le lac de Dalat […] a été reconstitué dans son étendue ancienne depuis janvier dernier et sera agrandi",
+   "dien_giai": "Sau bão 5/1932, từ tháng 1/1933 hồ Đà Lạt đã tích lại nước như cũ và sẽ được mở rộng từ 14/7/1933 khi xong công trình đập giữ – xả nước do thành phố tự bỏ tiền; đoàn thuyền của hội Dalat-Sports được thêm.",
+   "trang": "PDF tr. 111 · L'Avenir du Tonkin, 19/6/1933",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=111"
+  },
+  {
+   "noi": "Sân golf Đồi Cù",
+   "nam": 1933,
+   "trich_goc": "les vastes terrains du golf, dont l'aménagement se poursuit depuis trois ans",
+   "dien_giai": "Tháng 6/1933 sân golf đối diện la Grenouillère (Thủy Tạ) đã làm được ba năm (tức từ ~1930), có đường đánh dài 5 km; sách hướng dẫn cùng năm ghi sân 18 lỗ.",
+   "trang": "PDF tr. 112 · L'Avenir du Tonkin, 19/6/1933 và 22/6/1933",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=112"
+  },
+  {
+   "noi": "Langbian Palace",
+   "nam": 1933,
+   "trich_goc": "Le luxueux Palace (cinéma parlant)",
+   "dien_giai": "Năm 1933 Langbian Palace đã có rạp chiếu phim nói.",
+   "trang": "PDF tr. 112 · L'Avenir du Tonkin, 19/6/1933",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=112"
+  },
+  {
+   "noi": "Đường vòng ngắm cảnh (Tour des Points de vue)",
+   "nam": 1933,
+   "trich_goc": "sur plus de 25 kilomètres, tout autour du plateau du Langbian […] l'exquise promenade du Tour des Points de vue",
+   "dien_giai": "Năm 1933 đường dạo 'Tour des Points de vue' dài hơn 25 km vòng quanh cao nguyên, qua rừng thông và đồng cỏ, nhìn về núi Lang Biang; cách Đà Lạt 10 km đã có hươu nai để săn.",
+   "trang": "PDF tr. 112 · L'Avenir du Tonkin, 19/6/1933",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=112"
+  },
+  {
+   "noi": "Trường Sainte-Enfance (Thánh Phaolô)",
+   "nam": 1933,
+   "trich_goc": "il y a une école enfantine, la Sainte Enfance, dirigée par les Sœurs de Saint Paul de Chartres.",
+   "dien_giai": "Năm 1933 trẻ nhỏ ở Đà Lạt học trường mẫu giáo Sainte-Enfance của các nữ tu Thánh Phaolô thành Chartres; Đà Lạt có một bác sĩ Pháp, bệnh viện 14 phòng và một nhà hộ sinh.",
+   "trang": "PDF tr. 114 · L'Avenir du Tonkin, 22/6/1933 (tóm tắt sách 'Un petit guide illustré de Dalat' của André Bon)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=114"
+  },
+  {
+   "noi": "Thác Cam Ly",
+   "nam": 1933,
+   "trich_goc": "La chute du Camly, à 3 km 500 du Palace",
+   "dien_giai": "Sách hướng dẫn 1933: thác Cam Ly cách Palace 3,5 km; 'vòng săn' 4–5 km trong rừng có đàn hươu nai nửa thuần; Đankia cách 14 km, nuôi bò, cừu, cấp sữa cho Đà Lạt; thác Ankroët cao 18 m, quanh có lan đẹp.",
+   "trang": "PDF tr. 114 · L'Avenir du Tonkin, 22/6/1933 (theo André Bon)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=114"
+  },
+  {
+   "noi": "Thác Pongour",
+   "nam": 1933,
+   "trich_goc": "Les chutes de Pongour (à 52 km), cascade la plus grandiose de toute la région",
+   "dien_giai": "Năm 1933 thác Pongour cách Đà Lạt 52 km được coi là thác lớn nhất vùng, có lối mòn xuống chân vách cao ~30 m; thác Cayon hoang hơn, cao 45 m.",
+   "trang": "PDF tr. 114 · L'Avenir du Tonkin, 22/6/1933 (theo André Bon)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=114"
+  },
+  {
+   "noi": "Hồ Xuân Hương",
+   "nam": 1933,
+   "trich_goc": "Aviron : yoles à 2 rameurs sur le lac (longueur du lac 2 km — largeur 300 m.",
+   "dien_giai": "Năm 1933 hồ dài 2 km, rộng 300 m, có thuyền yole hai người chèo; bơi ở la Grenouillère, nước 20–23°C; 4 sân quần vợt ở bờ 'hồ Thiên Nga' (lac des Cygnes).",
+   "trang": "PDF tr. 116 · L'Avenir du Tonkin, 22/6/1933",
+   "do_chac": "chắc ('lac des Cygnes' chưa rõ là hồ nào)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=116"
+  },
+  {
+   "noi": "Sân bay Cam Ly",
+   "nam": 1934,
+   "trich_goc": "Le Phalène est ainsi le premier avion de tourisme qui se soit posé sur le terrain du Camly.",
+   "dien_giai": "Tháng 6/1934 phi công Drouhin bay chiếc Phalène của hội bay Sài Gòn từ Tân Sơn Nhất tới bãi Cam Ly mất 1 giờ 45 — chiếc máy bay du lịch đầu tiên đáp ở bãi Cam Ly. Năm 1933 Toulza (máy bay Luciole) phải đáp trên một đồi gần 'vòng săn' vì bãi Cam Ly chưa xong.",
+   "trang": "PDF tr. 117 · Chantecler, 21/6/1934",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=117"
+  },
+  {
+   "noi": "Đường Trần Phú – Lê Đại Hành (avenue Paul-Doumer / Yersin)",
+   "nam": 1932,
+   "trich_goc": "l'avenue principale de Dalat s'appelle avenue Paul-Doumer depuis le carrefour des routes de Saïgon et de Hué jusqu'au carrefour du Langbian Palace, et elle devient ensuite avenue du Docteur-Yersin.",
+   "dien_giai": "Năm 1932 thị trưởng Darles đặt tên đường phố Đà Lạt: đại lộ chính từ ngã ba đường Sài Gòn – đường Huế tới ngã ba Langbian Palace là avenue Paul-Doumer; tiếp đó, đoạn giữa Palace và đường Lycée là avenue du Docteur-Yersin. Bảng tên bằng nhôm gắn xong mới báo cho bác sĩ Yersin.",
+   "trang": "PDF tr. 118 · L'Avenir du Tonkin, 6/6/1935",
+   "do_chac": "chắc (đoạn nào nay là đường nào cần soát với bảng tên đường)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=118"
+  },
+  {
+   "noi": "Biệt thự gia đình Nam Phương (nơi Bảo Đại ở trước Dinh III)",
+   "nam": 1935,
+   "trich_goc": "S. M. Bao Dai, lorsqu'elle se rend a Dalat, occupa. la villa que possède là-bas la famille de S. M. Nam-Phuong",
+   "dien_giai": "Tháng 4/1935 vua Bảo Đại ngỏ ý xây một 'cung mùa hè' ở Đà Lạt; lúc ấy mỗi khi lên Đà Lạt vua ở biệt thự của gia đình hoàng hậu Nam Phương.",
+   "trang": "PDF tr. 120 · L'Avenir du Tonkin, 20/4/1935",
+   "do_chac": "chắc (chưa rõ biệt thự nào)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=120"
+  },
+  {
+   "noi": "Ga Đà Lạt",
+   "nam": 1937,
+   "trich_goc": "le train de nuit […] circulera de façon quotidienne dans chaque sens pendant la période du 26 mars au 15 mai.",
+   "dien_giai": "Năm 1937 tàu đêm Sài Gòn – Đà Lạt chỉ chạy ba chuyến mỗi tuần; nhờ Phòng Thương mại Sài Gòn xin, hỏa xa cho chạy thử mỗi ngày, mỗi chiều, từ 26/3 tới 15/5/1937 (mùa nghỉ mát).",
+   "trang": "PDF tr. 131 · La Tribune indochinoise, 26/3/1937",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=131"
+  },
+  {
+   "noi": "Đồi trên trường Pháp – Việt và rạp chiếu bóng",
+   "nam": 1937,
+   "trich_goc": "on avait loti le mamelon qui domine l'École franco-annamite et le cinéma, et que flanquait à l'ouest un joli bois de jeunes pins",
+   "dien_giai": "Đầu 1937 thành phố chia lô quả đồi nhìn xuống trường Pháp – Việt và rạp chiếu bóng (phía tây có rừng thông non), xây nhà cho quan đạo trên đỉnh, quanh là nhà nhỏ và dãy phố; báo của cựu thị trưởng Darles còn tố việc chia lô đất quanh hồ.",
+   "trang": "PDF tr. 131 · L'Avenir du Tonkin, 27/4/1937 (trích L'Impartial 19/4/1937, A. Darles)",
+   "do_chac": "chưa chắc (chưa định được đồi nào; giọng bút chiến)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=131"
+  },
+  {
+   "noi": "Hồ Xuân Hương",
+   "nam": 1932,
+   "trich_goc": "j'ai remplacé par un seul lac les deux anciens lacs vidés par le typhon du 4 mai 1932",
+   "dien_giai": "Cựu thị trưởng Darles kể: sau khi bão 4/5/1932 làm cạn hai hồ cũ, ông cho làm thành một hồ duy nhất (dù sở Công chánh phản đối); con đường 'avenue des Lacs' được ông đổi tên Pierre-Pasquier sau khi Toàn quyền Pasquier mất (1/1934). Pasquier không muốn trồng cây ở bờ bên kia hồ để giữ tầm nhìn.",
+   "trang": "PDF tr. 132 · L'Avenir du Tonkin, 27/4/1937 (trích L'Impartial, A. Darles)",
+   "do_chac": "vừa (lời kể của chính người làm, viết năm 1937)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=132"
+  },
+  {
+   "noi": "Quy hoạch Pineau",
+   "nam": 1933,
+   "trich_goc": "les minutes dressées par l'architecte urbaniste Pinaud [Pineau], premières esquisses du vaste plan",
+   "dien_giai": "Năm 1933 kiến trúc sư Louis Pineau ở Đà Lạt nhiều tháng vẽ bộ đồ án mới (theo yêu cầu thị trưởng Darles và hội đồng thành phố); trên bản vẽ các vùng tô vàng là vùng cấm xây, có cả các hướng mở rộng thành phố.",
+   "trang": "PDF tr. 132 · L'Avenir du Tonkin, 27/4/1937 (trích L'Impartial, A. Darles)",
+   "do_chac": "chắc (khớp tin 7/1933 Pineau ghé Đà Lạt, PDF tr. 116)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=132"
+  },
+  {
+   "noi": "Khu trồng rau Đà Lạt",
+   "nam": 1938,
+   "trich_goc": "une centaine d'hectares de cultures maraichères qui alimentent et la population fixe de Dalat, et les estivants, et, enfin, le marché de Saïgon",
+   "dien_giai": "Đầu 1938 thợ và người trồng rau hoa người Việt làm chừng 100 ha rau, nuôi dân Đà Lạt, khách nghỉ mát và gửi xuống chợ Sài Gòn; phía tây thành phố bị khu đất trại Cam Ly chắn, phía đông thiếu nước nên khó mở rộng.",
+   "trang": "PDF tr. 142 · L'Avenir du Tonkin, 4/1/1938 (trích L'Impartial, A. Darles)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=142"
+  },
+  {
+   "noi": "Biệt thự Heumann (7 Trần Hưng Đạo)",
+   "nam": 1938,
+   "trich_goc": "Rachat aux enchères, par la Banque de l'Indochine, de la villa d'Émile Heumann, avenue Paul-Doumer (7, rue Trần Hưng Đạo), à côté du Trésor",
+   "dien_giai": "Cuối tháng 11/1938 Ngân hàng Đông Dương mua đấu giá biệt thự của Émile Heumann trên avenue Paul-Doumer, cạnh Kho bạc — nay số 7 Trần Hưng Đạo; năm 2021 là nhà hàng Ming Dynasty, ảnh 8/2023 cho thấy nhà bỏ hoang.",
+   "trang": "PDF tr. 143 · Ghi chú và ảnh của entreprises-coloniales.fr (Sunny Le Galloudec, 7/8/2023)",
+   "do_chac": "vừa (ghi chú biên soạn, không trích báo gốc)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=143"
+  },
+  {
+   "noi": "Cầu Đa Nhim (đường Di Linh – Đà Lạt)",
+   "nam": 1938,
+   "trich_goc": "On va reconstruire le pont du Danhim, sur la route de Dalat.",
+   "dien_giai": "Tháng 4/1938 sắp xây lại cầu Đa Nhim trên đường Đà Lạt (cầu cũ mất trong bão 1932); trong lúc chờ, xe qua sông bằng phà kéo cáp, đường tránh cạnh cầu không có biển báo.",
+   "trang": "PDF tr. 147 · Le Populaire d'Indochine, 27/4/1938 (thư bạn đọc)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=147"
+  },
+  {
+   "noi": "Cầu Quẹo – khu chợ cũ",
+   "nam": 1939,
+   "trich_goc": "laquelle englobe le quartier du marché et son prolongement de Cau-Queo jusqu'au cimetière indigène",
+   "dien_giai": "Năm 1939 'thành phố người Âu' của Đà Lạt tính cả khu chợ và phần nối dài 'Cau-Queo' (Cầu Quẹo) tới nghĩa địa người Việt; cả vùng chỉ có một hiến binh Pháp kiêm cò bót và 5–6 cảnh sát người Việt.",
+   "trang": "PDF tr. 152 · L'Avenir du Tonkin, 16/5/1939 (trích L'Impartial, A. Darles)",
+   "do_chac": "chắc (tên Cầu Quẹo được báo Pháp ghi năm 1939)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=152"
+  },
+  {
+   "noi": "Domaine de Marie",
+   "nam": 1942,
+   "trich_goc": "l'amiral Decoux a visité les travaux du futur centre religieux des « Sœurs de Saint-Vincent de Paul, où sera prochainement installée l'École des monitrices",
+   "dien_giai": "Ngày 18/1/1942 Toàn quyền Decoux xem công trường 'trung tâm tôn giáo tương lai' của các nữ tu dòng Thánh Vinh Sơn (Bác Ái), nơi sắp đặt trường đào tạo nữ huấn luyện viên (École des monitrices).",
+   "trang": "PDF tr. 155 · L'Écho annamite, 21/1/1942",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=155"
+  },
+  {
+   "noi": "Domaine de Marie",
+   "nam": 1942,
+   "trich_goc": "la pose de la première pierre de la chapelle de cet établissement religieux",
+   "dien_giai": "Ngày 23/8/1942 Đức cha Cassaigne làm phép và đặt viên đá đầu tiên nhà nguyện ở nhà tập của các Nữ tử Bác Ái, dâng 'Đức Maria, Nữ vương nước Pháp'; báo nói đây sẽ là một trong những nhà nguyện cao nhất Đông Dương. Bà Decoux đứng ra quyên tiền xây. Quanh đó đã có nhà tập, trường nữ huấn luyện viên, nhà trẻ.",
+   "trang": "PDF tr. 159 · L'Écho annamite, 24/8/1942",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=159"
+  },
+  {
+   "noi": "Trường Taberd Đà Lạt",
+   "nam": 1942,
+   "trich_goc": "l'institution Taberd, dont les installations, en voie d'agrandissement, permettent de recevoir déjà une centaine d'élèves et une importante colonie de vacances",
+   "dien_giai": "Ngày 3/2/1942 Toàn quyền Decoux ghé 'trường Taberd' ở Đà Lạt (của các sư huynh La San), đang nới rộng, đã nhận được khoảng 100 học trò và một trại hè lớn.",
+   "trang": "PDF tr. 156 · L'Écho annamite, 4/2/1942",
+   "do_chac": "vừa (chưa rõ là cơ sở nào nay; có thể gắn với trường Adran / Sacré-Cœur mở 9/1941)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=156"
+  },
+  {
+   "noi": "Cư xá Saint-Benoît",
+   "nam": 1942,
+   "trich_goc": "M. Jousset, propriétaire de la Cité Saint-Benoît.",
+   "dien_giai": "Tháng 1/1942 ông Jousset là chủ 'Cité Saint-Benoît' (cư xá Saint-Benoît); cùng ngày Toàn quyền xem các khu mới ven Đà Lạt và chỗ sẽ chia lô 'concession Dorel'.",
+   "trang": "PDF tr. 155 · L'Écho annamite, 21/1/1942",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=155"
+  },
+  {
+   "noi": "Cư xá Decoux (Cité-jardin Jean Decoux)",
+   "nam": 1942,
+   "trich_goc": "L'idée de la Commission municipale de construire sur l'ancienne concession Borel des habitations pour les familles nombreuses de moyens modestes",
+   "dien_giai": "Tháng 7/1942 cư xá vườn 'Amiral-Jean-Decoux' xây trên đất cũ của 'concession Borel', cho gia đình đông con ít tiền; 20 biệt thự đã khởi công bằng ngân sách Đông Dương; kỹ sư Longeaux và kiến trúc sư Lagisquet chia chỗ đặt nhà; mô hình bày ở phòng Syndicat d'initiative.",
+   "trang": "PDF tr. 158 · L'Écho annamite, 6/7/1942",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=158"
+  },
+  {
+   "noi": "Cư xá Decoux (Cité-jardin Jean Decoux)",
+   "nam": 1943,
+   "trich_goc": "le premier coup de pioche a été donné dans les premiers jours de juillet",
+   "dien_giai": "Cư xá Decoux khởi công đầu tháng 7/1942; Tết 1943 xong đợt đầu 30 nhà có đồ gỗ mộc, cho thuê từ 1/2/1943, mỗi lần ở 2 tháng, cho gia đình ít nhất hai con có giấy bác sĩ; đợt hai 20 nhà xong giữa 1944 (tổng 50). Hồi ký Decoux 1949 ghi 60 nhà.",
+   "trang": "PDF tr. 163 · La Volonté indochinoise, 11/1 và 20/1/1943; Indochine hebdomadaire 20/7/1944",
+   "do_chac": "chắc (số nhà lệch: 50 theo báo, 60 theo hồi ký, 51 theo Thanh Niên 2016)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=163"
+  },
+  {
+   "noi": "Đồi Cù – vùng 'belvédère de la Boule'",
+   "nam": 1942,
+   "trich_goc": "à côté du belvédère de la Boule, dans ce terrain qui s'Intitule maintenant ferme du Yalon et qui a été protégé du feu depuis trois ans",
+   "dien_giai": "Năm 1942 kỹ sư lâm nghiệp Consigny viết: rừng thông Đà Lạt mọc trên đất bị đốt phá xưa; cạnh 'đài ngắm cảnh la Boule', trên khu nay gọi là 'trại Yalon' được giữ khỏi lửa ba năm nhờ Công sứ Auger, hàng ngàn cây thông non đã mọc vượt cỏ; ông Faraud cũng tái sinh thông quanh trại bằng cách chặn lửa và thả bò.",
+   "trang": "PDF tr. 161 · L'Écho annamite, 31/8/1942 (Consigny, 'Les pins de Dalat')",
+   "do_chac": "vừa (chưa định được 'la Boule', 'Yalon' nay ở đâu)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=161"
+  },
+  {
+   "noi": "Khu trũng giữa ga và câu lạc bộ (suối Cam Ly dưới hồ)",
+   "nam": 1943,
+   "trich_goc": "les aménagements en cours dans les terrains marécageux situés entre la gare et le cercle",
+   "dien_giai": "Tháng 1/1943 đang san sửa vùng đất lầy giữa ga và câu lạc bộ; suối Cam Ly sẽ được nắn ở chỗ ra khỏi hồ để dùng đáy thung này.",
+   "trang": "PDF tr. 162 · La Volonté indochinoise, 7/1/1943",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=162"
+  },
+  {
+   "noi": "Sân vận động Đà Lạt (gần sân golf)",
+   "nam": 1943,
+   "trich_goc": "nouveau stade, admirablement situé, à proximité du golf et conçu exactement sur le type du stade olympique de Colombes",
+   "dien_giai": "Tháng 1/1943 sân vận động mới gần sân golf được làm đúng kiểu sân Olympic Colombes (Paris), phải đào đắp 46.000 m³ đất, sắp xong.",
+   "trang": "PDF tr. 162 · La Volonté indochinoise, 7/1/1943",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=162"
+  },
+  {
+   "noi": "Đèo Prenn (đoạn đường mới)",
+   "nam": 1943,
+   "trich_goc": "Sur la nouvelle route, aucun virage n'aura un rayon inférieur à 40 m. et la pente ne dépassera jamais sept pour cent.",
+   "dien_giai": "Năm 1943 bắt đầu làm đường tránh 'montée de Prenn' cho mấy cây số cuối đường Sài Gòn – Đà Lạt: đường cũ dốc tới 15%, cua bán kính 6 m; đường mới dốc không quá 7%, cua không dưới 40 m; dự tính xong đầu hè 1944. Hồi ký Decoux nói đoạn sửa dài 14 km.",
+   "trang": "PDF tr. 162 · La Volonté indochinoise, 7/1/1943; Decoux, À la barre de l'Indochine (1949)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=162"
+  },
+  {
+   "noi": "Cư xá Hỏa xa Đà Lạt",
+   "nam": 1943,
+   "trich_goc": "examiner les travaux de la cité des chemins de fer, qui se construit actuellement.",
+   "dien_giai": "Tháng 9/1943 'cư xá hỏa xa' (nhà cho nhân viên đường sắt) ở Đà Lạt đang xây; kỹ sư Ganot và Ponthus (hỏa xa) cùng Baillon, Lagisquet trình bày với Toàn quyền.",
+   "trang": "PDF tr. 164 · L'Écho annamite, 16/9/1943",
+   "do_chac": "chắc (chưa rõ vị trí nay)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=164"
+  },
+  {
+   "noi": "Nha Địa dư (Service géographique)",
+   "nam": 1944,
+   "trich_goc": "les bâtiments de l'imprimerie sont achevés et les machines en cours de montage ; le Cercle-hôtel, destiné au personnel européen, vient d'être terminé",
+   "dien_giai": "Tháng 7/1944: nhà in của Sở Địa dư Đông Dương ở Đà Lạt xây xong, đang lắp máy; 'Cercle-hôtel' (khách sạn – câu lạc bộ) cho nhân viên người Âu vừa xong; văn phòng sẽ xong trước cuối năm. Tháng 9/1944 nhà in đã chạy vài tháng.",
+   "trang": "PDF tr. 165 · Indochine hebdomadaire illustré, 20/7/1944 và 21/9/1944",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=165"
+  },
+  {
+   "noi": "Đập Ankroët",
+   "nam": 1944,
+   "trich_goc": "un barrage et un tunnel de prise fourniront une puissance de 700 kW., qui pourra être portée en deuxième étape à 1.200 kW.",
+   "dien_giai": "Giữa 1944: đập và đường hầm lấy nước ở thác Ankroët cho 700 kW, đợt hai nâng lên 1.200 kW; dự tính chạy cuối 1944.",
+   "trang": "PDF tr. 166 · Indochine hebdomadaire illustré, 20/7/1944 (lời M. Bigorgne)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=166"
+  },
+  {
+   "noi": "Thủy điện Đa Nhim (dự án 1942)",
+   "nam": 1942,
+   "trich_goc": "La chute ainsi obtenue atteindra 800 mètres et permettra d'équiper deux usines par tranches, fournissant une puissance totale de 10.000 kilowatts.",
+   "dien_giai": "Tháng 6/1942 Toàn quyền xem dự án ống dẫn nước dài 2.200 m từ sông Đa Nhim xuống nhà máy điện ở Krông Pha (cắt đường số 11), các đập tạo hồ 100 triệu m³, thác 800 m, 10.000 kW; năm 1944 Bigorgne nói tới thác ~750 m, 100.000 kW, để điện khí hóa đường sắt Đà Lạt. Nhà máy Đa Nhim xây xong 1964.",
+   "trang": "PDF tr. 157 · L'Écho annamite, 19/6/1942; Indochine hebdomadaire 20/7/1944",
+   "do_chac": "chắc (dự án, chưa làm thời Pháp)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=157"
+  },
+  {
+   "noi": "Đà Lạt (thị xã)",
+   "nam": 1944,
+   "trich_goc": "elle abritait en permanence 6.000 Européens, 25.000 Annamites, et le nombre de ses villas était, dans l'intervalle, passé de 400 à 800.",
+   "dien_giai": "Hồi ký Toàn quyền Decoux: cuối nhiệm kỳ (1945) Đà Lạt có thường trực 6.000 người Âu, 25.000 người Việt; số biệt thự từ 400 lên 800. Từ 1942 ông lên Đà Lạt từ tháng 5 tới tháng 10 mỗi năm ('thủ đô mùa hè').",
+   "trang": "PDF tr. 167 · Jean Decoux, À la barre de l'Indochine, Plon 1949, tr. 461",
+   "do_chac": "vừa (số tự kể; Trần Đức Tài ghi >1.000 biệt thự năm 1945)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=167"
+  },
+  {
+   "noi": "Xe khách Sài Gòn – Đà Lạt",
+   "nam": 1946,
+   "trich_goc": "Saïgon-Dalat est desservi par les cars de la C.F. T. I. le mercredi et le samedi. Départ de la gare du Jardin botanique à 6 heures. Arrivée à Dalat à 19 heures.",
+   "dien_giai": "Tháng 9/1946 xe khách hãng CFTI chạy Sài Gòn – Đà Lạt thứ Tư và thứ Bảy, rời bến cạnh Thảo Cầm Viên lúc 6 giờ, tới Đà Lạt 19 giờ; trưa nghỉ ở cây số 113, quán 'Montagnarde' của bà Robin (thường ăn cà ri); ở Di Linh có nhà nghỉ bán bánh mì.",
+   "trang": "PDF tr. 169 · Le Populaire d'Indochine, 7/9/1946",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=169"
+  },
+  {
+   "noi": "Khách sạn Hồ (Hôtel du Lac)",
+   "nam": 1907,
+   "trich_goc": "Une sala (le futur Hôtel du Lac) fut installée en 1907.",
+   "dien_giai": "Bài 'Lịch sử thành phố Đà Lạt' năm 1954: năm 1907 dựng một nhà trạm (sala), sau thành Hôtel du Lac; trước đó, khi Doumer lên (3/1899) có bốn nhà gỗ: của Toàn quyền, tòa Công sứ và lính khố xanh. Nguồn thứ hai cho năm 1907 (ngoài Báo Lâm Đồng).",
+   "trang": "PDF tr. 186 · Indochine–Sud-Est asiatique, 1954",
+   "do_chac": "vừa (bài tổng kết sau 50 năm)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=186"
+  },
+  {
+   "noi": "Bưu điện – Nazareth – Kho bạc Đà Lạt",
+   "nam": 1920,
+   "trich_goc": "La Poste actuelle, l'institution Nazareth, l'immeuble actuel du Trésor furent alors édifiés.",
+   "dien_giai": "Bài 1954: từ khoảng 1920 (khi đường Phan Rang – Bellevue – Dran lên Đà Lạt đi được) xây bưu điện (tòa còn dùng năm 1954), trường Nazareth và tòa Kho bạc; hồ bắt đầu làm từ 1919; nhà máy điện đầu tiên 1918, nhà máy nước 1920; nhà máy điện mới 1927.",
+   "trang": "PDF tr. 186 · Indochine–Sud-Est asiatique, 1954",
+   "do_chac": "vừa (năm tròn, viết sau; năm 1920 nhà máy nước lệch tin 1925 'bể chưa xong')",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=186"
+  },
+  {
+   "noi": "Người Việt ở Đà Lạt (dân số)",
+   "nam": 1940,
+   "trich_goc": "passa de 1.500 habitants en 1932 à 13.000 en 1940",
+   "dien_giai": "Bài 1954: dân Việt ở các khu phía tây bắc và phía nam thành phố tăng từ 1.500 người (1932) lên 13.000 (1940); dân số chung vượt 20.000 cuối 1942; biệt thự từ 530 (1940) lên 1.000 (cuối 1945). (Báo 1925 lại ước 4.000 người Việt — lệch.)",
+   "trang": "PDF tr. 187 · Indochine–Sud-Est asiatique, 1954",
+   "do_chac": "vừa (số 1932 lệch với ước lượng 1925)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=187"
+  },
+  {
+   "noi": "Quy hoạch Lagisquet",
+   "nam": 1943,
+   "trich_goc": "la réalisation du plan d'urbanisme rendu exécutoire par l'arrêté du 27 avril 1943",
+   "dien_giai": "Đồ án quy hoạch Đà Lạt (thời Lagisquet) được thi hành bằng nghị định 27/4/1943 nhưng chiến tranh làm không thành; trước đó có một đồ án mở rộng năm 1937.",
+   "trang": "PDF tr. 187 · Indochine–Sud-Est asiatique, 1954",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=187"
+  },
+  {
+   "noi": "Đà Lạt (thị xã)",
+   "nam": 1952,
+   "trich_goc": "À la fin de 1952, Dalat compte 25.041 âmes, dont 23.072 Vietnamiens et autochtones […], 1.217 Européens (non compris les militaires) et 752 Chinois.",
+   "dien_giai": "Cuối 1952 Đà Lạt có 25.041 người: 23.072 người Việt và người Lạt, 1.217 người Âu (không tính lính), 752 người Hoa. Khớp số Wikipedia/Địa chí, nay có bản in năm 1954.",
+   "trang": "PDF tr. 187 · Indochine–Sud-Est asiatique, 1954",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=187"
+  },
+  {
+   "noi": "Lycée Yersin",
+   "nam": 1927,
+   "trich_goc": "La construction du Lycée Yersin, décidée en 1927, se poursuivra jusqu'en 1941.",
+   "dien_giai": "Bài 1954: Lycée Yersin quyết xây năm 1927, xây kéo dài tới 1941; Notre-Dame du Lang Bian (Couvent des Oiseaux) xây 1934–1936, Sacré-Cœur (Adran) năm 1940.",
+   "trang": "PDF tr. 187 · Indochine–Sud-Est asiatique, 1954",
+   "do_chac": "vừa",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=187"
+  }
+ ]
+}

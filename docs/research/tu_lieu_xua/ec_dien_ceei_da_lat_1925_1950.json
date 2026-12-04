@@ -1,0 +1,49 @@
+{
+ "tai_lieu": {
+  "ten": "Compagnie des eaux et d'électricité de l'Indochine (CEEI) (trích báo)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1925–1950",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Eaux_%26_elec._Indoch..pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1898–1955 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-04; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết. Câu trích so máy với bản chữ của PDF (giữ cả lỗi OCR/chính tả gốc). Chỉ lấy các đoạn về Đà Lạt."
+ },
+ "du_kien": [
+  {
+   "noi": "Nhà máy điện Đà Lạt (CEEI)",
+   "nam": 1925,
+   "trich_goc": "la Compagnie a racheté la concession du centre d'altitude de Dalat pour installer une nouvelle unité de 100 kW.",
+   "dien_giai": "Năm tài chính 1923–24, Compagnie des eaux et d'électricité de l'Indochine (CEEI) mua lại quyền cấp điện Đà Lạt để đặt một máy phát mới 100 kW (trước đó là máy nổ tạm).",
+   "trang": "PDF tr. 117 · L'Éveil économique de l'Indochine, 11/1/1925",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Eaux_%26_elec._Indoch..pdf#page=117"
+  },
+  {
+   "noi": "Nhà máy điện Đà Lạt (CEEI)",
+   "nam": 1927,
+   "trich_goc": "Un nouveau contrat de trente ans a été passé avec le résident supérieur en Annam pour la concession d'éclairage électrique de Dalat",
+   "dien_giai": "Năm 1927 CEEI ký với Khâm sứ Trung Kỳ hợp đồng 30 năm cấp điện thắp sáng cho Đà Lạt; năm 1938 ký hợp đồng mới mở rộng vùng cấp điện, kéo dài tới cuối 1967.",
+   "trang": "PDF tr. 128 · Les Annales coloniales, 10/12/1927; Les Assemblées générales 5/1938",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Eaux_%26_elec._Indoch..pdf#page=128"
+  },
+  {
+   "noi": "Nhà máy điện Đà Lạt (CEEI, 173 đường 3 Tháng 2)",
+   "nam": 1928,
+   "trich_goc": "La nouvelle centrale comporte deux moteurs de 170 chevaux Diesel-Körting.",
+   "dien_giai": "Tháng 10/1928 Đà Lạt có nhà máy điện mới với hai động cơ Diesel-Körting 170 mã lực, cấp điện cho cả thành phố. Ảnh của trang biên soạn (11/2025) chú thích 'nhà máy cũ của CEEI đang sửa, số 173 Ba Tháng Hai'.",
+   "trang": "PDF tr. 133 · L'Avenir du Tonkin, 4/10/1928; chú thích ảnh Sunny Le Galloudec 25/11/2025",
+   "do_chac": "vừa (địa chỉ nay theo chú thích ảnh)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Eaux_%26_elec._Indoch..pdf#page=133"
+  },
+  {
+   "noi": "Nhà máy điện Đà Lạt (CEEI)",
+   "nam": 1930,
+   "trich_goc": "il est actuellement procédé à l'installation d'un nouveau groupe électrogène de 200 kilowatts dans d'usine de Dalat.",
+   "dien_giai": "Cuối 1930 nhà máy điện Đà Lạt lắp thêm một tổ máy 200 kW vì dùng điện tăng; năm 1939 lắp thêm tổ 280 kW. Năm 1950 CEEI vẫn có một nhà máy điện ở Đà Lạt.",
+   "trang": "PDF tr. 147 · Les Annales coloniales, 6/12/1930; L'Information d'Indochine 3/6/1939",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Eaux_%26_elec._Indoch..pdf#page=147"
+  }
+ ]
+}

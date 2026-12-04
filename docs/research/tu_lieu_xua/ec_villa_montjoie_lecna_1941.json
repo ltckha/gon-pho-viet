@@ -1,0 +1,22 @@
+{
+ "tai_lieu": {
+  "ten": "Laboratoire Lecna, Dalat (produits de beauté) (trích báo)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1939–1942",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Laboratoire_Lecna-Dalat.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1898–1955 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-04; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết. Câu trích so máy với bản chữ của PDF (giữ cả lỗi OCR/chính tả gốc)."
+ },
+ "du_kien": [
+  {
+   "noi": "Villa Montjoie (Domaine du Camly)",
+   "nam": 1941,
+   "trich_goc": "l'accueillante Villa Montjoie que Lecna construit à Dalat, Domaine du Camly, 1re maison à gauche de l'allée centrale",
+   "dien_giai": "Năm 1941 bà Blanche Ancel (góa phụ Jean O'Neill) xây 'Villa Montjoie' trong trại Cam Ly — căn đầu tiên bên trái lối chính — làm phòng chăm sắc đẹp của Laboratoire Lecna, bán kem, phấn 'làm từ hoa và trái cây' xuống tận Sài Gòn, Hà Nội, Phnôm Pênh.",
+   "trang": "PDF tr. 2 · La Dépêche d'Indochine, 8 và 15/4/1941 (quảng cáo)",
+   "do_chac": "chắc (chưa định được nhà nay)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Laboratoire_Lecna-Dalat.pdf#page=2"
+  }
+ ]
+}

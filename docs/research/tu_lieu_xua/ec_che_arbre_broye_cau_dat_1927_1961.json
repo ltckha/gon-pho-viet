@@ -1,0 +1,76 @@
+{
+ "tai_lieu": {
+  "ten": "Plantations indochinoises de thé (đồn điền chè Arbre-Broyé / Cầu Đất) (trích báo)",
+  "tac_gia": "entreprises-coloniales.fr (biên soạn)",
+  "nam": "1927–1961",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf",
+  "ban_quyen": "Tập trích báo xưa do trang entreprises-coloniales.fr (Pháp) gom lại. Bài báo gốc 1898–1955 phần lớn đã hết bản quyền; phần biên soạn, chú thích, ảnh bưu thiếp thuộc trang đó và các bộ sưu tập ghi tên. Chỉ trích ngắn, ghi nguồn, không lấy ảnh.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Mỗi dữ kiện ghi tên báo + ngày gốc trong 'trang' (dạng 'PDF tr. N · <báo, ngày>'). 'PDF tr.' = số trang của tệp PDF tải ngày 2026-12-04; 'link_trang' mở đúng trang. Bỏ các đoạn quân sự, chính trị, tai nạn, cái chết. Câu trích so máy với bản chữ của PDF (giữ cả lỗi OCR/chính tả gốc). Chỉ lấy phần đồn điền Arbre-Broyé (Entrerays = Cầu Đất); bỏ đoạn chiến sự 1945–48."
+ },
+ "du_kien": [
+  {
+   "noi": "Sở trà Cầu Đất (đồn điền chè Arbre-Broyé, Entrerays)",
+   "nam": 1930,
+   "trich_goc": "La Société indochinoise des cultures tropicales avait créé, en 1927 une plantation de thé d'altitude sur les Hauts Plateaux d'Annam, dite Plantation de l'Arbre broyé.",
+   "dien_giai": "Đồn điền chè 'Arbre-Broyé' do Société indochinoise des cultures tropicales (SICT) lập năm 1927; tới 1930 đã trồng 425 ha, bỏ vốn 15 triệu franc. Cuối 1933 SICT góp đồn điền này vào công ty mới 'Plantations indochinoises de thé' (cùng Thés de l'Indochine và Agricole du Kontum).",
+   "trang": "PDF tr. 28 · Le Monde des affaires, Paris, SEDE, 1952; Indochine revue économique 1/11/1933",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=28"
+  },
+  {
+   "noi": "Sở trà Cầu Đất (đồn điền chè Arbre-Broyé, Entrerays)",
+   "nam": 1933,
+   "trich_goc": "Après le déjeuner à la Maison de France, le Souverain a visité la Plantation de Thé de la Société des Cultures tropicales à Entrerays",
+   "dien_giai": "Ngày 23/2/1933 vua Bảo Đại ở Đà Lạt thăm đồn điền chè của SICT ở Entrerays (Cầu Đất), giám đốc Amaury de La Moussaye dẫn xem 'nhà máy có máy móc tối tân nhất'. Năm 1933 niên giám ghi đồn điền 950 ha, 800 ha đã trồng (tính cả cây khác).",
+   "trang": "PDF tr. 1 · L'Avenir du Tonkin, 24/2/1933; Annuaire général de l'Indochine 1933, tr. 921",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=1"
+  },
+  {
+   "noi": "Sở trà Cầu Đất (đồn điền chè Arbre-Broyé, Entrerays)",
+   "nam": 1934,
+   "trich_goc": "Arbre-Broyé 9.945 18.526 29 137",
+   "dien_giai": "Sản lượng chè Arbre-Broyé: 9.945 kg (1932), 18.526 kg (1933), 29.137 kg (1934), 47,8 tấn (1935); diện tích 461 ha. Mùa mưa 1935–36 chè bị bệnh phồng lá (cloque blanche); xưởng lắp thêm máy Bolinders 150 mã lực.",
+   "trang": "PDF tr. 4 · L'Information d'Indochine, 13/10/1934 và 20/2/1937",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=4"
+  },
+  {
+   "noi": "Sở trà Cầu Đất (đồn điền chè Arbre-Broyé, Entrerays)",
+   "nam": 1938,
+   "trich_goc": "plantation d'Entre-Rays dont il assume la direction depuis deux ans",
+   "dien_giai": "Tháng 10/1938 hội 'Cercle annamite de Dalat' đi xe của sở Lục lộ thăm đồn điền Arbre-Broyé ở Entre-Rays (22 km từ Đà Lạt): làng thợ ~1.000 người ở dãy nhà cấp miễn phí, có chợ, cửa hàng bán rẻ, nước uống do Viện Pasteur Đà Lạt kiểm; nhà xưởng nhiều tầng trên nền đá granit, từ phòng làm héo tới phòng đóng hàng. Ông Lortholary làm giám đốc từ ~1936 (thay La Moussaye năm 1937 trong hội đồng y tế tỉnh).",
+   "trang": "PDF tr. 18 · La Dépêche d'Indochine, 8/10/1938; Bulletin administratif de l'Annam 24/8/1937",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=18"
+  },
+  {
+   "noi": "Sở trà Cầu Đất (đồn điền chè Arbre-Broyé, Entrerays)",
+   "nam": 1941,
+   "trich_goc": "La plantation s'étage à des altitudes variant de 1.450 à 1.650 mètres.",
+   "dien_giai": "Ngày 18/6/1941 Toàn quyền Decoux thăm Arbre-Broyé: 460 ha chè, 425 ha đang hái; đồi chè từ 1.450 tới 1.650 m — năng suất thấp hơn nhưng chè ngon, được giá trên thị trường; 1.500 người làm, toàn người Việt từ các tỉnh Trung Kỳ lên, lập nên làng Entrerays.",
+   "trang": "PDF tr. 22 · La Dépêche d'Indochine, 19/6/1941 (Arip)",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=22"
+  },
+  {
+   "noi": "Sở trà Cầu Đất (đồn điền chè Arbre-Broyé, Entrerays)",
+   "nam": 1947,
+   "trich_goc": "L'usine de L'Arbre-Broyé ayant pu être réparée et remise partiellement en état, 118 tonnes ont été usinées en thé noir",
+   "dien_giai": "Đồn điền Arbre-Broyé lấy lại được tháng 1/1946, nhà cửa, máy, kho chè còn nguyên; hái lại từ 9/1946; năm 1947 xưởng sửa xong một phần, làm 118 tấn chè đen; diện tích trồng còn 411 ha. Năm 1954 gần như chỉ còn Arbre-Broyé cho chè của công ty.",
+   "trang": "PDF tr. 27 · L'Information d'Indochine, 8/9/1947 và 14–21/10/1948; L'Information financière 16/6/1955",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=27"
+  },
+  {
+   "noi": "Sở trà Cầu Đất (đồn điền chè Arbre-Broyé, Entrerays)",
+   "nam": 1961,
+   "trich_goc": "au lieu dit anciennement Entre-rays, actuellement Câu-Dât. C'est une plantation de 400 hectares créée en 1927",
+   "dien_giai": "Bài khảo cứu 1961: đồn điền 'L'Arbre Broyé' cách Đà Lạt 22 km về phía đông, cao 1.500 m, ở nơi xưa gọi Entre-rays, nay là Cầu Đất; rộng 400 ha, lập 1927, trên đồi dốc đất đỏ vàng gốc bazan; thợ phần lớn người Quảng Nam, Quảng Ngãi, thêm người Hoa; làng Cầu Đất dọc đường Đà Lạt – Nha Trang có nhà thờ, nhà thờ Tin Lành, chùa, thánh thất Cao Đài và một chợ.",
+   "trang": "PDF tr. 37 · Cahiers d'outre-mer, 1961, tr. 182–209",
+   "do_chac": "chắc",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=37"
+  }
+ ]
+}

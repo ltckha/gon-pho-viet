@@ -1,0 +1,828 @@
+{
+ "tai_lieu": {
+  "ten": "Dalat, sanatorium de l'Indochine française. La chasse au Lang-Bian. Nouveau guide illustré (song ngữ Pháp – Anh)",
+  "tac_gia": "Pierre Bouvard & F. Millet (Millet là Garde général des Forêts — kiểm lâm); ảnh Décolly, M. C., Reich, Touring-Club",
+  "nam": 1920,
+  "link": "Gallica (BnF) — PDF anh Kha tải 04/12/2026; trong PDF không có mã ark nên chưa có link trang. Trích: \"Bouvard & Millet 1920, tr. PDF N (Gallica, bản anh Kha tải 04/12/2026)\"",
+  "ban_quyen": "Gallica: dùng lại phi thương mại tự do, phải ghi nguồn (\"Source gallica.bnf.fr / BnF\"); dùng thương mại phải xin giấy phép BnF. Tác giả mất năm nào chưa kiểm.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "In ở Bergerac 1920, đề tặng Toàn quyền Maurice Long. 94 trang PDF; 'trang' = 'tr. in M · PDF tr. N' (tr. in = PDF − 4). Câu trích chép đúng như bản chữ pdftotext (giữ lỗi OCR, chỗ sửa ghi trong diễn giải/do_chac); đã so máy từng câu với chữ trang PDF. Sách cổ động du lịch: nhiều câu tả trước (khách sạn, công viên, trường). Bỏ phần săn (chỉ giữ dữ kiện nơi chốn), giá tiền, tiền công, quân sự, chính trị. Sách dùng chữ miệt thị 'Moï' cho người Thượng: diễn giải dùng 'người Lạch', 'người Thượng'. Sách đã ghi trong README là 'Bouvard 1917' (bản đầu, Bouvard – Joyeux 1916); đây là bản mới 1920.",
+  "anh_trong_sach": [
+   {
+    "pdf": 3,
+    "thay_gi": "Bìa sách: tranh màu con cọp bên suối, núi Lang Biang phía sau (ký tên tác giả tranh không đọc rõ)"
+   },
+   {
+    "pdf": 13,
+    "thay_gi": "LES PICS DU LANG-BIAN VUS DE LA ROUTE DE DRAN — các đỉnh Lang Biang nhìn từ đường Dran"
+   },
+   {
+    "pdf": 15,
+    "thay_gi": "CASCADE DE PRENN AUX ENVIRONS DE DALAT — thác Prenn (Cl. Décolly)"
+   },
+   {
+    "pdf": 17,
+    "thay_gi": "LE CAMLY ET LE MAMELON OUEST DE DALAT — suối Cam Ly và đồi phía tây Đà Lạt (Cl. Décolly)"
+   },
+   {
+    "pdf": 18,
+    "thay_gi": "UN ASPECT DES FORÊTS DU LANG-BIAN — rừng Lang Biang (Cl. Décolly)"
+   },
+   {
+    "pdf": 26,
+    "thay_gi": "LA PLAINE DE DJIRING — AU FOND LA MAISON DE LA RÉSIDENCE — đồng Di Linh, nhà toà đại lý (Cl. Décolly)"
+   },
+   {
+    "pdf": 27,
+    "thay_gi": "EN PALANQUIN — đi cáng"
+   },
+   {
+    "pdf": 29,
+    "thay_gi": "UNE HALTE SUR LA ROUTE DU LANG-BIAN — chỗ nghỉ trên đường Lang Biang (Cl. Décolly)"
+   },
+   {
+    "pdf": 33,
+    "thay_gi": "MAISON MOÏ — nhà người Thượng trên đường Di Linh"
+   },
+   {
+    "pdf": 35,
+    "thay_gi": "CASCADE DE BOBLA — thác Bobla"
+   },
+   {
+    "pdf": 36,
+    "thay_gi": "CHUTE DU DANHIM À LIEN GOU-GAH — thác Gougah (Cl. Décolly)"
+   },
+   {
+    "pdf": 37,
+    "thay_gi": "CHUTE DU DANHIM À LIEN KHAN — thác Liên Khương (Cl. M. C.)"
+   },
+   {
+    "pdf": 40,
+    "thay_gi": "Tháp chính Po Klong Garai gần ga Tháp Chàm"
+   },
+   {
+    "pdf": 43,
+    "thay_gi": "LE DANHIM À DRAN — sông Đa Nhim ở Dran (Cl. Décolly)"
+   },
+   {
+    "pdf": 44,
+    "thay_gi": "LE LAC DE DALAT — hồ Đà Lạt buổi đầu, thân cây chết trong nước (Cl. M. C.)"
+   },
+   {
+    "pdf": 47,
+    "thay_gi": "L'HÔTEL EN BOIS ET SES JARDINS — khách sạn gỗ cũ (có lẽ của Desanti) và vườn"
+   },
+   {
+    "pdf": 49,
+    "thay_gi": "CHALET DES MISSIONS D'EXTRÊME-ORIENT — nhà nghỉ các giáo sĩ"
+   },
+   {
+    "pdf": 50,
+    "thay_gi": "LE ROBINSON DU CHEMIN CIRCULAIRE N° 2 — chòi trên cây thông, đường vòng số 2"
+   },
+   {
+    "pdf": 51,
+    "thay_gi": "LA PETITE CASCADE FORMÉE PAR LE CAMLY — thác Cam Ly (Cl. Décolly)"
+   },
+   {
+    "pdf": 53,
+    "thay_gi": "TOMBE MOÏ — mộ người Lạch (nhạy cảm: chỉ dùng nếu có sự đồng ý/ngữ cảnh tôn trọng)"
+   },
+   {
+    "pdf": 54,
+    "thay_gi": "CHAISE À PORTEURS — ghế khiêng"
+   },
+   {
+    "pdf": 65,
+    "thay_gi": "BUFFLES MOÏS AUX ENVIRONS DE DALAT — trâu của người Lạch quanh Đà Lạt (Cl. Décolly)"
+   },
+   {
+    "pdf": 89,
+    "thay_gi": "Bản đồ màu 'Réseau des chemins forestiers et touristiques des environs de Dalat' 1/100.000: Đà Lạt, Đankia (station agricole), B'neur dung, B'neur dite, Ankroët, chemin des Chaises, Champ de courses, Chutes Kamly, Robinson, Mission, Chalets, tennis, đường Prenn, 'Pic du Capne Thouard', đường săn, các chòi kiểm lâm (K) và chỗ nghỉ (A). PDF 91 là bản quét thứ hai của cùng tờ"
+   },
+   {
+    "pdf": 93,
+    "thay_gi": "Bản đồ 'Province du Lang Bian — voies d'accès à Dalat et carte cynégétique' (đường lên Đà Lạt, vùng săn)"
+   },
+   {
+    "pdf": 94,
+    "thay_gi": "Bìa sau: bản đồ Đông Dương (Angkor, Huế, Lang-Bian)"
+   }
+  ],
+  "anh_khong_nen_dung": "Ảnh săn thú (PDF 9, 58, 67, 69, 73, 75), ảnh người (PDF 14 'jeune beauté', 31 'femme cham', 56 'guerrier') — không nên dùng (săn bắn, hoặc ảnh người kèm chú thích miệt thị).",
+  "chua_trich_xuat_anh": "Chưa cắt ảnh nào; muốn dùng thì cắt từ PDF đúng trang, ghi nguồn Gallica/BnF, chỉ dùng phi thương mại."
+ },
+ "du_kien": [
+  {
+   "noi": "Đà Lạt (tên)",
+   "nam": "1920",
+   "trich_goc": "Dalat, — qu'il ne faut pas confondre avec Darlac, — rivalisera",
+   "dien_giai": "Sách dặn đừng lẫn Dalat với Darlac (Đắk Lắk); mong Đà Lạt sớm sánh với các nơi nghỉ mát nổi tiếng Baguio (Philippines), Simla, Darjeeling (Ấn Độ).",
+   "trang": "tr. in 7 · PDF tr. 11",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 11 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đường lên Đà Lạt (hai ngả)",
+   "nam": "1920",
+   "trich_goc": "il faut compter 340 km. par la voie ferrée Saigon-Malam et la routé Malam-Djiring d'une part, ou 450 km; par la voie ferrée Saigon-Malam-Tour Cham-Krongpha",
+   "dien_giai": "Từ Sài Gòn lên Đà Lạt có hai ngả: 340 km (tàu tới Ma Lâm rồi đường bộ qua Di Linh) hoặc 450 km (tàu Sài Gòn – Ma Lâm – Tháp Chàm – Krông Pha rồi đường bộ qua Dran). Đà Lạt cách Sài Gòn 230 km theo đường chim bay.",
+   "trang": "tr. in 8 · PDF tr. 12",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 12 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc (OCR 'routé' = route)"
+  },
+  {
+   "noi": "Cao nguyên Lang Biang",
+   "nam": "1920",
+   "trich_goc": "Le Lang-Bian est un vaste plateau onduleux d'environ 300 kmq, d'une altitude variant de 1400 à 1550m.",
+   "dien_giai": "Cao nguyên Lang Biang rộng chừng 300 km², cao 1.400–1.550 m, đồi thấp nhấp nhô.",
+   "trang": "tr. in 8 · PDF tr. 12",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 12 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc (số đo của sách; các sách khác ghi diện tích khác — xem README 'Điểm cần cẩn thận')"
+  },
+  {
+   "noi": "Núi Lang Biang",
+   "nam": "1920",
+   "trich_goc": "Au nord, les cinq pics du Lang-Bian le limitent et le dominent avec leurs 2200 et 2400m d'altitude",
+   "dien_giai": "Phía bắc cao nguyên là năm đỉnh Lang Biang, sách ghi cao 2.200 và 2.400 m.",
+   "trang": "tr. in 9 · PDF tr. 13",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 13 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "vừa — số 2.400 m cao hơn thật (đỉnh Bà nay đo 2.167 m); Eberhardt 1914 ghi 2.200 m"
+  },
+  {
+   "noi": "Núi Lang Biang (tên)",
+   "nam": "1920",
+   "trich_goc": "deux syllabes de Lang-Bian, qui signifient pour les indigènes : deshérité, maudit.",
+   "dien_giai": "Sách giải nghĩa chữ Lang-Bian là 'bị bỏ rơi, bị nguyền rủa' — lời giải của người Pháp, không khớp truyện K'Lang – H'Biang người Cơ Ho kể.",
+   "trang": "tr. in 9 · PDF tr. 13",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 13 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chưa chắc (giải nghĩa một nguồn, không có căn cứ ngôn ngữ)"
+  },
+  {
+   "noi": "Núi Lang Biang (rừng trên đỉnh)",
+   "nam": "1920",
+   "trich_goc": "les Moïs de la région gardent pour les pics un respect superstitieux, lequel a préservé heureusement de l'incendie la profonde forêt vierge",
+   "dien_giai": "Người Thượng quanh vùng (người Lạch) kính trọng các đỉnh núi nên rừng nguyên sinh trên sườn đỉnh không bị đốt. (Sách dùng chữ miệt thị 'Moï'.)",
+   "trang": "tr. in 9 · PDF tr. 13",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 13 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Rừng thông Lang Biang",
+   "nam": "1920",
+   "trich_goc": "grandes Alpes enchantent les veux et embaument l'air.",
+   "dien_giai": "Nhờ sở Kiểm lâm giữ rừng, nhiều vạt thông xanh sẫm như rừng núi Vosges, Alpes bên Pháp. Đồi cỏ trọc là do đốt rẫy mùa khô (theo lời sách). OCR: 'veux' = 'yeux'.",
+   "trang": "tr. in 11 · PDF tr. 15",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 15 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "vừa (lời sách cổ động)"
+  },
+  {
+   "noi": "Cao nguyên Đà Lạt – Đankia (đất)",
+   "nam": "1920",
+   "trich_goc": "le sol du plateau de Dalat-Dankia proprement dit est peu fertile ; mais avec des engrais appropriés, la culture potagère donne des produits magnifiques",
+   "dien_giai": "Đất cao nguyên Đà Lạt – Đankia vốn bạc, nhưng bón phân đúng thì rau trồng rất tốt, ngang rau châu Âu.",
+   "trang": "tr. in 12 · PDF tr. 16",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 16 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Cao nguyên Lang Biang (người khám phá)",
+   "nam": "1897 (sách ghi)",
+   "trich_goc": "M. le Docteur Yersin, en 1897, furent émerveillés par ce site",
+   "dien_giai": "Sách ghi bác sĩ Yersin tới năm 1897 và mê cảnh nơi đây.",
+   "trang": "tr. in 14 · PDF tr. 18",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 18 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "SAI NĂM — Yersin lên cao nguyên ngày 21/6/1893 (data/chuyen/lang-biang.json). Không dùng năm 1897."
+  },
+  {
+   "noi": "Đà Lạt (những người lập trạm)",
+   "nam": "1899–1920",
+   "trich_goc": "par les administrateurs Ernest Outrey, Léon Garnier et Cuhnac et par les Commandants Thouard et Guy net qui ouvrirent les premières routes d'accès",
+   "dien_giai": "Dự án nghỉ mát thời Doumer được làm một phần nhờ các quan cai trị Outrey, Garnier, Cunhac và các sĩ quan Thouard, Guynet — những người mở các đường lên đầu tiên và dựng các nhà đầu tiên. OCR: 'Cuhnac' = Cunhac, 'Guy net' = Guynet.",
+   "trang": "tr. in 15 · PDF tr. 19",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 19 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đà Lạt (nghỉ mát bị bỏ dở)",
+   "nam": "1902–1920",
+   "trich_goc": "tous ces efforts furent abandonnés sous les gouverneurs qui succédèrent à M. Doumer",
+   "dien_giai": "Sau Doumer việc dựng trạm nghỉ mát bị bỏ dở, rồi mới được làm lại dưới thời Roume, Sarraut và Maurice Long.",
+   "trang": "tr. in 15 · PDF tr. 19",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 19 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc (khớp Altar 1916: 'mất mười lăm, mười sáu năm')"
+  },
+  {
+   "noi": "Cao nguyên Lang Biang (gần biển)",
+   "nam": "1920",
+   "trich_goc": "La côte est en effet à moins de 80 km. à vol d'oiseau à l'ouest et au sud.",
+   "dien_giai": "Bờ biển cách cao nguyên chưa tới 80 km chim bay. (Sách in 'à l'ouest' — thật ra biển ở phía đông, nam.)",
+   "trang": "tr. in 15 · PDF tr. 19",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 19 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "vừa (hướng 'ouest' sai)"
+  },
+  {
+   "noi": "Khí hậu Đà Lạt (sổ đo)",
+   "nam": "1898–1911",
+   "trich_goc": "D'après les observations météorologiques faites assez régulièrement de 1898 à 1911",
+   "dien_giai": "Số liệu khí hậu trong sách lấy từ sổ đo khá đều đặn 1898–1911 (trạm Đankia); khí hậu gần như miền Địa Trung Hải, chỉ mưa nhiều hơn.",
+   "trang": "tr. in 16 · PDF tr. 20",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 20 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc (khớp luận án 1932)"
+  },
+  {
+   "noi": "Khí hậu Đà Lạt (nhiệt độ trung bình)",
+   "nam": "1898–1911",
+   "trich_goc": "qui est de 18° 33,à la moyenne de l'été, 19° 6, et à celle de l'hiver, 16° 04",
+   "dien_giai": "Nhiệt độ trung bình năm 18,33°, mùa hè 19,6°, mùa đông 16,04°.",
+   "trang": "tr. in 17 · PDF tr. 21",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 21 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Khí hậu Đà Lạt (nóng, lạnh nhất)",
+   "nam": "1898–1911",
+   "trich_goc": "C'est de janvier à mars que l'on observe les plus hauts maxima (30°) et les plus accusés minima ( 2°)",
+   "dien_giai": "Tháng Giêng – tháng Ba có ngày nóng nhất (30°) và đêm lạnh nhất (−2°), có khi trong cùng một ngày.",
+   "trang": "tr. in 18 · PDF tr. 22",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 22 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc (bản OCR mất dấu trừ; bản tiếng Anh cùng trang in '—2°')"
+  },
+  {
+   "noi": "Khí hậu Đà Lạt (áp suất, độ ẩm)",
+   "nam": "1898–1911",
+   "trich_goc": "elle est seulement de 644m/m en moyenne",
+   "dien_giai": "Áp suất trung bình chỉ 644 mm thuỷ ngân; độ ẩm mùa mưa 66–80, mùa khô 50–60.",
+   "trang": "tr. in 18 · PDF tr. 22",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 22 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Khí hậu Đà Lạt (gió)",
+   "nam": "1898–1911",
+   "trich_goc": "ils soufflent de l'Ouest et du Sud-Ouest, de mai à octobre, de l'Est et du Nord-Est, d'octobre à mai, avec une plus grande force.",
+   "dien_giai": "Gió tây, tây nam từ tháng 5 tới tháng 10; gió đông, đông bắc mạnh hơn từ tháng 10 tới tháng 5; không khí thơm mùi thông.",
+   "trang": "tr. in 19 · PDF tr. 23",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 23 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Khí hậu Đà Lạt (mưa)",
+   "nam": "1898–1911",
+   "trich_goc": "On a compté par an de 100 à 185 jours de pluie, suivant les années, donnant une hauteur d'eau moyenne de 1692 m/m.",
+   "dien_giai": "Mỗi năm 100–185 ngày mưa, lượng mưa trung bình 1.692 mm; mưa bắt đầu cuối tháng 3, nhiều nhất tháng 9–10, dứt cuối tháng 11 (bản tiếng Anh ghi cuối tháng 12).",
+   "trang": "tr. in 19 · PDF tr. 23",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 23 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc (bảng so sánh ở tr. 20 OCR lộn xộn, đọc như '1 309 mm, 143 ngày' — lệch, chưa rõ)"
+  },
+  {
+   "noi": "Suối Cam Ly (nước)",
+   "nam": "1920",
+   "trich_goc": "La captation de ces sources et d'une partie du Camly, dont le débit actuel est de 100 litres par seconde, est amplement suffisante pour les besoins d'une grande ville.",
+   "dien_giai": "Quanh Đà Lạt có nhiều mạch nước uống tốt; suối Cam Ly chảy 100 lít/giây, đủ nước cho cả một thành phố lớn.",
+   "trang": "tr. in 20 · PDF tr. 24",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 24 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Mạch nước sắt gần Đà Lạt",
+   "nam": "1920",
+   "trich_goc": "on rencontre en outre des sources ferrugineuses appelées à êtres utilisées pour les convalescents.",
+   "dien_giai": "Gần Đà Lạt có mạch nước có sắt, tính dùng cho người dưỡng bệnh. Sách không nói chỗ nào.",
+   "trang": "tr. in 21 · PDF tr. 25",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 25 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "vừa (không rõ vị trí)"
+  },
+  {
+   "noi": "Đà Lạt (không cần mùng)",
+   "nam": "1920",
+   "trich_goc": "La moustiquaire n'est pas utile.",
+   "dien_giai": "Đêm dưới 10° nên muỗi sốt rét không sống được; sách nói ngủ không cần mùng (riêng phần đi săn trong rừng lại khuyên mang mùng).",
+   "trang": "tr. in 21 · PDF tr. 25",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 25 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Đà Lạt (vườn quanh nhà)",
+   "nam": "1920",
+   "trich_goc": "des jardins créés autour des habitations ont donné d'heureux résultats.",
+   "dien_giai": "Vườn trồng quanh nhà cho kết quả tốt; mọi thứ rau, hoa châu Âu mọc rất khá.",
+   "trang": "tr. in 21 · PDF tr. 25",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 25 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Cao nguyên Lang Biang (đoàn Guynet)",
+   "nam": "1899–1900",
+   "trich_goc": "(Dr Tardiff, mission Guynet, 1899-1900).",
+   "dien_giai": "Sách trích lời bác sĩ Tardif (đoàn Guynet 1899–1900): cao nguyên có khí trời, cái lạnh, nắng, lành và cảnh đẹp.",
+   "trang": "tr. in 22 · PDF tr. 26",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 26 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đường lên Đà Lạt (tàu đêm + ô tô, ngả Di Linh)",
+   "nam": "1920",
+   "trich_goc": "Des trains de nuit, à couchettes confortables, partent de Saigon vers 22 heures, correspondent au départ des autos à Malam à 4 heures, et permettent d'arriver à Dalat vers midi",
+   "dien_giai": "Tàu đêm có giường nằm rời Sài Gòn khoảng 22 giờ; 4 giờ sáng ô tô chạy từ Ma Lâm (Malam); khoảng trưa tới Đà Lạt.",
+   "trang": "tr. in 23 · PDF tr. 27",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 27 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Xe công Lang Biang (S.C.A.L.)",
+   "nam": "1920",
+   "trich_goc": "automobile pour le Lang-Bian) étant modifiés souvent",
+   "dien_giai": "Giờ tàu và giờ xe công S.C.A.L. (Service de correspondance automobile pour le Lang-Bian) hay đổi, nên sách in tờ giờ chạy riêng mỗi năm. Vé vòng 60 ngày đi một ngả về ngả kia.",
+   "trang": "tr. in 24 · PDF tr. 28",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 28 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc (khớp ec_xe_cong_scal 1916–1926)"
+  },
+  {
+   "noi": "Đường ô tô Sài Gòn – Phan Thiết – Đà Lạt",
+   "nam": "1922 (dự kiến)",
+   "trich_goc": "A partir de 1922, le parours Saigon-Dalat en auto pourra se faire régulièrement. Il représente 360 km.",
+   "dien_giai": "Sách hẹn từ năm 1922 đi ô tô suốt Sài Gòn – Đà Lạt được, dài 360 km: Sài Gòn – Phan Thiết 180 km (đường Giá Huynh – Phan Thiết đang làm), Phan Thiết – Đà Lạt 180 km. OCR: 'parours' = 'parcours'.",
+   "trang": "tr. in 24 · PDF tr. 28",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 28 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "vừa (dự kiến)"
+  },
+  {
+   "noi": "Ma Lâm (Malam)",
+   "nam": "1920",
+   "trich_goc": "Bungalow à 2 chambres, garage du S. C. A. L.",
+   "dien_giai": "Ma Lâm là làng nhỏ chỗ đường sắt gặp đường Phan Thiết – Di Linh – Đà Lạt, trời rất nóng; có nhà nghỉ 2 phòng và nhà xe của xe công S.C.A.L.",
+   "trang": "tr. in 27 · PDF tr. 31",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 31 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đèo Ha Loum (đường Ma Lâm – Di Linh)",
+   "nam": "1920",
+   "trich_goc": "la montée en lacets capricieux recommence pour arriver au col de Haloum (1.030m).",
+   "dien_giai": "Qua làng Yaback (800 m, có trại Công chánh, nhà gỗ một ông chủ đồn điền) đường lại leo dốc tới đèo Haloum (1.030 m), từ đây bắt đầu có thông.",
+   "trang": "tr. in 29 · PDF tr. 33",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 33 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đèo Datroum (nhìn thấy Lang Biang)",
+   "nam": "1920",
+   "trich_goc": "et nous voici au col du Datroum, par 1230m d'altitude, à 8 kilomètres de Yankar.",
+   "dien_giai": "Đèo Datroum cao 1.230 m: từ trạm trên gò bên trái nhìn thấy các đỉnh Lang Biang ở phía đông bắc. Cầu trên đường còn bằng gỗ.",
+   "trang": "tr. in 30 · PDF tr. 34",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 34 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Di Linh (Djiring)",
+   "nam": "1920",
+   "trich_goc": "Djiring (1000m), est à 20 kilomètres du col de Datroum et à 78 km. de Dalat.",
+   "dien_giai": "Di Linh cao 1.000 m, cách Đà Lạt 78 km; có toà đại lý hành chính thuộc Đà Lạt, bưu điện – điện báo, nhà nghỉ 5 phòng có đồ đạc (bản tiếng Anh ghi 4 phòng).",
+   "trang": "tr. in 31 · PDF tr. 35",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 35 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Thác Bobla (Di Linh)",
+   "nam": "1920",
+   "trich_goc": "La Cascade de Bobla (32m de hauteur) est à 7 km. 500 de Djiring",
+   "dien_giai": "Thác Bobla cao 32 m, cách Di Linh 7,5 km, đường tốt.",
+   "trang": "tr. in 31 · PDF tr. 35",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 35 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Thác Pongour",
+   "nam": "1920",
+   "trich_goc": "Ce bief forme un immense lac de plus de deux kilomètres de",
+   "dien_giai": "Đường xe 12 km rồi 1 km đường mòn dẫn tới thác Pongour (sách: 'cao nhất vùng'); khúc sông trên thác thành mặt nước dài hơn 2 km, rộng ít nhất 400 m; sách ghi ngưỡng thác cao 80–100 m.",
+   "trang": "tr. in 32 · PDF tr. 36",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 36 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "vừa (số 80–100 m có lẽ phóng đại)"
+  },
+  {
+   "noi": "Thác Gougah và thác Liên Khương",
+   "nam": "1920",
+   "trich_goc": "un poteau indicateur et un arrêt de l'auto permettent d'admirer ces deux sites merveilleux.",
+   "dien_giai": "Trên đường Di Linh – Đà Lạt, sông Đa Nhim có hai thác Lien Gou-Gah (Gougah) và Lien Khan (Liên Khương); có cột chỉ đường và xe ô tô dừng lại cho khách ngắm.",
+   "trang": "tr. in 34 · PDF tr. 38",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 38 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Phi Nôm, K'Long (Đức Trọng)",
+   "nam": "1920",
+   "trich_goc": "Les villages de Fimnon (130 km.) et de Klong (135 km.) au milieu de vastes rizières",
+   "dien_giai": "Làng Phi Nôm (cây số 130) và K'Long (cây số 135) giữa đồng lúa rộng. Ở Phi Nôm đường tách: phải đi Dran – Krông Pha, trái theo thung lũng suối Đạ Tam lên Đà Lạt.",
+   "trang": "tr. in 34 · PDF tr. 38",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 38 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Thác Prenn – đường Prenn cũ",
+   "nam": "1920",
+   "trich_goc": "permettent de franchir les 12 km. de Prenn à Dalat.",
+   "dien_giai": "Từ Prenn (thác Đạ Tam nằm 100 m dưới mặt đường) đường lượn qua lại hai bên suối, leo 12 km trong rừng thông, đèo nối đèo, rồi mới lên tới Đà Lạt.",
+   "trang": "tr. in 34 · PDF tr. 38",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 38 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đà Lạt (nhìn lần đầu khi lên tới)",
+   "nam": "1920",
+   "trich_goc": "Les blanches villas, aux toits rutilants, décorées de jardins, émaillent le désert de verdure du vaste plateau.",
+   "dien_giai": "Lên khỏi dốc Prenn, cây rừng mở ra: biệt thự trắng mái đỏ, có vườn, rải trên cao nguyên xanh; nhìn thấy rõ nhất là khách sạn lớn trên gò cuối, quanh có mấy nhà nhỏ.",
+   "trang": "tr. in 34 · PDF tr. 38",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 38 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đường lên Đà Lạt (ngả Krông Pha)",
+   "nam": "1920",
+   "trich_goc": "Avec le train de nuit, arrivée à Krongpha à 8 h. 45 ; à Dalat, à midi.",
+   "dien_giai": "Đi ngả Tháp Chàm: tàu đêm tới Krông Pha 8 giờ 45, rồi ô tô tới Đà Lạt lúc trưa.",
+   "trang": "tr. in 35 · PDF tr. 39",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 39 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Tháp Chàm (ga)",
+   "nam": "1920",
+   "trich_goc": "Tour-Cham, est un village créé par les besoins de la station de chemin de fer, à 6 km. de Phanrang",
+   "dien_giai": "Tháp Chàm là làng mọc lên nhờ nhà ga, cách Phan Rang 6 km; cách ga 1,5 km có ba tháp Po Klong Garai còn được dân Chăm quanh đó dâng cúng.",
+   "trang": "tr. in 35 · PDF tr. 39",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 39 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đường sắt Lang Biang (đoạn Tháp Chàm – Krông Pha)",
+   "nam": "1920",
+   "trich_goc": "Cette amorce de 41 km. doit être prolongée jusqu'à Dalat aussitôt que possible.",
+   "dien_giai": "Đường sắt Lang Biang bắt đầu ở Tháp Chàm, ngược sông Cái qua Ba Lạch tới suối Krông Pha: đoạn đầu dài 41 km, sẽ nối tiếp lên Đà Lạt 'càng sớm càng tốt'.",
+   "trang": "tr. in 37 · PDF tr. 41",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 41 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc (khớp ec_duong_sat: đoạn đầu xong 7/1914)"
+  },
+  {
+   "noi": "Đèo Ngoạn Mục (Bellevue)",
+   "nam": "1920",
+   "trich_goc": "gravir les 700m d'altitude de Krongpha à Bellevue sur une longueur de 23 km. seulement.",
+   "dien_giai": "Đường Krông Pha – Bellevue leo 700 m chỉ trong 23 km, khúc quanh chóng mặt; cảnh Bellevue là một trong những cảnh đẹp nhất: đồng Phan Rang như biển xanh dưới chân vách núi.",
+   "trang": "tr. in 37 · PDF tr. 41",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 41 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Xóm 'la Mare aux Biches' (gần Đơn Dương)",
+   "nam": "1920",
+   "trich_goc": "dont le plus important est dénommé « la Mare aux Biches ».",
+   "dien_giai": "Từ Bellevue 6 km đường qua thung lũng xanh sang lưu vực Đa Nhim, qua mấy cụm nhà, lớn nhất gọi là 'la Mare aux Biches' (Vũng Nai).",
+   "trang": "tr. in 38 · PDF tr. 42",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 42 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "vừa (chưa rõ chỗ nay)"
+  },
+  {
+   "noi": "Dran (Đơn Dương)",
+   "nam": "1920",
+   "trich_goc": "On y a groupé un bureau de poste et télégraphe, un poste de milice et un bungalow à quatre pièces",
+   "dien_giai": "Đồn Dran cao 1.030 m trên mỏm đồi nhìn xuống đồng Đa Nhim (sách đoán là đáy một hồ xưa); có bưu điện – điện báo, đồn lính khố xanh, nhà nghỉ 4 phòng; làng Dran của người Thượng nằm bên phải đường.",
+   "trang": "tr. in 38 · PDF tr. 42",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 42 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đường Krông Pha – Dran – Phi Nôm – Đà Lạt",
+   "nam": "1920",
+   "trich_goc": "Elle est sillonnée de camions automobiles transportant les marchandises lourdes de Krongpha à Dalat.",
+   "dien_giai": "Ngả Krông Pha – Dran – Phi Nôm là đường chính, xe tải chở hàng nặng từ Krông Pha lên Đà Lạt chạy liên tục.",
+   "trang": "tr. in 38 · PDF tr. 42",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 42 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc (khớp ec_xe_cong_scal 1923–1924)"
+  },
+  {
+   "noi": "Đường Arbre Broyé (Dran – Đà Lạt)",
+   "nam": "1920",
+   "trich_goc": "La route de « l'Arbre Broyé » est l'ancien sentier muletier de Dalat élargi ; elle n'a que 33 km: de Dran à Dalat au lieu de 45",
+   "dien_giai": "Đường qua đèo 'Arbre Broyé' là đường mòn la ngựa cũ mở rộng: Dran – Đà Lạt chỉ 33 km thay vì 45 km qua Phi Nôm; dùng cho xe bò, người cưỡi ngựa, người Thượng đi bộ; chạy trên dãy sống đồi 1.500 m phủ thông.",
+   "trang": "tr. in 38 · PDF tr. 42",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 42 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đà Lạt (xây từ 1916)",
+   "nam": "1916–1920",
+   "trich_goc": "les constructions poussées activement depuis 1916 ont réalisé le véritable",
+   "dien_giai": "Dù Thế chiến cản trở chuyên chở, từ năm 1916 nhà cửa được xây gấp; sách kể Đà Lạt đã có khách sạn sang, nước uống, đèn điện, sân chơi.",
+   "trang": "tr. in 40 · PDF tr. 44",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 44 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "vừa — 'đèn điện' năm 1920 chưa có nguồn khác (máy phát cho phố có từ 1923–1925); có thể chỉ là máy riêng của khách sạn"
+  },
+  {
+   "noi": "Hồ Xuân Hương (hồ đầu tiên)",
+   "nam": "1920",
+   "trich_goc": "LE LAC DE DALAT",
+   "dien_giai": "Ảnh chú thích 'Hồ Đà Lạt' (người chụp ký M. C.): mặt hồ còn trơ thân cây chết đứng trong nước, bờ cỏ lau — cho thấy năm 1920 hồ chặn suối Cam Ly đã có.",
+   "trang": "tr. in 40 · PDF tr. 44",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 44 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc (ảnh in trong sách 1920; năm chụp không ghi)"
+  },
+  {
+   "noi": "Đà Lạt (mùa nên lên)",
+   "nam": "1920",
+   "trich_goc": "La saison sèche, de décembre à avril est plus agréable pour le touriste et le chasseur",
+   "dien_giai": "Mùa khô tháng 12 – tháng 4 hợp với khách du lịch, đi săn; tháng 4 – tháng 8 hợp người cần nghỉ dưỡng vì nhiệt độ ít chênh. Mùa nghỉ trên này đông khách, khó kiếm phòng, phải đánh điện giữ trước.",
+   "trang": "tr. in 41 · PDF tr. 45",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 45 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Khách sạn Langbian Palace và khách sạn gỗ",
+   "nam": "1920",
+   "trich_goc": "Le grand hôtel, tout neuf, répond aux exigences du confort moderne, mais à des prix forcément très élevés. L'ancien hôtel en bois, très modeste à côté de son luxueux cadet",
+   "dien_giai": "Sách nói Đà Lạt có hai khách sạn: khách sạn lớn 'mới tinh', đủ tiện nghi mà đắt; và khách sạn gỗ cũ khiêm tốn, phòng đủ dùng, bữa ăn ngon (bỏ giá tiền).",
+   "trang": "tr. in 42 · PDF tr. 46",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 46 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "vừa — báo 1920–1921 cho thấy Palace còn đang hoàn tất, khánh thành cuối mùa 1921 (soat_nam_lech.md); sách cổ động có thể tả trước"
+  },
+  {
+   "noi": "Trạm y tế Đà Lạt",
+   "nam": "1920",
+   "trich_goc": "un docteur émérite attaché à la station, donne les soins appropriés.",
+   "dien_giai": "Có một bác sĩ giỏi làm việc riêng cho trạm nghỉ mát.",
+   "trang": "tr. in 42 · PDF tr. 46",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 46 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Khách sạn gỗ cũ (có lẽ khách sạn Desanti — sách không ghi tên)",
+   "nam": "1920",
+   "trich_goc": "L' HOTEL EN BOIS ET SES JARDINS",
+   "dien_giai": "Ảnh 'Khách sạn gỗ và vườn': dãy nhà gỗ một tầng có hiên, trước sân hai em bé mặc đồ trắng.",
+   "trang": "tr. in 43 · PDF tr. 47",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 47 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc (ảnh)"
+  },
+  {
+   "noi": "Đà Lạt (tỉnh lỵ, hai bờ Cam Ly)",
+   "nam": "1920",
+   "trich_goc": "Dalat, chef-lieu de la nouvelle province du Lang-Bian, est bâti sur les deux rives de la rivière Camly.",
+   "dien_giai": "Đà Lạt là tỉnh lỵ tỉnh Lang Biang mới lập, dựng trên hai bờ suối Cam Ly.",
+   "trang": "tr. in 44 · PDF tr. 48",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 48 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Bưu điện và các sở ở Đà Lạt",
+   "nam": "1920",
+   "trich_goc": "Un bureau de poste et télégraphe, ouvert au service des colis postaux, un poste de milice, un cantonnement forestier",
+   "dien_giai": "Đà Lạt có bưu điện – điện báo nhận cả bưu kiện, đồn lính, hạt kiểm lâm, sở Công chánh, sở Y tế, biệt thự của nhiều người Pháp và chỗ của các nhà thầu.",
+   "trang": "tr. in 44 · PDF tr. 48",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 48 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc (khớp thư Outrey 4/1920: bưu điện chưa có nhà riêng)"
+  },
+  {
+   "noi": "Xóm Việt bên suối Cam Ly",
+   "nam": "1920",
+   "trich_goc": "Le village annamite, adossé en bordure du Camly s'accroît rapidement ; il est parsemé de jardins potagers luxuriants, entourés de rosiers",
+   "dien_giai": "Xóm người Việt dựa bờ suối Cam Ly lớn nhanh, xen nhiều vườn rau tốt bao quanh bằng hàng rào hoa hồng (sách chê rau còn ít).",
+   "trang": "tr. in 44 · PDF tr. 48",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 48 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc (khớp báo 1923: rào hoa hồng)"
+  },
+  {
+   "noi": "Sân quần vợt, golf",
+   "nam": "1920",
+   "trich_goc": "Des « court » de tennis et de golf attendent les amateurs.",
+   "dien_giai": "Đã có sân quần vợt và golf chờ người chơi.",
+   "trang": "tr. in 44 · PDF tr. 48",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 48 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chưa chắc — sân golf Đồi Cù có từ khoảng 1930 (data/chuyen/ho-xuan-huong.json); 'golf' 1920 chưa có nguồn khác; bản đồ tr. PDF 89 chỉ ghi 'tennis'"
+  },
+  {
+   "noi": "Nhà nghỉ Banque Industrielle de Chine",
+   "nam": "1920",
+   "trich_goc": "le châlet de la Banque Industrielle de Chine, à 4 km. de l'hôtel",
+   "dien_giai": "Nhà nghỉ của ngân hàng Banque Industrielle de Chine cách khách sạn 4 km; nhà của các hội tư, đẹp nhất là nhà các giáo sĩ Viễn Đông.",
+   "trang": "tr. in 44 · PDF tr. 48",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 48 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "vừa (đồ án 1923 nói ga đặt 'dưới nhà Banque Industrielle', phía đông)"
+  },
+  {
+   "noi": "Nhà nghỉ các giáo sĩ Viễn Đông",
+   "nam": "1920",
+   "trich_goc": "CHALET DES MISSIONS D'EXTRÈME-ORIENT",
+   "dien_giai": "Ảnh nhà nghỉ của các Hội Truyền giáo Viễn Đông: nhà gỗ mái dốc giữa rừng thông. Trên bản đồ tr. PDF 89 ghi 'Mission' phía nam suối Cam Ly, gần 'Chalets'.",
+   "trang": "tr. in 45 · PDF tr. 49",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 49 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "vừa (chỗ nay chưa xác định)"
+  },
+  {
+   "noi": "Đà Lạt (đang xây)",
+   "nam": "1920",
+   "trich_goc": "Des parcs, des collèges et de beaux bâtiments administratifs s'y édifient rapidement",
+   "dien_giai": "Công viên, trường học, công sở đang mọc nhanh; xe tải lên dễ nhờ đường Dran.",
+   "trang": "tr. in 45 · PDF tr. 49",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 49 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "vừa (lời cổ động; trường Petit Lycée mãi 1927 mới mở)"
+  },
+  {
+   "noi": "Đường mòn kiểm lâm quanh Đà Lạt",
+   "nam": "1920",
+   "trich_goc": "Le service forestier de Dalat, dirigé par un agent très actif et très pratique, a aménagé des sentiers cavaliers",
+   "dien_giai": "Hạt kiểm lâm Đà Lạt mở đường mòn cho người cưỡi ngựa tới các thắng cảnh gần, dựng chòi nghỉ, nhà mát để đi chơi, ăn ngoài trời; có bản đồ in kèm (PDF 89).",
+   "trang": "tr. in 45 · PDF tr. 49",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 49 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đường vòng số 1, số 2",
+   "nam": "1920",
+   "trich_goc": "le chemin circulaire n° 1, le plus court, (3 km. aller et retour de l'hôtel), qui s'embranche à gauche de la route de la cascade",
+   "dien_giai": "Đường vòng số 1 dài 3 km đi về từ khách sạn, rẽ trái đường ra thác; đường số 2 chừng 7 km, có 2 chòi nghỉ và một chòi 'robinson' nhỏ dựng trên thân một cây thông lớn, về ngang thác Cam Ly.",
+   "trang": "tr. in 45 · PDF tr. 49",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 49 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Trường đua ngựa cũ gần thác Cam Ly",
+   "nam": "1920",
+   "trich_goc": "traverse le Champ de Courses des pro-",
+   "dien_giai": "Câu in tiếp sau ảnh: 'jets du temps jadis'. Đường vòng số 3 (chừng 11 km) cũng qua thác Cam Ly, băng qua khu 'trường đua của các dự án ngày xưa' (bản đồ PDF 89 ghi 'Champ de courses' ở phía tây thác), qua rừng có hai nhà mát.",
+   "trang": "tr. in 46 · PDF tr. 50",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 50 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "vừa (chưa rõ trường đua có chạy thật không)"
+  },
+  {
+   "noi": "Vòng Tour d'Inspection",
+   "nam": "1920",
+   "trich_goc": "Le \" Tour d'Inspection » de Dalat, constitué par la route de Dankia, la route de chasse",
+   "dien_giai": "'Vòng thanh tra' gồm đường Đankia, đường săn và một đoạn sẽ làm nối sang đường Dran — một vòng dạo bằng xe.",
+   "trang": "tr. in 47 · PDF tr. 51",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 51 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "vừa (đoạn nối còn dự định)"
+  },
+  {
+   "noi": "Thác Cam Ly",
+   "nam": "1920",
+   "trich_goc": "Cette chute, dans un cadre très romantique, forme un petit lac, qu'un kiosque placé très à propos permet d'admirer inlassablement.",
+   "dien_giai": "Thác gần nhất là thác Cam Ly ('thác nhỏ'), cách khách sạn 3,3 km theo con đường rợp thông; thác đổ tạo một vũng nước nhỏ, có nhà mát để ngồi ngắm.",
+   "trang": "tr. in 47 · PDF tr. 51",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 51 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Thác Prenn",
+   "nam": "1920",
+   "trich_goc": "Vient ensuite la CASCADE DE PRENN, au km. 165, à 12 km. environ de Dalat, sur la route de Djiring.",
+   "dien_giai": "Thác Prenn ở cây số 165 đường Di Linh, cách Đà Lạt chừng 12 km; suối Đạ Tam nhảy qua ngưỡng đá chừng 10 m xuống vực sâu; có lối mòn từ đường xuống chân thác và đường ngựa từ Đà Lạt.",
+   "trang": "tr. in 47 · PDF tr. 51",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 51 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Thác Ankroët",
+   "nam": "1920",
+   "trich_goc": "par le Donaï ou Dadeung, à 5 km. en aval de Dankia.",
+   "dien_giai": "Thác Ankroët trên sông Đồng Nai (Đạ Dâng), cách Đankia 5 km về hạ lưu; theo đường Đankia tổng cộng 17 km từ Đà Lạt, đường mòn 13 km (bản tiếng Anh ghi 7 km và 19 km).",
+   "trang": "tr. in 47 · PDF tr. 51",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 51 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "vừa (hai bản Pháp – Anh lệch số; Eberhardt 1914 ghi 16 km)"
+  },
+  {
+   "noi": "Thác Ankroët (đường xuống)",
+   "nam": "1920",
+   "trich_goc": "Pour descendre au pied de la cascade, prendre à droite après avoir franchi le 1er bac",
+   "dien_giai": "Từ Đankia đi bộ hoặc xe kéo; trên bờ trái có nhà mát nhìn xuống thác; muốn xuống chân thác phải qua hai bến đò. Lan rừng đẹp quanh hẻm.",
+   "trang": "tr. in 48 · PDF tr. 52",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 52 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đankia (trạm nông nghiệp)",
+   "nam": "1920",
+   "trich_goc": "où l'on voulut jadis édifier le sanatorium et où l'on créa une florissante station agricole.",
+   "dien_giai": "Đankia cách Đà Lạt 12 km về phía tây, cao 1.450 m, nơi ngày trước định dựng khu nghỉ dưỡng; nay là trạm nông nghiệp.",
+   "trang": "tr. in 48 · PDF tr. 52",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 52 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc (khớp xua7-dankia-hay-da-lat)"
+  },
+  {
+   "noi": "Đankia (bò, cừu, sữa)",
+   "nam": "1920",
+   "trich_goc": "dès légumes frais de toutes sortes, du lait, du beurre et du fromage sont transportés à Dalat",
+   "dien_giai": "Trạm nuôi nhiều bò, cừu giống tốt; rau tươi, sữa, bơ, phô mai chở về Đà Lạt đủ cho khách sạn và dân phố.",
+   "trang": "tr. in 48 · PDF tr. 52",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 52 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc (OCR 'dès' = des)"
+  },
+  {
+   "noi": "Làng B'neur dite và B'neur dung (người Lạch)",
+   "nam": "1920",
+   "trich_goc": "B'neur dite et B'neur dung. Les habitants appartiennent à la tribu des Lat",
+   "dien_giai": "Giữa Đà Lạt và Đankia có hai làng người Lạch (sách: bộ tộc Lát) trên sườn đồi: B'neur dite và B'neur dung. Tên gần với Bnơh và Bon Đưng ở chân núi Lang Biang ngày nay (Nhân Dân 22/9/2025) — có lẽ cùng làng.",
+   "trang": "tr. in 49 · PDF tr. 53",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 53 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "vừa (tên làng chắc; khớp với làng nay là suy đoán)"
+  },
+  {
+   "noi": "Làng người Lạch (nhà, nghĩa địa)",
+   "nam": "1920",
+   "trich_goc": "Les cimetières des villages ombragés d'arbres couronnent de verdure sombre les sommets des mamelons environnants.",
+   "dien_giai": "Quanh nhà tranh có cột gỗ chạm treo vật cúng; nghĩa địa của làng có cây che bóng, nằm trên đỉnh các gò quanh làng.",
+   "trang": "tr. in 49 · PDF tr. 53",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 53 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đường lên đỉnh Lang Biang",
+   "nam": "1920",
+   "trich_goc": "le mieux est d'aller en auto jusqu'au début du chemin des pics (10 km. 500 sur la route de Dalat à Dankia)",
+   "dien_giai": "Đi ô tô tới đầu 'đường lên đỉnh' ở cây số 10,5 đường Đà Lạt – Đankia; cưỡi ngựa theo đường mòn kiểm lâm tới chòi thứ hai (chừng 1 tiếng rưỡi), rồi leo bộ dốc gắt chừng 45 phút lên mỏm thứ nhất.",
+   "trang": "tr. in 49 · PDF tr. 53",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 53 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đỉnh thứ ba Lang Biang",
+   "nam": "1920",
+   "trich_goc": "celui-ci est un véritable cône volcanique en démolition, il a 2200m d'altitude",
+   "dien_giai": "Theo sống núi nửa giờ là tới đỉnh thứ hai, thứ ba; đỉnh thứ ba là hình nón núi lửa đã mòn, cao 2.200 m, nhìn bao quát về phía Đà Lạt.",
+   "trang": "tr. in 50 · PDF tr. 54",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 54 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "vừa (độ cao theo sách)"
+  },
+  {
+   "noi": "Đỉnh thứ tư, thứ năm Lang Biang",
+   "nam": "1920",
+   "trich_goc": "La difficulté s'accroit de l'absence de sentier, dans une forêt vierge impénétrable et respectée des Mois depuis de nombreuses décades.",
+   "dien_giai": "Hai đỉnh thứ tư, thứ năm cao nhất, phủ rừng già không lối mòn, rừng được người Lạch kiêng giữ mấy chục năm; leo chừng hai tiếng. Đỉnh hẹp, chừng 30 × 15 m.",
+   "trang": "tr. in 51 · PDF tr. 55",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 55 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đỉnh Lang Biang (cây xứ lạnh)",
+   "nam": "1920",
+   "trich_goc": "rhododendron des Alpes",
+   "dien_giai": "Trên đỉnh có chim hiếm và cây xứ lạnh như đỗ quyên (rhododendron).",
+   "trang": "tr. in 52 · PDF tr. 56",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 56 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đường Đà Lạt – Ban Mê Thuột (dự định)",
+   "nam": "1920",
+   "trich_goc": "se trouve le poste de Banméthuot, qu'une route projetée joindra à Dalat.",
+   "dien_giai": "Từ Đankia vòng qua chân Lang Biang đi ba ngày tới hồ Lắk (Taklak; sách giải thích 'Darlac' là đọc trại tên hồ); xa về phía tây là Ban Mê Thuột, có dự định làm đường nối với Đà Lạt.",
+   "trang": "tr. in 53 · PDF tr. 57",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 57 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Cao nguyên Di Linh (vùng săn)",
+   "nam": "1920",
+   "trich_goc": "Le plateau de Djiring pourrait, sans exagération",
+   "dien_giai": "Các cao nguyên Di Linh – Dran, Cagne, Lang Biang là vùng săn dễ tới; cao nguyên Di Linh cao chừng 1.000 m, rộng 200 km², được gọi là 'thiên đường của người đi săn'.",
+   "trang": "tr. in 55 · PDF tr. 59",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 59 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Ông Millet (kiểm lâm, đồng tác giả)",
+   "nam": "1920",
+   "trich_goc": "extraits d'un ouvrage de M. le Garde Général des Forêts Millet",
+   "dien_giai": "Hình vẽ sừng thú trong sách lấy từ một công trình của ông Millet, chức Garde général des Forêts (kiểm lâm) — chính là đồng tác giả F. Millet.",
+   "trang": "tr. in 60 · PDF tr. 64",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 64 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc (khớp BAVH: kiểm lâm Millet ở Đà Lạt)"
+  },
+  {
+   "noi": "Cao nguyên Lang Biang (mùa đốt đồi)",
+   "nam": "1920",
+   "trich_goc": "il pleut très peu et les feux de brousse ont rendu à peu près partout le terrain facile",
+   "dien_giai": "Tháng 2 – tháng 5 trời ít mưa, đồi cỏ đã bị đốt nên dễ đi, dễ nhìn; tháng 10 mưa nhiều, suối tràn.",
+   "trang": "tr. in 61 · PDF tr. 65",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 65 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Người Lạch, người Cơ Ho (tiếng nói)",
+   "nam": "1920",
+   "trich_goc": "car presque tous les Moïs comprennent la langue annamite.",
+   "dien_giai": "Sách ghi gần như mọi người Thượng ở Lang Biang hiểu tiếng Việt. (Sách dùng chữ miệt thị 'Moï'.)",
+   "trang": "tr. in 65 · PDF tr. 69",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 69 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "'Ga' Đà Lạt năm 1920",
+   "nam": "1920",
+   "trich_goc": "On expédie toujours en gare de Dalat",
+   "dien_giai": "Đồ gửi lên Đà Lạt phải ghi tới 'gare de Dalat' — năm 1920 đường sắt mới tới Krông Pha, nên 'ga' ở đây có lẽ là trạm của xe công S.C.A.L., không phải ga xe lửa (ga xe lửa khánh thành 11/1938).",
+   "trang": "tr. in 74 · PDF tr. 78",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 78 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "vừa (suy ra)"
+  }
+ ]
+}

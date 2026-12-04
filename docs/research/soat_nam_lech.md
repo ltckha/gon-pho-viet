@@ -92,3 +92,20 @@ Một phiên khác mở bằng **trình duyệt thật** kho báo Thư viện Qu
 - https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19350921.2.1 · https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370706.2.13 · https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19340820.2.39.5 · https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfY19370410.2.16.1 · https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WMUH19420706.2.10 · https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19380426.2.18 · https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Qik20000102.2.16
 - https://gallica.bnf.fr/ark:/12148/bpt6k61394221 · https://gallica.bnf.fr/ark:/12148/bpt6k7400284r · https://gallica.bnf.fr/ark:/12148/bpt6k7401789v · https://gallica.bnf.fr/ark:/12148/bpt6k5462509p · https://gallica.bnf.fr/ark:/12148/bpt6k6139426p
 - https://thuvienphapluat.vn/van-ban/Xay-dung-Do-thi/Quyet-dinh-158-1999-QD-TTg-cong-nhan-Da-Lat-la-do-thi-loai-II/45502/noi-dung.aspx (máy phiên này: trang kiểm tra trình duyệt)
+
+## Soát lần 4 — sách Bouvard & Millet 1920 (04/12/2026)
+
+Nguồn: `docs/research/tu_lieu_xua/bouvard_millet_1920.json` (PDF Gallica anh Kha tải 04/12; trích "Bouvard & Millet 1920, tr. PDF N (Gallica, bản anh Kha tải 04/12/2026)"). Sách cổ động du lịch in năm 1920, nhiều câu tả trước → yếu hơn báo đương thời.
+
+| Chỗ | Kho đang ghi | Sách 1920 ghi | Kết luận | Sửa |
+|---|---|---|---|---|
+| Hồ Xuân Hương có từ khi nào | `data/chuyen/ho-xuan-huong.json`: mốc 1919 (Wikipedia), ghi chú "báo xưa chưa có tin 1919"; chuyện `xua3-ho-xuan-huong-ai-nghi-ra-ho`: Cunhac – Labbé 1919 / O'Neill 1920 | Ảnh "LE LAC DE DALAT" (PDF 44), mặt hồ còn trơ thân cây chết | Hồ có chậm nhất năm 1920; chưa phân xử được ai nghĩ ra | Thêm câu vào `ghi_chu` mốc 1919 (`data/chuyen/ho-xuan-huong.json`) và một dòng `nguon_du_kien` cho `xua3-ho-xuan-huong-ai-nghi-ra-ho` (lời kể giữ nguyên) |
+| Langbian Palace | Khánh thành cuối mùa 1921, mở lại 1/2/1923 (bảng trên) | "Le grand hôtel, tout neuf … prix forcément très élevés" (PDF 46), ảnh đi đường thấy "le superbe hôtel" (PDF 38–39) | Sách cổ động tả trước; báo 7/1920 và 2/1921 còn nói khách sạn đang hoàn tất → giữ 1921 | Không sửa |
+| Đèn điện | Chuyện `xua-den-dien-cot-go`: năm 1925 điện mới thắp khu người Âu; bảng nước – điện: động cơ nổ 1923 | "l'eau potable, la lumière électrique, des terrains de jeux" (PDF 45) | Có thể là máy riêng của khách sạn; chuyện không nói "năm đầu có điện" nên không chọi | Không sửa |
+| Sân golf | Đồi Cù: sân golf có khoảng 1930 | "Des « court » de tennis et de golf attendent les amateurs" (PDF 48); bản đồ PDF 89 chỉ ghi "tennis" | Một nguồn, chỗ không rõ — không đổi mốc | Không sửa |
+| Yersin | 21/6/1893 | "M. le Docteur Yersin, en 1897" (PDF 18) | Sách sai | Ghi vào README "Điểm cần cẩn thận" |
+| Độ cao Lang Biang | Đỉnh Bà 2.167 m | "2200 et 2400m" (PDF 13), đỉnh 4–5 "2400m" (PDF 55, bản Anh in 2.200 m) | Sách phóng đại | Không dùng 2.400 m |
+| Ngả Di Linh | Chuyện `xua-duong-phan-thiet-di-linh`: giữa thập niên 1910 mất ~1,5 ngày (EFEO) | Tàu đêm 22 giờ → Ma Lâm 4 giờ → trưa tới Đà Lạt (PDF 27) | Khác thời điểm, không chọi | Không sửa; thêm chuyện `xua9-ngu-tau-dem-trua-toi-da-lat` |
+| Thác Ankroët | Eberhardt 1914: 16 km | Bản Pháp: 5 km dưới Đankia, 17 km đường xe; bản Anh: 7 km, 19 km (PDF 51) | Lệch nhỏ, chỉ ghi trong `do_chac` | Không sửa |
+| "Gare de Dalat" | Ga xe lửa khánh thành 11/1938 | "On expédie toujours en gare de Dalat" (PDF 78) | Năm 1920 tàu mới tới Krông Pha → "gare" là trạm xe công S.C.A.L. (suy ra) | Không sửa |
+| Ảnh thác Cam Ly | Chuyện `thac-cam-ly`: "có ảnh chụp con thác từ khoảng năm 1925" | Ảnh "La petite cascade formée par le Camly" in năm 1920 (PDF 51) | Câu chuyện không sai (không nói "sớm nhất") | Không sửa |

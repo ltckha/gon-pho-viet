@@ -1,0 +1,71 @@
+{
+ "slug": "xua9-ngu-tau-dem-trua-toi-da-lat",
+ "ten": "Đường lên Đà Lạt xưa qua Phan Thiết – Di Linh",
+ "ten_cu": null,
+ "ten_noi": "Đường lên Đà Lạt xưa qua Phan Thiết – Di Linh",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt thời Pháp",
+ "tieu_de": "Ngủ trên tàu, trưa tới Đà Lạt",
+ "cau_mo": "Ngả Di Linh lên Đà Lạt bây giờ là quốc lộ 20. Hơn trăm năm trước, đi ngả này phải đổi từ tàu sang xe lúc trời còn tối.",
+ "bai_ke": "Bà con mình ơi, ngả Di Linh lên Đà Lạt bây giờ là quốc lộ 20. Hơn trăm năm trước, đi ngả này chưa tới một ngày, mà phải đổi từ tàu sang xe lúc trời còn tối.\n\nCuốn sách hướng dẫn du lịch Đà Lạt in năm 1920 dặn khách thế này. Khoảng mười giờ tối, lên tàu đêm ở Sài Gòn, có giường nằm. Bốn giờ sáng tới Ma Lâm, một làng nhỏ gần Phan Thiết, chỗ đường sắt gặp đường lên núi. Ở đó có nhà xe của xe công Lang Biang, người Pháp gọi tắt là S.C.A.L. Xe chạy, khoảng trưa là tới Đà Lạt.\n\nDọc đường, sách chỉ cho khách từng chỗ. Qua mấy con đèo, rừng thông bắt đầu hiện ra. Tới đèo Datroum, nếu xuống xe leo lên cái gò bên trái thì thấy các đỉnh Lang Biang xa xa. Di Linh cách Đà Lạt bảy mươi tám cây số, có bưu điện và nhà nghỉ cho khách. Qua khỏi Di Linh, sông Đa Nhim đổ thành hai thác mà giờ mình gọi là Gougah và Liên Khương. Sách ghi có cột chỉ đường, xe dừng lại cho khách ngắm.\n\nQua mấy làng giữa đồng lúa ở Phi Nôm, K'Long, xe theo suối Đạ Tam leo dốc từ Prenn, mười hai cây số quanh co trong rừng thông. Rồi cây rừng mở ra: biệt thự trắng mái đỏ rải trên cao nguyên, và một khách sạn lớn trên đồi.\n\nSách còn hẹn: chừng hai năm nữa sẽ đi ô tô thẳng từ Sài Gòn lên được, dài ba trăm sáu chục cây số.\n\nVậy đó bà con. Hơn trăm năm trước, lên Đà Lạt là ngủ một đêm trên tàu, sáng sớm đổi xe, trưa thấy mái nhà đỏ trên đồi thông.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Tàu đêm có giường nằm rời Sài Gòn ~22 giờ, ô tô rời Ma Lâm (Malam) 4 giờ, tới Đà Lạt ~trưa; Ma Lâm cách Phan Thiết 17 km, có nhà nghỉ 2 phòng và nhà xe S.C.A.L. [Bouvard & Millet 1920, PDF 27, 29, 31] — một nguồn → kể 'sách dặn'",
+   "nguon": [
+    "Bouvard & Millet 1920, tr. PDF 27 (Gallica, bản anh Kha tải 04/12/2026)",
+    "Bouvard & Millet 1920, tr. PDF 31 (Gallica, bản anh Kha tải 04/12/2026)"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "S.C.A.L. = Service de correspondance automobile pour le Lang-Bian [Bouvard & Millet 1920, PDF 27–28]; dịch vụ xe công nối đường sắt với Lang Biang lập 1916, đóng 1926 [entreprises-coloniales.fr, Service des correspondances automobiles du Langbian, PDF tr. 1–2]",
+   "nguon": [
+    "Bouvard & Millet 1920, tr. PDF 28 (Gallica, bản anh Kha tải 04/12/2026)",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Service_correspondances_automobiles_Langbian.pdf#page=1"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Đèo Haloum 1.030 m, thông bắt đầu; đèo Datroum 1.230 m, từ trạm trên gò bên trái thấy các đỉnh Lang Biang; Di Linh cách Đà Lạt 78 km, có bưu điện – điện báo, nhà nghỉ [Bouvard & Millet 1920, PDF 33–35]",
+   "nguon": [
+    "Bouvard & Millet 1920, tr. PDF 34 (Gallica, bản anh Kha tải 04/12/2026)",
+    "Bouvard & Millet 1920, tr. PDF 35 (Gallica, bản anh Kha tải 04/12/2026)"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Hai thác Lien Gou-Gah và Lien Khan trên sông Đa Nhim, có cột chỉ đường và xe dừng cho khách ngắm [Bouvard & Millet 1920, PDF 38]; đường dọc thác Đa Nhim [Eberhardt 1914, tr. 32]; thác Gougah sát đường [Glimpses 1938, tr. 38]",
+   "nguon": [
+    "Bouvard & Millet 1920, tr. PDF 38 (Gallica, bản anh Kha tải 04/12/2026)",
+    "https://archive.org/details/guidedelannam00eber",
+    "https://archive.org/details/ldpd_6345193_000"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Phi Nôm (cây số 130), K'Long (135) giữa ruộng lúa; theo thung lũng Đạ Tam, leo từ Prenn 12 km tới Đà Lạt; tới nơi thấy biệt thự trắng mái đỏ có vườn và khách sạn lớn trên gò [Bouvard & Millet 1920, PDF 38–39]; ngược suối Prenn rồi theo sống đồi trong rừng thông [Eberhardt 1914, tr. 32]",
+   "nguon": [
+    "Bouvard & Millet 1920, tr. PDF 38 (Gallica, bản anh Kha tải 04/12/2026)",
+    "https://archive.org/details/guidedelannam00eber"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Từ 1922 dự kiến đi ô tô thẳng Sài Gòn – Đà Lạt, 360 km [Bouvard & Millet 1920, PDF 28]; đầu thập niên 1920 ô tô đã lên Đà Lạt qua Phan Thiết – Di Linh [Sarraut 1923, tr. 494]",
+   "nguon": [
+    "Bouvard & Millet 1920, tr. PDF 28 (Gallica, bản anh Kha tải 04/12/2026)",
+    "https://archive.org/details/lamiseenvaleurde00sarr"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Ngả Di Linh nay là quốc lộ 20 (năm 1938 là đường thuộc địa số 20) [Glimpses 1938, tr. 67]",
+   "nguon": [
+    "https://archive.org/details/ldpd_6345193_000"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false
+}

@@ -1,0 +1,58 @@
+{
+ "slug": "xua9-leo-lang-biang-1920",
+ "ten": "Núi Langbiang (Lạc Dương)",
+ "ten_cu": null,
+ "ten_noi": "Núi Langbiang (Lạc Dương)",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt thời Pháp",
+ "tieu_de": "Leo Lang Biang năm 1920",
+ "cau_mo": "Giờ khách leo Lang Biang theo đường mòn, mất vài tiếng. Hơn trăm năm trước người ta cũng leo, mà nửa đường đi bằng ngựa.",
+ "bai_ke": "Bà con mình ơi, giờ khách leo núi Lang Biang theo đường mòn, mất vài tiếng. Hơn trăm năm trước, người ta cũng leo, mà nửa đường đi bằng ngựa.\n\nCuốn sách hướng dẫn du lịch Đà Lạt in năm 1920 chỉ đường như vầy. Đi ô tô theo đường Đà Lạt – Đankia chừng mười cây số rưỡi, tới đầu đường lên đỉnh. Ngựa hoặc ghế khiêng phải cho dắt tới đó từ sáng sớm. Cưỡi ngựa theo đường mòn của kiểm lâm chừng một tiếng rưỡi tới cái chòi thứ hai, rồi leo bộ một đoạn dốc gắt chừng bốn mươi lăm phút. Theo sống núi thêm nửa giờ là tới đỉnh thứ ba, sách ghi cao chừng hai ngàn hai trăm mét. Từ đó nhìn về phía Đà Lạt, đồi xanh nhấp nhô như sóng.\n\nHai đỉnh cao nhất thì khó hơn nhiều: không có lối mòn, phải phát cây mà đi chừng hai tiếng. Sách kể rừng trên đó còn nguyên, vì người Thượng quanh vùng kính trọng các đỉnh núi, mấy chục năm không đốt rừng ở đó. Trên đỉnh có hoa đỗ quyên, thứ cây của xứ lạnh.\n\nDọc đường từ Đà Lạt ra Đankia, sách tả hai làng người Lạch trên sườn đồi, tên B'neur dite và B'neur dung. Quanh nhà tranh có những cây cột gỗ chạm. Nghĩa địa của làng nằm trên đỉnh các gò, có cây che bóng. Bây giờ dưới chân núi có các tổ dân phố Bnơh, Bon Đưng của bà con Cơ Ho. Nghe tên rất gần, có lẽ là cùng làng, nhưng tụi em chưa thấy tài liệu nào nói chắc.\n\nVậy đó bà con. Đường lên Lang Biang hơn trăm năm trước đi ngang làng người Lạch, và tới những cánh rừng mà chính người ở đây đã giữ.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Đi ô tô tới đầu 'chemin des pics' ở km 10,5 đường Đà Lạt – Đankia; ngựa hoặc ghế được dắt tới từ sáng sớm; cưỡi ngựa theo đường mòn kiểm lâm tới chòi thứ hai (~1 giờ 30), leo bộ ~45 phút lên mỏm thứ nhất; nửa giờ theo sống núi tới đỉnh 2, đỉnh 3 (2.200 m), nhìn về Đà Lạt như biển sóng xanh [Bouvard & Millet 1920, PDF 53–54] — một nguồn → kể 'sách chỉ đường'",
+   "nguon": [
+    "Bouvard & Millet 1920, tr. PDF 53 (Gallica, bản anh Kha tải 04/12/2026)",
+    "Bouvard & Millet 1920, tr. PDF 54 (Gallica, bản anh Kha tải 04/12/2026)"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Lang Biang cao 2.200 m [Eberhardt 1914, tr. 24]; nay đỉnh Bà đo 2.167 m; leo bộ 2–3 tiếng [vietnamtourism, mia]",
+   "nguon": [
+    "https://archive.org/details/guidedelannam00eber",
+    "https://www.vietnamtourism.com/vi/nui-lang-biang-gan-da-lat-truyen-thuyet-di-bo-hay-di-jeep",
+    "https://mia.vn/cam-nang-du-lich/kham-pha-dinh-langbiang-noc-nha-cua-da-lat-1326"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Đỉnh 4, 5 cao nhất, không lối mòn, rừng nguyên sinh 'respectée des Mois depuis de nombreuses décades', phát cây leo ~2 giờ; đỗ quyên (rhododendron) trên đỉnh [Bouvard & Millet 1920, PDF 55–56]; người Thượng kính trọng các đỉnh nên rừng trên sườn đỉnh không bị đốt [PDF 13] — một nguồn",
+   "nguon": [
+    "Bouvard & Millet 1920, tr. PDF 55 (Gallica, bản anh Kha tải 04/12/2026)",
+    "Bouvard & Millet 1920, tr. PDF 56 (Gallica, bản anh Kha tải 04/12/2026)",
+    "Bouvard & Millet 1920, tr. PDF 13 (Gallica, bản anh Kha tải 04/12/2026)"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Giữa Đà Lạt và Đankia có hai làng trên sườn đồi B'neur dite và B'neur dung, dân 'tribu des Lat'; quanh nhà tranh có cột gỗ chạm treo vật cúng; nghĩa địa có cây che bóng trên đỉnh các gò [Bouvard & Millet 1920, PDF 52–53]; bản đồ tr. PDF 89 ghi B'neur dung và B'neur dite dọc đường Dankia. Không dùng chữ miệt thị của sách",
+   "nguon": [
+    "Bouvard & Millet 1920, tr. PDF 53 (Gallica, bản anh Kha tải 04/12/2026)",
+    "Bouvard & Millet 1920, tr. PDF 89 (Gallica, bản anh Kha tải 04/12/2026)"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Nay dưới chân Lang Biang có các buôn Đăng Gia, Bon Đưng, Bnơh đã thành tổ dân phố (phường Lang Biang – Đà Lạt) [Nhân Dân 22/9/2025]. Khớp tên B'neur dung ≈ Bon Đưng, B'neur ≈ Bnơh là suy đoán của tụi em → 'có lẽ', 'chưa thấy tài liệu nói chắc'",
+   "nguon": [
+    "https://nhandan.vn/buon-lang-trong-long-pho-thi-post909193.html"
+   ],
+   "do_chac": "chưa chắc"
+  }
+ ],
+ "lat": 12.0472,
+ "lon": 108.44,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false
+}

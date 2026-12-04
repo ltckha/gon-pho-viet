@@ -230,6 +230,7 @@
      "nguon": [
       "https://vi.wikipedia.org/wiki/H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng_(h%E1%BB%93_n%C6%B0%E1%BB%9Bc)",
       "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---do-thi-hoang-vu_89",
+      "Bouvard & Millet 1920, tr. PDF 44 (Gallica, bản anh Kha tải 04/12/2026)",
       "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---dua-con-cua-tham-vong---ky-5_92",
       "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
       "https://dtinews.dantri.com.vn/print/20230418111956237.htm"
@@ -240,6 +241,13 @@
        "nguon": [
         "https://vi.wikipedia.org/wiki/H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng_(h%E1%BB%93_n%C6%B0%E1%BB%9Bc)",
         "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---do-thi-hoang-vu_89"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Soát 04/12/2026 (lần 4): sách Bouvard & Millet in năm 1920 đã có ảnh 'LE LAC DE DALAT' (mặt hồ còn trơ thân cây chết) → hồ có chậm nhất năm 1920, hợp với mốc 1919 của Wikipedia; sách không nói ai nghĩ ra hồ, nên lời kể giữ cả hai ý",
+       "nguon": [
+        "Bouvard & Millet 1920, tr. PDF 44 (Gallica, bản anh Kha tải 04/12/2026)"
        ],
        "do_chac": "vừa"
       },
@@ -6760,6 +6768,65 @@
      "loai": "anh",
      "khong_ro_cho": false
     }
+   ],
+   "chuyen_them": [
+    {
+     "tieu_de": "Chòi trên cây thông, đường mòn ra thác",
+     "cau_mo": "Giờ ra thác Cam Ly mình chạy xe một chút là tới. Hơn trăm năm trước, ra thác là một chuyến cưỡi ngựa dạo rừng thông.",
+     "bai_ke": "Bà con mình ơi, giờ ra thác Cam Ly mình chạy xe một chút là tới. Hơn trăm năm trước, ra thác là một chuyến cưỡi ngựa dạo rừng thông.\n\nNăm 1920 có một cuốn sách hướng dẫn du lịch Đà Lạt in song ngữ Pháp – Anh. Một trong hai người viết là ông Millet, làm kiểm lâm. Sách kể hạt kiểm lâm Đà Lạt mở mấy con đường mòn cho người cưỡi ngựa, dọc đường dựng chòi nghỉ, nhà mát, để khách đi chơi, ăn trưa ngoài trời. Sách in kèm một tấm bản đồ nhỏ vẽ các con đường ấy.\n\nSách gọi thác Cam Ly là \"thác nhỏ\", thác gần nhất, cách khách sạn hơn ba cây số theo con đường rợp bóng thông. Nước đổ xuống thành một vũng nhỏ, bên cạnh có một nhà mát cho khách ngồi ngắm. Sách còn in một tấm ảnh con thác hồi đó.\n\nCó ba con đường vòng. Đường số một ngắn nhất, chừng ba cây số. Đường số hai chừng bảy cây số, có một cái chòi nhỏ dựng ngay trên thân một cây thông lớn, rồi vòng về ngang thác. Đường số ba dài nhất, chừng mười một cây số, cũng qua thác, băng qua một khu sách gọi là trường đua ngựa của \"các dự án ngày xưa\". Trên bản đồ, khu ấy nằm phía tây con thác. Trường đua có chạy thật hay chỉ là dự tính thì tụi em chưa thấy giấy tờ nào nói.\n\nThác Cam Ly là chỗ dạo chơi từ sớm lắm. Một cuốn sách du lịch năm 1914 cũng đã kể thác là điểm đi chơi quanh Đà Lạt.\n\nVậy đó bà con. Trước khi có đường nhựa, ra thác Cam Ly là cưỡi ngựa qua rừng thông, nghỉ chân trong chòi gỗ, có khi trèo lên cái chòi trên cây.",
+     "nguon": [
+      "Bouvard & Millet 1920, tr. PDF 64 (Gallica, bản anh Kha tải 04/12/2026)",
+      "https://archive.org/download/40BAVH/21__BAVH.PDF#page=410",
+      "Bouvard & Millet 1920, tr. PDF 49 (Gallica, bản anh Kha tải 04/12/2026)",
+      "Bouvard & Millet 1920, tr. PDF 89 (Gallica, bản anh Kha tải 04/12/2026)",
+      "Bouvard & Millet 1920, tr. PDF 51 (Gallica, bản anh Kha tải 04/12/2026)",
+      "Bouvard & Millet 1920, tr. PDF 50 (Gallica, bản anh Kha tải 04/12/2026)",
+      "https://archive.org/details/guidedelannam00eber"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Sách hướng dẫn song ngữ 1920 của P. Bouvard và F. Millet; Millet là Garde général des Forêts (kiểm lâm) [Bouvard & Millet 1920, PDF 64]; BAVH ghi 'Millet, Garde général des Forêts, à Dalat' [BAVH, tờ PDF 410]",
+       "nguon": [
+        "Bouvard & Millet 1920, tr. PDF 64 (Gallica, bản anh Kha tải 04/12/2026)",
+        "https://archive.org/download/40BAVH/21__BAVH.PDF#page=410"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Hạt kiểm lâm Đà Lạt mở đường mòn cho người cưỡi ngựa, dựng chòi nghỉ, nhà mát cho đi chơi, picnic; bản đồ 'Réseau des chemins forestiers et touristiques des environs de Dalat' in kèm [Bouvard & Millet 1920, PDF 49, 89] — một nguồn → kể 'sách kể'",
+       "nguon": [
+        "Bouvard & Millet 1920, tr. PDF 49 (Gallica, bản anh Kha tải 04/12/2026)",
+        "Bouvard & Millet 1920, tr. PDF 89 (Gallica, bản anh Kha tải 04/12/2026)"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "'Petite cascade' do suối Cam Ly tạo, cách khách sạn 3,3 km theo đường rợp thông, thành vũng nhỏ, có nhà mát (kiosque) để ngắm; ảnh 'La petite cascade formée par le Camly' [Bouvard & Millet 1920, PDF 51]",
+       "nguon": [
+        "Bouvard & Millet 1920, tr. PDF 51 (Gallica, bản anh Kha tải 04/12/2026)"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Đường vòng số 1 (3 km đi về từ khách sạn), số 2 (~7 km, 2 chòi nghỉ, 'robinson' nhỏ trên thân cây thông lớn, về ngang thác Cam Ly), số 3 (~11 km, qua thác, băng qua 'Champ de Courses des projets du temps jadis', hai nhà mát); bản đồ ghi 'Champ de courses' phía tây 'Chutes Kamly' [Bouvard & Millet 1920, PDF 49–50, 89] — một nguồn; trường đua có thật hay không: chưa rõ",
+       "nguon": [
+        "Bouvard & Millet 1920, tr. PDF 49 (Gallica, bản anh Kha tải 04/12/2026)",
+        "Bouvard & Millet 1920, tr. PDF 50 (Gallica, bản anh Kha tải 04/12/2026)",
+        "Bouvard & Millet 1920, tr. PDF 89 (Gallica, bản anh Kha tải 04/12/2026)"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Thác Cam Ly là điểm đi chơi quanh Đà Lạt trong sách du lịch 1914 ('aux cascades du Kamly') [Eberhardt, Guide de l'Annam, tr. 24–25]",
+       "nguon": [
+        "https://archive.org/details/guidedelannam00eber"
+       ],
+       "do_chac": "cao"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    }
    ]
   },
   {
@@ -7589,6 +7656,68 @@
         "https://vietnamnet.vn/en/travel/exploring-bidoup-nui-ba-national-park-in-lam-dong-province-583481.html"
        ],
        "do_chac": "cao"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    },
+    {
+     "tieu_de": "Leo Lang Biang năm 1920",
+     "cau_mo": "Giờ khách leo Lang Biang theo đường mòn, mất vài tiếng. Hơn trăm năm trước người ta cũng leo, mà nửa đường đi bằng ngựa.",
+     "bai_ke": "Bà con mình ơi, giờ khách leo núi Lang Biang theo đường mòn, mất vài tiếng. Hơn trăm năm trước, người ta cũng leo, mà nửa đường đi bằng ngựa.\n\nCuốn sách hướng dẫn du lịch Đà Lạt in năm 1920 chỉ đường như vầy. Đi ô tô theo đường Đà Lạt – Đankia chừng mười cây số rưỡi, tới đầu đường lên đỉnh. Ngựa hoặc ghế khiêng phải cho dắt tới đó từ sáng sớm. Cưỡi ngựa theo đường mòn của kiểm lâm chừng một tiếng rưỡi tới cái chòi thứ hai, rồi leo bộ một đoạn dốc gắt chừng bốn mươi lăm phút. Theo sống núi thêm nửa giờ là tới đỉnh thứ ba, sách ghi cao chừng hai ngàn hai trăm mét. Từ đó nhìn về phía Đà Lạt, đồi xanh nhấp nhô như sóng.\n\nHai đỉnh cao nhất thì khó hơn nhiều: không có lối mòn, phải phát cây mà đi chừng hai tiếng. Sách kể rừng trên đó còn nguyên, vì người Thượng quanh vùng kính trọng các đỉnh núi, mấy chục năm không đốt rừng ở đó. Trên đỉnh có hoa đỗ quyên, thứ cây của xứ lạnh.\n\nDọc đường từ Đà Lạt ra Đankia, sách tả hai làng người Lạch trên sườn đồi, tên B'neur dite và B'neur dung. Quanh nhà tranh có những cây cột gỗ chạm. Nghĩa địa của làng nằm trên đỉnh các gò, có cây che bóng. Bây giờ dưới chân núi có các tổ dân phố Bnơh, Bon Đưng của bà con Cơ Ho. Nghe tên rất gần, có lẽ là cùng làng, nhưng tụi em chưa thấy tài liệu nào nói chắc.\n\nVậy đó bà con. Đường lên Lang Biang hơn trăm năm trước đi ngang làng người Lạch, và tới những cánh rừng mà chính người ở đây đã giữ.",
+     "nguon": [
+      "Bouvard & Millet 1920, tr. PDF 53 (Gallica, bản anh Kha tải 04/12/2026)",
+      "Bouvard & Millet 1920, tr. PDF 54 (Gallica, bản anh Kha tải 04/12/2026)",
+      "https://archive.org/details/guidedelannam00eber",
+      "https://www.vietnamtourism.com/vi/nui-lang-biang-gan-da-lat-truyen-thuyet-di-bo-hay-di-jeep",
+      "https://mia.vn/cam-nang-du-lich/kham-pha-dinh-langbiang-noc-nha-cua-da-lat-1326",
+      "Bouvard & Millet 1920, tr. PDF 55 (Gallica, bản anh Kha tải 04/12/2026)",
+      "Bouvard & Millet 1920, tr. PDF 56 (Gallica, bản anh Kha tải 04/12/2026)",
+      "Bouvard & Millet 1920, tr. PDF 13 (Gallica, bản anh Kha tải 04/12/2026)",
+      "Bouvard & Millet 1920, tr. PDF 89 (Gallica, bản anh Kha tải 04/12/2026)",
+      "https://nhandan.vn/buon-lang-trong-long-pho-thi-post909193.html"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Đi ô tô tới đầu 'chemin des pics' ở km 10,5 đường Đà Lạt – Đankia; ngựa hoặc ghế được dắt tới từ sáng sớm; cưỡi ngựa theo đường mòn kiểm lâm tới chòi thứ hai (~1 giờ 30), leo bộ ~45 phút lên mỏm thứ nhất; nửa giờ theo sống núi tới đỉnh 2, đỉnh 3 (2.200 m), nhìn về Đà Lạt như biển sóng xanh [Bouvard & Millet 1920, PDF 53–54] — một nguồn → kể 'sách chỉ đường'",
+       "nguon": [
+        "Bouvard & Millet 1920, tr. PDF 53 (Gallica, bản anh Kha tải 04/12/2026)",
+        "Bouvard & Millet 1920, tr. PDF 54 (Gallica, bản anh Kha tải 04/12/2026)"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Lang Biang cao 2.200 m [Eberhardt 1914, tr. 24]; nay đỉnh Bà đo 2.167 m; leo bộ 2–3 tiếng [vietnamtourism, mia]",
+       "nguon": [
+        "https://archive.org/details/guidedelannam00eber",
+        "https://www.vietnamtourism.com/vi/nui-lang-biang-gan-da-lat-truyen-thuyet-di-bo-hay-di-jeep",
+        "https://mia.vn/cam-nang-du-lich/kham-pha-dinh-langbiang-noc-nha-cua-da-lat-1326"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Đỉnh 4, 5 cao nhất, không lối mòn, rừng nguyên sinh 'respectée des Mois depuis de nombreuses décades', phát cây leo ~2 giờ; đỗ quyên (rhododendron) trên đỉnh [Bouvard & Millet 1920, PDF 55–56]; người Thượng kính trọng các đỉnh nên rừng trên sườn đỉnh không bị đốt [PDF 13] — một nguồn",
+       "nguon": [
+        "Bouvard & Millet 1920, tr. PDF 55 (Gallica, bản anh Kha tải 04/12/2026)",
+        "Bouvard & Millet 1920, tr. PDF 56 (Gallica, bản anh Kha tải 04/12/2026)",
+        "Bouvard & Millet 1920, tr. PDF 13 (Gallica, bản anh Kha tải 04/12/2026)"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Giữa Đà Lạt và Đankia có hai làng trên sườn đồi B'neur dite và B'neur dung, dân 'tribu des Lat'; quanh nhà tranh có cột gỗ chạm treo vật cúng; nghĩa địa có cây che bóng trên đỉnh các gò [Bouvard & Millet 1920, PDF 52–53]; bản đồ tr. PDF 89 ghi B'neur dung và B'neur dite dọc đường Dankia. Không dùng chữ miệt thị của sách",
+       "nguon": [
+        "Bouvard & Millet 1920, tr. PDF 53 (Gallica, bản anh Kha tải 04/12/2026)",
+        "Bouvard & Millet 1920, tr. PDF 89 (Gallica, bản anh Kha tải 04/12/2026)"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Nay dưới chân Lang Biang có các buôn Đăng Gia, Bon Đưng, Bnơh đã thành tổ dân phố (phường Lang Biang – Đà Lạt) [Nhân Dân 22/9/2025]. Khớp tên B'neur dung ≈ Bon Đưng, B'neur ≈ Bnơh là suy đoán của tụi em → 'có lẽ', 'chưa thấy tài liệu nói chắc'",
+       "nguon": [
+        "https://nhandan.vn/buon-lang-trong-long-pho-thi-post909193.html"
+       ],
+       "do_chac": "chưa chắc"
       }
      ],
      "ngay_kiem": "2026-12-04",
@@ -18051,6 +18180,83 @@
         "https://archive.org/details/bnf-bpt6k6101537h"
        ],
        "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    },
+    {
+     "tieu_de": "Ngủ trên tàu, trưa tới Đà Lạt",
+     "cau_mo": "Ngả Di Linh lên Đà Lạt bây giờ là quốc lộ 20. Hơn trăm năm trước, đi ngả này phải đổi từ tàu sang xe lúc trời còn tối.",
+     "bai_ke": "Bà con mình ơi, ngả Di Linh lên Đà Lạt bây giờ là quốc lộ 20. Hơn trăm năm trước, đi ngả này chưa tới một ngày, mà phải đổi từ tàu sang xe lúc trời còn tối.\n\nCuốn sách hướng dẫn du lịch Đà Lạt in năm 1920 dặn khách thế này. Khoảng mười giờ tối, lên tàu đêm ở Sài Gòn, có giường nằm. Bốn giờ sáng tới Ma Lâm, một làng nhỏ gần Phan Thiết, chỗ đường sắt gặp đường lên núi. Ở đó có nhà xe của xe công Lang Biang, người Pháp gọi tắt là S.C.A.L. Xe chạy, khoảng trưa là tới Đà Lạt.\n\nDọc đường, sách chỉ cho khách từng chỗ. Qua mấy con đèo, rừng thông bắt đầu hiện ra. Tới đèo Datroum, nếu xuống xe leo lên cái gò bên trái thì thấy các đỉnh Lang Biang xa xa. Di Linh cách Đà Lạt bảy mươi tám cây số, có bưu điện và nhà nghỉ cho khách. Qua khỏi Di Linh, sông Đa Nhim đổ thành hai thác mà giờ mình gọi là Gougah và Liên Khương. Sách ghi có cột chỉ đường, xe dừng lại cho khách ngắm.\n\nQua mấy làng giữa đồng lúa ở Phi Nôm, K'Long, xe theo suối Đạ Tam leo dốc từ Prenn, mười hai cây số quanh co trong rừng thông. Rồi cây rừng mở ra: biệt thự trắng mái đỏ rải trên cao nguyên, và một khách sạn lớn trên đồi.\n\nSách còn hẹn: chừng hai năm nữa sẽ đi ô tô thẳng từ Sài Gòn lên được, dài ba trăm sáu chục cây số.\n\nVậy đó bà con. Hơn trăm năm trước, lên Đà Lạt là ngủ một đêm trên tàu, sáng sớm đổi xe, trưa thấy mái nhà đỏ trên đồi thông.",
+     "nguon": [
+      "Bouvard & Millet 1920, tr. PDF 27 (Gallica, bản anh Kha tải 04/12/2026)",
+      "Bouvard & Millet 1920, tr. PDF 31 (Gallica, bản anh Kha tải 04/12/2026)",
+      "Bouvard & Millet 1920, tr. PDF 28 (Gallica, bản anh Kha tải 04/12/2026)",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Service_correspondances_automobiles_Langbian.pdf#page=1",
+      "Bouvard & Millet 1920, tr. PDF 34 (Gallica, bản anh Kha tải 04/12/2026)",
+      "Bouvard & Millet 1920, tr. PDF 35 (Gallica, bản anh Kha tải 04/12/2026)",
+      "Bouvard & Millet 1920, tr. PDF 38 (Gallica, bản anh Kha tải 04/12/2026)",
+      "https://archive.org/details/guidedelannam00eber",
+      "https://archive.org/details/ldpd_6345193_000",
+      "https://archive.org/details/lamiseenvaleurde00sarr"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Tàu đêm có giường nằm rời Sài Gòn ~22 giờ, ô tô rời Ma Lâm (Malam) 4 giờ, tới Đà Lạt ~trưa; Ma Lâm cách Phan Thiết 17 km, có nhà nghỉ 2 phòng và nhà xe S.C.A.L. [Bouvard & Millet 1920, PDF 27, 29, 31] — một nguồn → kể 'sách dặn'",
+       "nguon": [
+        "Bouvard & Millet 1920, tr. PDF 27 (Gallica, bản anh Kha tải 04/12/2026)",
+        "Bouvard & Millet 1920, tr. PDF 31 (Gallica, bản anh Kha tải 04/12/2026)"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "S.C.A.L. = Service de correspondance automobile pour le Lang-Bian [Bouvard & Millet 1920, PDF 27–28]; dịch vụ xe công nối đường sắt với Lang Biang lập 1916, đóng 1926 [entreprises-coloniales.fr, Service des correspondances automobiles du Langbian, PDF tr. 1–2]",
+       "nguon": [
+        "Bouvard & Millet 1920, tr. PDF 28 (Gallica, bản anh Kha tải 04/12/2026)",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Service_correspondances_automobiles_Langbian.pdf#page=1"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Đèo Haloum 1.030 m, thông bắt đầu; đèo Datroum 1.230 m, từ trạm trên gò bên trái thấy các đỉnh Lang Biang; Di Linh cách Đà Lạt 78 km, có bưu điện – điện báo, nhà nghỉ [Bouvard & Millet 1920, PDF 33–35]",
+       "nguon": [
+        "Bouvard & Millet 1920, tr. PDF 34 (Gallica, bản anh Kha tải 04/12/2026)",
+        "Bouvard & Millet 1920, tr. PDF 35 (Gallica, bản anh Kha tải 04/12/2026)"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Hai thác Lien Gou-Gah và Lien Khan trên sông Đa Nhim, có cột chỉ đường và xe dừng cho khách ngắm [Bouvard & Millet 1920, PDF 38]; đường dọc thác Đa Nhim [Eberhardt 1914, tr. 32]; thác Gougah sát đường [Glimpses 1938, tr. 38]",
+       "nguon": [
+        "Bouvard & Millet 1920, tr. PDF 38 (Gallica, bản anh Kha tải 04/12/2026)",
+        "https://archive.org/details/guidedelannam00eber",
+        "https://archive.org/details/ldpd_6345193_000"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Phi Nôm (cây số 130), K'Long (135) giữa ruộng lúa; theo thung lũng Đạ Tam, leo từ Prenn 12 km tới Đà Lạt; tới nơi thấy biệt thự trắng mái đỏ có vườn và khách sạn lớn trên gò [Bouvard & Millet 1920, PDF 38–39]; ngược suối Prenn rồi theo sống đồi trong rừng thông [Eberhardt 1914, tr. 32]",
+       "nguon": [
+        "Bouvard & Millet 1920, tr. PDF 38 (Gallica, bản anh Kha tải 04/12/2026)",
+        "https://archive.org/details/guidedelannam00eber"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Từ 1922 dự kiến đi ô tô thẳng Sài Gòn – Đà Lạt, 360 km [Bouvard & Millet 1920, PDF 28]; đầu thập niên 1920 ô tô đã lên Đà Lạt qua Phan Thiết – Di Linh [Sarraut 1923, tr. 494]",
+       "nguon": [
+        "Bouvard & Millet 1920, tr. PDF 28 (Gallica, bản anh Kha tải 04/12/2026)",
+        "https://archive.org/details/lamiseenvaleurde00sarr"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Ngả Di Linh nay là quốc lộ 20 (năm 1938 là đường thuộc địa số 20) [Glimpses 1938, tr. 67]",
+       "nguon": [
+        "https://archive.org/details/ldpd_6345193_000"
+       ],
+       "do_chac": "cao"
       }
      ],
      "ngay_kiem": "2026-12-04",

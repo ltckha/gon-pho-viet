@@ -6967,7 +6967,21 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ap_ha_dong_1942_humazur_29796.webp",
+     "nam": "1942",
+     "nam_so": "1942",
+     "thay_gi": "Người trồng rau ấp Hà Đông năm 1942, khăn đóng áo dài đứng sau tấm bảng 'Dalat – Dân trồng rau ấp Hà Đông'; sau lưng là ruộng rau bậc thang và nhà cửa trên đồi",
+     "goc_chup": "",
+     "giay_phep": "Domaine public — ghi trên trang tài liệu Hum@zur (Université Côte d'Azur): \"Droits : Domaine public\"",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29796",
+     "tac_gia": "Tuần báo Indochine : hebdomadaire illustré n°122 (31/12/1942), bài 'Une visite aux maraîchers de Dalat' của Dinh Am; không ghi người chụp",
+     "co": "1280×846",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "chuyen_them": [
     {
      "tieu_de": "Hoàng hậu lội bùn thăm làng mới",
@@ -12036,7 +12050,21 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nha_nguyen_bien_duc_1944_humazur_30123.webp",
+     "nam": "1944",
+     "nam_so": "1944",
+     "thay_gi": "Tu viện dòng Biển Đức năm 1944, mới xây: tháp đá vuông, cửa vòm nhọn, mái có cửa sổ tam giác, dãy nhà dài bên phải giữa rừng thông",
+     "goc_chup": "",
+     "giay_phep": "Domaine public — ghi trên trang tài liệu Hum@zur (Université Côte d'Azur): \"Droits : Domaine public\"",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30123",
+     "tac_gia": "Tuần báo Indochine : hebdomadaire illustré n°182 (24/2/1944), không ghi người chụp",
+     "co": "1280×761",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "nhà nguyện, tu viện",
    "duong": null
@@ -12411,7 +12439,47 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_petit_lycee_1930_humazur_1572_1.webp",
+     "nam": "1930",
+     "nam_so": "1930",
+     "thay_gi": "Ngày tựu trường năm 1930: xe khách chở học trò Petit Lycée tới trước dãy nhà có hiên gỗ hai tầng; trẻ con đội mũ cối, xách va li",
+     "goc_chup": "",
+     "giay_phep": "Domaine public — ghi trên trang tài liệu Hum@zur (Université Côte d'Azur): \"Droits : Domaine public\"",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+     "tac_gia": "Indochine française, Direction de l'instruction publique — sách 'Le petit lycée de Dalat' (1930), không ghi người chụp",
+     "co": "824×669",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_petit_lycee_1930_humazur_1572_2.webp",
+     "nam": "1930",
+     "nam_so": "1930",
+     "thay_gi": "Lối vào Petit Lycée năm 1930: đường đất dẫn lên mấy dãy nhà trường mái ngói giữa đồi thông, xe đậu trước sân",
+     "goc_chup": "",
+     "giay_phep": "Domaine public — ghi trên trang tài liệu Hum@zur (Université Côte d'Azur): \"Droits : Domaine public\"",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+     "tac_gia": "Indochine française, Direction de l'instruction publique — sách 'Le petit lycée de Dalat' (1930), không ghi người chụp",
+     "co": "830×664",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_petit_lycee_1930_humazur_1572_3.webp",
+     "nam": "1930",
+     "nam_so": "1930",
+     "thay_gi": "Giờ cơm ở nhà ăn Petit Lycée năm 1930: phòng dài cửa sổ vòm cao, học trò ngồi bàn dài, người phục vụ áo trắng",
+     "goc_chup": "",
+     "giay_phep": "Domaine public — ghi trên trang tài liệu Hum@zur (Université Côte d'Azur): \"Droits : Domaine public\"",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+     "tac_gia": "Indochine française, Direction de l'instruction publique — sách 'Le petit lycée de Dalat' (1930), không ghi người chụp",
+     "co": "840×660",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "trường học xưa",
    "duong": null
@@ -14586,7 +14654,34 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_tu_vien_chua_cuu_the_2011_tay_nguyen_institute_of_biology_01.webp",
+     "nam": "2011",
+     "nam_so": "2011",
+     "thay_gi": "Toà tu viện Dòng Chúa Cứu Thế cũ (nay Viện Sinh học Tây Nguyên) năm 2011: tháp giữa ốp đá có thánh giá, sảnh xe vào, hai cánh nhà bốn tầng, rừng thông bên trái",
+     "goc_chup": "",
+     "giay_phep": "Public domain (PD-self) — tác giả tự thả phạm vi công cộng, ghi trên trang Commons",
+     "trang": "https://commons.wikimedia.org/wiki/File:Tay_Nguyen_Institute_of_Biology_01.jpg",
+     "tac_gia": "Diane Selwyn (Wikimedia Commons)",
+     "co": "1280×937",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_tu_vien_chua_cuu_the_2011_tay_nguyen_institute_of_biology_07.webp",
+     "nam": "2011",
+     "nam_so": "2011",
+     "thay_gi": "Đỉnh tháp giữa tu viện năm 2011, còn khắc châm ngôn dòng Chúa Cứu Thế 'Copiosa apud eum redemptio' dưới cây thánh giá",
+     "goc_chup": "",
+     "giay_phep": "Public domain (PD-self) — tác giả tự thả phạm vi công cộng, ghi trên trang Commons",
+     "trang": "https://commons.wikimedia.org/wiki/File:Tay_Nguyen_Institute_of_Biology_07.jpg",
+     "tac_gia": "Diane Selwyn (Wikimedia Commons)",
+     "co": "1280×983",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "tu viện",
    "duong": null

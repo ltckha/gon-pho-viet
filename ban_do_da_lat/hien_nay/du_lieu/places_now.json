@@ -12649,10 +12649,14 @@
        {
         "link": "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
         "trang": "didulichdalat.wordpress.com"
+       },
+       {
+        "link": "https://github.com/ltckha/gon-pho-viet/blob/claude/nghien-cuu-phuong/Bản",
+        "trang": "Ranh giới mới (phuong.json)"
        }
       ],
-      "mot_nguon": true,
-      "muc": "blog",
+      "mot_nguon": false,
+      "muc": "chac",
       "chua_chac": false
      },
      {
@@ -17581,6 +17585,10 @@
        {
         "link": "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/yersin.aspx",
         "trang": "lamdong.gov.vn"
+       },
+       {
+        "link": "https://github.com/ltckha/gon-pho-viet/blob/claude/nghien-cuu-phuong/Bản",
+        "trang": "Ranh giới mới (phuong.json)"
        }
       ],
       "mot_nguon": false,

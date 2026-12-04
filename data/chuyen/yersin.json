@@ -4,10 +4,11 @@
   {
    "ten": "Albert Sarraut",
    "thoi_gian": "thời Pháp – 1953",
-   "ghi_chu": "Bảng tên đường xưa và nay của blog ghi 'Albert Sarraut → Thống Nhất, Yersin'. Chưa tìm được nguồn thứ hai cho tên Albert Sarraut.",
+   "ghi_chu": "Bảng tên đường xưa và nay của blog ghi 'Albert Sarraut → Thống Nhất, Yersin'. Soát 04/12/2026: bản đồ 1947 (Gallica) in số 47 'Avenue Albert Sarraut' đúng trên đường này → đủ 2 nguồn.",
    "nguon": [
     "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
-    "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/yersin.aspx"
+    "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/yersin.aspx",
+    "Bản đồ Dalat 1:10.000, SGI 1947 (đo 1946), Gallica Ge B 7259 — docs/research/ban_do_xua_gallica/duong_1947.json (số 47 Avenue Albert Sarraut)"
    ],
    "mot_nguon": false
   },

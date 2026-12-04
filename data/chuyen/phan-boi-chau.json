@@ -4,11 +4,12 @@
   {
    "ten": "Van Vollenhoven",
    "thoi_gian": "thời Pháp, trước năm 1953",
-   "ghi_chu": "Bảng 'Tên đường Đà Lạt xưa và nay' của blog ghi: 'Van Vollenhoven → Phan Bội Châu', cột tên cũ là tên 'trước năm 1953'. Tên trùng với Joost van Vollenhoven, quyền Toàn quyền Đông Dương 25/12/1913–26/01/1915 (Wikipedia tiếng Pháp), nhưng em chưa có nguồn nói đường được đặt theo ông.",
+   "ghi_chu": "Bảng 'Tên đường Đà Lạt xưa và nay' của blog ghi: 'Van Vollenhoven → Phan Bội Châu', cột tên cũ là tên 'trước năm 1953'. Tên trùng với Joost van Vollenhoven, quyền Toàn quyền Đông Dương 25/12/1913–26/01/1915 (Wikipedia tiếng Pháp), nhưng em chưa có nguồn nói đường được đặt theo ông. Soát 04/12/2026: bản đồ 1947 in tên này đúng trên đường này → đủ 2 nguồn.",
    "nguon": [
-    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/"
+    "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+    "Bản đồ Dalat 1:10.000, SGI 1947 (đo 1946), Gallica Ge B 7259 — docs/research/ban_do_xua_gallica/duong_1947.json"
    ],
-   "mot_nguon": true
+   "mot_nguon": false
   },
   {
    "ten": "Phan Bội Châu",

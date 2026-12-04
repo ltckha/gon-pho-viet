@@ -25,7 +25,7 @@ Cập nhật: 02/12/2026. ☑ xong · ◐ đang làm · ☐ chưa.
 - ◐ Bộ Hablutzel 1963 (Flickr dpirmann, CC BY 2.0, 21 tấm): đã dùng 12; còn 5 tấm nên thêm: ruộng rau 51849031262 · 51849995811, toàn cảnh 51847013797 · 51847013862, nhà 51847988431 (Gougah, làng Tùng Nghĩa ở Đức Trọng → bỏ). 03/12 máy chặn tải ảnh Flickr trực tiếp — chờ anh Kha cho phép
 - ☑ Đà Lạt 2000–2009: 128 dữ kiện (`tu_lieu_2000_2009/`), 12 chuyện `thoi2000-*` lên bản đồ 03/12. Năm 2000 còn trống
 - ☑ 31 nhiếp ảnh gia nước ngoài (`anh_pho/nhiep_anh_gia_nuoc_ngoai.json`): A 4 · B 14 (xin phép được) · C 13 (chỉ link)
-- ◐ Tư liệu riêng KHÔNG công khai (anh Kha 03/12 "làm"): Drive `Tu_lieu_rieng_Da_Lat` (chỉ anh xem); 14 ảnh Doi Kuro đã lên, phần còn lại gói 1 tệp nén
+- ◐ Tư liệu riêng KHÔNG công khai (anh Kha 03/12 "làm"): Drive `Tu_lieu_rieng_Da_Lat` (chỉ anh xem); ☑ 04/12: 14 ảnh Doi Kuro lẻ + 9 tệp nén (phan01–09, 252 ảnh / 17 bộ, kèm DANH_SACH_ANH.csv, _xem_nhanh/, DOC_TRUOC.txt). Drive từ đây tải tối đa ~7 MB mỗi lần
 
 ## Điểm hiện tại
 - ☑ Rà 67 điểm tham quan + 66 quán / món lâu năm (`ban_do_da_lat/hien_nay/du_lieu/attractions_now.json`, `food_drink_now.json`) (≥2 nguồn, ngày kiểm, toạ độ OpenStreetMap)

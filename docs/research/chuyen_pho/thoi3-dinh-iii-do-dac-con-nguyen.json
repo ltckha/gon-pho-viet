@@ -1,0 +1,41 @@
+{
+ "slug": "thoi3-dinh-iii-do-dac-con-nguyen",
+ "ten": "Dinh III (Dinh Bảo Đại)",
+ "ten_cu": null,
+ "ten_noi": "Dinh III (Dinh Bảo Đại)",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt 1945–1999",
+ "tieu_de": "Dinh vua, đồ đạc còn nguyên chỗ",
+ "cau_mo": "Vô Dinh III, khách thích nhất là mấy căn phòng còn bày như hồi vua ở. Chuyện khách được vô tận phòng ngủ vua, hoàng hậu đã có từ mấy chục năm nay.",
+ "bai_ke": "Bà con mình ơi, nhiều người vô Dinh III thích nhất là được nhìn mấy căn phòng còn bày biện như hồi vua ở. Mà chuyện khách được bước vô coi tận phòng ngủ của vua, của hoàng hậu, đã có từ mấy chục năm nay.\n\nCuốn sách du lịch Dalat Langbiang của Công ty Du lịch Lâm Đồng, soạn năm 1991, đã đưa Dinh III vào những chỗ nên ghé. Sách tả dinh mang vẻ uy nghi mà ấm cúng của một gia đình hoàng tộc. Khách đi qua phòng làm việc của vua Bảo Đại, sách ghi ở đó vẫn còn thấy mấy cái ấn của vua. Rồi tới phòng ngủ của hoàng hậu Nam Phương, phòng của các hoàng tử, công chúa. Sách khen đây đúng là một biệt thự thanh lịch giữa cảnh nên thơ.\n\nGần chục năm sau, một cuốn sách ảnh về Đà Lạt chú thích: dinh có hai mươi lăm phòng, bài trí theo kiểu một gia đình hoàng tộc, mọi thứ đồ đạc tới nay vẫn còn giữ nguyên. Sách chỉ đường: dinh nằm trên đồi thông, đường Lê Hồng Phong, cách Viện Pasteur chừng năm trăm mét.\n\nCó nguồn ghi từ giữa năm 2000, dinh được giao cho một công ty du lịch lo việc đón khách.\n\nVậy đó bà con. Bàn ghế, giường tủ trong dinh đứng yên chỗ cũ qua mấy chục năm. Khách thì hết lớp này tới lớp khác, mà ai bước vô cũng được thấy căn nhà gần như ngày vua còn ở.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Năm 1991 khách xem phòng làm việc của vua \"where his seals can still be found\", phòng ngủ Nam Phương hoàng hậu, các hoàng tử, công chúa; dinh \"majestic and warm air of the royal family\", \"an elegant villa amidst a romantic setting\" [Võ Lê Hồng, tờ PDF 55–56]. Bỏ câu nhận xét về vua của sách",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=55",
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=56"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Cuối thập niên 1990: dinh 25 phòng, bài trí của một gia đình hoàng tộc, \"Mọi thứ đồ đạc bài trí trong dinh đến nay vẫn còn giữ nguyên\"; trên đồi thông, đường Lê Hồng Phong, cách Viện Pasteur ~500 m [Mạnh Thường 2000, tr. 151]. Hai sách cùng cho thấy thập niên 1990 dinh mở cho khách xem, đồ đạc còn nguyên",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=152",
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=56"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Giữa năm 2000 Dinh III giao Công ty du lịch dịch vụ Xuân Hương quản lý [Wikipedia \"Dinh III\", không dẫn nguồn] → \"có nguồn ghi\"",
+   "nguon": [
+    "https://vi.wikipedia.org/w/index.php?title=Dinh_III&oldid=75852801"
+   ],
+   "do_chac": "chưa chắc"
+  }
+ ],
+ "lat": 11.9301,
+ "lon": 108.4297,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false,
+ "ghi_chu": "Toạ độ: nơi \"Dinh III (Dinh Bảo Đại)\" trong stories_old_photos.json. Chuyện chính (bản vẽ Veysseyre 2020) chỉ nhắc một câu phòng còn giữ → bài này kể khách xem dinh thập niên 1990. Không nêu năm xây (Mạnh Thường ghi 1933, nguồn khác lệch). Không nêu tên hoàng tử, công chúa (có thể còn sống). Không kể cơ quan quản lý trước 2000."
+}

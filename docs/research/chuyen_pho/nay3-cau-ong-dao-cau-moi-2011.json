@@ -1,0 +1,58 @@
+{
+ "slug": "nay3-cau-ong-dao-cau-moi-2011",
+ "ten": "Cầu Ông Đạo",
+ "ten_cu": null,
+ "ten_noi": "Cầu Ông Đạo",
+ "loai": "chuyen_nay",
+ "chu_de": "Đà Lạt hôm nay",
+ "tieu_de": "Cây cầu bốn làn xe trên mặt đập",
+ "cau_mo": "Cầu Ông Đạo mình đang chạy qua không còn là cây cầu thời Pháp. Nó mới làm lại hồi đầu năm 2011.",
+ "bai_ke": "Bà con mình ơi, Cầu Ông Đạo mình đang chạy qua đây không còn là cây cầu thời Pháp nữa đâu. Nó được làm lại cách nay chừng mười lăm năm.\n\nCây cầu cũ là mặt con đập giữ nước của hồ Xuân Hương, do người Pháp xây. Báo Người Lao Động kể tới cuối những năm 2000, cầu cũ không còn hợp với cảnh quan, cũng không còn hợp với xe cộ qua lại. Đầu năm 2010, nước hồ được xả cạn để vét bùn và dựng cầu mới.\n\nBáo kể làm không dễ. Công trình cũ có kết cấu phức tạp, thợ không lường hết. Chỗ làm thì chật, lại vừa làm vừa phải dẫn dòng nước đi chỗ khác, nên chậm.\n\nChiều 26 tháng 1 năm 2011, sau chừng một năm, cầu mới thông xe, cùng lúc hồ được tích nước lại. Báo Người Lao Động với báo Thanh Niên cùng ghi cầu rộng mười lăm mét, bốn làn xe. Còn dài bao nhiêu thì báo này ghi một trăm lẻ năm mét, báo kia ghi gần một trăm ba chục mét, nên tụi em chỉ nói hơn trăm mét.\n\nCây cầu mới vẫn làm cái việc cũ: giữ nước cho hồ. Báo kể dưới cầu có hệ thống xi phông, mùa mưa lũ thì tự xả nước đi. Báo Thanh Niên ghi hệ thống ấy có mười hai cửa, tự điều chỉnh mực nước hồ.\n\nVậy đó bà con. Cái tên Ông Đạo thì giữ từ hồi xưa. Còn mặt cầu dưới bánh xe mình bây giờ là cây cầu của năm 2011.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Cầu cũ do người Pháp xây, không còn phù hợp cảnh quan và nhu cầu giao thông; hồ xả cạn từ đầu 2010 để nạo vét, xây cầu [Người Lao Động 31/12/2010; SGGP 1/1/2011]",
+   "nguon": [
+    "https://nld.com.vn/phong-su-ky-su/chan-dong-tich-nuoc-tro-lai-cho-ho-xuan-huong-2010123108303976.htm",
+    "https://www.sggp.org.vn/da-lat-tich-nuoc-ho-xuan-huong-post198654.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Thi công vướng kết cấu phức tạp của công trình cũ, mặt bằng chật, vừa làm vừa dẫn dòng [Người Lao Động 27/1/2011]",
+   "nguon": [
+    "https://tuoitre.vn/nld/xa-hoi/thong-xe-cau-ong-dao-bac-qua-ho-xuan-huong-20110127084325627.htm"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Thông xe chiều 26/1/2011 sau một năm xây mới, cùng lúc tích nước hồ; rộng 15 m, 4 làn xe [Người Lao Động 27/1/2011; Thanh Niên 26/1/2011]",
+   "nguon": [
+    "https://tuoitre.vn/nld/xa-hoi/thong-xe-cau-ong-dao-bac-qua-ho-xuan-huong-20110127084325627.htm",
+    "https://thanhnien.vn/thong-tuyen-cau-ong-dao-da-lat-185367178.htm"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Chiều dài lệch: 105 m (Người Lao Động) / gần 130 m (Thanh Niên) → kể \"hơn trăm mét\"",
+   "nguon": [
+    "https://tuoitre.vn/nld/xa-hoi/thong-xe-cau-ong-dao-bac-qua-ho-xuan-huong-20110127084325627.htm",
+    "https://thanhnien.vn/thong-tuyen-cau-ong-dao-da-lat-185367178.htm"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Có xi phông tràn, hệ thống thoát lũ (thiết kế 244 m³/s) [SGGP 1/1/2011: phần xi phông tràn đã xong; NLĐ 27/1/2011]; hệ thống xi phông tự động 12 cửa điều tiết mực nước [Thanh Niên]",
+   "nguon": [
+    "https://www.sggp.org.vn/da-lat-tich-nuoc-ho-xuan-huong-post198654.html",
+    "https://tuoitre.vn/nld/xa-hoi/thong-xe-cau-ong-dao-bac-qua-ho-xuan-huong-20110127084325627.htm",
+    "https://thanhnien.vn/thong-tuyen-cau-ong-dao-da-lat-185367178.htm"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.9405,
+ "lon": 108.4385,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false,
+ "ghi_chu": "Toạ độ: nơi \"Cầu Ông Đạo\" trong stories_old_photos.json. Chuyện chính (tên chức quản đạo) và xua5 (hai hồ thành một) không kể cầu mới. Không nêu tiền (hai nguồn lệch ~60 / 63 tỉ). Năm xây cầu cũ không nêu (Thanh Niên \"gần 80 năm\"). Tin khánh thành 4/2011 (Báo Lâm Đồng) không mở được → không kể."
+}

@@ -1,0 +1,49 @@
+{
+ "slug": "nay3-lang-biang-ten-phuong",
+ "ten": "Núi Langbiang (Lạc Dương)",
+ "ten_cu": null,
+ "ten_noi": "Núi Langbiang (Lạc Dương)",
+ "loai": "chuyen_nay",
+ "chu_de": "Đà Lạt hôm nay",
+ "tieu_de": "Tên núi thành tên phường",
+ "cau_mo": "Lâu nay nhắc núi Lang Biang, người ta hay nói thêm chữ Lạc Dương. Từ giữa năm 2025, tên núi thành tên một phường của Đà Lạt.",
+ "bai_ke": "Bà con mình ơi, lâu nay nhắc núi Lang Biang, người ta hay nói thêm hai chữ Lạc Dương, vì vùng chân núi thuộc huyện Lạc Dương, sát bên Đà Lạt. Từ giữa năm 2025, chuyện đó đổi khác một chút.\n\nNgày 1 tháng 7 năm 2025, các xã, phường trong tỉnh Lâm Đồng được sắp xếp lại theo một nghị quyết ký giữa tháng Sáu. Phường 7 của Đà Lạt, thị trấn Lạc Dương và xã Lát của huyện Lạc Dương gộp chung thành một phường mới. Tên phường là Lang Biang – Đà Lạt.\n\nThị trấn Lạc Dương nằm ngay dưới chân núi. Còn cái tên Lát thì bà con nghe quen: tương truyền chàng K'Lang trong chuyện tình Lang Biang là người bộ tộc Lát.\n\nĐà Lạt bây giờ có năm phường, phường nào cũng giữ chữ Đà Lạt ở cuối tên: Xuân Hương, Cam Ly, Lâm Viên, Xuân Trường và Lang Biang. Mấy cái tên phường đánh số quen miệng bao năm, như Phường 1, Phường 7, Phường 10, không còn nữa. Nghe tên phường mới, bà con nhận ra liền tên hồ Xuân Hương, suối Cam Ly, cao nguyên Lâm Viên, và ngọn núi này.\n\nVậy đó bà con. Ngọn núi bao đời đứng ngó về phố. Giờ tên của nó nằm luôn trong địa chỉ nhà của nhiều người Đà Lạt.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Phường Lang Biang - Đà Lạt lập từ Phường 7 (TP Đà Lạt), thị trấn Lạc Dương và xã Lát (huyện Lạc Dương); Nghị quyết 1671/NQ-UBTVQH15 ngày 16/6/2025, có hiệu lực 1/7/2025 [toàn văn nghị quyết trên Báo Lâm Đồng — văn bản nhà nước; bản chép trong kho data/lam-dong/nq1671.json]",
+   "nguon": [
+    "https://baolamdong.vn/toan-van-nghi-quyet-so-1671-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-lam-dong-nam-2025-255777.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Đà Lạt có 5 phường: Xuân Hương - Đà Lạt, Lâm Viên - Đà Lạt, Xuân Trường - Đà Lạt, Cam Ly - Đà Lạt, Lang Biang - Đà Lạt [Tiền Phong 7/9/2026; nghị quyết 1671]. Phường 1, 2, 3, 4, 10 → Xuân Hương; 5, 6 → Cam Ly; 8, 9, 12 → Lâm Viên; 11 → Xuân Trường; 7 → Lang Biang (hết tên phường số)",
+   "nguon": [
+    "https://tienphong.vn/quy-hoach-5-phuong-o-da-lat-xay-dung-do-thi-xanh-thong-minh-post1874166.tpo",
+    "https://baolamdong.vn/toan-van-nghi-quyet-so-1671-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-lam-dong-nam-2025-255777.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Thị trấn Lạc Dương dưới chân núi Langbiang (Wikipedia tiếng Anh: ảnh \"Lạc Dương township viewed from Langbiang Mountain\"; chuyện lang-biang.json: bản Lát là chỗ dừng chân đầu tiên của người Cơ Ho về chân núi)",
+   "nguon": [
+    "https://en.wikipedia.org/wiki/Lang_Biang_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t",
+    "https://vi.wikipedia.org/wiki/N%C3%BAi_Lang_Biang"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Tương truyền K'Lang thuộc bộ tộc Lát (chuyện lang-biang.json, nguồn Wikipedia + bài Đại học Đà Lạt) — truyền thuyết, giữ chữ \"tương truyền\"",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/N%C3%BAi_Lang_Biang",
+    "https://www.vjol.info.vn/dhdl/en/article/download/146069/119519/264438"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 12.0472,
+ "lon": 108.44,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false,
+ "ghi_chu": "Toạ độ: nơi \"Núi Langbiang (Lạc Dương)\" trong stories_old_photos.json. Chỉ kể việc hành chính (tên, gộp từ đâu, ngày hiệu lực); không kể bộ máy, đảng bộ, quy hoạch, diện tích / dân số (nguồn lệch). Không nói đỉnh núi nằm trong phường nào (chưa có nguồn)."
+}

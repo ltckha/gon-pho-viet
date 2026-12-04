@@ -1,0 +1,49 @@
+{
+ "slug": "nay3-ho-xuan-huong-can-day-2010",
+ "ten": "Hồ Xuân Hương",
+ "ten_cu": "Grand Lac (Hồ Lớn)",
+ "ten_noi": "Hồ Xuân Hương",
+ "loai": "chuyen_nay",
+ "chu_de": "Đà Lạt hôm nay",
+ "tieu_de": "Một năm hồ Xuân Hương cạn đáy",
+ "cau_mo": "Mặt hồ Xuân Hương xanh vậy, mà có một năm hồ gần như không còn nước. Bữa đầu tiên, cả trăm người lội xuống bắt cá.",
+ "bai_ke": "Bà con mình ơi, hồ Xuân Hương giữa phố có một năm gần như không có nước.\n\nĐầu năm 2010, thành phố xả nước hồ để vét bùn, sửa con đập và làm lại cầu Ông Đạo, khúc đường vô trung tâm. Báo VnExpress với báo Người Lao Động cùng kể: xả nước hôm 22 tháng 1, hồ cạn khô cả đáy.\n\nSáng 23 tháng 1, hàng trăm người ở Đà Lạt và mấy huyện quanh đó như Đức Trọng, Đơn Dương, Lạc Dương kéo về hồ. Người cầm chài, người mang lưới, có người đem nơm, đem rổ. Bùn lầy, lội khó đi, mà ai cũng ráng lội ra bắt cá. Cá bắt được, người ta bày bán ngay trên bờ hồ.\n\nRồi lòng hồ trống trơn hơn mười một tháng trời, để thợ vét bùn, làm cầu, làm đập. Chiều 31 tháng 12 năm 2010, tỉnh cho chặn dòng, bắt đầu tích nước lại. Báo Sài Gòn Giải Phóng ghi lúc đó việc vét bùn đã xong, và tính theo lượng nước suối đổ về thì chừng một tháng mặt hồ dâng lên được bốn mét.\n\nVậy đó bà con. Người Đà Lạt đi ngang hồ mỗi ngày, quen mặt nước xanh tới mức khó tưởng tượng có lúc nó cạn. Mà suốt năm 2010, đi qua đây là thấy lòng hồ trơ bùn, và bữa đầu tiên thì cả trăm người lội xuống bắt cá.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Hồ xả nước 22/1/2010, cạn khô cả đáy; mục đích nạo vét, sửa đập, mở rộng cầu Ông Đạo (đường vào trung tâm) [VnExpress 24/1/2010; Người Lao Động 24/1/2010]",
+   "nguon": [
+    "https://vnexpress.net/nguoi-da-lat-do-xo-ra-ho-xuan-huong-bat-ca-2154127.html",
+    "https://tuoitre.vn/nld/thoi-su-trong-nuoc/nguoi-da-lat-do-xo-ra-ho-xuan-huong-bat-ca-20100124104736284.htm"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Sáng 23/1/2010 hàng trăm người Đà Lạt và các huyện Đức Trọng, Đơn Dương, Lạc Dương mang chài, lưới, nơm, rổ ra bắt cá; bùn lầy; cá bán ngay bên bờ [Người Lao Động; VnExpress]",
+   "nguon": [
+    "https://tuoitre.vn/nld/thoi-su-trong-nuoc/nguoi-da-lat-do-xo-ra-ho-xuan-huong-bat-ca-20100124104736284.htm",
+    "https://vnexpress.net/nguoi-da-lat-do-xo-ra-ho-xuan-huong-bat-ca-2154127.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Hơn 11 tháng xả cạn để thi công; chiều 31/12/2010 chặn dòng tích nước lại [Người Lao Động 31/12/2010; SGGP 1/1/2011]. NLĐ cuối năm ghi \"tháng 2-2010\" xả cạn, lệch với tin đăng đúng lúc (22/1) → kể theo tin đăng đúng lúc",
+   "nguon": [
+    "https://nld.com.vn/phong-su-ky-su/chan-dong-tich-nuoc-tro-lai-cho-ho-xuan-huong-2010123108303976.htm",
+    "https://www.sggp.org.vn/da-lat-tich-nuoc-ho-xuan-huong-post198654.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Nạo vét đã xong; dự kiến mực nước lên khoảng 4 m trong vòng một tháng [SGGP 1/1/2011]",
+   "nguon": [
+    "https://www.sggp.org.vn/da-lat-tich-nuoc-ho-xuan-huong-post198654.html"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.942,
+ "lon": 108.442,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false,
+ "ghi_chu": "Toạ độ: nơi \"Hồ Xuân Hương\" trong stories_old_photos.json. Chuyện thoi-nao-vet-ho-xuan-huong đã kể vét hồ 1985, 1998 → bài này chỉ kể năm 2010, không nói \"lần thứ mấy\" (soat_nam_lech.md: hai cách đếm). Không kể chuyện đào vàng, đãi thiếc dưới đáy hồ (bị cấm), không nêu tiền. Cầu mới kể riêng ở nay3-cau-ong-dao-cau-moi-2011."
+}

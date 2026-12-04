@@ -1,0 +1,57 @@
+{
+ "slug": "nay3-ga-da-lat-tau-dem",
+ "ten": "Ga Đà Lạt",
+ "ten_cu": "Ga xe lửa Đà Lạt",
+ "ten_noi": "Ga Đà Lạt",
+ "loai": "chuyen_nay",
+ "chu_de": "Đà Lạt hôm nay",
+ "tieu_de": "Tàu cổ chạy đêm, đoàn tàu Hoàng hậu",
+ "cau_mo": "Bảy cây số đường ray xuống Trại Mát xưa nay quen chạy ban ngày. Từ năm 2024, tàu chạy cả buổi tối.",
+ "bai_ke": "Bà con mình ơi, bảy cây số đường ray từ ga Đà Lạt xuống Trại Mát xưa nay quen chạy ban ngày. Từ năm 2024, đường tàu này có thêm chuyến đêm.\n\nBáo VnExpress với Thời báo Kinh tế Sài Gòn cùng đưa tin: từ ngày 14 tháng 4 năm 2024, tuyến tàu cổ Đà Lạt – Trại Mát chạy thêm buổi tối. Mấy hôm trước đó tàu chạy thử. Các chuyến đêm xuất phát trong khoảng từ sáu giờ mười lăm tới chín giờ hai mươi tối. VnExpress kể tàu chạy ngang mấy vùng trồng hoa sáng đèn, trên tàu có trà atisô cho khách. Cùng dịp đó, người ta mở thêm một phòng chiếu phim tài liệu kể chuyện ga Đà Lạt hình thành ra sao.\n\nTới ngày 24 tháng 12 năm đó, ngành đường sắt đưa vào chạy một đoàn tàu mới tên La Reine, tiếng Pháp nghĩa là Hoàng hậu. Báo kể thiết kế lấy cảm hứng từ kiến trúc cung Nam Phương Hoàng hậu, pha giữa kiểu Đông Dương với kiểu Pháp. Mỗi toa có ba mươi sáu ghế xếp dọc hai bên cho khách ngó ra ngoài. Có khoang riêng mười hai chỗ cho cả nhà đi chung, đèn trang trí kiểu xưa, trên tàu có nhạc sống.\n\nVậy đó bà con. Nhà ga ba mái nhọn khánh thành từ năm 1938, giờ buổi tối cũng nghe tiếng còi tàu. Đi một chuyến đêm, mình ngồi toa tàu kiểu cũ mà ngó ra nhà kính sáng đèn của Đà Lạt bây giờ.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Từ 14/4/2024 tàu Đà Lạt – Trại Mát chạy đêm, xuất phát 18h15–21h20 hằng ngày; chạy thử 11–13/4 [VnExpress 12/4/2024; Thời báo Kinh tế Sài Gòn 12/4/2024]",
+   "nguon": [
+    "https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html",
+    "https://tuoitre.vn/saigontimes/tuyen-tau-co-da-lat-trai-mat-chay-them-buoi-toi-tu-giua-thang-4-106908518.htm"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Tàu đêm đi qua vùng trồng hoa đèn sáng; phục vụ trà atisô [VnExpress]",
+   "nguon": [
+    "https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Mở phòng chiếu phim tài liệu về lịch sử hình thành ga Đà Lạt [Thời báo Kinh tế Sài Gòn; VnExpress]",
+   "nguon": [
+    "https://tuoitre.vn/saigontimes/tuyen-tau-co-da-lat-trai-mat-chay-them-buoi-toi-tu-giua-thang-4-106908518.htm",
+    "https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Từ 24/12/2024 khai thác đoàn tàu La Reine (Hoàng hậu), cảm hứng từ kiến trúc cung Nam Phương Hoàng hậu, phong cách Đông Dương + Pháp; toa 36 ghế dọc hai bên; khoang VIP 12 chỗ; đèn kiểu cổ; nhạc sống [Tuổi Trẻ 24/12/2024; SGGP 24/12/2024]",
+   "nguon": [
+    "https://tuoitre.vn/duong-sat-ra-mat-doan-tau-lay-cam-hung-tu-kien-truc-cung-nam-phuong-hoang-hau-20241224182244247.htm",
+    "https://www.sggp.org.vn/khai-truong-doan-tau-la-reine-lay-cam-hung-tu-cung-nam-phuong-hoang-hau-post774692.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Nhà ga khánh thành cuối 11/1938 (L'Avenir du Tonkin 2/12/1938 trong tập entreprises-coloniales.fr tr. 55; Tràng An báo 9/12/1938 — xem soat_nam_lech.md)",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=55",
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381209.1.2"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.9422,
+ "lon": 108.4556,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false,
+ "ghi_chu": "Toạ độ: nơi \"Ga Đà Lạt\" trong stories_old_photos.json. Các chuyện cũ của ga dừng ở 1991 (làm lại 7 km) → bài này kể 2024. Không nêu giá vé, không nêu số chuyến cả năm (VOV 169% / SGGP 69% lệch). VnExpress đầu bài ghi phòng chiếu phim \"trên tàu\", thân bài và Thời báo Kinh tế Sài Gòn ghi phòng chiếu ở ga → không nói chỗ đặt."
+}

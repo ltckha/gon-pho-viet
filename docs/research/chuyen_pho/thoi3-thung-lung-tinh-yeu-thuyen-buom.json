@@ -1,0 +1,48 @@
+{
+ "slug": "thoi3-thung-lung-tinh-yeu-thuyen-buom",
+ "ten": "Thung lũng Tình Yêu",
+ "ten_cu": "Vallée d'Amour",
+ "ten_noi": "Thung lũng Tình Yêu",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt 1945–1999",
+ "tieu_de": "Thuyền buồm trên hồ Đa Thiện",
+ "cau_mo": "Bây giờ xuống Thung lũng Tình Yêu thấy thuyền đạp. Đầu những năm 1990, ở góc hồ còn có thuyền buồm.",
+ "bai_ke": "Bà con mình ơi, xuống Thung lũng Tình Yêu bây giờ thấy thuyền đạp, thấy đủ thứ trò chơi. Hồi đầu những năm 1990, mặt hồ ở đây có thêm một thứ: thuyền buồm.\n\nCái hồ dưới đáy thung lũng là hồ Đa Thiện, có từ năm 1972, khi người ta đắp một con đập ngang thung lũng. Cuốn sách du lịch Dalat Langbiang, soạn năm 1991, tả đây là chỗ mấy con suối nhỏ từ núi cao chảy về gặp nhau, thành một mặt nước trong, uốn quanh thung lũng rợp bóng thông.\n\nSách kể ở một góc hồ có mấy chiếc thuyền buồm sơn màu sặc sỡ neo sẵn. Khách thì ngồi thuyền máy lướt trên mặt hồ. Sách còn rủ đôi lứa ngồi thuyền ra một góc hồ vắng, dựng lều, ngồi ngắm cảnh với nhau.\n\nCó nguồn ghi năm 1998, thung lũng cùng mấy thắng cảnh khác quanh Đà Lạt được xếp hạng di tích quốc gia.\n\nRồi Tết năm 2000, một đoàn khách nước ngoài đạp xe lên Đà Lạt có ghé thung lũng. Nhật ký của họ ghi: chỗ nghỉ mát cũ của người Pháp, nay có thuyền đạp nước và mấy trò vui cho các cặp tình nhân. Một chuyến đạp xe khác của họ kể đây là chỗ khách Sài Gòn hay lên chơi.\n\nVậy đó bà con. Thuyền buồm thì bây giờ ít ai nhắc. Còn cái hồ trong thung lũng thông này, từ hồi đó tới giờ, vẫn là chỗ người ta rủ nhau xuống ngồi thuyền.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Năm 1972 đắp đập ngang thung lũng thành hồ Đa Thiện [Mạnh Thường 2000, tr. 155; Wikipedia Biên niên sử năm 1972]",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=156",
+    "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_1970"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Năm 1991: suối nhỏ từ núi cao gặp nhau thành hồ trong giữa thung lũng thông; \"At one corner of the lake are moored a number of brightly coloured sailing-boats\"; thuyền máy đưa đôi lứa ra góc hồ vắng dựng lều [Võ Lê Hồng, tờ PDF 45] — một nguồn, bài kể ghi \"sách kể\"",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=45"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Năm 1998 Thung lũng Tình Yêu cùng hồ Than Thở, Tuyền Lâm, thác Prenn, Datanla, Cam Ly thành di tích quốc gia [Wikipedia Biên niên sử, không dẫn nguồn] → \"có nguồn ghi\"",
+   "nguon": [
+    "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_1990"
+   ],
+   "do_chac": "chưa chắc"
+  },
+  {
+   "du_kien": "Tết 2000: \"The \\\"Valley D'Amour\\\" is an old French resort now featuring paddle boats and other romance-inspiring attractions\" [VeloAsia]; chuyến Giáng sinh (12/1999 hoặc 12/2000): \"a popular destination of Saigon tourists\" [VeloAsia]",
+   "nguon": [
+    "https://www.veloasia.com/library/diary/tet2000/tet_dalat.html",
+    "https://veloasia.com/library/diary/xmas2000/diary_dalat.html"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.9808,
+ "lon": 108.4504,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false,
+ "ghi_chu": "Toạ độ: nơi \"Thung lũng Tình Yêu\" trong stories_old_photos.json. Chuyện chính đã kể tên Vallée d'Amour, năm 1953, đập 1972 → bài này chỉ nhắc đập một câu, kể cảnh hồ 1991–2000. Năm di tích 1998 chỉ có Wikipedia → \"có nguồn ghi\". Không kể vụ đào thiếc 2006 (vụ án)."
+}

@@ -1,0 +1,48 @@
+{
+ "slug": "thoi3-dai-hoc-da-lat-mo-lai",
+ "ten": "Đại học Đà Lạt",
+ "ten_cu": "Viện Đại học Đà Lạt",
+ "ten_noi": "Đại học Đà Lạt",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt 1945–1999",
+ "tieu_de": "Từ bảy khoa tới mười tám ngành",
+ "cau_mo": "Ngọn đồi thông có tháp chuông tam giác là Trường Đại học Đà Lạt. Bữa nay kể chuyện mấy năm đầu trường mở lại.",
+ "bai_ke": "Bà con mình ơi, ngọn đồi thông có tháp chuông tam giác này là Trường Đại học Đà Lạt. Chuyện tên giảng đường, chuyện chữ Thụ nhân, bà con nghe rồi. Bữa nay kể mấy năm đầu trường mở lại.\n\nNgày 27 tháng 10 năm 1976, Trường Đại học Đà Lạt được thành lập, kế thừa Viện Đại học Đà Lạt cũ trên ngọn đồi này. Theo cuốn sách du lịch Dalat Langbiang, khóa sinh viên đầu tiên vào học năm học 1977–1978.\n\nCũng cuốn sách đó, soạn đầu những năm 1990, kể lúc ấy trường có bảy khoa: Toán, Lý, Hóa, Sinh, Văn, Sử và tiếng Anh. Trường dạy người làm nghiên cứu, dạy thầy cô cho đại học, cao đẳng, trường trung học, và người làm khoa học kỹ thuật cho nông nghiệp, lâm nghiệp cùng nhiều ngành khác. Sách ghi việc dạy học của trường hợp với nhu cầu của Tây Nguyên và mấy tỉnh ven biển.\n\nChừng mười năm sau, một cuốn sách ảnh về Đà Lạt soạn cuối thập niên 1990 ghi: mỗi năm trường nhận hơn hai ngàn năm trăm sinh viên, vào mười tám ngành học. Khuôn viên rộng hơn bốn mươi héc ta. Phía nam nhìn xuống sân golf Đồi Cù với hồ Xuân Hương, sau lưng là dãy Lang Biang. Sách còn ghi trường đã có quan hệ với chừng ba chục tổ chức, trường đại học nước ngoài.\n\nVậy đó bà con. Từ khóa sinh viên đầu tiên sau ngày mở lại, tới cuối thế kỷ, ngọn đồi thông này mỗi năm đón thêm hơn hai ngàn rưỡi sinh viên mới.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Ngày 27/10/1976 lập Trường Đại học Đà Lạt, kế thừa Viện Đại học Đà Lạt [Võ Lê Hồng 1992, tờ PDF 67; Wikipedia Biên niên sử năm 1976; SGGP \"65 năm\"]. Số quyết định lệch (126/TTg ở Võ Lê Hồng, 426 ở SGGP) → không nêu số",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=67",
+    "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_1970",
+    "https://www.sggp.org.vn/truong-dai-hoc-da-lat-gap-mat-65-nam-hinh-thanh-va-phat-trien-post714660.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Khoá đầu năm học 1977–1978 [Võ Lê Hồng, tờ PDF 67] — một nguồn, bài kể ghi \"theo cuốn sách\"",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=67"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Khoảng 1991: 7 khoa (Toán, Lý, Hoá, Sinh, Văn, Sử, tiếng Anh); đào tạo nhà nghiên cứu, giáo viên, người làm khoa học kỹ thuật cho nông, lâm nghiệp…; hợp Tây Nguyên và các tỉnh ven biển [Võ Lê Hồng, tờ PDF 67]. Bỏ \"national defense\" trong danh sách ngành",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=67"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Cuối thập niên 1990: mỗi năm nhận trên 2.500 sinh viên, 18 ngành; khuôn viên hơn 40 ha; phía Nam là sân golf Đồi Cù và hồ Xuân Hương, sau lưng dãy Langbiang; quan hệ với 30 tổ chức quốc tế và trường đại học [Mạnh Thường 2000, tr. 153]",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=154"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.95609,
+ "lon": 108.44538,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false,
+ "ghi_chu": "Toạ độ: nơi \"Đại học Đà Lạt\" trong stories_old_photos.json. Chuyện chính dai-hoc-da-lat.json đã kể tên giảng đường, chữ Thụ nhân, tháp chuông, năm 1958 → bài này chỉ kể 1976–1999. Không nêu số quyết định (hai nguồn lệch 126/426). Không kể bằng khen, huân chương."
+}

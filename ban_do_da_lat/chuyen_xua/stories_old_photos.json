@@ -224,6 +224,52 @@
      "chua_chac": false
     },
     {
+     "tieu_de": "Một năm hồ Xuân Hương cạn đáy",
+     "cau_mo": "Mặt hồ Xuân Hương xanh vậy, mà có một năm hồ gần như không còn nước. Bữa đầu tiên, cả trăm người lội xuống bắt cá.",
+     "bai_ke": "Bà con mình ơi, hồ Xuân Hương giữa phố có một năm gần như không có nước.\n\nĐầu năm 2010, thành phố xả nước hồ để vét bùn, sửa con đập và làm lại cầu Ông Đạo, khúc đường vô trung tâm. Báo VnExpress với báo Người Lao Động cùng kể: xả nước hôm 22 tháng 1, hồ cạn khô cả đáy.\n\nSáng 23 tháng 1, hàng trăm người ở Đà Lạt và mấy huyện quanh đó như Đức Trọng, Đơn Dương, Lạc Dương kéo về hồ. Người cầm chài, người mang lưới, có người đem nơm, đem rổ. Bùn lầy, lội khó đi, mà ai cũng ráng lội ra bắt cá. Cá bắt được, người ta bày bán ngay trên bờ hồ.\n\nRồi lòng hồ trống trơn hơn mười một tháng trời, để thợ vét bùn, làm cầu, làm đập. Chiều 31 tháng 12 năm 2010, tỉnh cho chặn dòng, bắt đầu tích nước lại. Báo Sài Gòn Giải Phóng ghi lúc đó việc vét bùn đã xong, và tính theo lượng nước suối đổ về thì chừng một tháng mặt hồ dâng lên được bốn mét.\n\nVậy đó bà con. Người Đà Lạt đi ngang hồ mỗi ngày, quen mặt nước xanh tới mức khó tưởng tượng có lúc nó cạn. Mà suốt năm 2010, đi qua đây là thấy lòng hồ trơ bùn, và bữa đầu tiên thì cả trăm người lội xuống bắt cá.",
+     "nguon": [
+      "https://vnexpress.net/nguoi-da-lat-do-xo-ra-ho-xuan-huong-bat-ca-2154127.html",
+      "https://tuoitre.vn/nld/thoi-su-trong-nuoc/nguoi-da-lat-do-xo-ra-ho-xuan-huong-bat-ca-20100124104736284.htm",
+      "https://nld.com.vn/phong-su-ky-su/chan-dong-tich-nuoc-tro-lai-cho-ho-xuan-huong-2010123108303976.htm",
+      "https://www.sggp.org.vn/da-lat-tich-nuoc-ho-xuan-huong-post198654.html"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Hồ xả nước 22/1/2010, cạn khô cả đáy; mục đích nạo vét, sửa đập, mở rộng cầu Ông Đạo (đường vào trung tâm) [VnExpress 24/1/2010; Người Lao Động 24/1/2010]",
+       "nguon": [
+        "https://vnexpress.net/nguoi-da-lat-do-xo-ra-ho-xuan-huong-bat-ca-2154127.html",
+        "https://tuoitre.vn/nld/thoi-su-trong-nuoc/nguoi-da-lat-do-xo-ra-ho-xuan-huong-bat-ca-20100124104736284.htm"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Sáng 23/1/2010 hàng trăm người Đà Lạt và các huyện Đức Trọng, Đơn Dương, Lạc Dương mang chài, lưới, nơm, rổ ra bắt cá; bùn lầy; cá bán ngay bên bờ [Người Lao Động; VnExpress]",
+       "nguon": [
+        "https://tuoitre.vn/nld/thoi-su-trong-nuoc/nguoi-da-lat-do-xo-ra-ho-xuan-huong-bat-ca-20100124104736284.htm",
+        "https://vnexpress.net/nguoi-da-lat-do-xo-ra-ho-xuan-huong-bat-ca-2154127.html"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Hơn 11 tháng xả cạn để thi công; chiều 31/12/2010 chặn dòng tích nước lại [Người Lao Động 31/12/2010; SGGP 1/1/2011]. NLĐ cuối năm ghi \"tháng 2-2010\" xả cạn, lệch với tin đăng đúng lúc (22/1) → kể theo tin đăng đúng lúc",
+       "nguon": [
+        "https://nld.com.vn/phong-su-ky-su/chan-dong-tich-nuoc-tro-lai-cho-ho-xuan-huong-2010123108303976.htm",
+        "https://www.sggp.org.vn/da-lat-tich-nuoc-ho-xuan-huong-post198654.html"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Nạo vét đã xong; dự kiến mực nước lên khoảng 4 m trong vòng một tháng [SGGP 1/1/2011]",
+       "nguon": [
+        "https://www.sggp.org.vn/da-lat-tich-nuoc-ho-xuan-huong-post198654.html"
+       ],
+       "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    },
+    {
      "tieu_de": "Ai nghĩ ra cái hồ giữa phố",
      "cau_mo": "Hồ Xuân Hương hiện ra rồi đó bà con. Cái hồ này do người làm ra, mà ai nghĩ ra nó thì sách báo kể không giống nhau.",
      "bai_ke": "Bà con mình ơi, hồ Xuân Hương là hồ người ta đắp đập mà thành. Vậy ai nghĩ ra cái hồ này? Sách báo kể không giống nhau đâu.\n\nWikipedia tiếng Việt ghi năm 1919, theo sáng kiến của công sứ Cunhac, kỹ sư Labbé cho chặn dòng suối Cam Ly. Còn báo Tuổi Trẻ, thuật lại sách của sử gia Eric Jennings, thì kể ý chặn suối làm hồ là của ông Jean O'Neill, người vẽ đồ án cho Đà Lạt hồi đó. Hai nguồn lệch nhau, tụi em kể cả hai cho bà con nghe.\n\nHồ đầu tiên chưa phải dáng bây giờ. Cũng theo Jennings, phải tới đồ án của kiến trúc sư Louis-Georges Pineau năm 1932, con đập mới được đặt đúng chỗ hiện nay, và hồ được nới rộng ra thành hình mình thấy. Wikipedia ghi con đập đá ấy do kỹ sư Trần Đăng Khoa vẽ và xây, người ta quen gọi là cầu Ông Đạo.\n\nHồ đẹp thì ai cũng muốn cất nhà sát bờ. Theo Jennings, hồi thập niên 1930 có một tờ báo ở Sài Gòn đăng bài than: đem viên ngọc ấy bóp nghẹt trong một vành đai biệt thự rẻ tiền là chuyện báng bổ.\n\nRồi quanh hồ có chỗ cho mọi người. Cuốn Cao nguyên miền Thượng, in cuối thập niên 1960, gọi hồ là Hồ Lớn, chu vi gần năm cây số. Sách kể quanh hồ có hai vườn hoa công cộng tên Tao Đàn và Bích Câu cho khách dừng chân, có thuyền đạp nước, có đèn néon quanh bờ. Cái tên Bích Câu tới giờ vẫn còn: mới đây báo kể thành phố cho làm lại khu Bích Câu bên hồ thành công viên.\n\nVậy đó bà con. Cái hồ giữa phố là ý của nhiều người, qua nhiều bản đồ án, mới có dáng hôm nay.",
@@ -682,6 +728,61 @@
     }
    ],
    "chuyen_them": [
+    {
+     "tieu_de": "Cây cầu bốn làn xe trên mặt đập",
+     "cau_mo": "Cầu Ông Đạo mình đang chạy qua không còn là cây cầu thời Pháp. Nó mới làm lại hồi đầu năm 2011.",
+     "bai_ke": "Bà con mình ơi, Cầu Ông Đạo mình đang chạy qua đây không còn là cây cầu thời Pháp nữa đâu. Nó được làm lại cách nay chừng mười lăm năm.\n\nCây cầu cũ là mặt con đập giữ nước của hồ Xuân Hương, do người Pháp xây. Báo Người Lao Động kể tới cuối những năm 2000, cầu cũ không còn hợp với cảnh quan, cũng không còn hợp với xe cộ qua lại. Đầu năm 2010, nước hồ được xả cạn để vét bùn và dựng cầu mới.\n\nBáo kể làm không dễ. Công trình cũ có kết cấu phức tạp, thợ không lường hết. Chỗ làm thì chật, lại vừa làm vừa phải dẫn dòng nước đi chỗ khác, nên chậm.\n\nChiều 26 tháng 1 năm 2011, sau chừng một năm, cầu mới thông xe, cùng lúc hồ được tích nước lại. Báo Người Lao Động với báo Thanh Niên cùng ghi cầu rộng mười lăm mét, bốn làn xe. Còn dài bao nhiêu thì báo này ghi một trăm lẻ năm mét, báo kia ghi gần một trăm ba chục mét, nên tụi em chỉ nói hơn trăm mét.\n\nCây cầu mới vẫn làm cái việc cũ: giữ nước cho hồ. Báo kể dưới cầu có hệ thống xi phông, mùa mưa lũ thì tự xả nước đi. Báo Thanh Niên ghi hệ thống ấy có mười hai cửa, tự điều chỉnh mực nước hồ.\n\nVậy đó bà con. Cái tên Ông Đạo thì giữ từ hồi xưa. Còn mặt cầu dưới bánh xe mình bây giờ là cây cầu của năm 2011.",
+     "nguon": [
+      "https://nld.com.vn/phong-su-ky-su/chan-dong-tich-nuoc-tro-lai-cho-ho-xuan-huong-2010123108303976.htm",
+      "https://www.sggp.org.vn/da-lat-tich-nuoc-ho-xuan-huong-post198654.html",
+      "https://tuoitre.vn/nld/xa-hoi/thong-xe-cau-ong-dao-bac-qua-ho-xuan-huong-20110127084325627.htm",
+      "https://thanhnien.vn/thong-tuyen-cau-ong-dao-da-lat-185367178.htm"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Cầu cũ do người Pháp xây, không còn phù hợp cảnh quan và nhu cầu giao thông; hồ xả cạn từ đầu 2010 để nạo vét, xây cầu [Người Lao Động 31/12/2010; SGGP 1/1/2011]",
+       "nguon": [
+        "https://nld.com.vn/phong-su-ky-su/chan-dong-tich-nuoc-tro-lai-cho-ho-xuan-huong-2010123108303976.htm",
+        "https://www.sggp.org.vn/da-lat-tich-nuoc-ho-xuan-huong-post198654.html"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Thi công vướng kết cấu phức tạp của công trình cũ, mặt bằng chật, vừa làm vừa dẫn dòng [Người Lao Động 27/1/2011]",
+       "nguon": [
+        "https://tuoitre.vn/nld/xa-hoi/thong-xe-cau-ong-dao-bac-qua-ho-xuan-huong-20110127084325627.htm"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Thông xe chiều 26/1/2011 sau một năm xây mới, cùng lúc tích nước hồ; rộng 15 m, 4 làn xe [Người Lao Động 27/1/2011; Thanh Niên 26/1/2011]",
+       "nguon": [
+        "https://tuoitre.vn/nld/xa-hoi/thong-xe-cau-ong-dao-bac-qua-ho-xuan-huong-20110127084325627.htm",
+        "https://thanhnien.vn/thong-tuyen-cau-ong-dao-da-lat-185367178.htm"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Chiều dài lệch: 105 m (Người Lao Động) / gần 130 m (Thanh Niên) → kể \"hơn trăm mét\"",
+       "nguon": [
+        "https://tuoitre.vn/nld/xa-hoi/thong-xe-cau-ong-dao-bac-qua-ho-xuan-huong-20110127084325627.htm",
+        "https://thanhnien.vn/thong-tuyen-cau-ong-dao-da-lat-185367178.htm"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Có xi phông tràn, hệ thống thoát lũ (thiết kế 244 m³/s) [SGGP 1/1/2011: phần xi phông tràn đã xong; NLĐ 27/1/2011]; hệ thống xi phông tự động 12 cửa điều tiết mực nước [Thanh Niên]",
+       "nguon": [
+        "https://www.sggp.org.vn/da-lat-tich-nuoc-ho-xuan-huong-post198654.html",
+        "https://tuoitre.vn/nld/xa-hoi/thong-xe-cau-ong-dao-bac-qua-ho-xuan-huong-20110127084325627.htm",
+        "https://thanhnien.vn/thong-tuyen-cau-ong-dao-da-lat-185367178.htm"
+       ],
+       "do_chac": "cao"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    },
     {
      "tieu_de": "Hai cái hồ thành một",
      "cau_mo": "Mình đang chạy trên mặt con đập của hồ Xuân Hương. Hồi xưa, sau lưng con đập này không phải một mà là hai cái hồ đó bà con.",
@@ -1512,6 +1613,62 @@
      "chua_chac": false
     },
     {
+     "tieu_de": "Tàu cổ chạy đêm, đoàn tàu Hoàng hậu",
+     "cau_mo": "Bảy cây số đường ray xuống Trại Mát xưa nay quen chạy ban ngày. Từ năm 2024, tàu chạy cả buổi tối.",
+     "bai_ke": "Bà con mình ơi, bảy cây số đường ray từ ga Đà Lạt xuống Trại Mát xưa nay quen chạy ban ngày. Từ năm 2024, đường tàu này có thêm chuyến đêm.\n\nBáo VnExpress với Thời báo Kinh tế Sài Gòn cùng đưa tin: từ ngày 14 tháng 4 năm 2024, tuyến tàu cổ Đà Lạt – Trại Mát chạy thêm buổi tối. Mấy hôm trước đó tàu chạy thử. Các chuyến đêm xuất phát trong khoảng từ sáu giờ mười lăm tới chín giờ hai mươi tối. VnExpress kể tàu chạy ngang mấy vùng trồng hoa sáng đèn, trên tàu có trà atisô cho khách. Cùng dịp đó, người ta mở thêm một phòng chiếu phim tài liệu kể chuyện ga Đà Lạt hình thành ra sao.\n\nTới ngày 24 tháng 12 năm đó, ngành đường sắt đưa vào chạy một đoàn tàu mới tên La Reine, tiếng Pháp nghĩa là Hoàng hậu. Báo kể thiết kế lấy cảm hứng từ kiến trúc cung Nam Phương Hoàng hậu, pha giữa kiểu Đông Dương với kiểu Pháp. Mỗi toa có ba mươi sáu ghế xếp dọc hai bên cho khách ngó ra ngoài. Có khoang riêng mười hai chỗ cho cả nhà đi chung, đèn trang trí kiểu xưa, trên tàu có nhạc sống.\n\nVậy đó bà con. Nhà ga ba mái nhọn khánh thành từ năm 1938, giờ buổi tối cũng nghe tiếng còi tàu. Đi một chuyến đêm, mình ngồi toa tàu kiểu cũ mà ngó ra nhà kính sáng đèn của Đà Lạt bây giờ.",
+     "nguon": [
+      "https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html",
+      "https://tuoitre.vn/saigontimes/tuyen-tau-co-da-lat-trai-mat-chay-them-buoi-toi-tu-giua-thang-4-106908518.htm",
+      "https://tuoitre.vn/duong-sat-ra-mat-doan-tau-lay-cam-hung-tu-kien-truc-cung-nam-phuong-hoang-hau-20241224182244247.htm",
+      "https://www.sggp.org.vn/khai-truong-doan-tau-la-reine-lay-cam-hung-tu-cung-nam-phuong-hoang-hau-post774692.html",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=55",
+      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381209.1.2"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Từ 14/4/2024 tàu Đà Lạt – Trại Mát chạy đêm, xuất phát 18h15–21h20 hằng ngày; chạy thử 11–13/4 [VnExpress 12/4/2024; Thời báo Kinh tế Sài Gòn 12/4/2024]",
+       "nguon": [
+        "https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html",
+        "https://tuoitre.vn/saigontimes/tuyen-tau-co-da-lat-trai-mat-chay-them-buoi-toi-tu-giua-thang-4-106908518.htm"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Tàu đêm đi qua vùng trồng hoa đèn sáng; phục vụ trà atisô [VnExpress]",
+       "nguon": [
+        "https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Mở phòng chiếu phim tài liệu về lịch sử hình thành ga Đà Lạt [Thời báo Kinh tế Sài Gòn; VnExpress]",
+       "nguon": [
+        "https://tuoitre.vn/saigontimes/tuyen-tau-co-da-lat-trai-mat-chay-them-buoi-toi-tu-giua-thang-4-106908518.htm",
+        "https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Từ 24/12/2024 khai thác đoàn tàu La Reine (Hoàng hậu), cảm hứng từ kiến trúc cung Nam Phương Hoàng hậu, phong cách Đông Dương + Pháp; toa 36 ghế dọc hai bên; khoang VIP 12 chỗ; đèn kiểu cổ; nhạc sống [Tuổi Trẻ 24/12/2024; SGGP 24/12/2024]",
+       "nguon": [
+        "https://tuoitre.vn/duong-sat-ra-mat-doan-tau-lay-cam-hung-tu-kien-truc-cung-nam-phuong-hoang-hau-20241224182244247.htm",
+        "https://www.sggp.org.vn/khai-truong-doan-tau-la-reine-lay-cam-hung-tu-cung-nam-phuong-hoang-hau-post774692.html"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Nhà ga khánh thành cuối 11/1938 (L'Avenir du Tonkin 2/12/1938 trong tập entreprises-coloniales.fr tr. 55; Tràng An báo 9/12/1938 — xem soat_nam_lech.md)",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=55",
+        "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381209.1.2"
+       ],
+       "do_chac": "cao"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    },
+    {
      "tieu_de": "Ngủ một đêm trên tàu lên núi",
      "cau_mo": "Ngôi ga ba mái nhọn này từng đón những chuyến tàu chạy suốt đêm từ Sài Gòn lên, khách ngủ trên giường tàu, sáng ra đã tới Đà Lạt.",
      "bai_ke": "Bà con mình ơi, ngôi ga ba mái nhọn này từng đón những chuyến tàu chạy suốt đêm từ Sài Gòn lên.\n\nTrước khi có đường sắt tới tận nơi, khách Sài Gòn muốn lên Đà Lạt nghỉ cuối tuần thì tối thứ Sáu đi tàu tới Phan Rang. Xuống ga đã có ô tô chờ sẵn, chạy thêm chừng ba tiếng qua đồi thông mới tới.\n\nRồi người ta làm khúc đường sắt leo núi, có đoạn gắn răng cưa. Một luận án thời đó viết rõ: tuyến này làm ra chỉ để khách dễ lên khu nghỉ mát trên cao nguyên. Báo xưa kể tuyến làm từng khúc. Khúc răng cưa đầu tiên leo lên đèo Bellevue, nay là đèo Ngoạn Mục, khánh thành trước đó gần sáu năm. Tới ngày 1 tháng 12 năm 1932 thì tàu chạy được tới Đà Lạt.\n\nMột cuốn sách du lịch Đông Dương in năm 1938 kể: tuyến Tháp Chàm – Đà Lạt có tàu đêm chạy hằng ngày, có giường nằm. Sách vạch luôn lịch đi cho khách: chín giờ tối lên tàu ở Sài Gòn, ngủ một giấc trên giường tàu, tám giờ ba mươi ba sáng hôm sau là tới Đà Lạt.\n\nTối còn ở Sài Gòn nóng hầm hập, sáng mở mắt ra đã thấy rừng thông, sương mù, trời se lạnh.\n\nNghe kể hồi đó mỗi ngày có hai đôi tàu chạy giữa Đà Lạt và Sài Gòn, khách lúc nào cũng đông.\n\nRồi tuyến đường dài ấy ngưng chạy. Bây giờ ở ga Đà Lạt chỉ còn tàu ngắn xuống Trại Mát. Tháng Tư năm 2024, người ta mở thêm chuyến tàu đêm, mà chỉ chạy chừng bảy cây số.\n\nVậy đó bà con. Có một thời, người ta lên Đà Lạt bằng một giấc ngủ trên tàu.",
@@ -2010,6 +2167,68 @@
         "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=41"
        ],
        "do_chac": "cao"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    },
+    {
+     "tieu_de": "Khách sạn cũ sửa lại đón thế kỷ mới",
+     "cau_mo": "Khách sạn trắng trên đồi nhìn xuống hồ Xuân Hương này, đầu những năm 1990 đã phải nghỉ mấy năm để sửa lại.",
+     "bai_ke": "Bà con mình ơi, khách sạn trắng trên ngọn đồi nhìn xuống hồ Xuân Hương này, có một hồi phải đóng cửa mấy năm để sửa lại.\n\nCuốn sách du lịch Dalat Langbiang, soạn năm 1991, có in danh sách khách sạn của Công ty Du lịch Lâm Đồng. Đứng đầu danh sách là khách sạn Palace, số 2 Trần Phú. Hồi đó nó vẫn là khách sạn của công ty du lịch tỉnh.\n\nCũng từ năm 1991, một liên doanh giữa công ty du lịch tỉnh với một công ty nước ngoài bắt tay vào sửa khách sạn. Một tờ tin du lịch tiếng Anh năm 2001 kể hợp đồng ấy không chỉ có Palace. Còn có khách sạn Du Parc gần đó, mười sáu căn biệt thự, và thêm chín lỗ cho sân golf Đồi Cù bên kia hồ.\n\nNăm 1995, khách sạn mở cửa lại, mang tên Sofitel Dalat Palace, do một tập đoàn khách sạn của Pháp trông coi. Tờ tin kia viết khách sạn đã lấy lại chỗ đứng trong hàng khách sạn sang trọng lâu đời của châu Á.\n\nCuối thập niên 1990, một cuốn sách ảnh về Đà Lạt chú thích: khách sạn xây từ trước năm 1945, nay đã tu sửa, nâng cấp theo tiêu chuẩn quốc tế. Khuôn viên rộng chừng hai héc ta rưỡi, quanh là vườn hoa, rừng thông. Trước mặt là hồ, bên kia hồ là sân golf. Tết năm 2000, một đoàn khách nước ngoài đạp xe lên Đà Lạt ở lại đây, cũng ghi trong nhật ký là khách sạn vừa được sửa xong.\n\nVậy đó bà con. Ngôi khách sạn có từ đầu thế kỷ trước, tới những năm chín mươi lại được sửa sang thêm một lần, để đón khách bước qua thế kỷ mới.",
+     "nguon": [
+      "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=21",
+      "https://www.asiatraveltips.com/travelnews2001/14November2001Dalat.htm",
+      "https://famoushotels.org/hotels/dalat-palace",
+      "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_1990",
+      "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=148",
+      "https://www.veloasia.com/library/diary/tet2000/tet_dalat.html"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Năm 1991 Palace đứng đầu danh sách khách sạn của Công ty Du lịch Lâm Đồng (2 Trần Phú) [Võ Lê Hồng, Dalat Langbiang, tờ PDF 21]",
+       "nguon": [
+        "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=21"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Năm 1991 bắt đầu sửa Palace; liên doanh Dalat Resort Inc (Công ty Du lịch Lâm Đồng + Danao International) [Asia Travel Tips 14/11/2001; famoushotels.org: \"The renovation … started in 1991\"; Wikipedia Biên niên sử, năm 1991: nâng cấp Palace, Đồi Cù, biệt thự Trần Hưng Đạo]",
+       "nguon": [
+        "https://www.asiatraveltips.com/travelnews2001/14November2001Dalat.htm",
+        "https://famoushotels.org/hotels/dalat-palace",
+        "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_1990"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Hợp đồng gồm Palace, Du Parc (2001 là Novotel), 16 biệt thự, thêm 9 lỗ golf [Asia Travel Tips 2001]",
+       "nguon": [
+        "https://www.asiatraveltips.com/travelnews2001/14November2001Dalat.htm"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Mở lại năm 1995 tên Sofitel Dalat Palace, tập đoàn Accor (Pháp) quản lý; \"regained its rightful place as one of the elegant Grande Dames of Asian hotels\" [Asia Travel Tips 2001; famoushotels.org]",
+       "nguon": [
+        "https://www.asiatraveltips.com/travelnews2001/14November2001Dalat.htm",
+        "https://famoushotels.org/hotels/dalat-palace"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Cuối thập niên 1990: xây từ trước 1945, nay tu sửa nâng cấp theo tiêu chuẩn quốc tế; khuôn viên ~2,5 ha, vườn hoa, rừng thông, nhìn ra hồ và sân golf 18 lỗ [Mạnh Thường 2000, tr. 147]",
+       "nguon": [
+        "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=148"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Tết 2000 đoàn xe đạp VeloAsia ở \"the Dalat Sofitel Palace … a recently restored French Colonial Hotel\"",
+       "nguon": [
+        "https://www.veloasia.com/library/diary/tet2000/tet_dalat.html"
+       ],
+       "do_chac": "vừa"
       }
      ],
      "ngay_kiem": "2026-12-04",
@@ -2708,7 +2927,47 @@
      "khong_ro_cho": false
     }
    ],
-   "slug_pho": "trieu-viet-vuong"
+   "slug_pho": "trieu-viet-vuong",
+   "chuyen_them": [
+    {
+     "tieu_de": "Dinh vua, đồ đạc còn nguyên chỗ",
+     "cau_mo": "Vô Dinh III, khách thích nhất là mấy căn phòng còn bày như hồi vua ở. Chuyện khách được vô tận phòng ngủ vua, hoàng hậu đã có từ mấy chục năm nay.",
+     "bai_ke": "Bà con mình ơi, nhiều người vô Dinh III thích nhất là được nhìn mấy căn phòng còn bày biện như hồi vua ở. Mà chuyện khách được bước vô coi tận phòng ngủ của vua, của hoàng hậu, đã có từ mấy chục năm nay.\n\nCuốn sách du lịch Dalat Langbiang của Công ty Du lịch Lâm Đồng, soạn năm 1991, đã đưa Dinh III vào những chỗ nên ghé. Sách tả dinh mang vẻ uy nghi mà ấm cúng của một gia đình hoàng tộc. Khách đi qua phòng làm việc của vua Bảo Đại, sách ghi ở đó vẫn còn thấy mấy cái ấn của vua. Rồi tới phòng ngủ của hoàng hậu Nam Phương, phòng của các hoàng tử, công chúa. Sách khen đây đúng là một biệt thự thanh lịch giữa cảnh nên thơ.\n\nGần chục năm sau, một cuốn sách ảnh về Đà Lạt chú thích: dinh có hai mươi lăm phòng, bài trí theo kiểu một gia đình hoàng tộc, mọi thứ đồ đạc tới nay vẫn còn giữ nguyên. Sách chỉ đường: dinh nằm trên đồi thông, đường Lê Hồng Phong, cách Viện Pasteur chừng năm trăm mét.\n\nCó nguồn ghi từ giữa năm 2000, dinh được giao cho một công ty du lịch lo việc đón khách.\n\nVậy đó bà con. Bàn ghế, giường tủ trong dinh đứng yên chỗ cũ qua mấy chục năm. Khách thì hết lớp này tới lớp khác, mà ai bước vô cũng được thấy căn nhà gần như ngày vua còn ở.",
+     "nguon": [
+      "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=55",
+      "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=56",
+      "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=152",
+      "https://vi.wikipedia.org/w/index.php?title=Dinh_III&oldid=75852801"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Năm 1991 khách xem phòng làm việc của vua \"where his seals can still be found\", phòng ngủ Nam Phương hoàng hậu, các hoàng tử, công chúa; dinh \"majestic and warm air of the royal family\", \"an elegant villa amidst a romantic setting\" [Võ Lê Hồng, tờ PDF 55–56]. Bỏ câu nhận xét về vua của sách",
+       "nguon": [
+        "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=55",
+        "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=56"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Cuối thập niên 1990: dinh 25 phòng, bài trí của một gia đình hoàng tộc, \"Mọi thứ đồ đạc bài trí trong dinh đến nay vẫn còn giữ nguyên\"; trên đồi thông, đường Lê Hồng Phong, cách Viện Pasteur ~500 m [Mạnh Thường 2000, tr. 151]. Hai sách cùng cho thấy thập niên 1990 dinh mở cho khách xem, đồ đạc còn nguyên",
+       "nguon": [
+        "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=152",
+        "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=56"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Giữa năm 2000 Dinh III giao Công ty du lịch dịch vụ Xuân Hương quản lý [Wikipedia \"Dinh III\", không dẫn nguồn] → \"có nguồn ghi\"",
+       "nguon": [
+        "https://vi.wikipedia.org/w/index.php?title=Dinh_III&oldid=75852801"
+       ],
+       "do_chac": "chưa chắc"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    }
+   ]
   },
   {
    "id": "truong_cao_dang_da_lat",
@@ -7351,6 +7610,53 @@
      ],
      "ngay_kiem": "2026-12-03",
      "chua_chac": false
+    },
+    {
+     "tieu_de": "Thuyền buồm trên hồ Đa Thiện",
+     "cau_mo": "Bây giờ xuống Thung lũng Tình Yêu thấy thuyền đạp. Đầu những năm 1990, ở góc hồ còn có thuyền buồm.",
+     "bai_ke": "Bà con mình ơi, xuống Thung lũng Tình Yêu bây giờ thấy thuyền đạp, thấy đủ thứ trò chơi. Hồi đầu những năm 1990, mặt hồ ở đây có thêm một thứ: thuyền buồm.\n\nCái hồ dưới đáy thung lũng là hồ Đa Thiện, có từ năm 1972, khi người ta đắp một con đập ngang thung lũng. Cuốn sách du lịch Dalat Langbiang, soạn năm 1991, tả đây là chỗ mấy con suối nhỏ từ núi cao chảy về gặp nhau, thành một mặt nước trong, uốn quanh thung lũng rợp bóng thông.\n\nSách kể ở một góc hồ có mấy chiếc thuyền buồm sơn màu sặc sỡ neo sẵn. Khách thì ngồi thuyền máy lướt trên mặt hồ. Sách còn rủ đôi lứa ngồi thuyền ra một góc hồ vắng, dựng lều, ngồi ngắm cảnh với nhau.\n\nCó nguồn ghi năm 1998, thung lũng cùng mấy thắng cảnh khác quanh Đà Lạt được xếp hạng di tích quốc gia.\n\nRồi Tết năm 2000, một đoàn khách nước ngoài đạp xe lên Đà Lạt có ghé thung lũng. Nhật ký của họ ghi: chỗ nghỉ mát cũ của người Pháp, nay có thuyền đạp nước và mấy trò vui cho các cặp tình nhân. Một chuyến đạp xe khác của họ kể đây là chỗ khách Sài Gòn hay lên chơi.\n\nVậy đó bà con. Thuyền buồm thì bây giờ ít ai nhắc. Còn cái hồ trong thung lũng thông này, từ hồi đó tới giờ, vẫn là chỗ người ta rủ nhau xuống ngồi thuyền.",
+     "nguon": [
+      "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=156",
+      "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_1970",
+      "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=45",
+      "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_1990",
+      "https://www.veloasia.com/library/diary/tet2000/tet_dalat.html",
+      "https://veloasia.com/library/diary/xmas2000/diary_dalat.html"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Năm 1972 đắp đập ngang thung lũng thành hồ Đa Thiện [Mạnh Thường 2000, tr. 155; Wikipedia Biên niên sử năm 1972]",
+       "nguon": [
+        "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=156",
+        "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_1970"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Năm 1991: suối nhỏ từ núi cao gặp nhau thành hồ trong giữa thung lũng thông; \"At one corner of the lake are moored a number of brightly coloured sailing-boats\"; thuyền máy đưa đôi lứa ra góc hồ vắng dựng lều [Võ Lê Hồng, tờ PDF 45] — một nguồn, bài kể ghi \"sách kể\"",
+       "nguon": [
+        "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=45"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Năm 1998 Thung lũng Tình Yêu cùng hồ Than Thở, Tuyền Lâm, thác Prenn, Datanla, Cam Ly thành di tích quốc gia [Wikipedia Biên niên sử, không dẫn nguồn] → \"có nguồn ghi\"",
+       "nguon": [
+        "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_1990"
+       ],
+       "do_chac": "chưa chắc"
+      },
+      {
+       "du_kien": "Tết 2000: \"The \\\"Valley D'Amour\\\" is an old French resort now featuring paddle boats and other romance-inspiring attractions\" [VeloAsia]; chuyến Giáng sinh (12/1999 hoặc 12/2000): \"a popular destination of Saigon tourists\" [VeloAsia]",
+       "nguon": [
+        "https://www.veloasia.com/library/diary/tet2000/tet_dalat.html",
+        "https://veloasia.com/library/diary/xmas2000/diary_dalat.html"
+       ],
+       "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
     }
    ]
   },
@@ -7634,6 +7940,53 @@
    ],
    "slug_pho": "lang-biang",
    "chuyen_them": [
+    {
+     "tieu_de": "Tên núi thành tên phường",
+     "cau_mo": "Lâu nay nhắc núi Lang Biang, người ta hay nói thêm chữ Lạc Dương. Từ giữa năm 2025, tên núi thành tên một phường của Đà Lạt.",
+     "bai_ke": "Bà con mình ơi, lâu nay nhắc núi Lang Biang, người ta hay nói thêm hai chữ Lạc Dương, vì vùng chân núi thuộc huyện Lạc Dương, sát bên Đà Lạt. Từ giữa năm 2025, chuyện đó đổi khác một chút.\n\nNgày 1 tháng 7 năm 2025, các xã, phường trong tỉnh Lâm Đồng được sắp xếp lại theo một nghị quyết ký giữa tháng Sáu. Phường 7 của Đà Lạt, thị trấn Lạc Dương và xã Lát của huyện Lạc Dương gộp chung thành một phường mới. Tên phường là Lang Biang – Đà Lạt.\n\nThị trấn Lạc Dương nằm ngay dưới chân núi. Còn cái tên Lát thì bà con nghe quen: tương truyền chàng K'Lang trong chuyện tình Lang Biang là người bộ tộc Lát.\n\nĐà Lạt bây giờ có năm phường, phường nào cũng giữ chữ Đà Lạt ở cuối tên: Xuân Hương, Cam Ly, Lâm Viên, Xuân Trường và Lang Biang. Mấy cái tên phường đánh số quen miệng bao năm, như Phường 1, Phường 7, Phường 10, không còn nữa. Nghe tên phường mới, bà con nhận ra liền tên hồ Xuân Hương, suối Cam Ly, cao nguyên Lâm Viên, và ngọn núi này.\n\nVậy đó bà con. Ngọn núi bao đời đứng ngó về phố. Giờ tên của nó nằm luôn trong địa chỉ nhà của nhiều người Đà Lạt.",
+     "nguon": [
+      "https://baolamdong.vn/toan-van-nghi-quyet-so-1671-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-lam-dong-nam-2025-255777.html",
+      "https://tienphong.vn/quy-hoach-5-phuong-o-da-lat-xay-dung-do-thi-xanh-thong-minh-post1874166.tpo",
+      "https://en.wikipedia.org/wiki/Lang_Biang_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t",
+      "https://vi.wikipedia.org/wiki/N%C3%BAi_Lang_Biang",
+      "https://www.vjol.info.vn/dhdl/en/article/download/146069/119519/264438"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Phường Lang Biang - Đà Lạt lập từ Phường 7 (TP Đà Lạt), thị trấn Lạc Dương và xã Lát (huyện Lạc Dương); Nghị quyết 1671/NQ-UBTVQH15 ngày 16/6/2025, có hiệu lực 1/7/2025 [toàn văn nghị quyết trên Báo Lâm Đồng — văn bản nhà nước; bản chép trong kho data/lam-dong/nq1671.json]",
+       "nguon": [
+        "https://baolamdong.vn/toan-van-nghi-quyet-so-1671-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-lam-dong-nam-2025-255777.html"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Đà Lạt có 5 phường: Xuân Hương - Đà Lạt, Lâm Viên - Đà Lạt, Xuân Trường - Đà Lạt, Cam Ly - Đà Lạt, Lang Biang - Đà Lạt [Tiền Phong 7/9/2026; nghị quyết 1671]. Phường 1, 2, 3, 4, 10 → Xuân Hương; 5, 6 → Cam Ly; 8, 9, 12 → Lâm Viên; 11 → Xuân Trường; 7 → Lang Biang (hết tên phường số)",
+       "nguon": [
+        "https://tienphong.vn/quy-hoach-5-phuong-o-da-lat-xay-dung-do-thi-xanh-thong-minh-post1874166.tpo",
+        "https://baolamdong.vn/toan-van-nghi-quyet-so-1671-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-lam-dong-nam-2025-255777.html"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Thị trấn Lạc Dương dưới chân núi Langbiang (Wikipedia tiếng Anh: ảnh \"Lạc Dương township viewed from Langbiang Mountain\"; chuyện lang-biang.json: bản Lát là chỗ dừng chân đầu tiên của người Cơ Ho về chân núi)",
+       "nguon": [
+        "https://en.wikipedia.org/wiki/Lang_Biang_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t",
+        "https://vi.wikipedia.org/wiki/N%C3%BAi_Lang_Biang"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Tương truyền K'Lang thuộc bộ tộc Lát (chuyện lang-biang.json, nguồn Wikipedia + bài Đại học Đà Lạt) — truyền thuyết, giữ chữ \"tương truyền\"",
+       "nguon": [
+        "https://vi.wikipedia.org/wiki/N%C3%BAi_Lang_Biang",
+        "https://www.vjol.info.vn/dhdl/en/article/download/146069/119519/264438"
+       ],
+       "do_chac": "cao"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    },
     {
      "tieu_de": "Ngọn núi bị bảo nằm xuống",
      "cau_mo": "Bên cạnh Lang Biang còn một ngọn núi hàng xóm. Cái tên của nó là cả một câu chuyện: Bidoup.",
@@ -10334,7 +10687,54 @@
    "loai": null,
    "chu_de": null,
    "duong": null,
-   "slug_pho": "dai-hoc-da-lat"
+   "slug_pho": "dai-hoc-da-lat",
+   "chuyen_them": [
+    {
+     "tieu_de": "Từ bảy khoa tới mười tám ngành",
+     "cau_mo": "Ngọn đồi thông có tháp chuông tam giác là Trường Đại học Đà Lạt. Bữa nay kể chuyện mấy năm đầu trường mở lại.",
+     "bai_ke": "Bà con mình ơi, ngọn đồi thông có tháp chuông tam giác này là Trường Đại học Đà Lạt. Chuyện tên giảng đường, chuyện chữ Thụ nhân, bà con nghe rồi. Bữa nay kể mấy năm đầu trường mở lại.\n\nNgày 27 tháng 10 năm 1976, Trường Đại học Đà Lạt được thành lập, kế thừa Viện Đại học Đà Lạt cũ trên ngọn đồi này. Theo cuốn sách du lịch Dalat Langbiang, khóa sinh viên đầu tiên vào học năm học 1977–1978.\n\nCũng cuốn sách đó, soạn đầu những năm 1990, kể lúc ấy trường có bảy khoa: Toán, Lý, Hóa, Sinh, Văn, Sử và tiếng Anh. Trường dạy người làm nghiên cứu, dạy thầy cô cho đại học, cao đẳng, trường trung học, và người làm khoa học kỹ thuật cho nông nghiệp, lâm nghiệp cùng nhiều ngành khác. Sách ghi việc dạy học của trường hợp với nhu cầu của Tây Nguyên và mấy tỉnh ven biển.\n\nChừng mười năm sau, một cuốn sách ảnh về Đà Lạt soạn cuối thập niên 1990 ghi: mỗi năm trường nhận hơn hai ngàn năm trăm sinh viên, vào mười tám ngành học. Khuôn viên rộng hơn bốn mươi héc ta. Phía nam nhìn xuống sân golf Đồi Cù với hồ Xuân Hương, sau lưng là dãy Lang Biang. Sách còn ghi trường đã có quan hệ với chừng ba chục tổ chức, trường đại học nước ngoài.\n\nVậy đó bà con. Từ khóa sinh viên đầu tiên sau ngày mở lại, tới cuối thế kỷ, ngọn đồi thông này mỗi năm đón thêm hơn hai ngàn rưỡi sinh viên mới.",
+     "nguon": [
+      "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=67",
+      "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_1970",
+      "https://www.sggp.org.vn/truong-dai-hoc-da-lat-gap-mat-65-nam-hinh-thanh-va-phat-trien-post714660.html",
+      "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=154"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Ngày 27/10/1976 lập Trường Đại học Đà Lạt, kế thừa Viện Đại học Đà Lạt [Võ Lê Hồng 1992, tờ PDF 67; Wikipedia Biên niên sử năm 1976; SGGP \"65 năm\"]. Số quyết định lệch (126/TTg ở Võ Lê Hồng, 426 ở SGGP) → không nêu số",
+       "nguon": [
+        "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=67",
+        "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_1970",
+        "https://www.sggp.org.vn/truong-dai-hoc-da-lat-gap-mat-65-nam-hinh-thanh-va-phat-trien-post714660.html"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Khoá đầu năm học 1977–1978 [Võ Lê Hồng, tờ PDF 67] — một nguồn, bài kể ghi \"theo cuốn sách\"",
+       "nguon": [
+        "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=67"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Khoảng 1991: 7 khoa (Toán, Lý, Hoá, Sinh, Văn, Sử, tiếng Anh); đào tạo nhà nghiên cứu, giáo viên, người làm khoa học kỹ thuật cho nông, lâm nghiệp…; hợp Tây Nguyên và các tỉnh ven biển [Võ Lê Hồng, tờ PDF 67]. Bỏ \"national defense\" trong danh sách ngành",
+       "nguon": [
+        "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=67"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Cuối thập niên 1990: mỗi năm nhận trên 2.500 sinh viên, 18 ngành; khuôn viên hơn 40 ha; phía Nam là sân golf Đồi Cù và hồ Xuân Hương, sau lưng dãy Langbiang; quan hệ với 30 tổ chức quốc tế và trường đại học [Mạnh Thường 2000, tr. 153]",
+       "nguon": [
+        "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=154"
+       ],
+       "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    }
+   ]
   },
   {
    "id": "dinh_da_lat",

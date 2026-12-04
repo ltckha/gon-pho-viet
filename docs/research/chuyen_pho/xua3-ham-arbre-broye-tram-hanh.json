@@ -1,0 +1,78 @@
+{
+ "slug": "xua3-ham-arbre-broye-tram-hanh",
+ "ten": "Ga Trạm Hành và hầm đường sắt răng cưa",
+ "ten_cu": "Arbre-Broyé",
+ "ten_noi": "Ga Trạm Hành (Arbre-Broyé) và hầm đường sắt sau ga, trên tuyến răng cưa cũ — điểm ghim là thôn Trạm Hành 1 trên OpenStreetMap (Nominatim, nút 12131489282); chỗ ga cũ và cửa hầm chính xác chưa đo",
+ "loai": "chuyen_xua",
+ "chu_de": "đường sắt răng cưa",
+ "tieu_de": "Cái hầm dài nhất của đường tàu",
+ "cau_mo": "Tới Trạm Hành rồi bà con. Ngày xưa tàu răng cưa dừng ga này, rồi chui qua cái hầm dài nhất cả tuyến để lên Đà Lạt.",
+ "bai_ke": "Bà con mình ơi, trên tuyến tàu răng cưa từ Tháp Chàm lên Đà Lạt, Trạm Hành là một ga nhỏ. Người Pháp gọi chỗ này là Arbre Broyé, chữ Pháp nghĩa là cái cây bị nghiền nát. Vì sao đặt tên vậy thì tụi em chưa thấy nguồn nào giải thích.\n\nBáo Pháp thời đó kể, tháng Tám năm 1928, đường tàu từ Dran, nay là Đơn Dương, leo tới được Arbre Broyé. Khúc này dài hơn năm cây số, dốc trung bình hơn chín phần trăm. Tới nơi, người ta dựng tạm một cái ga bằng ván.\n\nĐi tiếp lên Đà Lạt thì phải xuyên núi. Một tờ báo xưa kể chiều 24 tháng 12 năm 1931, hai toán thợ đào từ hai đầu đã gặp nhau trong lòng hầm, sau hơn ba năm đào. Hầm nằm cách đồn điền Entrerays, tức vùng Cầu Đất, chừng hai cây số. Cuốn Cao nguyên miền Thượng, in cuối thập niên 1960, gọi đây là hầm dài nhất tuyến, dài sáu trăm năm chục mét. Báo xưa và Wikipedia thì ghi chừng sáu trăm ba chục mét. Số lệch chút xíu, mà nguồn nào cũng coi đây là cái hầm dài nhất.\n\nCũng cuốn sách đó kể tên mấy ga trong tỉnh mà tàu chạy qua: Eo Gió, Đơn Dương, Trạm Hành, Cầu Đất, Đa Thọ.\n\nRồi tàu ngưng chạy, đường ray bị tháo dần. Năm bắt đầu tháo thì mỗi nguồn ghi một kiểu: có bài viết kể từ mùa khô năm 1976, Wikipedia lại ghi một năm khác hẳn. Bây giờ cả tuyến chỉ còn chừng bảy cây số từ ga Đà Lạt xuống Trại Mát cho tàu du lịch chạy.\n\nVậy đó bà con. Ngang Trạm Hành bây giờ không còn tiếng tàu, mà ngọn núi phía sau từng có đoàn tàu chui qua, trong cái hầm người ta đào suốt hơn ba năm.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Ga Trạm Hành, km 62, tên Pháp Arbre Broyé; hầm số 3 dài 630 m sau Trạm Hành, trước Cầu Đất (Entrerays) [Wikipedia Đường sắt Tháp Chàm – Đà Lạt]",
+   "nguon": [
+    "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Tháng 8/1928 thông đoạn Dran (1.010 m) – Arbre-Broyé (1.503 m), dài 5.351 m, dốc trung bình 9,21%; ở Arbre-Broyé dựng ga tạm bằng ván [báo Pháp trích trong entreprises-coloniales, PDF tr. 32]",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=32"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Chiều 24/12/1931 hai mũi đào gặp nhau trong hầm số 1 (~630 m) đoạn Arbre-Broyé – Le Bosquet, cách đồn điền Entrerays 2 km; đào hơn 3 năm [entreprises-coloniales, PDF tr. 42]",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=42"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "\"Hầm dài nhất là ở Broyé dài tới 650m\" [Cao nguyên miền Thượng, 1969, trích Đặc san Xây dựng mới số 3]; báo 1931 và Wikipedia ghi ~630 m → kể số lệch",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=42",
+    "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Đường sắt trong tỉnh Tuyên Đức 53 km qua các ga Đa Thọ, Cầu Đất, Trạm Hành, Đơn Dương, Eo Gió (Bellevue) [Cao nguyên miền Thượng, 1969]; Wikipedia liệt kê cùng các ga",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+    "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Năm tháo dỡ lệch: tùy bút Krajan Bri (Khoa học Phổ thông 2017) kể mùa khô năm 1976 bắt đầu tháo 20 km đầu; Wikipedia ghi tháo ray, tà vẹt năm 1986 → không chọn năm nào là đúng",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=cho-bong-tau-duoi-lop-suong-xua_1971",
+    "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t"
+   ],
+   "do_chac": "chưa chắc"
+  },
+  {
+   "du_kien": "Còn khoảng 7 km Đà Lạt – Trại Mát chạy tàu du lịch [Krajan Bri 2017; chuyện trai-mat.json, thoi-duong-ray-rang-cua.json trong kho]",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=cho-bong-tau-duoi-lop-suong-xua_1971",
+    "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Nghĩa chữ Arbre Broyé (cây bị nghiền) là dịch nghĩa đen, không suy nguồn gốc tên. Toạ độ: Nominatim \"Trạm Hành, Lâm Đồng\" → thôn Trạm Hành 1 (node 12131489282, 11.8605813, 108.5639774); chỗ ga cũ, cửa hầm chưa đo",
+   "nguon": [
+    "https://www.openstreetmap.org/node/12131489282"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.8605813,
+ "lon": 108.5639774,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false
+}

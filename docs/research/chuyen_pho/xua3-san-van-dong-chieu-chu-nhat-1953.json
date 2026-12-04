@@ -1,0 +1,45 @@
+{
+ "slug": "xua3-san-van-dong-chieu-chu-nhat-1953",
+ "ten": "Sân vận động Đà Lạt (bên hồ Xuân Hương)",
+ "ten_cu": "Sân vận động Đà Lạt",
+ "ten_noi": "Sân vận động Đà Lạt (bên hồ Xuân Hương)",
+ "loai": "chuyen_xua",
+ "chu_de": "sân thể thao",
+ "tieu_de": "Chiều Chủ nhật ra sân coi banh",
+ "cau_mo": "Chỗ Quảng trường Lâm Viên đây, hồi xưa là sân vận động. Chiều Chủ nhật năm 1953, người Đà Lạt kéo nhau ra đây coi đá banh đó bà con.",
+ "bai_ke": "Bà con mình ơi, hồi năm 1953, chiều Chủ nhật ở Đà Lạt có một thú vui nhiều người mong: ra sân vận động coi đá banh.\n\nTác giả Nguyễn Hữu Tranh, một người Đà Lạt, có bài \"Đà Lạt năm 1953\" in trên tạp chí Xưa và Nay. Ông viết hồi đó người Đà Lạt ưa nhất là môn đá bóng.\n\nTheo ông kể, chiều Chủ nhật sân thường có hai trận. Trận mở màn là học trò các trường đá với nhau. Rồi tới trận chính, của mấy đội nghiệp dư trong các công sở. Nổi tiếng nhất là hai đội Công xa Biệt điện và Sở Địa dư. Sở Địa dư là chỗ làm bản đồ, nay là tòa nhà đá trên đường Yersin.\n\nÔng còn kể một chi tiết vui: câu lạc bộ thể thao của người Pháp cũng có đội bóng, mà đá không bằng các đội người Việt.\n\nThỉnh thoảng sân có khách ở xa lên. Đội Ngôi Sao Gia Định, một đội bóng lâu đời của đất Sài Gòn, và đội AJS có lúc lên Đà Lạt thi đấu.\n\nMấy chuyện này tụi em mới thấy một người kể lại, bà con nghe để biết. Đội nào thắng nhiều hơn, trận nào đông người coi nhất, cũng chưa có nguồn nào ghi.\n\nVậy đó bà con. Bên mặt hồ năm ấy, chiều Chủ nhật nào cũng có tiếng reo hò, có học trò, có mấy anh làm công sở ra sân đá cho cả phố coi.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Năm 1953 môn thể thao người Đà Lạt ưa nhất là đá bóng; chiều Chủ nhật sân vận động Đà Lạt có 2 trận: học sinh mở màn, rồi đội nghiệp dư các công sở; nổi nhất hai đội Công xa Biệt điện và Sở Địa dư; đội câu lạc bộ thể thao người Pháp kém các đội người Việt; thỉnh thoảng đội Sài Gòn (Ngôi Sao Gia Định, AJS) lên đá [Nguyễn Hữu Tranh, \"Đà Lạt năm 1953\", Xưa & Nay số 150, 10/2003, tr. 24–25, đăng lại TVLĐ] — một nguồn, hồi ức người Đà Lạt → \"mới thấy một người kể\"",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat-nam-1953_219"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Ngôi Sao Gia Định (Étoile de Giadinh) là đội bóng lâu đời của Sài Gòn (Wikipedia)",
+   "nguon": [
+    "https://en.wikipedia.org/wiki/%C3%89toile_de_Giadinh"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Sở Địa dư Đông Dương: toà nhà đá 14 Yersin (nay Xí nghiệp Bản đồ Đà Lạt) — đối chiếu chuyện the1963-20-nha-dia-du.json trong kho",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=theo-dau-xua,-chuyen-cu-nguoi-xay-so-dia-du-dong-duong_1287"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Bài viết \"sân vận động Đà Lạt\" năm 1953, không nói rõ vị trí; sân vận động thành phố trên bản đồ 1963 (thẻ 76) ở bờ nam hồ Xuân Hương → gắn vào nơi này. Chỉ thêm ý mới, không lặp chuyện san-van-dong-bo-ho.json",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat-nam-1953_219"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.93898,
+ "lon": 108.44523,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false
+}

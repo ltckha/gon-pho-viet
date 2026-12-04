@@ -1,0 +1,54 @@
+{
+ "slug": "xua2-doc-nha-lang",
+ "ten": "Dốc Nhà Làng (đường Nguyễn Biểu)",
+ "ten_cu": "Dốc Nhà Làng · Phố Nguyễn Biểu (1963)",
+ "ten_noi": "Dốc Nhà Làng (đường Nguyễn Biểu)",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt xưa (trước 1945)",
+ "tieu_de": "Con dốc dẫn lên nhà làng",
+ "cau_mo": "Con dốc ngắn này, trên bảng tên đường ghi Nguyễn Biểu. Mà người Đà Lạt vẫn quen gọi một cái tên xưa hơn: dốc Nhà Làng.",
+ "bai_ke": "Bà con mình ơi, đường Nguyễn Biểu ngắn thôi, mà có một cái tên người Đà Lạt gọi quen: dốc Nhà Làng. Tới giờ, báo chí viết về mấy hàng bánh căn ở đây vẫn ghi \"Dốc Nhà Làng, đường Nguyễn Biểu\".\n\nVậy nhà làng là nhà nào? Báo Tuổi Trẻ kể, từ những năm đầu, người Việt lên đây lập một làng tên Đa Lạc, bên bờ phải suối Cam Ly. Làng có nhiều con dốc. Một con dốc dẫn lên nhà làng, là chỗ bà con trong làng tới hội họp. Nên dốc đó mang tên dốc Nhà Làng.\n\nCũng bài báo đó kể dân làng Đa Lạc phần đông là người miền Trung. Họ buôn bán, cất nhà, cưa xẻ gỗ, trồng rau, làm gạch. Có người làm công trong các sở, các nhà hàng, khách sạn của người Pháp. Con dốc này là lối họ đi lên nhà làng mỗi lần làng có việc.\n\nRồi con dốc có tên đường. Trên tấm bản đồ Đà Lạt năm 1963, đoạn này đã ghi Phố Nguyễn Biểu, đúng cái tên còn giữ tới hôm nay.\n\nCó điều, chuyện tên dốc từ nhà làng mà ra, tụi em mới thấy một bài báo kể. Nhà làng nằm đúng chỗ nào trên dốc, giờ còn hay mất, cũng chưa có nguồn nói rõ. Bà con nào ở Đà Lạt lâu năm, biết thì kể thêm giùm.\n\nVậy đó bà con. Tên đường thì đổi theo giấy tờ. Còn cái tên dân gian thì theo chân người ta lên xuống con dốc, giữ được tới bây giờ.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Hàng bánh căn ở 'Dốc Nhà Làng, đường Nguyễn Biểu' (VnExpress); 'quán Dốc Nhà Làng', Nguyễn Biểu (VinWonders) → tên Dốc Nhà Làng = đường Nguyễn Biểu còn được gọi tới nay (bài không nêu tên quán, giá, giờ)",
+   "nguon": [
+    "https://vnexpress.net/quan-an-cho-ba-ngay-o-da-lat-4415080.html",
+    "https://vinwonders.com/vi/wonderpedia/news/12-quan-banh-can-da-lat-sieu-ngon/"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Làng Đa Lạc bên hữu ngạn suối Cam Ly (đình Đa Lạc xây 1920 là dấu tích 'lập ấp, đẻ làng'); làng có nhiều dốc, một con gọi dốc Nhà Làng (nay đường Nguyễn Biểu) dẫn lên nhà làng, nơi hội họp của dân làng [Ngọc Trác – Mai Vinh, Tuổi Trẻ 12/2017–01/2018 kỳ 7, bản đăng lại Thư viện Lâm Đồng]",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=chuyen-da-lat-khong-phai-ai-cung-biet---ky-7-buoi-dau-trong-rau_2200"
+   ],
+   "do_chac": "chưa chắc"
+  },
+  {
+   "du_kien": "Dân Đa Lạc đa số người miền Trung, sống bằng buôn bán, xây nhà, cưa xẻ gỗ, trồng rau, làm gạch, làm công trong công sở, nhà hàng, khách sạn của người Pháp [Tuổi Trẻ 2017 kỳ 7]",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=chuyen-da-lat-khong-phai-ai-cung-biet---ky-7-buoi-dau-trong-rau_2200"
+   ],
+   "do_chac": "chưa chắc"
+  },
+  {
+   "du_kien": "Bản đồ Đà Lạt 1:12.500 năm 1963 (Army Map Service L909, phạm vi công cộng), bảng tên đường số 84: 'Phố Nguyễn Biểu' (ban_do_da_lat/1963/du_lieu/street_names_1963.json)",
+   "nguon": [
+    "https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf",
+    "https://commons.wikimedia.org/wiki/File:AMS_-_Da_Lat,_Vietnam_-_NARA_-_74797741.jpg"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Toạ độ: đường Nguyễn Biểu, OSM way 949889159 (Nominatim)",
+   "nguon": [
+    "https://www.openstreetmap.org/way/949889159"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.9437421,
+ "lon": 108.4343502,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false
+}

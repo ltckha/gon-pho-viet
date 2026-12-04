@@ -105,3 +105,5 @@ python3 tools/lich_trinh.py /tmp/osm
 ## Agent có sẵn (`.claude/agents/`)
 - `nghien-cuu-pho` — nghiên cứu một phố mới: phường, đặc trưng, địa điểm tên thật (≥2 nguồn ở 2 trang khác nhau), ra `data/pho/<slug>.json`. Sau đó chạy `python3 tools/vi_tri_quan.py /tmp/osm` rồi `tools/build_pho.py`.
 - `kiem-thu-ban-do` — chạy kiểm thử điện thoại, xem ảnh, báo lỗi bằng lời dễ hiểu.
+- `viet-chuyen-noi` — (anh Kha 04/12) nghiên cứu một vùng / nơi (Đà Lạt và vùng ven), ghi dữ kiện kèm câu trích, viết chuyện đúng mẫu, chọn ảnh đúng luật bản quyền, toạ độ OSM. Chứa toàn bộ luật viết + bẫy đã gặp. Không commit.
+- `soat-chuyen` — (anh Kha 04/12) soát độc lập từng câu của chuyện vừa viết/sửa với nguồn, sửa tối thiểu, dựng lại. Chạy sau MỖI đợt `viet-chuyen-noi`. Rút kinh nghiệm: lỗi mới gặp thì ghi thêm vào mục "Bẫy" của `viet-chuyen-noi.md`.

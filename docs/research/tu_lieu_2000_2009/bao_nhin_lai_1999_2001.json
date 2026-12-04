@@ -1,0 +1,43 @@
+{
+ "tai_lieu": {
+  "ten": "Bài báo viết sau, có ghi việc 1999–2001: Tuổi Trẻ 2013 (chùa Linh Phước), Báo Lâm Đồng 2019 (làng hoa Thái Phiên), DoanhnhanPlus 2023 (nhà kính)",
+  "tac_gia": "Tuổi Trẻ · Báo Lâm Đồng · DoanhnhanPlus",
+  "nam": "2013–2023",
+  "link": "https://baolamdong.vn/kinhte/201912/huong-toi-festival-hoa-da-lat-nam-2019-nhung-the-he-trong-hoa-o-lang-hoa-2978949/",
+  "ban_quyen": "Có chủ — chỉ trích ngắn.",
+  "ghi_chu": "Không phải bài viết năm 2000, mà là bài sau nhắc lại mốc quanh năm 2000 → kể lại sau nhiều năm; dòng nào chỉ một nguồn thì 'chưa chắc'.",
+  "ngay_kiem": "2026-12-04"
+ },
+ "du_kien": [
+  {
+   "noi": "Chùa Linh Phước (Trại Mát) — tháp chuông",
+   "nam": 1999,
+   "trich_goc": "Tòa tháp gồm 7 tầng để thờ các vị Bồ Tát, Hộ Pháp và để đặt Đại hồng chung - quả chuông được nghệ nhân Huế đúc năm 1999.",
+   "dien_giai": "Đại hồng chung trong tháp 7 tầng chùa Linh Phước do nghệ nhân Huế đúc năm 1999 (Wikipedia: nặng 8.500 kg).",
+   "trang": "đoạn giữa",
+   "do_chac": "chắc (Tuổi Trẻ + Wikipedia Chùa Linh Phước cùng ghi 1999)",
+   "link": "https://tuoitre.vn/chua-manh-chai---linh-phuoc-583186.htm",
+   "bai": "Chùa mảnh chai - Linh Phước (Tuổi Trẻ, 4/12/2013)"
+  },
+  {
+   "noi": "Làng hoa Thái Phiên (phường 12)",
+   "nam": "sau 2000",
+   "trich_goc": "Phải chừng đến sau năm 2000 khi mọi người nơi đây thay thế cây rau bằng cây hoa vì hoa giá trị hơn nhiều ông mới chuyển hoàn toàn từ rau sang hoa.",
+   "dien_giai": "Ở Thái Phiên, người già kể: phải sau năm 2000 cả làng mới bỏ rau chuyển sang hoa vì hoa có giá hơn.",
+   "trang": "mục 'Những thế hệ…'",
+   "do_chac": "chưa chắc (lời kể lại, một nguồn)",
+   "link": "https://baolamdong.vn/kinhte/201912/huong-toi-festival-hoa-da-lat-nam-2019-nhung-the-he-trong-hoa-o-lang-hoa-2978949/",
+   "bai": "Những thế hệ trồng hoa ở làng hoa (Báo Lâm Đồng, 12/2019)"
+  },
+  {
+   "noi": "Nhà kính các làng hoa Thái Phiên, Hà Đông, Vạn Thành",
+   "nam": "từ 2000",
+   "trich_goc": "Dưới tên gọi nông nghiệp công nghệ cao từ năm 2000, trồng hoa trong nhà kính trở thành xu hướng trong ngành trồng trọt Đà Lạt.",
+   "dien_giai": "Từ khoảng năm 2000 trồng hoa trong nhà kính thành trào lưu ('nông nghiệp công nghệ cao'); nhà kính mọc nhiều ở Thái Phiên, Hà Đông, Vạn Thành, từ khung tre sang khung sắt.",
+   "trang": "đoạn 2",
+   "do_chac": "chưa chắc (bài 2023 nhìn lại; khớp chiều với NLĐ 1/2002 'mỗi nhà ít nhất một lồng kính')",
+   "link": "https://doanhnhanplus.vn/mo-hinh-nha-kinh-va-nhung-thach-thuc-moi-truong-623180.html",
+   "bai": "Mô hình nhà kính và những thách thức môi trường (DoanhnhanPlus, 29/9/2023)"
+  }
+ ]
+}

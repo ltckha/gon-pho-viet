@@ -1,21 +1,22 @@
 # Tư liệu Đà Lạt 2000–2009 — dữ kiện về nơi chốn và đời sống
 
-Kiểm ngày 03/12/2026. Cùng quy ước với `../tu_lieu_1945_1999/`: mỗi tài liệu (hoặc mỗi tờ báo) một file `.json` gồm `tai_lieu` + `du_kien[]` có `noi`, `nam`, `trich_goc` (≤40 chữ, chép đúng câu gốc), `dien_giai`, `trang`, `do_chac`, `link`. Thêm:
+Kiểm ngày 03/12/2026 (thêm 8 file ngày 04/12/2026). Cùng quy ước với `../tu_lieu_1945_1999/`: mỗi tài liệu (hoặc mỗi tờ báo) một file `.json` gồm `tai_lieu` + `du_kien[]` có `noi`, `nam`, `trich_goc` (≤40 chữ, chép đúng câu gốc), `dien_giai`, `trang`, `do_chac`, `link`. Thêm:
 - `bai` = tên bài + ngày đăng (file gom nhiều bài của cùng một tờ báo); `link` luôn mở thẳng đúng bài.
 - `nguon_goc` (chỉ ở tệp Wikipedia) = sách gốc Wikipedia dẫn (Trần Sỹ Thứ, *Địa chí Đà Lạt*, 2008). Em CHƯA mở sách này, nên dòng nào chỉ có Wikipedia thì để "chưa chắc".
 - `nam` có khi là khoảng ("2001–2005", "2006–2007") hoặc năm của tình trạng được tả.
 - Đã bỏ: chính trị, quân sự, tai nạn, cái chết, vụ án (kể cả vụ đào thiếc lậu ở Thung lũng Tình Yêu 2006), đời tư người còn sống, giá tiền / số tiền. Không lấy tên quán của kho game (đã soát: không trùng).
 - Mọi câu trích đã được máy so lại với văn bản tải về: có đúng nguyên văn trong bài.
 
-## Tổng: 8 file · 128 dữ kiện (122 trong 2000–2009)
+## Tổng: 16 file · 165 dữ kiện (147 trong 2000–2009)
 
 | Năm | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | ngoài khung |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Số dữ kiện | 0 | 3 | 17 | 15 | 12 | 16 | 7 | 13 | 25 | 14 | 6 |
+| Số dữ kiện | 17 | 11 | 17 | 15 | 12 | 16 | 7 | 13 | 25 | 14 | 18 |
 
-"Ngoài khung" (để làm bối cảnh): 1993 atisô lên hương; 1995 Sofitel Dalat Palace mở lại, Hasfarm (năm lệch); tên "chợ Âm Phủ" (trước 2005); 2 dòng đầu 2010 tả tình trạng cuối thập niên (hồ Than Thở, thác Cam Ly).
-108 dữ kiện "chắc", 20 "chưa chắc" (phần lớn: chỉ có Wikipedia, hoặc nguồn kể lại sau nhiều năm).
-**Năm 2000 vẫn trống**: không tìm được bài nào đọc được viết về năm đó.
+"Ngoài khung" (để làm bối cảnh): 1993 atisô lên hương; 1995 Sofitel Dalat Palace mở lại, Hasfarm (năm lệch); tên "chợ Âm Phủ" (trước 2005); 2 dòng đầu 2010 tả tình trạng cuối thập niên (hồ Than Thở, thác Cam Ly); thêm 04/12: 3 dòng 1999 (Bảo tàng Lâm Đồng về 4 Hùng Vương, hồ Than Thở thành danh thắng, chuông chùa Linh Phước), 5 dòng "1999–2000" (chuyến xe đạp Giáng sinh VeloAsia, chưa rõ 12/1999 hay 12/2000), 4 dòng "khoảng 1995–2000" (Kim Fay).
+Năm 2000 có 17 dòng, trong đó 2 dòng là "từ / sau năm 2000" (nhà kính, Thái Phiên đổi rau sang hoa).
+125 dữ kiện "chắc", 40 "chưa chắc" (phần lớn: chỉ có Wikipedia, nguồn kể lại sau nhiều năm, hoặc năm của nhật ký du lịch không rõ).
+**Năm 2000 (đợt 04/12/2026)**: vẫn không có bài báo tiếng Việt nào viết đúng năm 2000 đọc được. Nguồn viết đúng lúc là nhật ký khách nước ngoài (VeloAsia Tết 2000, cựu binh Mỹ "Return Trip 2000"); số liệu năm 2000 chỉ có qua Wikipedia (dẫn Địa chí Đà Lạt) và một thư mục của Thư viện Lâm Đồng. Bài VnExpress sớm nhất tìm được: 3/6/2001.
 
 | File | Tài liệu | Năm bài | Bản quyền | Số dữ kiện | Dùng tốt cho |
 |---|---|---|---|---|---|
@@ -27,6 +28,14 @@ Kiểm ngày 03/12/2026. Cùng quy ước với `../tu_lieu_1945_1999/`: mỗi t
 | `vnexpress_2006_2009.json` | VnExpress, 4 bài | 2006–2009 | Có chủ | 5 | Cao tốc Liên Khương – Prenn 29/6/2008; ~2 triệu khách 2008; Sở trà Cầu Đất mở cửa 2006; Hằng Nga được công nhận 2008; Valentine 2009 |
 | `van_ban_quy_hoach_2002_2009.json` | QĐ 409/2002/QĐ-TTg (quy hoạch chung đến 2020), QĐ 373/QĐ-TTg (đô thị loại I) | 2002, 2009 | Văn bản nhà nước | 8 | Đà Lạt 2002 = 12 phường 3 xã; định làm Tuyền Lâm, Thung lũng Tình Yêu, Than Thở, Mê Linh, Đankia – Suối Vàng; khách sạn Lê Hồng Phong thành nơi hội nghị; quảng trường, nhà hát mới; giữ ~3.000 ha rau hoa nội thành; khôi phục đường sắt Phan Rang; loại I 23/3/2009 |
 | `bao_tieng_anh_2001_2009.json` | TravelNewsAsia 2001/2003/2005, TravelMole 2007, Honolulu Advertiser 2008, DTiNews 2009 | 2001–2009 | Có chủ | 13 | Dalat Palace 80 năm (2002); Ana Mandara sửa 15–19 biệt thự Pháp Lê Lai (2003 → 2006–07); Novotel → Mercure (Du Parc) 12/2009; Đà Lạt 2008 trong mắt khách Mỹ: mùi súp lơ, quán cà phê trên cọc ở hồ, khỉ ở vườn hoa, Stop and Go Café, Hằng Nga |
+| `veloasia_dap_xe_2000.json` (04/12) | VeloAsia, nhật ký 2 chuyến đạp xe: Tết 2000 + "Christmas Tour 2000" | 2/2000; 12/1999 hoặc 2000 | Có chủ | 10 | Tết 2000: "cao bồi" cưỡi ngựa mời khách chụp ảnh, Sofitel Palace vừa sửa nhìn xuống hồ, Thung lũng Tình Yêu có thuyền đạp, vườn trúc sư Viên Thức; Giáng sinh: dâu tây, cà phê dọc đường tới Thung lũng Tình Yêu, Crazy House có thú nuôi và phòng chủ đề, chùa Lâm Tỳ Ni hàng nghìn tranh |
+| `manchu_return_trip_2000.json` (04/12) | Cựu binh Mỹ 4/9 Infantry, "The Return Trip 2000 – 8" | 2000 | Có chủ | 5 | Sân golf 18 lỗ bên kia hồ, chợ "nhất là hoa", nơi trăng mật của người Việt, thành phố đang sửa soạn đón khách, tranh thêu tay |
+| `vnexpress_2001.json` (04/12) | VnExpress "Xứ lạnh phải dùng máy lạnh!" (theo SGTT) | 3/6/2001 | Có chủ | 3 | Hội thảo du lịch 5/2001: khách sạn đã phải dùng máy lạnh; sự tĩnh lặng là "sản phẩm" vô giá; tour sinh thái vào rừng |
+| `asiatraveltips_2001_bo_sung.json` (04/12) | Asia Travel Tips 14/11/2001 (phần chưa dùng) | 2001 | Có chủ | 3 | Du Parc đang mang tên Novotel; dâu tây từ vườn Lang Bian Palace vẫn trồng; Le Rabelais và lễ 80 năm |
+| `wikipedia_trang_noi_1999_2001.json` (04/12) | Wikipedia: Đà Lạt, Dinh III, Thác Prenn, Hồ Than Thở | 2026 | CC BY-SA | 8 | 2000: 710 nghìn khách, lan xứ nóng, Dinh III giao Cty Xuân Hương, Prenn di tích; 2001: 369 khách sạn, 150 triệu cành hoa; 1999: Bảo tàng về 4 Hùng Vương, Than Thở danh thắng — đều "chưa chắc" |
+| `bao_nhin_lai_1999_2001.json` (04/12) | Tuổi Trẻ 2013, Báo Lâm Đồng 2019, DoanhnhanPlus 2023 | 2013–2023 | Có chủ | 3 | Chuông chùa Linh Phước đúc 1999; Thái Phiên bỏ rau sang hoa sau 2000; nhà kính thành trào lưu từ 2000 |
+| `thuvien_lamdong_thu_muc_2000.json` (04/12) | Thư mục Thư viện Lâm Đồng, tóm tắt sách "Lâm Đồng hướng tới thế kỷ XXI" (UBND tỉnh, 2000) | 2000 | Đọc tự do | 1 | Đà Lạt là 1 trong 3 trung tâm nuôi cấy mô cả nước |
+| `kim_fay_dalat_tapestry.json` (04/12) | Kim Fay, "Dalat Tapestry" (ThingsAsian) | khoảng 1995–2000 (chưa chắc) | Có chủ | 4 | Khu Hoà Bình: tiệm chăn dệt tay, Stop and Go nhìn xuống chợ (cam, vạn thọ, lay ơn, hồng), dốc Nguyễn Chí Thanh, quán Long Hoa đường Duy Tân |
 
 ## Chủ đề chuyện kể có ≥2 nguồn (kèm nơi gắn)
 
@@ -45,6 +54,12 @@ Kiểm ngày 03/12/2026. Cùng quy ước với `../tu_lieu_1945_1999/`: mỗi t
 
 Thêm (đủ 2 nguồn nhưng ít chuyện): Lễ hội văn hoá trà 12/2006 – Sở trà Cầu Đất (Thanh Niên, VnExpress, Wikipedia); XQ Sử quán – 258 Mai Anh Đào (Wikipedia 2001, Tuổi Trẻ 2005, SGGP 2007); vét hồ Xuân Hương 2003 (Tuổi Trẻ 2004; VnExpress 2010 đếm khác); quảng trường Lâm Viên (QĐ 409/2002 định xây, Tuổi Trẻ: khởi công 8/2009).
 
+**Chủ đề mới quanh năm 2000 (thêm 04/12):**
+13. **Đà Lạt năm 2000 trong mắt khách Mỹ: cao bồi, Palace vừa sửa, nơi trăng mật** — *hồ Xuân Hương, Sofitel Dalat Palace, sân golf Đồi Cù, chợ Đà Lạt, Thung lũng Tình Yêu.* VeloAsia Tết 2000 + cựu binh "Return Trip 2000" (cả hai viết đúng năm 2000), thêm Kim Fay (năm chưa chắc). Hợp làm chuyện "Đà Lạt trước cơn sốt du lịch": khách đoán "a tourist boom is about to begin"; năm 2000 ~710 nghìn khách (Wikipedia) → 2008 ~2 triệu (VnExpress).
+14. **"Xứ lạnh phải dùng máy lạnh" (2001)** — *khách sạn, nhà hàng trung tâm; rừng quanh thành phố.* VnExpress 3/6/2001 (hội thảo 5/2001); 369 khách sạn năm 2001 (Wikipedia, chưa chắc). Nối với chuyện nhà kính và bê tông hoá về sau.
+15. **Quanh năm 2000 Đà Lạt chuyển sang hoa và nhà kính** — *Thái Phiên, Hà Đông, Vạn Thành.* Báo Lâm Đồng 2019 (Thái Phiên bỏ rau sang hoa "sau năm 2000"), DoanhnhanPlus 2023 (nhà kính thành trào lưu "từ năm 2000"), thư mục Thư viện Lâm Đồng (Đà Lạt 1 trong 3 trung tâm nuôi cấy mô, sách 2000), Wikipedia (lan xứ nóng từ 2000; 150 triệu cành hoa 2001); khớp với NLĐ 1/2002 và chủ đề 6 ở trên. Đủ 2 nguồn khác trang, nhưng cả hai là bài viết sau.
+16. **Dâu tây — từ vườn khách sạn Lang Bian Palace tới ruộng ven đường** — Asia Travel Tips 2001, VeloAsia (ruộng dâu, cà phê trên đường tới Thung lũng Tình Yêu), Kim Fay (rượu dâu).
+
 ## Chỗ các nguồn lệch nhau
 
 - **Festival hoa "lần đầu"**: đề bài ghi 2004, nhưng nguồn đọc được tách ra: 2003 lễ 110 năm (Nhân Dân coi là khởi đầu — chỉ thấy qua kết quả tìm kiếm), **12/2004 "Lễ hội Sắc hoa"** (SGGP), **12/2005 Festival hoa lần thứ nhất** (SGGP, Thanh Niên, Wikipedia). Kỳ "2009" thật ra diễn ra 1–4/1/2010.
@@ -60,6 +75,11 @@ Thêm (đủ 2 nguồn nhưng ít chuyện): Lễ hội văn hoá trà 12/2006 �
 - **Ana Mandara**: 15 biệt thự, 50 phòng (2003) ↔ 14 "chateau", 44 phòng (2005) ↔ 19 biệt thự, 70 phòng (2007) — kế hoạch đổi dần.
 - **Đơn vị hành chính**: QĐ 409/2002 ghi 12 phường, 3 xã ↔ từ 6/3/2009 là 12 phường, 4 xã (Wikipedia) — khớp chiều thêm Trạm Hành, nhưng em chưa đọc nghị định gốc.
 - **Hồ Tuyền Lâm "khu du lịch quốc gia"**: là năm 2017 (Tuổi Trẻ, Báo Lâm Đồng), không phải thập niên 2000; năm 2004 mới chỉ bắt đầu hoạt động khu du lịch.
+- **Hồ Than Thở thành danh thắng quốc gia**: 1999 (Wikipedia bài Hồ Than Thở, dẫn Địa chí Lâm Đồng 2001) ↔ 1998 (Wikipedia Biên niên sử, thư mục 1945–1999).
+- **Thác Prenn di tích quốc gia**: 2000 (Wikipedia bài Thác Prenn) ↔ 1998 (nguồn khác trong `chuyen_pho/prenn.json`).
+- **Hoa cắt cành 2001**: 150 triệu cành (Wikipedia bài Đà Lạt) ↔ 147 triệu cành, 508 ha (đoạn trích Địa chí Đà Lạt trong kết quả tìm kiếm, chưa mở được trang).
+- **Khách sạn bên hồ năm 2000**: nhật ký cựu binh Mỹ viết "Novotel đã sửa Dinh mùa hè của Tổng thống Thiệu thành khách sạn 5 sao" — nhầm: khách sạn bên hồ là Sofitel Dalat Palace (VeloAsia Tết 2000), Novotel là khách sạn Du Parc (Asia Travel Tips 2001). Câu đó không lấy.
+- **Năm chuyến VeloAsia "Christmas Tour 2000"**: trang đặt tên 2000 nhưng ghi ảnh 1999 và kể lũ miền Trung "lớn nhất hơn thế kỷ" (lũ cuối 1999) → để "1999–2000".
 
 ## Đã thử mà không đọc được / không dùng
 
@@ -71,3 +91,7 @@ Thêm (đủ 2 nguồn nhưng ít chuyện): Lễ hội văn hoá trà 12/2006 �
 - **Báo Lâm Đồng**: chỉ ra bài 2017 trở đi; không thấy bài 2000s.
 - **Chủ đề tìm mà không có bài 2000s đọc được**: máng trượt Datanla (chỉ có trang bán vé, không năm), khu du lịch Lang Biang (chỉ có bút ký 2006), dâu tây (bài 2010 trở đi), rau nhà kính (bài sau 2015 nói nhà kính "mọc nhiều từ 2004" — chưa đọc bài gốc), cà phê Tùng (bài 2014 trở đi), tàu Đà Lạt – Trại Mát thời 2000s, Dinh I/II/III thời 2000s, xe buýt 2006 (chỉ Wikipedia), đường bay Hà Nội 2004 (chỉ Wikipedia), Du Parc đổi tên Novotel năm nào.
 - **Đọc nhưng bỏ vì luật**: đào thiếc lậu ở Thung lũng Tình Yêu 2006 (SGGP — vụ phạm pháp); bài Tuổi Trẻ 1/2005 về một kỹ sư hoa qua đời (chỉ giữ phần vị trí trang trại Hasfarm); các con số tiền, giá vé, giá atisô.
+- **Đợt 04/12 — lamdong.gov.vn** (Địa chí Đà Lạt bản web, sách "Lâm Đồng hướng tới thế kỷ XXI" `sites/book/lamdongTK21`, "Đà Lạt thành phố cao nguyên" có bài "Đà Lạt bước vào năm 2000" `sites/book/caonguyen/2000.HTM`, tập "diemhen2000"): máy chủ không trả lời (503 / ngắt kết nối) cả https, http, w3.lamdong.gov.vn. **Đây là kho đầy đủ nhất về 2000–2001** — nên thử lại lần sau hoặc nhờ anh mở trên điện thoại.
+- **Đợt 04/12 — VnExpress 2001**: bài còn mở được (mã ~19xxxxx, vd 1960541 = 3/6/2001) nhưng địa chỉ phải đúng cả phần chữ, trang "tin theo ngày" trả trống, công cụ tìm kiếm không lọc được năm → chỉ tìm được 1 bài. Mã 1999568 = 4/2004, 2012977 = 9/2004.
+- **Đợt 04/12 — khác**: vbpl.vn (chỉ thị UBND Lâm Đồng 16/2000) chặn bằng trang kiểm tra trình duyệt; Persée (lọc 1998–2005 "Dalat") không có bài về du lịch / rau hoa; smithsonianmag.com, talesofasia.com chặn / 503; Báo Lâm Đồng bài hồi ức sinh viên 1996–2000 ("Đà Lạt - nỗi nhớ khôn nguôi", 11/2022) đã gỡ; thư mục Festival hoa 2017 và thư mục Đảng của Thư viện Lâm Đồng không có bài 2000–2001 về nơi chốn; Tuổi Trẻ, Thanh Niên, SGGP, Nhân Dân bản điện tử không thấy bài năm 2000. Báo tiếng Anh lớn (NYT, Washington Post, Guardian, LA Times) năm 2000 về Đà Lạt: không tìm ra bài đọc được.
+- **Đợt 04/12 — bỏ vì luật**: VeloAsia nói sư Viên Thức "giàu nhất thành phố" (đời tư); Kim Fay kể chuyện riêng chủ quán, khách nổi tiếng; Báo Lâm Đồng 2024 kể một nông hộ ở Suối Hến (Vạn Thành) mua đất năm 2000 (có tên người, chuyện làm ăn riêng); giá tranh thêu trong nhật ký cựu binh.

@@ -1,0 +1,58 @@
+{
+ "tai_lieu": {
+  "ten": "The Return Trip 2000 – 8 (Dalat)",
+  "tac_gia": "Nhóm cựu binh Mỹ 4/9 Infantry 'Manchus' — nhật ký chuyến trở lại Việt Nam năm 2000, trên manchu.org",
+  "nam": 2000,
+  "link": "https://manchu.org/?p=515",
+  "ban_quyen": "Có chủ — chỉ trích ngắn.",
+  "ghi_chu": "Trang đầu: nhóm bàn chuyến đi suốt 1999, cuối năm thì thành hình, 'we are now underway' → chuyến đi năm 2000 (không ghi tháng). Ngủ một đêm ở Đà Lạt. Bài có một câu nhầm: 'Novotel đã sửa Dinh mùa hè của Tổng thống Thiệu thành khách sạn 5 sao' — thực ra khách sạn bên hồ là Sofitel Dalat Palace (Novotel là khách sạn Du Parc); KHÔNG lấy câu đó.",
+  "ngay_kiem": "2026-12-04"
+ },
+ "du_kien": [
+  {
+   "noi": "Sân golf Đồi Cù (bên hồ Xuân Hương)",
+   "nam": 2000,
+   "trich_goc": "Across the water lies the first tee of an 18 hole golf course.",
+   "dien_giai": "Năm 2000 bên kia hồ Xuân Hương là sân golf 18 lỗ (Đồi Cù); khách tả 'sân golf 18 lỗ dọc bờ một hồ yên ả'.",
+   "trang": "đoạn 1, 5",
+   "do_chac": "chắc",
+   "link": "https://manchu.org/?p=515"
+  },
+  {
+   "noi": "Chợ Đà Lạt",
+   "nam": 2000,
+   "trich_goc": "A stroll through the market reveals a profusion of fruits, vegetables and flowers - above all flowers.",
+   "dien_giai": "Dạo chợ Đà Lạt năm 2000: trái cây, rau, và nhất là hoa.",
+   "trang": "đoạn 5",
+   "do_chac": "chắc",
+   "link": "https://manchu.org/?p=515"
+  },
+  {
+   "noi": "Đà Lạt (chung) — nơi trăng mật",
+   "nam": 2000,
+   "trich_goc": "Dalat is considered the Honeymoon destination of choice of Vietnamese who can afford to make the trip.",
+   "dien_giai": "Năm 2000 Đà Lạt là nơi đi trăng mật được người Việt có điều kiện chọn nhiều nhất.",
+   "trang": "đoạn 4",
+   "do_chac": "chắc (cảm nhận của khách, không phải số liệu)",
+   "link": "https://manchu.org/?p=515"
+  },
+  {
+   "noi": "Đà Lạt (chung) — đón khách du lịch",
+   "nam": 2000,
+   "trich_goc": "Increasingly the city is gearing up to greet tourists.",
+   "dien_giai": "Khách thấy thành phố đang sửa soạn đón du khách (khách sạn sửa mới); họ đoán 'sắp bùng nổ du lịch'.",
+   "trang": "đoạn 5, 8",
+   "do_chac": "chắc",
+   "link": "https://manchu.org/?p=515"
+  },
+  {
+   "noi": "Xưởng tranh thêu tay (khách ghi theo bảng hiệu 'Diem Tham Quan', chưa rõ là cơ sở nào)",
+   "nam": 2000,
+   "trich_goc": "One particularly impressive landscape took  9 women  5 months to make.",
+   "dien_giai": "Năm 2000 khách ghé một cơ sở tranh thêu tay: một bức phong cảnh 9 người thêu 5 tháng. 'Diem Tham Quan' có lẽ là chữ 'điểm tham quan' trên biển, không phải tên.",
+   "trang": "đoạn 6",
+   "do_chac": "chắc nội dung; tên nơi chưa chắc",
+   "link": "https://manchu.org/?p=515"
+  }
+ ]
+}

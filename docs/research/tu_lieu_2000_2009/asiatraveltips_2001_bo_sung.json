@@ -1,0 +1,40 @@
+{
+ "tai_lieu": {
+  "ten": "Asia Travel Tips (TravelNewsAsia) 14/11/2001 — \"Historic hotel to launch promotions and gala events in 2002\" (phần chưa dùng)",
+  "tac_gia": "Asia Travel Tips",
+  "nam": 2001,
+  "link": "https://www.asiatraveltips.com/travelnews2001/14November2001Dalat.htm",
+  "ban_quyen": "Có chủ — chỉ trích ngắn.",
+  "ghi_chu": "Cùng bài đã trích 2 câu trong bao_tieng_anh_2001_2009.json (renovation 1995, 80 năm 2002). File này chỉ thêm các câu tả tình trạng năm 2001, không trùng.",
+  "ngay_kiem": "2026-12-04"
+ },
+ "du_kien": [
+  {
+   "noi": "Khách sạn Du Parc (Trần Phú)",
+   "nam": 2001,
+   "trich_goc": "the Dalat Du Parc Hotel (presently Novotel Dalat)",
+   "dien_giai": "Cuối 2001 khách sạn Du Parc đang mang tên Novotel Dalat (tới 12/2009 đổi thành Mercure — xem file báo tiếng Anh).",
+   "trang": "đoạn 3",
+   "do_chac": "chắc",
+   "link": "https://www.asiatraveltips.com/travelnews2001/14November2001Dalat.htm"
+  },
+  {
+   "noi": "Vườn dâu tây Đà Lạt",
+   "nam": 2001,
+   "trich_goc": "a private fruit and vegetable garden, providing foreign ingredients like strawberries, which continue to be grown in Dalat to this day.",
+   "dien_giai": "Dâu tây — từ vườn riêng của khách sạn Lang Bian Palace thập niên 1920 — năm 2001 vẫn trồng ở Đà Lạt.",
+   "trang": "đoạn 5",
+   "do_chac": "chắc (phần 'thập niên 1920' là bài kể lại)",
+   "link": "https://www.asiatraveltips.com/travelnews2001/14November2001Dalat.htm"
+  },
+  {
+   "noi": "Nhà hàng Le Rabelais, Sofitel Dalat Palace",
+   "nam": 2001,
+   "trich_goc": "launching a period menu in the hotels flagship Le Rabelais restaurant, musical concerts, period music featured in the lobby, and golf events.",
+   "dien_giai": "Tháng 11/2001 khách sạn Palace hẹn năm 2002 mở thực đơn kiểu xưa ở nhà hàng Le Rabelais, hoà nhạc, giải golf mừng 80 năm.",
+   "trang": "đoạn 1",
+   "do_chac": "chắc (kế hoạch, chưa biết có làm đủ không)",
+   "link": "https://www.asiatraveltips.com/travelnews2001/14November2001Dalat.htm"
+  }
+ ]
+}

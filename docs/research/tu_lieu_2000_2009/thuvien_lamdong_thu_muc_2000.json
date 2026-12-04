@@ -1,0 +1,22 @@
+{
+ "tai_lieu": {
+  "ten": "Thư mục tóm tắt bài viết về kinh tế – xã hội Lâm Đồng (Thư viện tỉnh Lâm Đồng, PDF tạo 2015) — mục trích sách \"Lâm Đồng hướng tới thế kỷ XXI\" (UBND tỉnh Lâm Đồng, 2000)",
+  "tac_gia": "Thư viện tỉnh Lâm Đồng tóm tắt; bài gốc của Phạm Bá Phong trong sách UBND tỉnh 2000",
+  "nam": 2000,
+  "link": "https://thuvienlamdong.org.vn/api/file/34de6473-a098-45b0-99b8-4bbd5823670d",
+  "ban_quyen": "Thư viện số hoá, đọc tự do; chỉ trích ngắn.",
+  "ghi_chu": "Là lời tóm tắt của thư viện, không phải nguyên văn sách 2000. Sách 'Lâm Đồng hướng tới thế kỷ XXI' có bản trên lamdong.gov.vn/sites/book/lamdongTK21 nhưng không mở được từ đây. Phần lớn thư mục là chính trị, kinh tế → chỉ lấy 1 dòng về nơi chốn.",
+  "ngay_kiem": "2026-12-04"
+ },
+ "du_kien": [
+  {
+   "noi": "Phòng nuôi cấy mô (Phân viện Sinh học, nhà vườn Đà Lạt)",
+   "nam": 2000,
+   "trich_goc": "Đà Lạt là một trong ba trung tâm của cả nước, ứng dụng có hiệu quả kỹ thuật nuôi cấy mô tế bào thực vật",
+   "dien_giai": "Khoảng năm 2000 Đà Lạt là một trong ba nơi cả nước làm giống cây bằng nuôi cấy mô ở quy mô bán ra; rau, hoa dùng giống mới hơn 95%.",
+   "trang": "tờ PDF 53, mục 48",
+   "do_chac": "chắc (tóm tắt của thư viện)",
+   "link": "https://thuvienlamdong.org.vn/api/file/34de6473-a098-45b0-99b8-4bbd5823670d#page=53"
+  }
+ ]
+}

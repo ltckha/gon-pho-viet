@@ -5,9 +5,9 @@
  "ten_noi": "Khách sạn Du Parc",
  "loai": "chuyen_xua",
  "chu_de": "Đà Lạt xưa",
- "tieu_de": "Căn phòng lớn tầng dưới Du Parc",
- "cau_mo": "Có một thời, khách sạn Du Parc không chỉ là chỗ ngủ. Phòng lớn tầng dưới là chỗ người trong phố tới nghe nhạc, coi tranh.",
- "bai_ke": "Bà con mình ơi, khách sạn Du Parc dựng lên làm khách sạn phụ cho Palace trên đồi. Vậy mà có mấy năm, chính nó lại thành chỗ vui chung của cả phố.\n\nĐầu năm 1934, một công ty do ông Féraudy lập ra nhận trông coi cả hai khách sạn, Palace lẫn Du Parc, trụ sở đặt trên Palace. Ông anh trên đồi với ông em phía dưới thành người một nhà.\n\nNên khi ông anh nghỉ thì ông em gánh. Có năm Palace đóng cửa ba tháng cuối năm để sửa. Báo hồi đó đưa tin: Du Parc vẫn mở trọn, có phòng ăn, phòng khách, quầy rượu. Chiều thứ Năm, thứ Bảy, Chủ nhật có khiêu vũ.\n\nNăm sau nữa, báo ghi có một họa sĩ tên Phạm Khánh đem tranh lên bày ở Du Parc. Tranh vẽ phong cảnh, vẽ người các dân tộc ở Đông Dương.\n\nRồi mấy năm đầu thập niên 1940, báo nhắc tới Du Parc hoài. Phòng lớn ở tầng dưới thành chỗ hòa nhạc, chỗ tổ chức những đêm văn nghệ. Có cả những buổi diễn dành riêng cho con nít. Người ở Đà Lạt khi ấy muốn nghe nhạc, coi diễn, thì đi xuống Du Parc.\n\nBà con thử nghĩ coi. Một khách sạn mà đứng ra làm luôn cái việc của nhà văn hóa.\n\nVậy đó bà con. Có một thời, đi nghe nhạc ở Đà Lạt nghĩa là đi xuống căn phòng lớn tầng dưới khách sạn Du Parc.",
+ "tieu_de": "Căn phòng lớn ở Du Parc",
+ "cau_mo": "Có một thời, khách sạn Du Parc không chỉ là chỗ ngủ. Phòng lớn của khách sạn là chỗ người trong phố tới nghe nhạc, coi tranh.",
+ "bai_ke": "Bà con mình ơi, khách sạn Du Parc dựng lên làm khách sạn phụ cho Palace trên đồi. Vậy mà có mấy năm, chính nó lại thành chỗ vui chung của cả phố.\n\nĐầu năm 1934, một công ty do ông Féraudy lập ra nhận trông coi cả hai khách sạn, Palace lẫn Du Parc, trụ sở đặt trên Palace. Ông anh trên đồi với ông em phía dưới thành người một nhà.\n\nNên khi ông anh nghỉ thì ông em gánh. Có năm Palace đóng cửa ba tháng cuối năm để sửa. Báo hồi đó đưa tin: Du Parc vẫn mở trọn, có phòng ăn, phòng khách, quầy rượu. Chiều thứ Năm, thứ Bảy, Chủ nhật có khiêu vũ.\n\nNăm sau, báo ghi có một họa sĩ tên Phạm Khánh đem tranh lên bày ở Du Parc. Tranh vẽ phong cảnh, vẽ người các dân tộc ở Đông Dương.\n\nRồi mấy năm đầu thập niên 1940, báo hay nhắc tới Du Parc. Phòng lớn của khách sạn thành chỗ hòa nhạc, chỗ tổ chức những đêm văn nghệ. Có cả những buổi diễn dành riêng cho con nít. Người ở Đà Lạt khi ấy muốn nghe nhạc, coi diễn, thì hay đi xuống Du Parc.\n\nBà con thử nghĩ coi. Một khách sạn mà đứng ra làm luôn cái việc của nhà văn hóa.\n\nVậy đó bà con. Có một thời, đi nghe nhạc ở Đà Lạt thường là đi xuống căn phòng lớn của khách sạn Du Parc.",
  "nguon_du_kien": [
   {
    "du_kien": "Tháng 1/1934 ông Édouard Féraudy lập Société fermière des Hôtels du Langbian, trụ sở ở Langbian Palace, khai thác cả Palace và Du Parc [La Dépêche d'Indochine 31/1/1934]; quảng cáo Europe Asia 6/1934 ghi Féraudy quản lý Palace; BAVH 1937 ghi Féraudy giám đốc các khách sạn lớn Đà Lạt",
@@ -33,7 +33,7 @@
    "do_chac": "vừa"
   },
   {
-   "du_kien": "1940–1942 Du Parc là chỗ hoà nhạc, đêm văn nghệ, buổi diễn cho thiếu nhi (phòng lớn tầng dưới) [La Dépêche d'Indochine 19/7/1941 và 18/8/1941]",
+   "du_kien": "1940–1942 Du Parc là chỗ hoà nhạc, đêm văn nghệ, buổi diễn cho thiếu nhi (báo ghi \"vaste salle\", \"salons\"; không ghi tầng nào — phòng đọc tầng trệt là chỗ khác, 1938) [La Dépêche d'Indochine 19/7/1941 và 18/8/1941]",
    "nguon": [
     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf#page=9"
    ],

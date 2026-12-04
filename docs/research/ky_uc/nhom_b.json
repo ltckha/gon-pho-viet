@@ -447,6 +447,21 @@
     "dong": "Tháng 9/1952 lớp Đệ thất đầu tiên của Lycée Vietnamien (tiền thân Bùi Thị Xuân) mở tại 'điểm Tây Hồ'.",
     "nguon": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Trung_h%E1%BB%8Dc_ph%E1%BB%95_th%C3%B4ng_B%C3%B9i_Th%E1%BB%8B_Xu%C3%A2n_-_%C4%90%C3%A0_L%E1%BA%A1t",
     "chua_chac": true
+   },
+   {
+    "dong": "Năm 1953 Đà Lạt có vài trường tiểu học công lập: Đa Lợi, Trung Bắc, Đa Phú, Phước Thành, Tây Hồ.",
+    "nguon": "https://dalatarchi-tranconghoakts.blogspot.com/2012/12/ia-chi-lat_9.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Tây Hồ là ấp mới mọc ở vùng ven những năm 1950–60, cùng Thái Phiên, Chi Lăng.",
+    "nguon": "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+    "chua_chac": false
+   },
+   {
+    "dong": "Trường Nam Hồ gần đó (lập 1952) có lúc nhập vào trường Tây Hồ; sân trên đồi còn mảng rừng thông.",
+    "nguon": "https://dantocmiennui.baotintuc.vn/nam-ho-truong-tieu-hoc-dat-chuan-quoc-gia-o-vung-ven-do-da-lat-post4636.html",
+    "chua_chac": true
    }
   ],
   "tu_lieu": [
@@ -455,6 +470,12 @@
     "ten": "Trường THPT Bùi Thị Xuân – Đà Lạt – Wikipedia",
     "link": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Trung_h%E1%BB%8Dc_ph%E1%BB%95_th%C3%B4ng_B%C3%B9i_Th%E1%BB%8B_Xu%C3%A2n_-_%C4%90%C3%A0_L%E1%BA%A1t",
     "vi_sao": "Nhắc điểm Tây Hồ năm 1952"
+   },
+   {
+    "loai": "bai_viet",
+    "ten": "Nam Hồ – trường tiểu học đạt chuẩn quốc gia ở vùng ven đô Đà Lạt (Báo Lâm Đồng, 20/10/2015)",
+    "link": "https://dantocmiennui.baotintuc.vn/nam-ho-truong-tieu-hoc-dat-chuan-quoc-gia-o-vung-ven-do-da-lat-post4636.html",
+    "vi_sao": "Trường gần chỗ đánh dấu, từng nhập với Tây Hồ"
    }
   ]
  },
@@ -947,7 +968,17 @@
  {
   "ten": "Chùa Linh Quang",
   "so_1963": 56,
-  "anh": [],
+  "anh": [
+   {
+    "trang": "https://commons.wikimedia.org/wiki/File:R%E1%BB%93ng_ch%C3%B9a_Linh_Quang.jpg",
+    "anh": "https://upload.wikimedia.org/wikipedia/commons/7/76/R%E1%BB%93ng_ch%C3%B9a_Linh_Quang.jpg",
+    "nam": "2011",
+    "tac_gia": "Bùi Thụy Đào Nguyên (Wikimedia Commons)",
+    "giay_phep": "CC BY-SA 3.0 (ghi trên trang Commons, kiểm 04/12/2026)",
+    "dung": "nhung",
+    "mo_ta": "Rồng xi măng cốt thép trong vườn chùa Linh Quang, 2011"
+   }
+  ],
   "ky_uc": [
    {
     "dong": "Được xem là ngôi chùa đầu tiên ở Đà Lạt; năm lập ghi 1921 hoặc 1931 tùy nguồn.",
@@ -963,6 +994,21 @@
     "dong": "Mái cong gắn rồng, lân, quy, phụng bằng mảnh sành nhiều màu; trùng tu năm 1958 và 1972.",
     "nguon": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_Linh_Quang_(%C4%90%C3%A0_L%E1%BA%A1t)",
     "chua_chac": false
+   },
+   {
+    "dong": "Hồi nhỏ cứ ngày rằm theo bà ngoại lên chùa Linh Quang trên Số 4, xách giỏ hoa, nhang đèn.",
+    "nguon": "https://www.muctimsonden.com/2024/06/thanh-nu-oi-em.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Khuôn viên chùa tĩnh mịch, đứa nhỏ đi chùa chỉ nhớ cảm giác bình an.",
+    "nguon": "https://www.muctimsonden.com/2024/06/thanh-nu-oi-em.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Hai mươi năm sau trở lại, không khí chùa vẫn thanh tịnh như hồi còn bé.",
+    "nguon": "https://www.muctimsonden.com/2024/06/thanh-nu-oi-em.html",
+    "chua_chac": true
    }
   ],
   "tu_lieu": [
@@ -977,6 +1023,12 @@
     "ten": "Biên niên sử Đà Lạt – Wikipedia",
     "link": "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
     "vi_sao": "Ghi năm 1921, khác Wikipedia chùa"
+   },
+   {
+    "loai": "hoi_ky",
+    "ten": "Thánh Nữ đời em (Muctimsonden)",
+    "link": "https://www.muctimsonden.com/2024/06/thanh-nu-oi-em.html",
+    "vi_sao": "Ký ức đi chùa Linh Quang ngày rằm với bà ngoại"
    }
   ]
  },
@@ -1070,6 +1122,46 @@
     "ten": "The first country in Southeast Asia to have a nuclear reactor (Báo Nghệ An)",
     "link": "https://baonghean.vn/en/quoc-gia-dau-tien-o-dong-nam-a-co-lo-phan-ung-hat-nhan-10293553.html",
     "vi_sao": "Ngày khởi công, Ngô Viết Thụ"
+   }
+  ]
+ },
+ {
+  "ten": "Trường Trí Đức (đường Nhà Chung)",
+  "so_1963": 99,
+  "anh": [
+   {
+    "trang": "https://www.muctimsonden.com/2025/10/cu-xa-canh-sat-quoc-gia-lat-xua.html",
+    "anh": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgoZr5HxzPohm2n7qACEWs5sEf6GKfNUST72yXWWzTzxnlNkLurPm5WOwNzhQ_U3d49Dr2gOruTtNE0ByR06XS9laa4HKYK6bm4uu8PyyKfy44R62aLJbqz1C8DIjWc2mnURZUQysBAjUHqEgYruUyNjTqpG-9sZ_Y-h_PakQ54MHFSQg3xtq6eUJbvTWz7/s960/IMG_2113.jpeg",
+    "nam": "trước 1975",
+    "tac_gia": "Muctimsonden (blog người Đà Lạt cũ; ảnh sưu tầm, không ghi người chụp)",
+    "giay_phep": "không rõ giấy phép mở — ảnh có chủ (kiểm 04/12/2026)",
+    "dung": "chi_link",
+    "mo_ta": "Ảnh chụp từ trên cao, thấy rõ khuôn viên trường Trí Đức"
+   }
+  ],
+  "ky_uc": [
+   {
+    "dong": "Hồi đầu lớp học chỉ là mấy dãy nhà gỗ lợp tôn, do các bà phước dòng Phao Lồ trông.",
+    "nguon": "https://thcsquangtrung.baoloc.edu.vn/chi-tiet-tin-tuc/?param=hanh-trinh-50-nam-truong-thcs-quang-trung-tu-hao-qua-khu-vung-buoc-tuong-lai-a45c13ac-79ef-424a-b896-b72624f1520d",
+    "chua_chac": false
+   },
+   {
+    "dong": "Từ đường Nhà Chung đi vào, thấy sân trường rộng, lớp học nằm trong khối nhà nhiều tầng.",
+    "nguon": "https://www.muctimsonden.com/2025/10/cu-xa-canh-sat-quoc-gia-lat-xua.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Năm 1973 có đại hội Nhạc Trẻ liên trường: ban nhạc chơi trên tầng hai, học trò đứng dưới sân nghe.",
+    "nguon": "https://www.muctimsonden.com/2025/10/cu-xa-canh-sat-quoc-gia-lat-xua.html",
+    "chua_chac": true
+   }
+  ],
+  "tu_lieu": [
+   {
+    "loai": "hoi_ky",
+    "ten": "Cư xá cảnh sát quốc gia Đà Lạt xưa (Muctimsonden)",
+    "link": "https://www.muctimsonden.com/2025/10/cu-xa-canh-sat-quoc-gia-lat-xua.html",
+    "vi_sao": "Tả trường Trí Đức trên đường Nhà Chung, ấp Xuân An"
    }
   ]
  }

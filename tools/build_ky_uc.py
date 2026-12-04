@@ -5,7 +5,9 @@ Bỏ ảnh đánh dấu chưa chắc đúng nơi. Ghép: so_1963 (+ so_khac) →
 Chạy: python3 tools/build_ky_uc.py"""
 import json, glob, re, os, hashlib, urllib.parse
 # nơi không có tên in trên bản đồ 1963: điểm chạm riêng, toạ độ OpenStreetMap (Nominatim, 29/11/2026)
-DIEM = {'Thác Cam Ly': (108.4204763, 11.9418516), 'Thung lũng Tình Yêu': (108.4499229, 11.9781853)}
+DIEM = {'Thác Cam Ly': (108.4204763, 11.9418516), 'Thung lũng Tình Yêu': (108.4499229, 11.9781853),
+        # 04/12/2026: hai nơi có chuyện kể mà bản đồ 1963 không in tên; toạ độ lấy từ file chuyện (OSM way 949889159, way 521598340)
+        'Dốc Nhà Làng': (108.4343502, 11.9437421), 'Cư xá Decoux': (108.4358928, 11.9649075)}
 NHAN = {'Hồ Xuân Hương': 'Hồ Xuân Hương', 'Hồ Than Thở': 'Hồ Than Thở', 'Hồ Chiến Thắng': 'Hồ Mê Linh', 'Ấp Ánh Sáng': 'Ấp Ánh Sáng',
         'Trại Hầm': 'Ấp Đa Lợi (Trại Hầm)', 'Khu Hòa Bình': 'Khu Hòa Bình'}
 def thu_nho(u):
@@ -62,6 +64,7 @@ for n in (json.load(open(_cx, encoding='utf-8'))['noi'] if os.path.exists(_cx) e
     if t.get('so') and t['so'] not in so and n['chuyen_ke']:   # thẻ chưa có ký ức, nay có chuyện kể (viết 02/12) → tạo thẻ chỉ có chuyện + ảnh
         so[t['so']] = {'ten': n['ten_nay'], 'anh': [], 'link': [], 'dong': [], 'tu_lieu': []}
     e = so.get(t['so']) if t.get('so') else nhan.get(t.get('nhan'))
+    if not t: e = next((nhan[k] for k in DIEM if n['ten_nay'].startswith(k) and k in nhan), None)   # chuyện không gắn thẻ 1963 → điểm chạm riêng cùng tên
     if not e or not (n['chuyen_ke'] or n['anh']): continue
     if n['chuyen_ke']: e['ke'] = n['chuyen_ke']
     co = {_ten_file(b['trang']) for b in e['anh'] if b.get('trang')}

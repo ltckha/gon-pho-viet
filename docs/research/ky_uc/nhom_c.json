@@ -291,6 +291,15 @@
     "giay_phep": "không rõ / chưa thấy giấy phép mở",
     "dung": "chi_link",
     "mo_ta": "Ảnh lăng, sân chầu, sư tử đá"
+   },
+   {
+    "trang": "https://commons.wikimedia.org/wiki/File:Nguyen_Huu_Hoa_Mausoleum_01.jpg",
+    "anh": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Nguyen_Huu_Hoa_Mausoleum_01.jpg",
+    "nam": "2011",
+    "tac_gia": "Diane Selwyn (Wikimedia Commons)",
+    "giay_phep": "Phạm vi công cộng (PD-self, ghi trên trang Commons, kiểm 04/12/2026)",
+    "dung": "nhung",
+    "mo_ta": "Lăng Nguyễn Hữu Hào giữa rừng thông, bậc thềm đá dẫn lên, 2011"
    }
   ],
   "ghi_chu_anh": "Chưa tìm được ảnh xưa (trước 1980) của lăng.",
@@ -1413,6 +1422,126 @@
     "ten": "Doctor Alexandre Yersin – người tìm ra Đà Lạt (yersin.edu.vn)",
     "link": "https://yersin.edu.vn/en/?p=1931",
     "vi_sao": "Chuyến thám hiểm 1893, Dankia"
+   }
+  ]
+ },
+ {
+  "ten": "Nha Địa Dư Quốc Gia (Sở Địa dư Đông Dương)",
+  "so_1963": 20,
+  "anh": [
+   {
+    "trang": "https://www.muctimsonden.com/2026/11/cu-xa-nha-ia-du-va-khu-cong-chanh-lat.html",
+    "anh": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEintEpYCdIj_LWXmI2XTRvTW-X6mJQgicKdGQkZKIikN12YyMf23dnUs1-uH99iYGgDnTxRyQTNXVJQuoOqROAmYBQTGKl8RAxSotLeIHtQVhl8BEOjIKxX7lgx8VrgeDTSST8QBkmT_Pt9yeZFP0L51T69CZ0QewWjnBa6aej7ZFwTF7JHwLoyeQPzZ9p9/s526/IMG_3632.jpeg",
+    "nam": "trước 1975",
+    "tac_gia": "Muctimsonden (blog người Đà Lạt cũ; ảnh sưu tầm, không ghi người chụp)",
+    "giay_phep": "không rõ giấy phép mở — ảnh có chủ (kiểm 04/12/2026)",
+    "dung": "chi_link",
+    "mo_ta": "Ba dãy nhà giống nhau của cư xá Nha Địa Dư (đường Hai Bà Trưng, không phải toà nhà đường Yersin)"
+   }
+  ],
+  "ky_uc": [
+   {
+    "dong": "Toà nhà tường xây toàn đá chẻ, dáng Pháp, đứng trên dốc đường Yersin.",
+    "nguon": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=theo-dau-xua,-chuyen-cu-nguoi-xay-so-dia-du-dong-duong_1287",
+    "chua_chac": false
+   },
+   {
+    "dong": "Trong toà nhà đá người ta vẽ và in bản đồ cho cả ba nước Đông Dương.",
+    "nguon": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=theo-dau-xua,-chuyen-cu-nguoi-xay-so-dia-du-dong-duong_1287",
+    "chua_chac": false
+   },
+   {
+    "dong": "Công chức Nha Địa Dư ở cư xá riêng bên đường Hai Bà Trưng: ba dãy nhà giống hệt nhau.",
+    "nguon": "https://www.muctimsonden.com/2026/11/cu-xa-nha-ia-du-va-khu-cong-chanh-lat.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Con nít xóm Địa Dư và xóm Công Chánh chơi bắn bi, đánh đáo, thả diều giấy bóng với nhau.",
+    "nguon": "https://www.muctimsonden.com/2026/11/cu-xa-nha-ia-du-va-khu-cong-chanh-lat.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Mùa nắng đất đỏ bám đầy mặt; mùa mưa đường trong xóm trơn như mỡ.",
+    "nguon": "https://www.muctimsonden.com/2026/11/cu-xa-nha-ia-du-va-khu-cong-chanh-lat.html",
+    "chua_chac": true
+   }
+  ],
+  "tu_lieu": [
+   {
+    "loai": "hoi_ky",
+    "ten": "Cư xá Nha Địa Dư và khu Công Chánh Đà Lạt xưa (Muctimsonden)",
+    "link": "https://www.muctimsonden.com/2026/11/cu-xa-nha-ia-du-va-khu-cong-chanh-lat.html",
+    "vi_sao": "Người lớn lên 12 năm trong cư xá kể đời thường"
+   },
+   {
+    "loai": "bai_viet",
+    "ten": "Theo dấu xưa, chuyện cũ: Người xây Sở Địa dư Đông Dương (Thanh Niên, đăng lại Thư viện Lâm Đồng)",
+    "link": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=theo-dau-xua,-chuyen-cu-nguoi-xay-so-dia-du-dong-duong_1287",
+    "vi_sao": "Toà nhà đá chẻ 1939–1943, in bản đồ"
+   }
+  ]
+ },
+ {
+  "ten": "Cư xá Decoux (Cité-Jardin Decoux)",
+  "anh": [
+   {
+    "trang": "https://www.muctimsonden.com/2024/06/a-lat-petit-paris.html",
+    "anh": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSu9GrCqFkvF-Rml7L4XPIgLFy7PeAFdTIsWJqU7_MBC8306HEKkgQTJn6NwnncLZVoCpm59wlDnr9-wxD-95K5ZpRudun7KcIfGN2eJJ3JbYtpN_a2QMUwjSE5yBaE6NCb7WaHUwypjzpYC00dH3bX2aCJC2LecSnr3F716rx439huJUP56ak-2MILP1T/s2001/IMG_0352.png",
+    "nam": "thập niên 1940",
+    "tac_gia": "Muctimsonden (blog người Đà Lạt cũ; ảnh sưu tầm, không ghi người chụp)",
+    "giay_phep": "không rõ giấy phép mở — ảnh có chủ (kiểm 04/12/2026)",
+    "dung": "chi_link",
+    "mo_ta": "Một căn nhà ở cư xá Decoux, xây để bán rẻ hay cho thuê"
+   },
+   {
+    "trang": "https://www.muctimsonden.com/2025/09/thanh-pho-vuon-decoux-lat.html",
+    "anh": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9Sd5Y4uICjLcXV_P8QfGQasoITOL7tz6VnTvXTTqn1fnWf0lZwI6LLoQwO0CjQSM3JBeugG8jfS83-s-yDNYnCIqSISJHhXItUINbT0ORBBsXF1Ikkkpz9jiJ2keBOzvdhw4kjNG7xleRRbDL0-49Oubpv02dNjoa8oTc7JUnXIn36D7HjSz5M8Lex9qs/s1000/att.Yb5NG-wtBWgg8XCLOLn-EqR-5rL-tlf4alOOzc5rs3k.jpeg",
+    "nam": "thập niên 1940",
+    "tac_gia": "Muctimsonden (blog người Đà Lạt cũ; ảnh sưu tầm, không ghi người chụp)",
+    "giay_phep": "không rõ giấy phép mở — ảnh có chủ (kiểm 04/12/2026)",
+    "dung": "chi_link",
+    "mo_ta": "Nhà cư xá Decoux có cầu thang ngoài và hiên"
+   }
+  ],
+  "ky_uc": [
+   {
+    "dong": "Cuối 1942 chừng 30 căn sẵn cho thuê, có sẵn đồ đạc đơn giản, dáng nhà núi Alps.",
+    "nguon": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=van-hoi-trat-tu_93",
+    "chua_chac": false
+   },
+   {
+    "dong": "Khu 51 căn xây cho công chức Pháp lương thấp mà đông con; thầu xây là ông Xu Tiếng người Huế.",
+    "nguon": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=theo-dau-xua,-chuyen-cu-nguoi-xay-so-dia-du-dong-duong_1287",
+    "chua_chac": false
+   },
+   {
+    "dong": "Nhà có cầu thang ngoài dẫn lên hiên; tầng dưới để trống như nhà sàn, chứa đồ.",
+    "nguon": "https://www.muctimsonden.com/2025/09/thanh-pho-vuon-decoux-lat.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Xây xong người ta trồng cây giữ đất, cưa khúc thông làm ghế ngồi sau vườn.",
+    "nguon": "https://www.muctimsonden.com/2025/09/thanh-pho-vuon-decoux-lat.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Đứng sau nhà trên đồi nhìn ra thấy cả núi Bà (Lang Biang).",
+    "nguon": "https://www.muctimsonden.com/2025/09/thanh-pho-vuon-decoux-lat.html",
+    "chua_chac": true
+   }
+  ],
+  "tu_lieu": [
+   {
+    "loai": "hoi_ky",
+    "ten": "Thành phố – vườn Decoux, Đà Lạt (Muctimsonden)",
+    "link": "https://www.muctimsonden.com/2025/09/thanh-pho-vuon-decoux-lat.html",
+    "vi_sao": "Kiểu nhà, vườn, vị trí gần hồ Vạn Kiếp, trường Trần Hưng Đạo"
+   },
+   {
+    "loai": "bai_viet",
+    "ten": "Đà Lạt – Đứa con của tham vọng: Vãn hồi trật tự (Tuổi Trẻ, đăng lại Thư viện Lâm Đồng)",
+    "link": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=van-hoi-trat-tu_93",
+    "vi_sao": "Cité-Jardin Decoux, số căn, kiểu nhà"
    }
   ]
  }

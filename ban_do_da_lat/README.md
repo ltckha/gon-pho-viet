@@ -32,7 +32,7 @@ Nguồn: bản đồ Đà Lạt tỉ lệ 1:12.500 của Army Map Service (quân
 | `du_lieu/places_1963.json` | 109 công trình đánh số in trên bản đồ (số, tên năm 1963, tên nay, toạ độ, mốc lịch sử có nguồn). |
 | `du_lieu/memories_1963.json` | Thẻ "Ký ức" của từng nơi: tranh, ảnh, câu chuyện, nguồn. |
 | `du_lieu/nguon/*` | Bảng chép tay từ tờ bản đồ, dùng để dựng các file trên: bảng tên đường, công trình, địa danh, cao độ, vòng số, đường vẽ tay, khuôn viên. |
-| `anh_that/*.webp` | 32 ảnh xưa thật có giấy phép mở. Tác giả, giấy phép và link của từng ảnh ghi trong `memories_1963.json`. |
+| `anh_that/*.webp` | 34 ảnh thật có giấy phép mở (32 ảnh xưa + 2 ảnh 2011 của chùa Linh Quang, lăng Nguyễn Hữu Hào). Tác giả, giấy phép và link của từng ảnh ghi trong `memories_1963.json`. |
 | `tranh_ai/memory_*_1963.webp` | 45 tranh ký ức vẽ bằng AI (Spark), rộng 900 điểm ảnh. |
 | `tranh_ai/icon_*_1963.webp` | 6 hình mốc vẽ bằng AI theo dáng năm 1963 (chợ, ga, nhà thờ lớn, rạp Hoà Bình, sân vận động, Lãnh địa Đức Bà), 150 × 132 điểm ảnh. |
 

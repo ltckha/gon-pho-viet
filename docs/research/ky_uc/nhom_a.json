@@ -1259,5 +1259,119 @@
     "vi_sao": "giờ tàu, tiếng còi D'ran"
    }
   ]
+ },
+ {
+  "ten": "Dưỡng đường Lemoine – Sohier (biệt thự số 1 Yersin)",
+  "so_1963": 42,
+  "anh": [
+   {
+    "trang": "http://dalatarchi-tranconghoakts.blogspot.com/2015/09/khach-san-cong-oan-villa-lemoine.html",
+    "anh": "https://vietnamkyniem.files.wordpress.com/2015/08/l321.jpg",
+    "nam": "1935 (ghi trên blog)",
+    "tac_gia": "Không rõ (blog KTS Trần Công Hòa lấy từ vietnamkyniem)",
+    "giay_phep": "không rõ giấy phép mở — ảnh có chủ (kiểm 04/12/2026)",
+    "dung": "chi_link",
+    "mo_ta": "Biệt thự bác sĩ Lemoine – \"French Building, Dr. Lemoine Villa – 1935\""
+   },
+   {
+    "trang": "https://www.muctimsonden.com/2023/12/dan-lat-he-thu-4.html",
+    "anh": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixMtaTVWWknfzl382OU0METqsxt36Yy3GP7C8Ap5yW9q0wfRu11JKT9oLHEKAiGCNatYDA037R-dpgYw0MfuZTAC1rBlvCgUX2THblQdIpDxUvZKAV5zoMm9Z2hgPtd6FwcPF2P6aoVC0ZJToOARnwls2W0eqA4kEYccR4nsefSmeyd8bgUnf8tOmmg64D/s640/IMG_6672.jpeg",
+    "nam": "thời Pháp",
+    "tac_gia": "Muctimsonden (blog người Đà Lạt cũ; ảnh sưu tầm, không ghi người chụp)",
+    "giay_phep": "không rõ giấy phép mở — ảnh có chủ (kiểm 04/12/2026)",
+    "dung": "chi_link",
+    "mo_ta": "Bác sĩ Sohier chụp với nhân viên trước dưỡng đường"
+   }
+  ],
+  "ky_uc": [
+   {
+    "dong": "Nghe kể nhiều người Đà Lạt chào đời trong ngôi nhà của bác sĩ Lemoine trên đồi.",
+    "nguon": "http://dalatarchi-tranconghoakts.blogspot.com/2015/09/khach-san-cong-oan-villa-lemoine.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Phòng bệnh nào cũng rộng, có lò sưởi lớn trang trí đẹp; kéo màn lại thấy kín và ấm.",
+    "nguon": "http://dalatarchi-tranconghoakts.blogspot.com/2015/09/khach-san-cong-oan-villa-lemoine.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Người Đà Lạt xem nhà bác sĩ Sohier là biệt thự đẹp nhất, trên đồi nhìn ra hồ.",
+    "nguon": "https://www.muctimsonden.com/2021/09/am-co-bay-alat.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Ngã ba dưới chân đồi quen gọi là ngã ba Sohier, theo tên ông bác sĩ.",
+    "nguon": "https://www.muctimsonden.com/2021/09/am-co-bay-alat.html",
+    "chua_chac": true
+   },
+   {
+    "dong": "Sau khi dưỡng đường đóng, chiều chiều thấy từng tốp chủng sinh đi bộ về ngôi nhà trên đồi.",
+    "nguon": "https://www.muctimsonden.com/2023/12/dan-lat-he-thu-4.html",
+    "chua_chac": true
+   }
+  ],
+  "tu_lieu": [
+   {
+    "loai": "blog",
+    "ten": "Khách sạn Công Đoàn – Villa Lemoine (blog KTS Trần Công Hòa)",
+    "link": "http://dalatarchi-tranconghoakts.blogspot.com/2015/09/khach-san-cong-oan-villa-lemoine.html",
+    "vi_sao": "Kiến trúc, phòng bệnh, lò sưởi, chuyện nhà thương"
+   }
+  ]
+ },
+ {
+  "ten": "Dốc Nhà Làng (đường Nguyễn Biểu)",
+  "anh": [
+   {
+    "trang": "https://baovanhoa.vn/van-hoa/dua-doc-nha-lang-vao-mien-nghe-thuat-67113.html",
+    "anh": "https://cdn.baovanhoa.vn/w900/uploaded/images/2026/10/17/01a14861-a3a3-7202-bfcd-ad0cd5fc3ef3.jpg",
+    "nam": "2019",
+    "tac_gia": "Báo Văn Hóa (Thành Khiêm)",
+    "giay_phep": "không rõ giấy phép mở — ảnh có chủ (kiểm 04/12/2026)",
+    "dung": "chi_link",
+    "mo_ta": "Tranh vẽ trên tường nhà dọc dốc Nhà Làng, 2019"
+   }
+  ],
+  "ky_uc": [
+   {
+    "dong": "Con dốc dẫn lên Nhà làng, chỗ bà con làng Đa Lạc tới hội họp việc làng.",
+    "nguon": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=chuyen-da-lat-khong-phai-ai-cung-biet---ky-7-buoi-dau-trong-rau_2200",
+    "chua_chac": false
+   },
+   {
+    "dong": "Dân làng phần đông người miền Trung: buôn bán, cưa xẻ gỗ, trồng rau, làm gạch.",
+    "nguon": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=chuyen-da-lat-khong-phai-ai-cung-biet---ky-7-buoi-dau-trong-rau_2200",
+    "chua_chac": false
+   },
+   {
+    "dong": "Các cụ kể thoạt đầu tên dốc chỉ khu giáp đường Hàm Nghi và Cầu Quẹo.",
+    "nguon": "https://baovanhoa.vn/van-hoa/dua-doc-nha-lang-vao-mien-nghe-thuat-67113.html",
+    "chua_chac": false
+   },
+   {
+    "dong": "Nay hàng bánh căn trên dốc chờ khách gọi mới đổ bánh, bưng ra còn bốc hơi nghi ngút.",
+    "nguon": "https://vnexpress.net/quan-an-cho-ba-ngay-o-da-lat-4415080.html",
+    "chua_chac": false
+   },
+   {
+    "dong": "Từ cuối 2019 tường nhà hai bên dốc có hơn 30 bức tranh vẽ.",
+    "nguon": "https://baovanhoa.vn/van-hoa/dua-doc-nha-lang-vao-mien-nghe-thuat-67113.html",
+    "chua_chac": false
+   }
+  ],
+  "tu_lieu": [
+   {
+    "loai": "bai_viet",
+    "ten": "Chuyện Đà Lạt không phải ai cũng biết – Kỳ 7: Buổi đầu trồng rau (Tuổi Trẻ, đăng lại Thư viện Lâm Đồng)",
+    "link": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=chuyen-da-lat-khong-phai-ai-cung-biet---ky-7-buoi-dau-trong-rau_2200",
+    "vi_sao": "Làng Đa Lạc, dốc Nhà Làng, nghề của dân làng"
+   },
+   {
+    "loai": "bai_viet",
+    "ten": "Đưa dốc Nhà Làng vào miền nghệ thuật (Báo Văn Hóa, 25/12/2019)",
+    "link": "https://baovanhoa.vn/van-hoa/dua-doc-nha-lang-vao-mien-nghe-thuat-67113.html",
+    "vi_sao": "Lời các cụ về tên dốc; tranh tường"
+   }
+  ]
  }
 ]

@@ -2454,10 +2454,10 @@
    "id": "dinh_ii",
    "ten_nay": "Dinh II",
    "ten_cu": "Dinh Toàn quyền",
-   "lat": 11.9395,
-   "lon": 108.447,
+   "lat": 11.93539,
+   "lon": 108.44801,
    "sai_so_m": 300,
-   "sua_toa_do": null,
+   "sua_toa_do": "file gốc ghi 11.9395, 108.447 (lệch ~470 m, rơi gần bờ hồ); bản đồ 1963 số 25 (OSM way 777438901 \"Dinh Toàn Quyền\" cách ~30 m) và bản đồ Dalat 1:10.000, SGI 1947, Gallica Ge B 7259 (\"Résidence du Haut-Commissaire\") cùng chỗ (soát 04/12/2026)",
    "the_1963": {
     "so": "25"
    },
@@ -5509,8 +5509,8 @@
    ],
    "chuyen_ke": {
     "tieu_de": "Ông thị trưởng vẽ phố không tiền",
-    "cau_mo": "Mình đang đi trên đường Lê Hồng Phong. Con đường này đã mang mấy cái tên, và chuyện tên đầu tiên của nó còn hai cách kể đó bà con.",
-    "bai_ke": "Bà con mình ơi, con đường mình đang đi là Lê Hồng Phong. Nó đã đổi tên mấy lần, và mỗi cái tên kể một đoạn chuyện của Đà Lạt.\n\nThời Pháp, đường mang tên một ông Toàn quyền, Roume. Có báo lại ghi tên đầu của đường là Champoudry, tên ông thị trưởng người Pháp đầu tiên của Đà Lạt. Trang của tỉnh thì ghi Champoudry là tên con đường nhỏ bên cạnh, nay là đường Pasteur. Hai cách ghi còn lệch nhau, mình nghe cả hai.\n\nÔng Champoudry được giao một việc rất lớn: dựng nên một thành phố kiểu châu Âu trên cao nguyên, vẽ những tấm họa đồ đầu tiên. Mà nghe kể ông với hội đồng thị xã hồi đó gần như không có ngân sách gì đáng kể, vẽ phố trên giấy thì được, còn tiền xây thì không có.\n\nTới năm 1953, Đà Lạt đổi tên đường một loạt, con đường này thành đại lộ Pasteur. Pasteur là nhà khoa học người Pháp tìm ra cách làm vắc xin phòng bệnh dại. Mà đúng trên con đường này có Viện Pasteur Đà Lạt, chỗ làm vắc xin. Tên đường với cái viện bên đường khớp nhau.\n\nNăm 1976, đại lộ Pasteur nhập với con đường nhỏ bên cạnh thành Lê Hồng Phong như bây giờ. Tới năm 2002, đoạn nhỏ kia tách ra, lấy lại cái tên Pasteur. Bà con thấy tấm bảng tên đường Pasteur gần viện là vậy.\n\nVậy đó bà con. Một con đường mà đi qua đủ mấy lớp chuyện: ông thị trưởng vẽ phố khi chưa có tiền, rồi nhà khoa học làm vắc xin. Ở Đà Lạt, nhiều tấm bảng tên đường là một lớp thời gian như vậy.",
+    "cau_mo": "Mình đang đi trên đường Lê Hồng Phong. Con đường này đã mang mấy cái tên, và chuyện tên đầu tiên của nó từng có hai cách kể đó bà con.",
+    "bai_ke": "Bà con mình ơi, con đường mình đang đi là Lê Hồng Phong. Nó đã đổi tên mấy lần, và mỗi cái tên kể một đoạn chuyện của Đà Lạt.\n\nThời Pháp, đường mang tên một ông Toàn quyền, Roume. Có báo lại ghi tên đầu của đường là Champoudry, tên ông thị trưởng người Pháp đầu tiên của Đà Lạt. Trang của tỉnh thì ghi Champoudry là tên con đường nhỏ bên cạnh, nay là đường Pasteur. Tấm bản đồ Pháp đo năm 1946 in số đường rõ ràng: Champoudry đúng là con đường nhỏ ấy, còn con đường này lúc đó mang tên Roume.\n\nÔng Champoudry được giao một việc rất lớn: dựng nên một thành phố kiểu châu Âu trên cao nguyên, vẽ những tấm họa đồ đầu tiên. Mà nghe kể ông với hội đồng thị xã hồi đó gần như không có ngân sách gì đáng kể, vẽ phố trên giấy thì được, còn tiền xây thì không có.\n\nTới năm 1953, Đà Lạt đổi tên đường một loạt, con đường này thành đại lộ Pasteur. Pasteur là nhà khoa học người Pháp tìm ra cách làm vắc xin phòng bệnh dại. Mà đúng trên con đường này có Viện Pasteur Đà Lạt, chỗ làm vắc xin. Tên đường với cái viện bên đường khớp nhau.\n\nNăm 1976, đại lộ Pasteur nhập với con đường nhỏ bên cạnh thành Lê Hồng Phong như bây giờ. Tới năm 2002, đoạn nhỏ kia tách ra, lấy lại cái tên Pasteur. Bà con thấy tấm bảng tên đường Pasteur gần viện là vậy.\n\nVậy đó bà con. Một con đường mà đi qua đủ mấy lớp chuyện: ông thị trưởng vẽ phố khi chưa có tiền, rồi nhà khoa học làm vắc xin. Ở Đà Lạt, nhiều tấm bảng tên đường là một lớp thời gian như vậy.",
     "nguon": [
      "https://tinbds.com/lam-dong/da-lat/duong-pasteur",
      "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
@@ -5523,7 +5523,9 @@
      "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t",
      "https://www.davac.com.vn/gioi-thieu/lich-su-hinh-thanh/",
      "docs/research/pho_vien-pasteur.md (kho)",
-     "docs/research/chuyen_pho/HUONG_DAN.md (kho)"
+     "docs/research/chuyen_pho/HUONG_DAN.md (kho)",
+     "Bản đồ Dalat 1:10.000, SGI 1947 (đo 1946), Gallica Ge B 7259 — bản anh Kha tải 04/12/2026, ảnh phóng to docs/research/ban_do_xua_gallica/",
+     "docs/research/ban_do_xua_gallica/duong_1947.json"
     ],
     "nguon_du_kien": [
      {
@@ -5590,9 +5592,17 @@
        "docs/research/chuyen_pho/HUONG_DAN.md (kho)"
       ],
       "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Bản đồ 1947 (đo 1946), bảng GUIDE DES RUES: số 28 'Rue Champoudry' in hai chỗ trên đường Pasteur nay (giữa Petit Lycée và Tribunal); số 31 'Avenue Roume' in ba chỗ trên Lê Hồng Phong nay (cạnh Institut Pasteur) → Báo Lâm Đồng 2013 ghép Champoudry với Lê Hồng Phong là nhầm (soát 04/12/2026)",
+      "nguon": [
+       "Bản đồ Dalat 1:10.000, SGI 1947 (đo 1946), Gallica Ge B 7259 — bản anh Kha tải 04/12/2026, ảnh phóng to docs/research/ban_do_xua_gallica/",
+       "docs/research/ban_do_xua_gallica/duong_1947.json"
+      ],
+      "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-03",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -9236,7 +9246,7 @@
    "chuyen_ke": {
     "tieu_de": "Chạy một vòng Đà Lạt năm 1938",
     "cau_mo": "Bà con thử theo chân mấy anh chạy bộ năm 1938, đi một vòng Đà Lạt bằng những cái tên xưa: Champoudry, Lò Gạch, Cầu Quẹo, cầu Ông Đạo.",
-    "bai_ke": "Bà con mình ơi, thử theo chân mấy anh chạy bộ năm 1938, đi một vòng Đà Lạt bằng những cái tên xưa.\n\nNgày 8 tháng 5 năm 1938, hội Cercle Annamite, tức hội của người Việt ở Đà Lạt, tổ chức \"Giải quán quân Dalat\" môn chạy chân. Ai từ mười tám tuổi trở lên cũng được dự, mỗi người nộp một cắc, hội viên thì khỏi. Tràng An báo in nguyên đường chạy, chừng bảy ngàn thước.\n\nXuất phát ở sân vận động của hội, ngay bờ hồ. Chạy ngang sở Kho bạc, qua phố Yersin, rồi phố Champoudry. Phố này nay là đường Pasteur hay một khúc Lê Hồng Phong thì sách báo ghi lệch nhau. Tới \"Suối-cát Nam-thiên, sau Petit Lycée\". Rẽ vô xóm Lò Gạch, chỗ ngả đường lên Cam Ly. Đường Lò Gạch nay mang tên Hoàng Diệu. Chạy ngang nhà thương, rồi rẽ ra đường Cầu Quẹo, nay là Phan Đình Phùng. Tới đây phải \"leo lên giốc nhà giảng Tin-lành\". Qua phố chợ, qua cầu Ông Đạo, ngang hội quán của người Pháp, rồi về lại sân bờ hồ.\n\nHai năm trước đó, năm 1936, cũng tờ báo này nhắc tên mấy xóm người Việt trong thành phố: Cầu Quẹo, Trại Hầm, Suối Cát.\n\nCó tên người Đà Lạt lớn tuổi còn nhớ, như dốc Trại Hầm, dốc Tin Lành. Có tên vẫn còn nguyên, như cầu Ông Đạo. Còn Suối Cát Nam Thiên nằm chính xác chỗ nào, tụi em chưa dò ra.\n\nVậy đó bà con. Bảy cây số đường chạy năm ấy giờ toàn là phố xá, mà mỗi khúc quẹo vẫn còn giữ một cái tên xưa.",
+    "bai_ke": "Bà con mình ơi, thử theo chân mấy anh chạy bộ năm 1938, đi một vòng Đà Lạt bằng những cái tên xưa.\n\nNgày 8 tháng 5 năm 1938, hội Cercle Annamite, tức hội của người Việt ở Đà Lạt, tổ chức \"Giải quán quân Dalat\" môn chạy chân. Ai từ mười tám tuổi trở lên cũng được dự, mỗi người nộp một cắc, hội viên thì khỏi. Tràng An báo in nguyên đường chạy, chừng bảy ngàn thước.\n\nXuất phát ở sân vận động của hội, ngay bờ hồ. Chạy ngang sở Kho bạc, qua phố Yersin, rồi phố Champoudry. Phố này nay là đường Pasteur, tấm bản đồ Pháp đo năm 1946 còn in rõ số đường. Tới \"Suối-cát Nam-thiên, sau Petit Lycée\". Rẽ vô xóm Lò Gạch, chỗ ngả đường lên Cam Ly. Đường Lò Gạch nay mang tên Hoàng Diệu. Chạy ngang nhà thương, rồi rẽ ra đường Cầu Quẹo, nay là Phan Đình Phùng. Tới đây phải \"leo lên giốc nhà giảng Tin-lành\". Qua phố chợ, qua cầu Ông Đạo, ngang hội quán của người Pháp, rồi về lại sân bờ hồ.\n\nHai năm trước đó, năm 1936, cũng tờ báo này nhắc tên mấy xóm người Việt trong thành phố: Cầu Quẹo, Trại Hầm, Suối Cát.\n\nCó tên người Đà Lạt lớn tuổi còn nhớ, như dốc Trại Hầm, dốc Tin Lành. Có tên vẫn còn nguyên, như cầu Ông Đạo. Còn Suối Cát Nam Thiên nằm chính xác chỗ nào, tụi em chưa dò ra.\n\nVậy đó bà con. Bảy cây số đường chạy năm ấy giờ toàn là phố xá, mà mỗi khúc quẹo vẫn còn giữ một cái tên xưa.",
     "nguon": [
      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380506.1.3",
      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380506.2.17",
@@ -9247,7 +9257,9 @@
      "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/hoang-dieu.aspx",
      "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
      "https://tinbds.com/lam-dong/da-lat/duong-phan-dinh-phung",
-     "https://tinbds.com/lam-dong/da-lat/duong-pasteur"
+     "https://tinbds.com/lam-dong/da-lat/duong-pasteur",
+     "Bản đồ Dalat 1:10.000, SGI 1947 (đo 1946), Gallica Ge B 7259 — bản anh Kha tải 04/12/2026, ảnh phóng to docs/research/ban_do_xua_gallica/",
+     "docs/research/ban_do_xua_gallica/duong_1947.json"
     ],
     "nguon_du_kien": [
      {
@@ -9311,6 +9323,14 @@
        "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/"
       ],
       "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Bản đồ 1947 (đo 1946): số 28 'Rue Champoudry' in trên đường Pasteur nay; Lê Hồng Phong nay mang số 31 'Avenue Roume'. Cùng bản đồ: 'Cercle Annamite' sát đập đầu hồ lớn; 'Temple' (nhà giảng Tin Lành) bên Rue de l'Annam (Nguyễn Văn Trỗi) — khớp đoạn 'leo lên giốc nhà giảng Tin-lành' (soát 04/12/2026)",
+      "nguon": [
+       "Bản đồ Dalat 1:10.000, SGI 1947 (đo 1946), Gallica Ge B 7259 — bản anh Kha tải 04/12/2026, ảnh phóng to docs/research/ban_do_xua_gallica/",
+       "docs/research/ban_do_xua_gallica/duong_1947.json"
+      ],
+      "do_chac": "cao"
      }
     ],
     "ngay_kiem": "2026-12-04",
@@ -9420,7 +9440,9 @@
      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WKyd19400720.1.3",
      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WKyd19400720.2.10",
      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19380722.1.7",
-     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19380722.2.32"
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19380722.2.32",
+     "Bản đồ Dalat 1:10.000, SGI 1947 (đo 1946), Gallica Ge B 7259 — bản anh Kha tải 04/12/2026, ảnh phóng to docs/research/ban_do_xua_gallica/",
+     "docs/research/ban_do_xua_gallica/dia_danh_1942_1947.json"
     ],
     "nguon_du_kien": [
      {
@@ -9461,9 +9483,17 @@
        "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfY19380303.1.2"
       ],
       "do_chac": "chưa chắc"
+     },
+     {
+      "du_kien": "Bản đồ 1947 (đo 1946): chữ 'Cercle Annamite' ở bờ tây nam hồ lớn, sát đầu đập 'Barrage' (chỗ Cầu Ông Đạo nay), dưới 'Prison' → năm 1946 hội quán ở cạnh hồ, đầu đập; toà nay chưa rõ. Khác chỗ 'Cercle' (Cercle sportif, 'Xẹc') trước Hôtel du Lang Bian (soát 04/12/2026)",
+      "nguon": [
+       "Bản đồ Dalat 1:10.000, SGI 1947 (đo 1946), Gallica Ge B 7259 — bản anh Kha tải 04/12/2026, ảnh phóng to docs/research/ban_do_xua_gallica/",
+       "docs/research/ban_do_xua_gallica/dia_danh_1942_1947.json"
+      ],
+      "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [],
@@ -9494,7 +9524,9 @@
      "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_H%E1%BB%AFu_H%C3%A0o_(%C4%91i%E1%BB%81n_ch%E1%BB%A7)",
      "https://kienthuc.net.vn/kho-tri-thuc/loat-dia-diem-mang-dau-an-hoang-hau-nam-phuong-o-da-lat-1909010.html",
      "https://danviet.vn/doc-dao-lang-mo-nguyen-huu-hao-cha-ruot-nam-phuong-hoang-hau-o-da-lat-d1427141.html",
-     "https://mytour.vn/vi/blog/bai-viet/lang-nguyen-huu-hao.html"
+     "https://mytour.vn/vi/blog/bai-viet/lang-nguyen-huu-hao.html",
+     "Bản đồ Dalat 1:10.000, SGI 1947 (đo 1946), Gallica Ge B 7259 — bản anh Kha tải 04/12/2026, ảnh phóng to docs/research/ban_do_xua_gallica/",
+     "docs/research/ban_do_xua_gallica/dia_danh_1942_1947.json"
     ],
     "nguon_du_kien": [
      {
@@ -9529,11 +9561,13 @@
       "do_chac": "cao"
      },
      {
-      "du_kien": "Lăng trên đồi thông, cách thác Cam Ly chừng 150 m; có sân chầu, sư tử đá; nay vắng người trông, bậc thềm nứt, cỏ mọc (kho: memories_1963.json mục 78). Năm dựng lăng các nguồn lệch (Wikipedia ghi ông mất 1939 và lăng xây cuối 1939, báo xưa cho thấy an táng 9/1937) → không nêu năm dựng lăng",
+      "du_kien": "Lăng trên đồi thông, cách thác Cam Ly chừng 600 m đường chim bay (kienthuc ghi 150 m — sai: bản đồ 1947 chữ 'Monument' trên đồi 1517,2 cách 'Chutes du Cam Ly' ~600 m, điểm OSM lăng – thác cũng ~600 m; soát 04/12/2026); có sân chầu, sư tử đá; nay vắng người trông, bậc thềm nứt, cỏ mọc (kho: memories_1963.json mục 78). Năm dựng lăng các nguồn lệch (Wikipedia ghi ông mất 1939 và lăng xây cuối 1939, báo xưa cho thấy an táng 9/1937) → không nêu năm dựng lăng",
       "nguon": [
        "https://kienthuc.net.vn/kho-tri-thuc/loat-dia-diem-mang-dau-an-hoang-hau-nam-phuong-o-da-lat-1909010.html",
        "https://danviet.vn/doc-dao-lang-mo-nguyen-huu-hao-cha-ruot-nam-phuong-hoang-hau-o-da-lat-d1427141.html",
-       "https://mytour.vn/vi/blog/bai-viet/lang-nguyen-huu-hao.html"
+       "https://mytour.vn/vi/blog/bai-viet/lang-nguyen-huu-hao.html",
+       "Bản đồ Dalat 1:10.000, SGI 1947 (đo 1946), Gallica Ge B 7259 — bản anh Kha tải 04/12/2026, ảnh phóng to docs/research/ban_do_xua_gallica/",
+       "docs/research/ban_do_xua_gallica/dia_danh_1942_1947.json"
       ],
       "do_chac": "vừa"
      },
@@ -9545,7 +9579,7 @@
       "do_chac": "chưa chắc"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -16198,6 +16232,8 @@
      "https://www.muctimsonden.com/2025/01/xec-lat-xua.html",
      "https://www.muctimsonden.com/2023/04/thuy-ta-lat.html",
      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WKyd19400720",
+     "Bản đồ Dalat 1:10.000, SGI 1947 (đo 1946), Gallica Ge B 7259 — bản anh Kha tải 04/12/2026, ảnh phóng to docs/research/ban_do_xua_gallica/",
+     "docs/research/ban_do_xua_gallica/dia_danh_1942_1947.json",
      "https://www.openstreetmap.org/#map=18/11.93895/108.44248"
     ],
     "nguon_du_kien": [
@@ -16225,9 +16261,11 @@
       "do_chac": "vừa"
      },
      {
-      "du_kien": "Không lẫn với hội Cercle Annamite (hội người Việt, có hội quán cạnh sân tennis năm 1940 — Nước Nam 20/7/1940): chưa rõ có phải cùng khu nên không kể",
+      "du_kien": "Không lẫn với hội Cercle Annamite (hội người Việt, có hội quán cạnh sân tennis năm 1940 — Nước Nam 20/7/1940): chưa rõ có phải cùng khu nên không kể. Soát 04/12/2026: bản đồ 1947 (đo 1946) ghi 'Cercle Annamite' sát đập đầu tây hồ (chỗ Cầu Ông Đạo), còn 'Cercle' (Cercle sportif) trước Hôtel du Lang Bian đúng chỗ thẻ 1963 số 75 (~30 m) — hai nơi cách nhau ~400 m, không cùng khu",
       "nguon": [
-       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WKyd19400720"
+       "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WKyd19400720",
+       "Bản đồ Dalat 1:10.000, SGI 1947 (đo 1946), Gallica Ge B 7259 — bản anh Kha tải 04/12/2026, ảnh phóng to docs/research/ban_do_xua_gallica/",
+       "docs/research/ban_do_xua_gallica/dia_danh_1942_1947.json"
       ],
       "do_chac": "chưa chắc"
      },
@@ -16590,13 +16628,15 @@
    "chuyen_ke": {
     "tieu_de": "Tòa nhà trên đồi, ba lần đổi việc",
     "cau_mo": "Trên đồi đường Trần Hưng Đạo, ngó xuống hồ Xuân Hương, là trụ sở Ủy ban tỉnh Lâm Đồng. Bản đồ năm 1963 ghi chỗ này là Tòa Hành Chánh Tỉnh Tuyên Đức đó bà con.",
-    "bai_ke": "Bà con mình ơi, tòa nhà này có mặt trên đồi từ thời Pháp. Một tấm ảnh chụp Đà Lạt cuối thập niên ba mươi của bà Lucienne Delmas cho thấy nó nằm ở chỗ cao nhất trong hình. Báo Người Đô Thị chú thích rằng hồi đó đây là biệt thự nghỉ mát của ông Thống đốc Nam Kỳ. Tụi em mới thấy chú thích này ở một chỗ, nên bà con nghe cho biết.\n\nTới năm 1958, tỉnh Tuyên Đức được lập, Đà Lạt làm tỉnh lỵ. Căn biệt thự trên đồi thành Tòa Hành chánh tỉnh, chỗ làm giấy tờ, việc công của cả tỉnh. Bản đồ năm 1963 ghi đúng cái tên đó.\n\nHồi ấy chuyện chia nhà làm việc cũng lắm phen. Theo Biên niên sử Đà Lạt, tòa thị chính của thành phố có lúc tách khỏi tòa hành chánh tỉnh, có lúc nhập lại làm một, rồi lại tách ra.\n\nKhi hai tỉnh Lâm Đồng, Tuyên Đức và thành phố Đà Lạt nhập lại thành tỉnh Lâm Đồng, tòa nhà trên đồi thành trụ sở Ủy ban nhân dân tỉnh. Địa chỉ số 4 Trần Hưng Đạo từ đó quen thuộc với người đi làm giấy tờ khắp tỉnh.\n\nGiữa năm 2025, Lâm Đồng nhập thêm Bình Thuận và Đắk Nông, thành một tỉnh lớn trải từ núi xuống biển. Theo phương án sắp xếp trụ sở, khu số 4 Trần Hưng Đạo vẫn là chỗ làm việc của Ủy ban tỉnh mới.\n\nVậy đó bà con. Từ căn nhà nghỉ mát trên đồi, tới tòa hành chánh của một tỉnh nhỏ, giờ thành trụ sở của một tỉnh trải từ Đà Lạt xuống tận biển.",
+    "bai_ke": "Bà con mình ơi, tòa nhà này có mặt trên đồi từ thời Pháp. Một tấm ảnh chụp Đà Lạt cuối thập niên ba mươi của bà Lucienne Delmas cho thấy nó nằm ở chỗ cao nhất trong hình. Báo Người Đô Thị chú thích rằng hồi đó đây là biệt thự nghỉ mát của ông Thống đốc Nam Kỳ. Tấm bản đồ Pháp đo năm 1946 cũng ghi ngay chỗ này chữ Villa du Gouverneur de Cochinchine, tức biệt thự của Thống đốc Nam Kỳ.\n\nTới năm 1958, tỉnh Tuyên Đức được lập, Đà Lạt làm tỉnh lỵ. Căn biệt thự trên đồi thành Tòa Hành chánh tỉnh, chỗ làm giấy tờ, việc công của cả tỉnh. Bản đồ năm 1963 ghi đúng cái tên đó.\n\nHồi ấy chuyện chia nhà làm việc cũng lắm phen. Theo Biên niên sử Đà Lạt, tòa thị chính của thành phố có lúc tách khỏi tòa hành chánh tỉnh, có lúc nhập lại làm một, rồi lại tách ra.\n\nKhi hai tỉnh Lâm Đồng, Tuyên Đức và thành phố Đà Lạt nhập lại thành tỉnh Lâm Đồng, tòa nhà trên đồi thành trụ sở Ủy ban nhân dân tỉnh. Địa chỉ số 4 Trần Hưng Đạo từ đó quen thuộc với người đi làm giấy tờ khắp tỉnh.\n\nGiữa năm 2025, Lâm Đồng nhập thêm Bình Thuận và Đắk Nông, thành một tỉnh lớn trải từ núi xuống biển. Theo phương án sắp xếp trụ sở, khu số 4 Trần Hưng Đạo vẫn là chỗ làm việc của Ủy ban tỉnh mới.\n\nVậy đó bà con. Từ căn nhà nghỉ mát trên đồi, tới tòa hành chánh của một tỉnh nhỏ, giờ thành trụ sở của một tỉnh trải từ Đà Lạt xuống tận biển.",
     "nguon": [
      "https://nguoidothi.net.vn/da-lat-tram-nam-tram-dieu-duong-tren-cao-nguyen-35505.html",
      "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
      "https://cafef.vn/phuong-an-sap-xep-cac-tru-so-lam-viec-cua-tinh-lam-dong-moi-188250615144549459.chn",
      "https://baolamdong.vn/chuan-bi-tru-so-lam-viec-va-cho-o-cho-can-bo-cong-chuc-den-da-lat-lam-viec-tu-ngay-1-7-270634.html",
-     "https://www.openstreetmap.org/way/542486101"
+     "https://www.openstreetmap.org/way/542486101",
+     "Bản đồ Dalat 1:10.000, SGI 1947 (đo 1946), Gallica Ge B 7259 — bản anh Kha tải 04/12/2026, ảnh phóng to docs/research/ban_do_xua_gallica/",
+     "docs/research/ban_do_xua_gallica/dia_danh_1942_1947.json"
     ],
     "nguon_du_kien": [
      {
@@ -16644,9 +16684,17 @@
        "https://www.openstreetmap.org/way/542486101"
       ],
       "do_chac": "cao"
+     },
+     {
+      "du_kien": "Bản đồ 1947 (đo 1946): chữ 'Villa du Gouvᵉʳ de Cochinchine' phía nam Hôtel du Lang Bian, giữa Rue de l'Évêque d'Adran (Hà Huy Tập) và Avenue Paul Doumer (Trần Hưng Đạo); chỗ chữ cách 'Tòa Hành Chánh Tỉnh Tuyên Đức' bản đồ 1963 ~70 m → nguồn thứ hai cho chú thích Người Đô Thị (soát 04/12/2026)",
+      "nguon": [
+       "Bản đồ Dalat 1:10.000, SGI 1947 (đo 1946), Gallica Ge B 7259 — bản anh Kha tải 04/12/2026, ảnh phóng to docs/research/ban_do_xua_gallica/",
+       "docs/research/ban_do_xua_gallica/dia_danh_1942_1947.json"
+      ],
+      "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [],
@@ -19681,7 +19729,9 @@
      "https://www.openstreetmap.org/node/1152349342",
      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Rhc19350308.2.2",
      "https://thanhnien.vn/da-lat-chuyen-khu-hoa-binh-tu-cho-cay-xua-den-rap-hoa-binh-nay-185839710.htm",
-     "https://vnexpress.net/rap-hoa-binh-ky-uc-vang-son-giua-long-da-lat-5127901.html"
+     "https://vnexpress.net/rap-hoa-binh-ky-uc-vang-son-giua-long-da-lat-5127901.html",
+     "Bản đồ Dalat 1:10.000, SGI 1947 (đo 1946), Gallica Ge B 7259 — bản anh Kha tải 04/12/2026, ảnh phóng to docs/research/ban_do_xua_gallica/",
+     "docs/research/ban_do_xua_gallica/dia_danh_1942_1947.json"
     ],
     "nguon_du_kien": [
      {
@@ -19726,6 +19776,14 @@
       "nguon": [
        "https://thanhnien.vn/da-lat-chuyen-khu-hoa-binh-tu-cho-cay-xua-den-rap-hoa-binh-nay-185839710.htm",
        "https://vnexpress.net/rap-hoa-binh-ky-uc-vang-son-giua-long-da-lat-5127901.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Bản đồ 1947 (đo 1946) chỉ ghi một chữ 'Cinéma' quanh chợ: trên dốc Rue Đồng Khánh (số 20, nay Nguyễn Chí Thanh), phía nam nhà chợ — chỗ chữ cách ghim rạp Eden (khách sạn Ngọc Lan) ~15 m → nguồn thứ hai cho chỗ rạp Eden (soát 04/12/2026)",
+      "nguon": [
+       "Bản đồ Dalat 1:10.000, SGI 1947 (đo 1946), Gallica Ge B 7259 — bản anh Kha tải 04/12/2026, ảnh phóng to docs/research/ban_do_xua_gallica/",
+       "docs/research/ban_do_xua_gallica/dia_danh_1942_1947.json"
       ],
       "do_chac": "cao"
      }

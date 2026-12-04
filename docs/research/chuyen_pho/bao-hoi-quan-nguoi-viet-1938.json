@@ -45,10 +45,18 @@
     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WHfY19380303.1.2"
    ],
    "do_chac": "chưa chắc"
+  },
+  {
+   "du_kien": "Bản đồ 1947 (đo 1946): chữ 'Cercle Annamite' ở bờ tây nam hồ lớn, sát đầu đập 'Barrage' (chỗ Cầu Ông Đạo nay), dưới 'Prison' → năm 1946 hội quán ở cạnh hồ, đầu đập; toà nay chưa rõ. Khác chỗ 'Cercle' (Cercle sportif, 'Xẹc') trước Hôtel du Lang Bian (soát 04/12/2026)",
+   "nguon": [
+    "Bản đồ Dalat 1:10.000, SGI 1947 (đo 1946), Gallica Ge B 7259 — bản anh Kha tải 04/12/2026, ảnh phóng to docs/research/ban_do_xua_gallica/",
+    "docs/research/ban_do_xua_gallica/dia_danh_1942_1947.json"
+   ],
+   "do_chac": "cao"
   }
  ],
  "lat": null,
  "lon": null,
- "ngay_kiem": "2026-12-02",
+ "ngay_kiem": "2026-12-04",
  "chua_chac": false
 }

@@ -66,8 +66,8 @@
    {
     "ten_tren_ban_do": "Lycée Yersin · Sᵗ Géographique",
     "cho_tren_ban_do": "phía đông hồ lớn",
-    "nay": "Trường Cao đẳng Sư phạm (Lycée Yersin cũ); Sở Địa dư Đông Dương (chưa đối chiếu chỗ nay)",
-    "do_chac": "cao (Lycée) / thấp (Sở Địa dư)"
+    "nay": "Trường Cao đẳng Đà Lạt (Lycée Yersin cũ); Sở Địa dư Đông Dương — năm 1963 Nha Địa Dư Quốc Gia, nay Xí nghiệp Bản đồ Đà Lạt, 14 Yersin (places_1963 số 20)",
+    "do_chac": "cao"
    },
    {
     "ten_tren_ban_do": "Gare",
@@ -118,15 +118,15 @@
     "do_chac": "thấp"
    },
    {
-    "ten_tren_ban_do": "Le Pic Thouard",
+    "ten_tren_ban_do": "Le Pin Thouard",
     "cho_tren_ban_do": "góc tây bắc",
-    "nay": "đồi Thouard (mamelon Thouard trong sách 1926)",
-    "do_chac": "vừa"
+    "nay": "chưa rõ (tên trên bản đồ là \"Le Pin Thouard\", không phải \"Pic\" — ảnh phóng to 03 đọc rõ; bản đồ 1942 cũng ghi \"Pin Thouard\")",
+    "do_chac": "cao (đọc chữ) / chưa rõ (nay)"
    },
    {
     "ten_tren_ban_do": "Domaine du Cam Ly · Terrain d'Aviation · Ancien Barrage · Chutes de Cam Ly · Tombeau (đọc mờ)",
     "cho_tren_ban_do": "phía tây, hai bên suối Cam Ly",
-    "nay": "trại Cam Ly (O'Neill) và sân bay Cam Ly; thác Cam Ly",
+    "nay": "trại Cam Ly (O'Neill) và sân bay Cam Ly; thác Cam Ly. Soát 04/12 trên ảnh phóng to: \"Tombeau\" nằm trong khúc quanh suối Cam Ly, cách lăng Nguyễn Hữu Hào ~1 km về phía bắc; lăng là chữ \"Monument\" trên đồi 1517,2 (xem dia_danh_phong_to)",
     "do_chac": "cao"
    },
    {
@@ -162,7 +162,7 @@
    {
     "ten_tren_ban_do": "Lac des Pics (Đa Thành)",
     "cho_tren_ban_do": "hồ nhỏ phía bắc Ấp Đa Thành, cạnh 'Cité' (1492,8 m)",
-    "nay": "có lẽ hồ Đa Thành / hồ Chiến Thắng nay (chưa chắc)",
+    "nay": "chưa rõ tên nay; bản đồ 1963 ghi \"Hồ Vạn Kiếp\" đúng chỗ này (~60 m)",
     "nguon_anh": "dalat_1947_phong_01_ha_dong_camp_robert.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
    },
    {
@@ -207,7 +207,987 @@
     "nay": "bệnh xá, chợ của khu trại",
     "nguon_anh": "dalat_1947_phong_01_ha_dong_camp_robert.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
    }
-  ]
+  ],
+  "dia_danh_phong_to": [
+   {
+    "ten_tren_ban_do": "Ancien Barrage (1446,7)",
+    "cho_tren_ban_do": "bên suối Cam Ly, thượng nguồn phía tây bắc phố, giữa 'Domaine du Cam Ly' và đường Dankia; cách thác Cam Ly chừng 1,4 km về phía bắc",
+    "toa_do_uoc": [
+     108.41865,
+     11.95415
+    ],
+    "nay": "chưa rõ (một đập cũ trên suối Cam Ly, năm 1946 đã gọi là 'cũ')",
+    "nguon_nay": null,
+    "do_chac": "cao (đọc chữ) / chưa rõ (nay)",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Tombeau",
+    "cho_tren_ban_do": "trong khúc quanh suối Cam Ly, cuối một đường nhánh, cách chữ 'Monument' trên đồi 1517,2 chừng 1 km về phía bắc – đông bắc",
+    "toa_do_uoc": [
+     108.42122,
+     11.95169
+    ],
+    "nay": "chưa rõ — KHÔNG phải lăng Nguyễn Hữu Hào (lăng là chữ 'Monument' trên đồi 1517,2)",
+    "nguon_nay": null,
+    "do_chac": "cao (đọc chữ) / chưa rõ (nay)",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Monument (đồi 1517,2)",
+    "cho_tren_ban_do": "đỉnh đồi 1517,2 phía nam thác Cam Ly, có đường vòng lên đỉnh và một lối thẳng xuống phía đông nam",
+    "toa_do_uoc": [
+     108.41469,
+     11.94305
+    ],
+    "nay": "Lăng Nguyễn Hữu Hào (lăng Long Mỹ) — trùng chỗ 'Lăng Quận Công Long Mỹ' bản đồ 1963 (~30 m)",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/map_layers_1963.json (cong_trinh 78)",
+     "docs/research/chuyen_pho/the1963-78-lang-nguyen-huu-hao.json"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Chutes du Cam Ly (1473,3)",
+    "cho_tren_ban_do": "trên suối Cam Ly, cuối đường Lò Gạch (số 8)",
+    "toa_do_uoc": [
+     108.41994,
+     11.94201
+    ],
+    "nay": "Thác Cam Ly",
+    "nguon_nay": [
+     "ban_do_da_lat/hien_nay/du_lieu/points_now.json (Thác Cam Ly, ~60 m)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Abattoir",
+    "cho_tren_ban_do": "bên suối Cam Ly, cuối Rue de l'Abattoir (số 25), cạnh ngã 22",
+    "toa_do_uoc": [
+     108.42935,
+     11.94111
+    ],
+    "nay": "lò mổ thời Pháp đặt tên cho khu Ba Toa; bản đồ 1963 ghi 'Lò Tể Sinh' cách ~140 m",
+    "nguon_nay": [
+     "data/chuyen/hoang-dieu.json (Ba Toa = abattoir)",
+     "ban_do_da_lat/1963/du_lieu/map_layers_1963.json (cong_trinh 7)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Cᵗᵉ Électrique",
+    "cho_tren_ban_do": "bên suối Cam Ly dưới Ba Toa, cạnh Rue Khải Định (số 24)",
+    "toa_do_uoc": [
+     108.43159,
+     11.93959
+    ],
+    "nay": "chưa rõ (nhà máy / công ty điện năm 1946; bản đồ 1963 ghi 'Nhà Máy Điện' ở chỗ khác, cách ~260 m trên đường Bà Triệu)",
+    "nguon_nay": null,
+    "do_chac": "vừa",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Cercle Annamite",
+    "cho_tren_ban_do": "bờ tây nam hồ lớn, sát đầu đập 'Barrage' (chỗ Cầu Ông Đạo), dưới 'Prison'",
+    "toa_do_uoc": [
+     108.43916,
+     11.94038
+    ],
+    "nay": "hội quán của hội Cercle Annamite (hội người Việt) — toà nay chưa rõ",
+    "nguon_nay": [
+     "docs/research/chuyen_pho/bao-hoi-quan-nguoi-viet-1938.json"
+    ],
+    "do_chac": "cao (hội) / chưa rõ (toà nay)",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Barrage",
+    "cho_tren_ban_do": "đập đầu tây hồ lớn",
+    "toa_do_uoc": [
+     108.43889,
+     11.93994
+    ],
+    "nay": "đập hồ Xuân Hương, chỗ Cầu Ông Đạo",
+    "nguon_nay": [
+     "docs/research/chuyen_pho/cau-ong-dao.json",
+     "ban_do_da_lat/hien_nay/du_lieu/points_now.json (Cầu Ông Đạo, ~75 m)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Cinéma",
+    "cho_tren_ban_do": "trên dốc Rue Đồng Khánh (số 20, nay Nguyễn Chí Thanh), phía nam chợ",
+    "toa_do_uoc": [
+     108.43643,
+     11.94075
+    ],
+    "nay": "đúng chỗ rạp Eden xưa (nay khách sạn – nhà hàng Ngọc Lan, Nguyễn Chí Thanh), cách ghim chuyện ~15 m",
+    "nguon_nay": [
+     "docs/research/chuyen_pho/xua2-bon-rap-chieu-bong-1953.json"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Théâtre",
+    "cho_tren_ban_do": "trên Rue Pasteur (nay Hai Bà Trưng) đoạn gần Tô Ngọc Vân, phía đông Hôpital Européen",
+    "toa_do_uoc": [
+     108.43398,
+     11.94557
+    ],
+    "nay": "chưa rõ",
+    "nguon_nay": null,
+    "do_chac": "cao (đọc chữ) / chưa rõ (nay)",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Poste de Police",
+    "cho_tren_ban_do": "trên Rue de l'Annam (số 12, nay Nguyễn Văn Trỗi), sát bắc chợ",
+    "toa_do_uoc": [
+     108.43695,
+     11.94477
+    ],
+    "nay": "chưa rõ",
+    "nguon_nay": null,
+    "do_chac": "cao (đọc chữ) / chưa rõ (nay)",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Prison",
+    "cho_tren_ban_do": "trên dốc giữa Rue Gia Long (Lê Đại Hành) và Rue de la Milice (Lê Thị Hồng Gấm), đông nam chợ",
+    "toa_do_uoc": [
+     108.43745,
+     11.94189
+    ],
+    "nay": "bản đồ 1963 ghi 'Trung Tâm Cải Huấn' cùng chỗ (~55 m); toà nay chưa rõ (kho chỉ ghi công trình gần nhất là khách sạn Golf 3, 4 Lê Thị Hồng Gấm, chưa có nguồn nói xây trên nền cũ)",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/map_layers_1963.json (cong_trinh 30)",
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 30)"
+    ],
+    "do_chac": "vừa",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Garde Indochinoise (1477,3)",
+    "cho_tren_ban_do": "đồi 1477,3 góc tây bắc hồ lớn, trên Carrefour Clémenceau (17ᵇ)",
+    "toa_do_uoc": [
+     108.43958,
+     11.94265
+    ],
+    "nay": "chưa rõ (bản đồ 1963 ghi 'Tỉnh Đoàn Bảo An' cách ~190 m)",
+    "nguon_nay": null,
+    "do_chac": "cao (đọc chữ) / chưa rõ (nay)",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Douanes et Régies",
+    "cho_tren_ban_do": "trên Rue de l'Hôpital (số 5, nay Hải Thượng), phía tây Hôpital Européen",
+    "toa_do_uoc": [
+     108.4307,
+     11.94391
+    ],
+    "nay": "sở Thương chính (thuế quan); bản đồ 1963 ghi 'Ty Quan Thuế' cách ~130 m — cùng ngành; toà nay chưa rõ",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/map_layers_1963.json (cong_trinh 12)"
+    ],
+    "do_chac": "vừa",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Hôpital Indochinois · Hôpital Européen",
+    "cho_tren_ban_do": "hai khu nhà thương hai bên Rue Pasteur (Hai Bà Trưng): khu người Việt phía bắc, khu người Âu phía nam",
+    "toa_do_uoc": [
+     108.43193,
+     11.94727
+    ],
+    "nay": "khu Bệnh viện Đa khoa tỉnh Lâm Đồng (1 Phạm Ngọc Thạch) — bản đồ 1963 ghi 'Dân Y Viện' giữa hai khu",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 41)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Marché (1494)",
+    "cho_tren_ban_do": "nhà chợ dài ngay tây chữ 'Marché', nơi các đường số 9, 10, 11, 12, 13, 20, 21 gặp nhau; phía đông là thung lũng có suối, còn trống",
+    "toa_do_uoc": [
+     108.43603,
+     11.94361
+    ],
+    "nay": "chợ gạch (Chợ Cây xây lại) ở Khu Hòa Bình — nay Rạp Hòa Bình; nhà chợ cách 'Hội Trường Hòa Bình' bản đồ 1963 ~20 m, cách Chợ Mới 1963 (chợ Đà Lạt nay) ~100 m",
+    "nguon_nay": [
+     "data/chuyen/khu-hoa-binh.json",
+     "ban_do_da_lat/1963/du_lieu/map_layers_1963.json (cong_trinh 53, 6)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "École (đồi 1504,9)",
+    "cho_tren_ban_do": "trên đồi 1504,9 phía nam chợ, giữa Rue Pétrus Ký (21) và Rue du Maréchal Foch (9)",
+    "toa_do_uoc": [
+     108.4352,
+     11.94223
+    ],
+    "nay": "Trường Tiểu học Đoàn Thị Điểm (bản đồ 1963 'Trường Học' cách ~30 m)",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 89)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Pagodon",
+    "cho_tren_ban_do": "dưới đồi 1504,9, trên Rue du Duc de Long Mỹ (23, nay Thủ Khoa Huân)",
+    "toa_do_uoc": [
+     108.43484,
+     11.94028
+    ],
+    "nay": "Đình Đà Lạt (Đình Đa Lạc) – bản đồ 1963 ghi 'Miếu' cách ~90 m",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 63)",
+     "docs/research/chuyen_pho/dinh-da-lat.json"
+    ],
+    "do_chac": "vừa",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Temple (Rue de l'Annam)",
+    "cho_tren_ban_do": "bên Rue de l'Annam (12, nay Nguyễn Văn Trỗi), dưới chân đồi Résidence",
+    "toa_do_uoc": [
+     108.43697,
+     11.9471
+    ],
+    "nay": "Nhà thờ Tin Lành Đà Lạt, 72 Nguyễn Văn Trỗi (bản đồ 1963 'Nhà Thờ Tin Lành' cách ~110 m; 'temple' là chữ Pháp chỉ nhà thờ Tin Lành)",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 69)",
+     "docs/research/chuyen_pho/nha-tho-tin-lanh-da-lat.json"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Résidence de l'Administrateur-Maire (1525,6)",
+    "cho_tren_ban_do": "đỉnh đồi 1525,6 phía đông bắc chợ, Rue de France (14) vòng quanh",
+    "toa_do_uoc": [
+     108.43895,
+     11.94608
+    ],
+    "nay": "Dinh Tỉnh trưởng cũ, 1 Lý Tự Trọng (bản đồ 1963 'Dinh Thị Trưởng' ~120 m)",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 18)",
+     "docs/research/chuyen_pho/dinh-tinh-truong.json"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Eaux et Forêts",
+    "cho_tren_ban_do": "phía đông chợ, trên Rue Van Vollenhoven (13, nay Phan Bội Châu)",
+    "toa_do_uoc": [
+     108.4388,
+     11.94399
+    ],
+    "nay": "sở Thủy Lâm; bản đồ 1963 ghi 'Khu và Hạt Thủy Lâm' cùng chỗ (~40 m) — toà nay chưa rõ",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/map_layers_1963.json (cong_trinh 15)"
+    ],
+    "do_chac": "cao (cơ quan) / chưa rõ (toà nay)",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Travaux Publics",
+    "cho_tren_ban_do": "bờ tây bắc hồ lớn, cạnh đường Dankia (Đinh Tiên Hoàng)",
+    "toa_do_uoc": [
+     108.44171,
+     11.9434
+    ],
+    "nay": "sở Công chánh; năm 1963 chỗ này là 'Nhà Máy Nước' (nhà máy nước số 2, xây 1949), nay còn tên Hồ Nhà Máy Nước",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 109)",
+     "ban_do_da_lat/1963/du_lieu/memories_1963.json (mục 109)"
+    ],
+    "do_chac": "vừa",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Pagode (dưới Station de T.S.F.)",
+    "cho_tren_ban_do": "trên đồi thấp phía nam 'Station de T.S.F.', gần Rue de l'Annam",
+    "toa_do_uoc": [
+     108.43785,
+     11.95053
+    ],
+    "nay": "Chùa Linh Sơn (xây 1938–1940) — cách điểm chùa nay ~95 m",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 57)",
+     "docs/research/chuyen_pho/chua-linh-son.json"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Station de T.S.F.",
+    "cho_tren_ban_do": "phía nam Ấp Hà Đông, trên đồi có trạm điện 'Transf. Elect.'",
+    "toa_do_uoc": [
+     108.43675,
+     11.95151
+    ],
+    "nay": "đài vô tuyến điện; bản đồ 1963 ghi 'Trụ Sở Vô Tuyến Điện' cách ~110 m — toà nay chưa rõ",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/map_layers_1963.json (cong_trinh 28)"
+    ],
+    "do_chac": "cao (cơ quan) / chưa rõ (toà nay)",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Maison de la Marine (1509)",
+    "cho_tren_ban_do": "đồi 1509 phía nam Ấp Hà Đông",
+    "toa_do_uoc": [
+     108.4381,
+     11.95471
+    ],
+    "nay": "chưa rõ toà; năm 1963 khu này là 'Trung Tâm Huấn Luyện Hiến Binh' (~80 m), nay khu Bộ Chỉ huy Quân sự tỉnh (kho ghi 'chưa chắc')",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 82)"
+    ],
+    "do_chac": "vừa",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "École (Ấp Hà Đông)",
+    "cho_tren_ban_do": "rìa đông Ấp Hà Đông, cạnh đường Dankia (Nguyễn Công Trứ)",
+    "toa_do_uoc": [
+     108.44131,
+     11.95733
+    ],
+    "nay": "chưa rõ (bản đồ 1963 có 'Trường Học' cách ~100 m)",
+    "nguon_nay": null,
+    "do_chac": "vừa",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Cimetière Annamite (1525,9)",
+    "cho_tren_ban_do": "đồi 1525,9 phía tây Ấp Nghệ Tĩnh",
+    "toa_do_uoc": [
+     108.43271,
+     11.95909
+    ],
+    "nay": "chưa rõ; bản đồ 1963 ghi 'Miếu' gần đó (~70 m), điểm ấy nay rơi vào khu Sân vận động Đà Lạt (kho ghi 'chưa chắc')",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 62)"
+    ],
+    "do_chac": "vừa",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Monument (Cimetière Annamite)",
+    "cho_tren_ban_do": "cạnh nghĩa địa người Việt, phía tây Ấp Nghệ Tĩnh",
+    "toa_do_uoc": [
+     108.43275,
+     11.95763
+    ],
+    "nay": "chưa rõ (bản đồ 1963 ghi 'Đài Chiến Sĩ' cách ~90 m)",
+    "nguon_nay": null,
+    "do_chac": "vừa",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Pagode (ven đường Ấp Nghệ Tĩnh)",
+    "cho_tren_ban_do": "phía tây Ấp Nghệ Tĩnh, bên đường từ Phan Đình Phùng lên",
+    "toa_do_uoc": [
+     108.42844,
+     11.95693
+    ],
+    "nay": "Chùa Linh Quang (bản đồ 1963 'Chùa Linh Quang' ~10 m)",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 56)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Arbre Sᵗ (1531,1)",
+    "cho_tren_ban_do": "đỉnh đồi 1531,1 phía tây Ấp Nghệ Tĩnh",
+    "toa_do_uoc": [
+     108.42394,
+     11.95829
+    ],
+    "nay": "chưa rõ (có lẽ 'Arbre sacré' — cây thiêng; bản đồ 1942 có 'Arbre typique' ở phía tây)",
+    "nguon_nay": null,
+    "do_chac": "thấp",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "École (cạnh Chapelle)",
+    "cho_tren_ban_do": "phía đông Chapelle, bên Rue Pasteur (Hai Bà Trưng)",
+    "toa_do_uoc": [
+     108.43157,
+     11.95109
+    ],
+    "nay": "chưa rõ (khu Domaine de Marie)",
+    "nguon_nay": null,
+    "do_chac": "vừa",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Chapelle (đồi Mai Anh)",
+    "cho_tren_ban_do": "trên đồi phía bắc 'La Maison de Marie'",
+    "toa_do_uoc": [
+     108.4293,
+     11.95023
+    ],
+    "nay": "nhà nguyện Domaine de Marie (đặt đá 1942)",
+    "nguon_nay": [
+     "data/chuyen/domaine-de-marie.json",
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 71, 72)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Terrain d'Aviation",
+    "cho_tren_ban_do": "phía tây, trong Domaine du Cam Ly",
+    "toa_do_uoc": [
+     108.40967,
+     11.9509
+    ],
+    "nay": "Sân bay Cam Ly (bản đồ 1963 ~85 m)",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 104)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Terrain de Golf",
+    "cho_tren_ban_do": "đồi phía bắc hồ lớn, giữa đường Dankia và Camp Robert",
+    "toa_do_uoc": [
+     108.44497,
+     11.95149
+    ],
+    "nay": "Đồi Cù (sân golf)",
+    "nguon_nay": [
+     "ban_do_da_lat/hien_nay/du_lieu/points_now.json (Đồi Cù)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Sᵗᵉ Géographique",
+    "cho_tren_ban_do": "phía nam Lycée Yersin, trên Avenue Albert Sarraut (Yersin)",
+    "toa_do_uoc": [
+     108.45154,
+     11.94453
+    ],
+    "nay": "Sở Địa dư Đông Dương; năm 1963 'Nha Địa Dư Quốc Gia' (~150 m), nay Xí nghiệp Bản đồ Đà Lạt, 14 Yersin",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 20)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_04_tay_cam_ly_cho.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Gare",
+    "cho_tren_ban_do": "đông nam hồ, cuối Rue de la Gare (48, Nguyễn Trãi)",
+    "toa_do_uoc": [
+     108.45477,
+     11.9413
+    ],
+    "nay": "Ga Đà Lạt",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 105)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_05_dong_bourgery_saint_benoit_guide.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Stade",
+    "cho_tren_ban_do": "bờ nam hồ, phía đông 'Cercle'",
+    "toa_do_uoc": [
+     108.44547,
+     11.9392
+    ],
+    "nay": "Quảng trường Lâm Viên (bản đồ 1963 'Sân Vận Động' ~35 m)",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 76)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_05_dong_bourgery_saint_benoit_guide.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Cercle",
+    "cho_tren_ban_do": "bờ nam hồ, trước Hôtel du Lang Bian, cạnh Place du Général De Gaulle (46ᵇ)",
+    "toa_do_uoc": [
+     108.44228,
+     11.93877
+    ],
+    "nay": "Cercle sportif ('Xẹc'); bản đồ 1963 'Câu Lạc Bộ Thể Thao' cùng chỗ (~30 m) — toà nay chưa rõ",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/memories_1963.json (mục 75)",
+     "ban_do_da_lat/1963/du_lieu/map_layers_1963.json (cong_trinh 75)"
+    ],
+    "do_chac": "cao (hội) / chưa rõ (toà nay)",
+    "nguon_anh": "dalat_1947_phong_06_nam_pasteur_xuan_an.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Hôtel du Lac",
+    "cho_tren_ban_do": "phía đông Hôtel du Lang Bian, trên Avenue Pierre Pasquier (46, nay nhánh đông Hồ Tùng Mậu)",
+    "toa_do_uoc": [
+     108.44399,
+     11.93752
+    ],
+    "nay": "chưa rõ; năm 1963 chỗ này là 'Thư Viện Và Văn Khố Quốc Gia' (~75 m), nay chưa có nguồn",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/map_layers_1963.json (cong_trinh 55)"
+    ],
+    "do_chac": "cao (đọc chữ) / chưa rõ (nay)",
+    "nguon_anh": "dalat_1947_phong_05_dong_bourgery_saint_benoit_guide.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Hôtel du Lang Bian",
+    "cho_tren_ban_do": "đồi bờ nam hồ, giữa 'Cercle' và 'Trésor'",
+    "toa_do_uoc": [
+     108.442,
+     11.93799
+    ],
+    "nay": "Dalat Palace (2 Trần Phú)",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 3)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_06_nam_pasteur_xuan_an.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Camp Militaire · Marché · Hôpital (trong trại)",
+    "cho_tren_ban_do": "phía tây Cité Saint-Benoît, quanh sân vận động có đường chạy",
+    "toa_do_uoc": [
+     108.46548,
+     11.95618
+    ],
+    "nay": "khu Chi Lăng: chợ trong trại ở chỗ Chợ Chi Lăng nay (~55 m); bệnh xá trại chưa rõ",
+    "nguon_nay": [
+     "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (moc Chợ Chi Lăng)"
+    ],
+    "do_chac": "vừa",
+    "nguon_anh": "dalat_1947_phong_05_dong_bourgery_saint_benoit_guide.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Cité Saint-Benoît · Lac Saint-Benoît",
+    "cho_tren_ban_do": "đông bắc, cư xá quanh một hồ nhỏ",
+    "toa_do_uoc": [
+     108.47072,
+     11.95781
+    ],
+    "nay": "hồ Mê Linh (đã lấp); bản đồ 1963 ghi 'Hồ Mê Linh' cách ~40 m",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/map_layers_1963.json (dia_danh Hồ Mê Linh)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_05_dong_bourgery_saint_benoit_guide.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Lac des Soupirs · Bᵍᵉ",
+    "cho_tren_ban_do": "rìa đông bắc, hồ có đập ('Bᵍᵉ' = barrage) ở đầu nam",
+    "toa_do_uoc": [
+     108.478,
+     11.95567
+    ],
+    "nay": "Hồ Than Thở và đập của hồ",
+    "nguon_nay": [
+     "docs/research/chuyen_pho/ho-than-tho.json"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_05_dong_bourgery_saint_benoit_guide.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Usine des Eaux",
+    "cho_tren_ban_do": "ngay dưới đập Lac des Soupirs, bên đường Hồ Xuân Hương nay",
+    "toa_do_uoc": [
+     108.47705,
+     11.95399
+    ],
+    "nay": "Nhà máy nước hồ Than Thở (xây 1938) — bản đồ 1963 'Nhà Máy Nước' ~35 m",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/map_layers_1963.json (cong_trinh 108)",
+     "ban_do_da_lat/1963/du_lieu/memories_1963.json (mục 108)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_05_dong_bourgery_saint_benoit_guide.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Réservoirs (1550,8) · Cimetière",
+    "cho_tren_ban_do": "đỉnh đồi 1550,8 ngay nam nhà máy nước; nghĩa địa ở sườn bắc đồi",
+    "toa_do_uoc": [
+     108.47795,
+     11.95097
+    ],
+    "nay": "bể chứa nước trên đồi; nay chưa rõ",
+    "nguon_nay": null,
+    "do_chac": "cao (đọc chữ) / chưa rõ (nay)",
+    "nguon_anh": "dalat_1947_phong_05_dong_bourgery_saint_benoit_guide.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Carrière (1603,5) · Sablière (3 chỗ) · Cité",
+    "cho_tren_ban_do": "phía tây nam Trại Mát, hai bên Route Principale số 17 (nay Hùng Vương)",
+    "toa_do_uoc": [
+     108.4796,
+     11.94285
+    ],
+    "nay": "mỏ đá, mỏ cát; nay chưa rõ",
+    "nguon_nay": null,
+    "do_chac": "cao (đọc chữ) / chưa rõ (nay)",
+    "nguon_anh": "dalat_1947_phong_05_dong_bourgery_saint_benoit_guide.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Couvent des Oiseaux",
+    "cho_tren_ban_do": "tây nam, bên Route de Robinson (27, Huyền Trân Công Chúa)",
+    "toa_do_uoc": [
+     108.42132,
+     11.93891
+    ],
+    "nay": "Trường Phổ thông Dân tộc Nội trú Lâm Đồng và nhà nguyện Couvent des Oiseaux (2 Huyền Trân Công Chúa)",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 86)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_06_nam_pasteur_xuan_an.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Petit Lycée",
+    "cho_tren_ban_do": "đầu Avenue Jean O'Neill (26), phía tây Trần Phú",
+    "toa_do_uoc": [
+     108.42696,
+     11.93832
+    ],
+    "nay": "Trường Cao đẳng Đà Lạt cơ sở 01 Hoàng Văn Thụ (bản đồ 1963 'Trường Tiểu Học Yersin' ~110 m; kho ghi 'chưa chắc')",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 103)"
+    ],
+    "do_chac": "vừa",
+    "nguon_anh": "dalat_1947_phong_06_nam_pasteur_xuan_an.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Institut Pasteur",
+    "cho_tren_ban_do": "đầu Avenue Roume (31, Lê Hồng Phong)",
+    "toa_do_uoc": [
+     108.42577,
+     11.93342
+    ],
+    "nay": "Công ty Vắc xin Pasteur Đà Lạt (DAVAC), toà viện cũ",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 87)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_06_nam_pasteur_xuan_an.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Villa Impériale",
+    "cho_tren_ban_do": "trên đồi cuối Rue du Résident Darles (32, Triệu Việt Vương)",
+    "toa_do_uoc": [
+     108.43012,
+     11.93004
+    ],
+    "nay": "Dinh III (~50 m)",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 26)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_06_nam_pasteur_xuan_an.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Tribunal · Temple (đầu tây Trần Phú)",
+    "cho_tren_ban_do": "giữa Rue Champoudry (28, Pasteur) và Rue des Roses (29, Huỳnh Thúc Kháng)",
+    "toa_do_uoc": [
+     108.43031,
+     11.93618
+    ],
+    "nay": "toà án; bản đồ 1963 ghi 'Tòa Án' cách ~120 m và một 'Nhà Thờ' cạnh chữ Temple (~55 m) — nay chưa rõ",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/map_layers_1963.json (cong_trinh 36, 50)"
+    ],
+    "do_chac": "vừa",
+    "nguon_anh": "dalat_1947_phong_06_nam_pasteur_xuan_an.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Mairie · Voirie",
+    "cho_tren_ban_do": "bờ bắc Avenue du Docteur Yersin (34, Trần Phú), giữa Rue Cunhac (36) và Rue Basse du Cam Ly (37)",
+    "toa_do_uoc": [
+     108.4347,
+     11.93704
+    ],
+    "nay": "Thư viện tỉnh Lâm Đồng, Trần Phú (bản đồ 1963 'Thư Viện' ~50 m). Kho có ghi chú Wikipedia: thư viện vốn là toà thị chính cũ, thành thư viện năm 1958 → bản đồ 1947 là nguồn thứ hai",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 54)",
+     "data/chuyen/tran-phu.json (ghi_chu 6)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_06_nam_pasteur_xuan_an.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Sœurs Sᵗ Paul de Chartres",
+    "cho_tren_ban_do": "giữa Rue Basse du Cam Ly (37) và Trần Phú",
+    "toa_do_uoc": [
+     108.43656,
+     11.93767
+    ],
+    "nay": "Cộng đoàn Nazareth – Dòng Thánh Phaolô thành Chartres (bản đồ 1963 'Tu Viện Saint Paul' ~80 m)",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 73)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_06_nam_pasteur_xuan_an.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Banque Indᵉ",
+    "cho_tren_ban_do": "bên Rue Gia Long (39, Lê Đại Hành), ngay tây bắc 'PTT'",
+    "toa_do_uoc": [
+     108.43855,
+     11.93777
+    ],
+    "nay": "chi nhánh Ngân hàng Đông Dương (mở 1/3/1943); toà nay chưa rõ (năm 1963 gần 'Tòa Thị Chánh' ~80 m)",
+    "nguon_nay": [
+     "docs/research/tu_lieu_xua/ec_ngan_hang_dong_duong_da_lat_1942_1955.json"
+    ],
+    "do_chac": "cao (cơ quan) / chưa rõ (toà nay)",
+    "nguon_anh": "dalat_1947_phong_06_nam_pasteur_xuan_an.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "PTT · Place Saint-Nicolas (39ᵇ)",
+    "cho_tren_ban_do": "ngã Lê Đại Hành – Trần Phú, đối diện nhà thờ",
+    "toa_do_uoc": [
+     108.43956,
+     11.93732
+    ],
+    "nay": "Bưu điện Đà Lạt trên Trần Phú (bản đồ 1963 'Ty Bưu Điện' ~100 m)",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 23)"
+    ],
+    "do_chac": "vừa",
+    "nguon_anh": "dalat_1947_phong_06_nam_pasteur_xuan_an.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Gendarmerie · Sûreté",
+    "cho_tren_ban_do": "bờ nam Trần Phú, phía tây nhà thờ",
+    "toa_do_uoc": [
+     108.43695,
+     11.93641
+    ],
+    "nay": "năm 1963 'Ty Cảnh Sát' cùng chỗ (~25 m), nay trụ sở Công an thành phố cũ (kho ghi 'chưa chắc'); Sûreté chưa rõ",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 22)"
+    ],
+    "do_chac": "vừa",
+    "nguon_anh": "dalat_1947_phong_06_nam_pasteur_xuan_an.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Église (1488,2)",
+    "cho_tren_ban_do": "bờ nam Trần Phú",
+    "toa_do_uoc": [
+     108.438,
+     11.93595
+    ],
+    "nay": "Nhà thờ Chánh tòa (Con Gà)",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 44)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_06_nam_pasteur_xuan_an.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Hôtel du Parc",
+    "cho_tren_ban_do": "phía đông nhà thờ, bên Rue des Missions (41, Nhà Chung)",
+    "toa_do_uoc": [
+     108.43947,
+     11.93632
+    ],
+    "nay": "Du Parc Hotel (15 Trần Phú)",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 2)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_06_nam_pasteur_xuan_an.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Trésor",
+    "cho_tren_ban_do": "ngã ba Trần Phú – Trần Hưng Đạo – Hà Huy Tập",
+    "toa_do_uoc": [
+     108.44106,
+     11.93669
+    ],
+    "nay": "Kho bạc; bản đồ 1963 'Ty Ngân Khố' ~70 m — toà nay chưa rõ",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/map_layers_1963.json (cong_trinh 35)"
+    ],
+    "do_chac": "cao (cơ quan) / chưa rõ (toà nay)",
+    "nguon_anh": "dalat_1947_phong_06_nam_pasteur_xuan_an.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Villa du Gouvᵉʳ de l'Annam",
+    "cho_tren_ban_do": "nam Trần Phú, giữa Rue des Carrières (33, Đào Duy Từ) và Avenue Roume (31)",
+    "toa_do_uoc": [
+     108.43295,
+     11.93458
+    ],
+    "nay": "biệt thự Khâm sứ Trung Kỳ; năm 1963 'Ty Học Chánh' (~50 m), nay khu Trường Tiểu học Mê Linh 2 (kho ghi 'chưa chắc')",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 13)"
+    ],
+    "do_chac": "vừa",
+    "nguon_anh": "dalat_1947_phong_06_nam_pasteur_xuan_an.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Villa du Gouvᵉʳ de Cochinchine",
+    "cho_tren_ban_do": "nam Hôtel du Lang Bian, giữa Rue de l'Évêque d'Adran (42) và Avenue Paul Doumer (43)",
+    "toa_do_uoc": [
+     108.44251,
+     11.93563
+    ],
+    "nay": "Trụ sở UBND tỉnh Lâm Đồng, 4 Trần Hưng Đạo (năm 1963 'Tòa Hành Chánh Tỉnh Tuyên Đức' ~70 m)",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 37)",
+     "ban_do_da_lat/1963/du_lieu/memories_1963.json (mục 37, Người Đô Thị)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_06_nam_pasteur_xuan_an.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Cimetière Européen",
+    "cho_tren_ban_do": "sườn đồi phía nam nhà thờ, dưới Trần Phú",
+    "toa_do_uoc": [
+     108.43613,
+     11.93394
+    ],
+    "nay": "chưa rõ",
+    "nguon_nay": null,
+    "do_chac": "cao (đọc chữ) / chưa rõ (nay)",
+    "nguon_anh": "dalat_1947_phong_06_nam_pasteur_xuan_an.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "École des Frères (d'Adran)",
+    "cho_tren_ban_do": "Xuân An, bên Rue de l'Évêque d'Adran (42, Hà Huy Tập)",
+    "toa_do_uoc": [
+     108.44381,
+     11.93274
+    ],
+    "nay": "Trường Adran (La San) — nay Trường Tiểu học Lê Quý Đôn, 1 Hà Huy Tập (kho ghi 'chưa chắc')",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 79)"
+    ],
+    "do_chac": "cao (trường) / vừa (nay)",
+    "nguon_anh": "dalat_1947_phong_06_nam_pasteur_xuan_an.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Pic Robin Sᵍᵃˡ (1547,1)",
+    "cho_tren_ban_do": "đỉnh 1547,1 có mốc tam giác đạc ('S.al' = signal), cuối Rue Pagès (45, Đống Đa)",
+    "toa_do_uoc": [
+     108.44533,
+     11.92514
+    ],
+    "nay": "Đồi Robin (ga cáp treo)",
+    "nguon_nay": [
+     "ban_do_da_lat/hien_nay/du_lieu/points_now.json (Đồi Robin – Cáp treo)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_06_nam_pasteur_xuan_an.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Ferme Grillet (1506,5)",
+    "cho_tren_ban_do": "nam Tân Lạc, phía tây đường Prenn",
+    "toa_do_uoc": [
+     108.44077,
+     11.91977
+    ],
+    "nay": "trại sữa Savoisienne của bà Grillet (1933), đường Prenn cũ — chỗ nay chưa rõ",
+    "nguon_nay": [
+     "docs/research/tu_lieu_xua/ec_ferme_savoisienne_1933_1941.json"
+    ],
+    "do_chac": "cao (trại) / chưa rõ (nay)",
+    "nguon_anh": "dalat_1947_phong_06_nam_pasteur_xuan_an.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Fours à charbon de bois (3 chỗ)",
+    "cho_tren_ban_do": "góc tây nam tờ bản đồ: đồi 1499,7, đồi 1493,5 và mép nam",
+    "toa_do_uoc": [
+     108.40794,
+     11.9272
+    ],
+    "nay": "lò đốt than củi; nay chưa rõ",
+    "nguon_nay": null,
+    "do_chac": "cao (đọc chữ) / chưa rõ (nay)",
+    "nguon_anh": "dalat_1947_phong_06_nam_pasteur_xuan_an.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Résidence du Haut-Commissaire",
+    "cho_tren_ban_do": "đồi phía đông Hôtel du Lac, đường vòng lên từ Avenue Paul Doumer (43)",
+    "toa_do_uoc": [
+     108.44809,
+     11.93595
+    ],
+    "nay": "Dinh II, 12 Trần Hưng Đạo (bản đồ 1963 'Dinh Tổng Thống' số 25 ~60 m)",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 25)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_06_nam_pasteur_xuan_an.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Pagode (Trại Hầm)",
+    "cho_tren_ban_do": "phía nam Trại Hầm (Đa Lợi)",
+    "toa_do_uoc": [
+     108.46546,
+     11.92971
+    ],
+    "nay": "Chùa Linh Phong (~50 m)",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 67)"
+    ],
+    "do_chac": "cao",
+    "nguon_anh": "dalat_1947_phong_07_dong_nam_trai_ham_guide.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Hurlevent (1620,8)",
+    "cho_tren_ban_do": "rìa đông tờ bản đồ, đồi 1620,8, xa phía đông Trại Hầm",
+    "toa_do_uoc": [
+     108.48248,
+     11.934
+    ],
+    "nay": "chưa rõ (tên Pháp nghĩa 'gió gào', có lẽ tên một biệt thự hay trại)",
+    "nguon_nay": null,
+    "do_chac": "thấp",
+    "nguon_anh": "dalat_1947_phong_07_dong_nam_trai_ham_guide.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Le Pin Thouard",
+    "cho_tren_ban_do": "góc tây bắc, bên Route de Dankia (16, Xô Viết Nghệ Tĩnh), đồi 1541,6",
+    "toa_do_uoc": [
+     108.42101,
+     11.97375
+    ],
+    "nay": "chưa rõ (bản đồ 1942 cũng ghi 'Pin Thouard')",
+    "nguon_nay": null,
+    "do_chac": "cao (đọc chữ) / chưa rõ (nay)",
+    "nguon_anh": "dalat_1947_phong_03_goc_tay_bac_da_thanh.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "École · Pagode (Ấp Đa Thành)",
+    "cho_tren_ban_do": "giữa Ấp Đa Thành, đồi 1527,2",
+    "toa_do_uoc": [
+     108.42559,
+     11.96689
+    ],
+    "nay": "năm 1963 'Trường Học' (~15 m) và 'Chùa' (~30 m) cùng chỗ; chùa nay kho ghi gần Đình làng Đa Thành (chưa chắc)",
+    "nguon_nay": [
+     "ban_do_da_lat/1963/du_lieu/places_1963.json (số 68)"
+    ],
+    "do_chac": "vừa",
+    "nguon_anh": "dalat_1947_phong_03_goc_tay_bac_da_thanh.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   }
+  ],
+  "cach_doc_phong_to": "Soát 04/12/2026 trên 7 ảnh phóng to (dalat_1947_phong_01…07). 'toa_do_uoc' [kinh độ, vĩ độ] = chỗ chữ (hoặc ký hiệu) trên bản đồ, nắn bằng lưới km Bonne in ở mép tờ rồi chỉnh dịch theo Dinh III — sai số chừng 30–60 m, KHÔNG phải toạ độ đo; dùng để đối chiếu, không đưa lên trang. 'nay' chỉ ghi khi kho có nguồn; khoảng cách tới công trình bản đồ 1963 đo giữa toạ độ ước và toạ độ trong map_layers_1963.json."
  },
  "ban_do_B": {
   "ten": "Itinéraires touristiques autour de Dalat, 1:34.000, 1942",
@@ -216,7 +1196,7 @@
    {
     "ten_tren_ban_do": "Ferme du Camly · Terrain d'aviation · Arbre typique · Tombeau impérial · Point de vue · Chutes",
     "cho_tren_ban_do": "phía tây phố, quanh suối Cam Ly",
-    "nay": "trại Cam Ly, sân bay Cam Ly; 'Tombeau impérial' trên đồi trên thác — nhiều phần là lăng Nguyễn Hữu Hào (Long Mỹ Quận công, cha vợ vua Bảo Đại, an táng 1937)",
+    "nay": "trại Cam Ly, sân bay Cam Ly; 'Tombeau impérial' trên đồi trên thác — nhiều phần là lăng Nguyễn Hữu Hào (Long Mỹ Quận công, cha vợ vua Bảo Đại, an táng 1937). Soát 04/12 với bản đồ 1947 phóng to: chỗ này (tây, ngay trên thác) khớp chữ \"Monument\" trên đồi 1517,2 = lăng Nguyễn Hữu Hào; còn chữ \"Tombeau\" của bản đồ 1947 là một ngôi mộ khác, ~1 km phía bắc thác, bên suối Cam Ly",
     "do_chac": "vừa"
    },
    {

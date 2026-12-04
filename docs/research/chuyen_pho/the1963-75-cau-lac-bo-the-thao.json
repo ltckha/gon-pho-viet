@@ -34,9 +34,11 @@
    "do_chac": "vừa"
   },
   {
-   "du_kien": "Không lẫn với hội Cercle Annamite (hội người Việt, có hội quán cạnh sân tennis năm 1940 — Nước Nam 20/7/1940): chưa rõ có phải cùng khu nên không kể",
+   "du_kien": "Không lẫn với hội Cercle Annamite (hội người Việt, có hội quán cạnh sân tennis năm 1940 — Nước Nam 20/7/1940): chưa rõ có phải cùng khu nên không kể. Soát 04/12/2026: bản đồ 1947 (đo 1946) ghi 'Cercle Annamite' sát đập đầu tây hồ (chỗ Cầu Ông Đạo), còn 'Cercle' (Cercle sportif) trước Hôtel du Lang Bian đúng chỗ thẻ 1963 số 75 (~30 m) — hai nơi cách nhau ~400 m, không cùng khu",
    "nguon": [
-    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WKyd19400720"
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WKyd19400720",
+    "Bản đồ Dalat 1:10.000, SGI 1947 (đo 1946), Gallica Ge B 7259 — bản anh Kha tải 04/12/2026, ảnh phóng to docs/research/ban_do_xua_gallica/",
+    "docs/research/ban_do_xua_gallica/dia_danh_1942_1947.json"
    ],
    "do_chac": "chưa chắc"
   },

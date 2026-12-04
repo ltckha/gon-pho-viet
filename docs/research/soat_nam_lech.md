@@ -138,3 +138,50 @@ Nguồn: bản đồ **DALAT 1:10.000**, Service géographique de l'Indochine, *
 ## Việc còn lại (lần 5)
 - Ảnh bản đồ 1947 chỉ 93 ppi: số trên bản đồ (vị trí từng tên đường) không đọc được → 23 tên đường 1947 chưa biết nay là đường nào. Cần bản độ phân giải cao (Gallica cho tải ảnh lớn qua IIIF, hoặc xin BnF) để dò số.
 - Đất Bourgery và trại Cam Ly của O'Neill: tìm sơ đồ concession O'Neill 1922 (500 ha) / 1925 để biết có phần đất phía đông không.
+
+# Soát lần 6: bản đồ 1947 phóng to (04/12/2026)
+
+Nguồn: **Bản đồ Dalat 1:10.000, SGI 1947, Gallica Ge B 7259** (Service géographique de l'Indochine, đo thực địa 1946, in 7/1947) — 7 ảnh anh Kha chụp phóng to trên Gallica (`docs/research/ban_do_xua_gallica/dalat_1947_phong_01…07_*.jpg`, 2000×868). Đọc lại bảng GUIDE DES RUES và số in trên đường → `duong_1947.json`; địa danh đọc được → `dia_danh_1942_1947.json` (mục `ban_do_A.dia_danh_phong_to`, 71 mục).
+
+**Cách dò:** ghép các tờ 03, 02, 04, 05, 06, 07 theo lưới km in ở mép (tờ 01 phóng to hơn, chỉ đọc chữ), nắn sang kinh vĩ độ theo phép chiếu Bonne của Sở Địa dư (kinh tuyến gốc 115 grad, vĩ tuyến 19 grad, gốc lưới 700 km Tây / 1000 km Nam), chỉnh dịch theo Dinh III, rồi chồng đường OpenStreetMap hôm nay và công trình bản đồ 1963. Kiểm: nhà thờ Con Gà ~30 m, chùa Linh Quang ~10 m, lăng Nguyễn Hữu Hào ~30 m, thác Cam Ly ~60 m, Dinh III ~50 m so với kho → sai số chồng ~30–60 m.
+
+## Bảng tên đường
+- 62 dòng, số 1–57 mỗi số đúng một lần + 4ᵇ, 16ᵇ, 17ᵇ, 39ᵇ, 46ᵇ. Hai dòng rơi đúng chỗ ảnh phóng to bị cắt (giữa "12 Rue de l'Annam" và "37 Rue Basse du Cam Ly"): **Rue du Résident Auger** và **Rue du Lieutenant Babey** — tên đọc trên ảnh nhỏ; số 7 và 53 là hai số duy nhất còn trống, và khớp số in trên đường (53 in hai chỗ trên Nguyễn Du, đúng nguồn kho "Babey → Nguyễn Du"). **Không còn số nào thiếu.**
+- Bản đọc 93 ppi trước sai 22 số (vd. Chassaing 8→6, Lò Gạch 6→8, Dankia 18→16, Graffeuil 53→50, Babey 55→53, Gia Long 35→39) — đã sửa, xem `sua_so_voi_ban_truoc` trong `duong_1947.json`.
+- Đủ 62/62 tên có chỗ trên bản đồ và có tên nay: **39 "cao"** (nguồn tên trong kho + vị trí số cùng chỉ một đường), **23 "vừa"** (chỉ dựa vị trí), 0 "thấp". Trước đây 23 tên để trống; nay nối được cả 23 theo vị trí (Auger → Yagout, Chassaing → Trần Bình Trọng, Lamartine → đường ven hồ bờ tây bắc – đông, Long Mỹ → Thủ Khoa Huân, Robinson → Huyền Trân Công Chúa, L'Helgouach → Đoàn Thị Điểm, Cunhac → Bà Triệu, Basse du Lac → đoạn Trần Quốc Toản bờ nam, Gouverneur Général Long → nhánh tây Hồ Tùng Mậu, Missions → Nhà Chung, Gare → Nguyễn Trãi, Pagès → Đống Đa, Pasquier → nhánh đông Hồ Tùng Mậu, Léon Garnier → Phạm Hồng Thái, Saïgonnais → Yên Thế (sát ngã ba, chưa chắc), Louat de Bort → Cô Giang, Hà Văn Kỳ → Ký Con, Schertzer → Tương Phố; các quảng trường / ngã tư: De Gaulle → Công trường Diên Hồng, Saint-Nicolas → trước Bưu điện, Clémenceau → ngã Trần Quốc Toản – Đinh Tiên Hoàng, Joffre → ngã năm dưới đồi Đại học, Carrefour de l'Hôpital → ngã Ba Toa).
+- Bản đồ chọn được giữa các nguồn lệch: **Champoudry (28) là đường Pasteur nay**, Lê Hồng Phong là Avenue Roume (31) → Báo Lâm Đồng 2013 ghép Champoudry – Lê Hồng Phong là nhầm. **Van Vollenhoven (13) = Phan Bội Châu** và **Albert Sarraut (47) = Yersin** trước chỉ một nguồn blog, nay có bản đồ xác nhận. **Calmette (3)** in trên Thi Sách; đoạn Ngô Quyền phía nam ngã ba Thi Sách mang số 4 (Cassaigne, nối Mai Hắc Đế – Nguyễn Thượng Hiền) → khớp "Calmette – Thi Sách và Ngô Quyền" nếu hiểu là đoạn bắc Ngô Quyền; bản đồ 1963 lại ghi "Phố Calmette" ở Phạm Ngọc Thạch (đường kề bên). **Lacaze (18)** = đường men bờ tây hồ từ đập tới Bùi Thị Xuân, khớp "Trần Quốc Toản (Nguyễn Thái Học cũ) – Phường 1" của bảng giá đất. **Rue du Duc de Long Mỹ (23)** là Thủ Khoa Huân ở trung tâm, không phải đường nhánh "Long Mỹ Quận công" lên lăng.
+- Vòng trong đồi 1514 (đông Gare) có một số đọc ra "58" — không có trong bảng (bảng còn mấy dòng chấm bỏ trống), hoặc là 55 in mờ.
+
+## Đối chiếu chuyện
+| Chỗ | Kho đang ghi | Bản đồ 1947 (đo 1946) | Kết luận | Sửa |
+|---|---|---|---|---|
+| Chợ 1946 nằm đâu (`khu-hoa-binh`, Chợ Cây) | Chợ Cây 1929 trên đồi Khu Hòa Bình, xây lại bằng gạch; Chợ Mới dưới thung lũng 1958–60; chợ cũ thành rạp Hòa Bình | Nhà chợ dài ngay tây chữ "Marché", nơi các đường 9, 10, 11, 12, 13, 20, 21 gặp nhau; cách "Hội Trường Hòa Bình" 1963 ~20 m, cách Chợ Mới 1963 ~100 m; phía đông là thung lũng có suối, còn trống | **Khớp** | Không sửa |
+| Cercle Annamite (`bao-hoi-quan-nguoi-viet-1938`; thẻ 1963 số 75 "chưa rõ có cùng khu Xẹc") | thuê đất "gần hồ" 1937–38, hội quán 1940 "kề sân tennis" | "Cercle Annamite" ở bờ tây nam hồ, sát đầu đập "Barrage" (Cầu Ông Đạo); "Cercle" (Xẹc) ở trước Hôtel du Lang Bian, cách ~400 m | **Khớp "gần hồ"; hai hội ở hai chỗ khác nhau** | Thêm `nguon_du_kien` ở `bao-hoi-quan-nguoi-viet-1938`; bổ sung dòng "Không lẫn…" ở `the1963-75-cau-lac-bo-the-thao` |
+| Hôtel du Lac (`xua-khach-san-buoi-dau`, `da-lat-thuo-ban-dau`) | nhà trạm Sala 1907 "sau thành Hôtel du Lac" (bài 1954); khách sạn gỗ Desanti bị dỡ 6/1925; danh sách 1938 không có Hôtel du Lac | Năm 1946 có "Hôtel du Lac" phía đông Hôtel du Lang Bian, bên Avenue Pierre Pasquier (nhánh đông Hồ Tùng Mậu); năm 1963 chỗ này là "Thư Viện Và Văn Khố Quốc Gia" (~75 m) | **Không chọi** (hai bài không nói Hôtel du Lac ở đâu hay đóng khi nào); thêm câu hỏi: khách sạn 1946 có phải nhà 1907 không | Không sửa |
+| Villa Impériale = Dinh III | xây 1933–38 | "Villa Impériale" trên đồi cuối Rue Darles, ~50 m Dinh III | **Khớp** | Không sửa |
+| Résidence du Haut-Commissaire = Dinh II | Dinh II xây ~1933–37; ghim chuyện "Dinh II" ở 11.9395, 108.447 | Dinh nằm trên đồi phía đông Hôtel du Lac, ~60 m chỗ "Dinh Tổng Thống" số 25 bản đồ 1963 (OSM "Dinh Toàn Quyền" ~30 m) | **Tên khớp; ghim chuyện lệch ~470 m** (rơi gần bờ hồ) | Thêm `Dinh II` vào `SUA_TOA_DO` trong `tools/build_chuyen_xua.py` (11.93539, 108.44801) |
+| Nhà máy nước hồ Than Thở (thẻ 1963 số 108: xây 1938) | đập 1917; nhà máy 1938 | "Lac des Soupirs" có đập ("Bᵍᵉ"), ngay dưới là "Usine des Eaux" (~35 m nhà máy 1963), trên đồi 1550,8 có "Rᵛᵒⁱʳˢ" (bể chứa) | **Khớp** (và khớp chuyện bơm nước lên bể trên đồi) | Không sửa |
+| Nhà máy nước hồ Xuân Hương (thẻ 1963 số 109: xây 1949) | 1949 | Chỗ đó năm 1946 ghi "Travaux Publics" (sở Công chánh), chưa có nhà máy | **Khớp** (chưa có trước 1949) | Không sửa |
+| Biệt thự Thống đốc Nam Kỳ = UBND tỉnh (`toa-hanh-chanh-tuyen-duc`) | một nguồn (chú thích Người Đô Thị), bài kể "nghe cho biết" | "Villa du Gouvᵉʳ de Cochinchine" ~70 m chỗ Tòa Hành Chánh 1963 | **Nguồn thứ hai** | Sửa câu "Tụi em mới thấy chú thích này ở một chỗ…" thành câu dẫn bản đồ; thêm `nguon_du_kien` |
+| Rạp Eden (`xua2-bon-rap-chieu-bong-1953`) | chỗ rạp một nguồn (Xưa & Nay 2003) | Chữ "Cinéma" duy nhất quanh chợ, trên dốc Rue Đồng Khánh (Nguyễn Chí Thanh), ~15 m ghim rạp Eden | **Nguồn thứ hai** | Thêm `nguon_du_kien` |
+| Đường Champoudry (`le-hong-phong`, `bao-chay-mot-vong-da-lat-1938`) | "Pasteur hay Lê Hồng Phong, sách báo ghi lệch" | số 28 Champoudry trên Pasteur nay; số 31 Roume trên Lê Hồng Phong | **Đã rõ** | Sửa câu "lệch nhau" ở hai bài (+ `ten_cu`, `cau_mo` bài Lê Hồng Phong); thêm `nguon_du_kien` |
+| Lăng Nguyễn Hữu Hào "cách thác Cam Ly chừng 150 m" (`ky_uc/nhom_c.json`, `bao-lang-tren-doi-cam-ly`) | 150 m (kienthuc) | "Monument" trên đồi 1517,2 (= lăng, ~30 m chỗ lăng 1963) cách "Chutes du Cam Ly" ~600 m; điểm OSM lăng – thác cũng ~600 m | **Sai** | Sửa thành "chừng 600 m đường chim bay", ghi câu cũ trong `ghi_chu` |
+| "Tombeau impérial" bản đồ 1942 | nhiều phần lăng Nguyễn Hữu Hào | 1942 đặt chữ ngay tây thác = chỗ "Monument" 1947. Bản đồ 1947 còn một chữ "Tombeau" khác ~1 km phía bắc thác, trong khúc quanh suối Cam Ly | Giữ; "Tombeau" 1947 là mộ khác, chưa rõ của ai | Ghi trong `dia_danh_1942_1947.json` |
+| Tòa thị chính cũ = Thư viện tỉnh (`data/chuyen/tran-phu.json` ghi chú 6: Wikipedia, một nguồn) | chưa đưa vào mốc | "Mairie" bờ bắc Trần Phú, ~50 m "Thư Viện" 1963 | **Nguồn thứ hai** | Không sửa (đề xuất: có thể đưa thành mốc) |
+| Trường Adran, Sở Địa dư, Ngân hàng Đông Dương, chùa Linh Sơn (1938–40), Lycée Yersin | có từ trước 1946 | đều có trên bản đồ 1946 | **Khớp** | Không sửa |
+
+## Sửa đổi lần 6 (chưa commit)
+1. `docs/research/ban_do_xua_gallica/duong_1947.json` — chép lại cả bảng (62/62 số), thêm `do_chac`, `vi_tri_tren_ban_do`, `thong_ke`, `sua_so_voi_ban_truoc`.
+2. `docs/research/ban_do_xua_gallica/dia_danh_1942_1947.json` — thêm `ban_do_A.dia_danh_phong_to` (71 mục, có `toa_do_uoc` chỉ để đối chiếu); sửa "Le Pic Thouard" → "Le Pin Thouard"; Sở Địa dư nay = Xí nghiệp Bản đồ (14 Yersin); hồ "Lac des Pics" = "Hồ Vạn Kiếp" 1963; ghi chú Tombeau ≠ lăng.
+3. `tools/build_chuyen_xua.py` — `SUA_TOA_DO['Dinh II']`.
+4. `docs/research/ky_uc/nhom_c.json` — lăng Nguyễn Hữu Hào: 150 m → ~600 m.
+5. `docs/research/chuyen_pho/bao-lang-tren-doi-cam-ly.json` — dòng `nguon_du_kien` 150 m → ~600 m.
+6. `docs/research/chuyen_pho/le-hong-phong.json`, `bao-chay-mot-vong-da-lat-1938.json` — Champoudry = Pasteur.
+7. `docs/research/chuyen_pho/toa-hanh-chanh-tuyen-duc.json` — bản đồ 1947 là nguồn thứ hai về biệt thự Thống đốc Nam Kỳ.
+8. `docs/research/chuyen_pho/bao-hoi-quan-nguoi-viet-1938.json`, `the1963-75-cau-lac-bo-the-thao.json`, `xua2-bon-rap-chieu-bong-1953.json` — thêm `nguon_du_kien` (chỗ Cercle Annamite, rạp Eden).
+
+## Việc còn lại (lần 6)
+- Đề xuất (chưa làm vì không phải chỗ sai): bỏ cờ "một nguồn" của tên xưa Van Vollenhoven (`data/chuyen/phan-boi-chau.json`) và Albert Sarraut (`data/chuyen/yersin.json`); đưa "toà thị chính cũ = thư viện" thành mốc ở `data/chuyen/tran-phu.json`; gắn toạ độ cho chuyện `bao-hoi-quan-nguoi-viet-1938` (đang `lat: null`) theo chỗ đầu đập.
+- Hôtel du Lac 1946 (phía đông Palace) có phải nhà trạm 1907 / khách sạn Desanti không — chưa có giấy tờ.
+- "Tombeau" phía bắc thác Cam Ly, "Hurlevent", "Arbre Sᵗ" (1531,1), "Ancien Barrage", "Maison de la Marine": chưa biết nay là gì.
+- 23 tên đường "vừa" chỉ dựa vị trí — cần một nguồn tên (nghị định đặt tên, báo xưa) để lên "cao".

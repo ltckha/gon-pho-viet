@@ -45,7 +45,8 @@ PHO_NOI = {'ho-xuan-huong': 'Hồ Xuân Hương', 'khu-hoa-binh': 'Chợ Đà L�
 SUA_TOA_DO = {'Đường Nguyễn Viết Xuân': (11.93453, 108.42872, 'file gốc ghi 11.944, 108.449 (sai chỗ); OSM: đường gần Viện Pasteur'),
               'Dốc Nhà Bò': (11.93430, 108.43391, 'file gốc ghi giữa trung tâm; dốc nằm trên đường Đào Duy Từ (OSM), điểm chính xác của con dốc chưa đo'),
               'Ấp Hà Đông (làng hoa Hà Đông)': (11.96913, 108.44120, 'file gốc ghi 11.944, 108.42 (khu Ngoạn Mục, lệch ~3,6 km); OSM place Hà Đông, Phường Lâm Viên (soát 04/12/2026)'),
-              'Đồi Robin – cáp treo Đà Lạt': (11.92304, 108.44343, 'file gốc ghi 11.928, 108.438 (lệch ~800 m); OSM ga cáp treo Đà Lạt, đèo Prenn (soát 04/12/2026)')}
+              'Đồi Robin – cáp treo Đà Lạt': (11.92304, 108.44343, 'file gốc ghi 11.928, 108.438 (lệch ~800 m); OSM ga cáp treo Đà Lạt, đèo Prenn (soát 04/12/2026)'),
+              'Dinh II': (11.93539, 108.44801, 'file gốc ghi 11.9395, 108.447 (lệch ~470 m, rơi gần bờ hồ); bản đồ 1963 số 25 (OSM way 777438901 "Dinh Toàn Quyền" cách ~30 m) và bản đồ Dalat 1:10.000, SGI 1947, Gallica Ge B 7259 ("Résidence du Haut-Commissaire") cùng chỗ (soát 04/12/2026)')}
 
 
 def slug(s):

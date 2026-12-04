@@ -5,331 +5,77 @@
   "ghi_nguon": "Source gallica.bnf.fr / Bibliothèque nationale de France",
   "ngay_kiem": "2026-12-04"
  },
- "cach_doc": "Ảnh trang bản đồ chỉ 1328×1054 điểm (93 ppi): chữ tên đường đọc được, số thứ tự nhiều chỗ mờ ('(?)' = số hoặc tên đọc chưa chắc; vài số trùng nhau là do đọc mờ). Bảng có 62 dòng, xếp theo vần chữ cái. ten_nay chỉ ghi khi kho đã có ít nhất một nguồn nối tên Pháp với tên nay; không đoán theo vị trí trên bản đồ (số trên bản đồ quá nhỏ để dò).",
+ "cach_doc": "Bảng GUIDE DES RUES chép lại 04/12/2026 từ ảnh anh Kha chụp phóng to trên Gallica (dalat_1947_phong_02 trên, 05 giữa, 07 dưới): 62 dòng xếp theo vần chữ cái của chữ in đậm, số 1–57 mỗi số đúng một lần + 4ᵇ, 16ᵇ, 17ᵇ, 39ᵇ, 46ᵇ. Hai dòng nằm đúng chỗ ảnh phóng to bị cắt (giữa '12 Rue de l'Annam' và '37 Rue Basse du Cam Ly'): 'Rue du Résident Auger' và 'Rue du Lieutenant Babey' — đọc tên trên ảnh nhỏ dalat_1947_sgi_10000.jpg, số là 7 và 53 (hai số duy nhất còn trống, và khớp số in trên đường). Vị trí: dò số in trên đường ở các tờ 04–07 (và 01, 03), ghép các tờ theo lưới km in ở mép, nắn sang kinh vĩ độ (phép chiếu Bonne của Sở Địa dư Đông Dương, kinh tuyến gốc 115 grad, vĩ tuyến 19 grad, chỉnh dịch bằng Dinh III) rồi chồng lên đường OpenStreetMap hôm nay (map_layers_now.json) và tên đường bản đồ 1963 (street_names_1963.json); sai số chồng khoảng 30–60 m. do_chac: 'cao' = nguồn tên trong kho và vị trí số cùng chỉ một đường; 'vừa' = chỉ dựa vị trí; 'thấp' = còn lại.",
+ "so_con_thieu": "Không còn số nào thiếu: 62/62 dòng có số; số 7 và 53 suy từ ảnh nhỏ + dãy số + vị trí trên đường.",
+ "thong_ke": {
+  "tong": 62,
+  "cao": 39,
+  "vua": 23,
+  "thap": 0
+ },
+ "sua_so_voi_ban_truoc": "Bản trước (đọc ảnh 93 ppi) sai 22 số, nay sửa: Chassaing 8→6, Lò Gạch 6→8, Fernand Millet 9bis→4ᵇ, Thouard 16→15, Milice 15→19, Dankia 18→16, Carrefour Joffre 19bis→16ᵇ, Carrefour de l'Hôpital 20→22, Đồng Khánh 23→20, Gia Long 35→39, L'Helgouach 33→35, Cunhac 34→36, Yersin 36→34, Missions 47→41, Gare 45→48, Pasquier 48→46, Graffeuil 53→50, Place Saint-Nicolas 53bis→39ᵇ, Babey 55→53, Hà Văn Kỳ 58→56, De Gaulle 46bis→46ᵇ, Clémenceau 17bis→17ᵇ. Tên 'Route de Cầu Quẹo', 'Route de Robinson', 'Louat de Bort', 'Schertzer', 'Hà văn Kỳ' nay đọc rõ, bỏ dấu '?'. Bảng in 'Champoudry' (không phải 'Champeudry').",
  "duong": [
   {
-   "so": "1",
-   "ten_1947": "Rue Pasteur",
-   "ten_nay": "Hai Bà Trưng",
+   "so": "25",
+   "ten_1947": "Rue de l'Abattoir",
+   "ten_nay": "Lê Quý Đôn",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 25 trên đường ngắn từ ngã 22 vào 'Abattoir' bên suối Cam Ly (tờ 04)",
    "nguon_doi_chieu": [
-    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Đường Hai Bà Trưng: 'Thời Pháp mang tên Pasteur')",
-    "data/chuyen/hai-ba-trung.json (ten_cu Pasteur)"
+    "data/chuyen/hoang-dieu.json (bảng tên đường xưa: Abattoir → Lê Quý Đôn — chỉ blog)"
    ]
   },
   {
-   "so": "2",
-   "ten_1947": "Rue des Jardins",
-   "ten_nay": "một đoạn đường Xô Viết Nghệ Tĩnh",
+   "so": "42",
+   "ten_1947": "Rue de l'Évêque d'Adran",
+   "ten_nay": "Hà Huy Tập",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 42 in hai chỗ trên đường từ 'Trésor' xuống phía 'École des Frères (d'Adran)' (tờ 06, 07)",
    "nguon_doi_chieu": [
-    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Xô Viết Nghệ Tĩnh: hai đoạn Rue des Jardins và Route de Dankia — chưa chắc)"
-   ]
-  },
-  {
-   "so": "3",
-   "ten_1947": "Rue Calmette",
-   "ten_nay": "Ngô Quyền",
-   "nguon_doi_chieu": [
-    "data/chuyen/domaine-de-marie.json",
-    "docs/research/pho_domaine-de-marie.md"
-   ]
-  },
-  {
-   "so": "4",
-   "ten_1947": "Rue de Monseigneur Cassaigne",
-   "ten_nay": "Mai Hắc Đế",
-   "nguon_doi_chieu": [
-    "docs/research/tu_lieu_xua/ec_cu_xa_bellevue_belles_vues_1937_1954.json (rue Mgr Cassaigne nay Mai Hắc Đế)"
-   ]
-  },
-  {
-   "so": "5",
-   "ten_1947": "Rue de l'Hôpital",
-   "ten_nay": "Hải Thượng",
-   "nguon_doi_chieu": [
-    "docs/research/pho_domaine-de-marie.md (bảng: Hôpital → Hải Thượng, Báo Lâm Đồng 2013, 1 nguồn)"
-   ],
-   "ghi_chu": "chỉ 1 nguồn trong kho"
-  },
-  {
-   "so": "6",
-   "ten_1947": "Route de Lò Gạch",
-   "ten_nay": "Hoàng Diệu",
-   "nguon_doi_chieu": [
-    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Đường Hoàng Diệu: tên cũ đường Lò Gạch)",
-    "data/chuyen/hoang-dieu.json"
-   ]
-  },
-  {
-   "so": "7",
-   "ten_1947": "Rue du Résident Auger",
-   "ten_nay": null,
-   "nguon_doi_chieu": null,
-   "ghi_chu": "Auger là Đốc lý Đà Lạt 1934–38; kho chưa có nguồn nói đường này nay tên gì"
-  },
-  {
-   "so": "8",
-   "ten_1947": "Rue Chassaing",
-   "ten_nay": null,
-   "nguon_doi_chieu": null,
-   "ghi_chu": "bản đồ in nhỏ đọc như 'Chasseing'; sách Bon 1930 (PDF tr. 31) viết CHASSAING, một Résident-maire Đà Lạt"
-  },
-  {
-   "so": "9",
-   "ten_1947": "Rue du Maréchal Foch",
-   "ten_nay": "3 Tháng 2",
-   "nguon_doi_chieu": [
-    "data/chuyen/tran-phu.json (ghi chú: Maréchal Foch là đường 3 Tháng 2 — Địa chí Đà Lạt, Thanh Niên)"
-   ]
-  },
-  {
-   "so": "9bis",
-   "ten_1947": "Rue Fernand Millet",
-   "ten_nay": "Dã Tượng",
-   "nguon_doi_chieu": [
-    "docs/research/tu_lieu_xua/ec_cu_xa_bellevue_belles_vues_1937_1954.json (Fernand Millet → Dã Tượng)"
-   ]
-  },
-  {
-   "so": "10",
-   "ten_1947": "Route de Cầu Quẹo (?)",
-   "ten_nay": "Phan Đình Phùng",
-   "nguon_doi_chieu": [
-    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Đường Phan Đình Phùng: thuở đầu gọi là đường Cầu Quẹo)",
-    "data/chuyen/phan-dinh-phung.json (ten_cu Cầu Quẹo)"
-   ],
-   "ghi_chu": "chữ in rất nhỏ, đọc ra 'Route de Câu Qu…' — có lẽ Cầu Quẹo; chưa chắc"
-  },
-  {
-   "so": "11",
-   "ten_1947": "Rue Minh Mạng",
-   "ten_nay": "Trương Công Định",
-   "nguon_doi_chieu": [
-    "docs/research/chuyen_pho/nha-tho-tin-lanh-da-lat.json (đường Minh Mạng, nay Trương Công Định)",
-    "docs/research/tu_lieu_1945_1999/vnexpress_dominis_1961.json"
+    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Hà Huy Tập: lúc đầu mang tên Giám mục Adran)",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (số 63 Phố Bá Đa Lộc → Hà Huy Tập)"
    ]
   },
   {
    "so": "12",
    "ten_1947": "Rue de l'Annam",
    "ten_nay": "Nguyễn Văn Trỗi",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 12 trên đường từ chợ lên phía bắc, qua 'Poste de Police' và 'Temple' (tờ 04)",
    "nguon_doi_chieu": [
     "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Nguyễn Văn Trỗi: lúc đầu đường An Nam)",
     "data/chuyen/nguyen-van-troi.json"
    ]
   },
   {
-   "so": "13",
-   "ten_1947": "Rue Van Vollenhoven",
-   "ten_nay": "Phan Bội Châu",
+   "so": "7",
+   "ten_1947": "Rue du Résident Auger",
+   "ten_nay": "Yagout (OSM; bản đồ 1963 ghi 'Phố Yagut')",
+   "do_chac": "vừa",
+   "vi_tri_tren_ban_do": "số 7 trên đường ngắn chạy bắc – nam phía đông Cité Bellevue, song song Trần Nhật Duật (tờ 04)",
    "nguon_doi_chieu": [
-    "data/chuyen/phan-boi-chau.json (ten_cu Van Vollenhoven — 1 nguồn blog)"
+    "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (OSM)",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (số 102 Phố Yagut → Yagout)"
    ],
-   "ghi_chu": "trong kho tên này chỉ có 1 nguồn (blog); bản đồ 1947 xác nhận tên đường có thật, nhưng chưa xác nhận vị trí"
+   "ghi_chu": "Số 7 ở bảng nằm đúng chỗ tờ phóng to bị cắt; đọc từ ảnh nhỏ (dalat_1947_sgi_10000.jpg) ra '7', và 7 là số duy nhất còn trống trong dãy 1–57 → chắc. Chỉ dựa vị trí để nối tên nay"
   },
   {
-   "so": "14",
-   "ten_1947": "Rue de France",
-   "ten_nay": "Lý Tự Trọng",
+   "so": "53",
+   "ten_1947": "Rue du Lieutenant Babey",
+   "ten_nay": "Nguyễn Du",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 53 in hai chỗ trên Nguyễn Du nay: chân đồi 1514 phía đông Gare và đoạn chạy song song đường sắt (tờ 05)",
    "nguon_doi_chieu": [
-    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Lý Tự Trọng: thời Pháp Rue de France)"
-   ]
-  },
-  {
-   "so": "15",
-   "ten_1947": "Rue de la Milice",
-   "ten_nay": "Lê Thị Hồng Gấm",
-   "nguon_doi_chieu": [
-    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Lê Thị Hồng Gấm: lúc đầu Rue de la Milice)"
-   ]
-  },
-  {
-   "so": "16 (?)",
-   "ten_1947": "Route du Capitaine Thouard",
-   "ten_nay": "Bùi Thị Xuân",
-   "nguon_doi_chieu": [
-    "data/chuyen/bui-thi-xuan.json (ten_cu Thouard)"
+    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Nguyễn Du: lúc đầu mang tên trung úy Babey)"
    ],
-   "ghi_chu": "số đọc mờ (15 hoặc 16)"
-  },
-  {
-   "so": "17",
-   "ten_1947": "Boulevard Lamartine",
-   "ten_nay": null,
-   "nguon_doi_chieu": null,
-   "ghi_chu": "kho chỉ có tên trong danh sách tên Pháp, chưa biết nay là đường nào"
-  },
-  {
-   "so": "17bis (?)",
-   "ten_1947": "Carrefour Clemenceau",
-   "ten_nay": null,
-   "nguon_doi_chieu": null,
-   "ghi_chu": "ngã tư; số đọc mờ"
-  },
-  {
-   "so": "18",
-   "ten_1947": "Route de Dankia",
-   "ten_nay": "một đoạn đường Xô Viết Nghệ Tĩnh",
-   "nguon_doi_chieu": [
-    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Xô Viết Nghệ Tĩnh — chưa chắc)"
-   ],
-   "ghi_chu": "một đoạn khác có thể là Đinh Tiên Hoàng / Nguyễn Công Trứ (data/chuyen/nguyen-cong-tru.json, 1 nguồn)"
-  },
-  {
-   "so": "18 (?)",
-   "ten_1947": "Rue de l'Aviateur Lacaze",
-   "ten_nay": "Nguyễn Thái Học",
-   "nguon_doi_chieu": [
-    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Nguyễn Thái Học: lúc đầu mang tên phi công Lacaze)"
-   ],
-   "ghi_chu": "số đọc mờ, trùng 18 ở trên"
-  },
-  {
-   "so": "19bis",
-   "ten_1947": "Carrefour Joffre",
-   "ten_nay": null,
-   "nguon_doi_chieu": null,
-   "ghi_chu": "ngã tư"
-  },
-  {
-   "so": "20",
-   "ten_1947": "Carrefour de l'Hôpital",
-   "ten_nay": null,
-   "nguon_doi_chieu": null,
-   "ghi_chu": "ngã tư trước nhà thương"
-  },
-  {
-   "so": "21",
-   "ten_1947": "Rue Pétrus Ký",
-   "ten_nay": "Nam Kỳ Khởi Nghĩa",
-   "nguon_doi_chieu": [
-    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Nam Kỳ Khởi Nghĩa: lúc đầu mang tên Pétrus Ký)"
-   ]
-  },
-  {
-   "so": "23",
-   "ten_1947": "Rue Đồng Khánh",
-   "ten_nay": "Nguyễn Chí Thanh",
-   "nguon_doi_chieu": [
-    "data/chuyen/pho-ca-phe.json (Đồng Khánh, Thành Thái — tên cũ đường Nguyễn Chí Thanh)"
-   ]
-  },
-  {
-   "so": "23 (?)",
-   "ten_1947": "Rue du Duc de Long Mỹ",
-   "ten_nay": null,
-   "nguon_doi_chieu": null,
-   "ghi_chu": "tước Long Mỹ Quận công (Nguyễn Hữu Hào); OSM nay có đường nhánh tên Long Mỹ Quận công lên lăng gần thác Cam Ly — trùng tên, chưa xác nhận cùng một đường; số đọc mờ"
-  },
-  {
-   "so": "24",
-   "ten_1947": "Rue Khải Định",
-   "ten_nay": "Nguyễn Văn Cừ",
-   "nguon_doi_chieu": [
-    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Nguyễn Văn Cừ: thời Pháp mang tên vua Khải Định)"
-   ]
-  },
-  {
-   "so": "25",
-   "ten_1947": "Rue de l'Abattoir",
-   "ten_nay": "Lê Quý Đôn",
-   "nguon_doi_chieu": [
-    "data/chuyen/hoang-dieu.json (bảng tên đường xưa: Abattoir → Lê Quý Đôn — chỉ blog)"
-   ],
-   "ghi_chu": "chỉ 1 nguồn (blog)"
-  },
-  {
-   "so": "27",
-   "ten_1947": "Route de Robinson (?)",
-   "ten_nay": null,
-   "nguon_doi_chieu": null,
-   "ghi_chu": "đọc mờ; sách Bon 1930 nhắc chỗ nghỉ chân 'Robinson' trong khu arboretum gần thác Cam Ly"
-  },
-  {
-   "so": "28",
-   "ten_1947": "Rue Champoudry",
-   "ten_nay": "Pasteur (đường nay) hoặc một đoạn Lê Hồng Phong — nguồn lệch",
-   "nguon_doi_chieu": [
-    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json / docs/research/chuyen_pho/le-hong-phong.json (trang tỉnh: Champoudry là tên đầu đường Pasteur nay; Báo Lâm Đồng 2013 ghép Champoudry – Lê Hồng Phong)"
-   ],
-   "ghi_chu": "nguồn lệch nhau"
-  },
-  {
-   "so": "29",
-   "ten_1947": "Rue des Roses",
-   "ten_nay": "Huỳnh Thúc Kháng",
-   "nguon_doi_chieu": [
-    "docs/research/chuyen_pho/huynh-thuc-khang.json (Rue des Roses, nay Huỳnh Thúc Kháng)"
-   ]
-  },
-  {
-   "so": "30",
-   "ten_1947": "Rue des Glaïeuls",
-   "ten_nay": "Nguyễn Viết Xuân",
-   "nguon_doi_chieu": [
-    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Nguyễn Viết Xuân: thời Pháp Rue des Glaïeuls)"
-   ]
-  },
-  {
-   "so": "31",
-   "ten_1947": "Avenue Roume",
-   "ten_nay": "Lê Hồng Phong",
-   "nguon_doi_chieu": [
-    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Lê Hồng Phong: lúc đầu mang tên Toàn quyền Roume — chưa chắc); bản đồ 1963 số 9 Đại lộ Pasteur → Lê Hồng Phong"
-   ]
-  },
-  {
-   "so": "32",
-   "ten_1947": "Rue du Résident Darles",
-   "ten_nay": "Triệu Việt Vương",
-   "nguon_doi_chieu": [
-    "data/chuyen/trieu-viet-vuong.json",
-    "docs/research/tu_lieu_xua/tvld_tuoitre_2017_chuyen_da_lat.json (đường Darles nay Triệu Việt Vương)"
-   ]
-  },
-  {
-   "so": "33",
-   "ten_1947": "Rue des Carrières",
-   "ten_nay": "Đào Duy Từ",
-   "nguon_doi_chieu": [
-    "docs/research/chuyen_pho/doc-nha-bo.json (bảng tên đường trước 1953: Carrières – Đào Duy Từ)"
-   ]
-  },
-  {
-   "so": "33 (?)",
-   "ten_1947": "Rue L'Helgouach",
-   "ten_nay": null,
-   "nguon_doi_chieu": null,
-   "ghi_chu": "đọc mờ; sách Bon 1930 viết L'HELGOUALC'H, một Résident-maire Đà Lạt; số trùng 33"
-  },
-  {
-   "so": "34",
-   "ten_1947": "Rue Cunhac",
-   "ten_nay": null,
-   "nguon_doi_chieu": null,
-   "ghi_chu": "Cunhac là Công sứ Lang Biang đầu tiên (1916); kho chưa có nguồn nói đường nay tên gì"
-  },
-  {
-   "so": "35 (?)",
-   "ten_1947": "Rue Gia Long",
-   "ten_nay": "Lê Đại Hành",
-   "nguon_doi_chieu": [
-    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Lê Đại Hành: thời Pháp mang tên vua Gia Long)",
-    "docs/research/chuyen_pho/le-dai-hanh.json"
-   ],
-   "ghi_chu": "số đọc mờ"
-  },
-  {
-   "so": "36",
-   "ten_1947": "Avenue du Docteur Yersin",
-   "ten_nay": "Trần Phú",
-   "nguon_doi_chieu": [
-    "data/chuyen/tran-phu.json (ten_cu Yersin — đại lộ Yersin)"
-   ]
+   "ghi_chu": "Số ở bảng nằm đúng chỗ tờ phóng to bị cắt; ảnh nhỏ đọc ra '5…', và 53 là số duy nhất còn trống → khớp với hai số 53 trên đường Nguyễn Du (nguồn kho)"
   },
   {
    "so": "37",
    "ten_1947": "Rue Basse du Cam Ly",
    "ten_nay": "Phạm Ngũ Lão",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 37 trên đường ngay bắc 'Sœurs Sᵗ Paul de Chartres' (tờ 06)",
    "nguon_doi_chieu": [
     "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Phạm Ngũ Lão: Rue basse du Camly)"
    ]
@@ -337,171 +83,624 @@
   {
    "so": "38",
    "ten_1947": "Rue Basse du Lac",
-   "ten_nay": null,
-   "nguon_doi_chieu": null,
-   "ghi_chu": "kho chưa có"
-  },
-  {
-   "so": "39",
-   "ten_1947": "Avenue Jean O'Neill",
-   "ten_nay": "Hoàng Văn Thụ",
+   "ten_nay": "đoạn Trần Quốc Toản bờ nam hồ, từ đập sang phía Thủy Tạ",
+   "do_chac": "vừa",
+   "vi_tri_tren_ban_do": "số 38 trên đường men bờ nam hồ ngay đông 'Barrage' (tờ 04)",
    "nguon_doi_chieu": [
-    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Hoàng Văn Thụ: thời Pháp mang tên Jean O'Neill)"
-   ]
-  },
-  {
-   "so": "40",
-   "ten_1947": "Avenue du Gouverneur Général Long",
-   "ten_nay": null,
-   "nguon_doi_chieu": null,
-   "ghi_chu": "kho chưa có"
-  },
-  {
-   "so": "42",
-   "ten_1947": "Rue de l'Évêque d'Adran",
-   "ten_nay": "Hà Huy Tập",
-   "nguon_doi_chieu": [
-    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Hà Huy Tập: lúc đầu mang tên Giám mục Adran)"
-   ]
-  },
-  {
-   "so": "43",
-   "ten_1947": "Avenue Paul Doumer",
-   "ten_nay": "Trần Hưng Đạo",
-   "nguon_doi_chieu": [
-    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Trần Hưng Đạo: lúc đầu mang tên Paul Doumer)",
-    "data/chuyen/tran-hung-dao.json"
-   ]
-  },
-  {
-   "so": "44",
-   "ten_1947": "Rue de Prenn",
-   "ten_nay": "một đoạn đường 3 Tháng 4",
-   "nguon_doi_chieu": [
-    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Ba Tháng Tư: thuở đầu là một phần đường Prenn)",
-    "docs/research/chuyen_pho/ba-thang-tu.json"
-   ]
-  },
-  {
-   "so": "45",
-   "ten_1947": "Rue de la Gare",
-   "ten_nay": null,
-   "nguon_doi_chieu": null,
-   "ghi_chu": "kho chưa có; có lẽ đường dẫn tới ga (chưa kiểm)"
-  },
-  {
-   "so": "45 (?)",
-   "ten_1947": "Rue Pagès",
-   "ten_nay": null,
-   "nguon_doi_chieu": null,
-   "ghi_chu": "đọc mờ; số trùng 45"
-  },
-  {
-   "so": "46bis",
-   "ten_1947": "Place du Général De Gaulle",
-   "ten_nay": null,
-   "nguon_doi_chieu": null,
-   "ghi_chu": "kho chưa có"
-  },
-  {
-   "so": "47",
-   "ten_1947": "Rue des Missions",
-   "ten_nay": null,
-   "nguon_doi_chieu": null,
-   "ghi_chu": "kho chưa có"
-  },
-  {
-   "so": "47 (?)",
-   "ten_1947": "Avenue Albert Sarraut",
-   "ten_nay": "Yersin (đoạn Trần Quốc Toản – Cao đẳng Sư phạm)",
-   "nguon_doi_chieu": [
-    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Đường Yersin: lúc đầu đoạn … mang tên Albert Sarraut)",
-    "data/chuyen/yersin.json"
+    "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (OSM)"
    ],
-   "ghi_chu": "số đọc mờ, trùng 47"
-  },
-  {
-   "so": "48",
-   "ten_1947": "Avenue Pierre Pasquier",
-   "ten_nay": null,
-   "nguon_doi_chieu": null,
-   "ghi_chu": "kho: cựu thị trưởng Darles kể đổi 'avenue des Lacs' thành Pierre-Pasquier sau khi Toàn quyền Pasquier mất (1/1934) — đường ven hồ, chưa rõ đoạn nào nay"
-  },
-  {
-   "so": "49",
-   "ten_1947": "Rue Léon Garnier",
-   "ten_nay": null,
-   "nguon_doi_chieu": null,
-   "ghi_chu": "kho chỉ có địa chỉ 'đường Léon-Garnier' năm 1933 (ec_ferme_savoisienne), chưa biết nay"
-  },
-  {
-   "so": "51",
-   "ten_1947": "Rue des Saïgonnais",
-   "ten_nay": null,
-   "nguon_doi_chieu": null,
-   "ghi_chu": "kho chưa có"
+   "ghi_chu": "chỉ dựa vị trí"
   },
   {
    "so": "52",
    "ten_1947": "Avenue Bourgery",
    "ten_nay": "Trần Quang Diệu",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 52 trên đường từ ngã 1523,2 lên 'Chapelle – Monastère des Bénédictins' và 'Château Bourgery' (tờ 05)",
    "nguon_doi_chieu": [
     "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Trần Quang Diệu: thời Pháp mang tên Bourgery)",
     "docs/research/tu_lieu_xua/ec_dinh_1_bourgery_1928_1942.json (nghị định 11/1931 đặt tên Avenue Bourgery; nay Trần Quang Diệu)"
    ]
   },
   {
-   "so": "53",
-   "ten_1947": "Avenue Graffeuil",
-   "ten_nay": "Hùng Vương",
+   "so": "3",
+   "ten_1947": "Rue Calmette",
+   "ten_nay": "Thi Sách (đúng chỗ số 3); có thể gồm đoạn bắc Ngô Quyền",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 3 trên con đường vòng phía tây bắc Hôpital Indochinois, nay Thi Sách (tờ 04). Đoạn nam Ngô Quyền mang số 4 (Cassaigne), không phải Calmette",
    "nguon_doi_chieu": [
-    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Hùng Vương: lúc đầu mang tên Graffeuil)"
+    "data/chuyen/domaine-de-marie.json",
+    "docs/research/pho_domaine-de-marie.md"
+   ],
+   "ghi_chu": "Báo Lâm Đồng 2013 ghi 'Calmette – Thi Sách và Ngô Quyền' → khớp phần Thi Sách. Bản đồ 1963 (street_names_1963 số 65) ghi 'Phố Calmette' ở Phạm Ngọc Thạch nay — đường kề bên, nên Calmette có thể gồm cả vòng Thi Sách – Phạm Ngọc Thạch. Trên bản đồ 1947, đoạn Ngô Quyền phía nam ngã ba Thi Sách mang số 4."
+  },
+  {
+   "so": "33",
+   "ten_1947": "Rue des Carrières",
+   "ten_nay": "Đào Duy Từ",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 33 cạnh 'Transf. Elect.' (1490,6), đường xuống phía 'Carrière' (tờ 06)",
+   "nguon_doi_chieu": [
+    "docs/research/chuyen_pho/doc-nha-bo.json (bảng tên đường trước 1953: Carrières – Đào Duy Từ)"
    ]
   },
   {
-   "so": "53bis",
-   "ten_1947": "Place Saint-Nicolas",
-   "ten_nay": null,
-   "nguon_doi_chieu": null,
-   "ghi_chu": "quảng trường gần nhà thờ Saint-Nicolas (nay Nhà thờ Con Gà) — kho có tên trong tin đám tang 1937, chưa có tên nay"
+   "so": "4",
+   "ten_1947": "Rue de Monseigneur Cassaigne",
+   "ten_nay": "Mai Hắc Đế (và đoạn nam Ngô Quyền, Nguyễn Thượng Hiền nối tiếp)",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 4 in ba chỗ: đoạn Ngô Quyền ngay nam ngã ba Thi Sách, đường Mai Hắc Đế phía tây nhà thương, và đường Nguyễn Thượng Hiền trong Cité Bellevue (tờ 04)",
+   "nguon_doi_chieu": [
+    "docs/research/tu_lieu_xua/ec_cu_xa_bellevue_belles_vues_1937_1954.json (rue Mgr Cassaigne nay Mai Hắc Đế)"
+   ]
+  },
+  {
+   "so": "10",
+   "ten_1947": "Route de Cầu Quẹo",
+   "ten_nay": "Phan Đình Phùng",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 10 in nhiều chỗ trên trục từ ngã ba Ấp Hà Đông chạy xuống tới gần chợ (tờ 04, tờ 01)",
+   "nguon_doi_chieu": [
+    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Đường Phan Đình Phùng: thuở đầu gọi là đường Cầu Quẹo)",
+    "data/chuyen/phan-dinh-phung.json (ten_cu Cầu Quẹo)"
+   ],
+   "ghi_chu": "bảng in 'Route de Cầu Quẹo' (ảnh phóng to đọc rõ)"
+  },
+  {
+   "so": "28",
+   "ten_1947": "Rue Champoudry",
+   "ten_nay": "Pasteur",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 28 in hai chỗ trên đường Pasteur nay, giữa Petit Lycée và 'Tribunal' (tờ 06)",
+   "nguon_doi_chieu": [
+    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json / docs/research/chuyen_pho/le-hong-phong.json (trang tỉnh: Champoudry là tên đầu đường Pasteur nay; Báo Lâm Đồng 2013 ghép Champoudry – Lê Hồng Phong)",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (số 90 Phố Phạm Phú Thứ → Pasteur)"
+   ],
+   "ghi_chu": "bản đồ chọn được giữa hai nguồn lệch: Champoudry là đường Pasteur nay; Lê Hồng Phong nay mang số 31 (Avenue Roume)"
+  },
+  {
+   "so": "6",
+   "ten_1947": "Rue Chassaing",
+   "ten_nay": "Trần Bình Trọng",
+   "do_chac": "vừa",
+   "vi_tri_tren_ban_do": "số 6 in ba chỗ trên con đường chéo xuyên Cité Bellevue, từ chỗ 'Transf. Elect.' (đồi 1480,6) lên tới góc Hôpital Européen (tờ 04)",
+   "nguon_doi_chieu": [
+    "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (OSM)",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (số 97 Phố Trần Bình Trọng)"
+   ],
+   "ghi_chu": "chỉ dựa vị trí; Chassaing là Résident-maire Đà Lạt (Bon 1930, tr. PDF 31). Trước đây đọc nhầm số 8"
+  },
+  {
+   "so": "17b",
+   "ten_1947": "Carrefour Clémenceau",
+   "ten_nay": "ngã ba Trần Quốc Toản – Đinh Tiên Hoàng bên hồ (gần Bùng binh Ba Đình)",
+   "do_chac": "vừa",
+   "vi_tri_tren_ban_do": "số 17ᵇ ở góc tây bắc hồ lớn, ngay dưới 'Garde Indochinoise' (1477,3) (tờ 04)",
+   "nguon_doi_chieu": [
+    "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (OSM)",
+    "ban_do_da_lat/1963/du_lieu/map_layers_1963.json (diem 62 Ngã tư Ba Đình)"
+   ],
+   "ghi_chu": "chỉ dựa vị trí"
+  },
+  {
+   "so": "36",
+   "ten_1947": "Rue Cunhac",
+   "ten_nay": "Bà Triệu",
+   "do_chac": "vừa",
+   "vi_tri_tren_ban_do": "số 36 in hai chỗ trên đường cạnh 'Mairie', 'Voirie' (tờ 06)",
+   "nguon_doi_chieu": [
+    "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (OSM)",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (số 64 Phố Bà Triệu)"
+   ],
+   "ghi_chu": "chỉ dựa vị trí"
+  },
+  {
+   "so": "16",
+   "ten_1947": "Route de Dankia",
+   "ten_nay": "Đinh Tiên Hoàng (bờ tây hồ) → Nguyễn Công Trứ → đoạn bắc Xô Viết Nghệ Tĩnh",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 16 in dọc một trục: bờ tây bắc hồ lớn (Đinh Tiên Hoàng nay), qua ngã 16ᵇ, đường Nguyễn Công Trứ qua Ấp Hà Đông, rồi Xô Viết Nghệ Tĩnh qua Ấp Đa Thành tới gần 'Le Pin Thouard' (tờ 04, 01, 03)",
+   "nguon_doi_chieu": [
+    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Xô Viết Nghệ Tĩnh — chưa chắc)",
+    "data/chuyen/nguyen-cong-tru.json"
+   ]
+  },
+  {
+   "so": "32",
+   "ten_1947": "Rue du Résident Darles",
+   "ten_nay": "Triệu Việt Vương",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 32 in hai chỗ: đường vòng lên 'Villa Impériale' và xuống qua Bois d'Amour (tờ 06)",
+   "nguon_doi_chieu": [
+    "data/chuyen/trieu-viet-vuong.json",
+    "docs/research/tu_lieu_xua/tvld_tuoitre_2017_chuyen_da_lat.json (đường Darles nay Triệu Việt Vương)"
+   ]
+  },
+  {
+   "so": "20",
+   "ten_1947": "Rue Đồng Khánh",
+   "ten_nay": "Nguyễn Chí Thanh",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 20 trên đường từ khu chợ xuống đập, dưới 'Cinéma' (tờ 04)",
+   "nguon_doi_chieu": [
+    "data/chuyen/pho-ca-phe.json (Đồng Khánh, Thành Thái — tên cũ đường Nguyễn Chí Thanh)"
+   ]
+  },
+  {
+   "so": "43",
+   "ten_1947": "Avenue Paul Doumer",
+   "ten_nay": "Trần Hưng Đạo",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 43 in nhiều chỗ trên trục từ 'Trésor' qua 'Villa du Gouverneur de Cochinchine' lên 'Résidence du Haut-Commissaire', và đoạn phía đông Gare (tờ 05, 06, 07)",
+   "nguon_doi_chieu": [
+    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Trần Hưng Đạo: lúc đầu mang tên Paul Doumer)",
+    "data/chuyen/tran-hung-dao.json"
+   ]
+  },
+  {
+   "so": "14",
+   "ten_1947": "Rue de France",
+   "ten_nay": "Lý Tự Trọng",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 14 in hai chỗ trên đường vòng quanh đồi 'Résidence de l'Administrateur-Maire' (1525,6) (tờ 04)",
+   "nguon_doi_chieu": [
+    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Lý Tự Trọng: thời Pháp Rue de France)"
+   ]
+  },
+  {
+   "so": "9",
+   "ten_1947": "Rue du Maréchal Foch",
+   "ten_nay": "3 Tháng 2",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 9 trên đường từ chợ (Marché) xuống ngã Ba Toa, phía nam Hôpital Européen (tờ 04)",
+   "nguon_doi_chieu": [
+    "data/chuyen/tran-phu.json (ghi chú: Maréchal Foch là đường 3 Tháng 2 — Địa chí Đà Lạt, Thanh Niên)"
+   ]
+  },
+  {
+   "so": "39",
+   "ten_1947": "Rue Gia Long",
+   "ten_nay": "Lê Đại Hành",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 39 in bốn chỗ: dưới 'Prison', cạnh 'Cinéma', đầu đập 'Barrage' và cạnh 'Banque Indᵉ' (tờ 04, 06) — cả trục từ khu chợ qua đập lên Bưu điện",
+   "nguon_doi_chieu": [
+    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Lê Đại Hành: thời Pháp mang tên vua Gia Long)",
+    "docs/research/chuyen_pho/le-dai-hanh.json"
+   ]
+  },
+  {
+   "so": "30",
+   "ten_1947": "Rue des Glaïeuls",
+   "ten_nay": "Nguyễn Viết Xuân",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 30 trên đường vòng phía đông bắc Institut Pasteur (tờ 06)",
+   "nguon_doi_chieu": [
+    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Nguyễn Viết Xuân: thời Pháp Rue des Glaïeuls)"
+   ]
+  },
+  {
+   "so": "48",
+   "ten_1947": "Rue de la Gare",
+   "ten_nay": "Nguyễn Trãi",
+   "do_chac": "vừa",
+   "vi_tri_tren_ban_do": "số 48 trên đường ngắn từ chân dốc Yersin vào 'Gare' (tờ 05)",
+   "nguon_doi_chieu": [
+    "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (OSM)",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (số 87 Phố Nguyễn Trãi)"
+   ],
+   "ghi_chu": "chỉ dựa vị trí; tên hợp nghĩa (đường vào ga)"
+  },
+  {
+   "so": "49",
+   "ten_1947": "Rue Léon Garnier",
+   "ten_nay": "Phạm Hồng Thái",
+   "do_chac": "vừa",
+   "vi_tri_tren_ban_do": "số 49 in hai chỗ trên đường song song phía nam đường sắt, từ chân dốc Gare đi về phía đông (tờ 05)",
+   "nguon_doi_chieu": [
+    "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (OSM)",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (số 89 Phố Phạm Hồng Thái)"
+   ],
+   "ghi_chu": "chỉ dựa vị trí"
+  },
+  {
+   "so": "46b",
+   "ten_1947": "Place du Général De Gaulle",
+   "ten_nay": "Công trường Diên Hồng (trước khách sạn Palace, bên hồ)",
+   "do_chac": "vừa",
+   "vi_tri_tren_ban_do": "số 46ᵇ ở khoảng trống giữa 'Cercle' và 'Hôtel du Lang Bian' (tờ 06)",
+   "nguon_doi_chieu": [
+    "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (OSM)",
+    "ban_do_da_lat/1963/du_lieu/map_layers_1963.json (diem 2 Công trường Diên Hồng, cách ~15 m)"
+   ],
+   "ghi_chu": "chỉ dựa vị trí"
+  },
+  {
+   "so": "50",
+   "ten_1947": "Avenue Graffeuil",
+   "ten_nay": "Hùng Vương",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 50 in ba chỗ trên trục đi Trại Mát, từ 1509,3 qua ngã 1523,2 tới 1514,9 (tờ 05)",
+   "nguon_doi_chieu": [
+    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Hùng Vương: lúc đầu mang tên Graffeuil)"
+   ],
+   "ghi_chu": "trước đây đọc nhầm số 53"
+  },
+  {
+   "so": "56",
+   "ten_1947": "Rue du Lieutenant Hà Văn Kỳ",
+   "ten_nay": "Ký Con",
+   "do_chac": "vừa",
+   "vi_tri_tren_ban_do": "số 56 trên đoạn ngắn bắc – nam cắt vòng đồi 1514 (tờ 05)",
+   "nguon_doi_chieu": [
+    "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (OSM)",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (số 35 Đường Ký Con)"
+   ],
+   "ghi_chu": "chỉ dựa vị trí"
+  },
+  {
+   "so": "5",
+   "ten_1947": "Rue de l'Hôpital",
+   "ten_nay": "Hải Thượng (và khúc đầu Phạm Ngọc Thạch phía bắc nhà thương)",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 5 in bốn chỗ: ba chỗ dọc Hải Thượng (phía tây Hôpital Européen, xuống tới ngã Ba Toa) và một chỗ trên khúc đường ngay bắc chữ 'Hôpital Indochinois' (Phạm Ngọc Thạch nay) (tờ 04)",
+   "nguon_doi_chieu": [
+    "docs/research/pho_domaine-de-marie.md (bảng: Hôpital → Hải Thượng, Báo Lâm Đồng 2013, 1 nguồn)"
+   ]
+  },
+  {
+   "so": "22",
+   "ten_1947": "Carrefour de l'Hôpital",
+   "ten_nay": "ngã đường 3 Tháng 2 – Nguyễn Văn Cừ – Lê Quý Đôn (Ba Toa)",
+   "do_chac": "vừa",
+   "vi_tri_tren_ban_do": "số 22 ở ngã đường cuối Hải Thượng, cạnh 'Abattoir' (tờ 04)",
+   "nguon_doi_chieu": [
+    "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (OSM)"
+   ],
+   "ghi_chu": "chỉ dựa vị trí"
+  },
+  {
+   "so": "2",
+   "ten_1947": "Rue des Jardins",
+   "ten_nay": "đoạn nam Xô Viết Nghệ Tĩnh (từ Phan Đình Phùng lên tới ngã ba Nguyễn Công Trứ)",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 2 trên đường từ đầu Phan Đình Phùng lên Ấp Hà Đông, ngay dưới ngã ba rẽ vào Ấp Hà Đông (tờ 04, cũng thấy ở tờ 01)",
+   "nguon_doi_chieu": [
+    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Xô Viết Nghệ Tĩnh: hai đoạn Rue des Jardins và Route de Dankia — chưa chắc)",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (số 43 Đường Nguyễn Hoàng → Xô Viết Nghệ Tĩnh)"
+   ]
+  },
+  {
+   "so": "16b",
+   "ten_1947": "Carrefour Joffre",
+   "ten_nay": "ngã năm Phù Đổng Thiên Vương – Đinh Tiên Hoàng – Nguyễn Công Trứ – Trần Nhân Tông (dưới đồi Đại học Đà Lạt)",
+   "do_chac": "vừa",
+   "vi_tri_tren_ban_do": "số 16ᵇ ở ngã đường cạnh 'Transf. Elect.' (đồi 1496,5), dưới Camp Robert (tờ 04, tờ 01)",
+   "nguon_doi_chieu": [
+    "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (OSM)"
+   ],
+   "ghi_chu": "chỉ dựa vị trí"
+  },
+  {
+   "so": "24",
+   "ten_1947": "Rue Khải Định",
+   "ten_nay": "Nguyễn Văn Cừ",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 24 trên đường từ ngã 22 đi về phía nam, cạnh 'Cᵗᵉ Électrique' (tờ 04)",
+   "nguon_doi_chieu": [
+    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Nguyễn Văn Cừ: thời Pháp mang tên vua Khải Định)",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (số 67 Phố Cường Để → Nguyễn Văn Cừ)"
+   ]
+  },
+  {
+   "so": "18",
+   "ten_1947": "Rue de l'Aviateur Lacaze",
+   "ten_nay": "Nguyễn Thái Học cũ = đoạn Trần Quốc Toản bờ tây hồ, từ đập (Cầu Ông Đạo) tới ngã Bùi Thị Xuân",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 18 trên đường men bờ tây hồ lớn, giữa 'Cercle Annamite' và 'Garde Indochinoise' (tờ 04)",
+   "nguon_doi_chieu": [
+    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Nguyễn Thái Học: lúc đầu mang tên phi công Lacaze)",
+    "data/chuyen/ho-xuan-huong.json (bảng giá đất: 'Trần Quốc Toản (Nguyễn Thái Học cũ) – Phường 1'; Bùi Thị Xuân bắt đầu 'từ Nguyễn Thái Học (phía hồ Xuân Hương)')"
+   ]
+  },
+  {
+   "so": "17",
+   "ten_1947": "Boulevard Lamartine",
+   "ten_nay": "đường ven hồ Xuân Hương bờ tây bắc, bắc và đông (nay đều mang tên Trần Quốc Toản)",
+   "do_chac": "vừa",
+   "vi_tri_tren_ban_do": "số 17 in bốn chỗ trên đường men hồ lớn: bờ tây bắc dưới 'Travaux Publics', đầu bắc hồ cạnh 'Golf', bờ đông dưới Lycée Yersin (tờ 04, 05)",
+   "nguon_doi_chieu": [
+    "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (OSM)",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (Đại lộ Trần Quốc Toản, Đường Bà Huyện Thanh Quan → Trần Quốc Toản)"
+   ],
+   "ghi_chu": "chỉ dựa vị trí"
+  },
+  {
+   "so": "35",
+   "ten_1947": "Rue L'Helgouach",
+   "ten_nay": "Đoàn Thị Điểm",
+   "do_chac": "vừa",
+   "vi_tri_tren_ban_do": "số 35 trên đường từ Trần Phú (đầu tây) lên phía bắc, phía tây 'Mairie' (tờ 06)",
+   "nguon_doi_chieu": [
+    "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (OSM)",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (số 70 Phố Đoàn Thị Điểm)"
+   ],
+   "ghi_chu": "chỉ dựa vị trí; bảng in 'L'Helgouach', sách Bon 1930 viết L'HELGOUALC'H (Résident-maire)"
+  },
+  {
+   "so": "8",
+   "ten_1947": "Route de Lò Gạch",
+   "ten_nay": "Hoàng Diệu (và đoạn Lê Lai nối tiếp phía tây)",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 8 in bốn chỗ trên đường men bờ bắc suối Cam Ly, từ Ba Toa ngược lên phía thác (tờ 04)",
+   "nguon_doi_chieu": [
+    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Đường Hoàng Diệu: tên cũ đường Lò Gạch)",
+    "data/chuyen/hoang-dieu.json"
+   ],
+   "ghi_chu": "trước đây đọc nhầm số 6"
+  },
+  {
+   "so": "40",
+   "ten_1947": "Avenue du Gouverneur Général Long",
+   "ten_nay": "Hồ Tùng Mậu (nhánh từ Trần Phú cạnh Bưu điện lên Palace)",
+   "do_chac": "vừa",
+   "vi_tri_tren_ban_do": "số 40 trên đường từ 'Banque Indᵉ' vòng lên phía tây 'Hôtel du Lang Bian' (tờ 06)",
+   "nguon_doi_chieu": [
+    "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (OSM)",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (Đại lộ Nguyễn Trường Tộ → Hồ Tùng Mậu)"
+   ],
+   "ghi_chu": "chỉ dựa vị trí"
+  },
+  {
+   "so": "23",
+   "ten_1947": "Rue du Duc de Long Mỹ",
+   "ten_nay": "Thủ Khoa Huân",
+   "do_chac": "vừa",
+   "vi_tri_tren_ban_do": "số 23 trên đường phía tây đồi 'École', trên 'Pagodon' (tờ 04)",
+   "nguon_doi_chieu": [
+    "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (OSM)",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (số 95 Phố Thủ Khoa Huân)"
+   ],
+   "ghi_chu": "chỉ dựa vị trí. Không phải đường nhánh 'Long Mỹ Quận công' lên lăng gần thác Cam Ly (OSM nay) — đó là đường khác, xa 1,5 km"
+  },
+  {
+   "so": "55",
+   "ten_1947": "Rue Louat de Bort",
+   "ten_nay": "Cô Giang (vòng ngoài đồi 1514)",
+   "do_chac": "vừa",
+   "vi_tri_tren_ban_do": "số 55 trên đường vòng ngoài quanh đỉnh đồi 1514, phía đông bắc Gare (tờ 05)",
+   "nguon_doi_chieu": [
+    "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (OSM)",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (số 25 Đường Cô Giang)"
+   ],
+   "ghi_chu": "chỉ dựa vị trí. Vòng trong của đồi có một số đọc ra '58' (không có trong bảng — bảng còn mấy dòng chấm bỏ trống) hoặc 55 in mờ"
+  },
+  {
+   "so": "19",
+   "ten_1947": "Rue de la Milice",
+   "ten_nay": "Lê Thị Hồng Gấm",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 19 trên đường dốc từ chợ xuống hồ, ngay trên 'Garde Indochinoise' (tờ 04)",
+   "nguon_doi_chieu": [
+    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Lê Thị Hồng Gấm: lúc đầu Rue de la Milice)"
+   ]
+  },
+  {
+   "so": "4b",
+   "ten_1947": "Rue Fernand Millet",
+   "ten_nay": "Dã Tượng",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 4ᵇ ở đầu bắc Cité Bellevue, trên đường Dã Tượng nay (tờ 04)",
+   "nguon_doi_chieu": [
+    "docs/research/tu_lieu_xua/ec_cu_xa_bellevue_belles_vues_1937_1954.json (Fernand Millet → Dã Tượng)"
+   ],
+   "ghi_chu": "trước đây đọc nhầm là 9bis"
+  },
+  {
+   "so": "11",
+   "ten_1947": "Rue Minh Mạng",
+   "ten_nay": "Trương Công Định",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 11 trên đường từ Théâtre xuống chợ, phía tây chữ 'Marché' (tờ 04)",
+   "nguon_doi_chieu": [
+    "docs/research/chuyen_pho/nha-tho-tin-lanh-da-lat.json (đường Minh Mạng, nay Trương Công Định)",
+    "docs/research/tu_lieu_1945_1999/vnexpress_dominis_1961.json"
+   ]
+  },
+  {
+   "so": "41",
+   "ten_1947": "Rue des Missions",
+   "ten_nay": "Nhà Chung",
+   "do_chac": "vừa",
+   "vi_tri_tren_ban_do": "số 41 trên đường ngắn ngay đông 'Église', phía tây 'Hôtel du Parc' (tờ 06)",
+   "nguon_doi_chieu": [
+    "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (OSM)",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (số 88 Phố Nhà Chung)"
+   ],
+   "ghi_chu": "chỉ dựa vị trí; tên 'Nhà Chung' (nhà của hội truyền giáo) hợp nghĩa 'Missions' nhưng chưa có nguồn nối thẳng"
+  },
+  {
+   "so": "26",
+   "ten_1947": "Avenue Jean O'Neill",
+   "ten_nay": "Hoàng Văn Thụ",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 26 in hai chỗ: chân dốc bên suối Cam Ly dưới 'Cᵗᵉ Électrique' (tờ 04) và đầu tây Trần Phú ngay đông Petit Lycée (tờ 06)",
+   "nguon_doi_chieu": [
+    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Hoàng Văn Thụ: thời Pháp mang tên Jean O'Neill)"
+   ]
+  },
+  {
+   "so": "45",
+   "ten_1947": "Rue Pagès",
+   "ten_nay": "Đống Đa (đường lên đồi Robin)",
+   "do_chac": "vừa",
+   "vi_tri_tren_ban_do": "số 45 in ba chỗ trên đường vòng quanh đồi 1523,8 và lên 'Pic Robin' (tờ 06, 07)",
+   "nguon_doi_chieu": [
+    "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (OSM)",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (Đường Đống Đa → Tô Hiến Thành, Phố Tô Hiến Thành → Đống Đa: hai tên đổi chéo, cần soát)"
+   ],
+   "ghi_chu": "chỉ dựa vị trí"
+  },
+  {
+   "so": "46",
+   "ten_1947": "Avenue Pierre Pasquier",
+   "ten_nay": "Hồ Tùng Mậu (nhánh từ trước Palace đi qua Hôtel du Lac về phía Trần Hưng Đạo)",
+   "do_chac": "vừa",
+   "vi_tri_tren_ban_do": "số 46 trên đường ngay bắc 'Hôtel du Lac' (tờ 06, 07)",
+   "nguon_doi_chieu": [
+    "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (OSM)"
+   ],
+   "ghi_chu": "chỉ dựa vị trí; kho có lời cựu thị trưởng Darles: 'avenue des Lacs' đổi thành Pierre-Pasquier (1934)"
+  },
+  {
+   "so": "1",
+   "ten_1947": "Rue Pasteur",
+   "ten_nay": "Hai Bà Trưng",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 1 in hai chỗ trên trục Hai Bà Trưng nay: đoạn chạy dọc phía đông Hôpital Indochinois và đoạn dưới Hôpital Européen xuống gần ngã Ba Toa (tờ 04)",
+   "nguon_doi_chieu": [
+    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Đường Hai Bà Trưng: 'Thời Pháp mang tên Pasteur')",
+    "data/chuyen/hai-ba-trung.json (ten_cu Pasteur)"
+   ]
+  },
+  {
+   "so": "21",
+   "ten_1947": "Rue Pétrus Ký",
+   "ten_nay": "Nam Kỳ Khởi Nghĩa (và đoạn Phan Như Thạch quanh đồi 1504,9)",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 21 in hai chỗ quanh đồi 'École' (1504,9) phía nam chợ (tờ 04)",
+   "nguon_doi_chieu": [
+    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Nam Kỳ Khởi Nghĩa: lúc đầu mang tên Pétrus Ký)"
+   ]
+  },
+  {
+   "so": "44",
+   "ten_1947": "Rue de Prenn",
+   "ten_nay": "3 Tháng 4 (đoạn đầu, từ ngã ba Trần Hưng Đạo đi Xuân An)",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 44 ở đầu đường đi xuống Xuân An – Tân Lạc, ngay dưới ngã ba Paul Doumer (tờ 06, 07)",
+   "nguon_doi_chieu": [
+    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Ba Tháng Tư: thuở đầu là một phần đường Prenn)",
+    "docs/research/chuyen_pho/ba-thang-tu.json"
+   ]
   },
   {
    "so": "54",
    "ten_1947": "Avenue du Gouverneur Général Robin",
-   "ten_nay": "Quang Trung (và Phan Chu Trinh?)",
+   "ten_nay": "Quang Trung",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 54 in ba chỗ trên Quang Trung nay: cạnh Gare và hai chỗ quanh đồi 1514 (tờ 04, 05)",
    "nguon_doi_chieu": [
     "docs/research/chuyen_pho/quang-trung.json (bảng tên đường trước 1953: René Robin – Quang Trung và Phan Chu Trinh)"
+   ],
+   "ghi_chu": "bản đồ chỉ có số 54 trên Quang Trung; chưa thấy trên Phan Chu Trinh"
+  },
+  {
+   "so": "27",
+   "ten_1947": "Route de Robinson",
+   "ten_nay": "Huyền Trân Công Chúa (đoạn qua Couvent des Oiseaux)",
+   "do_chac": "vừa",
+   "vi_tri_tren_ban_do": "số 27 trên đường chạy qua sát 'Couvent des Oiseaux', phía tây Petit Lycée (tờ 06)",
+   "nguon_doi_chieu": [
+    "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (OSM)"
+   ],
+   "ghi_chu": "chỉ dựa vị trí; bảng in rõ 'Route de Robinson'"
+  },
+  {
+   "so": "31",
+   "ten_1947": "Avenue Roume",
+   "ten_nay": "Lê Hồng Phong",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 31 in ba chỗ: cạnh Institut Pasteur, đầu nam (1525,5) và dưới 'Villa du Gouverneur de l'Annam' (tờ 06)",
+   "nguon_doi_chieu": [
+    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Lê Hồng Phong: lúc đầu mang tên Toàn quyền Roume — chưa chắc); bản đồ 1963 số 9 Đại lộ Pasteur → Lê Hồng Phong"
    ]
   },
   {
-   "so": "55",
-   "ten_1947": "Rue du Lieutenant Babey",
-   "ten_nay": "Nguyễn Du",
+   "so": "29",
+   "ten_1947": "Rue des Roses",
+   "ten_nay": "Huỳnh Thúc Kháng",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 29 trên đường song song phía nam Trần Phú, dưới 'Tribunal – Temple' (tờ 06)",
    "nguon_doi_chieu": [
-    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Nguyễn Du: lúc đầu mang tên trung úy Babey)"
-   ],
-   "ghi_chu": "bản đồ in nhỏ đọc như 'Bobey'"
+    "docs/research/chuyen_pho/huynh-thuc-khang.json (Rue des Roses, nay Huỳnh Thúc Kháng)"
+   ]
   },
   {
-   "so": "55 (?)",
-   "ten_1947": "Rue Louat de Bort (?)",
-   "ten_nay": null,
-   "nguon_doi_chieu": null,
-   "ghi_chu": "đọc mờ, chưa chắc tên"
+   "so": "51",
+   "ten_1947": "Rue des Saïgonnais",
+   "ten_nay": "Yên Thế (có thể là Hoàng Hoa Thám — hai đường sát nhau ở đó)",
+   "do_chac": "vừa",
+   "vi_tri_tren_ban_do": "số 51 ngay nam ngã 1523,2, trên đường rẽ xuống phía nam (tờ 05)",
+   "nguon_doi_chieu": [
+    "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (OSM)",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (số 13 Đại lộ Tả Quân Duyệt → Yên Thế)"
+   ],
+   "ghi_chu": "chỉ dựa vị trí; số nằm sát ngã ba nên chưa chắc đường nào"
+  },
+  {
+   "so": "39b",
+   "ten_1947": "Place Saint-Nicolas",
+   "ten_nay": "khoảng trước Bưu điện, ngã Lê Đại Hành – Trần Phú (bản đồ 1963 ghi Công trường Cộng Hòa gần đó)",
+   "do_chac": "vừa",
+   "vi_tri_tren_ban_do": "số 39ᵇ ngay bên chữ 'PTT', đối diện 'Église' (tờ 06)",
+   "nguon_doi_chieu": [
+    "ban_do_da_lat/1963/du_lieu/map_layers_1963.json (diem 1 Công trường Cộng Hòa, cách ~40 m)"
+   ],
+   "ghi_chu": "chỉ dựa vị trí; Saint-Nicolas là tên thánh bổn mạng nhà thờ Con Gà"
+  },
+  {
+   "so": "47",
+   "ten_1947": "Avenue Albert Sarraut",
+   "ten_nay": "Yersin (và đoạn Trần Quốc Toản bờ nam hồ từ Cercle tới chân dốc Yersin)",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 47 in nhiều chỗ: bờ nam hồ cạnh 'Cercle', chân dốc dưới Sᵗᵉ Géographique, và trên dốc qua Lycée Yersin (tờ 04, 05)",
+   "nguon_doi_chieu": [
+    "docs/research/tu_lieu_xua/duong_pho_da_lat_lamdong.json (Đường Yersin: lúc đầu đoạn … mang tên Albert Sarraut)",
+    "data/chuyen/yersin.json"
+   ]
   },
   {
    "so": "57",
-   "ten_1947": "Rue du Commandant Schertzer (?)",
-   "ten_nay": null,
-   "nguon_doi_chieu": null,
-   "ghi_chu": "đọc mờ, chưa chắc tên"
+   "ten_1947": "Rue du Commandant Schertzer",
+   "ten_nay": "Tương Phố",
+   "do_chac": "vừa",
+   "vi_tri_tren_ban_do": "số 57 trên đường chạy ngang phía đông đỉnh đồi 1514 (tờ 05)",
+   "nguon_doi_chieu": [
+    "ban_do_da_lat/hien_nay/du_lieu/map_layers_now.json (OSM)",
+    "ban_do_da_lat/1963/du_lieu/street_names_1963.json (số 98 Phố Trạng Trình → Tương Phố)"
+   ],
+   "ghi_chu": "chỉ dựa vị trí"
   },
   {
-   "so": "58",
-   "ten_1947": "Rue du Lieutenant Hà Văn Kỳ (?)",
-   "ten_nay": null,
-   "nguon_doi_chieu": null,
-   "ghi_chu": "đọc mờ"
+   "so": "15",
+   "ten_1947": "Route du Capitaine Thouard",
+   "ten_nay": "Bùi Thị Xuân",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 15 in hai chỗ: dưới 'Station de T.S.F.' và phía đông đồi Résidence, trên trục từ hồ lên phía bắc (tờ 04)",
+   "nguon_doi_chieu": [
+    "data/chuyen/bui-thi-xuan.json (ten_cu Thouard)"
+   ]
+  },
+  {
+   "so": "13",
+   "ten_1947": "Rue Van Vollenhoven",
+   "ten_nay": "Phan Bội Châu",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 13 trên đường từ chợ đi về phía đông bắc, giữa 'Marché' và 'Eaux et Forêts' (tờ 04)",
+   "nguon_doi_chieu": [
+    "data/chuyen/phan-boi-chau.json (ten_cu Van Vollenhoven — 1 nguồn blog)"
+   ],
+   "ghi_chu": "vị trí trên bản đồ xác nhận nguồn blog (trước chỉ 1 nguồn)"
+  },
+  {
+   "so": "34",
+   "ten_1947": "Avenue du Docteur Yersin",
+   "ten_nay": "Trần Phú",
+   "do_chac": "cao",
+   "vi_tri_tren_ban_do": "số 34 in bốn chỗ dọc trục Trần Phú nay, từ 'Temple' qua 'Gendarmerie', 'PTT' tới 'Trésor' (tờ 06)",
+   "nguon_doi_chieu": [
+    "data/chuyen/tran-phu.json (ten_cu Yersin — đại lộ Yersin)"
+   ]
   }
  ]
 }

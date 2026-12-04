@@ -25,7 +25,7 @@ Cập nhật: 02/12/2026. ☑ xong · ◐ đang làm · ☐ chưa.
 - ☑ Bộ Hablutzel 1963 (CC BY 2.0): 04/12 thêm 3 tấm ruộng rau (lấy từ bài Saigoneer 26424 đăng lại) vào chuyện nghề trồng rau. 2 tấm toàn cảnh + 1 nhà không có trong bài Saigoneer, Flickr chặn tải → bỏ qua
 - ☑ Đà Lạt 2000–2009: 128 dữ kiện (`tu_lieu_2000_2009/`), 12 chuyện `thoi2000-*` lên bản đồ 03/12. Năm 2000 còn trống
 - ☑ 31 nhiếp ảnh gia nước ngoài (`anh_pho/nhiep_anh_gia_nuoc_ngoai.json`): A 4 · B 14 (xin phép được) · C 13 (chỉ link)
-- ◐ Tư liệu riêng KHÔNG công khai (anh Kha 03/12 "làm"): Drive `Tu_lieu_rieng_Da_Lat` (chỉ anh xem); ☑ 04/12: 14 ảnh Doi Kuro lẻ + 9 tệp nén (phan01–09, 252 ảnh / 17 bộ, kèm DANH_SACH_ANH.csv, _xem_nhanh/, DOC_TRUOC.txt). Drive từ đây tải tối đa ~7 MB mỗi lần
+- ◐ Tư liệu riêng KHÔNG công khai (anh Kha 03/12 "làm"): Drive `Tu_lieu_rieng_Da_Lat` (chỉ anh xem); ☑ 04/12: 14 ảnh Doi Kuro lẻ + 9 tệp nén (phan01–09, 252 ảnh / 17 bộ, kèm DANH_SACH_ANH.csv, _xem_nhanh/, DOC_TRUOC.txt). Drive từ đây tải tối đa ~7 MB mỗi lần. 04/12 anh Kha chốt: chuyển về NAS (phiên Kho ảnh chép); từ nay ảnh có chủ chỉ ghi vào `anh_pho/anh_co_chu_danh_sach.csv`
 
 ## Điểm hiện tại
 - ☑ Rà 67 điểm tham quan + 66 quán / món lâu năm (`ban_do_da_lat/hien_nay/du_lieu/attractions_now.json`, `food_drink_now.json`) (≥2 nguồn, ngày kiểm, toạ độ OpenStreetMap)

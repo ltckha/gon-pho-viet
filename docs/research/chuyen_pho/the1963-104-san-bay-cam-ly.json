@@ -8,7 +8,7 @@
  "chu_de": "sân bay",
  "tieu_de": "Đường băng giữa sương mù",
  "cau_mo": "Phía tây thành phố, bản đồ năm 1963 ghi Sân Bay Cam Ly. Giờ đường băng cũ thành lối đi của bà con quanh vùng đó.",
- "bai_ke": "Bà con mình ơi, ít ai nghĩ giữa đồi núi Đà Lạt lại có một đường băng máy bay. Mà có thiệt, ở phía tây thành phố, chừng năm cây số từ trung tâm.\n\nTừ năm 1933, báo Pháp đã đưa tin trại Cam Ly đổi một khoảnh cao nguyên đẹp để làm bãi đáp máy bay, khen đó sẽ là bãi đáp tốt nhất vùng Lang Biang. Báo không ghi rõ là bãi nào, nhưng nhiều phần là chỗ này.\n\nĐường băng không dài, chừng một cây số rưỡi. Sương Đà Lạt lại dày. Nghe kể người ta sơn chữ “Cam Ly” thiệt to trên mái tôn nhà sân bay, để người lái máy bay nhìn thấy từ xa giữa sương.\n\nHồi thời bản đồ này, sân bay không phải chỗ bà con ra vô tự do. Một người Đà Lạt cũ kể suốt thời nhỏ chưa từng được bước vô. Nhưng nó gắn với nghề của bà con: một cuốn sách về Đà Lạt viết sân bay Cam Ly còn dùng để chở rau đi bán. Rau từ vườn được cân, đóng thùng, rồi chất lên máy bay.\n\nKhoảng giữa thập niên chín mươi, có những chuyến máy bay cánh quạt chở khách Sài Gòn lên đáp ở đây. Nhưng đường băng ngắn, không nâng cấp được, nên sau đó ngưng hẳn.\n\nGiờ đường băng thành lối đi của bà con quanh vùng, bãi cỏ là chỗ thả bò, thỉnh thoảng có khách ghé chụp hình.\n\nVậy đó bà con. Một đường băng ngắn giữa sương, từng chở rau Đà Lạt bay đi, nay nằm yên dưới chân đồi.",
+ "bai_ke": "Bà con mình ơi, ít ai nghĩ giữa đồi núi Đà Lạt lại có một đường băng máy bay. Mà có thiệt, ở phía tây thành phố, cách trung tâm chừng ba tới năm cây số, mỗi sách ghi một chút.\n\nTừ năm 1933, báo Pháp đã đưa tin trại Cam Ly đổi một khoảnh cao nguyên đẹp để làm bãi đáp máy bay, khen đó sẽ là bãi đáp tốt nhất vùng Lang Biang. Báo không ghi rõ là bãi nào, nhưng nhiều phần là chỗ này.\n\nĐường băng không dài, chưa tới một cây số rưỡi. Sương Đà Lạt lại dày. Nghe kể người ta sơn chữ “Cam Ly” thiệt to trên mái tôn nhà sân bay, để người lái máy bay nhìn thấy từ xa giữa sương.\n\nHồi thời bản đồ này, sân bay không phải chỗ bà con ra vô tự do. Một người Đà Lạt cũ kể suốt thời nhỏ chưa từng được bước vô. Nhưng nó gắn với nghề của bà con: một cuốn sách về Đà Lạt viết sân bay Cam Ly còn dùng để chở rau đi bán. Rau từ vườn được cân, đóng thùng, rồi chất lên máy bay.\n\nKhoảng giữa thập niên chín mươi, có những chuyến máy bay cánh quạt chở khách Sài Gòn lên đáp ở đây. Nhưng đường băng ngắn, không nâng cấp được, nên sau đó ngưng hẳn.\n\nGiờ đường băng thành lối đi của bà con quanh vùng, bãi cỏ là chỗ thả bò, thỉnh thoảng có khách ghé chụp hình.\n\nVậy đó bà con. Một đường băng ngắn giữa sương, từng chở rau Đà Lạt bay đi, nay nằm yên dưới chân đồi.",
  "nguon_du_kien": [
   {
    "du_kien": "La Dépêche d'Indochine 12/12/1933: trại Cam Ly đổi khu cao nguyên đẹp trong đất của mình lấy đất khác để làm \"le meilleur terrain d'atterrissage du Langbian\"; việc đây là sân bay Cam Ly là suy ra → bài nói \"nhiều phần là chỗ này\"",
@@ -23,6 +23,14 @@
     "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=17"
    ],
    "do_chac": "cao"
+  },
+  {
+   "du_kien": "Khoảng cách lệch: Nguyễn Hữu Tranh (Xưa & Nay 2003) ghi sân bay Cam Ly cách 3 km phía tây; Võ Lê Hồng (1992) ghi 5 km → kể \"chừng ba tới năm cây số\" (soát 04/12/2026). Đường thẳng từ Chợ Đà Lạt tới điểm OSM ~3 km",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat-nam-1953_219",
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=17"
+   ],
+   "do_chac": "vừa"
   },
   {
    "du_kien": "Rau được cân, đóng thùng, chất lên máy bay; mái tôn sơn chữ \"Cam Ly\" để phi công thấy từ xa; tác giả chưa từng vào phi trường (hồi ức một blog → \"nghe kể\")",

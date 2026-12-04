@@ -230,11 +230,6 @@
     "chua_chac": false
    },
    {
-    "dong": "Người ta kể Trịnh Công Sơn gặp nữ sinh Lệ Mai – sau là Khánh Ly – ở quán Tùng, khoảng 1964.",
-    "nguon": "https://baolamdong.vn/ly-ca-phe-da-lat-281271.html",
-    "chua_chac": true
-   },
-   {
     "dong": "Quán Tùng mở đầu tiên trên đường Thành Thái, dời ra ki-ốt chợ cũ rồi về số 6 Khu Hòa Bình.",
     "nguon": "https://mytour.vn/vi/blog/bai-viet/hoi-uc-ve-thanh-pho-hoa-gui-den-tung-da-lat.html",
     "chua_chac": false
@@ -272,6 +267,12 @@
     "nguon": "https://nguoidothi.net.vn/khu-hoa-binh-mot-khong-gian-lich-su-nhan-van-dac-thu-da-lat-17913.html",
     "chua_chac": true,
     "ly_do_bo": "Soát 04/12/2026: chính trị (trưng cầu dân ý truất phế Bảo Đại)"
+   },
+   {
+    "dong": "Người ta kể Trịnh Công Sơn gặp nữ sinh Lệ Mai – sau là Khánh Ly – ở quán Tùng, khoảng 1964.",
+    "nguon": "https://baolamdong.vn/ly-ca-phe-da-lat-281271.html",
+    "chua_chac": true,
+    "ly_do_bo": "anh Kha 04/12: bỏ (đời tư người còn sống / chính trị / quân sự)"
    }
   ]
  },
@@ -343,7 +344,8 @@
     "link": "https://thanhnien.vn/da-lat-chuyen-khu-hoa-binh-tu-cho-cay-xua-den-rap-hoa-binh-nay-185839710.htm",
     "vi_sao": "chợ cũ thành rạp thế nào"
    }
-  ]
+  ],
+  "ky_uc_bo": []
  },
  {
   "ten": "Rạp Ngọc Lan, Ngọc Hiệp, Lang Bian",
@@ -415,7 +417,8 @@
     "link": "https://www.muctimsonden.com/2026/11/khu-rap-ngoc-hiep-mot-goc-lat-mot-oi.html",
     "vi_sao": "hồi ức quanh rạp Ngọc Hiệp"
    }
-  ]
+  ],
+  "ky_uc_bo": []
  },
  {
   "ten": "Hồ Xuân Hương (Grand Lac) và Cầu Ông Đạo",
@@ -721,7 +724,8 @@
     "link": "https://www.golfpass.com/courses/22024-dalat-palace-golf-club/",
     "vi_sao": "sân mở 1922, lịch sử sân"
    }
-  ]
+  ],
+  "ky_uc_bo": []
  },
  {
   "ten": "Khách sạn Đà Lạt Palace (Langbian Palace)",
@@ -808,7 +812,8 @@
     "link": "https://en.wikipedia.org/wiki/Dalat_Palace_Hotel",
     "vi_sao": "mốc xây, sửa, đổi tên"
    }
-  ]
+  ],
+  "ky_uc_bo": []
  },
  {
   "ten": "Khách sạn Đà Lạt (Hôtel du Parc)",
@@ -868,7 +873,8 @@
     "link": "https://www.muctimsonden.com/2020/09/uong-yersin-alat-xua.html",
     "vi_sao": "góc Du Parc – bưu điện – thư viện"
    }
-  ]
+  ],
+  "ky_uc_bo": []
  },
  {
   "ten": "Nhà Thờ Lớn (nhà thờ Con Gà)",
@@ -930,7 +936,8 @@
     "link": "https://www.goodreads.com/author_blog_posts/14442452-nguy-n-quang-ch-n-l-t-m-a-noel",
     "vi_sao": "tản văn Noel Đà Lạt"
    }
-  ]
+  ],
+  "ky_uc_bo": []
  },
  {
   "ten": "Ty Bưu Điện Đà Lạt",
@@ -996,7 +1003,8 @@
     "link": "https://www.muctimsonden.com/2020/09/uong-yersin-alat-xua.html",
     "vi_sao": "bưu điện, thư viện trên đường Yersin"
    }
-  ]
+  ],
+  "ky_uc_bo": []
  },
  {
   "ten": "Tòa Thị Chánh Đà Lạt",
@@ -1026,7 +1034,8 @@
     "link": "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
     "vi_sao": "các lần tách, nhập tòa thị chính"
    }
-  ]
+  ],
+  "ky_uc_bo": []
  },
  {
   "ten": "Thư Viện Đà Lạt",
@@ -1181,7 +1190,8 @@
     "link": "https://nguoidothi.net.vn/am-thuc-goc-hoa-o-da-lat-31317.html",
     "vi_sao": "hủ tiếu ông Tàu Cao"
    }
-  ]
+  ],
+  "ky_uc_bo": []
  },
  {
   "ten": "Ga Đà Lạt",
@@ -1276,7 +1286,8 @@
     "link": "https://thuonghieucongluan.com.vn/lam-dong-ky-vong-hoi-sinh-tuyen-duong-sat-rang-cua-thap-cham-da-lat-a304684.html",
     "vi_sao": "giờ tàu, tiếng còi D'ran"
    }
-  ]
+  ],
+  "ky_uc_bo": []
  },
  {
   "ten": "Dưỡng đường Lemoine – Sohier (biệt thự số 1 Yersin)",
@@ -1335,7 +1346,8 @@
     "link": "http://dalatarchi-tranconghoakts.blogspot.com/2015/09/khach-san-cong-oan-villa-lemoine.html",
     "vi_sao": "Kiến trúc, phòng bệnh, lò sưởi, chuyện nhà thương"
    }
-  ]
+  ],
+  "ky_uc_bo": []
  },
  {
   "ten": "Dốc Nhà Làng (đường Nguyễn Biểu)",
@@ -1390,6 +1402,7 @@
     "link": "https://baovanhoa.vn/van-hoa/dua-doc-nha-lang-vao-mien-nghe-thuat-67113.html",
     "vi_sao": "Lời các cụ về tên dốc; tranh tường"
    }
-  ]
+  ],
+  "ky_uc_bo": []
  }
 ]

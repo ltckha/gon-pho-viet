@@ -493,11 +493,6 @@
     "chua_chac": false
    },
    {
-    "dong": "Tháng 4/1958, Ngoại trưởng Trung Hoa Dân Quốc Diệp Công Siêu đến thăm Viện Đại học.",
-    "nguon": "https://commons.wikimedia.org/wiki/File:George_Yeh,_Minister_of_Foreign_Affairs_of_the_Republic_of_China,_visited_Dalat_Catholic_University_01.jpg",
-    "chua_chac": false
-   },
-   {
     "dong": "Tháng 10–11 hằng năm có ngày mở cửa: học sinh lớp 12 ăn bánh mì thịt trên bãi cỏ, nghe giới thiệu phân khoa.",
     "nguon": "https://www.muctimsonden.com/2026/11/mua-phun-lat.html",
     "chua_chac": false
@@ -526,6 +521,14 @@
     "ten": "Trường Đại học Đà Lạt, hành trình 65 năm (Tuổi Trẻ)",
     "link": "https://tuoitre.vn/truong-dai-hoc-da-lat-hanh-trinh-65-nam-thu-nhan-khai-phong-ban-sac-2023111610494645.htm",
     "vi_sao": "Lịch sử trường từ 1957"
+   }
+  ],
+  "ky_uc_bo": [
+   {
+    "dong": "Tháng 4/1958, Ngoại trưởng Trung Hoa Dân Quốc Diệp Công Siêu đến thăm Viện Đại học.",
+    "nguon": "https://commons.wikimedia.org/wiki/File:George_Yeh,_Minister_of_Foreign_Affairs_of_the_Republic_of_China,_visited_Dalat_Catholic_University_01.jpg",
+    "chua_chac": false,
+    "ly_do_bo": "anh Kha 04/12: bỏ (đời tư người còn sống / chính trị / quân sự)"
    }
   ]
  },
@@ -579,28 +582,7 @@
     "mo_ta": "Dãy doanh trại, 1971"
    }
   ],
-  "ky_uc": [
-   {
-    "dong": "Lập ở Huế tháng 12/1948, dời lên Đà Lạt năm 1950 vì khí hậu tốt; cơ sở trên đồi 1515 xây năm 1961.",
-    "nguon": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_V%C3%B5_b%E1%BB%8B_Qu%E1%BB%91c_gia_%C4%90%C3%A0_L%E1%BA%A1t",
-    "chua_chac": false
-   },
-   {
-    "dong": "Châm ngôn trường là 'Tự thắng để chỉ huy'; học viên được gọi là sinh viên sĩ quan.",
-    "nguon": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_V%C3%B5_b%E1%BB%8B_Qu%E1%BB%91c_gia_%C4%90%C3%A0_L%E1%BA%A1t",
-    "chua_chac": false
-   },
-   {
-    "dong": "Năm 1968 hơn 2.500 người dự thi, chỉ khoảng 270 người được nhận.",
-    "nguon": "https://en.wikipedia.org/wiki/Vietnamese_National_Military_Academy",
-    "chua_chac": false
-   },
-   {
-    "dong": "Mỗi năm trường cho xe nhà binh đón học sinh lớp 12 vào tham quan, mời theo nghiệp binh.",
-    "nguon": "https://www.muctimsonden.com/2026/11/mua-phun-lat.html",
-    "chua_chac": false
-   }
-  ],
+  "ky_uc": [],
   "tu_lieu": [
    {
     "loai": "bai_viet",
@@ -627,6 +609,30 @@
     "nguon": "https://en.wikipedia.org/wiki/Vietnamese_National_Military_Academy",
     "chua_chac": false,
     "ly_do_bo": "Soát 04/12/2026: quân sự (rút quân 1975)"
+   },
+   {
+    "dong": "Lập ở Huế tháng 12/1948, dời lên Đà Lạt năm 1950 vì khí hậu tốt; cơ sở trên đồi 1515 xây năm 1961.",
+    "nguon": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_V%C3%B5_b%E1%BB%8B_Qu%E1%BB%91c_gia_%C4%90%C3%A0_L%E1%BA%A1t",
+    "chua_chac": false,
+    "ly_do_bo": "anh Kha 04/12: bỏ (đời tư người còn sống / chính trị / quân sự)"
+   },
+   {
+    "dong": "Châm ngôn trường là 'Tự thắng để chỉ huy'; học viên được gọi là sinh viên sĩ quan.",
+    "nguon": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_V%C3%B5_b%E1%BB%8B_Qu%E1%BB%91c_gia_%C4%90%C3%A0_L%E1%BA%A1t",
+    "chua_chac": false,
+    "ly_do_bo": "anh Kha 04/12: bỏ (đời tư người còn sống / chính trị / quân sự)"
+   },
+   {
+    "dong": "Năm 1968 hơn 2.500 người dự thi, chỉ khoảng 270 người được nhận.",
+    "nguon": "https://en.wikipedia.org/wiki/Vietnamese_National_Military_Academy",
+    "chua_chac": false,
+    "ly_do_bo": "anh Kha 04/12: bỏ (đời tư người còn sống / chính trị / quân sự)"
+   },
+   {
+    "dong": "Mỗi năm trường cho xe nhà binh đón học sinh lớp 12 vào tham quan, mời theo nghiệp binh.",
+    "nguon": "https://www.muctimsonden.com/2026/11/mua-phun-lat.html",
+    "chua_chac": false,
+    "ly_do_bo": "anh Kha 04/12: bỏ (đời tư người còn sống / chính trị / quân sự)"
    }
   ]
  },
@@ -655,23 +661,7 @@
     "chua_chac": true
    }
   ],
-  "ky_uc": [
-   {
-    "dong": "Bản đồ Đà Lạt 1963 ghi 'Trường Đại Học Quân Sự' ở khu đường Chi Lăng, sát Trường Võ bị.",
-    "nguon": "https://commons.wikimedia.org/wiki/File:US_Army_Map_Da_Lat_1963.jpg",
-    "chua_chac": false
-   },
-   {
-    "dong": "Theo cựu sinh viên, khu Chi Lăng từng đặt Trường Chỉ huy Tham mưu; từ 1973 thành cơ sở Trường Chiến tranh Chính trị.",
-    "nguon": "https://vietbao.com/a253664/ky-niem-50-nam-dai-hoc-chien-tranh-chinh-tri-da-lat",
-    "chua_chac": true
-   },
-   {
-    "dong": "Trường Đại học Chiến tranh Chính trị có ở Đà Lạt từ 1966 đến 1975.",
-    "nguon": "https://vi.wikipedia.org/wiki/Danh_s%C3%A1ch_qu%C3%A2n_tr%C6%B0%E1%BB%9Dng_Vi%E1%BB%87t_Nam_C%E1%BB%99ng_h%C3%B2a",
-    "chua_chac": false
-   }
-  ],
+  "ky_uc": [],
   "tu_lieu": [
    {
     "loai": "bai_viet",
@@ -684,6 +674,26 @@
     "ten": "Danh sách quân trường Việt Nam Cộng hòa – Wikipedia",
     "link": "https://vi.wikipedia.org/wiki/Danh_s%C3%A1ch_qu%C3%A2n_tr%C6%B0%E1%BB%9Dng_Vi%E1%BB%87t_Nam_C%E1%BB%99ng_h%C3%B2a",
     "vi_sao": "Năm tồn tại các trường"
+   }
+  ],
+  "ky_uc_bo": [
+   {
+    "dong": "Bản đồ Đà Lạt 1963 ghi 'Trường Đại Học Quân Sự' ở khu đường Chi Lăng, sát Trường Võ bị.",
+    "nguon": "https://commons.wikimedia.org/wiki/File:US_Army_Map_Da_Lat_1963.jpg",
+    "chua_chac": false,
+    "ly_do_bo": "anh Kha 04/12: bỏ (đời tư người còn sống / chính trị / quân sự)"
+   },
+   {
+    "dong": "Theo cựu sinh viên, khu Chi Lăng từng đặt Trường Chỉ huy Tham mưu; từ 1973 thành cơ sở Trường Chiến tranh Chính trị.",
+    "nguon": "https://vietbao.com/a253664/ky-niem-50-nam-dai-hoc-chien-tranh-chinh-tri-da-lat",
+    "chua_chac": true,
+    "ly_do_bo": "anh Kha 04/12: bỏ (đời tư người còn sống / chính trị / quân sự)"
+   },
+   {
+    "dong": "Trường Đại học Chiến tranh Chính trị có ở Đà Lạt từ 1966 đến 1975.",
+    "nguon": "https://vi.wikipedia.org/wiki/Danh_s%C3%A1ch_qu%C3%A2n_tr%C6%B0%E1%BB%9Dng_Vi%E1%BB%87t_Nam_C%E1%BB%99ng_h%C3%B2a",
+    "chua_chac": false,
+    "ly_do_bo": "anh Kha 04/12: bỏ (đời tư người còn sống / chính trị / quân sự)"
    }
   ]
  },
@@ -751,7 +761,8 @@
     "link": "https://en.wikipedia.org/wiki/Domaine_de_Marie",
     "vi_sao": "Mốc năm, nữ tu, mộ bà Decoux"
    }
-  ]
+  ],
+  "ky_uc_bo": []
  },
  {
   "ten": "Tu viện Saint Paul (Nazareth)",
@@ -812,7 +823,8 @@
     "link": "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
     "vi_sao": "Năm khai giảng 1919"
    }
-  ]
+  ],
+  "ky_uc_bo": []
  },
  {
   "ten": "Tu viện Dòng Chúa Cứu Thế",
@@ -863,7 +875,8 @@
     "link": "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
     "vi_sao": "Năm khởi công 1948, xong 1952"
    }
-  ]
+  ],
+  "ky_uc_bo": []
  },
  {
   "ten": "Nhà thờ Tin Lành",
@@ -904,7 +917,8 @@
     "link": "https://www.muctimsonden.com/2021/11/nha-toi-con-doc-nho.html",
     "vi_sao": "Xóm quanh nhà thờ Tin Lành đường Hàm Nghi"
    }
-  ]
+  ],
+  "ky_uc_bo": []
  },
  {
   "ten": "Chùa Linh Sơn",
@@ -956,7 +970,8 @@
     "link": "https://lamdong.gov.vn/sites/book/diachidalat/Phan1/c1-3.htm",
     "vi_sao": "Sách địa chí chính thức, có mục chùa"
    }
-  ]
+  ],
+  "ky_uc_bo": []
  },
  {
   "ten": "Chùa Linh Quang",
@@ -1023,7 +1038,8 @@
     "link": "https://www.muctimsonden.com/2024/06/thanh-nu-oi-em.html",
     "vi_sao": "Ký ức đi chùa Linh Quang ngày rằm với bà ngoại"
    }
-  ]
+  ],
+  "ky_uc_bo": []
  },
  {
   "ten": "Viện Pasteur",
@@ -1064,7 +1080,8 @@
     "link": "https://en.wikipedia.org/wiki/Institut_Pasteur_de_Dalat",
     "vi_sao": "Từ Yersin đến DAVAC"
    }
-  ]
+  ],
+  "ky_uc_bo": []
  },
  {
   "ten": "Trung tâm Nguyên tử lực Việt Nam",
@@ -1126,7 +1143,8 @@
     "link": "https://baonghean.vn/en/quoc-gia-dau-tien-o-dong-nam-a-co-lo-phan-ung-hat-nhan-10293553.html",
     "vi_sao": "Ngày khởi công, Ngô Viết Thụ"
    }
-  ]
+  ],
+  "ky_uc_bo": []
  },
  {
   "ten": "Trường Trí Đức (đường Nhà Chung)",
@@ -1176,6 +1194,7 @@
     "link": "https://www.muctimsonden.com/2025/10/cu-xa-canh-sat-quoc-gia-lat-xua.html",
     "vi_sao": "Tả trường Trí Đức trên đường Nhà Chung, ấp Xuân An"
    }
-  ]
+  ],
+  "ky_uc_bo": []
  }
 ]

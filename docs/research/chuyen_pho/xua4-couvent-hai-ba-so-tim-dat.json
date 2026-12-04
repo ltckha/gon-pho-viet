@@ -1,0 +1,59 @@
+{
+ "slug": "xua4-couvent-hai-ba-so-tim-dat",
+ "ten": "Trường Couvent des Oiseaux",
+ "ten_cu": "Notre-Dame du Langbian (Đức Bà Lâm Viên)",
+ "ten_noi": "Trường Couvent des Oiseaux",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt xưa",
+ "tieu_de": "Hai bà sơ đi tìm chỗ mở trường",
+ "cau_mo": "Trước khi mười hai bà sơ lên Đà Lạt dạy học, có hai bà sơ đi trước, tìm chỗ đặt ngôi trường này.",
+ "bai_ke": "Bà con mình ơi, chuyện mười hai bà sơ tới Đà Lạt mở trường thì nhiều người biết. Mà trước đó, có hai bà đi trước.\n\nĐầu năm 1935, hai tờ báo Pháp cùng đưa tin: dòng nữ tu này gửi hai bà sơ sang bên này, tìm chỗ mở một trường trung học cho con gái, cả người Pháp lẫn người Việt. Hai bà đi coi rồi chọn Đà Lạt.\n\nTrường mở rồi thì đông lắm. Năm học thứ hai, báo ghi số đơn xin học bị từ chối gần bằng số em được nhận. Ít năm sau, báo viết: nhờ có trường này với Lycée Yersin mà học trò ở Đà Lạt tăng gấp đôi.\n\nTrường trên đồi thì phải lo nước. Một nghị định cho trường lấy nước một mạch suối ở phía tây bắc khu đất. Giấy tờ còn ghi phía dưới có một vòi nước công cộng.\n\nMùa hè, trường cho người ở nhờ. Có năm, một cô giáo dẫn mười hai nữ sinh một trường nữ học ở Sài Gòn lên Đà Lạt nghỉ hè. Báo kể các cô ở nhờ trong trường các sơ, tự nấu ăn lấy.\n\nGiữa năm 1942, trường đã có hai trăm bốn chục nữ sinh, có cả lớp Triết, và đang tính mở thêm lớp nữ công gia chánh.\n\nVậy đó bà con. Ngôi trường trên đồi này bắt đầu từ một chuyến đi tìm đất của hai người phụ nữ.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Đầu 1935 dòng Nữ kinh sĩ Thánh Augustin gửi hai nữ tu sang tìm chỗ mở trường trung học cho nữ sinh Pháp và Việt; họ chọn Đà Lạt [L'Avenir du Tonkin 28/1/1935; Le Populaire d'Indochine 22/1/1935]",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=2"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Năm học 1937–38: 100 nữ sinh; số đơn bị từ chối gần bằng số được nhận [L'Avenir du Tonkin 12/10/1937] — một nguồn, bài kể \"báo ghi\"",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=4"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Trường mở 1936, mở rộng 1937; cùng Lycée Yersin làm học trò Đà Lạt tăng gấp đôi [L'Avenir du Tonkin 16/5/1939] — một nguồn, bài kể \"báo viết\"",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=6"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Nghị định 9/8/1937 cho trường lấy nước mạch suối phía tây bắc khu đất; phía dưới có vòi nước công cộng [Bulletin administratif de l'Annam 2/12/1937] — văn bản chính quyền",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=5"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Tháng 8/1937 cô giáo Louise Chauvet đưa 12 nữ sinh trường Nữ học Sài Gòn lên Đà Lạt nghỉ hè, ở nhờ Couvent des Oiseaux, tự nấu ăn [La Vérité (Phnom Penh) 8/10/1937] — một nguồn, bài kể \"báo kể\"",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=3"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Tháng 6/1942 trường có 240 nữ sinh, có lớp Triết; tính mở lớp nữ công gia chánh [La Volonté indochinoise 11/6/1942] — một nguồn",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=10"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.93877,
+ "lon": 108.42229,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false
+}

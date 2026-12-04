@@ -1,0 +1,60 @@
+{
+ "slug": "xua4-dalat-palace-mo-theo-mua",
+ "ten": "Khách sạn Dalat Palace",
+ "ten_cu": "Langbian Palace",
+ "ten_noi": "Khách sạn Dalat Palace",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt xưa",
+ "tieu_de": "Khách sạn chỉ mở nửa năm",
+ "cau_mo": "Bây giờ khách sạn trên đồi này mở cửa quanh năm. Mà hồi mới có, nó chỉ đón khách nửa năm.",
+ "bai_ke": "Bà con mình ơi, khách sạn trên đồi nhìn xuống hồ này bây giờ mở cửa quanh năm. Mà hồi mới có, nó chỉ đón khách nửa năm.\n\nKhách sạn khánh thành vào cuối mùa nghỉ năm 1921. Mở chưa được bao lâu thì phải đóng mấy tháng để sửa. Tới ngày 1 tháng 2 năm 1923, khách sạn mở cửa lại, giao cho ông chủ khách sạn Continental ở Sài Gòn trông coi. Có tờ báo Pháp hồi đó ghi: mỗi năm khách sạn mở từ đầu tháng Giêng tới cuối tháng Sáu. Hết mùa thì đóng.\n\nNửa năm mà đông lắm. Một tờ báo khác kể, mùa năm sau khách lên đông chưa từng thấy, mới đầu tháng Sáu đã hết phòng.\n\nVui nhất là dịp lễ Phục Sinh. Có năm khách sạn làm dạ hội hóa trang, phòng ăn chật cứng người tới ăn tối. Hai tờ báo Sài Gòn cùng đưa tin. Báo còn kể, hoa cẩm chướng cắm trang trí đêm đó mọc ngay trong vườn khách sạn.\n\nKhách sạn có một quán trà nhỏ tên La Potinière, bán trà, bánh ngọt, làm theo kiểu mấy khu nghỉ mát bên Pháp. Cũng năm đó có người viết báo than: cái loa phóng thanh mới gắn ồn quá.\n\nVề sau khách sạn mở dài hơn. Có năm nó lại đóng cửa mấy tháng cuối năm để sửa, khi đó khách sạn Du Parc phía dưới vẫn mở cửa đón khách.\n\nVậy đó bà con. Khách sạn sang nhất phố núi ngày đầu cũng sống theo mùa, như mấy luống cẩm chướng trong vườn của nó.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Khánh thành cuối mùa nghỉ 1921; đóng sửa 1/6–15/11/1922; mở lại 1/2/1923 dưới quyền quản lý chủ khách sạn Continental Sài Gòn [L'Éveil économique de l'Indochine 9/7/1922; Les Annales coloniales 23/3/1923]. Theo kết luận docs/research/soat_nam_lech.md (không dùng 3/1922)",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=6",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=12"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Mỗi năm mở từ 1/1 đến cuối tháng 6 [Les Annales coloniales 23/3/1923] — một nguồn, bài kể \"có tờ báo ghi\"",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=12"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Mùa 1924 đông chưa từng thấy, đầu tháng 6 hết phòng [Les Annales coloniales 17/10/1924] — một nguồn, bài kể \"một tờ báo khác kể\"",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=14"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Lễ Phục Sinh 1928 dạ hội hoá trang, phòng ăn chật; cẩm chướng trang trí mọc trong vườn khách sạn [La Dépêche d'Indochine 10/4/1928; Saïgon républicain 10/4/1928]",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=20"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Quán trà La Potinière (trà, bánh ngọt) kiểu khu nghỉ Deauville; 1928 than loa phóng thanh mới ồn [La Dépêche d'Indochine 16/5/1928] — một nguồn",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=22"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "15/9–15/12/1939 Palace đóng cửa sửa, Du Parc vẫn mở trọn [La Dépêche d'Indochine 19/8/1939] — một nguồn",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf#page=6"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.9376,
+ "lon": 108.4405,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false
+}

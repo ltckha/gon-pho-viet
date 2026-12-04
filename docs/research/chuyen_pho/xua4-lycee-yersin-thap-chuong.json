@@ -1,0 +1,63 @@
+{
+ "slug": "xua4-lycee-yersin-thap-chuong",
+ "ten": "Trường Cao đẳng Đà Lạt",
+ "ten_cu": "Lycée Yersin (Trường Cao đẳng Sư phạm Đà Lạt)",
+ "ten_noi": "Trường Cao đẳng Đà Lạt",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt xưa",
+ "tieu_de": "Ngọn tháp chuông không treo chuông",
+ "cau_mo": "Ngọn tháp cao nhất trên đồi trường gọi là tháp chuông. Mà có báo kể, trên tháp không treo cái chuông nào.",
+ "bai_ke": "Bà con mình ơi, nhìn lên ngôi trường gạch đỏ này, ai cũng thấy ngọn tháp chuông cao vút. Mà ngôi trường không mọc lên một lần. Nó xây từng đợt, hơn chục năm mới thành dáng bây giờ.\n\nĐầu năm 1931, báo Pháp đưa tin: trường trung học lớn của Đà Lạt được giao cho một công ty xây cất, dựng trên khu đất đã chọn từ đầu. Tới tháng Tám năm đó nhà xây xong, mà tường còn ẩm, chưa cho học trò vô ở. Năm học ấy các lớp lớn phải học nhờ bên trường nhỏ.\n\nMười năm sau, giữa năm 1941, báo lại ghi: mấy tòa nhà mới của trường do kiến trúc sư Moncet vẽ sắp xong. Ngọn tháp chuông cũng là của ông Moncet. Kho lưu trữ bên Pháp còn giữ tấm ảnh chụp tòa nhà với gác chuông ít năm sau đó.\n\nTháp cao chừng năm mươi bốn mét. Có một tờ báo đầu những năm 2000 kể chuyện ít ai để ý: tháp gọi là tháp chuông, mà không treo chuông.\n\nTrường có học trò quanh năm, mà mùa hè cũng không bỏ trống. Có một mùa hè, báo kể chừng bốn chục đứa nhỏ nhà ít tiền ở Sài Gòn được đưa lên Đà Lạt nghỉ mát, ở nhờ ngay trong trường.\n\nRồi ngôi trường đổi tên mấy lần. Có thời nó là Trung tâm Giáo dục Hùng Vương, rồi thành trường Cao đẳng Sư phạm, nay là Trường Cao đẳng Đà Lạt.\n\nVậy đó bà con. Một ngọn tháp chuông không có chuông, mà gần trăm năm nay vẫn là cái mốc để người ta nhận ra ngôi trường trên đồi.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Đầu 1931 Grand Lycée giao thầu cho Société française d'entreprises de dragages et de travaux publics, xây trên khu đất chọn từ đầu [La Dépêche d'Indochine 6/2/1931]; 8/1931 nhà xong nhưng tường còn ẩm, lớp lớn học tạm ở Petit Lycée [L'Avenir du Tonkin 6/8/1931]. Chuyện Petit Lycée (petit-lycee.json) cũng ghi các lớp trung học ở nhờ trường nhỏ",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=3",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=4"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Giữa 1941 các toà nhà mới của trường (kiến trúc sư Moncet) sắp xong [La Dépêche d'Indochine 18/6/1941]; tháp chuông do Moncet thiết kế [Nhân Dân]",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=26",
+    "https://nhandan.vn/doc-dao-kien-truc-truong-cao-dang-da-lat-post958014.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Ảnh lưu trữ Pháp (ANOM) chụp Lycée Yersin – toà nhà và gác chuông – năm 1948 [EFEO, triển lãm ảo Đà Lạt phần 3]",
+   "nguon": [
+    "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie3.pdf#page=1"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Tháp chuông cao 54 m [Nhân Dân; Tuổi Trẻ 14/9/2003]; không treo chuông [chỉ Tuổi Trẻ 14/9/2003 — bài kể \"có một tờ báo kể\"]",
+   "nguon": [
+    "https://nhandan.vn/doc-dao-kien-truc-truong-cao-dang-da-lat-post958014.html",
+    "https://tuoitre.vn/dau-an-yersin-1298.htm"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Hè 1937 khoảng 40 trẻ con nhà lính, công chức lương thấp ở Sài Gòn lên Đà Lạt nghỉ hè, ở nhờ Lycée Yersin [L'Avenir du Tonkin 21/7/1937] — một nguồn, bài kể \"báo kể\"",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=15"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Grand Lycée sau thành Trung tâm Giáo dục Hùng Vương, năm 1991 là Cao đẳng Sư phạm [Võ Lê Hồng, Dalat Langbiang 1992, tờ PDF 57; Thanh Niên 13/12/2016 (lời một thầy giáo về hưu)]. Không nêu năm đổi tên vì chỉ lời kể",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=57",
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=theo-dau-xua,-chuyen-cu-nguyen-anh-9-va-cay-piano-xu-hoa-dao_1100"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.9456,
+ "lon": 108.4528,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false
+}

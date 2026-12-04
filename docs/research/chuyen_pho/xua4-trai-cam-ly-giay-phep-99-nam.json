@@ -1,0 +1,61 @@
+{
+ "slug": "xua4-trai-cam-ly-giay-phep-99-nam",
+ "ten": "Trại kiểu mẫu Cam Ly",
+ "ten_cu": "Ferme modèle du Camly (domaine O'Neill)",
+ "ten_noi": "Trại kiểu mẫu Cam Ly",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt xưa",
+ "tieu_de": "Giấy phép chín mươi chín năm",
+ "cau_mo": "Con đập của trại Cam Ly xưa được phép lấy nước suối tới chín mươi chín năm. Mà chưa tới chục năm, nó đã gặp một trận lũ.",
+ "bai_ke": "Bà con mình ơi, trại kiểu mẫu Cam Ly xưa có một con đập chặn suối. Đây là chuyện của con đập ấy, và của khu đất quanh nó.\n\nTháng Tư năm 1924, một nghị định cho ông Jean O'Neill được đắp một con đập đất, lấy nước suối Cam Ly tưới khu đất ông mới được cấp tạm. Giấy phép cho tới chín mươi chín năm. Năm sau đập được xây, ngay dưới thác.\n\nĐập chặn nước thành một cái hồ. Chỉ hơn một năm sau, một ông bác sĩ lên Đà Lạt điều tra bệnh sốt rét có ghi lại: tư nhân vừa đắp một hồ mới, cách phố chừng ba cây số về phía tây, trong khu đất của ông O'Neill. Hồ đó nay là hồ nào thì chưa ai nói chắc.\n\nĐất trại cũng lớn dần. Nhà nước cấp hẳn cho ông năm trăm héc-ta. Mấy năm sau, báo ghi trại đã rộng chừng bảy trăm rưỡi héc-ta. Ông ở trong một căn nhà gỗ, giấy tờ hồi đó gọi là nhà gỗ Cam Ly. Một phần đất trại về sau thành khu vườn của ông Bourgery, chỗ Dinh I bây giờ.\n\nRồi tới mùa mưa bão. Sau trận bão tháng Năm năm 1932, nước lũ phá con đập tưới của trại. Báo kể đồng cỏ không còn tốt như trước. Bò trong trại, trước mỗi ngày cho hai chục lít sữa, nay chỉ còn chừng tám lít.\n\nVậy đó bà con. Giấy phép thì cho chín mươi chín năm, mà chưa tới chục năm, con đập đất trên suối Cam Ly đã thua một trận lũ.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Nghị định 18/4/1924 cho ông Jean O'Neill đắp đập đất lấy nước suối Cam Ly tưới khu đất cấp tạm từ 11/1922, giấy phép 99 năm [Bulletin administratif de l'Annam 1924] — văn bản chính quyền",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=2"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Năm 1925 xây đập trên suối Cam Ly phía dưới khu phố, dưới thác [L'Éveil économique de l'Indochine 10/5/1925]; cuối 1926 bác sĩ Borel ghi \"tư nhân đã đắp một hồ mới cách Đà Lạt chừng 3 km về phía tây (concession O'Neil)\" [Borel, Bull. Soc. Path. Exot. 1927, tr. 428]. Hồ đó nay là hồ nào: chưa chắc",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=5",
+    "https://archive.org/details/bulletin-de-la-societe-de-pathologie-exotique_1927_20_5"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Nghị định 2/12/1925 cấp hẳn 500 ha [Bulletin administratif de l'Annam 12/1925]; năm 1929 báo ghi ~750 ha [La Dépêche d'Indochine 7/10/1929]",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=6",
+    "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=19"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Ông O'Neil ở \"Chalet du Cam-Ly\" (danh sách hội viên Bulletin des Amis du Vieux Huế 1927)",
+   "nguon": [
+    "https://archive.org/download/40BAVH/27B_BAVH.PDF#page=140"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Tháng 3/1931 Toàn quyền thăm \"khu Bourgery, do ông O'Neill gây dựng\" — khu Dinh I vốn là một phần trại [L'Éveil économique de l'Indochine 17/5/1931]",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=4"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Lũ sau bão 5/1932 phá đập tưới; đồng cỏ hết tốt; bò từ 20 lít còn 8 lít sữa/ngày [Les Annales coloniales 4/4/1934] — một nguồn, bài kể \"báo kể\". Không có người chết, không kể thiệt hại người",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=24"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.9418516,
+ "lon": 108.4204763,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false
+}

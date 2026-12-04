@@ -1,0 +1,46 @@
+{
+ "slug": "xua4-thac-prenn-vuon-thu",
+ "ten": "Thác Prenn",
+ "ten_cu": null,
+ "ten_noi": "Thác Prenn",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt xưa",
+ "tieu_de": "Vườn thú bên thác Prenn",
+ "cau_mo": "Bây giờ ghé thác Prenn là để coi nước đổ. Mà hồi trước, sách du lịch còn ghi ở thác có vườn thú.",
+ "bai_ke": "Bà con mình ơi, thác Prenn nằm sát đường vô phố, nên từ lâu đã là chỗ khách ghé chân. Có nguồn ghi khu du lịch thác Prenn khánh thành năm 1958.\n\nBa năm sau, một cuốn sách du lịch tiếng Anh giới thiệu Việt Nam có một dòng về Đà Lạt: ở thác Prenn, cách trung tâm chừng năm dặm, có vườn thú.\n\nChừng mười năm sau nữa, sách Cao nguyên miền Thượng cũng ghi thác Prenn có vườn thú, cách Đà Lạt chừng mười cây số, nằm sát quốc lộ 20. Hai cuốn sách ghi khoảng cách hơi khác nhau, mà cùng nói một chuyện: khách ghé thác còn được coi thú.\n\nTrong vườn có những con gì thì hai cuốn sách không kể. Tụi em cũng không đoán.\n\nNhững năm đó, đường ra thác Prenn và mấy chỗ đi chơi quanh Đà Lạt cũng được làm cho dễ đi hơn, khách tới đông dần.\n\nTới đầu những năm 1990, một cuốn sách du lịch của tỉnh tả thác: sau màn nước có một cây cầu nhỏ cho khách đứng ngắm, bên thác có nhà hàng. Sách còn ghi thác có tên khác là Thiên Sa.\n\nCòn vườn thú về sau ra sao, mấy cuốn sách tụi em đọc không ghi.\n\nVậy đó bà con. Lần sau đứng nhìn màn nước thác Prenn, nhớ là chỗ này từng có một vườn thú cho khách ghé coi.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Năm 1958 khánh thành khu du lịch thác Prenn [Wikipedia Biên niên sử Đà Lạt, không dẫn nguồn] — bài kể \"có nguồn ghi\"",
+   "nguon": [
+    "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_1950"
+   ],
+   "do_chac": "chưa chắc"
+  },
+  {
+   "du_kien": "Năm 1961: \"At the Prenn Waterfall, about 5 miles from the city center, is the Zoological Garden.\" [Vietnam Tourist Association, Visit Fascinating Vietnam 1961, tr. 8]; sách 1969: thác Prenn có vườn thú, cách Đà Lạt 10 km, sát quốc lộ 20 [Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng]",
+   "nguon": [
+    "https://archive.org/details/VisitFascinatingVietnam",
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "1955–1975 đường tới thác Prenn, thung lũng Tình Yêu dễ đi hơn, khách sạn nhiều thêm [EFEO, triển lãm ảo Đà Lạt phần 3, tờ 19] — bỏ phần chiến sự",
+   "nguon": [
+    "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie3.pdf#page=19"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Năm 1991 sau màn nước có cầu nhỏ cho khách đứng ngắm, bên thác có nhà hàng; thác còn gọi là Thiên Sa [Võ Lê Hồng, Dalat Langbiang 1992, tờ PDF 50] — một nguồn, bài kể \"một cuốn sách tả\"",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=50"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.8767,
+ "lon": 108.4703,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false
+}

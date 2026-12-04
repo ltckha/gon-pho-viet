@@ -1716,7 +1716,69 @@
      "khong_ro_cho": false
     }
    ],
-   "do_chac": "cao"
+   "do_chac": "cao",
+   "chuyen_them": [
+    {
+     "tieu_de": "Khách sạn chỉ mở nửa năm",
+     "cau_mo": "Bây giờ khách sạn trên đồi này mở cửa quanh năm. Mà hồi mới có, nó chỉ đón khách nửa năm.",
+     "bai_ke": "Bà con mình ơi, khách sạn trên đồi nhìn xuống hồ này bây giờ mở cửa quanh năm. Mà hồi mới có, nó chỉ đón khách nửa năm.\n\nKhách sạn khánh thành vào cuối mùa nghỉ năm 1921. Mở chưa được bao lâu thì phải đóng mấy tháng để sửa. Tới ngày 1 tháng 2 năm 1923, khách sạn mở cửa lại, giao cho ông chủ khách sạn Continental ở Sài Gòn trông coi. Có tờ báo Pháp hồi đó ghi: mỗi năm khách sạn mở từ đầu tháng Giêng tới cuối tháng Sáu. Hết mùa thì đóng.\n\nNửa năm mà đông lắm. Một tờ báo khác kể, mùa năm sau khách lên đông chưa từng thấy, mới đầu tháng Sáu đã hết phòng.\n\nVui nhất là dịp lễ Phục Sinh. Có năm khách sạn làm dạ hội hóa trang, phòng ăn chật cứng người tới ăn tối. Hai tờ báo Sài Gòn cùng đưa tin. Báo còn kể, hoa cẩm chướng cắm trang trí đêm đó mọc ngay trong vườn khách sạn.\n\nKhách sạn có một quán trà nhỏ tên La Potinière, bán trà, bánh ngọt, làm theo kiểu mấy khu nghỉ mát bên Pháp. Cũng năm đó có người viết báo than: cái loa phóng thanh mới gắn ồn quá.\n\nVề sau khách sạn mở dài hơn. Có năm nó lại đóng cửa mấy tháng cuối năm để sửa, khi đó khách sạn Du Parc phía dưới vẫn mở cửa đón khách.\n\nVậy đó bà con. Khách sạn sang nhất phố núi ngày đầu cũng sống theo mùa, như mấy luống cẩm chướng trong vườn của nó.",
+     "nguon": [
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=6",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=12",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=14",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=20",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=22",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf#page=6"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Khánh thành cuối mùa nghỉ 1921; đóng sửa 1/6–15/11/1922; mở lại 1/2/1923 dưới quyền quản lý chủ khách sạn Continental Sài Gòn [L'Éveil économique de l'Indochine 9/7/1922; Les Annales coloniales 23/3/1923]. Theo kết luận docs/research/soat_nam_lech.md (không dùng 3/1922)",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=6",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=12"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Mỗi năm mở từ 1/1 đến cuối tháng 6 [Les Annales coloniales 23/3/1923] — một nguồn, bài kể \"có tờ báo ghi\"",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=12"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Mùa 1924 đông chưa từng thấy, đầu tháng 6 hết phòng [Les Annales coloniales 17/10/1924] — một nguồn, bài kể \"một tờ báo khác kể\"",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=14"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Lễ Phục Sinh 1928 dạ hội hoá trang, phòng ăn chật; cẩm chướng trang trí mọc trong vườn khách sạn [La Dépêche d'Indochine 10/4/1928; Saïgon républicain 10/4/1928]",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=20"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Quán trà La Potinière (trà, bánh ngọt) kiểu khu nghỉ Deauville; 1928 than loa phóng thanh mới ồn [La Dépêche d'Indochine 16/5/1928] — một nguồn",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=22"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "15/9–15/12/1939 Palace đóng cửa sửa, Du Parc vẫn mở trọn [La Dépêche d'Indochine 19/8/1939] — một nguồn",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf#page=6"
+       ],
+       "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    }
+   ]
   },
   {
    "id": "khach_san_du_parc",
@@ -1851,6 +1913,55 @@
      "co": "1280×960",
      "loai": "anh",
      "khong_ro_cho": false
+    }
+   ],
+   "chuyen_them": [
+    {
+     "tieu_de": "Căn phòng lớn tầng dưới Du Parc",
+     "cau_mo": "Có một thời, khách sạn Du Parc không chỉ là chỗ ngủ. Phòng lớn tầng dưới là chỗ người trong phố tới nghe nhạc, coi tranh.",
+     "bai_ke": "Bà con mình ơi, khách sạn Du Parc dựng lên làm khách sạn phụ cho Palace trên đồi. Vậy mà có mấy năm, chính nó lại thành chỗ vui chung của cả phố.\n\nĐầu năm 1934, một công ty do ông Féraudy lập ra nhận trông coi cả hai khách sạn, Palace lẫn Du Parc, trụ sở đặt trên Palace. Ông anh trên đồi với ông em phía dưới thành người một nhà.\n\nNên khi ông anh nghỉ thì ông em gánh. Có năm Palace đóng cửa ba tháng cuối năm để sửa. Báo hồi đó đưa tin: Du Parc vẫn mở trọn, có phòng ăn, phòng khách, quầy rượu. Chiều thứ Năm, thứ Bảy, Chủ nhật có khiêu vũ.\n\nNăm sau nữa, báo ghi có một họa sĩ tên Phạm Khánh đem tranh lên bày ở Du Parc. Tranh vẽ phong cảnh, vẽ người các dân tộc ở Đông Dương.\n\nRồi mấy năm đầu thập niên 1940, báo nhắc tới Du Parc hoài. Phòng lớn ở tầng dưới thành chỗ hòa nhạc, chỗ tổ chức những đêm văn nghệ. Có cả những buổi diễn dành riêng cho con nít. Người ở Đà Lạt khi ấy muốn nghe nhạc, coi diễn, thì đi xuống Du Parc.\n\nBà con thử nghĩ coi. Một khách sạn mà đứng ra làm luôn cái việc của nhà văn hóa.\n\nVậy đó bà con. Có một thời, đi nghe nhạc ở Đà Lạt nghĩa là đi xuống căn phòng lớn tầng dưới khách sạn Du Parc.",
+     "nguon": [
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=29",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=32",
+      "https://archive.org/download/40BAVH/37_4BAVH.PDF#page=181",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf#page=6",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf#page=7",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf#page=9"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Tháng 1/1934 ông Édouard Féraudy lập Société fermière des Hôtels du Langbian, trụ sở ở Langbian Palace, khai thác cả Palace và Du Parc [La Dépêche d'Indochine 31/1/1934]; quảng cáo Europe Asia 6/1934 ghi Féraudy quản lý Palace; BAVH 1937 ghi Féraudy giám đốc các khách sạn lớn Đà Lạt",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=29",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=32",
+        "https://archive.org/download/40BAVH/37_4BAVH.PDF#page=181"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Mùa đông 1939 Palace đóng sửa 15/9–15/12/1939; Du Parc mở trọn: nhà ăn, phòng khách, quầy rượu, khiêu vũ chiều thứ Năm, Bảy, Chủ nhật [La Dépêche d'Indochine 19/8/1939] — một nguồn, bài kể \"báo hồi đó đưa tin\"",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf#page=6"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Tháng 5/1940 hoạ sĩ Phạm Khánh bày tranh phong cảnh và các dân tộc Đông Dương tại Du Parc [La Populaire d'Indochine 16/5/1940] — một nguồn, bài kể \"báo ghi\"",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf#page=7"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "1940–1942 Du Parc là chỗ hoà nhạc, đêm văn nghệ, buổi diễn cho thiếu nhi (phòng lớn tầng dưới) [La Dépêche d'Indochine 19/7/1941 và 18/8/1941]",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf#page=9"
+       ],
+       "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
     }
    ]
   },
@@ -2002,7 +2113,71 @@
      "khong_ro_cho": false
     }
    ],
-   "slug_pho": "dinh-1"
+   "slug_pho": "dinh-1",
+   "chuyen_them": [
+    {
+     "tieu_de": "Khu vườn hai chục cây số đường",
+     "cau_mo": "Quanh Dinh I bây giờ là đồi cây. Hồi trước, cả khu đồi là một điền trang lớn, có đường đi, có rừng trồng, có cả đàn bò sữa.",
+     "bai_ke": "Bà con mình ơi, nói Dinh I thì người ta hay kể về ngôi biệt thự. Còn đây là chuyện cái khu vườn bao quanh nó.\n\nÔng chủ đầu tiên là ông Bourgery, một kỹ sư người Pháp từng lập công ty điện ở Thiên Tân, bên Trung Quốc. Có nguồn ghi ông để ý Đà Lạt từ cuối những năm 1920. Ông nhận lại một phần đất của trại Cam Ly do ông O'Neill gây dựng. Tháng Ba năm 1931, ông Toàn quyền lên thăm, báo gọi chỗ này là khu Bourgery.\n\nCũng năm đó, có tờ báo chép một tin nghe nói: ông Bourgery tìm được mạch nước nóng trong đất của mình, đang xây hồ bơi. Báo cũng chỉ ghi là nghe nói, nên mình nghe vậy thôi.\n\nCuối năm đó, con đường dẫn vô nhà ông được đặt tên là đại lộ Bourgery. Về sau con đường đổi tên mấy lần, nay là đường Trần Quang Diệu.\n\nÔng chủ bỏ ra chừng mười năm gây dựng khu đất. Một tờ báo đầu những năm 1940 tả lại: trong vườn có chừng hai chục cây số đường đi, rừng được trồng lại bằng nhiều thứ cây, có đồng cỏ trồng cho bò ăn. Đàn bò giống Úc của khu này còn góp một phần sữa cho cả Đà Lạt.\n\nBây giờ đi theo lối vào lát đá lên dinh, quanh mình là cây cối xanh mát. Khó mà nghĩ ra, có thời trên mấy ngọn đồi này đàn bò sữa gặm cỏ.\n\nVậy đó bà con. Trước khi thành dinh, ngọn đồi này là một điền trang có đường, có rừng, có bò, và có tên ông chủ trên bảng đường.",
+     "nguon": [
+      "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=1",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=4",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=5",
+      "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/tran-quang-dieu.aspx",
+      "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=8",
+      "https://e.vnexpress.net/news/travel/places/da-lat-palace-of-vietnam-s-last-king-laden-with-history-3910666.html"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Ông Clément Bourgery (sinh 1872, kỹ sư, sáng lập công ty điện Thiên Tân) để ý Đà Lạt từ 1928, nhận lại một phần đất trại Cam Ly của O'Neill [tiểu sử của entreprises-coloniales.fr] — một nguồn, bài kể \"có nguồn ghi\"; không dùng tên \"Robert\"",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=1"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Tháng 3/1931 Toàn quyền Robin thăm \"khu Bourgery, do ông O'Neill gây dựng\" [L'Éveil économique de l'Indochine 17/5/1931]; chuyện chính Dinh I cũng ghi đất vốn thuộc trại Cam Ly",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=4"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Đầu 1931 \"nghe nói\" ông Bourgery tìm được mạch nước nóng, đang xây hồ bơi [La Dépêche d'Indochine 7/3/1931] — báo ghi tin đồn, bài kể giữ \"nghe nói\"",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=4"
+       ],
+       "do_chac": "chưa chắc"
+      },
+      {
+       "du_kien": "Nghị định 11/1931 đặt tên Avenue Bourgery cho đường dẫn tới nhà ông Bourgery [Bulletin administratif de l'Annam 23/11/1931]; trang tỉnh Lâm Đồng + Báo Lâm Đồng: thời Pháp đường Trần Quang Diệu mang tên Bourgery",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=5",
+        "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/tran-quang-dieu.aspx",
+        "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Năm 1942 khu Bourgery có ~20 km đường trong vườn, trồng lại rừng nhiều loại cây, đồng cỏ trồng; đàn bò Úc cung cấp một phần sữa cho Đà Lạt; ông chủ bỏ 10 năm gây dựng [La Dépêche d'Indochine 11/6/1942] — một nguồn, bài kể \"một tờ báo tả lại\"",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=8"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Lối vào lát đá [VnExpress]. Không nêu năm xây biệt thự (1933–37 hay ~1940 còn lệch, soat_nam_lech.md)",
+       "nguon": [
+        "https://e.vnexpress.net/news/travel/places/da-lat-palace-of-vietnam-s-last-king-laden-with-history-3910666.html"
+       ],
+       "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    }
+   ]
   },
   {
    "id": "dinh_ii",
@@ -2377,6 +2552,74 @@
      "co": "1280×960",
      "loai": "anh",
      "khong_ro_cho": false
+    }
+   ],
+   "chuyen_them": [
+    {
+     "tieu_de": "Ngọn tháp chuông không treo chuông",
+     "cau_mo": "Ngọn tháp cao nhất trên đồi trường gọi là tháp chuông. Mà có báo kể, trên tháp không treo cái chuông nào.",
+     "bai_ke": "Bà con mình ơi, nhìn lên ngôi trường gạch đỏ này, ai cũng thấy ngọn tháp chuông cao vút. Mà ngôi trường không mọc lên một lần. Nó xây từng đợt, hơn chục năm mới thành dáng bây giờ.\n\nĐầu năm 1931, báo Pháp đưa tin: trường trung học lớn của Đà Lạt được giao cho một công ty xây cất, dựng trên khu đất đã chọn từ đầu. Tới tháng Tám năm đó nhà xây xong, mà tường còn ẩm, chưa cho học trò vô ở. Năm học ấy các lớp lớn phải học nhờ bên trường nhỏ.\n\nMười năm sau, giữa năm 1941, báo lại ghi: mấy tòa nhà mới của trường do kiến trúc sư Moncet vẽ sắp xong. Ngọn tháp chuông cũng là của ông Moncet. Kho lưu trữ bên Pháp còn giữ tấm ảnh chụp tòa nhà với gác chuông ít năm sau đó.\n\nTháp cao chừng năm mươi bốn mét. Có một tờ báo đầu những năm 2000 kể chuyện ít ai để ý: tháp gọi là tháp chuông, mà không treo chuông.\n\nTrường có học trò quanh năm, mà mùa hè cũng không bỏ trống. Có một mùa hè, báo kể chừng bốn chục đứa nhỏ nhà ít tiền ở Sài Gòn được đưa lên Đà Lạt nghỉ mát, ở nhờ ngay trong trường.\n\nRồi ngôi trường đổi tên mấy lần. Có thời nó là Trung tâm Giáo dục Hùng Vương, rồi thành trường Cao đẳng Sư phạm, nay là Trường Cao đẳng Đà Lạt.\n\nVậy đó bà con. Một ngọn tháp chuông không có chuông, mà gần trăm năm nay vẫn là cái mốc để người ta nhận ra ngôi trường trên đồi.",
+     "nguon": [
+      "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=3",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=4",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=26",
+      "https://nhandan.vn/doc-dao-kien-truc-truong-cao-dang-da-lat-post958014.html",
+      "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie3.pdf#page=1",
+      "https://tuoitre.vn/dau-an-yersin-1298.htm",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=15",
+      "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=57",
+      "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=theo-dau-xua,-chuyen-cu-nguyen-anh-9-va-cay-piano-xu-hoa-dao_1100"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Đầu 1931 Grand Lycée giao thầu cho Société française d'entreprises de dragages et de travaux publics, xây trên khu đất chọn từ đầu [La Dépêche d'Indochine 6/2/1931]; 8/1931 nhà xong nhưng tường còn ẩm, lớp lớn học tạm ở Petit Lycée [L'Avenir du Tonkin 6/8/1931]. Chuyện Petit Lycée (petit-lycee.json) cũng ghi các lớp trung học ở nhờ trường nhỏ",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=3",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=4"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Giữa 1941 các toà nhà mới của trường (kiến trúc sư Moncet) sắp xong [La Dépêche d'Indochine 18/6/1941]; tháp chuông do Moncet thiết kế [Nhân Dân]",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=26",
+        "https://nhandan.vn/doc-dao-kien-truc-truong-cao-dang-da-lat-post958014.html"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Ảnh lưu trữ Pháp (ANOM) chụp Lycée Yersin – toà nhà và gác chuông – năm 1948 [EFEO, triển lãm ảo Đà Lạt phần 3]",
+       "nguon": [
+        "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie3.pdf#page=1"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Tháp chuông cao 54 m [Nhân Dân; Tuổi Trẻ 14/9/2003]; không treo chuông [chỉ Tuổi Trẻ 14/9/2003 — bài kể \"có một tờ báo kể\"]",
+       "nguon": [
+        "https://nhandan.vn/doc-dao-kien-truc-truong-cao-dang-da-lat-post958014.html",
+        "https://tuoitre.vn/dau-an-yersin-1298.htm"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Hè 1937 khoảng 40 trẻ con nhà lính, công chức lương thấp ở Sài Gòn lên Đà Lạt nghỉ hè, ở nhờ Lycée Yersin [L'Avenir du Tonkin 21/7/1937] — một nguồn, bài kể \"báo kể\"",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=15"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Grand Lycée sau thành Trung tâm Giáo dục Hùng Vương, năm 1991 là Cao đẳng Sư phạm [Võ Lê Hồng, Dalat Langbiang 1992, tờ PDF 57; Thanh Niên 13/12/2016 (lời một thầy giáo về hưu)]. Không nêu năm đổi tên vì chỉ lời kể",
+       "nguon": [
+        "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=57",
+        "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=theo-dau-xua,-chuyen-cu-nguyen-anh-9-va-cay-piano-xu-hoa-dao_1100"
+       ],
+       "do_chac": "cao"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
     }
    ]
   },
@@ -5645,7 +5888,54 @@
      "khong_ro_cho": false
     }
    ],
-   "slug_pho": "prenn"
+   "slug_pho": "prenn",
+   "chuyen_them": [
+    {
+     "tieu_de": "Vườn thú bên thác Prenn",
+     "cau_mo": "Bây giờ ghé thác Prenn là để coi nước đổ. Mà hồi trước, sách du lịch còn ghi ở thác có vườn thú.",
+     "bai_ke": "Bà con mình ơi, thác Prenn nằm sát đường vô phố, nên từ lâu đã là chỗ khách ghé chân. Có nguồn ghi khu du lịch thác Prenn khánh thành năm 1958.\n\nBa năm sau, một cuốn sách du lịch tiếng Anh giới thiệu Việt Nam có một dòng về Đà Lạt: ở thác Prenn, cách trung tâm chừng năm dặm, có vườn thú.\n\nChừng mười năm sau nữa, sách Cao nguyên miền Thượng cũng ghi thác Prenn có vườn thú, cách Đà Lạt chừng mười cây số, nằm sát quốc lộ 20. Hai cuốn sách ghi khoảng cách hơi khác nhau, mà cùng nói một chuyện: khách ghé thác còn được coi thú.\n\nTrong vườn có những con gì thì hai cuốn sách không kể. Tụi em cũng không đoán.\n\nNhững năm đó, đường ra thác Prenn và mấy chỗ đi chơi quanh Đà Lạt cũng được làm cho dễ đi hơn, khách tới đông dần.\n\nTới đầu những năm 1990, một cuốn sách du lịch của tỉnh tả thác: sau màn nước có một cây cầu nhỏ cho khách đứng ngắm, bên thác có nhà hàng. Sách còn ghi thác có tên khác là Thiên Sa.\n\nCòn vườn thú về sau ra sao, mấy cuốn sách tụi em đọc không ghi.\n\nVậy đó bà con. Lần sau đứng nhìn màn nước thác Prenn, nhớ là chỗ này từng có một vườn thú cho khách ghé coi.",
+     "nguon": [
+      "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_1950",
+      "https://archive.org/details/VisitFascinatingVietnam",
+      "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+      "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie3.pdf#page=19",
+      "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=50"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Năm 1958 khánh thành khu du lịch thác Prenn [Wikipedia Biên niên sử Đà Lạt, không dẫn nguồn] — bài kể \"có nguồn ghi\"",
+       "nguon": [
+        "https://vi.wikipedia.org/w/index.php?title=Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75824375#Th%E1%BA%ADp_ni%C3%AAn_1950"
+       ],
+       "do_chac": "chưa chắc"
+      },
+      {
+       "du_kien": "Năm 1961: \"At the Prenn Waterfall, about 5 miles from the city center, is the Zoological Garden.\" [Vietnam Tourist Association, Visit Fascinating Vietnam 1961, tr. 8]; sách 1969: thác Prenn có vườn thú, cách Đà Lạt 10 km, sát quốc lộ 20 [Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng]",
+       "nguon": [
+        "https://archive.org/details/VisitFascinatingVietnam",
+        "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "1955–1975 đường tới thác Prenn, thung lũng Tình Yêu dễ đi hơn, khách sạn nhiều thêm [EFEO, triển lãm ảo Đà Lạt phần 3, tờ 19] — bỏ phần chiến sự",
+       "nguon": [
+        "https://www.efeo.fr/exposition-virtuelle/da-lat/Expo_Dalat_Partie3.pdf#page=19"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Năm 1991 sau màn nước có cầu nhỏ cho khách đứng ngắm, bên thác có nhà hàng; thác còn gọi là Thiên Sa [Võ Lê Hồng, Dalat Langbiang 1992, tờ PDF 50] — một nguồn, bài kể \"một cuốn sách tả\"",
+       "nguon": [
+        "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=50"
+       ],
+       "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    }
+   ]
   },
   {
    "id": "thac_cam_ly",
@@ -8832,7 +9122,68 @@
    ],
    "loai": "chuyen_xua",
    "chu_de": "trường học xưa",
-   "duong": null
+   "duong": null,
+   "chuyen_them": [
+    {
+     "tieu_de": "Hai bà sơ đi tìm chỗ mở trường",
+     "cau_mo": "Trước khi mười hai bà sơ lên Đà Lạt dạy học, có hai bà sơ đi trước, tìm chỗ đặt ngôi trường này.",
+     "bai_ke": "Bà con mình ơi, chuyện mười hai bà sơ tới Đà Lạt mở trường thì nhiều người biết. Mà trước đó, có hai bà đi trước.\n\nĐầu năm 1935, hai tờ báo Pháp cùng đưa tin: dòng nữ tu này gửi hai bà sơ sang bên này, tìm chỗ mở một trường trung học cho con gái, cả người Pháp lẫn người Việt. Hai bà đi coi rồi chọn Đà Lạt.\n\nTrường mở rồi thì đông lắm. Năm học thứ hai, báo ghi số đơn xin học bị từ chối gần bằng số em được nhận. Ít năm sau, báo viết: nhờ có trường này với Lycée Yersin mà học trò ở Đà Lạt tăng gấp đôi.\n\nTrường trên đồi thì phải lo nước. Một nghị định cho trường lấy nước một mạch suối ở phía tây bắc khu đất. Giấy tờ còn ghi phía dưới có một vòi nước công cộng.\n\nMùa hè, trường cho người ở nhờ. Có năm, một cô giáo dẫn mười hai nữ sinh một trường nữ học ở Sài Gòn lên Đà Lạt nghỉ hè. Báo kể các cô ở nhờ trong trường các sơ, tự nấu ăn lấy.\n\nGiữa năm 1942, trường đã có hai trăm bốn chục nữ sinh, có cả lớp Triết, và đang tính mở thêm lớp nữ công gia chánh.\n\nVậy đó bà con. Ngôi trường trên đồi này bắt đầu từ một chuyến đi tìm đất của hai người phụ nữ.",
+     "nguon": [
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=2",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=4",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=6",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=5",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=3",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=10"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Đầu 1935 dòng Nữ kinh sĩ Thánh Augustin gửi hai nữ tu sang tìm chỗ mở trường trung học cho nữ sinh Pháp và Việt; họ chọn Đà Lạt [L'Avenir du Tonkin 28/1/1935; Le Populaire d'Indochine 22/1/1935]",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=2"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Năm học 1937–38: 100 nữ sinh; số đơn bị từ chối gần bằng số được nhận [L'Avenir du Tonkin 12/10/1937] — một nguồn, bài kể \"báo ghi\"",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=4"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Trường mở 1936, mở rộng 1937; cùng Lycée Yersin làm học trò Đà Lạt tăng gấp đôi [L'Avenir du Tonkin 16/5/1939] — một nguồn, bài kể \"báo viết\"",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=6"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Nghị định 9/8/1937 cho trường lấy nước mạch suối phía tây bắc khu đất; phía dưới có vòi nước công cộng [Bulletin administratif de l'Annam 2/12/1937] — văn bản chính quyền",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=5"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Tháng 8/1937 cô giáo Louise Chauvet đưa 12 nữ sinh trường Nữ học Sài Gòn lên Đà Lạt nghỉ hè, ở nhờ Couvent des Oiseaux, tự nấu ăn [La Vérité (Phnom Penh) 8/10/1937] — một nguồn, bài kể \"báo kể\"",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=3"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Tháng 6/1942 trường có 240 nữ sinh, có lớp Triết; tính mở lớp nữ công gia chánh [La Volonté indochinoise 11/6/1942] — một nguồn",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Couvent_des_Oiseaux.pdf#page=10"
+       ],
+       "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    }
+   ]
   },
   {
    "id": "dai_hoc_da_lat",
@@ -16638,7 +16989,62 @@
    "anh": [],
    "loai": "chuyen_xua",
    "chu_de": null,
-   "duong": null
+   "duong": null,
+   "chuyen_them": [
+    {
+     "tieu_de": "Bữa sáng sữa tươi ở nhà ông Desanti",
+     "cau_mo": "Khách sạn đầu tiên của Đà Lạt có một ông chủ đứng trên ban công gỗ chào khách, và bữa sáng có ly sữa tươi.",
+     "bai_ke": "Bà con mình ơi, khách sạn đầu tiên của Đà Lạt là của ông Desanti, người Pháp. Chuyện dãy nhà gỗ của ông thì đã có người kể. Còn đây là chuyện ở bên trong.\n\nKhách sạn nhỏ mà lúc nào cũng đông. Một tờ báo năm 1920 dặn: ai lên Đà Lạt mà không giữ phòng trước, xuống xe khách là dễ không có chỗ ngủ.\n\nMột bài báo khác tả cảnh tới nơi: xe khách đỗ ngay trước cửa, ông chủ đứng trên ban công gỗ chào khách. Bữa ăn có súp rau đặc, có atisô, dâu tây, rau sớm mùa. Buổi sáng có sữa tươi nguyên kem. Vậy là rau, dâu Đà Lạt đã lên mâm khách từ hồi phố còn đang xây.\n\nKhi khách sạn Palace mới mở, có báo ghi ông Desanti không nhận trông coi Palace. Ông quay về lo khách sạn của mình, với năm căn nhà gỗ nhỏ: một căn làm phòng ăn, phòng khách, bốn căn còn lại mỗi căn bốn phòng. Tính ra hai chục phòng. Mấy năm sau báo vẫn ghi: chỉ hai chục phòng mà lúc nào cũng kín khách, còn ông Desanti là người ở Đà Lạt lâu nhất.\n\nTới giữa những năm 1930, dãy nhà gỗ dài sẫm màu đã thay bằng mấy căn nhà nhỏ xinh xắn. Quảng cáo hồi đó ghi khách ở nhà riêng, có nước máy, có rau tươi.\n\nBáo năm 1939 tính ra ông Desanti giữ nhà trạm rồi khách sạn gần bốn chục năm. Sau đó một người cháu của ông trông coi khách sạn.\n\nVậy đó bà con. Trước khi Đà Lạt có khách sạn lớn, đã có một ông chủ nhà gỗ đón khách bằng ly sữa tươi buổi sáng.",
+     "nguon": [
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=1",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=4",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=6",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=7",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=10",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=12"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Năm 1920 khách sạn nhỏ của ông Desanti chật cứng; không giữ phòng trước dễ không có chỗ ngủ khi xuống xe khách [L'Impartial 30/4/1920] — một nguồn",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=1"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Xe khách đỗ trước cửa, ông chủ đứng trên ban công gỗ chào khách; bữa ăn có súp rau đặc, atisô, dâu tây, rau sớm mùa, sáng có sữa tươi nguyên kem [L'Impartial 13/6/1925] — một bài, bài kể \"một bài báo khác tả\"",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=4"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Desanti từ chối quản lý Palace, quay về khách sạn cũ với năm chalet (một nhà ăn – phòng khách, bốn chalet × 4 phòng = 20 phòng) [L'Éveil économique de l'Indochine 9/7/1922]; năm 1929 khách sạn 20 phòng lúc nào cũng kín, Desanti là người ở Đà Lạt lâu nhất [L'Indochine: revue économique d'Extrême-Orient 5/7/1929]",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=6",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=7"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Năm 1934 nhà gỗ dài sẫm màu đã thay bằng chalet thanh lịch; quảng cáo: khách ở nhà riêng, có nước máy, rau tươi [Les Annales coloniales 4/4/1934; Europe Asia 6/1934]",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=10"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Báo 1939: Desanti gần 40 năm giữ nhà trạm rồi khách sạn đầu tiên; sau đó người cháu quản lý Hôtel Desanti [L'Avenir du Tonkin 11/5/1939 và 11/8/1939] — \"gần 40 năm\" là con số tròn của báo",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=12"
+       ],
+       "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    }
+   ]
   },
   {
    "id": "xua_khi_hau_so_do",
@@ -17181,7 +17587,72 @@
    "anh": [],
    "loai": "chuyen_xua",
    "chu_de": null,
-   "duong": null
+   "duong": null,
+   "chuyen_them": [
+    {
+     "tieu_de": "Giấy phép chín mươi chín năm",
+     "cau_mo": "Con đập của trại Cam Ly xưa được phép lấy nước suối tới chín mươi chín năm. Mà chưa tới chục năm, nó đã gặp một trận lũ.",
+     "bai_ke": "Bà con mình ơi, trại kiểu mẫu Cam Ly xưa có một con đập chặn suối. Đây là chuyện của con đập ấy, và của khu đất quanh nó.\n\nTháng Tư năm 1924, một nghị định cho ông Jean O'Neill được đắp một con đập đất, lấy nước suối Cam Ly tưới khu đất ông mới được cấp tạm. Giấy phép cho tới chín mươi chín năm. Năm sau đập được xây, ngay dưới thác.\n\nĐập chặn nước thành một cái hồ. Chỉ hơn một năm sau, một ông bác sĩ lên Đà Lạt điều tra bệnh sốt rét có ghi lại: tư nhân vừa đắp một hồ mới, cách phố chừng ba cây số về phía tây, trong khu đất của ông O'Neill. Hồ đó nay là hồ nào thì chưa ai nói chắc.\n\nĐất trại cũng lớn dần. Nhà nước cấp hẳn cho ông năm trăm héc-ta. Mấy năm sau, báo ghi trại đã rộng chừng bảy trăm rưỡi héc-ta. Ông ở trong một căn nhà gỗ, giấy tờ hồi đó gọi là nhà gỗ Cam Ly. Một phần đất trại về sau thành khu vườn của ông Bourgery, chỗ Dinh I bây giờ.\n\nRồi tới mùa mưa bão. Sau trận bão tháng Năm năm 1932, nước lũ phá con đập tưới của trại. Báo kể đồng cỏ không còn tốt như trước. Bò trong trại, trước mỗi ngày cho hai chục lít sữa, nay chỉ còn chừng tám lít.\n\nVậy đó bà con. Giấy phép thì cho chín mươi chín năm, mà chưa tới chục năm, con đập đất trên suối Cam Ly đã thua một trận lũ.",
+     "nguon": [
+      "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=2",
+      "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=5",
+      "https://archive.org/details/bulletin-de-la-societe-de-pathologie-exotique_1927_20_5",
+      "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=6",
+      "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=19",
+      "https://archive.org/download/40BAVH/27B_BAVH.PDF#page=140",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=4",
+      "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=24"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Nghị định 18/4/1924 cho ông Jean O'Neill đắp đập đất lấy nước suối Cam Ly tưới khu đất cấp tạm từ 11/1922, giấy phép 99 năm [Bulletin administratif de l'Annam 1924] — văn bản chính quyền",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=2"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Năm 1925 xây đập trên suối Cam Ly phía dưới khu phố, dưới thác [L'Éveil économique de l'Indochine 10/5/1925]; cuối 1926 bác sĩ Borel ghi \"tư nhân đã đắp một hồ mới cách Đà Lạt chừng 3 km về phía tây (concession O'Neil)\" [Borel, Bull. Soc. Path. Exot. 1927, tr. 428]. Hồ đó nay là hồ nào: chưa chắc",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=5",
+        "https://archive.org/details/bulletin-de-la-societe-de-pathologie-exotique_1927_20_5"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Nghị định 2/12/1925 cấp hẳn 500 ha [Bulletin administratif de l'Annam 12/1925]; năm 1929 báo ghi ~750 ha [La Dépêche d'Indochine 7/10/1929]",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=6",
+        "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=19"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Ông O'Neil ở \"Chalet du Cam-Ly\" (danh sách hội viên Bulletin des Amis du Vieux Huế 1927)",
+       "nguon": [
+        "https://archive.org/download/40BAVH/27B_BAVH.PDF#page=140"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Tháng 3/1931 Toàn quyền thăm \"khu Bourgery, do ông O'Neill gây dựng\" — khu Dinh I vốn là một phần trại [L'Éveil économique de l'Indochine 17/5/1931]",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=4"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Lũ sau bão 5/1932 phá đập tưới; đồng cỏ hết tốt; bò từ 20 lít còn 8 lít sữa/ngày [Les Annales coloniales 4/4/1934] — một nguồn, bài kể \"báo kể\". Không có người chết, không kể thiệt hại người",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=24"
+       ],
+       "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    }
+   ]
   },
   {
    "id": "xua_tram_dankia",

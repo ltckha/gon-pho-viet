@@ -1,0 +1,274 @@
+{
+ "tai_lieu": {
+  "ten": "Đà Lạt – Đứa con của tham vọng (loạt 6 kỳ: Tương lai tưởng tượng · Đô thị hoang vu · Người Việt lên tiếng · Bùng nổ biệt thự · Pineau và 6 tấm bản đồ · Vãn hồi trật tự)",
+  "tac_gia": "Trần Đức Tài (báo Tuổi Trẻ), dựa trên Eric T. Jennings, Imperial Heights (2012)",
+  "nam": "2014",
+  "link": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---dua-con-cua-tham-vong-tuong-lai-tuong-tuong_88",
+  "ban_quyen": "Bài báo còn bản quyền (Tuổi Trẻ). Thư viện Lâm Đồng đăng lại 17/09/2014. Chỉ trích ngắn.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Loạt bài thuật lại tư liệu lưu trữ Pháp (đồ án Champoudry 1905, O'Neill 1919, Hébrard 1923, Pineau 1932, Lagisquet 1942; báo Le Camly 1924; biên bản hội đồng thị xã 1926; báo L'Impartial 1937). Đây là đường vòng để có nội dung các văn bản Hébrard / Pineau mà Gallica chặn. Câu trích là bản dịch tiếng Việt của báo, không phải nguyên văn tiếng Pháp. Bỏ chuyện vỡ đập 3/1932 (tai nạn, có người chết) và các đoạn chính trị."
+ },
+ "du_kien": [
+  {
+   "noi": "Đà Lạt (thuở đầu)",
+   "nam": 1901,
+   "trich_goc": "Vào năm 1901, nơi gọi là Đà Lạt chỉ gồm 19 ngôi nhà gỗ, nhiều cái xây dựng chưa xong. Công trình lớn nhất là ngôi nhà được gọi là Sala",
+   "dien_giai": "Năm 1901 Đà Lạt chỉ có 19 nhà gỗ; lớn nhất là nhà 'Sala' làm lữ quán. Còn có nhà Khâm sứ Auvergne, nhà thị trưởng Champoudry, trạm thuế, bưu điện, nhà công chánh, 7 nhà tạm cho lính và kho.",
+   "trang": "Kỳ 1 'Tương lai tưởng tượng' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---dua-con-cua-tham-vong-tuong-lai-tuong-tuong_88",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Lữ quán Sala",
+   "nam": 1923,
+   "trich_goc": "Lữ quán Sala tiếp tục đón khách cho đến khi bị phá bỏ năm 1923.",
+   "dien_giai": "Nhà Sala (lữ quán đầu tiên) đón khách tới năm 1923 thì bị phá.",
+   "trang": "Kỳ 2 'Đô thị hoang vu' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---do-thi-hoang-vu_89",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Đà Lạt (quy hoạch Champoudry 1905)",
+   "nam": 1905,
+   "trich_goc": "Ông dự kiến một cái chợ nằm ngay chỗ tiếp nối các con đường huyết mạch chính của thành phố (khu vực ấp Ánh Sáng sau này)",
+   "dien_giai": "Đồ án đầu tiên của thị trưởng Paul Champoudry (1905): chợ đặt ở nơi các đường chính gặp nhau — chỗ ấp Ánh Sáng sau này; giữa trung tâm có khách sạn kèm nhà hàng, casino.",
+   "trang": "Kỳ 1 'Tương lai tưởng tượng' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---dua-con-cua-tham-vong-tuong-lai-tuong-tuong_88",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Đà Lạt (quy hoạch Champoudry 1905)",
+   "nam": 1905,
+   "trich_goc": "Ông dành riêng một khu vực cho bưu điện và nhà ga nằm đối diện nhau rất thuận tiện.",
+   "dien_giai": "Champoudry 1905 đặt bưu điện đối diện nhà ga; tiệm giặt chung phải ở xa, phía dưới dòng suối; mọi nhà có điện, nước máy; ưu tiên bê tông cốt sắt.",
+   "trang": "Kỳ 1 'Tương lai tưởng tượng' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---dua-con-cua-tham-vong-tuong-lai-tuong-tuong_88",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Đà Lạt (quy hoạch Champoudry 1905)",
+   "nam": 1905,
+   "trich_goc": "nếu ta muốn xây dựng một thành phố có tính cách độc đáo, qua các kiến trúc đa dạng... thì phải ủy thác cho nhiều kiến trúc sư khác nhau",
+   "dien_giai": "Ngay từ 1905, khi Đà Lạt mới hơn chục nhà gỗ, Champoudry đã muốn nhiều kiến trúc sư khác nhau để kiến trúc đa dạng.",
+   "trang": "Kỳ 2 'Đô thị hoang vu' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---do-thi-hoang-vu_89",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Đường lên Đà Lạt (khuân vác)",
+   "nam": 1920,
+   "trich_goc": "\"mỗi đoàn 250 người, và cứ bốn người khiêng một bao gạo 60 cân\"",
+   "dien_giai": "Thời đầu, theo quyền thị trưởng Léon Garnier, mỗi tuần nhiều đoàn phu khuân hàng lên núi, mỗi đoàn 250 người, 4 người khiêng một bao gạo 60 cân. Từ 1902 không còn tiếp tế bằng lừa ngựa (L. Constantin, Revue Indochinoise 1916).",
+   "trang": "Kỳ 2 'Đô thị hoang vu' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---do-thi-hoang-vu_89",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Báo Le Camly (Đà Lạt)",
+   "nam": 1924,
+   "trich_goc": "Le Camly là tờ báo tiếng Pháp do E. Riberolles xuất bản ở Đà Lạt những năm 1922-1925.",
+   "dien_giai": "Đà Lạt có tờ báo tiếng Pháp riêng tên Le Camly (E. Riberolles, 1922–1925); số 22/3/1924 mục 'Tin bịa' châm biếm đồ án Hébrard với '83 hồ tự rút cạn'.",
+   "trang": "Kỳ 2 'Đô thị hoang vu' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---do-thi-hoang-vu_89",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Đà Lạt (quy hoạch O'Neill 1919)",
+   "nam": 1919,
+   "trich_goc": "\"Mọi ngôi nhà cho người Âu ở Đà Lạt phải có vườn bao quanh và phải được hưởng đầy đủ sự thông thoáng và quang cảnh\".",
+   "dien_giai": "Đồ án 1919 của Jean O'Neill buộc mọi nhà người Âu có vườn bao quanh, thoáng, có tầm nhìn — gốc của kiểu biệt thự giữa vườn ở Đà Lạt.",
+   "trang": "Kỳ 2 'Đô thị hoang vu' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---do-thi-hoang-vu_89",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Hồ Xuân Hương",
+   "nam": 1920,
+   "trich_goc": "Chính O'Neill là cha đẻ của ý tưởng xây đập chặn dòng nước để khai sinh ra hồ Xuân Hương vào năm 1920.",
+   "dien_giai": "Ý tưởng chặn suối làm hồ (hồ Xuân Hương sau này) là của Jean O'Neill, năm 1920. Champoudry đã định chỗ nhà ga, khách sạn Palace, làng người Việt; O'Neill giữ nguyên.",
+   "trang": "Kỳ 2 'Đô thị hoang vu' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---do-thi-hoang-vu_89",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Khu ấp Ánh Sáng (làng Việt quanh chợ cũ)",
+   "nam": 1924,
+   "trich_goc": "ngài đã trực tiếp nhìn thấy sự cần thiết phải tống khứ những căn nhà của người bản xứ đang nằm ngay vị trí của ngôi chợ tương lai",
+   "dien_giai": "Tháng 3/1924 Garnier viết cho Khâm sứ Pasquier: phải dời nhà người Việt ở đúng chỗ xây chợ mới. Làng Việt đầu tiên nằm gần hồ, cạnh các sạp chợ — nay là ấp Ánh Sáng; O'Neill muốn dời xuống hạ lưu suối Cam Ly.",
+   "trang": "Kỳ 2 'Đô thị hoang vu' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---do-thi-hoang-vu_89",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Đà Lạt (dân số)",
+   "nam": 1907,
+   "trich_goc": "bác sĩ Joseph Vassal của Viện Pasteur đã ước tính số người Việt ở Đà Lạt khoảng 70 người, hầu hết là dân bán hàng vãng lai.",
+   "dien_giai": "Năm 1907 Đà Lạt có khoảng 70 người Việt, phần lớn bán hàng vãng lai; năm 1914 (Vassal) có ~10 lính khố xanh, vài thông ngôn và một làng buôn bán.",
+   "trang": "Kỳ 2 'Đô thị hoang vu' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---do-thi-hoang-vu_89",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Đà Lạt (quy hoạch Hébrard 1923)",
+   "nam": 1923,
+   "trich_goc": "Đà Lạt trong viễn tưởng của Hébrard là cả một thủ phủ liên bang 300.000 dân trong khi dân số Đà Lạt lúc đó chỉ khoảng 1.500.",
+   "dien_giai": "Đồ án Ernest Hébrard 1923 tính cho thủ phủ 300.000 dân, khi Đà Lạt mới ~1.500 người; chia ba khu: hành chính, khu người Âu, 'khu An Nam'.",
+   "trang": "Kỳ 3 'Người Việt lên tiếng' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=nguoi-viet-len-tieng_90",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Khu chợ cũ (khu An Nam quanh chợ)",
+   "nam": 1925,
+   "trich_goc": "Những kiến trúc mới kiểu nhà trệt bằng gạch phân cách nhau bằng những lối đi 2,5m theo ý đồ Hébrard",
+   "dien_giai": "Hébrard tự giám sát dựng lại khu người Việt quanh chợ: nhà trệt gạch, lô hẹp, lối đi 2,5 m; muốn giữ các tiệm gỗ cạnh chợ mà Ủy ban vệ sinh đã ra lệnh phá.",
+   "trang": "Kỳ 3 'Người Việt lên tiếng' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=nguoi-viet-len-tieng_90",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Thị xã Đà Lạt",
+   "nam": 1926,
+   "trich_goc": "Với tân thị trưởng Victor - Edouard - Marie L'Helgoualc'h, Đà Lạt chính thức trở thành thị xã vào năm 1926",
+   "dien_giai": "Năm 1926 Đà Lạt thành thị xã; hội đồng thị xã 4 người (2 Pháp, 2 Việt: Hồ Văn Lê, Nguyễn Ngọc Chúc). Phiên họp 27/11/1926 hai ông đòi khu ở ổn định cho người Việt, lô đất 1.000 m².",
+   "trang": "Kỳ 3 'Người Việt lên tiếng' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=nguoi-viet-len-tieng_90",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Khu người Âu gần ga",
+   "nam": 1926,
+   "trich_goc": "Một Madame Hoa người Việt vào lúc đó lại được mua luôn sáu lô đất liền kề trong khu vực người Âu gần nhà ga!",
+   "dien_giai": "Năm 1926 một bà Hoa (người Việt) mua 6 lô liền nhau trong khu người Âu gần ga; năm 1934 ông Lê Dương mua 2 ha ở ngoại ô.",
+   "trang": "Kỳ 3 'Người Việt lên tiếng' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=nguoi-viet-len-tieng_90",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Khách sạn Palace (Langbian Palace)",
+   "nam": 1922,
+   "trich_goc": "Chính thức khánh thành tháng 3-1922 sau nhiều lần chậm tiến độ và tốn kém vượt dự toán, khách sạn Langbian Palace là công trình lớn nhất được xây dựng đầu tiên ở Đà Lạt.",
+   "dien_giai": "Bài ghi Palace khánh thành 3/1922, xây trước cả bưu điện, ga, tòa thị chính; bếp trưởng Henri Passiot từ Pau ký hợp đồng từ 1/1/1921 nhưng ngồi không 10 tháng vì nội thất chưa xong.",
+   "trang": "Kỳ 4 'Bùng nổ biệt thự' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=bung-no-biet-thu_91",
+   "do_chac": "chưa chắc — lệch năm: ec_langbian_palace_1917_1943.json ghi khánh thành 1921, mở lại 1/2/1923"
+  },
+  {
+   "noi": "Đà Lạt (quy hoạch Hébrard 1923)",
+   "nam": 1925,
+   "trich_goc": "Năm 1925, ông thậm chí còn giao cho Ủy ban Vệ sinh công cộng Đà Lạt một tập hợp nhiều bản thiết kế",
+   "dien_giai": "Hébrard muốn mọi biệt thự xây theo mẫu nhà nước cấp; năm 1925 ông giao Ủy ban Vệ sinh một tập mẫu nhà. Ít chủ nhà theo; từ 1930 đồ án bị gác, biệt thự đủ kiểu mọc lên.",
+   "trang": "Kỳ 4 'Bùng nổ biệt thự' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=bung-no-biet-thu_91",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Biệt thự Đà Lạt (kiến trúc sư Veysseyre)",
+   "nam": 1935,
+   "trich_goc": "Chỉ riêng ở thành phố này ông đã thiết kế nhiều công trình tôn giáo và 54 biệt thự.",
+   "dien_giai": "Paul Veysseyre, KTS chính ở Đà Lạt 1930–1940, vẽ nhiều công trình tôn giáo và 54 biệt thự; ông vẽ Dinh III cho Bảo Đại năm 1933 và dinh nghỉ hè cho Toàn quyền Decoux (Dinh II).",
+   "trang": "Kỳ 4 'Bùng nổ biệt thự' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=bung-no-biet-thu_91",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Ga Đà Lạt",
+   "nam": 1932,
+   "trich_goc": "công ty của Võ Đình Dung từng xây dựng nhiều công trình công cộng của Đà Lạt như nhà ga xe lửa, phần lớn hạng mục các trường học như Lycée Yersin cùng các bệnh viện.",
+   "dien_giai": "Nhà thầu người Việt Võ Đình Dung xây ga xe lửa, phần lớn Lycée Yersin và các bệnh viện; năm 1932 (30 tuổi) ông vào hội đồng thành phố.",
+   "trang": "Kỳ 4 'Bùng nổ biệt thự' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=bung-no-biet-thu_91",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Biệt thự Đà Lạt (số lượng)",
+   "nam": 1938,
+   "trich_goc": "Từ gần 400 cái vào năm 1938, số biệt thự tư nhân ở Đà Lạt đã tăng gấp đôi sau năm năm.",
+   "dien_giai": "Biệt thự tư nhân: gần 400 năm 1938, gấp đôi 5 năm sau. KTS người Việt nổi nhất thời này: Phạm Nguyên Hậu. (Bài Người Lao Động 2016 dẫn Hãn Nguyên: 427 căn năm 1939.)",
+   "trang": "Kỳ 4 'Bùng nổ biệt thự' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=bung-no-biet-thu_91",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Hồ Xuân Hương (đập Pineau)",
+   "nam": 1932,
+   "trich_goc": "Chính Pineau đã cho xây dựng đập chắn hồ ở vị trí hiện tại và mở rộng hồ Xuân Hương như ngày nay.",
+   "dien_giai": "Đồ án Louis-Georges Pineau 1932: đập hồ đặt ở chỗ hiện nay, hồ mở rộng thành hình hiện tại; sau khi mở rộng, đất ven hồ thành 'ốc đảo' xây nhà thủy tạ.",
+   "trang": "Kỳ 5 'Pineau và 6 tấm bản đồ' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---dua-con-cua-tham-vong---ky-5_92",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Đà Lạt (quy hoạch Pineau 1932)",
+   "nam": 1933,
+   "trich_goc": "sau khi ông triển lãm đồ án quy hoạch Đà Lạt năm 1932 ở Đại hội CIAM Athens 1933, \"thành phố resort\" này ngày càng được thế giới chú ý.",
+   "dien_giai": "Pineau đem đồ án Đà Lạt 1932 trưng ở Đại hội Kiến trúc hiện đại CIAM, Athens 1933, cạnh Detroit, Budapest, Paris, Amsterdam; Đà Lạt được định là 'thành phố thư giãn', có vành đai xanh cấm xây.",
+   "trang": "Kỳ 5 'Pineau và 6 tấm bản đồ' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---dua-con-cua-tham-vong---ky-5_92",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Ga Đà Lạt",
+   "nam": 1935,
+   "trich_goc": "Delaval đã được mời thiết kế ga Đà Lạt năm 1930 nhưng đồ án của ông ta cuối cùng không được duyệt và thay thế bằng đồ án của Paul Reveron năm 1935.",
+   "dien_giai": "Ga Đà Lạt: KTS Auguste Delaval vẽ năm 1930 nhưng không được duyệt; dùng đồ án Paul Reveron năm 1935. Kỳ 6 ghi ga 'mãi đến năm 1935 mới xây dựng xong'.",
+   "trang": "Kỳ 5 'Pineau và 6 tấm bản đồ' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---dua-con-cua-tham-vong---ky-5_92",
+   "do_chac": "chưa chắc — ec_duong_sat_langbiang ghi ga khánh thành 11/1938; năm 1935 có thể là năm duyệt đồ án"
+  },
+  {
+   "noi": "Hồ Xuân Hương (bờ hồ)",
+   "nam": 1937,
+   "trich_goc": "\"Cái hồ! Đúng là báng bổ khi bóp nghẹt viên bích ngọc ấy, viên lam ngọc, viên hắc kim cương ấy... trong một vành đai biệt thự rẻ tiền\"",
+   "dien_giai": "Năm 1937 tác giả ký tên A. D. trên báo L'Impartial (Sài Gòn) bài 'Dalat, un criminel attentat' chê nhà tư mọc ven hồ Xuân Hương; kết bài 'sau Lycée và nhà ga, hãy dừng lại'.",
+   "trang": "Kỳ 5 'Pineau và 6 tấm bản đồ' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---dua-con-cua-tham-vong---ky-5_92",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Đà Lạt (dân số)",
+   "nam": 1940,
+   "trich_goc": "Dân số Đà Lạt từ khoảng 1.500 người vào năm 1923 đã tăng lên 13.000 năm 1940 và rồi 20.000 năm 1942.",
+   "dien_giai": "Dân số: ~1.500 (1923) → 13.000 (1940) → 20.000 (1942). Từ 1940 du khách mỗi năm xấp xỉ bằng số dân.",
+   "trang": "Kỳ 6 'Vãn hồi trật tự' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=van-hoi-trat-tu_93",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Khu Cité-Jardin Decoux (Đại học Yersin nay)",
+   "nam": 1942,
+   "trich_goc": "Đích thân Lagisquet giám sát xây dựng nguyên một khu quy hoạch mới sau đó được mang tên Cité-Jardin Amiral Decoux (khu vực Đại học Yersin ngày nay).",
+   "dien_giai": "Khu cư xá Cité-Jardin Decoux (nay khu Đại học Yersin) theo quy hoạch Jacques Lagisquet 1942: ~30 biệt thự cho thuê cuối 1942, thêm 20 năm sau, 50 căn rao bán, 6 kiểu nhà dáng nhà núi Alps.",
+   "trang": "Kỳ 6 'Vãn hồi trật tự' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=van-hoi-trat-tu_93",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Làng Đa Thành (P.7)",
+   "nam": 1942,
+   "trich_goc": "Năm 1942, Lagisquet còn quy hoạch cả một \"làng An Nam\" ở xa hơn nữa về phía tây bắc như một \"làng kiểu mẫu\" ở khu Đa Thành (phường 7 hiện nay).",
+   "dien_giai": "Làng kiểu mẫu Đa Thành (nay P.7) quy hoạch năm 1942; sau một năm có 2.000 người Việt.",
+   "trang": "Kỳ 6 'Vãn hồi trật tự' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=van-hoi-trat-tu_93",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Khu Hòa Bình (chợ dời lên)",
+   "nam": 1920,
+   "trich_goc": "khu chợ và \"khu An Nam\" lân cận ở vị trí ấp Ánh Sáng ngày nay bị phá đi xây lại, rồi sau cùng dời lên vị trí rạp hát Hòa Bình bây giờ",
+   "dien_giai": "Trong thập niên 1920, chợ và khu người Việt ở chỗ ấp Ánh Sáng bị phá, xây lại, rồi dời lên chỗ rạp Hòa Bình nay.",
+   "trang": "Kỳ 6 'Vãn hồi trật tự' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=van-hoi-trat-tu_93",
+   "do_chac": "khá chắc — tác giả dẫn tư liệu gốc qua sách Eric T. Jennings, Imperial Heights (2012); chưa đối chiếu bản gốc"
+  },
+  {
+   "noi": "Trụ sở UBND tỉnh Lâm Đồng (biệt thự Krautheimer)",
+   "nam": 1930,
+   "trich_goc": "Biệt thự nghỉ mát của thống đốc Nam kỳ Jean - Félix Krautheimer ở Đà Lạt đầu những năm 1930. Biệt thự này hiện là trụ sở UBND tỉnh Lâm Đồng",
+   "dien_giai": "Trụ sở UBND tỉnh Lâm Đồng xưa là biệt thự nghỉ mát của Thống đốc Nam Kỳ Krautheimer, đầu thập niên 1930 (chú thích ảnh).",
+   "trang": "Kỳ 6 'Vãn hồi trật tự' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=van-hoi-trat-tu_93",
+   "do_chac": "chưa chắc — chú thích ảnh"
+  }
+ ]
+}

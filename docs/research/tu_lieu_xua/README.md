@@ -10,9 +10,11 @@ Quy ước:
 - Bỏ các đoạn về quân sự, chính trị, tai nạn (theo yêu cầu).
 - Sách thời thuộc địa gọi người Thượng là "Moï", "savages" — từ miệt thị; diễn giải dùng "người Thượng", "người Lạch, Cơ Ho, Chil…".
 
-## 33 tài liệu đã đọc (447 dữ kiện)
+## 42 tài liệu đã đọc (590 dữ kiện)
 
 Đợt 03/12/2026 thêm 17 tệp (136 dữ kiện): 14 tập trích báo xưa của entreprises-coloniales.fr (`ec_*`) và 3 bài Persée (`persee_*`). Ở tệp `ec_*`, `trang` ghi "PDF tr. N · <tên báo, ngày gốc>" và có thêm `link_trang` (mở PDF đúng trang).
+
+Đợt 04/12/2026 thêm 9 tệp (143 dữ kiện) từ **trang web Thư viện tỉnh Lâm Đồng** (`tvld_*`). Kho sách số của thư viện (DSpace, cổng 84) không vào được, nên chỉ đọc được các bài báo, trích sách mà thư viện **đăng lại dạng chữ** trên trang tin. Đây là báo chí, sách sau 1954, phần lớn còn bản quyền: trích ngắn, phần nhiều "chưa chắc". `trang` ghi tên báo, số, ngày, trang in (khi bản đăng lại có ghi); `link_trang` mở đúng bài trên trang thư viện. Mọi câu trích đã so máy từng chữ với bản tải ngày 04/12.
 
 | File | Tài liệu | Năm | Bản quyền | Dùng tốt cho |
 |---|---|---|---|---|
@@ -49,6 +51,15 @@ Quy ước:
 | `madrolle_1902.json` (9) | Claudius Madrolle, *Guide du voyageur : Indo-Chine…* | 1902 | Công cộng | Một trong những lần đầu tên "Dalat" in trong sách du lịch: đường Phan Rang → 50 km xe + 22 km đường mòn → 28 km tới Đankia "nơi đặt các cơ quan khai khẩn"; sanatorium Lang Biang 1.500 m còn đang chờ lập; đường sắt dự tính qua Tánh Linh |
 | `bavh_1916_1941.json` (64) | *Bulletin des Amis du Vieux Huế* — dò toàn văn cả bộ 1914–1944 | 1916–1941 | Công cộng | Không có bài riêng về Đà Lạt; dữ kiện rải rác: ai sống ở Đà Lạt 1916–1940 (Công sứ Cunhac, nhà thầu, kiểm lâm Millet, "Chalet du Cam-Ly" của O'Neil, giám đốc Grands Hôtels 1937); số "L'Annam" 1931: đường 11 (107 km, dốc Bellevue, Arbre-Broyé), đường 12 (177 km), nước máy, điện, Đà Lạt là thị xã, 6°C ngày 15/1/1918; rừng thông, khu bảo tồn thông đầu 1914, chống cháy đồi; kênh Chăm Phi Yang |
 | `duong_pho_da_lat_lamdong.json` (51) | Cổng tỉnh Lâm Đồng, *Đường phố Đà Lạt* (nguồn chính quyền) | — | Có chủ | Tên thời Pháp + tên 1953 + tên 1976 của ~29 đường trung tâm. **Trang gốc nay 404, Wayback bị chặn** → chỉ đọc được đoạn trích máy tìm kiếm còn giữ; tất cả "chưa chắc", cần mở bản lưu Wayback 11/2022 bằng trình duyệt để soát. Lệch bảng 1963: Hùng Vương (số 5), Nguyễn Viết Xuân (số 83), Lê Hồng Phong / Pasteur |
+| `tvld_tuoitre_2017_chuyen_da_lat.json` (26) | Ngọc Trác – Mai Vinh, *Chuyện Đà Lạt không phải ai cũng biết* (Tuổi Trẻ, 7 kỳ) | 12/2017 | Có chủ | Dinh III (Palais Impérial, đường Darles, 1934–38), Dinh II (1933–37, 25 phòng, bình phong), biệt thự Phi Ánh (Quang Trung, xây 1928), "nhà ma" đầu đèo Prenn (Les Adrets), hồ Ông Phỉ – ấp Quảng Thừa 1960, thung lũng hoa đào Mười Lời, mai anh đào 1927, làng Hà Đông 29/5/1938, ấp Nghệ Tĩnh 1940, tiệm Nouveautés Hanoi, đình Đa Lạc 1920, dốc Nhà Làng = Nguyễn Biểu |
+| `tvld_tran_duc_tai_2014_tham_vong.json` (29) | Trần Đức Tài, *Đà Lạt – Đứa con của tham vọng* (Tuổi Trẻ, 6 kỳ, theo Jennings *Imperial Heights*) | 2014 | Có chủ | **Thay cho Hébrard/Pineau trên Gallica**: Đà Lạt 1901 (19 nhà gỗ, lữ quán Sala), đồ án Champoudry 1905 (chợ ở ấp Ánh Sáng, ga đối diện bưu điện), O'Neill 1919–1920 (vườn quanh nhà, ý tưởng hồ), Hébrard 1923 (300.000 dân, mẫu nhà 1925), báo Le Camly 1922–25, thị xã 1926, Pineau 1932 (đập hồ nay, CIAM 1933), ga: Delaval 1930 / Reveron 1935, Cité-Jardin Decoux 1942, làng Đa Thành 1942, dân số 1923–1942 |
+| `tvld_xua_nay_2003_da_lat_1953.json` (25) | Nguyễn Hữu Tranh, *Đà Lạt năm 1953* (Xưa & Nay số 150, tr. 24–25) | 2003 | Có chủ | **Sát bản đồ 1963**: địa giới 1953, đổi tên đường 1953 (Nguyễn Vỹ), chợ cũ (Chợ Cây cháy 28–29/4/1931, chợ mới 1934, chỗ rạp 3/4), tiệm quanh chợ, 4 rạp (Eden, Langbiang, Annam, Colibri — vị trí nay), thủy tạ "la grenouillère", vũ trường, ấp rau hoa, 4 trại bò, đường 99 ngoạn cảnh |
+| `tvld_cao_nguyen_mien_thuong_1969.json` (33) | Cửu Long Giang & Toan Ánh, *Cao nguyên miền Thượng* (trích) | 1969 | Có chủ | Đà Lạt ~1969: 10 khu phố, 4 chùa, các dòng tu, 2 thánh thất Cao Đài, chợ 2 tầng, trường học, Hồ Lớn (vườn Tao Đàn, Bích Câu), Hồ Mê Linh (Saint-Benoît), thác Cam Ly, Suối Vàng – Ankroët, thác quanh Đà Lạt (km), đường sắt (hầm Arbre Broyé 650 m, ga dọc tuyến), mận Trại Hầm, xưởng sứ Trại Mát, chợ lan Hòa Bình, triển lãm lan 1958 |
+| `tvld_thanh_nien_2016_theo_dau_xua.json` (15) | Lâm Viên, *Theo dấu xưa, chuyện cũ* (Thanh Niên, 3 bài) | 2016–17 | Có chủ | Lycée Yersin → Trung tâm giáo dục Hùng Vương (~1958), Petit Lycée → Nhà văn hóa, ảnh xưa (hồ Mê Linh 1948, chợ 1952, Cam Ly 1951), ảnh trực thăng từ Đồi Cù 1960, nhà thầu Xu Tiếng: cư xá Saint-Benoît 1937, Cité Decoux 1942 (51 căn), Nha Địa dư 1939–43, hãng cưa Thiện Nghĩa 1948 |
+| `tvld_nguyen_vinh_nguyen_2016_nhat_linh.json` (4) | Nguyễn Vĩnh Nguyên, trích *Đà Lạt, một thời hương xa* (Thanh Niên) | 2016 | Có chủ | Nhất Linh ở 12 Yersin (gần Du Parc) 1955, rồi 19 Đặng Thái Thân; Thanh Ngọc Đình ở suối Đa Mê 1957 |
+| `tvld_cand_2016_che_cau_dat.json` (4) | Kim Ngân, *Ký ức vùng chè cổ nhất Tây Nguyên* (Công an Nhân dân) | 2016 | Có chủ | Chè Cầu Đất: Lortholary, Sở Trà 1927, máy vò Marshalls, chủ người Hoa sau 1960, còn 7 ha chè cổ |
+| `tvld_nld_2016_biet_thu_co.json` (4) | Kỳ Nam, bài biệt thự cổ (Người Lao Động, tr. 8) | 2016 | Có chủ | Số biệt thự 1923–1945 (Hãn Nguyên, Lê Phỉ); Villa Merionnet (44 Hùng Vương), 22 Nguyễn Viết Xuân |
+| `tvld_krajan_bri_2017_duong_sat.json` (3) | Krajan Bri, *Chờ bóng tàu dưới lớp sương xưa* (Khoa học Phổ thông) | 2017 | Có chủ | Tháo đường sắt răng cưa từ mùa khô 1976; còn 7 km tới Trại Mát; đầu máy bán sang Thụy Sĩ đầu 1990s |
 
 ## Nơi có nhiều dữ kiện mới nhất
 
@@ -58,6 +69,9 @@ Quy ước:
 4. **Đà Lạt 1926 đang xây** (Borel): lò gạch, nhà máy điện, hồ O'Neil, nhà lá dưới Palace bị dẹp.
 5. **Khách sạn**: khách sạn đầu tiên (~1911–1914), hai khách sạn 60 phòng 1922, danh sách 1938 (Langbian Palace 38 phòng, Hôtel du Parc 70, Grand Hôtel 30, Hôtel d'Annam 12), Dalat Palace 5 đô/ngày 1961, La Savoisienne.
 6. **Đà Lạt 1961** (gần bản đồ 1963): chợ mới, nhà hàng Chic Shanghai, vườn thú Prenn, Phòng du lịch 12 Yersin, hộp đêm.
+7. **Khu Hòa Bình – chợ cũ** (đợt 04/12, ~12 dữ kiện, 4 tài liệu): chợ ở ấp Ánh Sáng (Champoudry 1905) → dời lên chỗ rạp Hòa Bình (1920s) → Chợ Cây cháy 4/1931 → chợ nhà lồng 1934/35 → chợ mới 2 tầng; tiệm quanh chợ 1953, 4 rạp chiếu bóng, chợ lan Tết, xe ngựa.
+8. **Quy hoạch & biệt thự** (đợt 04/12, ~20 dữ kiện): Champoudry 1905 → O'Neill 1919 → Hébrard 1923 → Pineau 1932 → Lagisquet 1942; số biệt thự 10 (1923) → ~400 (1938–39) → >1.000 (1945); Cité-Jardin Decoux, Saint-Benoît, Dinh II, Dinh III, biệt thự Phi Ánh.
+9. **Làng, ấp người Việt** (đợt 04/12): đình Đa Lạc 1920, Hà Đông 1938, Nghệ Tĩnh 1940, Đa Thành 1942, Quảng Thừa 1960, danh sách ấp rau hoa 1953.
 
 ## Điểm cần cẩn thận
 - Vassal (1910) ghi Yersin tìm ra cao nguyên năm **1898**, luận án 1932 in "vers 1807" — đều sai; năm đúng 1893. Sarraut ghi "1898 quyết định lập sanatorium". Không dùng các năm này làm mốc.
@@ -65,10 +79,14 @@ Quy ước:
 - Diện tích cao nguyên: "20 × 15 km" (Vassal), "~20 km²" lòng chảo (Eberhardt), "~300 km²" (Doumer), "400 km²" (luận án 1932) — đo phạm vi khác nhau.
 - "Pont de Dalat" (Doumer 1902) là cầu trên **sông Phan Rang**, không ở Đà Lạt.
 - `visit_vietnam_1961.json`: bản quyền chưa rõ — dùng làm căn cứ, trích ngắn, không chép dài, không lấy ảnh.
+- Đợt `tvld_*` (04/12) lệch với tệp cũ — chưa chọn bên nào: **Palace** khánh thành 3/1922 (Trần Đức Tài) / 1921, mở lại 2/1923 (`ec_langbian_palace`); **ga Đà Lạt** "xây xong 1935" (Trần Đức Tài, là năm duyệt đồ án Reveron?) / khánh thành 11/1938 (`ec_duong_sat`); **chợ cũ** xây lại 1934 (Xưa & Nay) / 1935 (Tuổi Trẻ); **Dinh I** "biệt thự Bourgery xây 1929" (Xưa & Nay) / có lẽ 1933–37 (`ec_dinh_1`); **Ankroët** 1945–1952 (sách 1969) / đập 1942–44 (`ec_dap_ankroet`); sách 1969 ghi đường sắt răng cưa "xong 1950" — sai (tàu tới Đà Lạt 1/12/1932).
+- Nhất Linh ở Đà Lạt: Tuổi Trẻ 2017 nói mua biệt thự "Les Adrets" đầu đèo Prenn năm 1955; Nguyễn Vĩnh Nguyên 2016 nói ở 12 Yersin rồi 19 Đặng Thái Thân — có thể cả hai, chưa rõ.
+- Truyện Hoàng Tùng – Mai Nương (Hồ Than Thở) là truyện văn nhân đặt ra, không phải sử.
 
 ## Đã thử mà không đọc được
 - **Persée** (bản PDF): trang tải bị chặn bằng kiểm tra chống máy (altcha) → không vượt. 03/12: trang web mỗi bài có in sẵn chữ OCR của **trang đầu** — đọc trọn được tin 1 trang 1899; Robequain 1952 (tr. 106) trang đầu chỉ nói chung về người Thượng, không có dữ kiện nơi chốn; Zimmermann 1905 trang đầu chưa tới đoạn Lang Biang; Tixier 1965, Guérin 2009 mỗi bài lấy được 1 dữ kiện. Bài Miéville 1923 lấy được nhờ bản trùng trên Internet Archive. Các bài đáng đọc nếu anh mở tay: Miéville 1930 "Notes sur le Théier Phou Sang cultivé à Dalat" (chè ở Đà Lạt), Guérin 2009 "Les mémoires de Pierre Dru, garde principal sur la route du Lang Bian en 1904" (Outre-mers), Robequain 1952, Tixier 1965 (thung lũng Đa Nhim), Annales de géographie 1899 (dự án sanatorium Lang-bian).
-- **HathiTrust** và **Gallica**: bị chặn (403 / Cloudflare) qua mạng của máy.
+- **HathiTrust** và **Gallica**: bị chặn (403 / Cloudflare) qua mạng của máy. 04/12 thử lại Gallica (trang tìm kiếm SRU, IIIF manifest, texteBrut): vẫn 403 "Attention Required! | Cloudflare" — không tìm đường vòng. Nội dung đồ án Hébrard / Pineau lấy gián tiếp qua loạt bài Trần Đức Tài (`tvld_tran_duc_tai_2014_tham_vong.json`). Muốn đọc Gallica (Bulletin économique, L'Avenir du Tonkin, Annuaire, Madrolle sau 1902, Bouvard 1917) phải mở bằng trình duyệt thật.
+- **Thư viện tỉnh Lâm Đồng – kho sách số** (04/12): mục "Bộ sưu tập số → Địa chí Lâm Đồng" trỏ tới `http://thuvienlamdong.org.vn:84/handle/DL_134679/141` (DSpace, nơi có PDF *Địa chí Đà Lạt*, *Đà Lạt xưa*…): máy không kết nối được (cổng 84, chỉ http; mạng máy chỉ ra https cổng thường). Mục lục OPAC (`opac.thuvienlamdong.org.vn:4443`) cũng không vào được; trang ebook sachweb.com báo lỗi. Bài giới thiệu sách *Địa chí Đà Lạt (Monographie de Dalat)* trên trang tin không có nội dung. Trang "Sức hút của nhà ga…" (2020) không có chữ (chắc là ảnh). Cần anh mở kho DSpace bằng trình duyệt ở mạng thường.
 - **Tạp chí Khoa học Đại học Đà Lạt** (tckh.dlu.edu.vn): máy không kết nối được.
 - **Tập san Sử Địa số 23–24 "Đặc khảo Đà Lạt"** (1971) có trên Internet Archive nhưng là sách còn bản quyền, tải lên không rõ phép → chưa đọc, cần anh quyết.
 - **P. Bouvard, *Le Lang-Bian… sanatorium et chasses* (1917)**: chỉ có trên Gallica (403) — không có bản trên Internet Archive (03/12).

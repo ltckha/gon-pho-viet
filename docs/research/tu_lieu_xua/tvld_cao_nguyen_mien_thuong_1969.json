@@ -1,0 +1,310 @@
+{
+ "tai_lieu": {
+  "ten": "Cao nguyên miền Thượng (các mục Tuyên Đức, Dalat – xứ hoa anh đào, Đường đi Dalat, Thắng cảnh, Dalat – quê hương của Lan)",
+  "tac_gia": "Cửu Long Giang, Toan Ánh",
+  "nam": 1969,
+  "link": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+  "ban_quyen": "Sách in Sài Gòn 1969, tác giả mất chưa đủ lâu — còn bản quyền ở Việt Nam. Thư viện Lâm Đồng đăng lại phần trích dưới tựa 'Lịch sử tỉnh Tuyên Đức' (03/09/2015). Chỉ trích ngắn.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Bản đăng lại không ghi số trang sách. Bản thân sách là sách tập hợp: có đoạn ghi trích 'Đặc san Xây dựng mới số 3', 'cuốn Đà Lạt của Nha Quốc gia Du lịch', 'cuốn DALAT – Phạm Gia Triếp', 'báo Tự Do Xuân Kỷ Dậu' — đã ghi trong 'trang'. Mốc năm đầu Đà Lạt trong sách (Yersin 1897, đường sắt xong 1950) sai, không dùng. Bỏ phần quân sự (các trường võ bị, tiểu khu) và phần tỉnh Lâm Đồng (Bảo Lộc)."
+ },
+ "du_kien": [
+  {
+   "noi": "Tỉnh Tuyên Đức (tỉnh lỵ Đà Lạt)",
+   "nam": 1961,
+   "trich_goc": "Trong lúc đầu, Thị trưởng thành phố Dalat kiêm nhiệm chức vụ Tỉnh trưởng Tuyên Đức. Sau này hồi cuối năm 1961, tỉnh Tuyên Đức có một ông Tỉnh trưởng riêng biệt nhưng tỉnh lỵ vẫn đặt tại Dalat.",
+   "dien_giai": "Tỉnh Tuyên Đức lập từ quận Dran cũ (nay Đơn Dương) và một phần thị xã Đà Lạt; lúc đầu Thị trưởng Đà Lạt kiêm Tỉnh trưởng, cuối 1961 mới có Tỉnh trưởng riêng, tỉnh lỵ vẫn ở Đà Lạt.",
+   "trang": "mục 'Tuyên Đức' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · bản đăng lại TVLĐ 03/09/2015, không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "khá chắc cho tình hình ~1968–69 (sách in 1969); số liệu hành chính chưa đối chiếu"
+  },
+  {
+   "noi": "Núi Lang Biang",
+   "nam": 1969,
+   "trich_goc": "Núi Lang - Bian 2.163 thước",
+   "dien_giai": "Sách 1969 ghi Lang Biang cao 2.163 m (thấp hơn Chư Yang Sin 2.405 m, Bi Doup 2.267 m); núi Hòn Nga 1.948 m. Nơi khác cùng trang lại ghi 'núi Langbian cao 2.100 thước'.",
+   "trang": "mục 'Tuyên Đức' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · bản đăng lại TVLĐ 03/09/2015, không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "chưa chắc — số đo cũ, các nguồn nay ghi khác"
+  },
+  {
+   "noi": "Đập Suối Vàng – nhà máy điện Ankroët",
+   "nam": 1969,
+   "trich_goc": "Trên sông này có xây một cái đập ở Suối Vàng và một nhà máy thủy điện ở Ankroét cung cấp điện cho thị xã Dalat.",
+   "dien_giai": "Sông Đa Dung (nguồn từ Lang Biang) có đập Suối Vàng và nhà máy thủy điện Ankroët cấp điện cho Đà Lạt; hồ đập Suối Vàng rộng ~120 mẫu tây, có cá.",
+   "trang": "mục 'Tuyên Đức' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · bản đăng lại TVLĐ 03/09/2015, không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "khá chắc cho tình hình ~1968–69 (sách in 1969); số liệu hành chính chưa đối chiếu"
+  },
+  {
+   "noi": "Đập Suối Vàng – nhà máy điện Ankroët",
+   "nam": 1952,
+   "trich_goc": "Công việc xây cất nhà máy điện được thực hiện bằng hai giai đoạn: Công tác đầu tiên khởi thủy từ năm 1945, công tác thứ nhì hoàn thành năm 1952.",
+   "dien_giai": "Nhà máy thủy điện Ankroët xây hai đợt: bắt đầu 1945, đợt hai xong 1952. Suối Vàng cách thành phố ~20 km về phía bắc (chỗ khác ghi 18 km); đập đá hình vòng cung.",
+   "trang": "đoạn 'Thắng cảnh Đà Lạt' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "chưa chắc — ec_dap_ankroet_1922_1953.json ghi đập xây 1942–44"
+  },
+  {
+   "noi": "Đường sắt Đà Lạt – Tháp Chàm",
+   "nam": 1969,
+   "trich_goc": "Đường xe lửa từ Dalat đi Tourcham có 53 cây số chạy qua tỉnh Tuyên Đức với các ga: Đa Thọ, Cầu Đất, Trạm Hành, Đơn Dương và Eo Gió (Bellevue).",
+   "dien_giai": "Đoạn đường sắt trong tỉnh Tuyên Đức dài 53 km, qua các ga Đa Thọ, Cầu Đất, Trạm Hành, Đơn Dương, Eo Gió (Bellevue).",
+   "trang": "mục 'Tuyên Đức' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · bản đăng lại TVLĐ 03/09/2015, không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "khá chắc cho tình hình ~1968–69 (sách in 1969); số liệu hành chính chưa đối chiếu"
+  },
+  {
+   "noi": "Đèo Prenn",
+   "nam": 1969,
+   "trich_goc": "Trên đoạn đường này có đèo Prenn dài 10 cây số ở sát ngay của ngõ vào Dalat.",
+   "dien_giai": "Quốc lộ 20 chạy 40 km trong tỉnh Tuyên Đức; đèo Prenn dài 10 km ngay cửa ngõ Đà Lạt.",
+   "trang": "mục 'Tuyên Đức' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · bản đăng lại TVLĐ 03/09/2015, không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "khá chắc cho tình hình ~1968–69 (sách in 1969); số liệu hành chính chưa đối chiếu"
+  },
+  {
+   "noi": "Thác Datanla",
+   "nam": 1969,
+   "trich_goc": "Thác Datanla: Cách Dalat 3 cây số trên quốc lộ 20, ngay khoảng đèo Prenn.",
+   "dien_giai": "Thác Datanla cách Đà Lạt 3 km trên quốc lộ 20, ngay đoạn đèo Prenn.",
+   "trang": "mục 'Tuyên Đức' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · bản đăng lại TVLĐ 03/09/2015, không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "khá chắc cho tình hình ~1968–69 (sách in 1969); số liệu hành chính chưa đối chiếu"
+  },
+  {
+   "noi": "Thác Prenn (vườn thú)",
+   "nam": 1969,
+   "trich_goc": "Thác Prenn và vườn thú: Cách Dalat 10 cây số nằm sát bên quốc lộ số 20,",
+   "dien_giai": "Năm 1969 thác Prenn còn có vườn thú, cách Đà Lạt 10 km, sát quốc lộ 20 (khớp sách du lịch 1961).",
+   "trang": "mục 'Tuyên Đức' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · bản đăng lại TVLĐ 03/09/2015, không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "khá chắc cho tình hình ~1968–69 (sách in 1969); số liệu hành chính chưa đối chiếu"
+  },
+  {
+   "noi": "Thác Liên Khương",
+   "nam": 1969,
+   "trich_goc": "Thác Liên Khương: Gần phi trường Liên Khương và cách Dalat 29 cây số trên đường Dalat đi Saigon",
+   "dien_giai": "Thác Liên Khương gần sân bay, cách Đà Lạt 29 km; thắng cảnh Bồng Lai cách 27 km; thác Gougah 37 km; thác Pongour 50 km (rẽ đường đất ~7 km ở cây số 250).",
+   "trang": "mục 'Tuyên Đức' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · bản đăng lại TVLĐ 03/09/2015, không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "khá chắc cho tình hình ~1968–69 (sách in 1969); số liệu hành chính chưa đối chiếu"
+  },
+  {
+   "noi": "Sân bay Liên Khương",
+   "nam": 1969,
+   "trich_goc": "Hiện nay ở Tuyên Đức có một phi trường ở Liên Khương với một đường bay dài 1.480 thước và rộng 40 thước",
+   "dien_giai": "Năm 1969 đường băng Liên Khương dài 1.480 m, rộng 40 m, đón được máy bay lớn cả ngày lẫn đêm.",
+   "trang": "mục 'Tuyên Đức' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · bản đăng lại TVLĐ 03/09/2015, không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "khá chắc cho tình hình ~1968–69 (sách in 1969); số liệu hành chính chưa đối chiếu"
+  },
+  {
+   "noi": "Đà Lạt (tên gọi)",
+   "nam": 1969,
+   "trich_goc": "Đà Lạt là do phiên âm của chữ Dalat, Da có nghĩa là sông, suối. Lạt là tên một bộ lạc Thượng sinh sống ở đó. Dalat có nghĩa là sông của người Lạt (hiện giờ là suối Cam Ly)",
+   "dien_giai": "Cách giải nghĩa tên Đà Lạt năm 1969: 'Da' = suối, 'Lạt' = tộc người Lạt → suối của người Lạt, tức suối Cam Ly.",
+   "trang": "mục 'Dalat – xứ hoa anh đào' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "chắc là cách giải nghĩa phổ biến; nguồn gốc từ thì nhiều thuyết"
+  },
+  {
+   "noi": "Thị xã Đà Lạt (khu phố)",
+   "nam": 1969,
+   "trich_goc": "Đà Lạt được chia làm 10 khu phố, mỗi khu phố có một Hội đồng khu phố dân cử.",
+   "dien_giai": "Năm ~1969 Đà Lạt chia 10 khu phố gồm 42 ấp Đời Mới; Hội đồng thành phố 9 người, nhiệm kỳ 2 năm. Dân số ~75.000.",
+   "trang": "mục 'Dalat – xứ hoa anh đào' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "khá chắc cho tình hình ~1968–69 (sách in 1969); số liệu hành chính chưa đối chiếu"
+  },
+  {
+   "noi": "Chùa Linh Sơn, Linh Quang, Linh Phong, Viên Quang",
+   "nam": 1969,
+   "trich_goc": "Về phật giáo ở Đà Lạt có 4 ngôi chùa: Chùa Linh Sơn, chùa Linh Quang, chùa Linh Phong và chùa Viên Quang.",
+   "dien_giai": "Sách 1969 kể 4 chùa ở Đà Lạt: Linh Sơn, Linh Quang, Linh Phong, Viên Quang (chưa có chùa Linh Phước trong danh sách).",
+   "trang": "mục 'Dalat – xứ hoa anh đào' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "chưa chắc — danh sách có thể chưa đủ"
+  },
+  {
+   "noi": "Các cơ sở Công giáo Đà Lạt",
+   "nam": 1969,
+   "trich_goc": "Thánh đường Saint Nicolas, Giáo Hoàng chủng viện, tu viện Đa Minh, Tu viện Lazristen dòng La San, Nhà dòng Chúa Cứu Thế, Domaine de Marie, Dòng Franciscain và dòng Châu Sơn.",
+   "dien_giai": "Cơ sở Công giáo năm 1969: nhà thờ Saint Nicolas (nhà thờ Con Gà), Giáo hoàng chủng viện, tu viện Đa Minh, dòng La San, Chúa Cứu Thế, Domaine de Marie, Phanxicô, dòng Châu Sơn.",
+   "trang": "mục 'Dalat – xứ hoa anh đào' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "khá chắc cho tình hình ~1968–69 (sách in 1969); số liệu hành chính chưa đối chiếu"
+  },
+  {
+   "noi": "Thánh thất Cao Đài Đa Phước, Đa Thành",
+   "nam": 1969,
+   "trich_goc": "Thánh thất Đa Phước theo về Tây Ninh và Thánh Thất Đa Thành theo về Bến Tre.",
+   "dien_giai": "Cao Đài ở Đà Lạt có 2 thánh thất: Đa Phước (phái Tây Ninh) và Đa Thành (phái Bến Tre). Tin Lành có 3 cơ sở.",
+   "trang": "mục 'Dalat – xứ hoa anh đào' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "khá chắc cho tình hình ~1968–69 (sách in 1969); số liệu hành chính chưa đối chiếu"
+  },
+  {
+   "noi": "Trại Hầm (mận)",
+   "nam": 1969,
+   "trich_goc": "Mận Trại Hầm nổi iếng ngon và được gửi bán v Saigon rất nhiều.",
+   "dien_giai": "Mận Trại Hầm nổi tiếng ngon, gửi bán nhiều về Sài Gòn; dâu tây trồng nhiều ở khu phố IX, nhất là ấp Hà Đông và Nghệ Tĩnh.",
+   "trang": "mục 'Dalat – xứ hoa anh đào' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "chắc; chữ bản đăng lại lỗi gõ ('iếng', 'v')"
+  },
+  {
+   "noi": "Trại Mát (xưởng sứ cao lanh)",
+   "nam": 1969,
+   "trich_goc": "Ở khu phố X, tại Trại Mát có xưởng làm đồ sứ, nguyên liệu là Cao Lanh.",
+   "dien_giai": "Trại Mát (khu phố X) có xưởng đồ sứ dùng cao lanh; Đà Lạt có 2 lò nhựa thông, 8 xưởng cưa lớn, nhà máy nước đá; nghề mứt mận, rượu dâu.",
+   "trang": "mục 'Dalat – xứ hoa anh đào' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "khá chắc cho tình hình ~1968–69 (sách in 1969); số liệu hành chính chưa đối chiếu"
+  },
+  {
+   "noi": "Trại chăn nuôi Cam Ly, La Savoisienne",
+   "nam": 1969,
+   "trich_goc": "Đà Lạt cũng có bốn trại chăn nuôi: Các trại Cam Ly, La Savoisinenne, Datria và Touloux.",
+   "dien_giai": "Năm 1969 còn 4 trại chăn nuôi: Cam Ly, La Savoisienne, Datria, Touloux; cả thị xã ~1.300 bò, 200 trâu. (So với 1953: Đankia, Cam Ly, Saint Benoît, Savoie.)",
+   "trang": "mục 'Dalat – xứ hoa anh đào' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "chắc; số heo trong bản đăng lại bị gõ sai (7.5400)"
+  },
+  {
+   "noi": "Chợ Đà Lạt (chợ mới)",
+   "nam": 1969,
+   "trich_goc": "Chợ Đà Lạt là một ngôi chợ lớn, cao 2 tầng, độc nhất ở Việt Nam, kiến trúc rất đẹp và tiện lợi cho người mua bán.",
+   "dien_giai": "Năm 1969 Chợ Đà Lạt (chợ mới, xây đầu thập niên 1960) được tả là chợ 2 tầng, 'độc nhất ở Việt Nam'.",
+   "trang": "mục 'Dalat – xứ hoa anh đào' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "khá chắc cho tình hình ~1968–69 (sách in 1969); số liệu hành chính chưa đối chiếu"
+  },
+  {
+   "noi": "Đà Lạt (trường học)",
+   "nam": 1969,
+   "trich_goc": "Về Tiểu học, có 16 trường công lập tổng cộng 141 lớp. Tổng số nam nữ học sinh của các trường này lên tới vào khoảng 8.000 em.",
+   "dien_giai": "Khoảng 1969: 16 trường tiểu học công (~8.000 em), 2 trường trung học công (1 nam, 1 nữ, ~3.000 em), 8 trung học tư (~5.100 em), 1 trường kỹ thuật (90 em), ~1.500 em học chương trình Pháp; có Viện Đại học Đà Lạt.",
+   "trang": "mục 'Dalat – xứ hoa anh đào' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "khá chắc cho tình hình ~1968–69 (sách in 1969); số liệu hành chính chưa đối chiếu"
+  },
+  {
+   "noi": "Viện Pasteur Đà Lạt",
+   "nam": 1936,
+   "trich_goc": "Viện Pasteur Đà Lạt, thành lập năm 1936, được trang bị dụng cụ tối tân",
+   "dien_giai": "Sách 1969 ghi Viện Pasteur lập năm 1936 (khớp ec_vien_pasteur: mở 1/1/1936).",
+   "trang": "mục 'Dalat – xứ hoa anh đào' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "chắc (có nguồn thứ hai)"
+  },
+  {
+   "noi": "Lăng Nguyễn Hữu Hào (Quận công Long Mỹ)",
+   "nam": 1969,
+   "trich_goc": "Lăng Quận Công Long Mỹ",
+   "dien_giai": "Lăng Quận công Long Mỹ (Nguyễn Hữu Hào, ông ngoại Nam Phương Hoàng hậu) được kể trong danh sách thắng cảnh, kiến trúc của Đà Lạt năm 1969, cạnh rừng Ái Ân, ngọn Robin.",
+   "trang": "mục 'Dalat – xứ hoa anh đào' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "khá chắc cho tình hình ~1968–69 (sách in 1969); số liệu hành chính chưa đối chiếu"
+  },
+  {
+   "noi": "Đường lên Đà Lạt (đường Blao)",
+   "nam": 1969,
+   "trich_goc": "Đà Lạt cách Saigon 250 km đường thẳng. Còn đi vòng đường xe theo triền núi thì cách 305 km nếu đi qua Blao, và cách 375 km nếu đi qua Phan Thiết.",
+   "dien_giai": "Sài Gòn – Đà Lạt: 305 km qua Blao, 375 km qua Phan Thiết; Di Linh còn 80 km nữa, ngang các thác Pongour, Gougah, Liên Khương.",
+   "trang": "đoạn 'Đường đi Dalat' (sách ghi trích Đặc san Xây dựng mới số 3) · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "khá chắc cho tình hình ~1968–69 (sách in 1969); số liệu hành chính chưa đối chiếu"
+  },
+  {
+   "noi": "Đường sắt Đà Lạt – Tháp Chàm",
+   "nam": 1922,
+   "trich_goc": "năm 1922 kỹ sư Porte của Công ty thầu khoán Á Châu mới được ủy việc nghiên cứu làm đường xe lửa có răng khế nối liền Krongpha đến Đà Lạt.",
+   "dien_giai": "Theo đoạn trích: năm 1922 kỹ sư Porte (Công ty thầu khoán Á Châu) nghiên cứu đoạn răng cưa Krông Pha – Đà Lạt; Krông Pha – Bellevue (10 km) xong 1928; Bellevue – Dran (5 km) xong 1929.",
+   "trang": "đoạn 'Đường đi Dalat' (sách ghi trích Đặc san Xây dựng mới số 3) · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "chưa chắc — đoạn này ghi 'Arbre Broyé xong 1950', sai với ec_duong_sat_langbiang (tàu tới Đà Lạt 1/12/1932)"
+  },
+  {
+   "noi": "Hầm Arbre Broyé (đường sắt răng cưa)",
+   "nam": 1932,
+   "trich_goc": "Có đoạn phải đục hầm rất nhiều. Hầm dài nhất là ở Broyé dài tới 650m.",
+   "dien_giai": "Hầm dài nhất tuyến là hầm Arbre Broyé, 650 m; đoạn Krông Pha – Bellevue 8 km leo từ 180 m lên 1.000 m (dốc 12%); tàu kéo được 65 tấn lúc lên, 55 tấn lúc xuống.",
+   "trang": "đoạn 'Đường đi Dalat' (sách ghi trích Đặc san Xây dựng mới số 3) · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "khá chắc cho số đo; năm 1932 là năm thông tuyến (theo ec_duong_sat)"
+  },
+  {
+   "noi": "Đường sắt Đà Lạt – Tháp Chàm (cảnh dọc đường)",
+   "nam": 1969,
+   "trich_goc": "Từ Dran đến Bosquet (km 72) là đồn điền trồng trà.",
+   "dien_giai": "Cảnh hai bên đường tàu: Tháp Chàm – Đông Mé (km 14) lúa, ngô, thuốc lá; tới Krông Pha (km 41) đồng cỏ khô; tới Bellevue (km 51) 8 km răng cưa giữa rừng thông; tới Dran (km 56) vườn rau; tới Bosquet (km 72) đồi trà.",
+   "trang": "đoạn 'Đường đi Dalat' (sách ghi trích Đặc san Xây dựng mới số 3) · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "khá chắc cho tình hình ~1968–69 (sách in 1969); số liệu hành chính chưa đối chiếu"
+  },
+  {
+   "noi": "Hồ Than Thở",
+   "nam": 1969,
+   "trich_goc": "Nằm về phía Đông Bắc thành phố (khoảng 5 cây số) trước kia là một vùng hoang vu.",
+   "dien_giai": "Hồ Than Thở cách thành phố ~5 km phía đông bắc; sách giải thích tên hồ từ tiếng gió lau lách 'như tiếng thở dài', rồi chép truyện Hoàng Tùng – Mai Nương (đặt vào năm 1788, thời Tây Sơn).",
+   "trang": "đoạn 'Thắng cảnh Đà Lạt' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "chắc là sách chép vậy; truyện Hoàng Tùng – Mai Nương là truyền thuyết văn nhân đặt ra, không phải sử"
+  },
+  {
+   "noi": "Hồ Mê Linh (Saint-Benoît)",
+   "nam": 1969,
+   "trich_goc": "Dải nước trong xanh của Hồ Than Thở vượt qua đập nước nhân tạo, trầm lặng chảy theo một dòng suối nhỏ đổ về Hồ Mê Linh (St. Benoit).",
+   "dien_giai": "Hồ Mê Linh (tên Pháp Saint-Benoît) nhận nước từ hồ Than Thở qua đập và suối nhỏ; quanh hồ có biệt thự, có đường nhỏ lát đá đi dạo.",
+   "trang": "đoạn 'Thắng cảnh Đà Lạt' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "khá chắc cho tình hình ~1968–69 (sách in 1969); số liệu hành chính chưa đối chiếu"
+  },
+  {
+   "noi": "Hồ Xuân Hương (Hồ Lớn)",
+   "nam": 1969,
+   "trich_goc": "Hai hoa viên công cộng: Tao Đàn, Bích Câu được tạo lập, dùng làm chỗ dừng chân, nghỉ mát cho du khách.",
+   "dien_giai": "Năm ~1969 gọi là 'Hồ Lớn', chu vi gần 5.000 m; quanh hồ có hai vườn hoa Tao Đàn và Bích Câu, thuyền đạp pédalo, đèn néon quanh hồ.",
+   "trang": "đoạn 'Thắng cảnh Đà Lạt' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "khá chắc cho tình hình ~1968–69 (sách in 1969); số liệu hành chính chưa đối chiếu"
+  },
+  {
+   "noi": "Thác Cam Ly",
+   "nam": 1969,
+   "trich_goc": "Cách thành phố hai cây số về phía Nam. Nước từ Hồ Lớn chảy về đổ trên những tảng sa thạch to lớn",
+   "dien_giai": "Thác Cam Ly cách thành phố 2 km, nước từ Hồ Lớn chảy xuống qua đá sa thạch; năm ~1969 đã làm thêm một hai chiếc cầu gỗ.",
+   "trang": "đoạn 'Thắng cảnh Đà Lạt' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "khá chắc cho tình hình ~1968–69 (sách in 1969); số liệu hành chính chưa đối chiếu"
+  },
+  {
+   "noi": "Khu Hòa Bình (chợ lan Tết)",
+   "nam": 1969,
+   "trich_goc": "Vào những tháng cuối năm âm lịch, người ta thấy các cụ hay la cà khu Hòa Bình không phải đi sắm tết mà là đi xem Lan",
+   "dien_giai": "Cuối năm âm lịch các cụ đồ nho (như cụ Cử Tây Hồ Bùi Tấn, thi sĩ Mai Đình) ra khu Hòa Bình xem, mua lan chơi Tết.",
+   "trang": "đoạn 'Dalat – quê hương của Lan' (sách ghi trích báo Tự Do Xuân Kỷ Dậu 1969, Việt Hùng) · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "khá chắc cho tình hình ~1968–69 (sách in 1969); số liệu hành chính chưa đối chiếu"
+  },
+  {
+   "noi": "Đường Hùng Vương (trại lan Nguyễn Diệp)",
+   "nam": 1969,
+   "trich_goc": "Đó là ông Nguyễn Diệp hiện có trại trồng Lan ở đường Hùng Vương, cạnh suối Cam Ly.",
+   "dien_giai": "Năm 1969 có trại lan của ông Nguyễn Diệp (nguyên đánh xe ngựa) ở đường Hùng Vương cạnh suối Cam Ly, và trại ông Nguyễn Ngọc Giác ở đường Lý Thái Tổ.",
+   "trang": "đoạn 'Dalat – quê hương của Lan' (sách ghi trích báo Tự Do Xuân Kỷ Dậu 1969, Việt Hùng) · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "khá chắc cho tình hình ~1968–69 (sách in 1969); số liệu hành chính chưa đối chiếu"
+  },
+  {
+   "noi": "Triển lãm lan Đà Lạt",
+   "nam": 1958,
+   "trich_goc": "Trong cuộc triễn lãm hoa Lan ở Đà Lạt cuối năm 1958, một chậu Lan Kim Điệp bán được 2.000 trong khi đó có người thích một cây Lan Giả Hạc Tím đã mua nó với giá 3.000 đồng.",
+   "dien_giai": "Cuối năm 1958 có triển lãm lan ở Đà Lạt; hoàng tử Maroc Abdallah ghé xem, viết sổ vàng.",
+   "trang": "đoạn 'Dalat – quê hương của Lan' (sách ghi trích báo Tự Do Xuân Kỷ Dậu 1969, Việt Hùng) · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "khá chắc cho tình hình ~1968–69 (sách in 1969); số liệu hành chính chưa đối chiếu"
+  }
+ ]
+}

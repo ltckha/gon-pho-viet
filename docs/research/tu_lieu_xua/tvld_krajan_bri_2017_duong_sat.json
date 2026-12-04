@@ -1,0 +1,40 @@
+{
+ "tai_lieu": {
+  "ten": "Chờ bóng tàu dưới lớp sương xưa",
+  "tac_gia": "Krajan Bri (báo Khoa học Phổ thông)",
+  "nam": 2017,
+  "link": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=cho-bong-tau-duoi-lop-suong-xua_1971",
+  "ban_quyen": "Bài báo còn bản quyền. Chỉ trích ngắn.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Tùy bút, ít số liệu; chỉ lấy vài dữ kiện về số phận tuyến đường sắt sau 1975. Bài ghi tuyến dài 85 km, xây 33 năm (con số tác giả tự tính)."
+ },
+ "du_kien": [
+  {
+   "noi": "Đường sắt Đà Lạt – Tháp Chàm",
+   "nam": 1976,
+   "trich_goc": "quyết định của ai đó vào mùa khô năm 1976 khi bỗng dưng cho đổ người tháo bỏ con đường sắt răng cưa Tháp Chàm - Đà Lạt. Họ phá 20 cây số",
+   "dien_giai": "Mùa khô năm 1976 bắt đầu tháo dỡ đường sắt răng cưa Tháp Chàm – Đà Lạt (20 km đầu), phần còn lại bị lấy dần làm phế liệu nhiều năm sau.",
+   "trang": "Khoa học Phổ thông, ~10/2017 (bản đăng lại TVLĐ 16/10/2017; không ghi số, trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=cho-bong-tau-duoi-lop-suong-xua_1971",
+   "do_chac": "chưa chắc — tùy bút, chưa đối chiếu văn bản"
+  },
+  {
+   "noi": "Ga Đà Lạt – Trại Mát",
+   "nam": 2017,
+   "trich_goc": "Nay người ta tận dụng 7 cây số duy nhất may thay sót lại kia để làm du lịch đó mà, là cho tàu dầu chạy đến Trại Mát đó.",
+   "dien_giai": "Còn lại 7 km Đà Lạt – Trại Mát, chạy tàu du lịch.",
+   "trang": "Khoa học Phổ thông, ~10/2017 (bản đăng lại TVLĐ 16/10/2017; không ghi số, trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=cho-bong-tau-duoi-lop-suong-xua_1971",
+   "do_chac": "chắc (hiện trạng)"
+  },
+  {
+   "noi": "Đầu máy răng cưa (bán sang Thụy Sĩ)",
+   "nam": 1990,
+   "trich_goc": "vào đầu thập niên 1990 thế kỷ trước, chính người Thụy Sĩ đã tìm sang Việt Nam để mua lại chiếc đầu máy Fuka kia để đưa về làm kỷ niệm.",
+   "dien_giai": "Đầu thập niên 1990 người Thụy Sĩ mua lại đầu máy răng cưa (hãng 'Furka' theo bài) từ Việt Nam theo giá phế liệu, đưa về chạy tàu du lịch ở Thụy Sĩ.",
+   "trang": "Khoa học Phổ thông, ~10/2017 (bản đăng lại TVLĐ 16/10/2017; không ghi số, trang)",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=cho-bong-tau-duoi-lop-suong-xua_1971",
+   "do_chac": "chưa chắc — tên hãng/tuyến ghi lẫn 'Furka'/'Fuka'"
+  }
+ ]
+}

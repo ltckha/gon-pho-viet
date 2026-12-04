@@ -7,7 +7,7 @@
  "chu_de": "ấp, làng xưa",
  "tieu_de": "Cái ấp mang tên quê Nghệ, quê Tĩnh",
  "cau_mo": "Mình đang qua ấp Nghệ Tĩnh. Nghe tên là biết người lập ấp quê ở đâu rồi đó bà con.",
- "bai_ke": "Bà con mình ơi, đây là ấp Nghệ Tĩnh. Nghe tên là đoán được ngay: người lập ấp quê Nghệ An, Hà Tĩnh.\n\nChuyện bắt đầu từ chuyện rau. Những năm 1930, Đà Lạt đông người Pháp lên nghỉ, lên dưỡng bệnh, nên cần rau tươi. Mà hồi đó trên này chưa có mấy vườn rau. Theo báo Tuổi Trẻ, có lúc rau còn phải chở từ tận Hà Nội vô.\n\nVậy là người các tỉnh ngoài Bắc, ngoài Trung được rủ lên cao nguyên làm vườn. Báo Tuổi Trẻ kể, từ trước đó mấy năm đã có người đưa nông dân Nghệ An, Hà Tĩnh lên Đà Lạt trồng rau. Lên tới nơi, họ mới thấy cái lạnh quanh năm, đất đồi, đất dốc, khác hẳn đồng bằng quê nhà.\n\nTới năm 1940, ấp Nghệ Tĩnh thành hình, chừng bảy chục hộ, trên khoảng ba mươi sáu héc-ta đất. Cũng là lúc làng hoa Hà Đông của người ngoài Bắc vừa đứng vững được hai năm.\n\nBáo Pháp Luật xếp Nghệ Tĩnh vào hàng những làng rau, làng hoa đầu tiên của Đà Lạt, cùng với Hà Đông, Thái Phiên, Đa Thiện, Trại Hầm, Vạn Thành. Mỗi ấp một quê, mà chung một nghề: lấy đất đồi làm vườn.\n\nSách xưa của người Pháp ghi: đất đồi quanh Đà Lạt chưa ai cày bao giờ, phải bón phân, làm đất mấy lần cho hết chua mới trồng được. Mấy chục hộ xứ Nghệ cứ vậy mà cuốc, mà bón, giữ rau qua mấy mùa sương.\n\nVậy đó bà con. Cái tên ấp nghe như một tấm bản đồ: muốn biết người trong ấp từ đâu tới, cứ đọc tên ấp là ra.",
+ "bai_ke": "Bà con mình ơi, đây là ấp Nghệ Tĩnh. Nghe tên là đoán được ngay: người lập ấp quê Nghệ An, Hà Tĩnh.\n\nChuyện bắt đầu từ chuyện rau. Những năm 1930, Đà Lạt đông người Pháp lên nghỉ, lên dưỡng bệnh, nên cần rau tươi. Mà hồi đó trên này chưa có mấy vườn rau. Theo báo Tuổi Trẻ, có lúc rau còn phải chở từ tận Hà Nội vô.\n\nVậy là người các tỉnh ngoài Bắc, ngoài Trung được rủ lên cao nguyên làm vườn. Báo Tuổi Trẻ kể, từ trước đó mấy năm đã có người đưa nông dân Nghệ An, Hà Tĩnh lên Đà Lạt trồng rau. Lên tới nơi, họ mới thấy cái lạnh quanh năm, đất đồi, đất dốc, khác hẳn đồng bằng quê nhà.\n\nCũng theo báo này, tới năm 1940, ấp Nghệ Tĩnh thành hình, chừng bảy chục hộ, trên khoảng ba mươi sáu héc-ta đất. Cũng là lúc làng hoa Hà Đông của người ngoài Bắc vừa đứng vững được hai năm.\n\nBáo Pháp Luật xếp Nghệ Tĩnh vào hàng những làng rau, làng hoa đầu tiên của Đà Lạt, cùng với Hà Đông, Thái Phiên, Đa Thiện, Trại Hầm, Vạn Thành. Mỗi ấp một quê, mà chung một nghề: lấy đất đồi làm vườn.\n\nSách xưa của người Pháp ghi: đất đồi quanh Đà Lạt chưa ai cày bao giờ, phải bón phân, làm đất mấy lần cho hết chua mới trồng được. Mấy chục hộ xứ Nghệ cứ vậy mà cuốc, mà bón, giữ rau qua mấy mùa sương.\n\nVậy đó bà con. Cái tên ấp nghe như một tấm bản đồ: muốn biết người trong ấp từ đâu tới, cứ đọc tên ấp là ra.",
  "nguon_du_kien": [
   {
    "du_kien": "Thập niên 1930 nhu cầu rau tươi ở Đà Lạt tăng (lính, khách Pháp lên dưỡng bệnh); chưa có vườn rau, rau phải chở từ Hà Nội",
@@ -51,10 +51,17 @@
     "https://nominatim.openstreetmap.org/search?q=%E1%BA%A4p+Ngh%E1%BB%87+T%C4%A9nh&countrycodes=vn&format=jsonv2"
    ],
    "do_chac": "cao"
+  },
+  {
+   "du_kien": "Đối chiếu: loạt bài Tuổi Trẻ 2017 'Chuyện Đà Lạt không phải ai cũng biết' (bản đăng lại ở Thư viện Lâm Đồng) cũng ghi năm 1940, 36 ha cho 70 hộ — cùng một tờ báo nên vẫn nói 'theo báo Tuổi Trẻ'",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=chuyen-da-lat-khong-phai-ai-cung-biet---ky-7-buoi-dau-trong-rau_2200"
+   ],
+   "do_chac": "vừa"
   }
  ],
  "lat": 11.9584308,
  "lon": 108.4379505,
- "ngay_kiem": "2026-12-02",
+ "ngay_kiem": "2026-12-04",
  "chua_chac": false
 }

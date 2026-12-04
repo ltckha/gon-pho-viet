@@ -6,7 +6,7 @@
  "loai": "chuyen_xua",
  "tieu_de": "Nhà hát giữa đồi chè",
  "cau_mo": "Đồi chè Cầu Đất hồi thập niên 1930 đông người làm như một thị trấn nhỏ, có cả nhà hát riêng. Báo xưa còn ghi lại mấy đêm vui của dân trong sở đó bà con.",
- "bai_ke": "Bà con mình ơi, đồi chè Cầu Đất hồi thập niên 1930 không chỉ có chè. Ở đây đông người làm lắm, và báo xưa còn ghi lại mấy đêm vui của dân trong sở.\n\nBáo thời đó ghi sở chè ở Entrerays, tức Cầu Đất, cách Đà Lạt hai mươi hai cây số, có gần một ngàn sáu trăm người làm. Ở Entrerays còn có cả một ông cò cảnh sát riêng. Một vùng đồi mà đông như thị trấn nhỏ.\n\nTháng 11 năm 1937, viên chức sở Trà Cầu Đất, cùng người làm sở Hỏa xa, Lục lộ, Kiểm lâm ở Entrerays và hương chức làng Trường Xuân, rủ nhau tổ chức ba đêm hát bội, diễn tuồng. Tiền bán vé, tiền khán giả cho thêm, gom lại gửi giúp đồng bào ngoài Bắc bị lụt. Ông giám đốc công ty chè cũng góp tiền.\n\nTới ngày 23 tháng 4 năm 1939, sở chè khánh thành một nhà hát mới cất ngay trong sở. Ông Trương Tiến Đức, người từng đứng đầu ban tổ chức mấy đêm hát giúp lụt, đọc diễn văn kể lợi ích của nhà hát đối với \"dân tình trong sở\".\n\nHôm đó còn có thi bóng bàn, đá banh. Trận chung kết bóng đá bất phân thắng bại, nên cái cúp chia đôi. Báo cũng góp ý nhỏ: nhà hát nên đặt thêm cửa, sửa lại mái cho hợp vệ sinh.\n\nVậy đó bà con. Giữa đồi chè sương phủ, có một thời người làm chè cũng có nhà hát của mình, có những đêm hát bội, có trận banh chia đôi cái cúp.",
+ "bai_ke": "Bà con mình ơi, đồi chè Cầu Đất hồi thập niên 1930 không chỉ có chè. Ở đây đông người làm lắm, và báo xưa còn ghi lại mấy đêm vui của dân trong sở.\n\nBáo thời đó ghi sở chè ở Entrerays, tức Cầu Đất, cách Đà Lạt hai mươi hai cây số, có gần một ngàn sáu trăm người làm. Báo Pháp năm 1941 thì đếm chừng một ngàn rưỡi. Ở Entrerays còn có cả một ông cò cảnh sát riêng. Một vùng đồi mà đông như thị trấn nhỏ.\n\nTháng 11 năm 1937, viên chức sở Trà Cầu Đất, cùng người làm sở Hỏa xa, Lục lộ, Kiểm lâm ở Entrerays và hương chức làng Trường Xuân, rủ nhau tổ chức ba đêm hát bội, diễn tuồng. Tiền bán vé, tiền khán giả cho thêm, gom lại gửi giúp đồng bào ngoài Bắc bị lụt. Ông giám đốc công ty chè cũng góp tiền.\n\nTới ngày 23 tháng 4 năm 1939, sở chè khánh thành một nhà hát mới cất ngay trong sở. Ông Trương Tiến Đức, người từng đứng đầu ban tổ chức mấy đêm hát giúp lụt, đọc diễn văn kể lợi ích của nhà hát đối với \"dân tình trong sở\".\n\nHôm đó còn có thi bóng bàn, đá banh. Trận chung kết bóng đá bất phân thắng bại, nên cái cúp chia đôi. Báo cũng góp ý nhỏ: nhà hát nên đặt thêm cửa, sửa lại mái cho hợp vệ sinh.\n\nVậy đó bà con. Giữa đồi chè sương phủ, có một thời người làm chè cũng có nhà hát của mình, có những đêm hát bội, có trận banh chia đôi cái cúp.",
  "nguon_du_kien": [
   {
    "du_kien": "Sở chè Entrerays (Société des Plantations de thé à Entrerays) cách Dalat 22 cây số có gần 1.600 người làm [Tiếng dân, số 1254, 10/9/1938, tr. 1]. Bài báo kể việc khác; chỉ lấy số người làm",
@@ -39,10 +39,18 @@
     "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t"
    ],
    "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Đối chiếu số người: 10/1938 làng thợ đồn điền ~1.000 người (khách Cercle annamite thuật lại); 18/6/1941 Decoux thăm, đồn điền có 1.500 người làm, toàn người Việt các tỉnh Trung Kỳ → số 1.600 (Tiếng dân 1938) là một nguồn, bài nêu thêm số 1941",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=18",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=22"
+   ],
+   "do_chac": "cao"
   }
  ],
  "lat": 11.8777526,
  "lon": 108.5603366,
- "ngay_kiem": "2026-12-02",
+ "ngay_kiem": "2026-12-04",
  "chua_chac": false
 }

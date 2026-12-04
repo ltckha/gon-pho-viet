@@ -2030,7 +2030,9 @@
      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Hotel_du_Parc.pdf",
      "docs/research/chuyen_pho/tran-phu.json (kho)",
      "https://mia.vn/cam-nang-du-lich/du-parc-hotel-dalat-review-19738",
-     "https://groups.google.com/g/dalatvanhoc/c/_wSXANl-hQs"
+     "https://groups.google.com/g/dalatvanhoc/c/_wSXANl-hQs",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Grds_Hotels_indochinois.pdf#page=22",
+     "https://archive.org/details/ldpd_6345193_000"
     ],
     "nguon_du_kien": [
      {
@@ -2083,9 +2085,17 @@
        "https://groups.google.com/g/dalatvanhoc/c/_wSXANl-hQs"
       ],
       "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đối chiếu: tháng 9/1928 công ty được vay 390.000 đồng xây khách sạn mới 68 phòng; Glimpses 1938 ghi Hôtel du Parc 70 phòng; 1933 có 4 khách sạn, Du Parc 70 phòng — khớp 'chừng bảy chục'",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Grds_Hotels_indochinois.pdf#page=22",
+       "https://archive.org/details/ldpd_6345193_000"
+      ],
+      "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -3994,7 +4004,9 @@
      "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho, dò từ bản đồ AMS 1963)",
      "data/chuyen/khu-hoa-binh.json (kho)",
      "https://baophapluat.vn/da-lat-suc-hut-la-ki-cua-pho-doc-post242247.html",
-     "https://thuviennhadat.vn/bang-gia-dat/lam-dong/thanh-pho-da-lat/le-dai-hanh-phuong-1"
+     "https://thuviennhadat.vn/bang-gia-dat/lam-dong/thanh-pho-da-lat/le-dai-hanh-phuong-1",
+     "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/yersin.aspx",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=10"
     ],
     "nguon_du_kien": [
      {
@@ -4035,9 +4047,17 @@
        "https://thuviennhadat.vn/bang-gia-dat/lam-dong/thanh-pho-da-lat/le-dai-hanh-phuong-1"
       ],
       "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đối chiếu trang đường phố của tỉnh: Lê Đại Hành thời Pháp mang tên Gia Long, từ 1953 là Lê Đại Hành; đường Trần Quang Diệu thời Pháp là Bourgery, 1953 Lý Thái Tổ, sau 1955 Gia Long, 1976 Trần Quang Diệu — khớp chuyện tên Gia Long 'dọn nhà'",
+      "nguon": [
+       "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/yersin.aspx",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_Bourgery_Dalat.pdf#page=10"
+      ],
+      "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -4565,13 +4585,15 @@
    "chuyen_ke": {
     "tieu_de": "Ngôi đình trăm tuổi của dân phu",
     "cau_mo": "Đường 3 Tháng 2 đang dẫn mình đi. Bên đường có một ngôi đình mái ngói, vừa tròn trăm tuổi đó bà con.",
-    "bai_ke": "Bà con mình ơi, đường 3 Tháng 2 là con dốc nối khu chợ với phía đường Phan Đình Phùng. Thời Pháp, nó mang tên Foch. Sau đổi thành Duy Tân, rồi mới là 3 Tháng 2 như bây giờ.\n\nChuyện đáng kể nhất trên con đường này là một ngôi đình: đình An Hòa, ở số 65.\n\nNăm 1925, người Việt lên Đà Lạt phần đông là dân nghèo, làm phu mở đường, xây biệt thự cho người Pháp. Một ông chủ thầu người Việt, chuyên làm đường, làm cầu, đứng ra bỏ tiền mua vật liệu. Còn bà con phu thợ thì góp công sức. Vậy là ngôi đình mọc lên.\n\nĐình An Hòa là một trong những ngôi đình đầu tiên của người Việt ở Đà Lạt. Báo Lâm Đồng còn gọi đây là ngôi đình cổ nhất nơi này.\n\nCó một chuyện nghe kể rất lạ. Ban đầu, đình nhìn ra một con dốc nhỏ bên cạnh. Tới khi người Pháp mở con đường lớn, tức đường 3 Tháng 2 bây giờ, đình làm lễ \"quay mặt\" để nhìn ra đường mới. Đình làng mà đổi hướng thì phải làm lễ thưa với thần. Chuyện này chỉ một tờ báo kể, còn báo khác lại tả hướng đình khác đi, nên mình nghe cho biết thôi nha.\n\nTới bây giờ, mỗi năm đình vẫn làm lễ tế xuân vào tháng ba, tế thu vào tháng bảy âm lịch, y như đình làng ngoài quê.\n\nNăm 2025, đình An Hòa tròn trăm tuổi.\n\nVậy đó bà con. Một mái đình do mấy người làm phu xa quê góp tay dựng nên, giữ nếp làng giữa phố núi.",
+    "bai_ke": "Bà con mình ơi, đường 3 Tháng 2 là con dốc nối khu chợ với phía đường Phan Đình Phùng. Thời Pháp, nó mang tên Foch. Sau đổi thành Duy Tân, rồi mới là 3 Tháng 2 như bây giờ.\n\nChuyện đáng kể nhất trên con đường này là một ngôi đình: đình An Hòa, ở số 65.\n\nNăm 1925, người Việt lên Đà Lạt phần đông là dân nghèo, làm phu mở đường, xây biệt thự cho người Pháp. Một ông chủ thầu người Việt, chuyên làm đường, làm cầu, đứng ra bỏ tiền mua vật liệu. Còn bà con phu thợ thì góp công sức. Vậy là ngôi đình mọc lên.\n\nĐình An Hòa là một trong những ngôi đình đầu tiên của người Việt ở Đà Lạt. Báo Lâm Đồng còn gọi đây là ngôi đình cổ nhất nơi này, dù có sách ghi đình Đa Lạc bên suối Cam Ly còn dựng sớm hơn mấy năm.\n\nCó một chuyện nghe kể rất lạ. Ban đầu, đình nhìn ra một con dốc nhỏ bên cạnh. Tới khi người Pháp mở con đường lớn, tức đường 3 Tháng 2 bây giờ, đình làm lễ \"quay mặt\" để nhìn ra đường mới. Đình làng mà đổi hướng thì phải làm lễ thưa với thần. Chuyện này chỉ một tờ báo kể, còn báo khác lại tả hướng đình khác đi, nên mình nghe cho biết thôi nha.\n\nTới bây giờ, mỗi năm đình vẫn làm lễ tế xuân vào tháng ba, tế thu vào tháng bảy âm lịch, y như đình làng ngoài quê.\n\nNăm 2025, đình An Hòa tròn trăm tuổi.\n\nVậy đó bà con. Một mái đình do mấy người làm phu xa quê góp tay dựng nên, giữ nếp làng giữa phố núi.",
     "nguon": [
      "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
      "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
      "https://thanhnien.vn/doc-nha-lang-da-lat-co-ngoi-dinh-tung-lam-le-quay-mat-185261121203336488.htm",
      "data/chuyen/tran-phu.json (kho, ten_khac_khong_hien)",
-     "https://baolamdong.vn/dinh-an-hoa-ngoi-dinh-100-tuoi-giua-long-pho-404744.html"
+     "https://baolamdong.vn/dinh-an-hoa-ngoi-dinh-100-tuoi-giua-long-pho-404744.html",
+     "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=chuyen-da-lat-khong-phai-ai-cung-biet---ky-7-buoi-dau-trong-rau_2200",
+     "https://journal.hcmue.edu.vn/index.php/hcmuejos/article/viewFile/2447/2408"
     ],
     "nguon_du_kien": [
      {
@@ -4622,9 +4644,17 @@
        "https://baolamdong.vn/dinh-an-hoa-ngoi-dinh-100-tuoi-giua-long-pho-404744.html"
       ],
       "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Soát 04/12: đình Đa Lạc xây năm 1920 (Phùng Thị Vải, Biên niên sử Đà Lạt, loạt bài Tuổi Trẻ 2017) — sớm hơn đình An Hòa (1925) → chữ 'cổ nhất' của Báo Lâm Đồng không khớp, bài nói rõ (xem chuyen_pho/dinh-da-lat.json)",
+      "nguon": [
+       "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=chuyen-da-lat-khong-phai-ai-cung-biet---ky-7-buoi-dau-trong-rau_2200",
+       "https://journal.hcmue.edu.vn/index.php/hcmuejos/article/viewFile/2447/2408"
+      ],
+      "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -5495,14 +5525,16 @@
    "chuyen_ke": {
     "tieu_de": "Con đường từng tên Hoa Hồng",
     "cau_mo": "Con đường mình đang chạy là Huỳnh Thúc Kháng. Thời Pháp, nó có một cái tên rất Đà Lạt: đường Hoa Hồng đó bà con.",
-    "bai_ke": "Bà con mình ơi, đường Huỳnh Thúc Kháng nằm phía nam trung tâm, đi một đoạn là tới căn biệt thự Hằng Nga mà nhiều người lên Đà Lạt muốn ghé.\n\nCon đường này có một cái tên xưa nghe là thương liền. Thời Pháp, nó tên là Rue des Roses, nghĩa là đường Hoa Hồng.\n\nHồi đó, người Pháp đặt cho mấy con đường quanh đây những cái tên hoa. Có đường Hoa Hồng, có đường Hoa Lay-ơn. Một bài báo kể, khi Đà Lạt lớn dần, biệt thự lần lượt mọc lên trên mấy con đường mang tên hoa này. Chỉ trong mấy năm cuối thập niên 1930, số biệt thự cả thành phố tăng thêm chừng một trăm căn.\n\nTới năm 1953, Đà Lạt đổi tên đường một loạt. Đường Hoa Hồng được đặt tên Huỳnh Thúc Kháng, theo tên một nhà nho nổi tiếng đầu thế kỷ hai mươi. Tấm bản đồ Đà Lạt đầu những năm 60 đã ghi tên này. Về sau nhiều con đường đổi tên thêm lần nữa, còn Huỳnh Thúc Kháng thì giữ nguyên tới giờ.\n\nCòn hồi đó con đường có trồng nhiều hoa hồng không? Tụi em chưa tìm được nguồn nào nói vậy, nên không dám kể thêm.\n\nChuyện xưa của riêng con đường, tụi em mới tìm được chừng đó. Bà con nào biết thêm thì kể cho mọi người nghe với.\n\nVậy đó bà con. Tên Hoa Hồng không còn trên tấm bảng. Nhưng đi giữa một thành phố đầy hoa như Đà Lạt, cái tên ấy cũng chẳng mất đi đâu.",
+    "bai_ke": "Bà con mình ơi, đường Huỳnh Thúc Kháng nằm phía nam trung tâm, đi một đoạn là tới căn biệt thự Hằng Nga mà nhiều người lên Đà Lạt muốn ghé.\n\nCon đường này có một cái tên xưa nghe là thương liền. Thời Pháp, nó tên là Rue des Roses, nghĩa là đường Hoa Hồng.\n\nHồi đó, người Pháp đặt cho mấy con đường quanh đây những cái tên hoa. Có đường Hoa Hồng, có đường Hoa Lay-ơn. Một bài báo kể, khi Đà Lạt lớn dần, biệt thự lần lượt mọc lên trên mấy con đường mang tên hoa này. Bài báo ấy ghi, chỉ trong mấy năm cuối thập niên 1930, số biệt thự cả thành phố tăng thêm chừng một trăm căn.\n\nTới năm 1953, Đà Lạt đổi tên đường một loạt. Đường Hoa Hồng được đặt tên Huỳnh Thúc Kháng, theo tên một nhà nho nổi tiếng đầu thế kỷ hai mươi. Tấm bản đồ Đà Lạt đầu những năm 60 đã ghi tên này. Về sau nhiều con đường đổi tên thêm lần nữa, còn Huỳnh Thúc Kháng thì giữ nguyên tới giờ.\n\nCòn hồi đó con đường có trồng nhiều hoa hồng không? Tụi em chưa tìm được nguồn nào nói vậy, nên không dám kể thêm.\n\nChuyện xưa của riêng con đường, tụi em mới tìm được chừng đó. Bà con nào biết thêm thì kể cho mọi người nghe với.\n\nVậy đó bà con. Tên Hoa Hồng không còn trên tấm bảng. Nhưng đi giữa một thành phố đầy hoa như Đà Lạt, cái tên ấy cũng chẳng mất đi đâu.",
     "nguon": [
      "https://baophapluat.vn/nhan-sac-cua-thoi-gian-post74747.html",
      "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
      "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
      "https://store.usgs.gov/assets/MOD/StoreFiles/NGA/L909XDALAT_geo.pdf",
      "ban_do_da_lat/1963/du_lieu/street_names_1963.json (kho, dò từ bản đồ AMS 1963)",
-     "data/chuyen/hang-nga.json (kho)"
+     "data/chuyen/hang-nga.json (kho)",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=187",
+     "https://theses.hal.science/tel-02972839/document#page=118"
     ],
     "nguon_du_kien": [
      {
@@ -5537,9 +5569,17 @@
        "data/chuyen/hang-nga.json (kho)"
       ],
       "do_chac": "cao"
+     },
+     {
+      "du_kien": "Đối chiếu: bài 1954 (Indochine–Sud-Est asiatique) và Berjoan 1944 (dẫn trong luận án Lê Anh Thư) ghi 530 biệt thự năm 1940 — cùng chiều tăng nhanh, nhưng số 327/427 vẫn chỉ một nguồn → kể là 'bài báo ấy ghi'",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=187",
+       "https://theses.hal.science/tel-02972839/document#page=118"
+      ],
+      "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -5818,7 +5858,7 @@
    "chuyen_ke": {
     "tieu_de": "Nhà hát giữa đồi chè",
     "cau_mo": "Đồi chè Cầu Đất hồi thập niên 1930 đông người làm như một thị trấn nhỏ, có cả nhà hát riêng. Báo xưa còn ghi lại mấy đêm vui của dân trong sở đó bà con.",
-    "bai_ke": "Bà con mình ơi, đồi chè Cầu Đất hồi thập niên 1930 không chỉ có chè. Ở đây đông người làm lắm, và báo xưa còn ghi lại mấy đêm vui của dân trong sở.\n\nBáo thời đó ghi sở chè ở Entrerays, tức Cầu Đất, cách Đà Lạt hai mươi hai cây số, có gần một ngàn sáu trăm người làm. Ở Entrerays còn có cả một ông cò cảnh sát riêng. Một vùng đồi mà đông như thị trấn nhỏ.\n\nTháng 11 năm 1937, viên chức sở Trà Cầu Đất, cùng người làm sở Hỏa xa, Lục lộ, Kiểm lâm ở Entrerays và hương chức làng Trường Xuân, rủ nhau tổ chức ba đêm hát bội, diễn tuồng. Tiền bán vé, tiền khán giả cho thêm, gom lại gửi giúp đồng bào ngoài Bắc bị lụt. Ông giám đốc công ty chè cũng góp tiền.\n\nTới ngày 23 tháng 4 năm 1939, sở chè khánh thành một nhà hát mới cất ngay trong sở. Ông Trương Tiến Đức, người từng đứng đầu ban tổ chức mấy đêm hát giúp lụt, đọc diễn văn kể lợi ích của nhà hát đối với \"dân tình trong sở\".\n\nHôm đó còn có thi bóng bàn, đá banh. Trận chung kết bóng đá bất phân thắng bại, nên cái cúp chia đôi. Báo cũng góp ý nhỏ: nhà hát nên đặt thêm cửa, sửa lại mái cho hợp vệ sinh.\n\nVậy đó bà con. Giữa đồi chè sương phủ, có một thời người làm chè cũng có nhà hát của mình, có những đêm hát bội, có trận banh chia đôi cái cúp.",
+    "bai_ke": "Bà con mình ơi, đồi chè Cầu Đất hồi thập niên 1930 không chỉ có chè. Ở đây đông người làm lắm, và báo xưa còn ghi lại mấy đêm vui của dân trong sở.\n\nBáo thời đó ghi sở chè ở Entrerays, tức Cầu Đất, cách Đà Lạt hai mươi hai cây số, có gần một ngàn sáu trăm người làm. Báo Pháp năm 1941 thì đếm chừng một ngàn rưỡi. Ở Entrerays còn có cả một ông cò cảnh sát riêng. Một vùng đồi mà đông như thị trấn nhỏ.\n\nTháng 11 năm 1937, viên chức sở Trà Cầu Đất, cùng người làm sở Hỏa xa, Lục lộ, Kiểm lâm ở Entrerays và hương chức làng Trường Xuân, rủ nhau tổ chức ba đêm hát bội, diễn tuồng. Tiền bán vé, tiền khán giả cho thêm, gom lại gửi giúp đồng bào ngoài Bắc bị lụt. Ông giám đốc công ty chè cũng góp tiền.\n\nTới ngày 23 tháng 4 năm 1939, sở chè khánh thành một nhà hát mới cất ngay trong sở. Ông Trương Tiến Đức, người từng đứng đầu ban tổ chức mấy đêm hát giúp lụt, đọc diễn văn kể lợi ích của nhà hát đối với \"dân tình trong sở\".\n\nHôm đó còn có thi bóng bàn, đá banh. Trận chung kết bóng đá bất phân thắng bại, nên cái cúp chia đôi. Báo cũng góp ý nhỏ: nhà hát nên đặt thêm cửa, sửa lại mái cho hợp vệ sinh.\n\nVậy đó bà con. Giữa đồi chè sương phủ, có một thời người làm chè cũng có nhà hát của mình, có những đêm hát bội, có trận banh chia đôi cái cúp.",
     "nguon": [
      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RcT19380910.1.1",
      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RcT19380910.2.5",
@@ -5827,7 +5867,9 @@
      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19390501.1.3",
      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19390501.2.13",
      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19370728.1.2",
-     "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t"
+     "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=18",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=22"
     ],
     "nguon_du_kien": [
      {
@@ -5861,9 +5903,17 @@
        "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t"
       ],
       "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đối chiếu số người: 10/1938 làng thợ đồn điền ~1.000 người (khách Cercle annamite thuật lại); 18/6/1941 Decoux thăm, đồn điền có 1.500 người làm, toàn người Việt các tỉnh Trung Kỳ → số 1.600 (Tiếng dân 1938) là một nguồn, bài nêu thêm số 1941",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=18",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=22"
+      ],
+      "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -5886,7 +5936,7 @@
     {
      "tieu_de": "Đồi chè gần trăm năm tuổi",
      "cau_mo": "Xe mình đang ra hướng Cầu Đất. Phía trước là những đồi chè xanh mướt, có tuổi gần cả trăm năm rồi đó bà con.",
-     "bai_ke": "Bà con mình ơi, Cầu Đất nằm xa trung tâm Đà Lạt một đoạn, trên vùng đất cao, quanh năm mát lạnh. Sáng sớm ở đây mây còn nằm dưới chân đồi.\n\nNgười Pháp thấy khí hậu vậy thì nghĩ ngay tới cây chè. Họ trồng thử, thấy hợp. Năm 1927, Sở trà Cầu Đất ra đời. Đây là nhà máy chè đầu tiên ở Lâm Đồng.\n\nHồi đó người ta làm chè đen. Chè làm ra được gửi về Pháp, bán sang cả châu Âu.\n\nÍt năm sau, người Pháp dựng một xưởng chè ngay giữa vùng đồi. Nghe kể máy móc trong xưởng được chở nguyên kiện từ châu Âu qua.\n\nCái xưởng ấy bây giờ vẫn còn. Xưởng cũ được sửa lại thành bảo tàng trà, đón khách từ đầu năm 2021. Bà con vô sẽ thấy máy móc xưa, hiểu thêm ngày trước người ta làm chè ra sao.\n\nĐồi chè thì vẫn xanh. Nghe nói đồi nằm ở độ cao hơn một ngàn sáu trăm mét, rộng dần lên khoảng năm trăm héc ta. Sáng sớm, mây phủ kín thung lũng phía dưới, đồi chè nổi lên giữa biển mây. Bởi vậy nhiều người dậy từ tờ mờ sáng chạy lên đây săn mây.\n\nNgày xưa tàu răng cưa cũng từng chạy ngang Cầu Đất, có hẳn một nhà ga. Giờ đường ray không còn chạy tới đây nữa, nhưng đồi chè thì vẫn được chăm, vẫn hái.\n\nVậy đó bà con. Ly trà nóng mình uống ở Đà Lạt, biết đâu lại đến từ một đồi chè đã gần trăm tuổi.",
+     "bai_ke": "Bà con mình ơi, Cầu Đất nằm xa trung tâm Đà Lạt một đoạn, trên vùng đất cao, quanh năm mát lạnh. Sáng sớm ở đây mây còn nằm dưới chân đồi.\n\nNgười Pháp thấy khí hậu vậy thì nghĩ ngay tới cây chè. Họ trồng thử, thấy hợp. Năm 1927, Sở trà Cầu Đất ra đời. Đây là nhà máy chè đầu tiên ở Lâm Đồng.\n\nHồi đó người ta làm chè đen. Chè làm ra được gửi về Pháp, bán sang cả châu Âu.\n\nÍt năm sau, người Pháp dựng một xưởng chè ngay giữa vùng đồi. Nghe kể máy móc trong xưởng được chở nguyên kiện từ châu Âu qua.\n\nCái xưởng ấy bây giờ vẫn còn. Xưởng cũ được sửa lại thành bảo tàng trà, đón khách từ đầu năm 2021. Bà con vô sẽ thấy máy móc xưa, hiểu thêm ngày trước người ta làm chè ra sao.\n\nĐồi chè thì vẫn xanh. Đồi chè trải từ độ cao chừng một ngàn bốn trăm rưỡi lên tới hơn một ngàn sáu trăm mét. Nghe nói nay rộng dần lên khoảng năm trăm héc ta. Sáng sớm, mây phủ kín thung lũng phía dưới, đồi chè nổi lên giữa biển mây. Bởi vậy nhiều người dậy từ tờ mờ sáng chạy lên đây săn mây.\n\nNgày xưa tàu răng cưa cũng từng chạy ngang Cầu Đất, có hẳn một nhà ga. Giờ đường ray không còn chạy tới đây nữa, nhưng đồi chè thì vẫn được chăm, vẫn hái.\n\nVậy đó bà con. Ly trà nóng mình uống ở Đà Lạt, biết đâu lại đến từ một đồi chè đã gần trăm tuổi.",
      "nguon": [
       "https://vnexpress.net/thoi-su/ly-do-tra-cau-dat-qua-tram-nam-van-thom-ngon-3765604.html",
       "https://www.vietnamplus.vn/kham-pha-vung-trong-tra-gan-100-nam-tuoi-tai-da-lat-post613650.vnp",
@@ -5897,7 +5947,10 @@
       "https://mia.vn/cam-nang-du-lich/san-may-doi-che-cau-dat-19414",
       "https://vinwonders.com/vi/wonderpedia/news/doi-che-cau-dat/",
       "https://en.wikipedia.org/wiki/Da_Lat%E2%80%93Thap_Cham_railway",
-      "https://www.sggp.org.vn/theo-dau-tich-duong-sat-co-da-lat-phan-rang-post435805.html"
+      "https://www.sggp.org.vn/theo-dau-tich-duong-sat-co-da-lat-phan-rang-post435805.html",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=22",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=28",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=37"
      ],
      "nguon_du_kien": [
       {
@@ -5954,9 +6007,25 @@
         "https://www.sggp.org.vn/theo-dau-tich-duong-sat-co-da-lat-phan-rang-post435805.html"
        ],
        "do_chac": "cao"
+      },
+      {
+       "du_kien": "Soát 04/12: báo Pháp 1941 (Decoux thăm Arbre-Broyé) ghi đồi chè từ 1.450 tới 1.650 m; VnExpress ghi 'hơn 1.650 m' → nói khoảng 1.450 tới hơn 1.600 m",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=22",
+        "https://vnexpress.net/thoi-su/ly-do-tra-cau-dat-qua-tram-nam-van-thom-ngon-3765604.html"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Đối chiếu năm lập: đồn điền Arbre-Broyé do SICT lập năm 1927 (báo Pháp 1930, bài khảo cứu 1961) — khớp",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=28",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=37"
+       ],
+       "do_chac": "cao"
       }
      ],
-     "ngay_kiem": "2026-12-02",
+     "ngay_kiem": "2026-12-04",
      "chua_chac": false
     },
     {
@@ -6104,7 +6173,8 @@
      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19440306.1.1",
      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=RbD19440306.2.1",
      "https://vi.wikipedia.org/wiki/%C4%90%C3%A8o_Prenn",
-     "https://vnexpress.net/nhung-con-deo-no-hoa-dan-den-da-lat-2957340.html"
+     "https://vnexpress.net/nhung-con-deo-no-hoa-dan-den-da-lat-2957340.html",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=162"
     ],
     "nguon_du_kien": [
      {
@@ -6137,9 +6207,16 @@
        "https://vnexpress.net/nhung-con-deo-no-hoa-dan-den-da-lat-2957340.html"
       ],
       "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đối chiếu báo Pháp: năm 1943 bắt đầu làm đường tránh 'montée de Prenn', không khúc quẹo nào bán kính dưới 40 m, dốc không quá 7% — khớp chuyện 1942 còn nghiên cứu, 1944 đang làm",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=162"
+      ],
+      "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -6609,11 +6686,13 @@
    "chuyen_ke": {
     "tieu_de": "Dòng nước giấu dưới lá",
     "cau_mo": "Rừng hai bên đèo bắt đầu rậm lại rồi đó bà con. Ngay dưới tán lá kia có một con thác mang cái tên nghe rất lạ.",
-    "bai_ke": "Bà con mình nghe tên Datanla chắc thấy giống tiếng Tây. Mà không phải đâu nha. Cái tên này gốc từ tiếng của người K'Ho, những người ở vùng núi này từ xưa.\n\nNgười K'Ho gọi con thác là Đạh Tam N'ha. Dịch ra nghĩa là \"dưới lá có nước\". Về sau người Pháp, rồi người Kinh đọc theo cách của mình, lâu dần thành Datanla như mình gọi bây giờ.\n\nSao lại là dưới lá có nước? Bà con thử hình dung: dòng suối ở đây chảy khuất dưới nhiều tầng lá. Nước trong veo mà bị cây che kín, đi ngang qua có khi chẳng thấy.\n\nVề cái tên ấy, trong vùng có mấy chuyện kể. Tương truyền, ngày xưa các nàng tiên thích dòng nước trong, lại có lá che, nên hay rủ nhau xuống đây tắm. Bởi vậy vũng nước dưới chân thác, người ta gọi là Suối Tiên.\n\nLại có chuyện kể rằng đây là chỗ chàng dũng sĩ K'Lang đánh nhau với bầy thú dữ, rồi gặp nàng Hơbiang. Đôi trai gái này, bà con sẽ còn nghe nhắc lại khi mình đi ngang núi Lang Biang.\n\nChuyện tiên, chuyện dũng sĩ thì mình nghe cho vui, vì đó là truyền thuyết. Còn cái nghĩa \"dưới lá có nước\" thì tới tận nơi sẽ thấy đúng y vậy. Thác đổ xuống từ một ghềnh đá cao chừng hai chục mét, giữa rừng cây xanh rì.\n\nVậy đó bà con. Lần sau đi ngang đây, mình thử lắng tai nghe. Dưới mấy tầng lá kia, con nước vẫn đang chảy, y như cái tên người K'Ho đặt cho nó từ bao đời.",
+    "bai_ke": "Bà con mình nghe tên Datanla chắc thấy giống tiếng Tây. Mà không phải đâu nha. Cái tên này gốc từ tiếng của người K'Ho, những người ở vùng núi này từ xưa.\n\nNgười K'Ho gọi con thác là Đạh Tam N'ha. Dịch ra nghĩa là \"dưới lá có nước\". Có cuốn sách năm 1992 lại giảng là suối Mây, vì quanh thác xưa có rừng mây. Về sau người Pháp, rồi người Kinh đọc theo cách của mình, lâu dần thành Datanla như mình gọi bây giờ.\n\nSao lại là dưới lá có nước? Bà con thử hình dung: dòng suối ở đây chảy khuất dưới nhiều tầng lá. Nước trong veo mà bị cây che kín, đi ngang qua có khi chẳng thấy.\n\nVề cái tên ấy, trong vùng có mấy chuyện kể. Tương truyền, ngày xưa các nàng tiên thích dòng nước trong, lại có lá che, nên hay rủ nhau xuống đây tắm. Bởi vậy vũng nước dưới chân thác, người ta gọi là Suối Tiên.\n\nLại có chuyện kể rằng đây là chỗ chàng dũng sĩ K'Lang đánh nhau với bầy thú dữ, rồi gặp nàng Hơbiang. Đôi trai gái này, bà con sẽ còn nghe nhắc lại khi mình đi ngang núi Lang Biang.\n\nChuyện tiên, chuyện dũng sĩ thì mình nghe cho vui, vì đó là truyền thuyết. Còn cái nghĩa \"dưới lá có nước\" thì tới tận nơi sẽ thấy đúng y vậy. Thác đổ xuống từ một ghềnh đá cao chừng hai chục mét, giữa rừng cây xanh rì.\n\nVậy đó bà con. Lần sau đi ngang đây, mình thử lắng tai nghe. Dưới mấy tầng lá kia, con nước vẫn đang chảy, y như cái tên người K'Ho đặt cho nó từ bao đời.",
     "nguon": [
      "https://vi.wikipedia.org/wiki/Th%C3%A1c_%C4%90atanla",
      "https://dantri.com.vn/du-lich/kham-pha-ngon-thac-tu-than-khien-ba-du-khach-tu-nan-tren-da-lat-20160226221337186.htm",
-     "https://thanhnien.vn/ky-thu-nhung-cung-deo-giai-ma-ten-goi-deo-prenn-185261124202911093.htm"
+     "https://thanhnien.vn/ky-thu-nhung-cung-deo-giai-ma-ten-goi-deo-prenn-185261124202911093.htm",
+     "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=48",
+     "https://theses.hal.science/tel-02972839/document#page=156"
     ],
     "nguon_du_kien": [
      {
@@ -6654,9 +6733,23 @@
        "https://vi.wikipedia.org/wiki/Th%C3%A1c_%C4%90atanla"
       ],
       "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Soát 04/12: sách Võ Lê Hồng 1992 giảng Datanla là 'suối Mây' (Rattan Stream) vì từng có rừng mây quanh thác → bài nêu thêm cách giảng này",
+      "nguon": [
+       "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=48"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Thác lớn cao 20 m (luận án Lê Anh Thư 2020, đoạn về máng trượt 2006) — khớp Wikipedia",
+      "nguon": [
+       "https://theses.hal.science/tel-02972839/document#page=156"
+      ],
+      "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -7862,13 +7955,14 @@
    "chuyen_ke": {
     "tieu_de": "Mười hai phút qua rừng thông",
     "cau_mo": "Mình đang lên đồi Robin, ngay đầu đèo Prenn. Từ đỉnh đồi này, mấy cái cabin nhỏ xíu bắt đầu đi qua rừng thông đó bà con.",
-    "bai_ke": "Bà con mình ơi, đồi Robin nằm ngay đầu đèo Prenn. Đứng trên đỉnh đồi, mình nhìn được một vùng rộng của Đà Lạt. Mà nhắc tới đồi Robin là người ta nhớ ngay cái cáp treo.\n\nTrước hết phải nói thật với bà con: vì sao ngọn đồi mang cái tên Robin, nghe rất Tây vậy, thì tụi em chưa tìm được tài liệu nào giải thích cho chắc. Nên mình không kể bừa.\n\nCòn chuyện cáp treo thì rõ ràng. Đầu năm 2002, người ta khởi công làm tuyến cáp. Chưa tới một năm sau, đầu năm 2003, cáp treo chạy chuyến đầu tiên. Đây là tuyến cáp treo đầu tiên của thành phố, và tới giờ vẫn là tuyến duy nhất.\n\nTuyến cáp do hãng Doppelmayr của nước Áo lắp đặt, theo công nghệ châu Âu. Đường cáp dài hơn hai cây số hai, có mười trụ đỡ, chừng năm chục cái cabin nối nhau, mỗi cabin cách nhau cỡ trăm hai chục mét.\n\nNgồi cabin chừng mười hai phút, mình đi từ đỉnh đồi Robin, lướt qua những rừng thông, những thung lũng, tới ga bên kia gần Thiền viện Trúc Lâm và hồ Tuyền Lâm. Ở ga cuối còn có chỗ ngồi nhìn về phía thành phố.\n\nCabin chạy chầm chậm, có lúc thấy rừng thông ngay dưới chân, có lúc thấy mái nhà, con đường xa xa.\n\nVậy đó bà con. Một ngọn đồi mà cái tên còn là câu đố, nhưng ngày nào cũng là chỗ bắt đầu cho mười hai phút ngắm rừng thông Đà Lạt từ trên cao.",
+    "bai_ke": "Bà con mình ơi, đồi Robin nằm ngay đầu đèo Prenn. Đứng trên đỉnh đồi, mình nhìn được một vùng rộng của Đà Lạt. Mà nhắc tới đồi Robin là người ta nhớ ngay cái cáp treo.\n\nTrước hết phải nói thật với bà con: vì sao ngọn đồi mang cái tên Robin, nghe rất Tây vậy, thì tụi em chưa tìm được tài liệu nào giải thích cho chắc. Nên mình không kể bừa.\n\nCòn chuyện cáp treo thì rõ ràng. Đầu năm 2002, người ta khởi công làm tuyến cáp. Chưa tới một năm sau, đầu năm 2003, cáp treo chạy chuyến đầu tiên. Đây là tuyến cáp treo đầu tiên của thành phố, và theo các trang du lịch thì tới giờ vẫn là tuyến duy nhất.\n\nTuyến cáp do hãng Doppelmayr của nước Áo lắp đặt, theo công nghệ châu Âu. Đường cáp dài hơn hai cây số hai, có mười trụ đỡ, chừng năm chục cái cabin nối nhau, mỗi cabin cách nhau cỡ trăm hai chục mét.\n\nNgồi cabin chừng mười hai phút, mình đi từ đỉnh đồi Robin, lướt qua những rừng thông, những thung lũng, tới ga bên kia gần Thiền viện Trúc Lâm và hồ Tuyền Lâm. Ở ga cuối còn có chỗ ngồi nhìn về phía thành phố.\n\nCabin chạy chầm chậm, có lúc thấy rừng thông ngay dưới chân, có lúc thấy mái nhà, con đường xa xa.\n\nVậy đó bà con. Một ngọn đồi mà cái tên còn là câu đố, nhưng ngày nào cũng là chỗ bắt đầu cho mười hai phút ngắm rừng thông Đà Lạt từ trên cao.",
     "nguon": [
      "https://vi.wikipedia.org/wiki/C%C3%A1p_treo_%C4%90%C3%A0_L%E1%BA%A1t",
      "https://mia.vn/cam-nang-du-lich/doi-robin-ngam-nhin-toan-canh-da-lat-tho-mong-tu-tren-cao-1375",
      "https://www.bestpricetravel.com/travel-guide/dalat-cable-car-2758.html",
      "https://mia.vn/cam-nang-du-lich/cap-treo-da-lat-co-gi-dac-sac-19550",
-     "docs/research/chuyen_pho/truc-lam.json (kho)"
+     "docs/research/chuyen_pho/truc-lam.json (kho)",
+     "https://theses.hal.science/tel-02972839/document#page=156"
     ],
     "nguon_du_kien": [
      {
@@ -7930,9 +8024,16 @@
        "https://mia.vn/cam-nang-du-lich/doi-robin-ngam-nhin-toan-canh-da-lat-tho-mong-tu-tren-cao-1375"
       ],
       "do_chac": "cao"
+     },
+     {
+      "du_kien": "Đối chiếu: luận án Lê Anh Thư 2020 ghi cáp treo đồi Robin – Trúc Lâm khai trương năm 2003 — khớp",
+      "nguon": [
+       "https://theses.hal.science/tel-02972839/document#page=156"
+      ],
+      "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -8059,13 +8160,14 @@
    "chuyen_ke": {
     "tieu_de": "Ba mươi lăm người, hai ngàn củ lay-ơn",
     "cau_mo": "Phía tây trung tâm chừng hai cây số là làng hoa Hà Đông. Làng hoa lâu đời nhất Đà Lạt này bắt đầu từ mấy chục người ở tận ngoài Bắc đó bà con.",
-    "bai_ke": "Bà con mình ơi, làng hoa Hà Đông được coi là làng hoa lâu đời nhất Đà Lạt. Mà chuyện của làng bắt đầu từ tận ngoài Bắc.\n\nHồi đó, quanh Hà Nội có mấy làng trồng hoa nổi tiếng như Ngọc Hà, Quảng Bá, Tây Tựu, thuộc tỉnh Hà Đông. Chính quyền thời ấy tuyển người trong mấy làng hoa này, đưa lên Đà Lạt lập nghiệp. Chừng ba mươi lăm người được chọn. Có báo thì ghi là ba mươi lăm hộ. Báo năm 1938 lại ghi họ quê làng Nghi Tàm, từng trồng hoa ở Yên Phụ.\n\nTrước khi đi, ai cũng phải chích ngừa bệnh dịch hạch, bệnh đậu mùa. Lên một vùng đất lạ, xa quê cả ngàn cây số, đâu biết sống ra sao.\n\nNăm 1938, ấp chính thức ra đời. Người lập ấp đến từ tỉnh Hà Đông, và ấp mới cũng mang tên Hà Đông.\n\nCó một chi tiết dễ thương. Trong đoàn có một ông mang theo chừng hai ngàn củ lay-ơn, những củ lay-ơn đầu tiên lên tới Đà Lạt. Mấy năm đầu, bà con trồng dâu tây, rau cải, rồi hoa cúc, hoa huệ, hoa lay-ơn.\n\nTheo báo Tuổi Trẻ, từ ấp nhỏ này, nghề trồng hoa truyền dần ra Thái Phiên, Vạn Thành và nhiều vùng chung quanh.\n\nBây giờ làng trồng thêm đủ thứ hoa mới, nào ly, nào lan, nào hồng. Còn cái tên Hà Đông thì vẫn giữ, như một lời nhắc về quê cũ.\n\nVậy đó bà con. Mấy bó hoa rực rỡ ở chợ Đà Lạt hôm nay, có khi bắt đầu từ ba mươi lăm người xa quê, với mấy ngàn củ lay-ơn mang theo trong hành lý.",
+    "bai_ke": "Bà con mình ơi, làng hoa Hà Đông được coi là làng hoa lâu đời nhất Đà Lạt. Mà chuyện của làng bắt đầu từ tận ngoài Bắc.\n\nHồi đó, quanh Hà Nội có mấy làng trồng hoa nổi tiếng như Ngọc Hà, Quảng Bá, Tây Tựu, thuộc tỉnh Hà Đông. Chính quyền thời ấy tuyển người trong mấy làng hoa này, đưa lên Đà Lạt lập nghiệp. Chừng ba mươi lăm người được chọn. Có báo thì ghi là ba mươi lăm hộ. Báo năm 1938 lại ghi họ quê làng Nghi Tàm, từng trồng hoa ở Yên Phụ.\n\nBáo Tuổi Trẻ kể, trước khi đi, ai cũng phải chích ngừa bệnh dịch hạch, bệnh đậu mùa. Lên một vùng đất lạ, xa quê cả ngàn cây số, đâu biết sống ra sao.\n\nNăm 1938, ấp chính thức ra đời. Người lập ấp đến từ tỉnh Hà Đông, và ấp mới cũng mang tên Hà Đông.\n\nCó một chi tiết dễ thương. Nghe kể trong đoàn có một ông mang theo chừng hai ngàn củ lay-ơn, những củ lay-ơn đầu tiên lên tới Đà Lạt. Mấy năm đầu, bà con trồng dâu tây, rau cải, rồi hoa cúc, hoa huệ, hoa lay-ơn.\n\nTheo báo Tuổi Trẻ, từ ấp nhỏ này, nghề trồng hoa truyền dần ra Thái Phiên, Vạn Thành và nhiều vùng chung quanh.\n\nBây giờ làng trồng thêm đủ thứ hoa mới, nào ly, nào lan, nào hồng. Còn cái tên Hà Đông thì vẫn giữ, như một lời nhắc về quê cũ.\n\nVậy đó bà con. Mấy bó hoa rực rỡ ở chợ Đà Lạt hôm nay, có khi bắt đầu từ ba mươi lăm người xa quê, với mấy ngàn củ lay-ơn mang theo trong hành lý.",
     "nguon": [
      "https://tuoitre.vn/hoa-da-lat-tu-35-luu-dan-ha-thanh-den-vua-hoa-chau-a-20260219102222009.htm",
      "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html",
      "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/",
      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381018.2.6",
-     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381014.2.4"
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381014.2.4",
+     "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=chuyen-da-lat-khong-phai-ai-cung-biet---ky-7-buoi-dau-trong-rau_2200"
     ],
     "nguon_du_kien": [
      {
@@ -8127,9 +8229,16 @@
        "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html"
       ],
       "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đối chiếu: loạt bài Tuổi Trẻ 2017 (bản đăng lại ở Thư viện Lâm Đồng) ghi ngày 29/5/1938, 35 người gốc Hà Đông ở các làng Ngọc Hà, Nghi Tàm, Tây Tựu, Quảng Bá, Xuân Tảo, Vạn Phúc lên tàu vào Đà Lạt — khớp cả hai cách ghi quê trong bài",
+      "nguon": [
+       "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=chuyen-da-lat-khong-phai-ai-cung-biet---ky-7-buoi-dau-trong-rau_2200"
+      ],
+      "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -8581,7 +8690,7 @@
    "chuyen_ke": {
     "tieu_de": "Mấy ngày hội ở ấp Đa Lợi",
     "cau_mo": "Vùng mình đang đi qua, bản đồ ghi ấp Đa Lợi, người Đà Lạt quen gọi Trại Hầm. Gần chín mươi năm trước, ấp này từng mở hội mấy ngày liền đó bà con.",
-    "bai_ke": "Bà con mình ơi, vùng đồi mình đang đi qua, trên bản đồ ghi là ấp Đa Lợi. Còn người Đà Lạt thì quen miệng gọi là Trại Hầm. Hai cái tên, một xóm.\n\nXóm này có từ lâu lắm. Báo xưa đã kể tên Trại Hầm cùng với Cầu Quẹo, Suối Cát, như mấy xóm người Việt của thành phố.\n\nĐầu tháng Chạp năm 1938, Đà Lạt mở hội mấy ngày, và ấp Đa Lợi là một chỗ chính. Tràng An báo in nguyên chương trình. Tối thứ Sáu, bảy giờ, có rước đèn. Bà con người dân tộc thì rước đuốc. Đoàn đi từ ấp Đa Lợi ra tới ga-ra Martinèche, vòng qua vườn lầu vua, rồi trở về ấp.\n\nSáng hôm sau, tám giờ, ấp bày trò chơi. Có bài chòi, có trèo cột, bắt vịt, đánh đu. Báo còn ghi mấy trò này bày suốt mấy ngày hội, ngày nào cũng có. Nghe là thấy không khí hội làng quê.\n\nMà đúng là người miền Trung. Mấy năm sau, năm 1944, ngay vùng Trại Hầm, Đa Lợi, một vị hòa thượng dựng một cái am tranh nhỏ làm chỗ niệm Phật, cho bà con miền Trung vào lập nghiệp có nơi lễ Phật sau những ngày làm lụng. Cổng đá trước am cũng do bà con chẻ đá, xây lên.\n\nNgày nay ấp Đa Lợi nằm trên sườn đồi, nhiều nhà vườn, nhiều chỗ ngồi ngó ra núi. Nghe nói khu Trại Hầm còn có mấy lò làm mứt có tiếng.\n\nVậy đó bà con. Một xóm hai tên, từng có những ngày hội bài chòi, rước đèn, giữa rừng thông Đà Lạt.",
+    "bai_ke": "Bà con mình ơi, vùng đồi mình đang đi qua, trên bản đồ ghi là ấp Đa Lợi. Còn người Đà Lạt thì quen miệng gọi là Trại Hầm. Hai cái tên, một xóm.\n\nXóm này có từ lâu lắm. Báo xưa đã kể tên Trại Hầm cùng với Cầu Quẹo, Suối Cát, như mấy xóm người Việt của thành phố.\n\nĐầu tháng Mười Hai năm 1938, Đà Lạt mở hội mấy ngày, và ấp Đa Lợi là một chỗ chính. Tràng An báo in nguyên chương trình. Tối thứ Sáu, bảy giờ, có rước đèn. Bà con người dân tộc thì rước đuốc. Đoàn đi từ ấp Đa Lợi ra tới ga-ra Martinèche, vòng qua vườn lầu vua, rồi trở về ấp.\n\nSáng hôm sau, tám giờ, ấp bày trò chơi. Có bài chòi, có trèo cột, bắt vịt, đánh đu. Báo còn ghi mấy trò này bày suốt mấy ngày hội, ngày nào cũng có. Nghe là thấy không khí hội làng quê.\n\nMà đúng là người miền Trung. Mấy năm sau, năm 1944, ngay vùng Trại Hầm, Đa Lợi, một vị hòa thượng dựng một cái am nhỏ làm chỗ niệm Phật, cho bà con miền Trung vào lập nghiệp có nơi lễ Phật sau những ngày làm lụng. Cổng đá trước am cũng do bà con chẻ đá, xây lên.\n\nNgày nay ấp Đa Lợi nằm trên sườn đồi, nhiều nhà vườn, nhiều chỗ ngồi ngó ra núi. Nghe nói khu Trại Hầm còn có mấy lò làm mứt có tiếng.\n\nVậy đó bà con. Một xóm hai tên, từng có những ngày hội bài chòi, rước đèn, giữa rừng thông Đà Lạt.",
     "nguon": [
      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361215.2.9",
      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361215.1.3",
@@ -8590,7 +8699,9 @@
      "https://nominatim.openstreetmap.org/search?q=Tr%E1%BA%A1i+H%E1%BA%A7m&countrycodes=vn&format=jsonv2",
      "https://tapchinghiencuuphathoc.vn/ni-truong-tu-huong-nguoi-mo-duong-cho-ni-gioi-phat-giao-lam-dong.html",
      "https://www.anphat.org/tieng-viet/chua-viet/mien-trung/lam-dong/chua-linh-phong/",
-     "https://vnexpress.net/nhung-mon-qua-mang-ten-da-lat-3152980.html"
+     "https://vnexpress.net/nhung-mon-qua-mang-ten-da-lat-3152980.html",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf",
+     "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=59"
     ],
     "nguon_du_kien": [
      {
@@ -8631,9 +8742,23 @@
        "https://vnexpress.net/nhung-mon-qua-mang-ten-da-lat-3152980.html"
       ],
       "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Dụ 3/2/1941 lập khu Đa Lợi gồm cả xóm cũ Trại Hầm (thêm bằng chứng hai tên một xóm)",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Am 1944 lợp tôn, vách ván theo sách Võ Lê Hồng 1992 → bỏ chữ 'am tranh'",
+      "nguon": [
+       "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=59"
+      ],
+      "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [],
@@ -8720,7 +8845,9 @@
      "https://vi.wikipedia.org/wiki/Thung_l%C5%A9ng_T%C3%ACnh_Y%C3%AAu",
      "https://nominatim.openstreetmap.org/search?q=H%E1%BB%93+%C4%90a+Thi%E1%BB%87n&countrycodes=vn&format=jsonv2",
      "https://www.muctimsonden.com/2026/10/vallee-damour-thung-lung-tinh-yeu.html",
-     "https://nominatim.openstreetmap.org/search?q=%E1%BA%A4p+%C4%90a+Thi%E1%BB%87n&countrycodes=vn&format=jsonv2"
+     "https://nominatim.openstreetmap.org/search?q=%E1%BA%A4p+%C4%90a+Thi%E1%BB%87n&countrycodes=vn&format=jsonv2",
+     "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=156",
+     "https://theses.hal.science/tel-02526288/document#page=201"
     ],
     "nguon_du_kien": [
      {
@@ -8759,9 +8886,17 @@
        "https://nominatim.openstreetmap.org/search?q=%E1%BA%A4p+%C4%90a+Thi%E1%BB%87n&countrycodes=vn&format=jsonv2"
       ],
       "do_chac": "cao"
+     },
+     {
+      "du_kien": "Đối chiếu: Mạnh Thường 2000 và Biên niên sử Đà Lạt cùng ghi năm 1972 đắp đập (Đa Thiện III) tạo hồ Đa Thiện; luận án Trương Thị Lan Hương ghi đập Đa Thiện I năm 1977 → các đập có năm khác nhau, bài vẫn không nêu năm",
+      "nguon": [
+       "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=156",
+       "https://theses.hal.science/tel-02526288/document#page=201"
+      ],
+      "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [],
@@ -8781,13 +8916,14 @@
    "chuyen_ke": {
     "tieu_de": "Cái ấp mang tên quê Nghệ, quê Tĩnh",
     "cau_mo": "Mình đang qua ấp Nghệ Tĩnh. Nghe tên là biết người lập ấp quê ở đâu rồi đó bà con.",
-    "bai_ke": "Bà con mình ơi, đây là ấp Nghệ Tĩnh. Nghe tên là đoán được ngay: người lập ấp quê Nghệ An, Hà Tĩnh.\n\nChuyện bắt đầu từ chuyện rau. Những năm 1930, Đà Lạt đông người Pháp lên nghỉ, lên dưỡng bệnh, nên cần rau tươi. Mà hồi đó trên này chưa có mấy vườn rau. Theo báo Tuổi Trẻ, có lúc rau còn phải chở từ tận Hà Nội vô.\n\nVậy là người các tỉnh ngoài Bắc, ngoài Trung được rủ lên cao nguyên làm vườn. Báo Tuổi Trẻ kể, từ trước đó mấy năm đã có người đưa nông dân Nghệ An, Hà Tĩnh lên Đà Lạt trồng rau. Lên tới nơi, họ mới thấy cái lạnh quanh năm, đất đồi, đất dốc, khác hẳn đồng bằng quê nhà.\n\nTới năm 1940, ấp Nghệ Tĩnh thành hình, chừng bảy chục hộ, trên khoảng ba mươi sáu héc-ta đất. Cũng là lúc làng hoa Hà Đông của người ngoài Bắc vừa đứng vững được hai năm.\n\nBáo Pháp Luật xếp Nghệ Tĩnh vào hàng những làng rau, làng hoa đầu tiên của Đà Lạt, cùng với Hà Đông, Thái Phiên, Đa Thiện, Trại Hầm, Vạn Thành. Mỗi ấp một quê, mà chung một nghề: lấy đất đồi làm vườn.\n\nSách xưa của người Pháp ghi: đất đồi quanh Đà Lạt chưa ai cày bao giờ, phải bón phân, làm đất mấy lần cho hết chua mới trồng được. Mấy chục hộ xứ Nghệ cứ vậy mà cuốc, mà bón, giữ rau qua mấy mùa sương.\n\nVậy đó bà con. Cái tên ấp nghe như một tấm bản đồ: muốn biết người trong ấp từ đâu tới, cứ đọc tên ấp là ra.",
+    "bai_ke": "Bà con mình ơi, đây là ấp Nghệ Tĩnh. Nghe tên là đoán được ngay: người lập ấp quê Nghệ An, Hà Tĩnh.\n\nChuyện bắt đầu từ chuyện rau. Những năm 1930, Đà Lạt đông người Pháp lên nghỉ, lên dưỡng bệnh, nên cần rau tươi. Mà hồi đó trên này chưa có mấy vườn rau. Theo báo Tuổi Trẻ, có lúc rau còn phải chở từ tận Hà Nội vô.\n\nVậy là người các tỉnh ngoài Bắc, ngoài Trung được rủ lên cao nguyên làm vườn. Báo Tuổi Trẻ kể, từ trước đó mấy năm đã có người đưa nông dân Nghệ An, Hà Tĩnh lên Đà Lạt trồng rau. Lên tới nơi, họ mới thấy cái lạnh quanh năm, đất đồi, đất dốc, khác hẳn đồng bằng quê nhà.\n\nCũng theo báo này, tới năm 1940, ấp Nghệ Tĩnh thành hình, chừng bảy chục hộ, trên khoảng ba mươi sáu héc-ta đất. Cũng là lúc làng hoa Hà Đông của người ngoài Bắc vừa đứng vững được hai năm.\n\nBáo Pháp Luật xếp Nghệ Tĩnh vào hàng những làng rau, làng hoa đầu tiên của Đà Lạt, cùng với Hà Đông, Thái Phiên, Đa Thiện, Trại Hầm, Vạn Thành. Mỗi ấp một quê, mà chung một nghề: lấy đất đồi làm vườn.\n\nSách xưa của người Pháp ghi: đất đồi quanh Đà Lạt chưa ai cày bao giờ, phải bón phân, làm đất mấy lần cho hết chua mới trồng được. Mấy chục hộ xứ Nghệ cứ vậy mà cuốc, mà bón, giữ rau qua mấy mùa sương.\n\nVậy đó bà con. Cái tên ấp nghe như một tấm bản đồ: muốn biết người trong ấp từ đâu tới, cứ đọc tên ấp là ra.",
     "nguon": [
      "https://news.tuoitre.vn/news/audio/20180322/untold-stories-of-da-lat-p7-pioneering-veggie-growers/44677.html",
      "https://news.tuoitre.vn/news/lifestyle/20140102/da-lat’s-pioneering-farmers/33629.html",
      "https://baophapluat.vn/nha-nong-o-pho-post98016.html",
      "https://archive.org/details/revue-int-de-botanique-appliquee-et-agriculture-tropicale_1923-01-31_3",
-     "https://nominatim.openstreetmap.org/search?q=%E1%BA%A4p+Ngh%E1%BB%87+T%C4%A9nh&countrycodes=vn&format=jsonv2"
+     "https://nominatim.openstreetmap.org/search?q=%E1%BA%A4p+Ngh%E1%BB%87+T%C4%A9nh&countrycodes=vn&format=jsonv2",
+     "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=chuyen-da-lat-khong-phai-ai-cung-biet---ky-7-buoi-dau-trong-rau_2200"
     ],
     "nguon_du_kien": [
      {
@@ -8832,9 +8968,16 @@
        "https://nominatim.openstreetmap.org/search?q=%E1%BA%A4p+Ngh%E1%BB%87+T%C4%A9nh&countrycodes=vn&format=jsonv2"
       ],
       "do_chac": "cao"
+     },
+     {
+      "du_kien": "Đối chiếu: loạt bài Tuổi Trẻ 2017 'Chuyện Đà Lạt không phải ai cũng biết' (bản đăng lại ở Thư viện Lâm Đồng) cũng ghi năm 1940, 36 ha cho 70 hộ — cùng một tờ báo nên vẫn nói 'theo báo Tuổi Trẻ'",
+      "nguon": [
+       "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=chuyen-da-lat-khong-phai-ai-cung-biet---ky-7-buoi-dau-trong-rau_2200"
+      ],
+      "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [],
@@ -8854,7 +8997,7 @@
    "chuyen_ke": {
     "tieu_de": "Chạy một vòng Đà Lạt năm 1938",
     "cau_mo": "Bà con thử theo chân mấy anh chạy bộ năm 1938, đi một vòng Đà Lạt bằng những cái tên xưa: Champoudry, Lò Gạch, Cầu Quẹo, cầu Ông Đạo.",
-    "bai_ke": "Bà con mình ơi, thử theo chân mấy anh chạy bộ năm 1938, đi một vòng Đà Lạt bằng những cái tên xưa.\n\nNgày 8 tháng 5 năm 1938, hội Cercle Annamite, tức hội của người Việt ở Đà Lạt, tổ chức \"Giải quán quân Dalat\" môn chạy chân. Ai từ mười tám tuổi trở lên cũng được dự, mỗi người nộp một cắc, hội viên thì khỏi. Tràng An báo in nguyên đường chạy, chừng bảy ngàn thước.\n\nXuất phát ở sân vận động của hội, ngay bờ hồ. Chạy ngang sở Kho bạc, qua phố Yersin, rồi phố Champoudry, tức đường Lê Hồng Phong bây giờ. Tới \"Suối-cát Nam-thiên, sau Petit Lycée\". Rẽ vô xóm Lò Gạch, chỗ ngả đường lên Cam Ly. Đường Lò Gạch nay mang tên Hoàng Diệu. Chạy ngang nhà thương, rồi rẽ ra đường Cầu Quẹo, nay là Phan Đình Phùng. Tới đây phải \"leo lên giốc nhà giảng Tin-lành\". Qua phố chợ, qua cầu Ông Đạo, ngang hội quán của người Pháp, rồi về lại sân bờ hồ.\n\nHai năm trước đó, năm 1936, cũng tờ báo này nhắc tên mấy xóm người Việt trong thành phố: Cầu Quẹo, Trại Hầm, Suối Cát.\n\nCó tên người Đà Lạt lớn tuổi còn nhớ, như dốc Trại Hầm, dốc Tin Lành. Có tên vẫn còn nguyên, như cầu Ông Đạo. Còn Suối Cát Nam Thiên nằm chính xác chỗ nào, tụi em chưa dò ra.\n\nVậy đó bà con. Bảy cây số đường chạy năm ấy giờ toàn là phố xá, mà mỗi khúc quẹo vẫn còn giữ một cái tên xưa.",
+    "bai_ke": "Bà con mình ơi, thử theo chân mấy anh chạy bộ năm 1938, đi một vòng Đà Lạt bằng những cái tên xưa.\n\nNgày 8 tháng 5 năm 1938, hội Cercle Annamite, tức hội của người Việt ở Đà Lạt, tổ chức \"Giải quán quân Dalat\" môn chạy chân. Ai từ mười tám tuổi trở lên cũng được dự, mỗi người nộp một cắc, hội viên thì khỏi. Tràng An báo in nguyên đường chạy, chừng bảy ngàn thước.\n\nXuất phát ở sân vận động của hội, ngay bờ hồ. Chạy ngang sở Kho bạc, qua phố Yersin, rồi phố Champoudry. Phố này nay là đường Pasteur hay một khúc Lê Hồng Phong thì sách báo ghi lệch nhau. Tới \"Suối-cát Nam-thiên, sau Petit Lycée\". Rẽ vô xóm Lò Gạch, chỗ ngả đường lên Cam Ly. Đường Lò Gạch nay mang tên Hoàng Diệu. Chạy ngang nhà thương, rồi rẽ ra đường Cầu Quẹo, nay là Phan Đình Phùng. Tới đây phải \"leo lên giốc nhà giảng Tin-lành\". Qua phố chợ, qua cầu Ông Đạo, ngang hội quán của người Pháp, rồi về lại sân bờ hồ.\n\nHai năm trước đó, năm 1936, cũng tờ báo này nhắc tên mấy xóm người Việt trong thành phố: Cầu Quẹo, Trại Hầm, Suối Cát.\n\nCó tên người Đà Lạt lớn tuổi còn nhớ, như dốc Trại Hầm, dốc Tin Lành. Có tên vẫn còn nguyên, như cầu Ông Đạo. Còn Suối Cát Nam Thiên nằm chính xác chỗ nào, tụi em chưa dò ra.\n\nVậy đó bà con. Bảy cây số đường chạy năm ấy giờ toàn là phố xá, mà mỗi khúc quẹo vẫn còn giữ một cái tên xưa.",
     "nguon": [
      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380506.1.3",
      "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380506.2.17",
@@ -8864,7 +9007,8 @@
      "https://trangdulichdalat.wordpress.com/2018/12/08/da-lat-ten-duong-xua-va-nay/",
      "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/hoang-dieu.aspx",
      "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
-     "https://tinbds.com/lam-dong/da-lat/duong-phan-dinh-phung"
+     "https://tinbds.com/lam-dong/da-lat/duong-phan-dinh-phung",
+     "https://tinbds.com/lam-dong/da-lat/duong-pasteur"
     ],
     "nguon_du_kien": [
      {
@@ -8920,9 +9064,17 @@
        "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19380506.1.3"
       ],
       "do_chac": "chưa chắc"
+     },
+     {
+      "du_kien": "Soát 04/12: trang đường phố của tỉnh ghi Lê Hồng Phong thời Pháp là đường Roume, còn Champoudry là tên đầu của đường Pasteur nay; Báo Lâm Đồng 2013 ghép Champoudry với Lê Hồng Phong → bài nói cả hai (xem chuyen_pho/le-hong-phong.json)",
+      "nguon": [
+       "https://tinbds.com/lam-dong/da-lat/duong-pasteur",
+       "https://baolamdong.vn/dalatxuanay/201311/da-lat-nhung-con-duong-ap-cu-pho-xua-2446126/"
+      ],
+      "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [],
@@ -9297,13 +9449,14 @@
    "chuyen_ke": {
     "tieu_de": "Mười sáu năm dựng ngôi chùa ni",
     "cau_mo": "Trên đồi cao đường Hoàng Hoa Thám là chùa Linh Phong. Bản đồ xưa ghi là Chùa Sư Nữ, vì đây là ngôi chùa đầu tiên của Đà Lạt dành cho các sư cô đó bà con.",
-    "bai_ke": "Bà con mình ơi, trên bản đồ Đà Lạt xưa, chỗ này chỉ ghi gọn ba chữ: Chùa Sư Nữ. Đó là chùa Linh Phong, ngôi chùa ni đầu tiên của thành phố.\n\nChùa khởi đầu chỉ là một am tranh nhỏ trên đồi, vùng Trại Hầm, Đa Lợi. Một vị hòa thượng dựng am làm chỗ niệm Phật cho bà con miền Trung vô đây lập nghiệp. Am có từ năm nào thì mỗi nguồn ghi một kiểu.\n\nRồi có một sư cô từ Phan Rang lên, mong lập một ngôi chùa cho ni giới. Đó là sư cô Từ Hương. Vị hòa thượng vui lòng giao lại cái am, rồi về trụ trì chùa Linh Sơn.\n\nTừ đó, sư cô bắt đầu một việc dài hơi. Sửa lại cổng tam quan bằng đá mà bà con đã chẻ đá xây từ trước, vì cổng nằm sát mép núi. Tạc tượng Phật A Di Đà cao gần hai thước. Đúc chuông, để sáng chiều tiếng chuông ngân cho xóm núi nghe.\n\nCái am cũ thì hư dần, có năm còn bị gió lốc tốc mái. Sư cô làm đơn xin xây, tự vẽ họa đồ, khai núi, phá rừng, lập vườn quanh chùa. Ròng rã mười sáu năm, tới năm 1962 ngôi chùa mới xây xong. Đó là ngôi chùa thứ ba của Đà Lạt, sau Linh Quang và Linh Sơn.\n\nVề sau, Linh Phong thành tổ đình của ni giới cả tỉnh Lâm Đồng. Trong vườn chùa, sư cô còn mở một nhà giữ trẻ cho con nhà nghèo trong xóm.\n\nVậy đó bà con. Một cái am tranh trên đồi gió, nhờ đôi tay một sư cô, thành ngôi chùa ni đầu tiên của phố núi.",
+    "bai_ke": "Bà con mình ơi, trên bản đồ Đà Lạt xưa, chỗ này chỉ ghi gọn ba chữ: Chùa Sư Nữ. Đó là chùa Linh Phong, ngôi chùa ni đầu tiên của thành phố.\n\nChùa khởi đầu chỉ là một cái am nhỏ trên đồi, vùng Trại Hầm, Đa Lợi. Một vị hòa thượng dựng am làm chỗ niệm Phật cho bà con miền Trung vô đây lập nghiệp. Am có từ năm nào thì mỗi nguồn ghi một kiểu.\n\nRồi có một sư cô từ Phan Rang lên, mong lập một ngôi chùa cho ni giới. Đó là sư cô Từ Hương. Vị hòa thượng vui lòng giao lại cái am, rồi về trụ trì chùa Linh Sơn.\n\nTừ đó, sư cô bắt đầu một việc dài hơi. Sửa lại cổng tam quan bằng đá mà bà con đã chẻ đá xây từ trước, vì cổng nằm sát mép núi. Tạc tượng Phật A Di Đà cao gần hai thước. Đúc chuông, để sáng chiều tiếng chuông ngân cho xóm núi nghe.\n\nCái am cũ thì hư dần, có năm còn bị gió lốc tốc mái. Sư cô làm đơn xin xây, tự vẽ họa đồ, khai núi, phá rừng, lập vườn quanh chùa. Ròng rã mười sáu năm, tới năm 1962 ngôi chùa mới xây xong. Đó là ngôi chùa thứ ba của Đà Lạt, sau Linh Quang và Linh Sơn.\n\nVề sau, Linh Phong thành tổ đình của ni giới cả tỉnh Lâm Đồng. Trong vườn chùa, sư cô còn mở một nhà giữ trẻ cho con nhà nghèo trong xóm.\n\nVậy đó bà con. Một cái am nhỏ trên đồi gió, nhờ đôi tay một sư cô, thành ngôi chùa ni đầu tiên của phố núi.",
     "nguon": [
      "https://kienthuc.net.vn/kho-tri-thuc/trung-hop-la-ky-cua-ba-ngoi-chua-thieng-noi-tieng-da-lat-1177306.html",
      "https://tapchinghiencuuphathoc.vn/ni-truong-tu-huong-nguoi-mo-duong-cho-ni-gioi-phat-giao-lam-dong.html",
      "https://www.anphat.org/tieng-viet/chua-viet/mien-trung/lam-dong/chua-linh-phong/",
      "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
-     "https://www.openstreetmap.org/node/11277754062"
+     "https://www.openstreetmap.org/node/11277754062",
+     "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=59"
     ],
     "nguon_du_kien": [
      {
@@ -9353,9 +9506,16 @@
        "https://www.openstreetmap.org/node/11277754062"
       ],
       "do_chac": "cao"
+     },
+     {
+      "du_kien": "Soát 04/12: sách Võ Lê Hồng 1992 ghi am năm 1944 lợp tôn, vách ván (không phải am tranh) → bài nói 'cái am nhỏ'; xây lại 1948–1962 khớp mốc 1962",
+      "nguon": [
+       "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=59"
+      ],
+      "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -9424,7 +9584,9 @@
      "https://kienthuc.net.vn/kho-tri-thuc/dieu-dac-biet-cua-chua-linh-son-noi-tieng-nhat-da-lat-1175727.html",
      "https://vinwonders.com/vi/wonderpedia/news/chua-linh-son/",
      "https://www.muctimsonden.com/2019/08/domaine-de-marie-alat.html",
-     "https://www.openstreetmap.org/way/361851927"
+     "https://www.openstreetmap.org/way/361851927",
+     "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=154",
+     "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=60"
     ],
     "nguon_du_kien": [
      {
@@ -9489,9 +9651,17 @@
        "https://www.openstreetmap.org/way/361851927"
       ],
       "do_chac": "cao"
+     },
+     {
+      "du_kien": "Đối chiếu: sách Mạnh Thường 2000 ghi chùa 'dựng năm 1936' (có lẽ năm đề nghị, VinWonders ghi đề nghị 1936); tạp chí Phật học, Wikipedia ghi khởi công 1938 → giữ 1938. Tượng đồng 1.250 kg đúc năm 1952 (Võ Lê Hồng 1992, Mạnh Thường 2000) — khớp số cân",
+      "nguon": [
+       "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=154",
+       "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=60"
+      ],
+      "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -9912,7 +10082,8 @@
      "https://journal.hcmue.edu.vn/index.php/hcmuejos/article/viewFile/2447/2408",
      "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
      "https://ssh.vnuhcmjournal.com.vn/index.php/stdjssh/article/download/508/886",
-     "https://www.openstreetmap.org/way/1427339834"
+     "https://www.openstreetmap.org/way/1427339834",
+     "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=chuyen-da-lat-khong-phai-ai-cung-biet---ky-7-buoi-dau-trong-rau_2200"
     ],
     "nguon_du_kien": [
      {
@@ -9958,9 +10129,16 @@
        "https://www.openstreetmap.org/way/1427339834"
       ],
       "do_chac": "cao"
+     },
+     {
+      "du_kien": "Đối chiếu: loạt bài Tuổi Trẻ 2017 (bản Thư viện Lâm Đồng) cũng ghi đình Đa Lạc xây năm 1920, thuộc làng Đa Lạc ở hữu ngạn suối Cam Ly — khớp",
+      "nguon": [
+       "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=chuyen-da-lat-khong-phai-ai-cung-biet---ky-7-buoi-dau-trong-rau_2200"
+      ],
+      "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -10009,7 +10187,7 @@
    "chuyen_ke": {
     "tieu_de": "Tòa dinh có cửa nhìn bốn hướng",
     "cau_mo": "Trên ngọn đồi cuối đường Lý Tự Trọng, giữa rừng cây cổ thụ, là Dinh Tỉnh trưởng. Bản đồ năm 1963 ghi là Dinh Thị Trưởng đó bà con.",
-    "bai_ke": "Bà con mình ơi, tòa nhà tường vàng nhạt trên đồi cao này là một trong những công trình lâu đời nhất Đà Lạt. Người Pháp dựng nó từ trước năm 1910, làm nơi ở và làm việc của người đứng đầu ở đây.\n\nDinh có hai tầng, mặt bằng vuông vức, xây theo lối cổ điển châu Âu. Cửa chính có bậc thang đi lên từ hai bên. Cái hay nhất là tầng trên có cửa sổ mở ra bốn hướng, mỗi hướng một cảnh. Ngó về phía bắc thấy núi Lang Biang. Ngó về phía đông thấy hồ. Ngó về phía nam thấy chợ và xóm người Việt. Ngó về phía tây thấy đồi ấp Mỹ Lộc. Đứng một chỗ mà nhìn được gần hết thành phố.\n\nQuanh dinh là rừng cây cổ thụ cả trăm năm tuổi. Thời đó, thị trưởng Đà Lạt kiêm luôn tỉnh trưởng Tuyên Đức ở trong dinh này, nên người Đà Lạt quen gọi là Dinh Tỉnh trưởng. Một người Đà Lạt cũ kể, hồi nhỏ ông chưa bao giờ được bước chân vô dinh.\n\nBây giờ thì ai cũng vô được. Trong dinh bày hơn một ngàn kỷ vật của Đà Lạt xưa, nhiều món do chính các gia đình người Đà Lạt đem tới. Có hình mấy bà, mấy chị bán hàng rong mà vẫn mặc áo dài. Có chiếc xe đạp nhỏ gắn thùng sắt phía sau, kèm tấm hình ông già bán đậu phộng rang.\n\nNgoài sân, cây cổ thụ với bậc thang rêu phong thành chỗ quen của người mê chụp ảnh, chụp ảnh cưới.\n\nVậy đó bà con. Tòa dinh xưa có cửa nhìn ra bốn phía thành phố, giờ giữ lại ký ức của người Đà Lạt bốn phương.",
+    "bai_ke": "Bà con mình ơi, tòa nhà tường vàng nhạt trên đồi cao này là một trong những công trình lâu đời nhất Đà Lạt. Người Pháp dựng nó từ trước năm 1910, làm nơi ở và làm việc của người đứng đầu ở đây.\n\nDinh có hai tầng, mặt bằng vuông vức, xây theo lối cổ điển châu Âu. Cửa chính có bậc thang đi lên từ hai bên. Cái hay nhất là tầng trên có cửa sổ mở ra bốn hướng, mỗi hướng một cảnh. Ngó về phía bắc thấy núi Lang Biang. Ngó về phía đông thấy hồ. Ngó về phía nam thấy chợ và xóm người Việt. Ngó về phía tây thấy đồi ấp Mỹ Lộc. Đứng một chỗ mà nhìn được gần hết thành phố.\n\nQuanh dinh là rừng cây cổ thụ cả trăm năm tuổi. Lúc mới lập tỉnh Tuyên Đức, thị trưởng Đà Lạt kiêm luôn tỉnh trưởng, ở trong dinh này, nên người Đà Lạt quen gọi là Dinh Tỉnh trưởng. Một người Đà Lạt cũ kể, hồi nhỏ ông chưa bao giờ được bước chân vô dinh.\n\nBây giờ thì ai cũng vô được. Trong dinh bày hơn một ngàn kỷ vật của Đà Lạt xưa, nhiều món do chính các gia đình người Đà Lạt đem tới. Có hình mấy bà, mấy chị bán hàng rong mà vẫn mặc áo dài. Có chiếc xe đạp nhỏ gắn thùng sắt phía sau, kèm tấm hình ông già bán đậu phộng rang.\n\nNgoài sân, cây cổ thụ với bậc thang rêu phong thành chỗ quen của người mê chụp ảnh, chụp ảnh cưới.\n\nVậy đó bà con. Tòa dinh xưa có cửa nhìn ra bốn phía thành phố, giờ giữ lại ký ức của người Đà Lạt bốn phương.",
     "nguon": [
      "https://vtcnews.vn/anh-ve-dep-reu-phong-cua-dinh-tinh-truong-hon-100-tuoi-giua-long-da-lat-ar691440.html",
      "https://tuoitre.vn/plo/nuoi-tiec-cong-trinh-kien-truc-dinh-tinh-truong-o-da-lat-se-bi-di-doi-post760283.html",
@@ -10017,7 +10195,8 @@
      "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
      "https://www.muctimsonden.com/2021/11/dinh-tinh-truong-lat.html",
      "https://www.sggp.org.vn/dau-an-nhung-ky-vat-post646688.html",
-     "https://www.openstreetmap.org/way/618049072"
+     "https://www.openstreetmap.org/way/618049072",
+     "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220"
     ],
     "nguon_du_kien": [
      {
@@ -10074,9 +10253,16 @@
        "https://www.openstreetmap.org/way/618049072"
       ],
       "do_chac": "cao"
+     },
+     {
+      "du_kien": "Sách 1969 'Cao nguyên miền thượng': lúc đầu Thị trưởng Đà Lạt kiêm Tỉnh trưởng Tuyên Đức, từ cuối 1961 tỉnh có Tỉnh trưởng riêng → bài nói 'lúc mới lập tỉnh'",
+      "nguon": [
+       "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220"
+      ],
+      "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [],
@@ -10501,7 +10687,8 @@
      "https://www.muctimsonden.com/2021/10/xom-ba-thai-alat-xua.html",
      "https://visitlamdong.vn/vi/laubobatoa",
      "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/hoang-dieu.aspx",
-     "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/"
+     "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=70"
     ],
     "nguon_du_kien": [
      {
@@ -10557,9 +10744,16 @@
        "https://didulichdalat.wordpress.com/2010/10/24/ten-d%C6%B0%E1%BB%9Dng-da-l%E1%BA%A1t-x%C6%B0a-va-nay/"
       ],
       "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đối chiếu: đồ án 1923 (Hébrard) đặt lò sát sinh ở hạ lưu suối Cam Ly, gần xóm người Việt — khớp chuyện lò mổ bên suối Cam Ly",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=70"
+      ],
+      "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -11160,7 +11354,7 @@
    "chuyen_ke": {
     "tieu_de": "Ổ bánh mì chấm chén xíu mại sớm mai",
     "cau_mo": "Sáng sớm, sương còn phủ, mà mấy hàng bánh mì xíu mại đã dọn ra rồi đó bà con.",
-    "bai_ke": "Bà con mình ơi, sáng sớm ở Đà Lạt, trời còn sương, mấy hàng bánh mì xíu mại đã đỏ lửa, nồi nước bốc khói nghi ngút.\n\nXíu mại vốn là món có gốc từ Trung Hoa. Về tới Việt Nam thì được nêm lại theo khẩu vị người mình. Còn món này có ở Đà Lạt từ bao giờ thì chưa thấy sách báo nào ghi rõ. Chỉ biết có hàng đã bán ba, bốn chục năm.\n\nMột phần bánh mì xíu mại Đà Lạt có hai thứ để riêng. Một ổ bánh mì nóng giòn. Một chén xíu mại nóng hổi, nước dùng ninh từ xương heo, ngọt thanh, có viên thịt mềm, miếng chả lụa, vài miếng da heo dai dai. Người ăn bẻ bánh mì, chấm vô chén nước, vừa chấm vừa ăn. Ai thích cay thì thêm sa tế, thêm ớt.\n\nVì sao người Đà Lạt chuộng món này vào buổi sáng? Trời sáng sớm ở đây lạnh. Một chén nước nóng, một ổ bánh mì giòn, ăn xong là ấm người trước khi đi làm, đi học. Có hàng còn bán kèm ly sữa đậu nành nóng.\n\nNhiều hàng chỉ bán buổi sáng. Mở từ lúc trời chưa sáng hẳn, tới chừng chín, mười giờ là hết hàng.\n\nBánh mì xíu mại có khắp phố. Nhưng nghe tới món này, người ta hay nhắc đường Hoàng Diệu, nơi có nhiều hàng nằm gần nhau, có hàng không cần bảng hiệu, khách quen gọi luôn theo tên đường. Dốc Tăng Bạt Hổ, ấp Ánh Sáng cũng có hàng quen.\n\nVậy đó bà con. Một chén xíu mại, một ổ bánh mì, mà thành bữa sáng quen thuộc của biết bao người phố núi.",
+    "bai_ke": "Bà con mình ơi, sáng sớm ở Đà Lạt, trời còn sương, mấy hàng bánh mì xíu mại đã đỏ lửa, nồi nước bốc khói nghi ngút.\n\nXíu mại vốn là món có gốc từ Trung Hoa. Về tới Việt Nam thì được nêm lại theo khẩu vị người mình. Còn món này có ở Đà Lạt từ bao giờ thì chưa thấy sách báo nào ghi rõ. Chỉ biết có hàng đã bán ba, bốn chục năm.\n\nMột phần bánh mì xíu mại Đà Lạt có hai thứ để riêng. Một ổ bánh mì nóng giòn. Một chén xíu mại nóng hổi, nước dùng ninh từ xương heo, ngọt thanh, có viên thịt mềm, miếng chả lụa, vài miếng da heo dai dai. Người ăn bẻ bánh mì, chấm vô chén nước, vừa chấm vừa ăn. Ai thích cay thì thêm sa tế, thêm ớt.\n\nVì sao người Đà Lạt chuộng món này vào buổi sáng? Trời sáng sớm ở đây lạnh. Một chén nước nóng, một ổ bánh mì giòn, ăn xong là ấm người trước khi đi làm, đi học. Có hàng còn bán kèm ly sữa đậu nành nóng.\n\nNhiều hàng chỉ bán buổi sáng, trời chưa sáng hẳn đã dọn ra, bán hết là nghỉ.\n\nBánh mì xíu mại có khắp phố. Nhưng nghe tới món này, người ta hay nhắc đường Hoàng Diệu, nơi có nhiều hàng nằm gần nhau, có hàng không cần bảng hiệu, khách quen gọi luôn theo tên đường. Dốc Tăng Bạt Hổ, ấp Ánh Sáng cũng có hàng quen.\n\nVậy đó bà con. Một chén xíu mại, một ổ bánh mì, mà thành bữa sáng quen thuộc của biết bao người phố núi.",
     "nguon": [
      "https://vinwonders.com/vi/wonderpedia/news/banh-mi-xiu-mai-da-lat/",
      "https://mia.vn/cam-nang-du-lich/banh-mi-xiu-mai-da-lat-18910",
@@ -11242,9 +11436,16 @@
        "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/an-sang-da-lat"
       ],
       "do_chac": "cao"
+     },
+     {
+      "du_kien": "Soát 04/12: bỏ giờ bán cụ thể (9–10 giờ) theo luật không ghi giờ mở; chỉ giữ ý 'bán buổi sáng'",
+      "nguon": [
+       "https://mia.vn/cam-nang-du-lich/banh-mi-xiu-mai-da-lat-18910"
+      ],
+      "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-03",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [],
@@ -11569,7 +11770,9 @@
      "https://vnexpress.net/nhung-mon-ngon-o-da-lat-2428971.html",
      "https://vietnamnet.vn/en/da-lats-banh-can-creamy-goodness-612311.html",
      "https://vinwonders.com/vi/wonderpedia/news/banh-mi-xiu-mai-da-lat/",
-     "https://znews.vn/dau-lac-sup-cua-va-nhung-mon-ngon-gay-thuong-nho-o-cho-dem-da-lat-post927723.html"
+     "https://znews.vn/dau-lac-sup-cua-va-nhung-mon-ngon-gay-thuong-nho-o-cho-dem-da-lat-post927723.html",
+     "https://www.sggp.org.vn/bat-on-cho-dem-da-lat-post67013.html",
+     "https://tuoitre.vn/cho-dem-da-lat-243321.htm"
     ],
     "nguon_du_kien": [
      {
@@ -11633,9 +11836,17 @@
        "https://znews.vn/dau-lac-sup-cua-va-nhung-mon-ngon-gay-thuong-nho-o-cho-dem-da-lat-post927723.html"
       ],
       "do_chac": "cao"
+     },
+     {
+      "du_kien": "Đối chiếu tư liệu 2000s: trước khoảng 2005 gánh hàng rong bán hột vịt lộn, sữa đậu nành trước chợ Đà Lạt đốt đèn dầu, bếp củi nên gọi 'chợ Âm Phủ' (SGGP); 2008 góc chợ đêm có ốc, hột vịt lộn, sữa đậu nành nóng (Tuổi Trẻ) — khớp, vẫn không nguồn nào ghi năm bắt đầu",
+      "nguon": [
+       "https://www.sggp.org.vn/bat-on-cho-dem-da-lat-post67013.html",
+       "https://tuoitre.vn/cho-dem-da-lat-243321.htm"
+      ],
+      "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-03",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [],
@@ -12010,14 +12221,16 @@
    "chuyen_ke": {
     "tieu_de": "Ban đêm, thung lũng sáng đèn",
     "cau_mo": "Nếu mình chạy ngang làng hoa lúc trời tối, bà con sẽ thấy cả thung lũng sáng rực. Đó là đèn trong nhà kính trồng hoa đó.",
-    "bai_ke": "Bà con mình ơi, đứng trên đồi nhìn xuống Đà Lạt, giờ đâu đâu cũng thấy mái nhà kính trắng. Ban ngày nó trắng như một lớp tuyết. Ban đêm thì nó sáng như một thành phố khác.\n\nNhà kính ở đây là nhà khung, lợp màng ni lông, che cho rau, cho hoa bên dưới. Nghe kể cái nhà kính phủ ni lông đầu tiên mọc lên ở Đà Lạt cách nay chừng hơn hai chục năm. Bà con làm vườn thích lắm, vì nó che được mưa, gió, mưa đá, sương muối, trồng được quanh năm. Vậy là nhà kính mọc lên khắp nơi. Báo viết riêng Đà Lạt đã có chừng hai ngàn tám trăm héc ta nhà kính.\n\nCòn đèn ban đêm là chuyện của hoa. Trời tối, nhà vườn bật đèn để sưởi và để cho cây có thêm ánh sáng. Như cây hoa cúc, người ta phải thắp đèn tám tới mười tiếng mỗi đêm. Không thắp thì cây mới cao một gang tay đã trổ bông, thân ngắn, không đạt chuẩn để bán.\n\nBởi vậy, tối tối, mấy làng hoa như Thái Phiên, Hà Đông, quanh hồ Than Thở sáng đèn cả vùng.\n\nMà nhà kính nhiều quá cũng có cái lo, nhất là chuyện cảnh quan thành phố. Nên tỉnh đã có đề án dời bớt nhà kính ra khỏi nội ô, giảm dần cho tới năm 2030.\n\nVậy đó bà con. Ánh đèn lung linh ban đêm ở Đà Lạt, nhiều khi không phải đèn phố, mà là đèn của những vườn hoa đang thức.",
+    "bai_ke": "Bà con mình ơi, đứng trên đồi nhìn xuống Đà Lạt, giờ đâu đâu cũng thấy mái nhà kính trắng. Ban ngày nó trắng như một lớp tuyết. Ban đêm thì nó sáng như một thành phố khác.\n\nNhà kính ở đây là nhà khung, lợp màng ni lông, che cho rau, cho hoa bên dưới. Nghe kể cái nhà kính phủ ni lông đầu tiên mọc lên ở Đà Lạt từ những năm chín mươi. Tới khoảng năm 2000 thì trồng trong nhà kính thành trào lưu. Bà con làm vườn thích lắm, vì nó che được mưa, gió, mưa đá, sương muối, trồng được quanh năm. Vậy là nhà kính mọc lên khắp nơi. Báo viết riêng Đà Lạt đã có chừng hai ngàn tám trăm héc ta nhà kính.\n\nCòn đèn ban đêm là chuyện của hoa. Trời tối, nhà vườn bật đèn để sưởi và để cho cây có thêm ánh sáng. Như cây hoa cúc, người ta phải thắp đèn tám tới mười tiếng mỗi đêm. Không thắp thì cây mới cao một gang tay đã trổ bông, thân ngắn, không đạt chuẩn để bán.\n\nBởi vậy, tối tối, mấy làng hoa như Thái Phiên, Hà Đông, quanh hồ Than Thở sáng đèn cả vùng.\n\nMà nhà kính nhiều quá cũng có cái lo, nhất là chuyện cảnh quan thành phố. Nên tỉnh đã có đề án dời bớt nhà kính ra khỏi nội ô, giảm dần cho tới năm 2030.\n\nVậy đó bà con. Ánh đèn lung linh ban đêm ở Đà Lạt, nhiều khi không phải đèn phố, mà là đèn của những vườn hoa đang thức.",
     "nguon": [
      "https://www.sggp.org.vn/quy-hoach-nha-kinh-de-bao-ve-da-lat-post531235.html",
      "https://nhandan.vn/giam-dien-tich-nha-kinh-khong-dat-chuan-post915897.html",
      "https://thanhtra.com.vn/van-hoa-the-thao-BE2162E3A/vuon-hoa-da-lat-lung-linh-ve-dem-5A53578A.html",
      "https://mia.vn/cam-nang-du-lich/da-lat-ve-dem-ve-dep-thap-sang-ca-thanh-pho-tinh-yeu-10846",
      "https://baolamdong.vn/trong-bong-cuc-bang-dien-mat-troi-272954.html",
-     "https://www.sggp.org.vn/mo-hinh-nha-kinh-trong-san-xuat-nong-nghiep-cong-va-toi-bai-2-dua-nha-kinh-khoi-noi-do-da-lat-post700086.html"
+     "https://www.sggp.org.vn/mo-hinh-nha-kinh-trong-san-xuat-nong-nghiep-cong-va-toi-bai-2-dua-nha-kinh-khoi-noi-do-da-lat-post700086.html",
+     "https://doanhnhanplus.vn/mo-hinh-nha-kinh-va-nhung-thach-thuc-moi-truong-623180.html",
+     "https://www.sggp.org.vn/70-nam-nghe-trong-hoa-da-lat-post163680.html"
     ],
     "nguon_du_kien": [
      {
@@ -12064,9 +12277,18 @@
        "https://www.sggp.org.vn/mo-hinh-nha-kinh-trong-san-xuat-nong-nghiep-cong-va-toi-bai-2-dua-nha-kinh-khoi-noi-do-da-lat-post700086.html"
       ],
       "do_chac": "cao"
+     },
+     {
+      "du_kien": "Soát 04/12: SGGP 2019 ghi nhà kính đầu tiên 'hơn 20 năm' trước (tức thập niên 1990; Dalat Hasfarm lập 1994); từ khoảng năm 2000 trồng hoa trong nhà kính thành xu hướng ('nông nghiệp công nghệ cao'), năm 2008 khoảng 650 ha hoa trong nhà kính → đổi 'cách nay hơn hai chục năm' (đã lỗi thời) thành 'những năm chín mươi'",
+      "nguon": [
+       "https://doanhnhanplus.vn/mo-hinh-nha-kinh-va-nhung-thach-thuc-moi-truong-623180.html",
+       "https://www.sggp.org.vn/70-nam-nghe-trong-hoa-da-lat-post163680.html",
+       "https://www.sggp.org.vn/quy-hoach-nha-kinh-de-bao-ve-da-lat-post531235.html"
+      ],
+      "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -12113,7 +12335,7 @@
    "chuyen_ke": {
     "tieu_de": "Bông dã quỳ bằng kính bên hồ",
     "cau_mo": "Phía trước bên hồ Xuân Hương là một bông hoa vàng khổng lồ bằng kính. Đó là Quảng trường Lâm Viên đó bà con.",
-    "bai_ke": "Bà con mình ơi, bây giờ nhắc tới Đà Lạt, nhiều người nghĩ ngay tới bông hoa vàng to đùng bên hồ Xuân Hương. Mà cái bông hoa đó còn trẻ lắm, chưa tới chục tuổi đâu.\n\nĐây là Quảng trường Lâm Viên, nằm trên đường Trần Quốc Toản, ngó qua mặt hồ. Cả khu rộng chừng bảy héc ta. Công trình khởi công năm 2009, làm ròng rã mấy năm trời, tới khoảng năm 2016 mới xong.\n\nGiữa quảng trường có hai khối lớn. Khối thứ nhất là bông dã quỳ, cao chừng mười bảy, mười tám mét. Cánh hoa lợp kính vàng, nhụy lợp kính xanh. Bên trong làm thành chỗ biểu diễn nghệ thuật. Khối thứ hai là một cái nụ hoa xoắn, cao chừng mười lăm mét, người ta hay gọi là nụ atisô. Bên trong nụ là chỗ ngồi uống nước.\n\nVì sao lại là dã quỳ với atisô? Một bên là loài hoa vàng quen mặt của cao nguyên. Một bên là thứ cây đã gắn với vườn tược Đà Lạt từ lâu, thành trà, thành quà mang về.\n\nKhoảng sân rộng trước hồ giờ thành chỗ tụ họp của cả thành phố. Lễ hội hoa mai anh đào mở màn ở đây. Festival Hoa Đà Lạt cũng chọn đây làm sân khấu khai mạc. Ngày thường thì có người đi bộ, trẻ con chạy giỡn, khách đứng chụp hình với bông hoa vàng.\n\nVậy đó bà con. Đà Lạt có nhà thờ trăm tuổi, có ga xe lửa xưa. Còn bông dã quỳ bằng kính này là biểu tượng của Đà Lạt bây giờ.",
+    "bai_ke": "Bà con mình ơi, bây giờ nhắc tới Đà Lạt, nhiều người nghĩ ngay tới bông hoa vàng to đùng bên hồ Xuân Hương. Mà cái bông hoa đó còn trẻ lắm, mới chừng chục tuổi thôi.\n\nĐây là Quảng trường Lâm Viên, nằm trên đường Trần Quốc Toản, ngó qua mặt hồ. Cả khu rộng chừng bảy héc ta. Công trình khởi công năm 2009, làm ròng rã mấy năm trời, tới khoảng năm 2016 mới xong.\n\nGiữa quảng trường có hai khối lớn. Khối thứ nhất là bông dã quỳ, cao chừng mười bảy, mười tám mét. Cánh hoa lợp kính vàng, nhụy lợp kính xanh. Bên trong làm thành chỗ biểu diễn nghệ thuật. Khối thứ hai là một cái nụ hoa xoắn, cao chừng mười lăm mét, người ta hay gọi là nụ atisô. Bên trong nụ là chỗ ngồi uống nước.\n\nVì sao lại là dã quỳ với atisô? Một bên là loài hoa vàng quen mặt của cao nguyên. Một bên là thứ cây đã gắn với vườn tược Đà Lạt từ lâu, thành trà, thành quà mang về.\n\nKhoảng sân rộng trước hồ giờ thành chỗ tụ họp của cả thành phố. Lễ hội hoa mai anh đào mở màn ở đây. Festival Hoa Đà Lạt cũng chọn đây làm sân khấu khai mạc. Ngày thường thì có người đi bộ, trẻ con chạy giỡn, khách đứng chụp hình với bông hoa vàng.\n\nVậy đó bà con. Đà Lạt có nhà thờ trăm tuổi, có ga xe lửa xưa. Còn bông dã quỳ bằng kính này là biểu tượng của Đà Lạt bây giờ.",
     "nguon": [
      "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/quang-truong-da-lat",
      "ban_do_da_lat/hien_nay/du_lieu/attractions_now.json (OSM way/1303837487)",
@@ -12177,9 +12399,16 @@
        "docs/research/chuyen_pho/nghe-atiso-da-lat.json"
       ],
       "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Soát 04/12/2026: công trình xong khoảng 2016 → nay chừng 10 năm, sửa 'chưa tới chục tuổi'. Đối chiếu Tuổi Trẻ 2009: tháng 8/2009 tỉnh quyết định xây quảng trường với khối hoa dã quỳ và khối nụ hoa — khớp",
+      "nguon": [
+       "https://tuoitre.vn/xay-quang-truong-lam-vien-da-lat-xong-du-111-ti-983047.htm"
+      ],
+      "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -12936,13 +13165,16 @@
    "chuyen_ke": {
     "tieu_de": "Từ rau trong vườn thành trà đặc sản",
     "cau_mo": "Mấy bông atisô to như nắm tay trong vườn kia, bây giờ là đặc sản. Mà hồi xưa, người Đà Lạt chỉ coi nó là thứ rau ăn hằng ngày thôi bà con.",
-    "bai_ke": "Bà con mình ơi, nhắc tới quà Đà Lạt là nhắc tới trà atisô. Mà cây atisô có mặt trên đất này từ hồi nào?\n\nMột tạp chí bây giờ viết atisô do người Pháp đưa vào Việt Nam khoảng giữa thế kỷ trước. Nhưng một cuốn sách y khoa in bên Pháp năm 1932 đã ghi: đất Đà Lạt trồng dễ đậu, khoai tây, súp lơ, atisô. Vậy là atisô lên núi còn sớm hơn. Năm chính xác thì chưa ai dám chắc.\n\nBan đầu, người Đà Lạt trồng atisô để ăn trong nhà, coi như một thứ rau thường ngày. Lâu lâu mới phơi ít bông, ít rễ, bán cho khách.\n\nTới năm 1993, du lịch Đà Lạt đông lên, tỉnh chọn atisô làm một cây đặc sản. Từ đó cây atisô mới khởi sắc. Bông, lá, thân, rễ đều đem phơi, đem nấu thành trà, thành cao.\n\nAtisô trồng nhiều nhất ở phía bắc thành phố, vùng Thái Phiên và quanh đó, lên tới Lạc Dương. Ở Thái Phiên có nhà gắn với cây atisô gần nửa thế kỷ.\n\nCũng có lúc cây atisô gặp khó. Báo Tuổi Trẻ kể có một thời diện tích trồng giảm mạnh, chỉ còn chừng năm chục héc-ta. Phần lớn bông thu về không bán để ăn tươi, mà đưa vô mấy xưởng làm trà, làm cao. Còn món súp atisô thì vẫn là món đặc sản của phố núi.\n\nVậy đó bà con. Một thứ rau trong vườn nhà, trải qua mấy chục năm, thành gói trà bà con mang về làm quà.",
+    "bai_ke": "Bà con mình ơi, nhắc tới quà Đà Lạt là nhắc tới trà atisô. Mà cây atisô có mặt trên đất này từ hồi nào?\n\nMột tạp chí bây giờ viết atisô do người Pháp đưa vào Việt Nam khoảng giữa thế kỷ trước. Nhưng báo Pháp năm 1920 đã kể quan Toàn quyền ghé trạm trồng trọt Đankia dưới chân Lang Biang, mang về cả dâu tây lẫn atisô. Vậy là atisô lên núi còn sớm hơn nhiều. Năm chính xác thì chưa ai dám chắc.\n\nBan đầu, người Đà Lạt trồng atisô để ăn trong nhà, coi như một thứ rau thường ngày. Lâu lâu mới phơi ít bông, ít rễ, bán cho khách.\n\nTới năm 1993, du lịch Đà Lạt đông lên, tỉnh chọn atisô làm một cây đặc sản. Từ đó cây atisô mới khởi sắc. Bông, lá, thân, rễ đều đem phơi, đem nấu thành trà, thành cao.\n\nAtisô trồng nhiều nhất ở phía bắc thành phố, vùng Thái Phiên và quanh đó, lên tới Lạc Dương. Ở Thái Phiên có nhà gắn với cây atisô gần nửa thế kỷ.\n\nCũng có lúc cây atisô gặp khó. Báo Tuổi Trẻ kể có một thời diện tích trồng giảm mạnh, chỉ còn chừng năm chục héc-ta. Phần lớn bông thu về không bán để ăn tươi, mà đưa vô mấy xưởng làm trà, làm cao. Còn món súp atisô thì vẫn là món đặc sản của phố núi.\n\nVậy đó bà con. Một thứ rau trong vườn nhà, trải qua mấy chục năm, thành gói trà bà con mang về làm quà.",
     "nguon": [
      "https://archive.org/details/IA41547122_0020",
      "https://tapchicongthuong.vn/magazine/atiso-duoc-lieu--vang--tren-dat-lam-dong-112252.htm",
      "https://tuoitre.vn/atiso-da-lat-truoc-nguy-co-xoa-so-501322.htm",
      "https://baolamdong.vn/phat-trien-nghe-truyen-thong-san-xuat-atiso-da-lat-271855.html",
-     "https://nominatim.openstreetmap.org/search?q=Th%C3%A1i+Phi%C3%AAn%2C+%C4%90%C3%A0+L%E1%BA%A1t&countrycodes=vn&format=jsonv2"
+     "https://nominatim.openstreetmap.org/search?q=Th%C3%A1i+Phi%C3%AAn%2C+%C4%90%C3%A0+L%E1%BA%A1t&countrycodes=vn&format=jsonv2",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=43",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=4",
+     "https://www.sggp.org.vn/nghich-ly-atiso-post278640.html"
     ],
     "nguon_du_kien": [
      {
@@ -12995,9 +13227,24 @@
        "https://nominatim.openstreetmap.org/search?q=Th%C3%A1i+Phi%C3%AAn%2C+%C4%90%C3%A0+L%E1%BA%A1t&countrycodes=vn&format=jsonv2"
       ],
       "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Soát 04/12: tháng 6/1920 Toàn quyền Long thăm trạm Đankia, mang về dưa, dâu tây, atisô (báo Pháp, tập trích entreprises-coloniales.fr tr. 43); khách sạn Desanti thập niên 1920 cho khách ăn atisô, dâu tây (L'Impartial 1925) → atisô có ở vùng Đà Lạt từ ít nhất 1920, sớm hơn sách 1932; bài đổi mốc 1932 thành 1920",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=43",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=4"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Đối chiếu: SGGP (bài 'Nghịch lý atisô') cũng ghi atisô vào Đà Lạt đầu thế kỷ 20 và 'lên hương từ năm 1993' khi Đà Lạt chọn làm cây đặc sản chủ lực — mốc 1993 nay có hai nguồn",
+      "nguon": [
+       "https://www.sggp.org.vn/nghich-ly-atiso-post278640.html"
+      ],
+      "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -13177,7 +13424,10 @@
      "https://archive.org/details/IA41547122_0020",
      "https://vnexpress.net/ba-lang-hoa-noi-tieng-da-lat-2919943.html",
      "https://news.tuoitre.vn/news/audio/20180322/untold-stories-of-da-lat-p7-pioneering-veggie-growers/44677.html",
-     "https://vnexpress.net/nhung-mon-qua-mang-ten-da-lat-3152980.html"
+     "https://vnexpress.net/nhung-mon-qua-mang-ten-da-lat-3152980.html",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=16",
+     "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=9",
+     "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220"
     ],
     "nguon_du_kien": [
      {
@@ -13222,9 +13472,18 @@
        "https://vnexpress.net/nhung-mon-qua-mang-ten-da-lat-3152980.html"
       ],
       "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đối chiếu báo Pháp: năm 1906 khách thăm trạm Đankia khen dâu tây ngon; năm 1927 trạm có 2/3 ha dâu tây; sách 1969 ghi dâu tây trồng nhiều ở ấp Hà Đông, Nghệ Tĩnh — khớp, dâu tây có ở vùng Đà Lạt hơn trăm năm",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=16",
+       "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=9",
+       "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220"
+      ],
+      "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -13265,7 +13524,8 @@
      "https://archive.org/details/onoffdutyinannam00vassiala",
      "https://news.tuoitre.vn/news/audio/20180322/untold-stories-of-da-lat-p7-pioneering-veggie-growers/44677.html",
      "https://news.tuoitre.vn/news/lifestyle/20140102/da-lat’s-pioneering-farmers/33629.html",
-     "https://baophapluat.vn/nha-nong-o-pho-post98016.html"
+     "https://baophapluat.vn/nha-nong-o-pho-post98016.html",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=142"
     ],
     "nguon_du_kien": [
      {
@@ -13305,9 +13565,16 @@
        "https://news.tuoitre.vn/news/lifestyle/20140102/da-lat’s-pioneering-farmers/33629.html"
       ],
       "do_chac": "cao"
+     },
+     {
+      "du_kien": "Đối chiếu báo Pháp đầu 1938: thợ và người trồng rau hoa người Việt làm chừng 100 ha rau, nuôi dân Đà Lạt, khách nghỉ mát và cả chợ Sài Gòn — khớp chuyện vườn rau lớn dần từ thập niên 1930",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=142"
+      ],
+      "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [
@@ -13410,7 +13677,8 @@
      "https://vinwonders.com/vi/wonderpedia/news/quan-com-da-lat/",
      "https://mia.vn/cam-nang-du-lich/bo-tui-top-10-quan-com-tam-da-lat-ngon-nuc-tieng-ma-ban-phai-thu-1327",
      "https://grantourismotravels.com/dalat-coffee-tours/",
-     "https://vietnam.travel/things-to-do/cool-cafes-vietnam"
+     "https://vietnam.travel/things-to-do/cool-cafes-vietnam",
+     "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/yersin.aspx"
     ],
     "nguon_du_kien": [
      {
@@ -13476,9 +13744,16 @@
        "https://vietnam.travel/things-to-do/cool-cafes-vietnam"
       ],
       "do_chac": "cao"
+     },
+     {
+      "du_kien": "Đối chiếu trang đường phố của tỉnh: đường Xô Viết Nghệ Tĩnh (gộp từ Tôn Thất Thuyết, Nguyễn Hoàng năm 1976) thời Pháp gồm Rue des Jardins và Route de Dankia — 'Dankir' của blog có lẽ là Dankia; vẫn chưa rõ khúc Nguyễn Công Trứ → giữ 'nghe vậy thôi'",
+      "nguon": [
+       "https://lamdong.gov.vn/sites/duongpho/tpdalat/SitePages/yersin.aspx"
+      ],
+      "do_chac": "chưa chắc"
      }
     ],
-    "ngay_kiem": "2026-12-02",
+    "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
    "anh": [],

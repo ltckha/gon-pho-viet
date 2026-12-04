@@ -5,7 +5,7 @@
  "ten_cu": "Foch (thời Pháp), Duy Tân",
  "tieu_de": "Ngôi đình trăm tuổi của dân phu",
  "cau_mo": "Đường 3 Tháng 2 đang dẫn mình đi. Bên đường có một ngôi đình mái ngói, vừa tròn trăm tuổi đó bà con.",
- "bai_ke": "Bà con mình ơi, đường 3 Tháng 2 là con dốc nối khu chợ với phía đường Phan Đình Phùng. Thời Pháp, nó mang tên Foch. Sau đổi thành Duy Tân, rồi mới là 3 Tháng 2 như bây giờ.\n\nChuyện đáng kể nhất trên con đường này là một ngôi đình: đình An Hòa, ở số 65.\n\nNăm 1925, người Việt lên Đà Lạt phần đông là dân nghèo, làm phu mở đường, xây biệt thự cho người Pháp. Một ông chủ thầu người Việt, chuyên làm đường, làm cầu, đứng ra bỏ tiền mua vật liệu. Còn bà con phu thợ thì góp công sức. Vậy là ngôi đình mọc lên.\n\nĐình An Hòa là một trong những ngôi đình đầu tiên của người Việt ở Đà Lạt. Báo Lâm Đồng còn gọi đây là ngôi đình cổ nhất nơi này.\n\nCó một chuyện nghe kể rất lạ. Ban đầu, đình nhìn ra một con dốc nhỏ bên cạnh. Tới khi người Pháp mở con đường lớn, tức đường 3 Tháng 2 bây giờ, đình làm lễ \"quay mặt\" để nhìn ra đường mới. Đình làng mà đổi hướng thì phải làm lễ thưa với thần. Chuyện này chỉ một tờ báo kể, còn báo khác lại tả hướng đình khác đi, nên mình nghe cho biết thôi nha.\n\nTới bây giờ, mỗi năm đình vẫn làm lễ tế xuân vào tháng ba, tế thu vào tháng bảy âm lịch, y như đình làng ngoài quê.\n\nNăm 2025, đình An Hòa tròn trăm tuổi.\n\nVậy đó bà con. Một mái đình do mấy người làm phu xa quê góp tay dựng nên, giữ nếp làng giữa phố núi.",
+ "bai_ke": "Bà con mình ơi, đường 3 Tháng 2 là con dốc nối khu chợ với phía đường Phan Đình Phùng. Thời Pháp, nó mang tên Foch. Sau đổi thành Duy Tân, rồi mới là 3 Tháng 2 như bây giờ.\n\nChuyện đáng kể nhất trên con đường này là một ngôi đình: đình An Hòa, ở số 65.\n\nNăm 1925, người Việt lên Đà Lạt phần đông là dân nghèo, làm phu mở đường, xây biệt thự cho người Pháp. Một ông chủ thầu người Việt, chuyên làm đường, làm cầu, đứng ra bỏ tiền mua vật liệu. Còn bà con phu thợ thì góp công sức. Vậy là ngôi đình mọc lên.\n\nĐình An Hòa là một trong những ngôi đình đầu tiên của người Việt ở Đà Lạt. Báo Lâm Đồng còn gọi đây là ngôi đình cổ nhất nơi này, dù có sách ghi đình Đa Lạc bên suối Cam Ly còn dựng sớm hơn mấy năm.\n\nCó một chuyện nghe kể rất lạ. Ban đầu, đình nhìn ra một con dốc nhỏ bên cạnh. Tới khi người Pháp mở con đường lớn, tức đường 3 Tháng 2 bây giờ, đình làm lễ \"quay mặt\" để nhìn ra đường mới. Đình làng mà đổi hướng thì phải làm lễ thưa với thần. Chuyện này chỉ một tờ báo kể, còn báo khác lại tả hướng đình khác đi, nên mình nghe cho biết thôi nha.\n\nTới bây giờ, mỗi năm đình vẫn làm lễ tế xuân vào tháng ba, tế thu vào tháng bảy âm lịch, y như đình làng ngoài quê.\n\nNăm 2025, đình An Hòa tròn trăm tuổi.\n\nVậy đó bà con. Một mái đình do mấy người làm phu xa quê góp tay dựng nên, giữ nếp làng giữa phố núi.",
  "nguon_du_kien": [
   {
    "du_kien": "Thời Pháp đường tên Foch (Maréchal Foch), sau là Duy Tân, nay 3 Tháng 2",
@@ -55,8 +55,16 @@
     "https://baolamdong.vn/dinh-an-hoa-ngoi-dinh-100-tuoi-giua-long-pho-404744.html"
    ],
    "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Soát 04/12: đình Đa Lạc xây năm 1920 (Phùng Thị Vải, Biên niên sử Đà Lạt, loạt bài Tuổi Trẻ 2017) — sớm hơn đình An Hòa (1925) → chữ 'cổ nhất' của Báo Lâm Đồng không khớp, bài nói rõ (xem chuyen_pho/dinh-da-lat.json)",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=chuyen-da-lat-khong-phai-ai-cung-biet---ky-7-buoi-dau-trong-rau_2200",
+    "https://journal.hcmue.edu.vn/index.php/hcmuejos/article/viewFile/2447/2408"
+   ],
+   "do_chac": "cao"
   }
  ],
- "ngay_kiem": "2026-12-02",
+ "ngay_kiem": "2026-12-04",
  "chua_chac": false
 }

@@ -51,10 +51,19 @@
     "https://vnexpress.net/nhung-mon-qua-mang-ten-da-lat-3152980.html"
    ],
    "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Đối chiếu báo Pháp: năm 1906 khách thăm trạm Đankia khen dâu tây ngon; năm 1927 trạm có 2/3 ha dâu tây; sách 1969 ghi dâu tây trồng nhiều ở ấp Hà Đông, Nghệ Tĩnh — khớp, dâu tây có ở vùng Đà Lạt hơn trăm năm",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=16",
+    "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=9",
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220"
+   ],
+   "do_chac": "cao"
   }
  ],
  "lat": 12.016342,
  "lon": 108.3981648,
- "ngay_kiem": "2026-12-02",
+ "ngay_kiem": "2026-12-04",
  "chua_chac": false
 }

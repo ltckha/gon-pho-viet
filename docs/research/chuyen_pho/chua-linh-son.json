@@ -72,10 +72,18 @@
     "https://www.openstreetmap.org/way/361851927"
    ],
    "do_chac": "cao"
+  },
+  {
+   "du_kien": "Đối chiếu: sách Mạnh Thường 2000 ghi chùa 'dựng năm 1936' (có lẽ năm đề nghị, VinWonders ghi đề nghị 1936); tạp chí Phật học, Wikipedia ghi khởi công 1938 → giữ 1938. Tượng đồng 1.250 kg đúc năm 1952 (Võ Lê Hồng 1992, Mạnh Thường 2000) — khớp số cân",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=154",
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=60"
+   ],
+   "do_chac": "vừa"
   }
  ],
  "lat": 11.94974,
  "lon": 108.43687,
- "ngay_kiem": "2026-12-02",
+ "ngay_kiem": "2026-12-04",
  "chua_chac": false
 }

@@ -7,7 +7,7 @@
  "chu_de": "nghề Đà Lạt",
  "tieu_de": "Từ rau trong vườn thành trà đặc sản",
  "cau_mo": "Mấy bông atisô to như nắm tay trong vườn kia, bây giờ là đặc sản. Mà hồi xưa, người Đà Lạt chỉ coi nó là thứ rau ăn hằng ngày thôi bà con.",
- "bai_ke": "Bà con mình ơi, nhắc tới quà Đà Lạt là nhắc tới trà atisô. Mà cây atisô có mặt trên đất này từ hồi nào?\n\nMột tạp chí bây giờ viết atisô do người Pháp đưa vào Việt Nam khoảng giữa thế kỷ trước. Nhưng một cuốn sách y khoa in bên Pháp năm 1932 đã ghi: đất Đà Lạt trồng dễ đậu, khoai tây, súp lơ, atisô. Vậy là atisô lên núi còn sớm hơn. Năm chính xác thì chưa ai dám chắc.\n\nBan đầu, người Đà Lạt trồng atisô để ăn trong nhà, coi như một thứ rau thường ngày. Lâu lâu mới phơi ít bông, ít rễ, bán cho khách.\n\nTới năm 1993, du lịch Đà Lạt đông lên, tỉnh chọn atisô làm một cây đặc sản. Từ đó cây atisô mới khởi sắc. Bông, lá, thân, rễ đều đem phơi, đem nấu thành trà, thành cao.\n\nAtisô trồng nhiều nhất ở phía bắc thành phố, vùng Thái Phiên và quanh đó, lên tới Lạc Dương. Ở Thái Phiên có nhà gắn với cây atisô gần nửa thế kỷ.\n\nCũng có lúc cây atisô gặp khó. Báo Tuổi Trẻ kể có một thời diện tích trồng giảm mạnh, chỉ còn chừng năm chục héc-ta. Phần lớn bông thu về không bán để ăn tươi, mà đưa vô mấy xưởng làm trà, làm cao. Còn món súp atisô thì vẫn là món đặc sản của phố núi.\n\nVậy đó bà con. Một thứ rau trong vườn nhà, trải qua mấy chục năm, thành gói trà bà con mang về làm quà.",
+ "bai_ke": "Bà con mình ơi, nhắc tới quà Đà Lạt là nhắc tới trà atisô. Mà cây atisô có mặt trên đất này từ hồi nào?\n\nMột tạp chí bây giờ viết atisô do người Pháp đưa vào Việt Nam khoảng giữa thế kỷ trước. Nhưng báo Pháp năm 1920 đã kể quan Toàn quyền ghé trạm trồng trọt Đankia dưới chân Lang Biang, mang về cả dâu tây lẫn atisô. Vậy là atisô lên núi còn sớm hơn nhiều. Năm chính xác thì chưa ai dám chắc.\n\nBan đầu, người Đà Lạt trồng atisô để ăn trong nhà, coi như một thứ rau thường ngày. Lâu lâu mới phơi ít bông, ít rễ, bán cho khách.\n\nTới năm 1993, du lịch Đà Lạt đông lên, tỉnh chọn atisô làm một cây đặc sản. Từ đó cây atisô mới khởi sắc. Bông, lá, thân, rễ đều đem phơi, đem nấu thành trà, thành cao.\n\nAtisô trồng nhiều nhất ở phía bắc thành phố, vùng Thái Phiên và quanh đó, lên tới Lạc Dương. Ở Thái Phiên có nhà gắn với cây atisô gần nửa thế kỷ.\n\nCũng có lúc cây atisô gặp khó. Báo Tuổi Trẻ kể có một thời diện tích trồng giảm mạnh, chỉ còn chừng năm chục héc-ta. Phần lớn bông thu về không bán để ăn tươi, mà đưa vô mấy xưởng làm trà, làm cao. Còn món súp atisô thì vẫn là món đặc sản của phố núi.\n\nVậy đó bà con. Một thứ rau trong vườn nhà, trải qua mấy chục năm, thành gói trà bà con mang về làm quà.",
  "nguon_du_kien": [
   {
    "du_kien": "Atisô đã trồng ở Đà Lạt khoảng 1931: 'la terre produit facilement des haricots, des pommes de terre, des choux-fleurs, des artichauts' [Nguyen-Van Nguyen, luận án 1932, tờ quét 37]",
@@ -59,10 +59,25 @@
     "https://nominatim.openstreetmap.org/search?q=Th%C3%A1i+Phi%C3%AAn%2C+%C4%90%C3%A0+L%E1%BA%A1t&countrycodes=vn&format=jsonv2"
    ],
    "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Soát 04/12: tháng 6/1920 Toàn quyền Long thăm trạm Đankia, mang về dưa, dâu tây, atisô (báo Pháp, tập trích entreprises-coloniales.fr tr. 43); khách sạn Desanti thập niên 1920 cho khách ăn atisô, dâu tây (L'Impartial 1925) → atisô có ở vùng Đà Lạt từ ít nhất 1920, sớm hơn sách 1932; bài đổi mốc 1932 thành 1920",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=43",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Grd_Hotel_Desanti.pdf#page=4"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Đối chiếu: SGGP (bài 'Nghịch lý atisô') cũng ghi atisô vào Đà Lạt đầu thế kỷ 20 và 'lên hương từ năm 1993' khi Đà Lạt chọn làm cây đặc sản chủ lực — mốc 1993 nay có hai nguồn",
+   "nguon": [
+    "https://www.sggp.org.vn/nghich-ly-atiso-post278640.html"
+   ],
+   "do_chac": "cao"
   }
  ],
  "lat": 11.979187,
  "lon": 108.4846271,
- "ngay_kiem": "2026-12-02",
+ "ngay_kiem": "2026-12-04",
  "chua_chac": false
 }

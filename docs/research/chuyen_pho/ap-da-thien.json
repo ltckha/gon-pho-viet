@@ -45,10 +45,18 @@
     "https://nominatim.openstreetmap.org/search?q=%E1%BA%A4p+%C4%90a+Thi%E1%BB%87n&countrycodes=vn&format=jsonv2"
    ],
    "do_chac": "cao"
+  },
+  {
+   "du_kien": "Đối chiếu: Mạnh Thường 2000 và Biên niên sử Đà Lạt cùng ghi năm 1972 đắp đập (Đa Thiện III) tạo hồ Đa Thiện; luận án Trương Thị Lan Hương ghi đập Đa Thiện I năm 1977 → các đập có năm khác nhau, bài vẫn không nêu năm",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/ef0a51b8-37fd-47ae-b5b8-6a1981c52032#page=156",
+    "https://theses.hal.science/tel-02526288/document#page=201"
+   ],
+   "do_chac": "vừa"
   }
  ],
  "lat": 11.9643117,
  "lon": 108.4484736,
- "ngay_kiem": "2026-12-02",
+ "ngay_kiem": "2026-12-04",
  "chua_chac": false
 }

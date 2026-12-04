@@ -4,7 +4,7 @@
  "ten_cu": null,
  "tieu_de": "Đồi chè gần trăm năm tuổi",
  "cau_mo": "Xe mình đang ra hướng Cầu Đất. Phía trước là những đồi chè xanh mướt, có tuổi gần cả trăm năm rồi đó bà con.",
- "bai_ke": "Bà con mình ơi, Cầu Đất nằm xa trung tâm Đà Lạt một đoạn, trên vùng đất cao, quanh năm mát lạnh. Sáng sớm ở đây mây còn nằm dưới chân đồi.\n\nNgười Pháp thấy khí hậu vậy thì nghĩ ngay tới cây chè. Họ trồng thử, thấy hợp. Năm 1927, Sở trà Cầu Đất ra đời. Đây là nhà máy chè đầu tiên ở Lâm Đồng.\n\nHồi đó người ta làm chè đen. Chè làm ra được gửi về Pháp, bán sang cả châu Âu.\n\nÍt năm sau, người Pháp dựng một xưởng chè ngay giữa vùng đồi. Nghe kể máy móc trong xưởng được chở nguyên kiện từ châu Âu qua.\n\nCái xưởng ấy bây giờ vẫn còn. Xưởng cũ được sửa lại thành bảo tàng trà, đón khách từ đầu năm 2021. Bà con vô sẽ thấy máy móc xưa, hiểu thêm ngày trước người ta làm chè ra sao.\n\nĐồi chè thì vẫn xanh. Nghe nói đồi nằm ở độ cao hơn một ngàn sáu trăm mét, rộng dần lên khoảng năm trăm héc ta. Sáng sớm, mây phủ kín thung lũng phía dưới, đồi chè nổi lên giữa biển mây. Bởi vậy nhiều người dậy từ tờ mờ sáng chạy lên đây săn mây.\n\nNgày xưa tàu răng cưa cũng từng chạy ngang Cầu Đất, có hẳn một nhà ga. Giờ đường ray không còn chạy tới đây nữa, nhưng đồi chè thì vẫn được chăm, vẫn hái.\n\nVậy đó bà con. Ly trà nóng mình uống ở Đà Lạt, biết đâu lại đến từ một đồi chè đã gần trăm tuổi.",
+ "bai_ke": "Bà con mình ơi, Cầu Đất nằm xa trung tâm Đà Lạt một đoạn, trên vùng đất cao, quanh năm mát lạnh. Sáng sớm ở đây mây còn nằm dưới chân đồi.\n\nNgười Pháp thấy khí hậu vậy thì nghĩ ngay tới cây chè. Họ trồng thử, thấy hợp. Năm 1927, Sở trà Cầu Đất ra đời. Đây là nhà máy chè đầu tiên ở Lâm Đồng.\n\nHồi đó người ta làm chè đen. Chè làm ra được gửi về Pháp, bán sang cả châu Âu.\n\nÍt năm sau, người Pháp dựng một xưởng chè ngay giữa vùng đồi. Nghe kể máy móc trong xưởng được chở nguyên kiện từ châu Âu qua.\n\nCái xưởng ấy bây giờ vẫn còn. Xưởng cũ được sửa lại thành bảo tàng trà, đón khách từ đầu năm 2021. Bà con vô sẽ thấy máy móc xưa, hiểu thêm ngày trước người ta làm chè ra sao.\n\nĐồi chè thì vẫn xanh. Đồi chè trải từ độ cao chừng một ngàn bốn trăm rưỡi lên tới hơn một ngàn sáu trăm mét. Nghe nói nay rộng dần lên khoảng năm trăm héc ta. Sáng sớm, mây phủ kín thung lũng phía dưới, đồi chè nổi lên giữa biển mây. Bởi vậy nhiều người dậy từ tờ mờ sáng chạy lên đây săn mây.\n\nNgày xưa tàu răng cưa cũng từng chạy ngang Cầu Đất, có hẳn một nhà ga. Giờ đường ray không còn chạy tới đây nữa, nhưng đồi chè thì vẫn được chăm, vẫn hái.\n\nVậy đó bà con. Ly trà nóng mình uống ở Đà Lạt, biết đâu lại đến từ một đồi chè đã gần trăm tuổi.",
  "nguon_du_kien": [
   {
    "du_kien": "Sở trà Cầu Đất lập năm 1927, nhà máy chè đầu tiên ở Lâm Đồng, làm chè đen đưa về Pháp, bán sang châu Âu",
@@ -60,8 +60,24 @@
     "https://www.sggp.org.vn/theo-dau-tich-duong-sat-co-da-lat-phan-rang-post435805.html"
    ],
    "do_chac": "cao"
+  },
+  {
+   "du_kien": "Soát 04/12: báo Pháp 1941 (Decoux thăm Arbre-Broyé) ghi đồi chè từ 1.450 tới 1.650 m; VnExpress ghi 'hơn 1.650 m' → nói khoảng 1.450 tới hơn 1.600 m",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=22",
+    "https://vnexpress.net/thoi-su/ly-do-tra-cau-dat-qua-tram-nam-van-thom-ngon-3765604.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Đối chiếu năm lập: đồn điền Arbre-Broyé do SICT lập năm 1927 (báo Pháp 1930, bài khảo cứu 1961) — khớp",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=28",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=37"
+   ],
+   "do_chac": "cao"
   }
  ],
- "ngay_kiem": "2026-12-02",
+ "ngay_kiem": "2026-12-04",
  "chua_chac": false
 }

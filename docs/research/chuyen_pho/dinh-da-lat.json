@@ -53,10 +53,17 @@
     "https://www.openstreetmap.org/way/1427339834"
    ],
    "do_chac": "cao"
+  },
+  {
+   "du_kien": "Đối chiếu: loạt bài Tuổi Trẻ 2017 (bản Thư viện Lâm Đồng) cũng ghi đình Đa Lạc xây năm 1920, thuộc làng Đa Lạc ở hữu ngạn suối Cam Ly — khớp",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=chuyen-da-lat-khong-phai-ai-cung-biet---ky-7-buoi-dau-trong-rau_2200"
+   ],
+   "do_chac": "cao"
   }
  ],
  "lat": 11.93978,
  "lon": 108.43421,
- "ngay_kiem": "2026-12-02",
+ "ngay_kiem": "2026-12-04",
  "chua_chac": false
 }

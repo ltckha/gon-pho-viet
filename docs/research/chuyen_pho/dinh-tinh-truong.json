@@ -8,7 +8,7 @@
  "chu_de": "công trình công cộng",
  "tieu_de": "Tòa dinh có cửa nhìn bốn hướng",
  "cau_mo": "Trên ngọn đồi cuối đường Lý Tự Trọng, giữa rừng cây cổ thụ, là Dinh Tỉnh trưởng. Bản đồ năm 1963 ghi là Dinh Thị Trưởng đó bà con.",
- "bai_ke": "Bà con mình ơi, tòa nhà tường vàng nhạt trên đồi cao này là một trong những công trình lâu đời nhất Đà Lạt. Người Pháp dựng nó từ trước năm 1910, làm nơi ở và làm việc của người đứng đầu ở đây.\n\nDinh có hai tầng, mặt bằng vuông vức, xây theo lối cổ điển châu Âu. Cửa chính có bậc thang đi lên từ hai bên. Cái hay nhất là tầng trên có cửa sổ mở ra bốn hướng, mỗi hướng một cảnh. Ngó về phía bắc thấy núi Lang Biang. Ngó về phía đông thấy hồ. Ngó về phía nam thấy chợ và xóm người Việt. Ngó về phía tây thấy đồi ấp Mỹ Lộc. Đứng một chỗ mà nhìn được gần hết thành phố.\n\nQuanh dinh là rừng cây cổ thụ cả trăm năm tuổi. Thời đó, thị trưởng Đà Lạt kiêm luôn tỉnh trưởng Tuyên Đức ở trong dinh này, nên người Đà Lạt quen gọi là Dinh Tỉnh trưởng. Một người Đà Lạt cũ kể, hồi nhỏ ông chưa bao giờ được bước chân vô dinh.\n\nBây giờ thì ai cũng vô được. Trong dinh bày hơn một ngàn kỷ vật của Đà Lạt xưa, nhiều món do chính các gia đình người Đà Lạt đem tới. Có hình mấy bà, mấy chị bán hàng rong mà vẫn mặc áo dài. Có chiếc xe đạp nhỏ gắn thùng sắt phía sau, kèm tấm hình ông già bán đậu phộng rang.\n\nNgoài sân, cây cổ thụ với bậc thang rêu phong thành chỗ quen của người mê chụp ảnh, chụp ảnh cưới.\n\nVậy đó bà con. Tòa dinh xưa có cửa nhìn ra bốn phía thành phố, giờ giữ lại ký ức của người Đà Lạt bốn phương.",
+ "bai_ke": "Bà con mình ơi, tòa nhà tường vàng nhạt trên đồi cao này là một trong những công trình lâu đời nhất Đà Lạt. Người Pháp dựng nó từ trước năm 1910, làm nơi ở và làm việc của người đứng đầu ở đây.\n\nDinh có hai tầng, mặt bằng vuông vức, xây theo lối cổ điển châu Âu. Cửa chính có bậc thang đi lên từ hai bên. Cái hay nhất là tầng trên có cửa sổ mở ra bốn hướng, mỗi hướng một cảnh. Ngó về phía bắc thấy núi Lang Biang. Ngó về phía đông thấy hồ. Ngó về phía nam thấy chợ và xóm người Việt. Ngó về phía tây thấy đồi ấp Mỹ Lộc. Đứng một chỗ mà nhìn được gần hết thành phố.\n\nQuanh dinh là rừng cây cổ thụ cả trăm năm tuổi. Lúc mới lập tỉnh Tuyên Đức, thị trưởng Đà Lạt kiêm luôn tỉnh trưởng, ở trong dinh này, nên người Đà Lạt quen gọi là Dinh Tỉnh trưởng. Một người Đà Lạt cũ kể, hồi nhỏ ông chưa bao giờ được bước chân vô dinh.\n\nBây giờ thì ai cũng vô được. Trong dinh bày hơn một ngàn kỷ vật của Đà Lạt xưa, nhiều món do chính các gia đình người Đà Lạt đem tới. Có hình mấy bà, mấy chị bán hàng rong mà vẫn mặc áo dài. Có chiếc xe đạp nhỏ gắn thùng sắt phía sau, kèm tấm hình ông già bán đậu phộng rang.\n\nNgoài sân, cây cổ thụ với bậc thang rêu phong thành chỗ quen của người mê chụp ảnh, chụp ảnh cưới.\n\nVậy đó bà con. Tòa dinh xưa có cửa nhìn ra bốn phía thành phố, giờ giữ lại ký ức của người Đà Lạt bốn phương.",
  "nguon_du_kien": [
   {
    "du_kien": "Người Pháp xây dinh trước năm 1910 trên đồi cao hơn 1.500 m, làm nơi ở và làm việc của người đứng đầu; một trong những công trình lâu đời nhất Đà Lạt",
@@ -64,10 +64,17 @@
     "https://www.openstreetmap.org/way/618049072"
    ],
    "do_chac": "cao"
+  },
+  {
+   "du_kien": "Sách 1969 'Cao nguyên miền thượng': lúc đầu Thị trưởng Đà Lạt kiêm Tỉnh trưởng Tuyên Đức, từ cuối 1961 tỉnh có Tỉnh trưởng riêng → bài nói 'lúc mới lập tỉnh'",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220"
+   ],
+   "do_chac": "vừa"
   }
  ],
  "lat": 11.94614,
  "lon": 108.43782,
- "ngay_kiem": "2026-12-02",
+ "ngay_kiem": "2026-12-04",
  "chua_chac": false
 }

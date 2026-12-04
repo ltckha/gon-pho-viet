@@ -7,7 +7,7 @@
  "chu_de": "ấp, làng xưa",
  "tieu_de": "Mấy ngày hội ở ấp Đa Lợi",
  "cau_mo": "Vùng mình đang đi qua, bản đồ ghi ấp Đa Lợi, người Đà Lạt quen gọi Trại Hầm. Gần chín mươi năm trước, ấp này từng mở hội mấy ngày liền đó bà con.",
- "bai_ke": "Bà con mình ơi, vùng đồi mình đang đi qua, trên bản đồ ghi là ấp Đa Lợi. Còn người Đà Lạt thì quen miệng gọi là Trại Hầm. Hai cái tên, một xóm.\n\nXóm này có từ lâu lắm. Báo xưa đã kể tên Trại Hầm cùng với Cầu Quẹo, Suối Cát, như mấy xóm người Việt của thành phố.\n\nĐầu tháng Chạp năm 1938, Đà Lạt mở hội mấy ngày, và ấp Đa Lợi là một chỗ chính. Tràng An báo in nguyên chương trình. Tối thứ Sáu, bảy giờ, có rước đèn. Bà con người dân tộc thì rước đuốc. Đoàn đi từ ấp Đa Lợi ra tới ga-ra Martinèche, vòng qua vườn lầu vua, rồi trở về ấp.\n\nSáng hôm sau, tám giờ, ấp bày trò chơi. Có bài chòi, có trèo cột, bắt vịt, đánh đu. Báo còn ghi mấy trò này bày suốt mấy ngày hội, ngày nào cũng có. Nghe là thấy không khí hội làng quê.\n\nMà đúng là người miền Trung. Mấy năm sau, năm 1944, ngay vùng Trại Hầm, Đa Lợi, một vị hòa thượng dựng một cái am tranh nhỏ làm chỗ niệm Phật, cho bà con miền Trung vào lập nghiệp có nơi lễ Phật sau những ngày làm lụng. Cổng đá trước am cũng do bà con chẻ đá, xây lên.\n\nNgày nay ấp Đa Lợi nằm trên sườn đồi, nhiều nhà vườn, nhiều chỗ ngồi ngó ra núi. Nghe nói khu Trại Hầm còn có mấy lò làm mứt có tiếng.\n\nVậy đó bà con. Một xóm hai tên, từng có những ngày hội bài chòi, rước đèn, giữa rừng thông Đà Lạt.",
+ "bai_ke": "Bà con mình ơi, vùng đồi mình đang đi qua, trên bản đồ ghi là ấp Đa Lợi. Còn người Đà Lạt thì quen miệng gọi là Trại Hầm. Hai cái tên, một xóm.\n\nXóm này có từ lâu lắm. Báo xưa đã kể tên Trại Hầm cùng với Cầu Quẹo, Suối Cát, như mấy xóm người Việt của thành phố.\n\nĐầu tháng Mười Hai năm 1938, Đà Lạt mở hội mấy ngày, và ấp Đa Lợi là một chỗ chính. Tràng An báo in nguyên chương trình. Tối thứ Sáu, bảy giờ, có rước đèn. Bà con người dân tộc thì rước đuốc. Đoàn đi từ ấp Đa Lợi ra tới ga-ra Martinèche, vòng qua vườn lầu vua, rồi trở về ấp.\n\nSáng hôm sau, tám giờ, ấp bày trò chơi. Có bài chòi, có trèo cột, bắt vịt, đánh đu. Báo còn ghi mấy trò này bày suốt mấy ngày hội, ngày nào cũng có. Nghe là thấy không khí hội làng quê.\n\nMà đúng là người miền Trung. Mấy năm sau, năm 1944, ngay vùng Trại Hầm, Đa Lợi, một vị hòa thượng dựng một cái am nhỏ làm chỗ niệm Phật, cho bà con miền Trung vào lập nghiệp có nơi lễ Phật sau những ngày làm lụng. Cổng đá trước am cũng do bà con chẻ đá, xây lên.\n\nNgày nay ấp Đa Lợi nằm trên sườn đồi, nhiều nhà vườn, nhiều chỗ ngồi ngó ra núi. Nghe nói khu Trại Hầm còn có mấy lò làm mứt có tiếng.\n\nVậy đó bà con. Một xóm hai tên, từng có những ngày hội bài chòi, rước đèn, giữa rừng thông Đà Lạt.",
  "nguon_du_kien": [
   {
    "du_kien": "Xóm Trại Hầm được kể tên cùng Cầu Quẹo, Suối Cát là các xóm trong thành phố (bài về việc tuần cảnh, chỉ lấy tên xóm) [Tràng An báo, số 182, 15/12/1936, tr. 3]",
@@ -47,10 +47,24 @@
     "https://vnexpress.net/nhung-mon-qua-mang-ten-da-lat-3152980.html"
    ],
    "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Dụ 3/2/1941 lập khu Đa Lợi gồm cả xóm cũ Trại Hầm (thêm bằng chứng hai tên một xóm)",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Am 1944 lợp tôn, vách ván theo sách Võ Lê Hồng 1992 → bỏ chữ 'am tranh'",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=59"
+   ],
+   "do_chac": "vừa"
   }
  ],
  "lat": 11.9338005,
  "lon": 108.4652318,
- "ngay_kiem": "2026-12-02",
+ "ngay_kiem": "2026-12-04",
  "chua_chac": false
 }

@@ -5,7 +5,7 @@
  "ten_cu": null,
  "tieu_de": "Mười hai phút qua rừng thông",
  "cau_mo": "Mình đang lên đồi Robin, ngay đầu đèo Prenn. Từ đỉnh đồi này, mấy cái cabin nhỏ xíu bắt đầu đi qua rừng thông đó bà con.",
- "bai_ke": "Bà con mình ơi, đồi Robin nằm ngay đầu đèo Prenn. Đứng trên đỉnh đồi, mình nhìn được một vùng rộng của Đà Lạt. Mà nhắc tới đồi Robin là người ta nhớ ngay cái cáp treo.\n\nTrước hết phải nói thật với bà con: vì sao ngọn đồi mang cái tên Robin, nghe rất Tây vậy, thì tụi em chưa tìm được tài liệu nào giải thích cho chắc. Nên mình không kể bừa.\n\nCòn chuyện cáp treo thì rõ ràng. Đầu năm 2002, người ta khởi công làm tuyến cáp. Chưa tới một năm sau, đầu năm 2003, cáp treo chạy chuyến đầu tiên. Đây là tuyến cáp treo đầu tiên của thành phố, và tới giờ vẫn là tuyến duy nhất.\n\nTuyến cáp do hãng Doppelmayr của nước Áo lắp đặt, theo công nghệ châu Âu. Đường cáp dài hơn hai cây số hai, có mười trụ đỡ, chừng năm chục cái cabin nối nhau, mỗi cabin cách nhau cỡ trăm hai chục mét.\n\nNgồi cabin chừng mười hai phút, mình đi từ đỉnh đồi Robin, lướt qua những rừng thông, những thung lũng, tới ga bên kia gần Thiền viện Trúc Lâm và hồ Tuyền Lâm. Ở ga cuối còn có chỗ ngồi nhìn về phía thành phố.\n\nCabin chạy chầm chậm, có lúc thấy rừng thông ngay dưới chân, có lúc thấy mái nhà, con đường xa xa.\n\nVậy đó bà con. Một ngọn đồi mà cái tên còn là câu đố, nhưng ngày nào cũng là chỗ bắt đầu cho mười hai phút ngắm rừng thông Đà Lạt từ trên cao.",
+ "bai_ke": "Bà con mình ơi, đồi Robin nằm ngay đầu đèo Prenn. Đứng trên đỉnh đồi, mình nhìn được một vùng rộng của Đà Lạt. Mà nhắc tới đồi Robin là người ta nhớ ngay cái cáp treo.\n\nTrước hết phải nói thật với bà con: vì sao ngọn đồi mang cái tên Robin, nghe rất Tây vậy, thì tụi em chưa tìm được tài liệu nào giải thích cho chắc. Nên mình không kể bừa.\n\nCòn chuyện cáp treo thì rõ ràng. Đầu năm 2002, người ta khởi công làm tuyến cáp. Chưa tới một năm sau, đầu năm 2003, cáp treo chạy chuyến đầu tiên. Đây là tuyến cáp treo đầu tiên của thành phố, và theo các trang du lịch thì tới giờ vẫn là tuyến duy nhất.\n\nTuyến cáp do hãng Doppelmayr của nước Áo lắp đặt, theo công nghệ châu Âu. Đường cáp dài hơn hai cây số hai, có mười trụ đỡ, chừng năm chục cái cabin nối nhau, mỗi cabin cách nhau cỡ trăm hai chục mét.\n\nNgồi cabin chừng mười hai phút, mình đi từ đỉnh đồi Robin, lướt qua những rừng thông, những thung lũng, tới ga bên kia gần Thiền viện Trúc Lâm và hồ Tuyền Lâm. Ở ga cuối còn có chỗ ngồi nhìn về phía thành phố.\n\nCabin chạy chầm chậm, có lúc thấy rừng thông ngay dưới chân, có lúc thấy mái nhà, con đường xa xa.\n\nVậy đó bà con. Một ngọn đồi mà cái tên còn là câu đố, nhưng ngày nào cũng là chỗ bắt đầu cho mười hai phút ngắm rừng thông Đà Lạt từ trên cao.",
  "nguon_du_kien": [
   {
    "du_kien": "Cáp treo ở đầu đèo Prenn, trên đỉnh đồi Robin; đồi nhìn được toàn cảnh Đà Lạt",
@@ -66,8 +66,15 @@
     "https://mia.vn/cam-nang-du-lich/doi-robin-ngam-nhin-toan-canh-da-lat-tho-mong-tu-tren-cao-1375"
    ],
    "do_chac": "cao"
+  },
+  {
+   "du_kien": "Đối chiếu: luận án Lê Anh Thư 2020 ghi cáp treo đồi Robin – Trúc Lâm khai trương năm 2003 — khớp",
+   "nguon": [
+    "https://theses.hal.science/tel-02972839/document#page=156"
+   ],
+   "do_chac": "cao"
   }
  ],
- "ngay_kiem": "2026-12-02",
+ "ngay_kiem": "2026-12-04",
  "chua_chac": false
 }

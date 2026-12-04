@@ -8,7 +8,7 @@
  "chu_de": "chùa",
  "tieu_de": "Mười sáu năm dựng ngôi chùa ni",
  "cau_mo": "Trên đồi cao đường Hoàng Hoa Thám là chùa Linh Phong. Bản đồ xưa ghi là Chùa Sư Nữ, vì đây là ngôi chùa đầu tiên của Đà Lạt dành cho các sư cô đó bà con.",
- "bai_ke": "Bà con mình ơi, trên bản đồ Đà Lạt xưa, chỗ này chỉ ghi gọn ba chữ: Chùa Sư Nữ. Đó là chùa Linh Phong, ngôi chùa ni đầu tiên của thành phố.\n\nChùa khởi đầu chỉ là một am tranh nhỏ trên đồi, vùng Trại Hầm, Đa Lợi. Một vị hòa thượng dựng am làm chỗ niệm Phật cho bà con miền Trung vô đây lập nghiệp. Am có từ năm nào thì mỗi nguồn ghi một kiểu.\n\nRồi có một sư cô từ Phan Rang lên, mong lập một ngôi chùa cho ni giới. Đó là sư cô Từ Hương. Vị hòa thượng vui lòng giao lại cái am, rồi về trụ trì chùa Linh Sơn.\n\nTừ đó, sư cô bắt đầu một việc dài hơi. Sửa lại cổng tam quan bằng đá mà bà con đã chẻ đá xây từ trước, vì cổng nằm sát mép núi. Tạc tượng Phật A Di Đà cao gần hai thước. Đúc chuông, để sáng chiều tiếng chuông ngân cho xóm núi nghe.\n\nCái am cũ thì hư dần, có năm còn bị gió lốc tốc mái. Sư cô làm đơn xin xây, tự vẽ họa đồ, khai núi, phá rừng, lập vườn quanh chùa. Ròng rã mười sáu năm, tới năm 1962 ngôi chùa mới xây xong. Đó là ngôi chùa thứ ba của Đà Lạt, sau Linh Quang và Linh Sơn.\n\nVề sau, Linh Phong thành tổ đình của ni giới cả tỉnh Lâm Đồng. Trong vườn chùa, sư cô còn mở một nhà giữ trẻ cho con nhà nghèo trong xóm.\n\nVậy đó bà con. Một cái am tranh trên đồi gió, nhờ đôi tay một sư cô, thành ngôi chùa ni đầu tiên của phố núi.",
+ "bai_ke": "Bà con mình ơi, trên bản đồ Đà Lạt xưa, chỗ này chỉ ghi gọn ba chữ: Chùa Sư Nữ. Đó là chùa Linh Phong, ngôi chùa ni đầu tiên của thành phố.\n\nChùa khởi đầu chỉ là một cái am nhỏ trên đồi, vùng Trại Hầm, Đa Lợi. Một vị hòa thượng dựng am làm chỗ niệm Phật cho bà con miền Trung vô đây lập nghiệp. Am có từ năm nào thì mỗi nguồn ghi một kiểu.\n\nRồi có một sư cô từ Phan Rang lên, mong lập một ngôi chùa cho ni giới. Đó là sư cô Từ Hương. Vị hòa thượng vui lòng giao lại cái am, rồi về trụ trì chùa Linh Sơn.\n\nTừ đó, sư cô bắt đầu một việc dài hơi. Sửa lại cổng tam quan bằng đá mà bà con đã chẻ đá xây từ trước, vì cổng nằm sát mép núi. Tạc tượng Phật A Di Đà cao gần hai thước. Đúc chuông, để sáng chiều tiếng chuông ngân cho xóm núi nghe.\n\nCái am cũ thì hư dần, có năm còn bị gió lốc tốc mái. Sư cô làm đơn xin xây, tự vẽ họa đồ, khai núi, phá rừng, lập vườn quanh chùa. Ròng rã mười sáu năm, tới năm 1962 ngôi chùa mới xây xong. Đó là ngôi chùa thứ ba của Đà Lạt, sau Linh Quang và Linh Sơn.\n\nVề sau, Linh Phong thành tổ đình của ni giới cả tỉnh Lâm Đồng. Trong vườn chùa, sư cô còn mở một nhà giữ trẻ cho con nhà nghèo trong xóm.\n\nVậy đó bà con. Một cái am nhỏ trên đồi gió, nhờ đôi tay một sư cô, thành ngôi chùa ni đầu tiên của phố núi.",
  "nguon_du_kien": [
   {
    "du_kien": "Chùa Linh Phong (tên đầy đủ: chùa sư nữ Linh Phong) là chùa đầu tiên dành cho sư cô ở Đà Lạt, trên đồi cao 72C Hoàng Hoa Thám",
@@ -57,10 +57,17 @@
     "https://www.openstreetmap.org/node/11277754062"
    ],
    "do_chac": "cao"
+  },
+  {
+   "du_kien": "Soát 04/12: sách Võ Lê Hồng 1992 ghi am năm 1944 lợp tôn, vách ván (không phải am tranh) → bài nói 'cái am nhỏ'; xây lại 1948–1962 khớp mốc 1962",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=59"
+   ],
+   "do_chac": "vừa"
   }
  ],
  "lat": 11.93013,
  "lon": 108.4655,
- "ngay_kiem": "2026-12-02",
+ "ngay_kiem": "2026-12-04",
  "chua_chac": false
 }

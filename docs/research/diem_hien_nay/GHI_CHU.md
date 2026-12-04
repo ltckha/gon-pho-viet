@@ -52,6 +52,8 @@ Không ghi giá, giờ mở cửa, số sao hay lời nhận xét.
   - Không tìm thấy báo 2024–2026. Bài mia 02/04/2025, mytour (cập nhật 15/11/2026) chỉ là bài giới thiệu chung, không chứng minh còn mở.
   - Địa chỉ lệch: 27K Lê Hồng Phong (Foody, mia, mytour) / 1 Triệu Việt Vương (VTC 2023) / 27K Ngô Thì Sĩ (OSM 2024). Giữ toạ độ OSM, không ghi `dia_chi`.
   - Link: https://vtcnews.vn/8-quan-ca-phe-nghe-nhac-da-lat-sieu-hut-khach-ar766293.html · https://visitlamdong.vn/vi/detailnews/?t=8-quan-ca-phe-nghe-nhac-da-lat-sieu-hut-khach&id=news_41085 · https://www.foody.vn/lam-dong/cung-to-chieu-cafe/binh-luan
+  - **Soát lại 04/12/2026: vẫn chưa chắc** (`con_hoat_dong` để `null`). Tìm thêm chỉ ra 2 bài, đều không chứng minh còn mở: khongsolac.com 19/04/2024 (bài liệt kê, không ghi ngày đi) và SGGP 22/06/2025 "Đà Lạt, nơi tôi đã trót yêu" (hồi ức chuyến đi đầu, không ghi năm). Không có tin đóng cửa. Foody báo hơn 3 tháng không tương tác.
+  - Link thêm: https://www.sggp.org.vn/da-lat-noi-toi-da-trot-yeu-post800441.html · https://khongsolac.com/top-10-quan-cafe-acoustic-o-da-lat.html
 - **Chùa Linh Quang** (soát lại 02/12/2026): **133 Hai Bà Trưng** (đi hết đường Hai Bà Trưng, chùa bên trái), khớp điểm OSM.
   - Nguồn: mia 10/03/2025, vinwonders 14/12/2025 (ghi phường Cam Ly), mytour. Câu "Hoàng Hoa Thám" trong bài mia 8 chùa nhiều khả năng là nhầm; đã bỏ "Linh Quang" khỏi mô tả đường Hoàng Hoa Thám.
   - Năm lập còn lệch: mia 1931, vinwonders 1921 → ghi "1931?".
@@ -59,6 +61,7 @@ Không ghi giá, giờ mở cửa, số sao hay lời nhận xét.
 - **Vườn thú ZooDoo** (soát lại 02/12/2026): tiểu khu 94A, Quốc lộ 27C (đường đi Nha Trang), xã Đạ Nhim cũ nay là Xã Lạc Dương, cách trung tâm ~32–40 km (mia 23/07/2026, vinwonders 17/07/2025, dalattrip).
   - OSM không vẽ vườn thú (không có `tourism=zoo` quanh đó). Chỉ có node/4474545089 "zoodoo" (`amenity=cafe`, thêm 01/11/2016) nằm trên Quốc lộ 27C, Tu Póh — khớp địa chỉ, và ZooDoo có quán cà phê trong khu. Giữ làm toạ độ gần đúng, ghi `do_chac: "chưa chắc"` trong `toa_do`.
   - Link: https://mia.vn/cam-nang-du-lich/cam-nang-tham-quan-vuon-thu-zoodoo-da-lat-21144 · https://vinwonders.com/vi/wonderpedia/news/vuon-thu-zoodoo-da-lat/ · https://www.dalattrip.com/zoodoo-zoo-and-cafe-in-dalat/
+  - **Soát cổng 04/12/2026:** OSM vẫn không có điểm cổng (`entrance`) hay `tourism=zoo` (Nominatim 4 cách viết + `api.openstreetmap.org/api/0.6/map` ô quanh đó). Lối xe gần nhất là way/934295368 (`highway=service`, không tên) rẽ khỏi QL27C ở 12.1133127, 108.5865507 — cách toạ độ đang dùng ~126 m về phía bắc; có thể là đường vào nhưng không tên nên chưa coi là cổng. **Giữ nguyên toạ độ** node cà phê.
 - **Nhiều quán đổi số nhà giữa các bài** (đã ghi trong `ghi_chu`): Quán 33, Lẩu bò Quán Gỗ, Phở thố đá Chu Gia, Hủ tiếu Gia Cát, Bánh ướt chồng, Túi Mơ To.
 
 ## Đã loại, và lý do
@@ -87,9 +90,9 @@ Không ghi giá, giờ mở cửa, số sao hay lời nhận xét.
 
 ## Cần người kiểm (đi ngang hoặc gọi hỏi)
 1. ~~Nem nướng Bà Hùng~~: xong 02/12 (nhiều cơ sở, xem trên).
-2. Cung Tơ Chiều: còn mở không — tra web chỉ tới 04/2023, vẫn cần đi ngang hoặc gọi hỏi.
+2. Cung Tơ Chiều: còn mở không — tra web lại 04/12/2026 vẫn chỉ chắc tới 04/2023, không có tin đóng; vẫn cần đi ngang hoặc gọi hỏi.
 3. Làng Cù Lần: đã mở lại chưa.
 4. ~~Chùa Linh Quang~~: xong 02/12 (133 Hai Bà Trưng).
-5. Vườn thú ZooDoo: toạ độ OSM là điểm quán cà phê trong khu; nếu có người đi thì soát vị trí cổng.
+5. Vườn thú ZooDoo: toạ độ OSM là điểm quán cà phê trong khu; OSM chưa có cổng (soát 04/12/2026). Nếu có người đi thì soát cổng, có thể ở chỗ lối không tên rẽ khỏi QL27C ~126 m phía bắc.
 6. Các nơi `con_hoat_dong: null`: phần lớn chắc còn (Bảo tàng Lâm Đồng, chùa Linh Sơn, Ga Trại Mát, Crazy House…) nhưng chưa có bài 2025–2026 trong các nguồn đã mở.
 7. Trang `tran-hung-dao` ghi là "đường biệt thự Pháp". Ý này chỉ có trong nghiên cứu cũ, hai bài em mở lần này không nhắc.

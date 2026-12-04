@@ -1291,8 +1291,9 @@
     "osm": "node/4474545089",
     "ten_osm": "zoodoo",
     "nguon": "Nominatim / OpenStreetMap (© OpenStreetMap contributors)",
-    "ghi_chu": "OSM không vẽ vườn thú (không có tourism=zoo quanh đó). Điểm duy nhất là node \"zoodoo\" (amenity=cafe, thêm 01/11/2016) nằm trên Quốc lộ 27C, Tu Póh, Xã Lạc Dương — khớp địa chỉ báo, và ZooDoo có quán cà phê ngay trong khu (mia 23/07/2026, vinwonders 17/07/2025, dalattrip). Dùng làm toạ độ gần đúng của khu, chưa chắc là cổng.",
-    "do_chac": "chưa chắc"
+    "ghi_chu": "OSM không vẽ vườn thú và không có điểm cổng (entrance) nào: tra lại 04/12/2026 qua Nominatim (\"zoodoo\", \"zoo doo\", \"vườn thú zoodoo\", \"Zoodoo Dalat\") và api.openstreetmap.org/api/0.6/map ô 108.575–108.598 / 12.100–12.122 — không có tourism=zoo, entrance, hay tên ZooDoo nào khác. Điểm duy nhất là node/4474545089 \"zoodoo\" (amenity=cafe, phiên bản 1, thêm 01/11/2016) nằm cạnh Quốc lộ 27C, Tu Póh, Xã Lạc Dương — khớp địa chỉ báo, và ZooDoo có quán cà phê trong khu. Lối xe gần nhất trên OSM là way/934295368 (highway=service, không tên, vẽ 2021) rẽ khỏi QL27C tại node/8659203103 (12.1133127, 108.5865507), cách điểm đang dùng ~126 m về phía bắc, chạy ngang sát điểm này (~32 m); có thể là đường vào khu nhưng OSM không ghi tên nên không dám coi là cổng. Giữ toạ độ node cà phê làm toạ độ gần đúng của khu.",
+    "do_chac": "chưa chắc",
+    "ngay_kiem": "2026-12-04"
    },
    "nam_bat_dau": null,
    "nguon": [
@@ -1301,10 +1302,12 @@
     "https://momo.vn/blog/dia-diem-du-lich-da-lat-c101dt864",
     "https://mia.vn/cam-nang-du-lich/cam-nang-tham-quan-vuon-thu-zoodoo-da-lat-21144",
     "https://vinwonders.com/vi/wonderpedia/news/vuon-thu-zoodoo-da-lat/",
-    "https://www.dalattrip.com/zoodoo-zoo-and-cafe-in-dalat/"
+    "https://www.dalattrip.com/zoodoo-zoo-and-cafe-in-dalat/",
+    "https://www.openstreetmap.org/node/4474545089",
+    "https://www.openstreetmap.org/way/934295368"
    ],
    "so_trang_doc_lap": 5,
-   "ngay_kiem": "2026-12-02",
+   "ngay_kiem": "2026-12-04",
    "do_chac": "cao",
    "con_hoat_dong": true,
    "con_hoat_dong_nguon": "có trong bài 2025–2026: vinwonders 31/07/2025 và 17/07/2025, mia 23/07/2026; chưa thấy tin đóng cửa",

@@ -401,6 +401,71 @@
      ],
      "ngay_kiem": "2026-12-03",
      "chua_chac": false
+    },
+    {
+     "tieu_de": "Tết năm 2000, khách Mỹ ngồi bên hồ",
+     "cau_mo": "Đứng bên hồ Xuân Hương, nhìn lên khách sạn Palace trên đồi. Năm 2000, có hai đoàn khách Mỹ ghi lại cái hồ này trong nhật ký.",
+     "bai_ke": "Bà con mình ơi, năm 2000 chưa có festival hoa, chưa có cáp treo. Hồ Xuân Hương thời đó ra sao? Có hai đoàn khách Mỹ ghi lại, mỗi đoàn một cuốn nhật ký.\n\nĐoàn thứ nhất đạp xe lên Đà Lạt dịp Tết năm 2000, từ Phan Rang qua đèo. Họ viết: từ vùng đất khô nóng lên tới cao chừng một ngàn hai trăm mét, gió mát thật dễ chịu. Đoàn ở khách sạn Palace, xây từ thập niên 1920, vừa sửa lại xong, nhìn thẳng xuống hồ. Họ khen đó là một trong những khách sạn đẹp nhất châu Á.\n\nKhách sạn này sửa theo một hợp đồng liên doanh, mở lại năm 1995. Theo một bài báo du lịch năm 2001, hợp đồng đó cũng thêm chín lỗ cho sân golf.\n\nĐoàn thứ hai là mấy cựu binh Mỹ trở lại Việt Nam năm 2000. Họ ghi: bên kia mặt nước là lỗ golf đầu tiên của một sân mười tám lỗ. Đó là sân golf Đồi Cù.\n\nCái làm khách Mỹ thích thú là mấy chàng \"cao bồi\". Đoàn xe đạp viết: Đà Lạt giống bang Colorado, có cả cao bồi cưỡi ngựa phi quanh phố, đi tìm khách Việt muốn chụp hình với ngựa.\n\nĐoàn cựu binh thì ghi: người Việt có điều kiện thì chọn Đà Lạt đi trăng mật. Dạo chợ thấy trái cây, rau, và nhất là hoa. Họ thấy thành phố đang sửa soạn đón khách, và đoán du lịch sắp bùng lên.\n\nHọ đoán không sai. Tám năm sau, tỉnh dự kiến Đà Lạt đón chừng hai triệu lượt khách.\n\nVậy đó bà con. Năm 2000, quanh hồ Xuân Hương đã có khách sạn mới sửa, sân golf bên kia nước, và mấy con ngựa chờ khách chụp hình. Lần tới ngồi bên hồ, bà con thử nhìn theo mắt người khách năm đó.",
+     "nguon": [
+      "https://www.veloasia.com/library/diary/tet2000/tet_dalat.html",
+      "https://www.asiatraveltips.com/travelnews2001/14November2001Dalat.htm",
+      "https://manchu.org/?p=515",
+      "https://vnexpress.net/thong-xe-duong-cao-toc-dau-tien-cua-da-lat-2107258.html"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Tết 2000 đoàn đạp xe từ Phan Rang lên Đà Lạt, từ vùng khô nóng lên ~4000 feet (~1.200 m) thấy mát [VeloAsia, Tet 2000 Tour — Dalat, đoạn 2]",
+       "nguon": [
+        "https://www.veloasia.com/library/diary/tet2000/tet_dalat.html"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Đoàn ở Sofitel Dalat Palace, khách sạn thuộc địa Pháp xây thập niên 1920, vừa sửa lại, nhìn xuống hồ trung tâm; 'một trong những khách sạn đẹp nhất châu Á' (lời khách) [VeloAsia Tết 2000, đoạn 3]",
+       "nguon": [
+        "https://www.veloasia.com/library/diary/tet2000/tet_dalat.html"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Hợp đồng liên doanh sửa Dalat Palace, Du Parc, 16 biệt thự và thêm 9 lỗ cho sân golf; Palace mở lại 1995 [Asia Travel Tips 14/11/2001, đoạn 4–5] — khớp 'vừa sửa' của VeloAsia",
+       "nguon": [
+        "https://www.asiatraveltips.com/travelnews2001/14November2001Dalat.htm"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Năm 2000 bên kia mặt hồ là lỗ golf đầu tiên của sân 18 lỗ ('Across the water lies the first tee of an 18 hole golf course') [manchu.org, The Return Trip 2000 – 8, đoạn 1, 5]; khớp 9 lỗ thêm (Asia Travel Tips 2001)",
+       "nguon": [
+        "https://manchu.org/?p=515",
+        "https://www.asiatraveltips.com/travelnews2001/14November2001Dalat.htm"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Tết 2000: 'cao bồi' cưỡi ngựa dạo phố tìm khách Việt muốn chụp ảnh; khách so Đà Lạt với Colorado [VeloAsia Tết 2000, đoạn 1]. Không nói đúng bờ hồ → bài viết 'quanh phố'",
+       "nguon": [
+        "https://www.veloasia.com/library/diary/tet2000/tet_dalat.html"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Năm 2000: người Việt có điều kiện chọn Đà Lạt đi trăng mật; chợ có trái cây, rau, 'nhất là hoa'; thành phố đang sửa soạn đón khách, khách đoán du lịch sắp bùng nổ [manchu.org 2000, đoạn 4–5, 8] (cảm nhận của khách)",
+       "nguon": [
+        "https://manchu.org/?p=515"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Năm 2008 Đà Lạt dự kiến đón khoảng 2 triệu lượt khách [VnExpress 30/6/2008, đoạn 3]",
+       "nguon": [
+        "https://vnexpress.net/thong-xe-duong-cao-toc-dau-tien-cua-da-lat-2107258.html"
+       ],
+       "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
     }
    ]
   },
@@ -13679,6 +13744,65 @@
       }
      ],
      "ngay_kiem": "2026-12-03",
+     "chua_chac": false
+    },
+    {
+     "tieu_de": "Thái Phiên nhổ rau, trồng hoa",
+     "cau_mo": "Nhìn xuống Thái Phiên giờ thấy toàn mái nhà kính. Người trong làng kể: phải sau năm 2000, cả làng mới bỏ hẳn rau để trồng hoa.",
+     "bai_ke": "Bà con mình ơi, Thái Phiên ở phường 12 có tiếng làng hoa từ lâu. Mà có những năm rau, khoai mới là cây chính. Sau năm 1975, làng thu hẹp hoa để trồng khoai; tới giữa thập niên 1980 hoa mới sống lại.\n\nNăm 2019, báo Lâm Đồng về làng, nghe người lớn tuổi kể: phải chừng sau năm 2000, bà con mới thay cây rau bằng cây hoa, vì hoa có giá hơn nhiều. Có người trong xóm nói mình mới chuyển qua hoa chừng mười lăm năm, trồng hoa ly là chính.\n\nĐầu năm 2002, báo Người Lao Động đã kể Thái Phiên trong mấy làng hoa nổi tiếng của Đà Lạt. Bài báo viết: người trồng hoa nào cũng làm lồng kính, ít nhất mỗi nhà một cái. Lồng hồi đó khung tre, lợp ni lông.\n\nMột bài báo năm 2023 nhìn lại: từ năm 2000, trồng hoa trong nhà kính thành cái hướng chung, gọi là nông nghiệp công nghệ cao. Nhà kính mọc nhiều ở Thái Phiên, Hà Đông, Vạn Thành. Từ khung tre đơn sơ, dần dần chuyển sang khung sắt.\n\nTới năm 2008, cả Đà Lạt có chừng sáu trăm năm chục héc ta hoa trong nhà kính. Báo Sài Gòn Giải Phóng ghi nhà kính dồn ở mấy phường, kể đầu tiên là phường 12, nơi có Thái Phiên.\n\nNăm 2019, làng có chừng bốn trăm ba chục héc ta đất trồng, trên ba trăm sáu chục héc ta đã là nhà kính.\n\nVậy đó bà con. Chừng hai chục năm, Thái Phiên đổi từ làng rau xen hoa thành một làng phủ mái nhà kính. Lần tới đi ngang, nhìn mấy mái trắng đó, nhớ là quanh năm 2000 chỗ đó còn trồng rau.",
+     "nguon": [
+      "https://vietnamnet.vn/en/flower-village-thrives-in-central-highlands-E14131.html",
+      "https://baolamdong.vn/kinhte/201912/huong-toi-festival-hoa-da-lat-nam-2019-nhung-the-he-trong-hoa-o-lang-hoa-2978949/",
+      "https://nld.com.vn/thoi-su-trong-nuoc/da-lat-trong-hoa-trong-long-kinh-74757.htm",
+      "https://doanhnhanplus.vn/mo-hinh-nha-kinh-va-nhung-thach-thuc-moi-truong-623180.html",
+      "https://www.sggp.org.vn/70-nam-nghe-trong-hoa-da-lat-post163680.html"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Thái Phiên trồng rau, hoa từ buổi đầu; 1975 thu hẹp hoa trồng khoai; nghề hoa thịnh lại từ 1985 [VietNamNet 23/10/2011]",
+       "nguon": [
+        "https://vietnamnet.vn/en/flower-village-thrives-in-central-highlands-E14131.html"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "'Phải chừng đến sau năm 2000 khi mọi người nơi đây thay thế cây rau bằng cây hoa vì hoa giá trị hơn nhiều'; một nhà vườn xóm Đình mới chuyển sang hoa khoảng 15 năm (tính tới 2019), 12 năm trồng ly [Báo Lâm Đồng 17/12/2019, mục 'Những thế hệ…']. Lời kể lại; không nêu tên người",
+       "nguon": [
+        "https://baolamdong.vn/kinhte/201912/huong-toi-festival-hoa-da-lat-nam-2019-nhung-the-he-trong-hoa-o-lang-hoa-2978949/"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "1/2002 Thái Phiên nằm trong các làng hoa nổi tiếng (Cam Ly – Vạn Thành, Thái Phiên, Trại Mát, Sồng Sơn, Định An); 'Chí ít mỗi nhà cũng có một lồng kính', lồng khung tre lợp ni lông [Người Lao Động 14/1/2002, đoạn 2–5]",
+       "nguon": [
+        "https://nld.com.vn/thoi-su-trong-nuoc/da-lat-trong-hoa-trong-long-kinh-74757.htm"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "'Dưới tên gọi nông nghiệp công nghệ cao từ năm 2000, trồng hoa trong nhà kính trở thành xu hướng'; nhà kính ở các làng hoa Thái Phiên, Hà Đông, Vạn Thành; từ tre thô sơ sang khung sắt [DoanhnhanPlus 29/9/2023, đoạn 2] — bài nhìn lại, khớp chiều với NLĐ 2002",
+       "nguon": [
+        "https://doanhnhanplus.vn/mo-hinh-nha-kinh-va-nhung-thach-thuc-moi-truong-623180.html",
+        "https://nld.com.vn/thoi-su-trong-nuoc/da-lat-trong-hoa-trong-long-kinh-74757.htm"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "2008: hoa Đà Lạt hơn 700 ha, khoảng 650 ha nhà kính tập trung ở phường 12, 5, 11, 8, 7 [SGGP 5/11/2008, đoạn 9]",
+       "nguon": [
+        "https://www.sggp.org.vn/70-nam-nghe-trong-hoa-da-lat-post163680.html"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "2019: trong khoảng 430 ha đất canh tác của làng, trên 360 ha là nhà kính; trên 1.200 hộ (thống kê phường 12) hầu hết làm nông [Báo Lâm Đồng 17/12/2019]",
+       "nguon": [
+        "https://baolamdong.vn/kinhte/201912/huong-toi-festival-hoa-da-lat-nam-2019-nhung-the-he-trong-hoa-o-lang-hoa-2978949/"
+       ],
+       "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
      "chua_chac": false
     }
    ]

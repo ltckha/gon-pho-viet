@@ -158,6 +158,54 @@
     "cho_tren_ban_do": "góc tây nam",
     "nay": "lò than",
     "do_chac": "vừa"
+   },
+   {
+    "ten_tren_ban_do": "Lac des Pics (Đa Thành)",
+    "cho_tren_ban_do": "hồ nhỏ phía bắc Ấp Đa Thành, cạnh 'Cité' (1492,8 m)",
+    "nay": "có lẽ hồ Đa Thành / hồ Chiến Thắng nay (chưa chắc)",
+    "nguon_anh": "dalat_1947_phong_01_ha_dong_camp_robert.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Maison de la Marine",
+    "cho_tren_ban_do": "đồi 1509 m phía nam Ấp Hà Đông",
+    "nay": "nhà của Hải quân Pháp; nay là gì chưa rõ",
+    "nguon_anh": "dalat_1947_phong_01_ha_dong_camp_robert.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Station de T.S.F.",
+    "cho_tren_ban_do": "phía nam Ấp Hà Đông, gần trạm điện (Transf. Elect.)",
+    "nay": "trạm vô tuyến điện; nay chưa rõ",
+    "nguon_anh": "dalat_1947_phong_01_ha_dong_camp_robert.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Cimetière Annamite",
+    "cho_tren_ban_do": "đồi 1525,9 m phía tây Ấp Nghệ Tĩnh, cạnh chữ 'Monument'",
+    "nay": "nghĩa trang người Việt; nay chưa rõ",
+    "nguon_anh": "dalat_1947_phong_01_ha_dong_camp_robert.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "École (Ấp Hà Đông)",
+    "cho_tren_ban_do": "rìa đông Ấp Hà Đông",
+    "nay": "trường làng",
+    "nguon_anh": "dalat_1947_phong_01_ha_dong_camp_robert.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Stade (gần Camp Militaire)",
+    "cho_tren_ban_do": "bên suối, phía tây khu Camp Militaire",
+    "nay": "sân thể thao của trại lính",
+    "nguon_anh": "dalat_1947_phong_01_ha_dong_camp_robert.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Ferme Faraut",
+    "cho_tren_ban_do": "rìa tây khu Camp Militaire",
+    "nay": "trại Faraut (bản đồ 1942 cũng có)",
+    "nguon_anh": "dalat_1947_phong_01_ha_dong_camp_robert.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
+   },
+   {
+    "ten_tren_ban_do": "Hôpital, Marché trong Camp Militaire",
+    "cho_tren_ban_do": "trong khu trại lính phía bắc hồ",
+    "nay": "bệnh xá, chợ của khu trại",
+    "nguon_anh": "dalat_1947_phong_01_ha_dong_camp_robert.jpg (anh Kha chụp phóng to trên Gallica 04/12/2026)"
    }
   ]
  },

@@ -29,6 +29,7 @@ Em là người nghiên cứu và viết chuyện cho bản đồ "Đà Lạt x�
 - Năm đổi tên đường sau 1975 là **1976**; đổi tên Pháp → Việt năm **1953**. Ranh phường đổi từ 1/7/2025 → ghi "phường X cũ".
 - **Không dùng dữ liệu Google Maps** (kể cả toạ độ). Toạ độ chỉ từ OpenStreetMap hoặc dữ liệu trong kho.
 - **Thứ tự đọc tệp khi dựng**: `build_chuyen_xua.py` đọc `chuyen_pho/` theo tên tệp (tệp `thoi*` xếp sau cùng). Chuyện thêm cho một nơi do tệp `xua-*` tạo ra phải có tên xếp SAU tệp đó (đặt tiền tố `xuaz-<đợt>-`), nếu không sẽ đẻ ra nơi trùng. Sau khi dựng luôn kiểm số nơi không tăng ngoài ý muốn.
+- Lỗi soát ra ở đợt Lang Biang (lb1, 04/12): (a) nối hai nguồn gọi tên khác nhau thành "cùng một thứ" — phải viết "có lẽ"; (b) lấy đoạn sách tả nơi khác (trang Vassal tả trước làng Đankia) gán cho nơi đang viết — kiểm trang sách nói về đâu; (c) tự thêm ý không có trong nguồn ở câu kết ("chở gạo", "ruộng nuôi bà con"); (d) thư than "thiếu tiền" bị viết thành "chê" — giữ đúng sắc thái nguồn.
 - Bẫy đã gặp: "tháng Chạp" là tháng âm; "fontaines" = đài phun nước; "en aval" = phía dưới dòng; Yersin lên Lang Biang năm **1893** (sách Pháp hay ghi sai 1897); núi Bà Lang Biang **2.167 m**, núi Ông 2.124 m; Palace mở **1921**, mở lại 1/2/1923; ga Đà Lạt đấu thầu 1936, khánh thành 11/1938; Champoudry = đường Pasteur, Roume = Lê Hồng Phong.
 
 ## Ảnh (luật bản quyền)

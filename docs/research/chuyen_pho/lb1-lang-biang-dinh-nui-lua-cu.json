@@ -7,7 +7,7 @@
  "chu_de": "Đà Lạt thời Pháp",
  "tieu_de": "Núi mấy đỉnh, đỉnh nào núi lửa",
  "cau_mo": "Ngó lên Lang Biang, giờ mình quen đếm hai đỉnh. Sách xưa đếm khác, mà còn ghi trên đó có một ngọn núi lửa cũ.",
- "bai_ke": "Bà con mình ơi, giờ ai cũng nói Lang Biang có hai đỉnh, núi Bà với núi Ông. Mà lật sách xưa ra thì thấy người ta đếm khác.\n\nCuốn niên giám in năm 1901 ghi vùng Đankia nằm dưới chân ba đỉnh núi hợp thành Lang Biang. Một bài báo mấy năm sau cũng tả: đứng trên đồng cỏ Đà Lạt – Đankia, thấy núi Lang Biang dựng ba ngọn rất dễ nhận ra, cao hơn cả vùng gần một ngàn mét. Một bà khách người Anh thì ví: giữa biển đồi cỏ, mấy đỉnh Lang Biang nhô lên như một hòn đảo đá.\n\nTới cuốn sách du lịch in năm 1920 thì lại đếm được năm đỉnh. Sách chỉ đường cho người leo: theo sống núi qua đỉnh thứ nhất, thứ hai, rồi tới đỉnh thứ ba. Sách ghi đỉnh thứ ba thật ra là một cái nón núi lửa đã mòn. Một cuốn sách khác in sáu năm sau cũng gọi nó là nón núi lửa sứt mẻ, và ghi mấy mỏm núi này là đá ba-dan. Còn đỉnh thứ tư, thứ năm thì phủ rừng dày.\n\nCó lẽ đứng dưới nhìn lên thì thấy ba ngọn, còn leo lên sống núi mới đếm ra năm mỏm. Bây giờ mình quen gọi theo hai đỉnh cao nhất. Đỉnh thứ ba trong sách xưa nay ứng với chỗ nào, tụi em chưa thấy tài liệu nói chắc.\n\nSách năm 1920 còn ghi đất đỏ trên cao nguyên là do đá núi lửa mục ra mà thành.\n\nVậy đó bà con. Ngọn núi mang chuyện tình K'Lang – H'Biang, trong mắt người đi đo đạc xưa, còn giữ dấu một ngọn núi lửa cũ.",
+ "bai_ke": "Bà con mình ơi, giờ ai cũng nói Lang Biang có hai đỉnh, núi Bà với núi Ông. Mà lật sách xưa ra thì thấy người ta đếm khác.\n\nCuốn niên giám in năm 1901 ghi vùng Đankia nằm dưới chân ba đỉnh núi hợp thành Lang Biang. Một bài báo mấy năm sau cũng tả: đứng trên đồng cỏ Đà Lạt – Đankia, thấy núi Lang Biang dựng ba ngọn rất dễ nhận ra, cao hơn cả vùng gần một ngàn mét. Một bà khách người Anh thì ví: giữa biển đồi cỏ, mấy đỉnh Lang Biang nhô lên như một hòn đảo đá.\n\nTới cuốn sách du lịch in năm 1920 thì lại đếm được năm đỉnh. Sách chỉ đường cho người leo: theo sống núi qua đỉnh thứ nhất, thứ hai, rồi tới đỉnh thứ ba. Sách ghi đỉnh thứ ba thật ra là một cái nón núi lửa đã mòn. Một cuốn sách khác in sáu năm sau cũng gọi nó là nón núi lửa sứt mẻ, và ghi mấy mỏm núi này là đá ba-dan. Còn đỉnh thứ tư, thứ năm thì phủ rừng dày.\n\nCó lẽ đứng dưới nhìn lên thì thấy ba ngọn, còn leo lên sống núi mới đếm ra năm mỏm. Bây giờ mình quen gọi theo hai đỉnh cao nhất. Đỉnh thứ ba trong sách xưa nay ứng với chỗ nào, tụi em chưa thấy tài liệu nói chắc.\n\nSách năm 1920 còn ghi đất đỏ trên cao nguyên là do đá núi lửa mục ra mà thành.\n\nVậy đó bà con. Ngọn núi mang chuyện tình K'Lang – H'Biang, trong mắt người viết sách xưa, còn giữ dấu một ngọn núi lửa cũ.",
  "nguon_du_kien": [
   {
    "du_kien": "Niên giám Đông Dương 1901, tr. 1103: Đankia 'placé au pied des trois sommets qui composent le Lang-biang'; La Dépêche coloniale 26/3/1906: núi Lang Biang 'dresse ses trois pitons facilement reconnaissables, qui dominent, de près de 1.000 mètres, la région Dalat-Dang kia'",
@@ -61,5 +61,6 @@
  "lat": 12.0472,
  "lon": 108.44,
  "ngay_kiem": "2026-12-04",
- "chua_chac": false
+ "chua_chac": false,
+ "ghi_chu": "Soát 04/12/2026 (soat-chuyen): 'người đi đo đạc xưa' → 'người viết sách xưa' (nguồn là sách du lịch Bouvard 1920, Madrolle 1926, không phải đoàn đo đạc)."
 }

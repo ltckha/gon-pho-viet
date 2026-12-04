@@ -92,3 +92,5 @@ Quy ước:
 - **P. Bouvard, *Le Lang-Bian… sanatorium et chasses* (1917)**: chỉ có trên Gallica (403) — không có bản trên Internet Archive (03/12).
 - **Cổng tỉnh Lâm Đồng "Đường phố Đà Lạt" / "Địa chí Đà Lạt"**: 03/12 mọi trang `/sites/duongpho/` và `/sites/book/diachidalat/` trả 404 (cổng đổi sang VNPT Portal); web.archive.org, archive.ph bị chặn. Đã lấy tạm qua đoạn trích máy tìm kiếm (xem `duong_pho_da_lat_lamdong.json`).
 - Ứng viên còn lại trên Internet Archive (công cộng, chưa đọc): *Bulletin économique de l'Indochine* 1898, các bản *Directory and Chronicle* 1917–1923, Robinson 1919 (chim Nam Trung Kỳ, chuyến khảo sát Lang Biang).
+
+- Soát năm lệch giữa các nguồn (04/12/2026): xem `docs/research/soat_nam_lech.md`.

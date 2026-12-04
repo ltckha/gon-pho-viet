@@ -818,27 +818,31 @@
   "cung_cho_ghi_chu": "Toạ độ cách nhà ga trên OSM (https://www.openstreetmap.org/relation/17877171) ~220 m về phía Đông Bắc — xa hơn 150 m, có lẽ ô lưới đặt ở bãi đường ray; quanh đó không có ga nào khác nên vẫn là cùng một nơi.",
   "moc": [
    {
-    "nam": "1932",
-    "su_kien": "Khởi công nhà ga Đà Lạt; thiết kế: kiến trúc sư Pháp Reveron, Moncet hoàn chỉnh chi tiết và giám sát.",
+    "nam": "1936",
+    "su_kien": "Sáng 21/11/1936 sở Công chánh mở thầu xây nhà ga Đà Lạt, giá dự tính 99.000 đồng; thiết kế: kiến trúc sư Pháp Revéron, Moncet hoàn chỉnh chi tiết và giám sát.",
     "nguon": [
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19361114.2.10",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=46",
      "https://nhandan.vn/doc-dao-kien-truc-ga-da-lat-post968689.html",
      "https://vnexpress.net/nha-ga-xe-lua-co-nhat-dong-duong-o-da-lat-3824481.html",
      "https://vi.wikipedia.org/wiki/Ga_%C4%90%C3%A0_L%E1%BA%A1t",
      "https://vinwonders.com/vi/wonderpedia/news/ga-xe-lua-da-lat/"
     ],
     "chua_chac": false,
-    "ghi_chu": "Phân vai Reveron thiết kế / Moncet giám sát chỉ Nhân Dân nói rõ. Nhà thầu Võ Đình Dung, giá 200.000 franc: chỉ Wikipedia."
+    "ghi_chu": "Phân vai Reveron thiết kế / Moncet giám sát chỉ Nhân Dân nói rõ. Nhà thầu Võ Đình Dung, giá 200.000 franc: chỉ Wikipedia. Soát 04/12/2026 (docs/research/soat_nam_lech.md): trước ghi '1932: khởi công nhà ga' theo Nhân Dân, VnExpress, Wikipedia, VinWonders — sai với báo xưa: 1932 là năm tàu lên tới Đà Lạt (1/12/1932, Les Annales coloniales 8/12/1932); tháng 9/1936 mới có 'la maquette de la future gare de Dalat' (L'Avenir du Tonkin 4/9/1936); 21/11/1936 mở thầu (Tràng An báo 14/11/1936). Khớp data/chuyen/ga-da-lat.json."
    },
    {
     "nam": "1938",
-    "su_kien": "Nhà ga hoàn thành.",
+    "su_kien": "Cuối tháng 11/1938 Khâm sứ Graffeuil khánh thành nhà ga.",
     "nguon": [
      "https://nhandan.vn/doc-dao-kien-truc-ga-da-lat-post968689.html",
      "https://vi.wikipedia.org/wiki/Ga_%C4%90%C3%A0_L%E1%BA%A1t",
-     "https://vinwonders.com/vi/wonderpedia/news/ga-xe-lua-da-lat/"
+     "https://vinwonders.com/vi/wonderpedia/news/ga-xe-lua-da-lat/",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=55",
+     "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJMY19381209.2.8"
     ],
     "chua_chac": false,
-    "ghi_chu": "VnExpress 2018 ghi 'đưa vào sử dụng 4 năm sau' (tức khoảng 1936)."
+    "ghi_chu": "VnExpress 2018 ghi 'đưa vào sử dụng 4 năm sau' (tức khoảng 1936). Soát 04/12/2026: Le Nouvelliste d'Indochine 27/11/1938 và L'Avenir du Tonkin 2/12/1938 tả lễ khánh thành ga; câu VnExpress 'khoảng 1936' không khớp báo xưa."
    },
    {
     "nam": "1972",

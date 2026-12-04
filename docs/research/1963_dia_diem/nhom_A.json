@@ -82,15 +82,15 @@
   "cung_cho_ghi_chu": "Toà nhà Dalat Palace Hotel trên OSM cách toạ độ ~60 m; cùng tên.",
   "moc": [
    {
-    "nam": "1916–1922",
-    "su_kien": "Toàn quyền Roume cho xây khách sạn Lang-Bian Palace bên hồ; khởi công 1916, mở cửa 1922.",
+    "nam": "1916–1923",
+    "su_kien": "Toàn quyền Roume cho xây khách sạn Lang-Bian Palace bên hồ; khởi công khoảng 1916, khánh thành cuối mùa nghỉ năm 1921, đóng cửa sửa lớn 1/6–15/11/1922, mở lại ngày 1/2/1923.",
     "nguon": [
      "https://en.wikipedia.org/wiki/Dalat_Palace_Hotel",
      "https://www.sggp.org.vn/dalat-palace-heritage-hotel-tram-nam-noi-qua-khu-va-hien-dai-hoa-tron-duoc-gin-giu-post858558.html",
      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf"
     ],
     "chua_chac": false,
-    "ghi_chu": "Chép từ data/chuyen/tran-phu.json; các nguồn lệch năm (báo cũ: khánh thành khoảng 1921, mở lại 1/2/1923)."
+    "ghi_chu": "Soát 04/12/2026 (docs/research/soat_nam_lech.md): L'Éveil économique de l'Indochine 9/7/1922 viết 'L'hôtel fut inauguré l'an dernier en fin de saison' → khánh thành 1921; L'Impartial 16/2/1921 còn gọi là 'futur hôtel qui s'achève'; Les Annales coloniales 23/3/1923: mở lại 1/2/1923. Wikipedia, SGGP ghi mở cửa 1922, Trần Đức Tài (Tuổi Trẻ 2014) ghi khánh thành 3/1922 — không khớp báo xưa. Trước đây dòng này ghi 'khởi công 1916, mở cửa 1922'."
    },
    {
     "nam": "1941 hoặc 1943",

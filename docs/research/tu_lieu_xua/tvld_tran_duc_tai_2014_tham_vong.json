@@ -151,7 +151,7 @@
    "dien_giai": "Bài ghi Palace khánh thành 3/1922, xây trước cả bưu điện, ga, tòa thị chính; bếp trưởng Henri Passiot từ Pau ký hợp đồng từ 1/1/1921 nhưng ngồi không 10 tháng vì nội thất chưa xong.",
    "trang": "Kỳ 4 'Bùng nổ biệt thự' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
    "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=bung-no-biet-thu_91",
-   "do_chac": "chưa chắc — lệch năm: ec_langbian_palace_1917_1943.json ghi khánh thành 1921, mở lại 1/2/1923"
+   "do_chac": "sai năm (soát 04/12/2026, docs/research/soat_nam_lech.md): L'Éveil économique 9/7/1922 viết 'L'hôtel fut inauguré l'an dernier en fin de saison' → khánh thành 1921 (có lẽ tháng 3/1921, đúng hạn Toàn quyền Long đặt — L'Écho annamite 22/7/1920); đóng sửa 1/6–15/11/1922, mở lại 1/2/1923 (Les Annales coloniales 23/3/1923). Không dùng '3/1922'."
   },
   {
    "noi": "Đà Lạt (quy hoạch Hébrard 1923)",
@@ -214,7 +214,7 @@
    "dien_giai": "Ga Đà Lạt: KTS Auguste Delaval vẽ năm 1930 nhưng không được duyệt; dùng đồ án Paul Reveron năm 1935. Kỳ 6 ghi ga 'mãi đến năm 1935 mới xây dựng xong'.",
    "trang": "Kỳ 5 'Pineau và 6 tấm bản đồ' · Tuổi Trẻ ~9/2014 (bản đăng lại TVLĐ 17/09/2014; không ghi trang)",
    "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat---dua-con-cua-tham-vong---ky-5_92",
-   "do_chac": "chưa chắc — ec_duong_sat_langbiang ghi ga khánh thành 11/1938; năm 1935 có thể là năm duyệt đồ án"
+   "do_chac": "chưa chắc cho năm duyệt đồ án (soát 04/12/2026, docs/research/soat_nam_lech.md): ga KHÔNG xây xong 1935 — 9/1936 mới có 'maquette de la future gare' (L'Avenir du Tonkin 4/9/1936), 21/11/1936 mở thầu (Tràng An báo), khánh thành cuối 11/1938 (Le Nouvelliste d'Indochine 27/11/1938). 1935 chỉ có thể là năm chọn đồ án Revéron — chưa có nguồn gốc."
   },
   {
    "noi": "Hồ Xuân Hương (bờ hồ)",

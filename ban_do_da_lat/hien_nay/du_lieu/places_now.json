@@ -2364,7 +2364,7 @@
     "Ba Tháng Hai"
    ],
    "ward": "Xuân Hương - Đà Lạt",
-   "gioi_thieu": "Phố Di Sản: khách sạn Lang-Bian Palace xây xong năm 1922 bên hồ Xuân Hương, nhà thờ Con Gà xây 1931–1942, tiệm bánh Liên Hoa mở từ 5 giờ sáng tới nửa đêm.",
+   "gioi_thieu": "Phố Di Sản: khách sạn Lang-Bian Palace mở cửa năm 1921 bên hồ Xuân Hương, nhà thờ Con Gà xây 1931–1942, tiệm bánh Liên Hoa mở từ 5 giờ sáng tới nửa đêm.",
    "anh": "assets/dau_pho/dau_pho_tran_phu.webp",
    "ten_that": true,
    "lon": 108.43505,
@@ -2373,7 +2373,7 @@
     {
      "ten": "Dalat Palace Heritage Hotel",
      "loai": "khách sạn di sản",
-     "dac_trung": "Khách sạn thời Pháp bên hồ Xuân Hương, tên gốc Lang-Bian Palace, khởi công 1916, mở 1922.",
+     "dac_trung": "Khách sạn thời Pháp bên hồ Xuân Hương, tên gốc Lang-Bian Palace, khởi công 1916, mở 1921, sửa lại và mở lại 1/2/1923 (báo Pháp 1922–1923).",
      "dia_chi": "2 Trần Phú",
      "duong": "Trần Phú",
      "nguon": [
@@ -6519,7 +6519,7 @@
     "Nguyễn Du"
    ],
    "ward": "Xuân Hương - Đà Lạt",
-   "gioi_thieu": "Phố Ga Đà Lạt: nhà ga ba chóp mái người Pháp xây 1932–1938, đầu đoạn đường sắt gần 7 km còn chạy tàu du lịch đi Trại Mát; quanh ga có quán cà phê trong toa tàu cũ, phở atisô sợi hồng và khách sạn nhỏ trong khu quy hoạch Phạm Hồng Thái.",
+   "gioi_thieu": "Phố Ga Đà Lạt: nhà ga ba chóp mái người Pháp xây 1936–1938, đầu đoạn đường sắt gần 7 km còn chạy tàu du lịch đi Trại Mát; quanh ga có quán cà phê trong toa tàu cũ, phở atisô sợi hồng và khách sạn nhỏ trong khu quy hoạch Phạm Hồng Thái.",
    "anh": "assets/dau_pho/dau_pho_ga_da_lat.webp",
    "ten_that": true,
    "moi": true,
@@ -6529,7 +6529,7 @@
     {
      "ten": "Ga Đà Lạt (Ga hỏa xa Đà Lạt)",
      "loai": "nhà ga, di tích kiến trúc, điểm tham quan",
-     "dac_trung": "Khởi công 1932, xong 1938; hai kiến trúc sư Pháp Moncet và Reveron. Mặt tiền có ba chóp mái nhọn (được cho là cách điệu ba đỉnh Lang Biang hoặc nhà rông Tây Nguyên) và đồng hồ lớn ở giữa. Nhà ga dài khoảng 66 m, rộng khoảng 11,5 m, đại sảnh cao 11 m. Di tích quốc gia. Trong sân có đầu máy hơi nước, toa gỗ cũ; có phòng chiếu phim tài liệu về tuyến răng cưa (từ 4/2024). Nơi xuất phát tàu du lịch Đà Lạt – Trại Mát (gần 7 km), có chuyến tối. Nhân Dân: năm 2025 khoảng 500 nghìn lượt khách vào ga, hơn 1/4 đi tàu Trại Mát.",
+     "dac_trung": "Tàu lên tới Đà Lạt 1932; nhà ga đấu thầu 1936, khánh thành cuối 11/1938; hai kiến trúc sư Pháp Moncet và Reveron. Mặt tiền có ba chóp mái nhọn (được cho là cách điệu ba đỉnh Lang Biang hoặc nhà rông Tây Nguyên) và đồng hồ lớn ở giữa. Nhà ga dài khoảng 66 m, rộng khoảng 11,5 m, đại sảnh cao 11 m. Di tích quốc gia. Trong sân có đầu máy hơi nước, toa gỗ cũ; có phòng chiếu phim tài liệu về tuyến răng cưa (từ 4/2024). Nơi xuất phát tàu du lịch Đà Lạt – Trại Mát (gần 7 km), có chuyến tối. Nhân Dân: năm 2025 khoảng 500 nghìn lượt khách vào ga, hơn 1/4 đi tàu Trại Mát.",
      "dia_chi": "1 Quang Trung",
      "duong": "Quang Trung",
      "nguon": [
@@ -16236,6 +16236,10 @@
        {
         "link": "https://baovanhoa.vn/du-lich/lang-hoa-vao-mua-tat-bat-75941.html",
         "trang": "baovanhoa.vn"
+       },
+       {
+        "link": "https://dalathasfarm.com/en/corporate-information",
+        "trang": "dalathasfarm.com"
        }
       ],
       "mot_nguon": true,

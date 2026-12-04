@@ -40,6 +40,7 @@ Không ghi giá, giờ mở cửa, số sao hay lời nhận xét.
 - **Dinh I**: đóng 26/04/2024, rồi mở lại 15/06/2026 (SGGP, Báo Văn hoá). Trang `dinh-1` nếu ghi "đang đóng" thì phải sửa.
 - **Thác Cam Ly**: vẫn vào được nhưng vắng khách, nước ô nhiễm, có mùi (Báo Lâm Đồng 09/04/2026).
 - **Làng Cù Lần**: bị yêu cầu tạm dừng sau lũ quét 10/2023 (Tuổi Trẻ). Chưa thấy tin mở lại, dù bài 2025–2026 vẫn liệt kê.
+  - **Soát 04/12/2026:** đã hoạt động trở lại từ 16/12/2023 (Tuổi Trẻ 15/12/2023); vinwonders 13/07/2025, mia 24/07/2026 vẫn ghi giờ mở → `con_hoat_dong: true`.
 - **Nem nướng Bà Hùng** (soát lại 02/12/2026): **không dời mà có nhiều cơ sở**, quán vẫn được giới thiệu 2025–2026.
   - 328 Phan Đình Phùng (quán gốc): mia 2026, doimaydalat.vn 16/01/2026, lamdongtours.com 08/11/2026.
   - 3 Trần Hưng Đạo: vinwonders 13/07/2025, doimaydalat 16/01/2026, mytour (cập nhật 15/11/2026). Điểm OSM "Nem Nuong Ba Hung" là cơ sở này.
@@ -91,8 +92,19 @@ Không ghi giá, giờ mở cửa, số sao hay lời nhận xét.
 ## Cần người kiểm (đi ngang hoặc gọi hỏi)
 1. ~~Nem nướng Bà Hùng~~: xong 02/12 (nhiều cơ sở, xem trên).
 2. Cung Tơ Chiều: còn mở không — tra web lại 04/12/2026 vẫn chỉ chắc tới 04/2023, không có tin đóng; vẫn cần đi ngang hoặc gọi hỏi.
-3. Làng Cù Lần: đã mở lại chưa.
+3. ~~Làng Cù Lần~~: xong 04/12 (mở lại từ 16/12/2023, Tuổi Trẻ; còn đón khách 2025–2026).
 4. ~~Chùa Linh Quang~~: xong 02/12 (133 Hai Bà Trưng).
 5. Vườn thú ZooDoo: toạ độ OSM là điểm quán cà phê trong khu; OSM chưa có cổng (soát 04/12/2026). Nếu có người đi thì soát cổng, có thể ở chỗ lối không tên rẽ khỏi QL27C ~126 m phía bắc.
 6. Các nơi `con_hoat_dong: null`: phần lớn chắc còn (Bảo tàng Lâm Đồng, chùa Linh Sơn, Ga Trại Mát, Crazy House…) nhưng chưa có bài 2025–2026 trong các nguồn đã mở.
 7. Trang `tran-hung-dao` ghi là "đường biệt thự Pháp". Ý này chỉ có trong nghiên cứu cũ, hai bài em mở lần này không nhắc.
+
+## Soát tình trạng còn hoạt động — 04/12/2026 (30 chấm 🏞/🍜 đang hiện trên bản đồ hôm nay)
+Luật: ≥2 nguồn 2025–2026 khác chủ → `con_hoat_dong: true`; tin đóng cửa đáng tin → `false` (ẩn khỏi bản đồ); chỉ nguồn cũ / lệch nhau → `null` kèm ghi chú. Chỉ sửa `con_hoat_dong`, `con_hoat_dong_nguon`, `nguon` (thêm), `ngay_kiem` trong `ban_do_da_lat/hien_nay/du_lieu/attractions_now.json` và `food_drink_now.json`. Không đụng ZooDoo (toạ độ) và Cung Tơ Chiều.
+- **Không nơi nào có tin đóng cửa** → không chấm nào bị ẩn.
+- **Lên `true` (trước `null`):** Bảo tàng Lâm Đồng (Báo Lâm Đồng 11/04 và 30/05/2026, Đại biểu Nhân dân 19/05/2026) · Chùa Linh Sơn (vinwonders 17/07/2025, vietnamtourism.com cập nhật 21/10/2026) · Cáp treo Đà Lạt (Báo Lâm Đồng 20/02/2026, Người Lao Động 03/05/2026) · Biệt điện Trần Lệ Xuân, nay tên Madame de Dalat (Tiền Phong 15/01/2025, Tuổi Trẻ 31/01/2025) · **Làng Cù Lần: đã mở lại từ 16/12/2023** (Tuổi Trẻ 15/12/2023), vinwonders 13/07/2025, mia 24/07/2026 · Bún bò Huế Công (vinwonders 03/07/2025, mia 12/01/2026).
+- **Hạ `true` → `null`:** Cơm tấm Mei — chỉ 1 nguồn mới độc lập (vinwonders 07/2025); mytour chép lại câu của mia 2024; địa chỉ lệch 3 nơi.
+- **Vẫn `null`:** Lăng Nguyễn Hữu Hào (không có đơn vị đón khách; mytour cập nhật 15/11/2026 tả lăng bỏ hoang, chưa khai thác du lịch) · Tiệm bánh Liên Hoa (chỉ thẻ không ngày trên visitlamdong.vn; nhắc: 03/2022 bị phạt 92 triệu, đình chỉ 3 tháng vì vụ ngộ độc bánh mì — Thanh Niên, Tuổi Trẻ) · Tuyệt Tình Cốc (giữ như soát sáng 04/12) · Cung Tơ Chiều (không đụng).
+- **Giữ `true`, thêm nguồn thứ hai:** Chợ Đà Lạt, Vườn hoa thành phố (Báo Lâm Đồng 20/02/2026 + Người Lao Động 03/05/2026), Quảng trường Lâm Viên (Báo Lâm Đồng 20/02/2026), Đồi Đa Phú (vinwonders 07/12/2025), An Sơn Hồ (vinwonders 08/07/2025, mia 13/10/2025), Thác Cam Ly (vinwonders 17/06/2025; vẫn vắng, nước ô nhiễm theo Báo Lâm Đồng 04/2026), Làng hoa Hà Đông (VTC 07/01/2026, Báo Lâm Đồng 28/07/2025), bánh căn Dốc Nhà Làng (mia 20/01/2026), Dung Béo (vinwonders 03/07/2025), Still Cafe (mia 26/11/2026).
+- **Nguồn yếu cần biết:** Chùa Linh Phong, Chùa Tàu chỉ có mia 01/07/2026 + mytour; ngày "cập nhật 15/11/2026" của mytour hiện chung cho mọi bài nên chỉ tính tạm. Chùa thì gần như chắc còn.
+- **Toạ độ** (so từng đối tượng OSM bằng `api.openstreetmap.org`, 04/12/2026): không chấm nào lệch >200 m khỏi đối tượng OSM cùng tên → **không sửa toạ độ**. Ghi nhận: Hồ Đan Kia – Suối Vàng cách tâm hình hồ ~280 m nhưng vẫn là điểm Nominatim của chính hồ (hồ rộng); Làng hoa Hà Đông và Dốc Nhà Làng là điểm trên con đường cùng tên (đúng ý); Thung lũng Vàng là node `tourism=artwork` (bảng tên); node Mê Linh Coffee Garden nay chỉ còn `name:en` (bản 10/05/2026 dời ~40 m), toạ độ đang dùng đã theo bản mới; Đồi Đa Phú nay có tên `name=Da Phu hill`, `name:vi=Đồi Đa Phú`.
+- Link mới: https://baolamdong.vn/mung-3-tet-du-khach-do-ve-da-lat-khach-san-khu-trung-tam-kin-phong-425439.html · https://tuoitre.vn/nld/ket-thuc-ky-nghi-le-30-4-va-1-5-du-khach-thong-tha-roi-da-lat-196260503120621215.htm · https://tuoitre.vn/lang-cu-lan-hoat-dong-tro-lai-tu-16-12-2023-20231215153354276.htm · https://tienphong.vn/danh-thuc-biet-dien-bi-lang-quen-nua-the-ky-tai-da-lat-post1709751.tpo · https://baolamdong.vn/tham-quan-co-vat-tu-dai-duong-444926.html · https://visitlamdong.vn/vi/lienhoabakery

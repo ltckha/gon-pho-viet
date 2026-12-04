@@ -161,13 +161,14 @@
    "nam_bat_dau": null,
    "nguon": [
     "https://vnexpress.net/quan-an-cho-ba-ngay-o-da-lat-4415080.html",
-    "https://vinwonders.com/vi/wonderpedia/news/12-quan-banh-can-da-lat-sieu-ngon/"
+    "https://vinwonders.com/vi/wonderpedia/news/12-quan-banh-can-da-lat-sieu-ngon/",
+    "https://mia.vn/cam-nang-du-lich/banh-can-da-lat-top-nhung-quan-ngon-nhat-tai-thanh-pho-suong-mu-1343"
    ],
    "so_trang_doc_lap": 2,
-   "ngay_kiem": "2026-12-02",
+   "ngay_kiem": "2026-12-04",
    "do_chac": "cao",
    "con_hoat_dong": true,
-   "con_hoat_dong_nguon": "có trong bài 2025–2026: vinwonders 16/07/2025; chưa thấy tin đóng cửa",
+   "con_hoat_dong_nguon": "Soát 04/12/2026: vinwonders 16/07/2025, mia 20/01/2026 (bánh căn dốc Nhà Làng / Cô Chín, Nguyễn Biểu; số nhà lệch 12B / 15A); không có tin đóng",
    "slug_pho": null,
    "ghi_chu": "Là cụm hàng, toạ độ lấy theo đường Nguyễn Biểu trên OpenStreetMap."
   },
@@ -192,7 +193,7 @@
     "https://vinwonders.com/vi/wonderpedia/news/12-quan-banh-can-da-lat-sieu-ngon/"
    ],
    "so_trang_doc_lap": 4,
-   "ngay_kiem": "2026-12-02",
+   "ngay_kiem": "2026-12-04",
    "do_chac": "cao",
    "con_hoat_dong": true,
    "con_hoat_dong_nguon": "có trong bài 2025–2026: mia 06/08/2026, vinwonders 16/07/2025; chưa thấy tin đóng cửa",
@@ -520,13 +521,14 @@
    "nam_bat_dau": null,
    "nguon": [
     "https://mia.vn/cam-nang-du-lich/an-sang-tai-da-lat-top-10-dia-diem-ngon-lac-loi-nhat-dinh-phai-den-1352",
-    "https://tatinta.com/blogs/mon-ngon-da-lat/291"
+    "https://tatinta.com/blogs/mon-ngon-da-lat/291",
+    "https://vinwonders.com/vi/wonderpedia/news/mon-ngon-da-lat/"
    ],
    "so_trang_doc_lap": 2,
-   "ngay_kiem": "2026-12-02",
+   "ngay_kiem": "2026-12-04",
    "do_chac": "cao",
    "con_hoat_dong": true,
-   "con_hoat_dong_nguon": "có trong bài 2025–2026: mia 06/08/2026; chưa thấy tin đóng cửa",
+   "con_hoat_dong_nguon": "Soát 04/12/2026: mia 06/08/2026, vinwonders 03/07/2025 (2/2 Nguyễn Văn Cừ); không có tin đóng",
    "slug_pho": null
   },
   {
@@ -590,7 +592,7 @@
     "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/an-sang-da-lat"
    ],
    "so_trang_doc_lap": 3,
-   "ngay_kiem": "2026-12-02",
+   "ngay_kiem": "2026-12-04",
    "do_chac": "cao",
    "con_hoat_dong": true,
    "con_hoat_dong_nguon": "có trong bài 2025–2026: mia 10/01/2026, mia 18/01/2026, vinwonders 08/07/2025; chưa thấy tin đóng cửa",
@@ -715,13 +717,15 @@
    "nam_bat_dau": null,
    "nguon": [
     "https://toplist.vn/top-list/tiem-an-lau-doi-thu-hut-nhat-da-lat-31834.htm",
-    "https://tatinta.com/blogs/mon-ngon-da-lat/291"
+    "https://tatinta.com/blogs/mon-ngon-da-lat/291",
+    "https://vinwonders.com/vi/wonderpedia/news/mon-ngon-da-lat/",
+    "https://mia.vn/cam-nang-du-lich/goi-ten-15-quan-bun-bo-da-lat-ngon-nuc-tieng-gioi-sanh-an-1324"
    ],
    "so_trang_doc_lap": 2,
-   "ngay_kiem": "2026-12-02",
+   "ngay_kiem": "2026-12-04",
    "do_chac": "cao",
-   "con_hoat_dong": null,
-   "con_hoat_dong_nguon": "các nguồn đã mở không có bài 2025–2026 → chưa xác nhận còn hoạt động",
+   "con_hoat_dong": true,
+   "con_hoat_dong_nguon": "Soát 04/12/2026: vinwonders 03/07/2025 và mia 12/01/2026 cùng ghi \"Bún bò Công\" 1/1B Phù Đổng Thiên Vương; không có tin đóng",
    "slug_pho": null,
    "ghi_chu": "Toplist: có ở Đà Lạt \"từ rất lâu\". Số nhà lệch (14 / 1 Phù Đổng Thiên Vương)."
   },
@@ -1232,13 +1236,14 @@
    "nam_bat_dau": null,
    "nguon": [
     "https://vinwonders.com/vi/wonderpedia/news/quan-an-ngon-da-lat/",
-    "https://tatinta.com/blogs/mon-ngon-da-lat/291"
+    "https://tatinta.com/blogs/mon-ngon-da-lat/291",
+    "https://mia.vn/cam-nang-du-lich/bo-tui-top-10-quan-com-tam-da-lat-ngon-nuc-tieng-ma-ban-phai-thu-1327"
    ],
    "so_trang_doc_lap": 2,
-   "ngay_kiem": "2026-12-02",
+   "ngay_kiem": "2026-12-04",
    "do_chac": "cao",
-   "con_hoat_dong": true,
-   "con_hoat_dong_nguon": "có trong bài 2025–2026: vinwonders 08/07/2025; chưa thấy tin đóng cửa",
+   "con_hoat_dong": null,
+   "con_hoat_dong_nguon": "Soát 04/12/2026: hạ từ true xuống chưa chắc. Chỉ 1 nguồn 2025–2026 độc lập (vinwonders 08/07/2025, 5 Hoà Bình). mia 11/07/2024 ghi \"Nguyễn Văn Trỗi\"; mytour (cập nhật 15/11/2026) chép đúng câu của mia nên không tính là nguồn riêng; tatinta ghi 5 hẻm 7 Hoàng Văn Thụ. Địa chỉ lệch, chưa đủ 2 nguồn mới. Không có tin đóng.",
    "slug_pho": null,
    "ghi_chu": "Địa chỉ lệch: 5 Hoà Bình (vinwonders) / 5 hẻm 7 Hoàng Văn Thụ (tatinta)."
   },
@@ -1276,14 +1281,17 @@
    "nam_bat_dau": null,
    "nguon": [
     "https://znews.vn/tan-huong-su-ngot-ngao-cua-da-lat-tai-nhung-tiem-banh-xinh-xan-post940949.html",
-    "https://www.foody.vn/lam-dong/lien-hoa-bakery"
+    "https://www.foody.vn/lam-dong/lien-hoa-bakery",
+    "https://visitlamdong.vn/vi/lienhoabakery",
+    "https://thanhnien.vn/gay-ngo-doc-tiem-banh-lien-hoa-bi-phat-92-trieu-dinh-chi-kinh-doanh-3-thang-1851448235.htm"
    ],
    "so_trang_doc_lap": 2,
-   "ngay_kiem": "2026-12-02",
+   "ngay_kiem": "2026-12-04",
    "do_chac": "cao",
    "con_hoat_dong": null,
    "slug_pho": null,
-   "ghi_chu": "Không nguồn nào ghi năm mở; \"lâu đời\" chưa có nguồn em mở được."
+   "ghi_chu": "Không nguồn nào ghi năm mở; \"lâu đời\" chưa có nguồn em mở được.",
+   "con_hoat_dong_nguon": "Soát 04/12/2026: chưa chắc. Trang visitlamdong.vn (Trung tâm Xúc tiến Du lịch Lâm Đồng) có thẻ \"Liên Hoa - Bakery & Restaurant\" 15-17-19 Ba Tháng Hai, Phường Xuân Hương (tên phường mới → thẻ sửa sau 07/2025) nhưng không ghi ngày. Không có bài báo/du lịch 2025–2026 khác; chưa thấy tin đóng hẳn."
   },
   {
    "ten": "Cà phê Tùng",
@@ -1381,10 +1389,10 @@
     "https://vinwonders.com/vi/wonderpedia/news/cafe-da-lat/"
    ],
    "so_trang_doc_lap": 2,
-   "ngay_kiem": "2026-12-02",
+   "ngay_kiem": "2026-12-04",
    "do_chac": "cao",
    "con_hoat_dong": true,
-   "con_hoat_dong_nguon": "có trong bài 2025–2026: mia 01/07/2026, vinwonders 30/07/2025; chưa thấy tin đóng cửa",
+   "con_hoat_dong_nguon": "có trong bài 2025–2026: mia 01/07/2026, vinwonders 30/07/2025; chưa thấy tin đóng cửa. Soát 04/12/2026: điểm OSM node/6089622990 chỉ còn tên name:en \"Mê Linh Coffee Garden\" (bản 2 ngày 10/05/2026 dời ~40 m); toạ độ đang dùng đã đúng bản mới.",
    "slug_pho": null
   },
   {
@@ -1441,13 +1449,14 @@
    "nam_bat_dau": null,
    "nguon": [
     "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/cafe-da-lat",
-    "https://vinwonders.com/vi/wonderpedia/news/cafe-da-lat/"
+    "https://vinwonders.com/vi/wonderpedia/news/cafe-da-lat/",
+    "https://mia.vn/cam-nang-du-lich/cung-still-coffee-tim-hieu-ve-mot-da-lat-rat-co-xua-1443"
    ],
    "so_trang_doc_lap": 2,
-   "ngay_kiem": "2026-12-02",
+   "ngay_kiem": "2026-12-04",
    "do_chac": "cao",
    "con_hoat_dong": true,
-   "con_hoat_dong_nguon": "có trong bài 2025–2026: vinwonders 30/07/2025; chưa thấy tin đóng cửa",
+   "con_hoat_dong_nguon": "Soát 04/12/2026: vinwonders 30/07/2025, mia 26/11/2026 (59 Nguyễn Trãi, phường Lâm Viên); không có tin đóng",
    "slug_pho": null
   },
   {

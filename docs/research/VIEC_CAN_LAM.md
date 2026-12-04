@@ -1,6 +1,6 @@
 # Bản đồ Đà Lạt — danh sách việc (phiên tự làm, cập nhật mỗi lần xong)
 
-Cập nhật: 02/12/2026. ☑ xong · ◐ đang làm · ☐ chưa.
+Cập nhật: 04/12/2026. ☑ xong · ◐ đang làm · ☐ chưa.
 
 ## Kho nguồn tư liệu (nền cho mọi việc khác)
 - ◐ Danh mục nguồn: sách, báo xưa, lưu trữ, luận văn, trang chính quyền, kho ảnh, bản đồ xưa (`docs/research/nguon_tu_lieu/`)
@@ -32,3 +32,12 @@ Cập nhật: 02/12/2026. ☑ xong · ◐ đang làm · ☐ chưa.
 - ☑ Rà lại hằng tháng: lịch tự chạy "Rà Bản đồ Đà Lạt hằng tháng" 9:32 ngày 1 mỗi tháng (giờ VN), đặt 03/12, lần đầu 01/01/2027
 - ◐ Cần người kiểm (`docs/research/diem_hien_nay/GHI_CHU.md`): Bà Hùng, Linh Quang đã tự kiểm 03/12; còn Cung Tơ Chiều còn mở?, cổng ZooDoo
 - ☑ Gắn điểm tham quan / ăn uống / chuyện lên bản đồ nay (chấm 🏞 🍜 📖, anh Kha 03/12 "đưa lên")
+
+## 04/12/2026 (làm liên tục)
+- ☑ Chuyện mới: 9 thẻ 1963 (`the1963-*`), 4 + 7 chuyện xưa (`xua2-*`, `xua3-*`), 2 chuyện năm 2000 (`thoi2000b-*`), 5 điểm tham quan (`nay2-*`) → 163 nơi có chuyện
+- ☑ Soát lại 32 chuyện mới (8 chỗ sửa), soát năm lệch (`soat_nam_lech.md`: Palace 1921/1923, ga 1936–1938, Hasfarm 1994; chợ và Dinh I còn ngỏ)
+- ☑ Ký ức 1963: +29 dòng (8 nơi) và +16 thẻ mỏng; Dốc Nhà Làng, Cư xá Decoux thành điểm chạm trên bản đồ 1963
+- ☑ Ảnh tự do: Petit Lycée (3), Biển Đức, Hà Đông 1942, Cứu Thế (2), ruộng rau 1963 (3), quảng trường chợ, rạp Hoà Bình, Linh Quang, lăng Nguyễn Hữu Hào
+- ☑ Rà 30 điểm nay: không nơi nào đóng; chưa chắc: Tuyệt Tình Cốc, Liên Hoa, Cung Tơ Chiều, Cơm tấm Mei, lăng Nguyễn Hữu Hào
+- ☐ Cần trình duyệt thường (máy bị chặn): Gallica, kho PDF Thư viện Lâm Đồng (cổng 84), lamdong.gov.vn, baochi.nlv.gov.vn, ảnh Flickr gốc
+- ☐ Thẻ 1963 không nguồn: 9, 13, 16, 17, 29, 34(chuyện), 48, 55, 59, 60, 62, 63, 68, 90, 92, 93; ảnh tự do còn thiếu: các ấp xưa, dốc, Adran, dinh Tỉnh trưởng

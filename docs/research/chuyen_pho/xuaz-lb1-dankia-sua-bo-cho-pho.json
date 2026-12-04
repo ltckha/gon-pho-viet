@@ -1,0 +1,64 @@
+{
+ "slug": "xuaz-lb1-dankia-sua-bo-cho-pho",
+ "ten": "Trạm nông nghiệp Đankia",
+ "ten_cu": null,
+ "ten_noi": "Trạm nông nghiệp Đankia",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt thời Pháp",
+ "tieu_de": "Sữa, bơ của phố đi ra từ Đankia",
+ "cau_mo": "Mình đang đi về phía Đankia, dưới chân núi Lang Biang. Hồi phố còn nhỏ, sữa với rau của người Âu ở Đà Lạt phần lớn đi ra từ đây.",
+ "bai_ke": "Bà con mình ơi, giờ lên Đà Lạt uống ly sữa tươi là chuyện thường. Mà hồi phố mới lớn, sữa với rau cho người Âu trong phố phần lớn đi ra từ một cái trạm dưới chân núi Lang Biang: trạm Đankia.\n\nCuốn sách du lịch in năm 1920 tả: ở Đankia có một đàn bò, đàn cừu chọn giống tốt, sống khỏe. Rau tươi đủ thứ, sữa, bơ, cả phô mai, chở về Đà Lạt đủ cho khách sạn với người trong phố.\n\nCũng năm đó, quan Toàn quyền ghé trạm. Báo kể ông được coi một đàn hai trăm rưỡi con cừu với năm, sáu trăm con bò. Lúc về, ông mang theo dưa, dâu tây, atisô. Ông còn tính mở rộng trạm để chở rau tươi xuống tận Sài Gòn. Đó mới là dự tính.\n\nKhông phải ai cũng khen. Cũng năm đó, một ông dân biểu viết thư lên báo chê: trạm lẽ ra đã nuôi được cả Đà Lạt lẫn mấy thành phố ven biển phía Nam bằng rau, bơ, phô mai, trứng, thịt, vậy mà còn thiếu tiền.\n\nNăm 1925, một tờ báo ở Sài Gòn ghi: Đà Lạt gần như chưa tự làm ra cái ăn, đồ ăn phần lớn chở từ dưới xuôi lên. Trừ mấy vườn rau nhỏ của vài nhà người Hoa, người Việt, thì chỉ có trạm Đankia lo sữa và rau cho người Âu trong phố.\n\nMấy năm sau, sách du lịch vẫn ghi sữa ở Đà Lạt lấy từ trạm Đankia hoặc trại Cam Ly.\n\nVậy đó bà con. Cái trạm dưới chân núi này từng là cái chạn đồ ăn của khách sạn và mấy nhà người Âu trên phố.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Năm 1920 Đankia có đàn bò, cừu giống tốt; rau tươi, sữa, bơ, phô mai chở về Đà Lạt đủ cho khách sạn và dân phố [Bouvard & Millet 1920, tr. PDF 52: 'du lait, du beurre et du fromage sont transportés à Dalat']. Madrolle 1926 cũng ghi trạm nuôi bò, cừu",
+   "nguon": [
+    "Bouvard & Millet 1920, tr. PDF 52 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json",
+    "Madrolle 1926, tr. PDF 84 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/madrolle_1926_saigon_tourane.json"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Tháng 6/1920 Toàn quyền Long thăm Đankia: đàn 250 cừu, 500–600 bò; mang về dưa, dâu tây, atisô; tính mở rộng trạm để chở rau tươi xuống Sài Gòn (dự tính) [L'Impartial 28/6/1920]. Saïgon républicain 16/6/1927 đếm 261 cừu (cùng cỡ)",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=43",
+    "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=10"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Thư dân biểu Outrey (L'Impartial 6/4/1920): trạm lẽ ra phải cấp rau, bơ, phô mai, trứng, thịt cho Đà Lạt và các thành phố ven biển phía Nam, cả Sài Gòn; trạm thiếu tiền ('la station végète faute d'argent')",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=41"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "L'Écho annamite 24/12/1925: Đà Lạt gần như không có sản xuất tại chỗ, đồ ăn chở từ Sài Gòn, Phan Rang, Phan Thiết; ngoài vài vườn rau nhỏ của người Hoa, người Việt, chỉ trạm Đankia cấp sữa, rau cho người Âu. L'Éveil économique 12/8/1923 cũng ghi trạm 'cấp rau cho dân Đà Lạt'",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=85",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=53"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Sách du lịch sau đó: sữa ở Đà Lạt lấy từ trạm thành phố ở Đankia hoặc trại Cam Ly (Bon 1930); sách hướng dẫn 1933: trạm Đankia 'ravitaille Dalat en lait'",
+   "nguon": [
+    "Bon 1930, tr. PDF 37 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bon_1930_petit_guide.json",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=114"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Dữ kiện mới ghi tại docs/research/tu_lieu_xua/lb1_lang_biang_lac_duong_bo_sung.json (các mục Trạm nông nghiệp Đankia 1920, 1923, 1925)",
+   "nguon": [
+    "docs/research/tu_lieu_xua/lb1_lang_biang_lac_duong_bo_sung.json"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 12.0163,
+ "lon": 108.3982,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false,
+ "ghi_chu": "Tiền tố 'xuaz-lb1-' (không phải 'lb1-'): tools/build_chuyen_xua.py đọc chuyen_pho theo thứ tự tên tệp; nơi 'Trạm nông nghiệp Đankia' do một tệp xua-* tạo, nên tệp chuyện thêm phải xếp sau mọi tệp xua*, không thì build tạo trùng một nơi mới."
+}

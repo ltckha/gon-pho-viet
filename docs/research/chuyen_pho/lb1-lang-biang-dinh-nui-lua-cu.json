@@ -1,0 +1,65 @@
+{
+ "slug": "lb1-lang-biang-dinh-nui-lua-cu",
+ "ten": "Núi Langbiang (Lạc Dương)",
+ "ten_cu": null,
+ "ten_noi": "Núi Langbiang (Lạc Dương)",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt thời Pháp",
+ "tieu_de": "Núi mấy đỉnh, đỉnh nào núi lửa",
+ "cau_mo": "Ngó lên Lang Biang, giờ mình quen đếm hai đỉnh. Sách xưa đếm khác, mà còn ghi trên đó có một ngọn núi lửa cũ.",
+ "bai_ke": "Bà con mình ơi, giờ ai cũng nói Lang Biang có hai đỉnh, núi Bà với núi Ông. Mà lật sách xưa ra thì thấy người ta đếm khác.\n\nCuốn niên giám in năm 1901 ghi vùng Đankia nằm dưới chân ba đỉnh núi hợp thành Lang Biang. Một bài báo mấy năm sau cũng tả: đứng trên đồng cỏ Đà Lạt – Đankia, thấy núi Lang Biang dựng ba ngọn rất dễ nhận ra, cao hơn cả vùng gần một ngàn mét. Một bà khách người Anh thì ví: giữa biển đồi cỏ, mấy đỉnh Lang Biang nhô lên như một hòn đảo đá.\n\nTới cuốn sách du lịch in năm 1920 thì lại đếm được năm đỉnh. Sách chỉ đường cho người leo: theo sống núi qua đỉnh thứ nhất, thứ hai, rồi tới đỉnh thứ ba. Sách ghi đỉnh thứ ba thật ra là một cái nón núi lửa đã mòn. Một cuốn sách khác in sáu năm sau cũng gọi nó là nón núi lửa sứt mẻ, và ghi mấy mỏm núi này là đá ba-dan. Còn đỉnh thứ tư, thứ năm thì phủ rừng dày.\n\nCó lẽ đứng dưới nhìn lên thì thấy ba ngọn, còn leo lên sống núi mới đếm ra năm mỏm. Bây giờ mình quen gọi theo hai đỉnh cao nhất. Đỉnh thứ ba trong sách xưa nay ứng với chỗ nào, tụi em chưa thấy tài liệu nói chắc.\n\nSách năm 1920 còn ghi đất đỏ trên cao nguyên là do đá núi lửa mục ra mà thành.\n\nVậy đó bà con. Ngọn núi mang chuyện tình K'Lang – H'Biang, trong mắt người đi đo đạc xưa, còn giữ dấu một ngọn núi lửa cũ.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Niên giám Đông Dương 1901, tr. 1103: Đankia 'placé au pied des trois sommets qui composent le Lang-biang'; La Dépêche coloniale 26/3/1906: núi Lang Biang 'dresse ses trois pitons facilement reconnaissables, qui dominent, de près de 1.000 mètres, la région Dalat-Dang kia'",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=10",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=19",
+    "docs/research/tu_lieu_xua/lb1_lang_biang_lac_duong_bo_sung.json"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Bà Vassal (~1906): 'the elevated peaks of Mount Langbian rose up like a rocky island' giữa biển đồi cỏ (On & Off Duty in Annam 1910, tr. 212)",
+   "nguon": [
+    "https://archive.org/details/onoffdutyinannam00vassiala"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Bouvard & Millet 1920: 'les cinq pics du Lang-Bian' (tr. PDF 13); đường leo: sống núi qua đỉnh 1, 2 tới đỉnh 3 'un véritable cône volcanique en démolition' (tr. PDF 54)",
+   "nguon": [
+    "Bouvard & Millet 1920, tr. PDF 13 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json",
+    "Bouvard & Millet 1920, tr. PDF 54 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Madrolle 1926: đỉnh thứ ba 'cône volcanique écorné'; 'Ces pitons … sont constitués par du basalte'; đỉnh thứ tư, thứ năm phủ rừng dày — nguồn thứ hai cho nón núi lửa",
+   "nguon": [
+    "Madrolle 1926, tr. PDF 84 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/madrolle_1926_saigon_tourane.json",
+    "docs/research/tu_lieu_xua/lb1_lang_biang_lac_duong_bo_sung.json"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Bouvard 1920, tr. PDF 25: đất cao nguyên 'provenant de la décomposition des roches volcaniques est formé d'une argile rouge'",
+   "nguon": [
+    "Bouvard & Millet 1920, tr. PDF 25 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json",
+    "docs/research/tu_lieu_xua/lb1_lang_biang_lac_duong_bo_sung.json"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Hai đỉnh núi Bà, núi Ông nay: chuyện lang-biang.json (núi Bà 2.167 m, núi Ông ~2.124 m). Không nêu độ cao sách xưa (2.200–2.400 m, phóng đại — soat_nam_lech.md lần 4). 'Đứng dưới thấy ba, leo lên đếm năm' và 'đỉnh thứ ba nay là chỗ nào' là suy luận / chưa biết → ghi 'có lẽ', 'chưa thấy tài liệu'",
+   "nguon": [
+    "docs/research/chuyen_pho/lang-biang.json",
+    "docs/research/soat_nam_lech.md"
+   ],
+   "do_chac": "chưa chắc"
+  }
+ ],
+ "lat": 12.0472,
+ "lon": 108.44,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false
+}

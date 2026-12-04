@@ -1,0 +1,48 @@
+{
+ "slug": "lb1-bnor-ruong-lua-duong-dankia",
+ "ten": "Tổ dân phố B'Nơr C (buôn B'nớ, chân núi Lang Biang)",
+ "ten_cu": "B'Neurr / B'neur (sách báo Pháp 1920–1926)",
+ "ten_noi": "Tổ dân phố B'Nơr C (buôn B'nớ, chân núi Lang Biang)",
+ "loai": "chuyen_xua",
+ "chu_de": "người Cơ Ho, Lạch, Chil",
+ "tieu_de": "Mấy thửa ruộng bên đường Đankia",
+ "cau_mo": "Đà Lạt nổi tiếng rau, hoa, ít ai nhắc ruộng lúa. Vậy mà xưa trên đường ra Đankia, chừng quãng này, có mấy thửa ruộng lúa của bà con làng bên đường.",
+ "bai_ke": "Bà con mình ơi, Đà Lạt xưa nay nổi tiếng rau, hoa, chớ đâu ai nhắc tới ruộng lúa. Vậy mà trên đường ra Đankia, xưa có mấy thửa ruộng lúa của bà con làng bên đường.\n\nCuối năm 1925, một tờ báo ở Sài Gòn tả Đà Lạt: trong phố không có lấy một thửa ruộng, đồ ăn phần lớn chở từ dưới xuôi lên. Đi chừng mười hai cây số về phía Đankia, ven đường mới có một quãng ngắn ruộng lúa. Báo kể ruộng đó do người hai làng B'Neurr và Bardon làm.\n\nMấy cuốn sách du lịch cùng thời cũng nhắc hai làng tên na ná vậy, dựng trên sườn đồi dọc đường Đà Lạt – Đankia: một làng ở cây số tám, một làng ở cây số mười một. Sách năm 1920 ghi người hai làng này thuộc nhóm Lát, tức người Lạch, và tả quanh mấy mái tranh có những cây cột gỗ chạm, còn nghĩa địa của làng nằm trên đỉnh gò, có cây che bóng.\n\nTrước đó chừng hai chục năm, một bà khách người Anh đi tới làng Đankia cũng phải băng qua một dải đất bằng, có rẫy lúa, rẫy bắp của bà con.\n\nBây giờ dưới chân núi có tổ dân phố B'Nơr, nghe tên rất gần với mấy làng trong sách xưa. Có lẽ là một, nhưng tụi em chưa thấy giấy tờ nào nói chắc. Còn tên Bardon ứng với làng nào thì tụi em chưa biết.\n\nVậy đó bà con. Hồi phố còn phải chở gạo từ dưới xuôi lên, thì mấy thửa ruộng bên đường Đankia đã nuôi bà con làng bên đường.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "L'Écho annamite 24/12/1925: không có ruộng lúa ở chính Đà Lạt; chừng 12 km về phía Đankia, một quãng ngắn hai bên đường là ruộng lúa của người hai làng B'Neurr và Bardon; đồ ăn chở từ Sài Gòn, Phan Rang, Phan Thiết. Chỉ một nguồn → bài kể ghi 'báo kể'",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=85",
+    "docs/research/tu_lieu_xua/lb1_lang_biang_lac_duong_bo_sung.json"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Hai làng người Lạch (sách: bộ tộc Lát) trên sườn đồi giữa Đà Lạt và Đankia: B'neur dite và B'neur dung, có cột gỗ chạm quanh nhà tranh, nghĩa địa trên đỉnh gò có cây che [Bouvard & Millet 1920, tr. PDF 53]; Madrolle 1926: Beno'r-dit (km 8) và Beno'r-dung (km 11), 'villages Lat établis à flanc de coteau'",
+   "nguon": [
+    "Bouvard & Millet 1920, tr. PDF 53 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json",
+    "Madrolle 1926, tr. PDF 84 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/madrolle_1926_saigon_tourane.json"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Khoảng 1906 bà Vassal tới làng Đankia qua một dải đất bằng trồng lúa rẫy và bắp (On & Off Duty in Annam 1910, tr. 219) — 'chừng hai chục năm trước đó' so với 1925",
+   "nguon": [
+    "https://archive.org/details/onoffdutyinannam00vassiala"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Tổ dân phố B'Nơr (OSM: B'Nơr B nút 11808666391; nhà thờ Tin Lành B'Nơr C nút 6267254693) — tên gần B'neur/Beno'r/B'Neurr; cùng làng hay không: suy đoán, ghi 'có lẽ'. Bardon: chưa biết. Câu cuối 'chở gạo từ dưới xuôi lên' dựa vào câu báo 1925 'presque tous les aliments sont importés'",
+   "nguon": [
+    "https://www.openstreetmap.org/node/11808666391"
+   ],
+   "do_chac": "chưa chắc"
+  }
+ ],
+ "lat": 12.0093154,
+ "lon": 108.4128175,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false,
+ "ghi_chu": "Gắn vào cùng nơi với lb1-bnor-c-det-tho-cam (chuyện thêm). Báo 1925 dùng chữ miệt thị 'Moïs' → kể là người Lạch (Bouvard 1920 ghi họ thuộc 'tribu des Lat')."
+}

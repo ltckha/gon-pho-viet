@@ -1,0 +1,254 @@
+{
+ "tai_lieu": {
+  "ten": "Bổ sung vùng Lang Biang – Lạc Dương (đợt lb1): báo xưa entreprises-coloniales.fr (Đankia, Ankroët, người Việt 1898), sách Bouvard 1920 và Madrolle 1926 (thác Ankroët, núi Lang Biang), bài nghiên cứu nghề dệt người Chil (2017) và báo Pháp Luật (2022) về buôn B'nớ C",
+  "tac_gia": "Nhiều nguồn: L'Écho annamite 1925, L'Impartial 1920, L'Éveil économique 1923, La Dépêche coloniale 1906, La Dépêche d'Indochine 1942 (qua tập trích của entreprises-coloniales.fr); P. Bouvard & F. Millet 1920; C. Madrolle 1926; Võ Tấn Tú (Trường Đại học Đà Lạt), 'Nghề dệt cổ truyền của người Chil ở huyện Lạc Dương, tỉnh Lâm Đồng', Tạp chí Khoa học Xã hội số 1 (221) 2017, tr. 26–40; Phan Hòa, Báo Pháp Luật Việt Nam 4/4/2022",
+  "nam": "1906–2022",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf · https://vjol.info.vn/index.php/khxh/article/download/45890/37181 · https://baophapluat.vn/suc-song-lang-nghe-duoi-chan-nui-langbiang-post440657.html",
+  "ban_quyen": "Báo 1906–1942: hết bản quyền (tập trích của entreprises-coloniales.fr: chỉ trích ngắn). Bouvard 1920, Madrolle 1926: Gallica, dùng không thương mại, ghi nguồn. Bài Tạp chí KHXH 2017 và báo 2022: còn bản quyền — chỉ trích ngắn, ghi nguồn.",
+  "ngay_kiem": "2026-12-04",
+  "ghi_chu": "Đợt 'viet-chuyen-noi' vùng Lang Biang – Lạc Dương (tiền tố chuyện lb1-). Câu trích báo xưa so máy với bản chữ PDF entreprises-coloniales.fr tải 04/12 (Dalat_Station_d_altitude.pdf, Projet_barrage_Krongpha.pdf); Bouvard/Madrolle so với bản chữ từng trang PDF anh Kha tải 04/12 (không có mã ark → nguon_trich ghi tr. PDF). Võ Tấn Tú 2017: so với bản chữ PDF (15 trang, trang in 26–40; link_trang #page=N là số trang PDF). Báo Pháp Luật: chép từ trang báo 04/12. Không chép lại dữ kiện đã có (Đankia 250 cừu, 1.028 cây giống, thác cao 15/18 m, chòi thứ hai đường lên đỉnh, nón núi lửa Bouvard tr. 54…). Bỏ cái chết (phu 1898), giá tiền (tấm ui, xe khách)."
+ },
+ "du_kien": [
+  {
+   "noi": "Trạm nông nghiệp Đankia (sữa, rau cho phố)",
+   "nam": 1925,
+   "trich_goc": "la Station agricole de Dankia se trouve encore être seule à assurer le ravitaillement de la population européenne en lait et légumes.",
+   "dien_giai": "Cuối 1925, ngoài vài vườn rau nhỏ của người Hoa, người Việt, chỉ có Trạm nông nghiệp Đankia cấp sữa và rau cho người Âu ở Đà Lạt; đồ ăn phần lớn chở từ Sài Gòn, Phan Rang, Phan Thiết lên.",
+   "trang": "PDF tr. 85 · L'Écho annamite, 24/12/1925",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=85",
+   "do_chac": "chắc (báo đương thời)"
+  },
+  {
+   "noi": "Ruộng lúa bên đường Đà Lạt – Đankia (làng B'Neurr, Bardon)",
+   "nam": 1925,
+   "trich_goc": "À 12 kilomètres environ, vers Dankia, la route est bordée sur une petite distance, de rizières",
+   "dien_giai": "Trong phố Đà Lạt không có ruộng lúa; chừng cây số 12 về phía Đankia, một quãng ngắn hai bên đường có ruộng lúa do người hai làng B'Neurr và Bardon làm. Câu sau của báo dùng chữ miệt thị 'Moïs' → kể là người Lạch. B'Neurr gần với tên B'neur (Bouvard 1920), Beno'r (Madrolle 1926), B'Nơr nay — có lẽ cùng làng, chưa có giấy tờ nói chắc; Bardon chưa biết là làng nào.",
+   "trang": "PDF tr. 85 · L'Écho annamite, 24/12/1925",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=85",
+   "do_chac": "vừa (một nguồn)"
+  },
+  {
+   "noi": "Trạm nông nghiệp Đankia (lẽ ra phải nuôi cả vùng)",
+   "nam": 1920,
+   "trich_goc": "pouvoir ravitailler en légumes, beurre, fromage, œufs et viande de boucherie, non seulement Dalat, mais toutes les villes de la côte du Sud Indochinois, y compris Saïgon.",
+   "dien_giai": "Thư dân biểu Outrey (4/1920): trạm Đankia lẽ ra phải cấp rau, bơ, phô mai, trứng, thịt cho Đà Lạt và các thành phố ven biển phía Nam, cả Sài Gòn — nhưng còn thiếu tiền (xem dữ kiện 'station végète' trong ec_tram_nghi_mat_da_lat_1917_1954.json).",
+   "trang": "PDF tr. 41 · L'Impartial, 6/4/1920 (thư Ernest Outrey)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=41",
+   "do_chac": "vừa (lời phê phán, nói điều lẽ ra phải có)"
+  },
+  {
+   "noi": "Trạm nông nghiệp Đankia (Toàn quyền mang quà về)",
+   "nam": 1920,
+   "trich_goc": "il en a rapporté des melons, des fraises, des artichauts etc.",
+   "dien_giai": "Tháng 6/1920 Toàn quyền Long thăm Đankia, mang về dưa, dâu tây, atisô.",
+   "trang": "PDF tr. 43 · L'Impartial, 28/6/1920",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=43",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Trạm nông nghiệp Đankia (dự tính chở rau xuống Sài Gòn)",
+   "nam": 1920,
+   "trich_goc": "Il se propose de développer cette station agricole pour lui permettre de ravitailler Saïgon en légumes frais.",
+   "dien_giai": "Toàn quyền Long (6/1920) tính mở rộng trạm Đankia để chở rau tươi xuống Sài Gòn — mới là dự tính.",
+   "trang": "PDF tr. 43 · L'Impartial, 28/6/1920",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=43",
+   "do_chac": "chắc (là dự tính, chưa phải việc đã làm)"
+  },
+  {
+   "noi": "Trạm nông nghiệp Đankia (rau cho dân phố)",
+   "nam": 1923,
+   "trich_goc": "la station agricole de Dankia, qui fournit des légumes à la population de Dalat, va subir une transformation radicale",
+   "dien_giai": "Năm 1923 trạm Đankia cấp rau cho dân Đà Lạt và sắp được thay đổi hẳn; báo đoán Đà Lạt sẽ thành vùng rau chở về Sài Gòn.",
+   "trang": "PDF tr. 53 · L'Éveil économique de l'Indochine, 12/8/1923",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=53",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Núi Lang Biang (ba ngọn nhìn từ cao nguyên)",
+   "nam": 1906,
+   "trich_goc": "le mont Lang-Bian dresse ses trois pitons facilement reconnaissables, qui dominent, de près de 1.000 mètres, la région Dalat-Dang kia.",
+   "dien_giai": "Năm 1906, từ cao nguyên nhìn lên thấy núi Lang Biang có ba ngọn dễ nhận ra, cao hơn vùng Đà Lạt – Đankia gần 1.000 m (Niên giám 1901 cũng ghi 'ba đỉnh'; sách 1920, 1926 đếm năm đỉnh khi đi trên sống núi).",
+   "trang": "PDF tr. 19 · La Dépêche coloniale, 26/3/1906",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=19",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Người Việt ở Đankia buổi đầu (người ở lại kể chuyện)",
+   "nam": 1925,
+   "trich_goc": "Dalat ne garda que quelques dizaines d'Annamites qui, demeurant encore ici, nous ont souvent raconté les dures épreuves de leur existence d'alors.",
+   "dien_giai": "Khi dự án nơi nghỉ dưỡng bị bỏ dở, chỉ còn vài chục người Việt (trong số mấy trăm người lên từ 1898) ở lại; tới 1925 họ vẫn hay kể với nhà báo những ngày cực khổ ấy.",
+   "trang": "PDF tr. 84 · L'Écho annamite, 24/12/1925",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=84",
+   "do_chac": "vừa (lời kể lại sau gần 30 năm)"
+  },
+  {
+   "noi": "Người Việt ở Đankia buổi đầu (đời sống)",
+   "nam": 1898,
+   "trich_goc": "Les conditions rigoureuses de la vie, le froid intense, la solitude morne des forêts vierges, infestées de fauves, la fièvre dévorante, les maladies multiples",
+   "dien_giai": "Đời sống của mấy trăm người thợ, phu Việt ở vùng Đankia từ 1898: rét căm, rừng già hoang vắng, thú dữ, sốt rừng, nhiều bệnh. (Cuối câu báo nói nhiều người chết — không dùng trong chuyện kể theo luật.)",
+   "trang": "PDF tr. 84 · L'Écho annamite, 24/12/1925",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=84",
+   "do_chac": "vừa (kể lại)"
+  },
+  {
+   "noi": "Thác Ankroët (thác giữ lại, hồ chèo thuyền — dự tính)",
+   "nam": 1942,
+   "trich_goc": "les chutes d'Ankroët : elles subsisteront. Mieux encore, leur site se sera enrichi d'un vaste lac où les sportifs de Dalat viendront bientôt se livrer aux joies du canotage, peut être de la voile.",
+   "dien_giai": "Tháng 10/1942 báo trấn an người mê cảnh: làm thủy điện xong thác Ankroët vẫn còn; sẽ có thêm một hồ rộng cho người Đà Lạt chèo thuyền, có khi chơi thuyền buồm — là dự tính lúc công trình mới bắt đầu.",
+   "trang": "PDF tr. 3 · La Dépêche d'Indochine, 22/10/1942",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Projet_barrage_Krongpha.pdf#page=3",
+   "do_chac": "chắc (là kế hoạch báo đăng)"
+  },
+  {
+   "noi": "Thác Ankroët (chòi ngắm bờ trái)",
+   "nam": "1920",
+   "trich_goc": "beau point de vue du kiosque aménagé au-dessus et sur la rive gauche de la chute.",
+   "dien_giai": "Năm 1920 có một chòi (kiosque) dựng sẵn phía trên thác, bên bờ trái, để khách ngắm thác cao giữa hẻm núi hoang.",
+   "trang": "tr. in 48 · PDF tr. 52",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 52 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc (Madrolle 1926 cũng ghi chòi bờ trái)"
+  },
+  {
+   "noi": "Thác Ankroët (lan rừng)",
+   "nam": "1920",
+   "trich_goc": "Belles orchidées dans les fourrés avoisinant la gorge.",
+   "dien_giai": "Trong bụi rậm quanh hẻm thác Ankroët có lan rừng đẹp (Bon 1930 và sách hướng dẫn 1933 cũng khoe lan ở đây).",
+   "trang": "tr. in 48 · PDF tr. 52",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 52 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Thác Ankroët (hẻm núi, thông lớn, chòi ngắm)",
+   "nam": 1926,
+   "trich_goc": "haute de 15 mèt., dans une gorge sauvage; pins immenses. Point de vue du kiosque sur la rive g. et au-dessus de la chute.",
+   "dien_giai": "Madrolle 1926: thác trong hẻm núi hoang, thông rất lớn; chòi ngắm phía trên thác, bờ trái (độ cao 15 m lệch với 18 m của Bon 1930 — không dùng số).",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 84 (trang in 74)",
+   "do_chac": "chắc (chòi); độ cao lệch nguồn"
+  },
+  {
+   "noi": "Núi Lang Biang (đá ba-dan)",
+   "nam": 1926,
+   "trich_goc": "Ces pitons, dominant une table, sont constitués par du basalte (antophyllite massive).",
+   "dien_giai": "Madrolle 1926: các mỏm Lang Biang trên một mặt bàn đá là đá ba-dan; cùng đoạn gọi mỏm thứ ba là 'cône volcanique écorné' (nón núi lửa sứt) — khớp Bouvard 1920 'cône volcanique en démolition'.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 84 (trang in 74)",
+   "do_chac": "vừa (nhận xét địa chất của sách du lịch; 'antophyllite' là chữ sách, có lẽ không đúng tên đá)"
+  },
+  {
+   "noi": "Cao nguyên Lang Biang (đất đỏ từ đá núi lửa)",
+   "nam": "1920",
+   "trich_goc": "Le sol du plateau provenant de la décomposition des roches volcaniques est formé d'une argile rouge",
+   "dien_giai": "Đất cao nguyên là đất sét đỏ do đá núi lửa phong hoá, có chỗ trồi đá ba-dan, đá hoa cương; chỗ trũng nhiều sình.",
+   "trang": "tr. in 21 · PDF tr. 25",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 25 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Nghề dệt người Chil, Lạc Dương — thanh gỗ pơ nơ",
+   "nam": 2017,
+   "trich_goc": "Pơ nơ: miếng gỗ dẹp, mỏng, một đầu được vót chéo, có kích thước 6x90cm.",
+   "dien_giai": "Trong bộ khung dệt rời của người Chil có thanh 'pơ nơ' (2 thanh, lớn và nhỏ) tách hai lớp sợi cho thoi luồn qua và dập chặt sợi ngang vào sợi dọc. Báo Pháp Luật 2022 gọi dụng cụ chính là 'B'nớ', gỗ to bản ~10 cm, dài 1 m, nhọn một đầu — có lẽ cùng một thứ.",
+   "trang": "Tạp chí Khoa học Xã hội số 1 (221) 2017, tr. 31 (Võ Tấn Tú)",
+   "link_trang": "https://vjol.info.vn/index.php/khxh/article/download/45890/37181#page=6",
+   "do_chac": "chắc (điền dã)"
+  },
+  {
+   "noi": "Nghề dệt người Chil, Lạc Dương — khung dệt gắn vào người",
+   "nam": 2017,
+   "trich_goc": "khi dệt chúng mới được liên kết lại thành “khung dệt” qua sợi dọc, thậm chí liên kết với cơ thể của người dệt (lưng và chân).",
+   "dien_giai": "Khung dệt gồm nhiều thanh rời, khi dệt mới ráp lại; ống nứa 'dưng pong' để đạp chân, dây 'sai pơ sa' choàng qua lưng người dệt cho mặt sợi căng; tấm vải ngang tối đa 0,8 m, dài 2,2 m.",
+   "trang": "Tạp chí Khoa học Xã hội số 1 (221) 2017, tr. 31 (Võ Tấn Tú)",
+   "link_trang": "https://vjol.info.vn/index.php/khxh/article/download/45890/37181#page=6",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Nghề dệt người Chil, Lạc Dương — màu nhuộm",
+   "nam": 2017,
+   "trich_goc": "Màu xanh đậm (jù): được làm từ lá cây trơm trồng ở ven suối",
+   "dien_giai": "Năm màu tự nhiên: xanh đậm từ lá trơm ngâm ché 3 ngày (thêm hạt bầu, ớt, tro vỏ ốc suối); xanh lá từ lá xoài rừng / lá đậu đũa; đỏ từ hạt trái 'chĭ nho' trong rừng; vàng từ củ nghệ tươi giã với muối; trắng là sợi bông để mộc.",
+   "trang": "Tạp chí Khoa học Xã hội số 1 (221) 2017, tr. 30 (Võ Tấn Tú)",
+   "link_trang": "https://vjol.info.vn/index.php/khxh/article/download/45890/37181#page=5",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Nghề dệt người Chil, Lạc Dương — kiêng khi nhuộm",
+   "nam": 2017,
+   "trich_goc": "Khi nhuộm họ không cho người lạ được biết, đặc biệt là với người góa, người mang thai con đầu lòng.",
+   "dien_giai": "Lúc nhuộm không cho người lạ, người góa, người có thai con so biết hay tới gần; họ tin nếu những người ấy biết thì sợi nhuộm xong sẽ trắng lại. Nước nhuộm múc ở suối từ sáng sớm.",
+   "trang": "Tạp chí Khoa học Xã hội số 1 (221) 2017, tr. 31 (Võ Tấn Tú)",
+   "link_trang": "https://vjol.info.vn/index.php/khxh/article/download/45890/37181#page=6",
+   "do_chac": "chắc (tục kiêng ghi theo điền dã)"
+  },
+  {
+   "noi": "Nghề dệt người Chil, Lạc Dương — quà của cô dâu",
+   "nam": 2017,
+   "trich_goc": "các cô dâu phải làm các tấm ui thật đẹp để tặng cho cha mẹ chồng.",
+   "dien_giai": "Sau cưới chú rể về ở bên nhà vợ; để đáp ơn cha mẹ chồng, cô dâu dệt những tấm ui thật đẹp tặng; chú rể phụ làm công cụ dệt, tìm nguyên liệu nhuộm.",
+   "trang": "Tạp chí Khoa học Xã hội số 1 (221) 2017, tr. 39, chú thích 7 (Võ Tấn Tú)",
+   "link_trang": "https://vjol.info.vn/index.php/khxh/article/download/45890/37181#page=14",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Nghề dệt người Chil — đổi vải lấy muối",
+   "nam": "đầu thế kỷ XX",
+   "trich_goc": "những năm đầu thế kỷ XX họ còn mang Ui đến tận Phan Rang để đổi lấy muối",
+   "dien_giai": "Lời một cụ ở thôn K'Nớ 1, xã Đưng K'Nớ (phỏng vấn 15/3/2015): đầu thế kỷ XX người Chil mang tấm vải ui xuống tận Phan Rang đổi muối, 2–3 năm mới đi một lần, mỗi lần không quá 10 tấm. Đưng K'Nớ không thuộc phường Lang Biang — chỉ ghi làm tư liệu chung.",
+   "trang": "Tạp chí Khoa học Xã hội số 1 (221) 2017, tr. 36 (Võ Tấn Tú)",
+   "link_trang": "https://vjol.info.vn/index.php/khxh/article/download/45890/37181#page=11",
+   "do_chac": "vừa (lời kể một người)"
+  },
+  {
+   "noi": "Nghề dệt người Chil — bỏ trồng bông",
+   "nam": 2017,
+   "trich_goc": "Người Chil không còn trồng bông nữa; nguyên liệu dệt giờ đây là sợi len và sợi chỉ công nghiệp mua trên thị trường.",
+   "dien_giai": "Nay không còn trồng bông, dệt bằng len, chỉ công nghiệp; sản phẩm (túi, khăn, băng đô…) bán ở khu du lịch núi Lang Biang, Thung lũng Vàng…",
+   "trang": "Tạp chí Khoa học Xã hội số 1 (221) 2017, tr. 37 (Võ Tấn Tú)",
+   "link_trang": "https://vjol.info.vn/index.php/khxh/article/download/45890/37181#page=12",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Xưởng dệt thôn Bnơr C, thị trấn Lạc Dương",
+   "nam": 2007,
+   "trich_goc": "vào năm 2007, chính quyền huyện Lạc Dương đã đầu tư xây dựng một xưởng dệt ở thôn Bnơr C, thị trấn Lạc Dương",
+   "dien_giai": "Năm 2007 huyện dựng xưởng dệt ở thôn Bnơr C, gom thợ giỏi trong huyện để lập làng dệt truyền thống người Chil; xưởng chạy một thời gian thì đóng vì không bán được hàng (tr. 38).",
+   "trang": "Tạp chí Khoa học Xã hội số 1 (221) 2017, tr. 37–38 (Võ Tấn Tú)",
+   "link_trang": "https://vjol.info.vn/index.php/khxh/article/download/45890/37181#page=12",
+   "do_chac": "vừa (một nguồn; năm đóng xưởng không ghi)"
+  },
+  {
+   "noi": "Buôn B'nớ C (tổ dân phố B'Nơr C) — tên buôn và nghề dệt",
+   "nam": 2022,
+   "trich_goc": "phụ nữ trong buôn ai lớn lên cũng biết dệt thổ cẩm, vì vậy buôn làng cũng mang cái tên gắn liền với nghề dệt.",
+   "dien_giai": "Báo kể buôn B'nớ (K'ho Cil), nay tổ dân phố B'nớ C, thị trấn Lạc Dương (nay phường Lang Biang – Đà Lạt): phụ nữ ai cũng biết dệt nên buôn mang tên gắn với nghề dệt; 'B'nớ' là tên dụng cụ chính để dệt.",
+   "trang": "Báo Pháp Luật Việt Nam, 4/4/2022, 'Sức sống làng nghề dưới chân núi LangBiang' (Phan Hòa)",
+   "link_trang": "https://baophapluat.vn/suc-song-lang-nghe-duoi-chan-nui-langbiang-post440657.html",
+   "do_chac": "vừa (một bài báo; giải nghĩa tên làng chưa có nguồn thứ hai)"
+  },
+  {
+   "noi": "Buôn B'nớ C — dụng cụ B'nớ",
+   "nam": 2022,
+   "trich_goc": "dụng cụ này được làm từ một miếng gỗ to bản khoảng 10cm, dài 1m, nhọn một đầu",
+   "dien_giai": "'B'nớ' là dụng cụ chính để dệt: miếng gỗ to bản ~10 cm, dài 1 m, nhọn một đầu (khớp với thanh 'pơ nơ' 6×90 cm, vót chéo một đầu, của Võ Tấn Tú 2017).",
+   "trang": "Báo Pháp Luật Việt Nam, 4/4/2022",
+   "link_trang": "https://baophapluat.vn/suc-song-lang-nghe-duoi-chan-nui-langbiang-post440657.html",
+   "do_chac": "chắc (khớp nguồn học thuật)"
+  },
+  {
+   "noi": "Buôn B'nớ C — số hộ giữ nghề",
+   "nam": 2022,
+   "trich_goc": "hiện tổ dân phố này đang có 55 hộ dân vẫn duy trì nghề dệt thổ cẩm thường xuyên.",
+   "dien_giai": "Năm 2022 tổ dân phố B'nớ C có 55 hộ còn dệt thổ cẩm thường xuyên (lời một cán bộ tổ dân phố).",
+   "trang": "Báo Pháp Luật Việt Nam, 4/4/2022",
+   "link_trang": "https://baophapluat.vn/suc-song-lang-nghe-duoi-chan-nui-langbiang-post440657.html",
+   "do_chac": "vừa (một nguồn)"
+  },
+  {
+   "noi": "Buôn B'nớ C — cách ngồi dệt, màu ưa thích, lễ bắt chồng",
+   "nam": 2022,
+   "trich_goc": "Người K’ho Cil ưa chuộng màu nền màu tối, đặc biệt là hai màu xanh và xanh đen.",
+   "dien_giai": "Người dệt ngồi trên đất, hai chân duỗi đạp lên thanh gỗ ngang; khung đơn giản, tháo rời được; ưa nền tối, xanh và xanh đen; thổ cẩm rất quan trọng trong lễ 'bắt chồng'.",
+   "trang": "Báo Pháp Luật Việt Nam, 4/4/2022",
+   "link_trang": "https://baophapluat.vn/suc-song-lang-nghe-duoi-chan-nui-langbiang-post440657.html",
+   "do_chac": "chắc (khớp Võ Tấn Tú 2017)"
+  }
+ ]
+}

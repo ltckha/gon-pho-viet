@@ -7967,6 +7967,75 @@
    "slug_pho": "lang-biang",
    "chuyen_them": [
     {
+     "tieu_de": "Núi mấy đỉnh, đỉnh nào núi lửa",
+     "cau_mo": "Ngó lên Lang Biang, giờ mình quen đếm hai đỉnh. Sách xưa đếm khác, mà còn ghi trên đó có một ngọn núi lửa cũ.",
+     "bai_ke": "Bà con mình ơi, giờ ai cũng nói Lang Biang có hai đỉnh, núi Bà với núi Ông. Mà lật sách xưa ra thì thấy người ta đếm khác.\n\nCuốn niên giám in năm 1901 ghi vùng Đankia nằm dưới chân ba đỉnh núi hợp thành Lang Biang. Một bài báo mấy năm sau cũng tả: đứng trên đồng cỏ Đà Lạt – Đankia, thấy núi Lang Biang dựng ba ngọn rất dễ nhận ra, cao hơn cả vùng gần một ngàn mét. Một bà khách người Anh thì ví: giữa biển đồi cỏ, mấy đỉnh Lang Biang nhô lên như một hòn đảo đá.\n\nTới cuốn sách du lịch in năm 1920 thì lại đếm được năm đỉnh. Sách chỉ đường cho người leo: theo sống núi qua đỉnh thứ nhất, thứ hai, rồi tới đỉnh thứ ba. Sách ghi đỉnh thứ ba thật ra là một cái nón núi lửa đã mòn. Một cuốn sách khác in sáu năm sau cũng gọi nó là nón núi lửa sứt mẻ, và ghi mấy mỏm núi này là đá ba-dan. Còn đỉnh thứ tư, thứ năm thì phủ rừng dày.\n\nCó lẽ đứng dưới nhìn lên thì thấy ba ngọn, còn leo lên sống núi mới đếm ra năm mỏm. Bây giờ mình quen gọi theo hai đỉnh cao nhất. Đỉnh thứ ba trong sách xưa nay ứng với chỗ nào, tụi em chưa thấy tài liệu nói chắc.\n\nSách năm 1920 còn ghi đất đỏ trên cao nguyên là do đá núi lửa mục ra mà thành.\n\nVậy đó bà con. Ngọn núi mang chuyện tình K'Lang – H'Biang, trong mắt người đi đo đạc xưa, còn giữ dấu một ngọn núi lửa cũ.",
+     "nguon": [
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=10",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=19",
+      "docs/research/tu_lieu_xua/lb1_lang_biang_lac_duong_bo_sung.json",
+      "https://archive.org/details/onoffdutyinannam00vassiala",
+      "Bouvard & Millet 1920, tr. PDF 13 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json",
+      "Bouvard & Millet 1920, tr. PDF 54 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json",
+      "Madrolle 1926, tr. PDF 84 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/madrolle_1926_saigon_tourane.json",
+      "Bouvard & Millet 1920, tr. PDF 25 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json",
+      "docs/research/chuyen_pho/lang-biang.json",
+      "docs/research/soat_nam_lech.md"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Niên giám Đông Dương 1901, tr. 1103: Đankia 'placé au pied des trois sommets qui composent le Lang-biang'; La Dépêche coloniale 26/3/1906: núi Lang Biang 'dresse ses trois pitons facilement reconnaissables, qui dominent, de près de 1.000 mètres, la région Dalat-Dang kia'",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=10",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=19",
+        "docs/research/tu_lieu_xua/lb1_lang_biang_lac_duong_bo_sung.json"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Bà Vassal (~1906): 'the elevated peaks of Mount Langbian rose up like a rocky island' giữa biển đồi cỏ (On & Off Duty in Annam 1910, tr. 212)",
+       "nguon": [
+        "https://archive.org/details/onoffdutyinannam00vassiala"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Bouvard & Millet 1920: 'les cinq pics du Lang-Bian' (tr. PDF 13); đường leo: sống núi qua đỉnh 1, 2 tới đỉnh 3 'un véritable cône volcanique en démolition' (tr. PDF 54)",
+       "nguon": [
+        "Bouvard & Millet 1920, tr. PDF 13 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json",
+        "Bouvard & Millet 1920, tr. PDF 54 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Madrolle 1926: đỉnh thứ ba 'cône volcanique écorné'; 'Ces pitons … sont constitués par du basalte'; đỉnh thứ tư, thứ năm phủ rừng dày — nguồn thứ hai cho nón núi lửa",
+       "nguon": [
+        "Madrolle 1926, tr. PDF 84 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/madrolle_1926_saigon_tourane.json",
+        "docs/research/tu_lieu_xua/lb1_lang_biang_lac_duong_bo_sung.json"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Bouvard 1920, tr. PDF 25: đất cao nguyên 'provenant de la décomposition des roches volcaniques est formé d'une argile rouge'",
+       "nguon": [
+        "Bouvard & Millet 1920, tr. PDF 25 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json",
+        "docs/research/tu_lieu_xua/lb1_lang_biang_lac_duong_bo_sung.json"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Hai đỉnh núi Bà, núi Ông nay: chuyện lang-biang.json (núi Bà 2.167 m, núi Ông ~2.124 m). Không nêu độ cao sách xưa (2.200–2.400 m, phóng đại — soat_nam_lech.md lần 4). 'Đứng dưới thấy ba, leo lên đếm năm' và 'đỉnh thứ ba nay là chỗ nào' là suy luận / chưa biết → ghi 'có lẽ', 'chưa thấy tài liệu'",
+       "nguon": [
+        "docs/research/chuyen_pho/lang-biang.json",
+        "docs/research/soat_nam_lech.md"
+       ],
+       "do_chac": "chưa chắc"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    },
+    {
      "tieu_de": "Tên núi thành tên phường",
      "cau_mo": "Lâu nay nhắc núi Lang Biang, người ta hay nói thêm chữ Lạc Dương. Từ giữa năm 2025, tên núi thành tên một phường của Đà Lạt.",
      "bai_ke": "Bà con mình ơi, lâu nay nhắc núi Lang Biang, người ta hay nói thêm hai chữ Lạc Dương, vì vùng chân núi thuộc huyện Lạc Dương, sát bên Đà Lạt. Từ giữa năm 2025, chuyện đó đổi khác một chút.\n\nNgày 1 tháng 7 năm 2025, các xã, phường trong tỉnh Lâm Đồng được sắp xếp lại theo một nghị quyết ký giữa tháng Sáu. Phường 7 của Đà Lạt, thị trấn Lạc Dương và xã Lát của huyện Lạc Dương gộp chung thành một phường mới. Tên phường là Lang Biang – Đà Lạt.\n\nThị trấn Lạc Dương nằm ngay dưới chân núi. Còn cái tên Lát thì bà con nghe quen: tương truyền chàng K'Lang trong chuyện tình Lang Biang là người bộ tộc Lát.\n\nĐà Lạt bây giờ có năm phường, phường nào cũng giữ chữ Đà Lạt ở cuối tên: Xuân Hương, Cam Ly, Lâm Viên, Xuân Trường và Lang Biang. Mấy cái tên phường đánh số quen miệng bao năm, như Phường 1, Phường 7, Phường 10, không còn nữa. Nghe tên phường mới, bà con nhận ra liền tên hồ Xuân Hương, suối Cam Ly, cao nguyên Lâm Viên, và ngọn núi này.\n\nVậy đó bà con. Ngọn núi bao đời đứng ngó về phố. Giờ tên của nó nằm luôn trong địa chỉ nhà của nhiều người Đà Lạt.",
@@ -11755,6 +11824,145 @@
    "loai": "chuyen_xua",
    "chu_de": "người Cơ Ho, Lạch",
    "duong": null
+  },
+  {
+   "id": "lb1_bnor_c_det_tho_cam",
+   "ten_nay": "Tổ dân phố B'Nơr C (buôn B'nớ, chân núi Lang Biang)",
+   "ten_cu": "Buôn B'nớ",
+   "lat": 12.0093154,
+   "lon": 108.4128175,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Ngôi làng mang tên thanh gỗ dệt",
+    "cau_mo": "Mình đang đi ngang B'Nơr C, xóm của bà con Cơ Ho Chil dưới chân Lang Biang. Có bài báo kể tên xóm này dính liền với cái khung dệt.",
+    "bai_ke": "Bà con mình ơi, dưới chân núi Lang Biang có một xóm của bà con Cơ Ho Chil, giờ là tổ dân phố B'Nơr C. Có bài báo kể cái tên ấy dính liền với nghề dệt.\n\nBáo Pháp Luật năm 2022 ghi: B'nớ là tên dụng cụ chính để dệt thổ cẩm, một miếng gỗ to bản chừng mười phân, dài cỡ một mét, nhọn một đầu. Phụ nữ trong buôn lớn lên ai cũng biết dệt, nên buôn mang luôn cái tên gắn với nghề.\n\nMột nhà nghiên cứu Đại học Đà Lạt cũng tả thanh gỗ dẹp ấy trong bộ đồ dệt của người Chil, gọi là pơ nơ. Nó tách hai lớp sợi cho con thoi luồn qua, rồi dập cho sợi ngang ép chặt. Khung dệt chỉ là mấy thanh rời. Người dệt ngồi bệt dưới đất, hai chân đạp lên một ống nứa, một sợi dây choàng qua lưng cho mặt sợi căng.\n\nMàu xưa lấy từ cây lá. Xanh đậm từ lá cây trơm ngâm trong ché. Vàng từ củ nghệ. Đỏ từ hạt một thứ trái rừng. Lúc nhuộm, người ta không cho người lạ, người góa, người có mang con so biết, tin rằng họ biết thì sợi nhuộm xong lại trắng ra. Người Chil ưa nền tối, xanh và xanh đen.\n\nTheo nhà nghiên cứu, cô dâu Chil phải dệt những tấm vải thật đẹp tặng cha mẹ chồng. Năm 2007, huyện dựng một xưởng dệt ngay ở B'Nơr C, mà làm một thời gian thì đóng vì hàng bán không được. Vậy mà tới năm 2022, báo đếm trong xóm vẫn còn năm mươi lăm hộ giữ nghề.\n\nVậy đó bà con. Ở xóm này, tên làng cũng là tên một thanh gỗ trên khung dệt.",
+    "nguon": [
+     "https://baophapluat.vn/suc-song-lang-nghe-duoi-chan-nui-langbiang-post440657.html",
+     "docs/research/tu_lieu_xua/lb1_lang_biang_lac_duong_bo_sung.json",
+     "https://vjol.info.vn/index.php/khxh/article/download/45890/37181#page=6",
+     "https://vjol.info.vn/index.php/khxh/article/download/45890/37181#page=5",
+     "https://vjol.info.vn/index.php/khxh/article/download/45890/37181#page=14",
+     "https://vjol.info.vn/index.php/khxh/article/download/45890/37181#page=12",
+     "https://vjol.info.vn/index.php/khxh/article/download/45890/37181#page=13",
+     "docs/research/tu_lieu_1945_1999/manh_thuong_thien_duong_du_lich_2000.json",
+     "https://www.openstreetmap.org/node/6267254693"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Buôn B'nớ (K'ho Cil), nay tổ dân phố B'nớ C, thị trấn Lạc Dương (nay phường Lang Biang – Đà Lạt): phụ nữ ai lớn lên cũng biết dệt nên buôn mang tên gắn với nghề dệt; 'B'nớ' là dụng cụ chính để dệt, gỗ to bản ~10 cm, dài 1 m, nhọn một đầu [Báo Pháp Luật Việt Nam 4/4/2022]. Giải nghĩa tên làng chỉ một nguồn → bài kể ghi 'có bài báo kể'",
+      "nguon": [
+       "https://baophapluat.vn/suc-song-lang-nghe-duoi-chan-nui-langbiang-post440657.html",
+       "docs/research/tu_lieu_xua/lb1_lang_biang_lac_duong_bo_sung.json"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Thanh 'pơ nơ' gỗ dẹp 6×90 cm, vót chéo một đầu, tách hai tầng sợi cho thoi luồn và ép chặt sợi ngang; khung gồm thanh rời, ống nứa 'dưng pong' đạp chân, dây 'sai pơ sa' choàng qua lưng [Võ Tấn Tú, Tạp chí KHXH 1/2017, tr. 31]; Báo Pháp Luật 2022: khung đơn giản, tháo rời, ngồi trên đất, hai chân đạp thanh gỗ ngang — hai nguồn khớp",
+      "nguon": [
+       "https://vjol.info.vn/index.php/khxh/article/download/45890/37181#page=6",
+       "https://baophapluat.vn/suc-song-lang-nghe-duoi-chan-nui-langbiang-post440657.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Màu tự nhiên: xanh đậm từ lá trơm ngâm ché; vàng từ củ nghệ; đỏ từ hạt trái 'chĭ nho' trong rừng; kiêng người lạ, người góa, người có thai con so biết lúc nhuộm, sợ sợi trắng lại [Võ Tấn Tú 2017, tr. 30–31]. Ưa nền tối xanh, xanh đen [Báo Pháp Luật 2022]",
+      "nguon": [
+       "https://vjol.info.vn/index.php/khxh/article/download/45890/37181#page=5",
+       "https://vjol.info.vn/index.php/khxh/article/download/45890/37181#page=6",
+       "https://baophapluat.vn/suc-song-lang-nghe-duoi-chan-nui-langbiang-post440657.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Cô dâu dệt tấm ui thật đẹp tặng cha mẹ chồng (chú rể về ở nhà vợ) [Võ Tấn Tú 2017, tr. 39, chú thích 7]; Báo Pháp Luật 2022: thổ cẩm rất quan trọng trong lễ 'bắt chồng'",
+      "nguon": [
+       "https://vjol.info.vn/index.php/khxh/article/download/45890/37181#page=14",
+       "https://baophapluat.vn/suc-song-lang-nghe-duoi-chan-nui-langbiang-post440657.html"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Năm 2007 huyện Lạc Dương dựng xưởng dệt ở thôn Bnơr C; chạy một thời gian thì đóng vì không bán được [Võ Tấn Tú 2017, tr. 37–38]",
+      "nguon": [
+       "https://vjol.info.vn/index.php/khxh/article/download/45890/37181#page=12",
+       "https://vjol.info.vn/index.php/khxh/article/download/45890/37181#page=13"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Năm 2022 tổ dân phố B'nớ C có 55 hộ còn dệt thường xuyên [Báo Pháp Luật 2022]. Cuối thập niên 1990 hồ, thác Đà Lạt đã có ki-ốt bán thổ cẩm người Lạch, Cơ Ho (Mạnh Thường 2000 — tu_lieu_1945_1999)",
+      "nguon": [
+       "https://baophapluat.vn/suc-song-lang-nghe-duoi-chan-nui-langbiang-post440657.html",
+       "docs/research/tu_lieu_1945_1999/manh_thuong_thien_duong_du_lich_2000.json"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Toạ độ: nút OpenStreetMap 6267254693 'Nhà Thờ Tin Lành B’Nơr C' (12.0093154, 108.4128175) — điểm có tên B'Nơr C trong xóm; OSM chưa có nút tổ dân phố B'Nơr C (có B'Nơr B, nút 11808666391, cách ~1 km). Không bỏ giá tấm vải",
+      "nguon": [
+       "https://www.openstreetmap.org/node/6267254693"
+      ],
+      "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-04",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "người Cơ Ho, Lạch, Chil",
+   "duong": null,
+   "chuyen_them": [
+    {
+     "tieu_de": "Mấy thửa ruộng bên đường Đankia",
+     "cau_mo": "Đà Lạt nổi tiếng rau, hoa, ít ai nhắc ruộng lúa. Vậy mà xưa trên đường ra Đankia, chừng quãng này, có mấy thửa ruộng lúa của bà con làng bên đường.",
+     "bai_ke": "Bà con mình ơi, Đà Lạt xưa nay nổi tiếng rau, hoa, chớ đâu ai nhắc tới ruộng lúa. Vậy mà trên đường ra Đankia, xưa có mấy thửa ruộng lúa của bà con làng bên đường.\n\nCuối năm 1925, một tờ báo ở Sài Gòn tả Đà Lạt: trong phố không có lấy một thửa ruộng, đồ ăn phần lớn chở từ dưới xuôi lên. Đi chừng mười hai cây số về phía Đankia, ven đường mới có một quãng ngắn ruộng lúa. Báo kể ruộng đó do người hai làng B'Neurr và Bardon làm.\n\nMấy cuốn sách du lịch cùng thời cũng nhắc hai làng tên na ná vậy, dựng trên sườn đồi dọc đường Đà Lạt – Đankia: một làng ở cây số tám, một làng ở cây số mười một. Sách năm 1920 ghi người hai làng này thuộc nhóm Lát, tức người Lạch, và tả quanh mấy mái tranh có những cây cột gỗ chạm, còn nghĩa địa của làng nằm trên đỉnh gò, có cây che bóng.\n\nTrước đó chừng hai chục năm, một bà khách người Anh đi tới làng Đankia cũng phải băng qua một dải đất bằng, có rẫy lúa, rẫy bắp của bà con.\n\nBây giờ dưới chân núi có tổ dân phố B'Nơr, nghe tên rất gần với mấy làng trong sách xưa. Có lẽ là một, nhưng tụi em chưa thấy giấy tờ nào nói chắc. Còn tên Bardon ứng với làng nào thì tụi em chưa biết.\n\nVậy đó bà con. Hồi phố còn phải chở gạo từ dưới xuôi lên, thì mấy thửa ruộng bên đường Đankia đã nuôi bà con làng bên đường.",
+     "nguon": [
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=85",
+      "docs/research/tu_lieu_xua/lb1_lang_biang_lac_duong_bo_sung.json",
+      "Bouvard & Millet 1920, tr. PDF 53 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json",
+      "Madrolle 1926, tr. PDF 84 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/madrolle_1926_saigon_tourane.json",
+      "https://archive.org/details/onoffdutyinannam00vassiala",
+      "https://www.openstreetmap.org/node/11808666391"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "L'Écho annamite 24/12/1925: không có ruộng lúa ở chính Đà Lạt; chừng 12 km về phía Đankia, một quãng ngắn hai bên đường là ruộng lúa của người hai làng B'Neurr và Bardon; đồ ăn chở từ Sài Gòn, Phan Rang, Phan Thiết. Chỉ một nguồn → bài kể ghi 'báo kể'",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=85",
+        "docs/research/tu_lieu_xua/lb1_lang_biang_lac_duong_bo_sung.json"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Hai làng người Lạch (sách: bộ tộc Lát) trên sườn đồi giữa Đà Lạt và Đankia: B'neur dite và B'neur dung, có cột gỗ chạm quanh nhà tranh, nghĩa địa trên đỉnh gò có cây che [Bouvard & Millet 1920, tr. PDF 53]; Madrolle 1926: Beno'r-dit (km 8) và Beno'r-dung (km 11), 'villages Lat établis à flanc de coteau'",
+       "nguon": [
+        "Bouvard & Millet 1920, tr. PDF 53 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json",
+        "Madrolle 1926, tr. PDF 84 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/madrolle_1926_saigon_tourane.json"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Khoảng 1906 bà Vassal tới làng Đankia qua một dải đất bằng trồng lúa rẫy và bắp (On & Off Duty in Annam 1910, tr. 219) — 'chừng hai chục năm trước đó' so với 1925",
+       "nguon": [
+        "https://archive.org/details/onoffdutyinannam00vassiala"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Tổ dân phố B'Nơr (OSM: B'Nơr B nút 11808666391; nhà thờ Tin Lành B'Nơr C nút 6267254693) — tên gần B'neur/Beno'r/B'Neurr; cùng làng hay không: suy đoán, ghi 'có lẽ'. Bardon: chưa biết. Câu cuối 'chở gạo từ dưới xuôi lên' dựa vào câu báo 1925 'presque tous les aliments sont importés'",
+       "nguon": [
+        "https://www.openstreetmap.org/node/11808666391"
+       ],
+       "do_chac": "chưa chắc"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    }
+   ]
   },
   {
    "id": "lo_phan_ung_da_lat",
@@ -18282,7 +18490,60 @@
     "ngay_kiem": "2026-12-03",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ankroet_1943_humazur_29853.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Công trường đập Ankroët: hố móng, cừ ván, nước đọng, đá ngổn ngang, thợ làm việc; nhóm khách mặc đồ trắng đứng xem bên trái.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29853",
+     "tac_gia": "Hesbay",
+     "co": "1203×1280",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ankroet_1943_humazur_29874_1.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "'Ankroët – la grande chute': thác nước trắng đổ qua bậc đá lớn giữa rừng, bụi cây tiền cảnh.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29874",
+     "tac_gia": null,
+     "co": "948×1280",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ankroet_1943_humazur_29874_2.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "'La grande chute', góc thứ hai: thác đổ xuống vũng nước, tảng đá lớn bên phải, rừng thông phía trên.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29874",
+     "tac_gia": null,
+     "co": "1234×1280",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ankroet_1943_humazur_29874_3.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "'La région d'Ankroët': đồi cỏ trọc nhấp nhô, thông rải rác; ba người đi bộ trong cỏ, một người vác bó đồ.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29874",
+     "tac_gia": null,
+     "co": "1280×947",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": null,
    "duong": null,
@@ -18320,6 +18581,71 @@
        "du_kien": "Lâm Viên ← Lơm Biêng; Lơm Biêng là tên theo dòng họ đứng đầu [tr. 83–84; chú thích 3 tr. 86: Langbiang (Lơmbiêng, M'Biêng) là gốc tên Lâm Viên].",
        "nguon": [
         "https://tckh.dlu.edu.vn/index.php/tckhdhdl/article/download/1340/587"
+       ],
+       "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    },
+    {
+     "tieu_de": "Chòi ngắm thác và hai bến đò",
+     "cau_mo": "Mình đang tới chỗ đập Ankroët. Hồi chưa có đập, khách Đà Lạt ra đây để ngắm một con thác giữa rừng.",
+     "bai_ke": "Bà con mình ơi, giờ nhắc Ankroët người ta nghĩ tới con đập, cái hồ. Mà trước khi có đập, ở đây là một con thác, và là chỗ đi chơi của khách Đà Lạt.\n\nCuốn sách du lịch in năm 1920 chỉ đường: thác nằm dưới Đankia chừng năm cây số, theo dòng sông Đồng Nai. Đi xe theo đường Đankia, hoặc theo lối mòn cho gần. Từ Đankia ra thác thì đi bộ hay ngồi xe kéo, sách nói sau này ô tô sẽ chạy tới được.\n\nSách tả con thác cao, nằm giữa một hẻm núi hoang, đá ngổn ngang. Trên bờ trái, phía trên thác, có dựng sẵn một cái chòi để khách đứng ngắm. Muốn xuống tận chân thác thì qua một bến đò, quẹo phải, qua thêm bến đò thứ hai, rồi leo theo một con dốc dựng đứng. Trong mấy bụi rậm quanh hẻm có lan rừng rất đẹp.\n\nSáu năm sau, một cuốn sách khác cũng nhắc cái chòi trên bờ trái, nhắc mấy cây thông rất lớn quanh hẻm núi. Mấy sách du lịch về sau vẫn khoe lan ở đây.\n\nRồi tới lúc làm thủy điện. Năm 1942, báo đăng kế hoạch: con thác sẽ còn giữ lại, mà còn có thêm một cái hồ rộng phía trên đập. Người Đà Lạt sẽ ra đó chèo thuyền, có khi chơi được cả thuyền buồm.\n\nCon thác với cái chòi ngày xưa nay còn hay không, tụi em chưa thấy tài liệu nào nói rõ.\n\nVậy đó bà con. Trước khi thành chỗ làm ra điện, Ankroët là chỗ người ta qua hai bến đò để ngắm một con thác giữa rừng.",
+     "nguon": [
+      "Bouvard & Millet 1920, tr. PDF 51 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json",
+      "Bouvard & Millet 1920, tr. PDF 52 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json",
+      "docs/research/tu_lieu_xua/lb1_lang_biang_lac_duong_bo_sung.json",
+      "Madrolle 1926, tr. PDF 84 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/madrolle_1926_saigon_tourane.json",
+      "Bon 1930, tr. PDF 50 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bon_1930_petit_guide.json",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=114",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Projet_barrage_Krongpha.pdf#page=3",
+      "docs/research/soat_nam_lech.md"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Thác Ankroët trên sông Đồng Nai (Đạ Dâng), 5 km dưới Đankia; đi xe theo đường Đankia (17 km) hoặc lối mòn (13 km); từ Đankia đi bộ hay xe kéo, 'pourra se faire très aisément en auto' [Bouvard & Millet 1920, tr. PDF 51–52]",
+       "nguon": [
+        "Bouvard & Millet 1920, tr. PDF 51 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json",
+        "Bouvard & Millet 1920, tr. PDF 52 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Thác cao giữa hẻm núi hoang; chòi ngắm phía trên, bờ trái; xuống chân thác: qua bến đò thứ nhất, quẹo phải, qua bến đò thứ hai, leo dốc; lan rừng đẹp trong bụi quanh hẻm [Bouvard & Millet 1920, tr. PDF 52]",
+       "nguon": [
+        "Bouvard & Millet 1920, tr. PDF 52 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json",
+        "docs/research/tu_lieu_xua/lb1_lang_biang_lac_duong_bo_sung.json"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Madrolle 1926: thác trong 'gorge sauvage; pins immenses', 'Point de vue du kiosque sur la rive g. et au-dessus de la chute' — khớp chòi bờ trái của sách 1920",
+       "nguon": [
+        "Madrolle 1926, tr. PDF 84 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/madrolle_1926_saigon_tourane.json",
+        "docs/research/tu_lieu_xua/lb1_lang_biang_lac_duong_bo_sung.json"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Lan quanh thác còn được khoe trong Bon 1930 ('de très belles orchidées') và sách hướng dẫn 1933 ('magnifiques orchidées') — chỉ nói 'sách về sau', không nêu năm",
+       "nguon": [
+        "Bon 1930, tr. PDF 50 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bon_1930_petit_guide.json",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=114"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "La Dépêche d'Indochine 10/1942 (kế hoạch): thác Ankroët 'subsisteront', thêm một hồ rộng cho người Đà Lạt chèo thuyền, có thể chơi thuyền buồm. Kể là 'báo đăng kế hoạch'",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Projet_barrage_Krongpha.pdf#page=3"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Độ cao thác lệch (15 m Madrolle 1926 / 18 m Bon 1930) → không nêu số (soat_nam_lech.md lần 5). Thác và chòi nay còn hay không: chưa có nguồn → nói thẳng là chưa biết",
+       "nguon": [
+        "docs/research/soat_nam_lech.md"
        ],
        "do_chac": "vừa"
       }
@@ -20092,7 +20418,129 @@
    ],
    "loai": "chuyen_xua",
    "chu_de": null,
-   "duong": null
+   "duong": null,
+   "chuyen_them": [
+    {
+     "tieu_de": "Sữa, bơ của phố đi ra từ Đankia",
+     "cau_mo": "Mình đang đi về phía Đankia, dưới chân núi Lang Biang. Hồi phố còn nhỏ, sữa với rau của người Âu ở Đà Lạt phần lớn đi ra từ đây.",
+     "bai_ke": "Bà con mình ơi, giờ lên Đà Lạt uống ly sữa tươi là chuyện thường. Mà hồi phố mới lớn, sữa với rau cho người Âu trong phố phần lớn đi ra từ một cái trạm dưới chân núi Lang Biang: trạm Đankia.\n\nCuốn sách du lịch in năm 1920 tả: ở Đankia có một đàn bò, đàn cừu chọn giống tốt, sống khỏe. Rau tươi đủ thứ, sữa, bơ, cả phô mai, chở về Đà Lạt đủ cho khách sạn với người trong phố.\n\nCũng năm đó, quan Toàn quyền ghé trạm. Báo kể ông được coi một đàn hai trăm rưỡi con cừu với năm, sáu trăm con bò. Lúc về, ông mang theo dưa, dâu tây, atisô. Ông còn tính mở rộng trạm để chở rau tươi xuống tận Sài Gòn. Đó mới là dự tính.\n\nKhông phải ai cũng khen. Cũng năm đó, một ông dân biểu viết thư lên báo chê: trạm lẽ ra đã nuôi được cả Đà Lạt lẫn mấy thành phố ven biển phía Nam bằng rau, bơ, phô mai, trứng, thịt, vậy mà còn thiếu tiền.\n\nNăm 1925, một tờ báo ở Sài Gòn ghi: Đà Lạt gần như chưa tự làm ra cái ăn, đồ ăn phần lớn chở từ dưới xuôi lên. Trừ mấy vườn rau nhỏ của vài nhà người Hoa, người Việt, thì chỉ có trạm Đankia lo sữa và rau cho người Âu trong phố.\n\nMấy năm sau, sách du lịch vẫn ghi sữa ở Đà Lạt lấy từ trạm Đankia hoặc trại Cam Ly.\n\nVậy đó bà con. Cái trạm dưới chân núi này từng là cái chạn đồ ăn của khách sạn và mấy nhà người Âu trên phố.",
+     "nguon": [
+      "Bouvard & Millet 1920, tr. PDF 52 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json",
+      "Madrolle 1926, tr. PDF 84 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/madrolle_1926_saigon_tourane.json",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=43",
+      "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=10",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=41",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=85",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=53",
+      "Bon 1930, tr. PDF 37 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bon_1930_petit_guide.json",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=114",
+      "docs/research/tu_lieu_xua/lb1_lang_biang_lac_duong_bo_sung.json"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Năm 1920 Đankia có đàn bò, cừu giống tốt; rau tươi, sữa, bơ, phô mai chở về Đà Lạt đủ cho khách sạn và dân phố [Bouvard & Millet 1920, tr. PDF 52: 'du lait, du beurre et du fromage sont transportés à Dalat']. Madrolle 1926 cũng ghi trạm nuôi bò, cừu",
+       "nguon": [
+        "Bouvard & Millet 1920, tr. PDF 52 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json",
+        "Madrolle 1926, tr. PDF 84 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/madrolle_1926_saigon_tourane.json"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Tháng 6/1920 Toàn quyền Long thăm Đankia: đàn 250 cừu, 500–600 bò; mang về dưa, dâu tây, atisô; tính mở rộng trạm để chở rau tươi xuống Sài Gòn (dự tính) [L'Impartial 28/6/1920]. Saïgon républicain 16/6/1927 đếm 261 cừu (cùng cỡ)",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=43",
+        "https://www.entreprises-coloniales.fr/inde-indochine/O'Neill-Dalat.pdf#page=10"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Thư dân biểu Outrey (L'Impartial 6/4/1920): trạm lẽ ra phải cấp rau, bơ, phô mai, trứng, thịt cho Đà Lạt và các thành phố ven biển phía Nam, cả Sài Gòn; trạm thiếu tiền ('la station végète faute d'argent')",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=41"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "L'Écho annamite 24/12/1925: Đà Lạt gần như không có sản xuất tại chỗ, đồ ăn chở từ Sài Gòn, Phan Rang, Phan Thiết; ngoài vài vườn rau nhỏ của người Hoa, người Việt, chỉ trạm Đankia cấp sữa, rau cho người Âu. L'Éveil économique 12/8/1923 cũng ghi trạm 'cấp rau cho dân Đà Lạt'",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=85",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=53"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Sách du lịch sau đó: sữa ở Đà Lạt lấy từ trạm thành phố ở Đankia hoặc trại Cam Ly (Bon 1930); sách hướng dẫn 1933: trạm Đankia 'ravitaille Dalat en lait'",
+       "nguon": [
+        "Bon 1930, tr. PDF 37 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bon_1930_petit_guide.json",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=114"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Dữ kiện mới ghi tại docs/research/tu_lieu_xua/lb1_lang_biang_lac_duong_bo_sung.json (các mục Trạm nông nghiệp Đankia 1920, 1923, 1925)",
+       "nguon": [
+        "docs/research/tu_lieu_xua/lb1_lang_biang_lac_duong_bo_sung.json"
+       ],
+       "do_chac": "cao"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    },
+    {
+     "tieu_de": "Những người thợ Việt đầu tiên ở Đankia",
+     "cau_mo": "Vùng Đankia trước mặt là chỗ dừng chân đầu tiên của những người thợ Việt lên cao nguyên này, từ trước khi có phố Đà Lạt.",
+     "bai_ke": "Bà con mình ơi, người Việt có mặt trên cao nguyên này từ hồi nào? Một tờ báo ở Sài Gòn cuối năm 1925 trả lời: từ năm 1898. Và chỗ họ dừng chân đầu tiên là vùng Đankia, dưới chân núi Lang Biang.\n\nBáo kể: hồi đó có mấy trăm người Việt, vì miếng cơm manh áo mà dằn lòng đi tới một xứ xa lạ, đã theo đoàn của ông Garnier lên núi làm thợ, làm phu. Họ ở lại vùng Đankia, mở mấy con đường đầu tiên dẫn lên cao nguyên.\n\nMột bài diễn văn đọc ở Đà Lạt mấy chục năm sau cũng nhắc tới thợ ở Đankia năm ấy: đầu tháng Mười Một, ông Garnier đưa năm chục người lên Đankia làm thợ, bắt đầu dọn đất dựng một trung tâm.\n\nĐời sống hồi đó cực lắm. Báo tả trời rét căm, rừng già vắng tanh, thú dữ đi lại, rồi cơn sốt rừng với đủ thứ bệnh.\n\nRồi dự án lập nơi nghỉ dưỡng bị gác lại một hồi. Trong mấy trăm người, chỉ còn vài chục người ở lại. Gần ba chục năm sau, chính những người còn ở đó vẫn hay ngồi kể cho nhà báo nghe những ngày cực khổ đó.\n\nPhải tới khi người ta bắt đầu xây khách sạn Lang Biang Palace và mở đường lớn, người Việt mới kéo lên núi đông trở lại.\n\nVậy đó bà con. Trước khi có phố Đà Lạt, đã có mấy trăm người thợ Việt dừng chân ở vùng đồi cỏ Đankia này, mở đường cho người đi sau.",
+     "nguon": [
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=84",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=10",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=121",
+      "docs/research/tu_lieu_xua/lb1_lang_biang_lac_duong_bo_sung.json"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "L'Écho annamite 24/12/1925: 'Les Annamites ont connu Dalat dès 1898'; mấy trăm người Việt, vì sinh kế, theo phái đoàn chancelier Garnier làm thợ, phu, lính; ở vùng Đankia làm đường lên Lang Biang (bài kể bỏ chữ 'lính' — không kể chuyện quân sự)",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=84"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Diễn văn Toàn quyền Robin 28/6/1935 (La Tribune indochinoise 1/7/1935; L'Avenir du Tonkin 2/7/1935): ngày 1/11/1898 Garnier đưa giám binh Canivey và 50 'gardes indigènes servant d'ouvriers' tới Đankia bắt đầu dựng một trung tâm — nguồn thứ hai cho việc có thợ ở Đankia năm 1898. Bài kể chỉ nói 'năm chục người làm thợ'",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=10",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=121"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Đời sống: rét, rừng già vắng, thú dữ, sốt, nhiều bệnh [L'Écho annamite 1925]. Câu báo nói tiếp nhiều người chết — KHÔNG kể (luật: không kể cái chết)",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=84",
+        "docs/research/tu_lieu_xua/lb1_lang_biang_lac_duong_bo_sung.json"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Khi dự án nơi nghỉ dưỡng bỏ dở, chỉ còn vài chục người Việt ở lại; họ 'nous ont souvent raconté les dures épreuves' [L'Écho annamite 1925]. 'Gác lại' (báo ghi 'une fois abandonné'); khớp diễn văn 1935: sau 1905 'l'enthousiasme se ralentit'",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=84",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=121"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Năm 1916 việc xây Langbian Palace, làm đường, xây nhà mới kéo người Việt lên lại [L'Écho annamite 1925] — bài kể không nêu năm 1916 (giữ tối đa 2 mốc năm)",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=84"
+       ],
+       "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    }
+   ]
   },
   {
    "id": "xua_truong_kien_truc_da_lat",

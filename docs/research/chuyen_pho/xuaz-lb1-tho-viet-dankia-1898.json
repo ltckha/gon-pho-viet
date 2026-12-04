@@ -1,0 +1,56 @@
+{
+ "slug": "xuaz-lb1-tho-viet-dankia-1898",
+ "ten": "Trạm nông nghiệp Đankia",
+ "ten_cu": null,
+ "ten_noi": "Trạm nông nghiệp Đankia",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt thời Pháp",
+ "tieu_de": "Những người thợ Việt đầu tiên ở Đankia",
+ "cau_mo": "Vùng Đankia trước mặt là chỗ dừng chân đầu tiên của những người thợ Việt lên cao nguyên này, từ trước khi có phố Đà Lạt.",
+ "bai_ke": "Bà con mình ơi, người Việt có mặt trên cao nguyên này từ hồi nào? Một tờ báo ở Sài Gòn cuối năm 1925 trả lời: từ năm 1898. Và chỗ họ dừng chân đầu tiên là vùng Đankia, dưới chân núi Lang Biang.\n\nBáo kể: hồi đó có mấy trăm người Việt, vì miếng cơm manh áo mà dằn lòng đi tới một xứ xa lạ, đã theo đoàn của ông Garnier lên núi làm thợ, làm phu. Họ ở lại vùng Đankia, mở mấy con đường đầu tiên dẫn lên cao nguyên.\n\nMột bài diễn văn đọc ở Đà Lạt mấy chục năm sau cũng nhắc tới thợ ở Đankia năm ấy: đầu tháng Mười Một, ông Garnier đưa năm chục người lên Đankia làm thợ, bắt đầu dọn đất dựng một trung tâm.\n\nĐời sống hồi đó cực lắm. Báo tả trời rét căm, rừng già vắng tanh, thú dữ đi lại, rồi cơn sốt rừng với đủ thứ bệnh.\n\nRồi dự án lập nơi nghỉ dưỡng bị gác lại một hồi. Trong mấy trăm người, chỉ còn vài chục người ở lại. Gần ba chục năm sau, chính những người còn ở đó vẫn hay ngồi kể cho nhà báo nghe những ngày cực khổ đó.\n\nPhải tới khi người ta bắt đầu xây khách sạn Lang Biang Palace và mở đường lớn, người Việt mới kéo lên núi đông trở lại.\n\nVậy đó bà con. Trước khi có phố Đà Lạt, đã có mấy trăm người thợ Việt dừng chân ở vùng đồi cỏ Đankia này, mở đường cho người đi sau.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "L'Écho annamite 24/12/1925: 'Les Annamites ont connu Dalat dès 1898'; mấy trăm người Việt, vì sinh kế, theo phái đoàn chancelier Garnier làm thợ, phu, lính; ở vùng Đankia làm đường lên Lang Biang (bài kể bỏ chữ 'lính' — không kể chuyện quân sự)",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=84"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Diễn văn Toàn quyền Robin 28/6/1935 (La Tribune indochinoise 1/7/1935; L'Avenir du Tonkin 2/7/1935): ngày 1/11/1898 Garnier đưa giám binh Canivey và 50 'gardes indigènes servant d'ouvriers' tới Đankia bắt đầu dựng một trung tâm — nguồn thứ hai cho việc có thợ ở Đankia năm 1898. Bài kể chỉ nói 'năm chục người làm thợ'",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=10",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=121"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Đời sống: rét, rừng già vắng, thú dữ, sốt, nhiều bệnh [L'Écho annamite 1925]. Câu báo nói tiếp nhiều người chết — KHÔNG kể (luật: không kể cái chết)",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=84",
+    "docs/research/tu_lieu_xua/lb1_lang_biang_lac_duong_bo_sung.json"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Khi dự án nơi nghỉ dưỡng bỏ dở, chỉ còn vài chục người Việt ở lại; họ 'nous ont souvent raconté les dures épreuves' [L'Écho annamite 1925]. 'Gác lại' (báo ghi 'une fois abandonné'); khớp diễn văn 1935: sau 1905 'l'enthousiasme se ralentit'",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=84",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=121"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Năm 1916 việc xây Langbian Palace, làm đường, xây nhà mới kéo người Việt lên lại [L'Écho annamite 1925] — bài kể không nêu năm 1916 (giữ tối đa 2 mốc năm)",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=84"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 12.0163,
+ "lon": 108.3982,
+ "ngay_kiem": "2026-12-04",
+ "chua_chac": false,
+ "ghi_chu": "Tiền tố 'xuaz-lb1-' (không phải 'lb1-'): tools/build_chuyen_xua.py đọc chuyen_pho theo thứ tự tên tệp; nơi 'Trạm nông nghiệp Đankia' do một tệp xua-* tạo, nên tệp chuyện thêm phải xếp sau mọi tệp xua*, không thì build tạo trùng một nơi mới."
+}

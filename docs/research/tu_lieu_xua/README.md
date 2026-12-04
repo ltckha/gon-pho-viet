@@ -10,7 +10,7 @@ Quy ước:
 - Bỏ các đoạn về quân sự, chính trị, tai nạn (theo yêu cầu).
 - Sách thời thuộc địa gọi người Thượng là "Moï", "savages" — từ miệt thị; diễn giải dùng "người Thượng", "người Lạch, Cơ Ho, Chil…".
 
-## 70 tệp đã đọc (1058 dữ kiện)
+## 71 tệp đã đọc (1085 dữ kiện)
 
 Đợt 03/12/2026 thêm 17 tệp (136 dữ kiện): 14 tập trích báo xưa của entreprises-coloniales.fr (`ec_*`) và 3 bài Persée (`persee_*`). Ở tệp `ec_*`, `trang` ghi "PDF tr. N · <tên báo, ngày gốc>" và có thêm `link_trang` (mở PDF đúng trang).
 
@@ -27,6 +27,8 @@ Quy ước:
 Đợt 04/12/2026 (lần 6) thêm 1 tệp (79 dữ kiện): `bouvard_millet_1920.json` — sách hướng dẫn song ngữ *Dalat, sanatorium de l'Indochine française. La chasse au Lang-Bian* (P. Bouvard & F. Millet, 1920, Gallica), **anh Kha tải PDF bằng trình duyệt** 04/12. Trong PDF không có mã ark nên chưa có link trang; `trang` ghi "tr. in M · PDF tr. N", `nguon_trich` ghi "Bouvard & Millet 1920, tr. PDF N (Gallica, bản anh Kha tải 04/12/2026)". Câu trích so máy với chữ từng trang PDF (giữ lỗi OCR như "Cuhnac", "routé", "dès"). Tệp có thêm `anh_trong_sach` (26 ảnh / bản đồ đáng dùng, kèm số trang PDF — chưa cắt ảnh nào) và `anh_khong_nen_dung`. Bỏ phần săn thú (chỉ giữ dữ kiện nơi chốn), giá, tiền công. Soát lệch: `docs/research/soat_nam_lech.md` mục "Soát lần 4".
 
 Đợt 04/12/2026 (lần 7) thêm 2 tệp (51 dữ kiện) từ **PDF Gallica anh Kha tải** 04/12: `bon_1930_petit_guide.json` (30) — André Bon, *Petit guide illustré de Dalat* (1930); `madrolle_1926_saigon_tourane.json` (21) — Madrolle, *De Saïgon à Tourane… Dalat et le Lang-Biang* (1926, chỉ tuyến 18–20). PDF không có mã ark → `trang` ghi "Gallica, bản anh Kha tải 04/12/2026, tr. PDF N (trang in M)". Cùng đợt có 2 bản đồ (Đà Lạt 1:10.000 năm 1947 có bảng tên đường; bản đồ đường đi chơi 1942) ở `docs/research/ban_do_xua_gallica/` (không đăng). Soát lệch: `docs/research/soat_nam_lech.md` mục "Soát lần 5".
+
+Đợt 04/12/2026 (lần 8, vùng Lang Biang – Lạc Dương, chuyện `lb1-`/`xuaz-lb1-`) thêm 1 tệp (27 dữ kiện): `lb1_lang_biang_lac_duong_bo_sung.json` — nhiều nguồn: báo xưa qua entreprises-coloniales.fr (trạm Đankia cấp sữa, rau 1920–1925; ruộng lúa làng B'Neurr 1925; người Việt ở Đankia từ 1898; ba ngọn Lang Biang 1906; thác Ankroët giữ lại, hồ chèo thuyền — kế hoạch 1942), câu bổ sung Bouvard 1920 / Madrolle 1926 (chòi ngắm thác bờ trái, lan, đá ba-dan, đất đỏ từ đá núi lửa), bài Võ Tấn Tú *Nghề dệt cổ truyền của người Chil ở huyện Lạc Dương* (Tạp chí KHXH 1/2017) và Báo Pháp Luật 4/4/2022 (buôn B'nớ C). Câu trích so máy với bản chữ PDF/HTML tải 04/12. Bỏ cái chết (phu 1898), giá tiền.
 
 | File | Tài liệu | Năm | Bản quyền | Dùng tốt cho |
 |---|---|---|---|---|

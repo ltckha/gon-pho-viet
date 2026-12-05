@@ -1,0 +1,309 @@
+{
+ "tai_lieu": {
+  "ten": "Bổ sung vùng Tà Nung – Thác Voi / Nam Ban – Pongour (đợt tn1): thác Pongour và Gougah trong sách Bouvard 1920, Madrolle 1926, Bon 1930; thác Voi trên sông Cam Ly; bon Tơrnun (Tà Nung); tên thôn và nghề Hà Nội ở Nam Ban",
+  "tac_gia": "Nhiều nguồn: P. Bouvard & F. Millet 1920; C. Madrolle 1926; André Bon 1930 (cả ba: Gallica, PDF anh Kha tải 04/12/2026); Báo Thanh Niên 3/6/2008; Báo Nhân Dân 16/3/2018; Báo Lâm Đồng 30/10/2024, 6/2/2026, 11/9/2026, 25/10/2026; VnExpress 11/6/2026; Báo Công an Nhân dân 11/6/2026; Báo SGGP 13/6/2026; TTXVN (nvsk.vnanet.vn); Wikipedia tiếng Việt (Thác Pongour 74689203, Thác Gougah 75150912, Thác Voi (Nam Ban) 75688029, Sông Cam Ly 75217867, Nam Ban Lâm Hà 75589020, Cam Ly – Đà Lạt 75554362); Địa chí Đà Lạt (qua đoạn trích máy tìm kiếm)",
+  "nam": "1920–2026",
+  "link": "Gallica (bản PDF anh Kha tải, không có mã ark) · https://nhandan.vn/kham-pha-cung-duong-xanh-nam-tay-nguyen-post318864.html · https://baolamdong.vn/thac-voi-ngu-den-bao-gio-464168.html · https://baolamdong.vn/mot-ha-noi-tren-cao-nguyen-lam-dong-471049.html · https://vnexpress.net/thac-gougah-nguy-co-mat-danh-hieu-thang-canh-quoc-gia-do-tac-dong-thuy-dien-5084487.html · https://cand.vn/vi-sao-lam-dong-de-xuat-huy-bo-danh-thang-quoc-gia-thac-gougah-post813623.html · https://thanhnien.vn/chi-cuu-thac-pongour-hy-sinh-thac-gougah-185187076.htm · https://nvsk.vnanet.vn/thanh-lap-vung-kinh-te-moi-ha-noi-tai-lam-dong-4-154922.vna · https://vi.wikipedia.org/w/index.php?title=S%C3%B4ng_Cam_Ly&oldid=75217867",
+  "ban_quyen": "Bouvard 1920, Madrolle 1926, Bon 1930: Gallica, dùng không thương mại, ghi nguồn (chỉ dùng chữ). Báo 2008–2026, Wikipedia (CC BY-SA 4.0), TTXVN: còn bản quyền — chỉ trích ngắn, ghi nguồn.",
+  "ngay_kiem": "2026-12-05",
+  "ghi_chu": "Đợt 'viet-chuyen-noi' vùng Tà Nung – Thác Voi / Nam Ban – Pongour (chuyện tn1-). Câu trích sách so máy với chữ từng trang PDF (pdftotext) trong docs/research/tai_lieu_goc_gallica/; câu trích báo so với bản chữ HTML tải 05/12/2026; Wikipedia so với bản chữ API ngày 05/12 (riêng 'Cam Ly – Đà Lạt' đọc qua bản xem trang vì API Wikipedia báo 429). Không chép lại dữ kiện đã có: Bouvard [31]–[32] (Pongour 12 km + 1 km, mặt nước 2 km, 80–100 m; Gougah – Liên Khương có cột chỉ đường, xe dừng), ec_tram_nghi_mat [88] (Pongour 1933 theo André Bon), glimpses_1938 [13]–[14], visit_vietnam_1961 [6], tvld_cao_nguyen_mien_thuong_1969 [8], bao_xua_nlv/dien_tin_1938 (đoàn giáo viên định đi xe xem thác Pongour, Gougah lễ Phục sinh 1938), oe_truong_thi_lan_huong_2020 [3] (tour Ngoại ô). Bỏ: truyền thuyết có cái chết (nàng Kanai ở Pongour, sơn nữ ở thác Voi), tin đuối nước ở các thác, chuyện dự án đầu tư – tranh chấp, giá vé, giờ mở, tên người còn sống (chủ cơ sở, cán bộ). Địa chí Đà Lạt: cổng lamdong.gov.vn 05/12 trả 404/503, web.archive.org bị chặn — dữ kiện lấy từ đoạn trích máy tìm kiếm để 'chưa chắc'."
+ },
+ "du_kien": [
+  {
+   "noi": "Thác Pongour (lối rẽ)",
+   "nam": "1920",
+   "trich_goc": "se détache, à gauche, la route carrossable conduisant aux chutes de POUNGOUR, les plus hautes de toute la région.",
+   "dien_giai": "Trên đường Di Linh – Đà Lạt, qua cầu sông Đa Nhim (31 km từ Di Linh) chừng 1,5 km thì có đường xe rẽ trái đi thác Pongour (sách viết 'Poungour'), 'cao nhất vùng'. Bổ sung lối rẽ cho dữ kiện [31] của bouvard_millet_1920.json (12 km đường xe + 1 km lối mòn, mặt nước >2 km).",
+   "trang": "tr. in 31 · PDF tr. 35",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 35 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc (Madrolle 1926 cũng ghi 1,5 km sau cầu rồi 12 km)"
+  },
+  {
+   "noi": "Thác Pongour ('Niagara nhỏ')",
+   "nam": "1920",
+   "trich_goc": "l'ampleur de ce petit Niagara est tout à fait impressionnante ; le bruit se répercute à plusieurs kilomètres à la ronde.",
+   "dien_giai": "Mùa nước lớn, sách gọi thác Pongour là 'Niagara nhỏ', tiếng thác vang xa nhiều cây số; vách thác dựng đứng, hai bên vách bao lại như một lòng chảo làm tiếng nước càng dội.",
+   "trang": "tr. in 32 · PDF tr. 36",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 36 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc cho câu sách (tiếng vang xa khớp Madrolle 1926 và Bon 1930)"
+  },
+  {
+   "noi": "Thác Pongour (đường xuống)",
+   "nam": 1926,
+   "trich_goc": "1 k. 5 après le pont, une bonne route descend vers la vallée du Da Do'ng, par la vallée inférieure du Krong Kayon, à travers une belle forêt clairière, et mène (12 k.) aux * chutes de Pungur.",
+   "dien_giai": "Sách 1926 (viết 'Pungur'): 1,5 km sau cầu Đa Nhim có đường tốt đổ xuống thung lũng Đạ Dâng, qua rừng thưa đẹp, 12 km tới thác; dấu * là chỗ sách khuyên nên xem.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 80 (trang in 70)",
+   "do_chac": "chắc (khớp Bouvard 1920)"
+  },
+  {
+   "noi": "Thác Pongour (mặt nước phía trên, chiều cao)",
+   "nam": 1926,
+   "trich_goc": "Là, 1 k. de chemin longe une anse (2 k. sur 400 mèt.) de la rivière avant que le flot ne se précipite bouillant d'une brusque dénivellation de 80 mèt.",
+   "dien_giai": "Tới nơi đi 1 km lối dọc một khúc sông phẳng rộng (dài 2 km, ngang 400 m) rồi nước đổ ào xuống chỗ hụt 80 m. Khúc sông 2 km × 400 m khớp Bouvard 1920; độ cao 80 m khác Bon 1930 (~30 m) và Wikipedia nay (gần 40 m).",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 80 (trang in 70)",
+   "do_chac": "chắc cho câu sách; số 80 m có lẽ là cả độ hụt, không phải vách thác"
+  },
+  {
+   "noi": "Thác Pongour (tiếng thác)",
+   "nam": 1926,
+   "trich_goc": "en provoquant un bruit formidable dont l'écho se répercute au loin.",
+   "dien_giai": "Tiếng thác rất lớn, vang đi xa.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 80 (trang in 70)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Thác Pongour (cách Đà Lạt)",
+   "nam": 1926,
+   "trich_goc": "f. Chutes de Pungur (62 k.), etc.",
+   "dien_giai": "Trong danh sách đi chơi quanh Đà Lạt, thác Pongour cách 62 km (Bon 1930 ghi 52 km, sách 1969 ghi 50 km — mỗi sách tính một đường).",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 84 (trang in 74)",
+   "do_chac": "chắc cho câu sách"
+  },
+  {
+   "noi": "Thác Pongour, Gougah, Liên Khương (đường Blao)",
+   "nam": 1930,
+   "trich_goc": "laissant à gauche les chutes de Pongour dont nous reparlerons tout à l'heure qui sont parmi les plus belles de l'Indochine, puis celles de Gougah et de Liên-Khanh.",
+   "dien_giai": "Đi ô tô từ Di Linh lên, qua sông Đa Nhim thì thác Pongour ở bên trái — sách gọi là một trong những thác đẹp nhất Đông Dương — rồi tới thác Gougah, Liên Khương.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 42",
+   "do_chac": "chắc cho câu sách"
+  },
+  {
+   "noi": "Thác Pongour (lối rẽ, giờ đi)",
+   "nam": 1930,
+   "trich_goc": "on trouve à 46 kilomètres de Dalat, une bifurcation conduisant aux chutes de Pongour (52 km. 2 heures de Dalat)",
+   "dien_giai": "Từ Đà Lạt đi Di Linh, tới cây số 46 có ngã rẽ vào thác Pongour; thác cách Đà Lạt 52 km, đi xe hai giờ.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 50",
+   "do_chac": "chắc cho câu sách"
+  },
+  {
+   "noi": "Thác Pongour (vách 30 m)",
+   "nam": 1930,
+   "trich_goc": "c'est la cascade la plus grandiose de toute la région ; un sentier conduit au pied de la falaise qui a environ trente mètres de hauteur.",
+   "dien_giai": "Sách 1930 gọi Pongour là thác hùng vĩ nhất vùng; có lối mòn xuống chân vách, vách cao chừng 30 m. Báo L'Avenir du Tonkin 22/6/1933 in lại đúng ý này 'theo André Bon' (ec_tram_nghi_mat_da_lat_1917_1954.json [88]) — cùng một tác giả, không tính là nguồn thứ hai.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 50–51",
+   "do_chac": "chắc cho câu sách; con số lệch Bouvard 1920 (80–100 m) và Madrolle 1926 (80 m)"
+  },
+  {
+   "noi": "Thác Pongour (mùa mưa)",
+   "nam": 1930,
+   "trich_goc": "des masses considérables d'eau limoneuse s'écrasent sur les rochers et s'étalent ensuite en un vaste lac paisible.",
+   "dien_giai": "Mùa mưa, nước thác đục phù sa ầm ầm đổ lên đá, tiếng dội xa hơn 3 km, rồi trải ra thành một hồ nước rộng, lặng ở dưới chân.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 51",
+   "do_chac": "chắc cho câu sách"
+  },
+  {
+   "noi": "Thác Pongour (nay)",
+   "nam": 2026,
+   "trich_goc": "Thác đổ từ độ cao gần 40 mét, trải rộng hơn 100 mét, qua hệ thống đá bậc thang 7 tầng.",
+   "dien_giai": "Wikipedia tiếng Việt (bản sửa 74689203, 19/1/2026): thác trên sông Đa Nhim, xã Đức Trọng, cách Đà Lạt chừng 50 km; đổ từ gần 40 m, rộng hơn 100 m, 7 bậc đá; du khách còn gọi thác Bảy Tầng; tên do người Pháp phiên từ tiếng K'Ho; có hội vào rằm tháng Giêng.",
+   "trang": "Wikipedia tiếng Việt 'Thác Pongour', bản sửa 74689203",
+   "link_trang": "https://vi.wikipedia.org/w/index.php?title=Th%C3%A1c_Pongour&oldid=74689203",
+   "do_chac": "vừa (Wikipedia; mô tả của Arian Zwegers trên Flickr cũng ghi 100 m rộng, 40 m cao, bảy bậc)"
+  },
+  {
+   "noi": "Thác Pongour và hồ Đại Ninh",
+   "nam": 2008,
+   "trich_goc": "đề nghị Ban quản lý thủy điện Đại Ninh đầu tư xây dựng một con đập ở đầu thác Pongour để duy trì nguồn nước cho thác vào mùa khô",
+   "dien_giai": "Năm 2008 Cục Di sản văn hóa có ý kiến sẽ đề nghị thủy điện Đại Ninh làm một con đập ở đầu thác Pongour để giữ nước cho thác mùa khô (ý kiến lúc đó, chưa rõ làm chưa).",
+   "trang": "Báo Thanh Niên, 3/6/2008, 'Chỉ cứu thác Pongour, \"hy sinh\" thác Gougah'",
+   "link_trang": "https://thanhnien.vn/chi-cuu-thac-pongour-hy-sinh-thac-gougah-185187076.htm",
+   "do_chac": "vừa (kế hoạch báo đăng, chưa kiểm đã làm)"
+  },
+  {
+   "noi": "Thác Gougah (Lieng Gu-gah)",
+   "nam": 1926,
+   "trich_goc": "134 k. Chute du Lieng Gu-gah. Le Da Nhim, large de 50 mèt., tombe d'une hauteur de 17 mèt. Bac.",
+   "dien_giai": "Ở cây số 134 (tính từ Phan Thiết) có thác Lieng Gu-gah: sông Đa Nhim rộng 50 m đổ xuống cao 17 m; có bến phà ('Bac').",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 80 (trang in 70)",
+   "do_chac": "chắc cho câu sách (Wikipedia nay ghi đổ xuống độ sâu 30 m)"
+  },
+  {
+   "noi": "Thác Gougah (cách Đà Lạt)",
+   "nam": 1930,
+   "trich_goc": "celle plus belle encore de Gougah à 41 km. (1 heure 1/2 de Dalat).",
+   "dien_giai": "Sách 1930 khen thác Gougah còn đẹp hơn thác Liên Khương; cách Đà Lạt 41 km, đi xe một tiếng rưỡi.",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 50",
+   "do_chac": "chắc cho câu sách"
+  },
+  {
+   "noi": "Thác Gougah (tên Ổ Gà — cách giải 1)",
+   "nam": 2026,
+   "trich_goc": "Người bản địa gọi nơi đây là GouGah, còn người Kinh quen gọi là thác Ổ Gà.",
+   "dien_giai": "Báo kể cách giải dân gian: nhìn từ xa dòng thác chia hai nhánh, một nhánh đỏ màu đất ba-dan như lòng đỏ trứng gà, nhánh kia trắng bọt như lòng trắng — nên gọi thác Ổ Gà.",
+   "trang": "Báo Công an Nhân dân (cand.vn), 11/6/2026, 'Vì sao Lâm Đồng đề xuất hủy bỏ danh thắng quốc gia thác GouGah?'",
+   "link_trang": "https://cand.vn/vi-sao-lam-dong-de-xuat-huy-bo-danh-thang-quoc-gia-thac-gougah-post813623.html",
+   "do_chac": "chưa chắc (giải nghĩa dân gian; Wikipedia giải khác)"
+  },
+  {
+   "noi": "Thác Gougah (tên Ổ Gà — cách giải 2)",
+   "nam": 2026,
+   "trich_goc": "Thác Gougah còn có tên gọi là thác Ổ Gà",
+   "dien_giai": "Wikipedia tiếng Việt (bản sửa 75150912) giải khác: dân địa phương đọc 'Ô Ga', hồi đó đường chưa trải nhựa, nhiều ổ gà nên nói đùa thành 'thác ổ gà'; thác sát quốc lộ 20, cách Đà Lạt chừng 37 km, dòng Đa Nhim gặp đứt gãy đổ xuống sâu 30 m.",
+   "trang": "Wikipedia tiếng Việt 'Thác Gougah', bản sửa 75150912",
+   "link_trang": "https://vi.wikipedia.org/w/index.php?title=Th%C3%A1c_Gougah&oldid=75150912",
+   "do_chac": "chưa chắc (Wikipedia không dẫn nguồn cho cách giải tên)"
+  },
+  {
+   "noi": "Thác Gougah (xếp hạng, Đại Ninh tích nước)",
+   "nam": 2026,
+   "trich_goc": "cảnh quan thác đã suy giảm nghiêm trọng từ khi thủy điện Đại Ninh tích nước năm 2008. Phần lớn khu vực thắng cảnh bị ngập",
+   "dien_giai": "Thác cách quốc lộ 20 khoảng 900 m, rộng khoảng 60 m; năm 2000 được xếp hạng danh thắng quốc gia (khoanh vùng hơn 129 ha); từ khi thủy điện Đại Ninh tích nước năm 2008 phần lớn khu thắng cảnh bị ngập, mùa mưa ngập chừng hai phần ba thác, mùa khô cạn.",
+   "trang": "VnExpress, 11/6/2026, 'Thác GouGah nguy cơ mất danh hiệu thắng cảnh quốc gia do tác động thủy điện'",
+   "link_trang": "https://vnexpress.net/thac-gougah-nguy-co-mat-danh-hieu-thang-canh-quoc-gia-do-tac-dong-thuy-dien-5084487.html",
+   "do_chac": "chắc (CAND cùng ngày và Thanh Niên 3/6/2008 cùng nói ngập do hồ Đại Ninh)"
+  },
+  {
+   "noi": "Thác Gougah (2008)",
+   "nam": 2008,
+   "trich_goc": "nước trong hồ dâng cao làm ngập thác vào mùa mưa, mùa khô chỉ là ghềnh có 2 dòng nước nhỏ",
+   "dien_giai": "Năm 2008, Sở VH-TT-DL Lâm Đồng cho biết thủy điện Đại Ninh chắn dòng giữ nước: mùa mưa thác Gougah ngập, mùa khô chỉ còn ghềnh với hai dòng nước nhỏ.",
+   "trang": "Báo Thanh Niên, 3/6/2008",
+   "link_trang": "https://thanhnien.vn/chi-cuu-thac-pongour-hy-sinh-thac-gougah-185187076.htm",
+   "do_chac": "chắc (khớp VnExpress, CAND 2026)"
+  },
+  {
+   "noi": "Thác Voi (Liêng Rơwoa)",
+   "nam": 2026,
+   "trich_goc": "Thác Voi hay có tên là thác Liêng Rơwoa, thuộc xã Nam Ban Lâm Hà, Lâm Đồng, nằm trên dòng sông Cam Ly.",
+   "dien_giai": "Wikipedia tiếng Việt (bản sửa 75688029, 2/11/2026): thác Voi (Liêng Rơwoa) trên sông Cam Ly, cách Đà Lạt chừng 25 km, rộng khoảng 40 m, cao hơn 30 m; bên thác có tảng đá như chú voi con nên gọi thác Voi; năm 2001 công nhận di tích – thắng cảnh quốc gia.",
+   "trang": "Wikipedia tiếng Việt 'Thác Voi (Nam Ban)', bản sửa 75688029",
+   "link_trang": "https://vi.wikipedia.org/w/index.php?title=Th%C3%A1c_Voi_(Nam_Ban)&oldid=75688029",
+   "do_chac": "vừa (Wikipedia; Báo Lâm Đồng 11/9/2026 khớp: Cam Ly, 2001)"
+  },
+  {
+   "noi": "Thác Voi (dòng Cam Ly, bậc đá, đá hình voi)",
+   "nam": 2026,
+   "trich_goc": "Dòng nước từ thượng nguồn Cam Ly đổ xuống từ độ cao khoảng 35 m, tạo thành vạt nước trắng xóa trải rộng giữa màu xanh.",
+   "dien_giai": "Thác cách Đà Lạt 30 km về tây nam; nước Cam Ly đổ từ khoảng 35 m; muốn xuống chân thác phải đi hơn 150 bậc đá theo triền núi; dưới thấp có những khối đá lớn phủ rêu nằm giữa dòng 'như đàn voi đang phủ phục tắm mát'.",
+   "trang": "Báo Lâm Đồng, 11/9/2026, 'Thác Voi \"ngủ\" đến bao giờ?'",
+   "link_trang": "https://baolamdong.vn/thac-voi-ngu-den-bao-gio-464168.html",
+   "do_chac": "chắc (khớp Wikipedia về dòng Cam Ly; độ cao 35 m vs 'hơn 30 m')"
+  },
+  {
+   "noi": "Thác Voi (tên K'Ho)",
+   "nam": 2026,
+   "trich_goc": "Người K’ho gọi thác là Liêng Rơwoa Jơi Biêng, gắn với hình ảnh những con voi phủ phục hóa đá",
+   "dien_giai": "Người K'Ho gọi thác là Liêng Rơwoa Jơi Biêng; chuyện kể gắn tên thác với đàn voi phủ phục hóa đá nghe tiếng hát của một sơn nữ (truyền thuyết; Wikipedia kể cùng ý). Bỏ phần chuyện có cái chết và chiến trận.",
+   "trang": "Báo Lâm Đồng, 11/9/2026",
+   "link_trang": "https://baolamdong.vn/thac-voi-ngu-den-bao-gio-464168.html",
+   "do_chac": "chắc cho việc báo và Wikipedia cùng kể (truyền thuyết, không phải sử)"
+  },
+  {
+   "noi": "Thác Voi (xếp hạng; đóng cửa)",
+   "nam": 2026,
+   "trich_goc": "năm 2001, thác Voi được Bộ Văn hóa - Thông tin (nay là Bộ Văn hóa, Thể thao và Du lịch) công nhận là di tích danh lam thắng cảnh cấp quốc gia.",
+   "dien_giai": "Năm 2001 thác Voi được công nhận danh thắng quốc gia. Báo cùng bài: từ năm 2021 thác đóng cửa hoàn toàn, khách chỉ đứng xa nhìn (dự án đầu tư bị thu hồi). Tình trạng có thể đổi — không đưa vào lời kể.",
+   "trang": "Báo Lâm Đồng, 11/9/2026",
+   "link_trang": "https://baolamdong.vn/thac-voi-ngu-den-bao-gio-464168.html",
+   "do_chac": "chắc (khớp Wikipedia)"
+  },
+  {
+   "noi": "Sông Cam Ly (từ Đà Lạt xuống thác Voi)",
+   "nam": 2026,
+   "trich_goc": "Trên dòng Cam Ly có những thắng cảnh nổi tiếng của vùng đất Đà Lạt như: hồ Than Thở, hồ Xuân Hương, thác Cam Ly và thác Voi.",
+   "dien_giai": "Wikipedia tiếng Việt 'Sông Cam Ly' (bản sửa 75217867): sông bắt nguồn ở phường Lâm Viên – Đà Lạt, chảy qua trung tâm Đà Lạt cũ, tới phường Cam Ly – Đà Lạt thì đổi hướng nam, hợp lưu sông Đa Dâng phía nam xã Đinh Văn Lâm Hà; trên dòng có hồ Than Thở, hồ Xuân Hương, thác Cam Ly, thác Voi. OpenStreetMap (quan hệ 18762693 'Suối Cam Ly') vẽ con suối chảy qua Tà Nung và ngay chỗ nút thác Voi (2706917665).",
+   "trang": "Wikipedia tiếng Việt 'Sông Cam Ly', bản sửa 75217867",
+   "link_trang": "https://vi.wikipedia.org/w/index.php?title=S%C3%B4ng_Cam_Ly&oldid=75217867",
+   "do_chac": "chắc (Wikipedia + dữ liệu OpenStreetMap + Báo Lâm Đồng 2026 'thượng nguồn Cam Ly' + Nhân Dân 2018 'dòng Cam Ly … vắt ngang … Nam Ban')"
+  },
+  {
+   "noi": "Tà Nung (bon Tơrnun)",
+   "nam": 2018,
+   "trich_goc": "Tà Nung thuở sơ khai là vùng đất của người Cơ Ho Srê, có tên là bon Tơrnun, một công xã có tính huyết thống cao với một dòng họ duy nhất là Da Cát.",
+   "dien_giai": "Thuở đầu Tà Nung là đất của người Cơ Ho Srê, tên bon Tơrnun, một làng chỉ một dòng họ Da Cát; về sau nhiều dòng họ Cơ Ho Lạch, Cơ Ho Chil tới lập nghiệp. Xã cách trung tâm Đà Lạt chừng 15 km về tây nam, lòng chảo giữa đồi núi.",
+   "trang": "Báo Nhân Dân, 16/3/2018, 'Khám phá cung đường xanh nam Tây Nguyên'",
+   "link_trang": "https://nhandan.vn/kham-pha-cung-duong-xanh-nam-tay-nguyen-post318864.html",
+   "do_chac": "vừa (một bài báo; câu gần như trùng câu Địa chí Đà Lạt — xem dữ kiện sau, có lẽ báo chép từ sách)"
+  },
+  {
+   "noi": "Tà Nung (Tơrnun — Teurnoun, theo Địa chí Đà Lạt)",
+   "nam": 2008,
+   "trich_goc": "Tà Nung thuở sơ khai là vùng đất của người Srê, có tên là òn Tơrnun (Teurnoun) - một công xã có tính huyết thống cao với một dòng họ duy nhất là Dacat (Đạ Chát).",
+   "dien_giai": "Địa chí Đà Lạt (sách của tỉnh, bản trên cổng lamdong.gov.vn): tên xưa Tơrnun, chữ Pháp/Latin 'Teurnoun', dòng họ Dacat (Đạ Chát); về sau có người Chil từ Đam Rông, Lạc Dương, người Lạch từ vùng Măng Lin (1978–1979), người Kinh từ những năm 1980.",
+   "trang": "Địa chí Đà Lạt, Phần 2, chương 2 (C2-2) — chỉ đọc được qua đoạn trích của máy tìm kiếm 05/12/2026",
+   "link_trang": "https://lamdong.gov.vn/sites/book/diachidalat/Phan2/C2-2.htm",
+   "do_chac": "chưa chắc — trang gốc 05/12 báo 404/503 (cổng tỉnh đổi), web.archive.org bị chặn; câu trích chép từ đoạn trích máy tìm kiếm, chưa so với trang gốc. Năm 2008 là năm in sách (ước), chưa kiểm"
+  },
+  {
+   "noi": "Tà Nung (nghề, thác)",
+   "nam": 2018,
+   "trich_goc": "những nhịp chiêng, những làng nghề dệt thổ cẩm, làm rượu cần, đan chiếu Ndung, gùi và những giàn bầu hồ lô lạ lẫm.",
+   "dien_giai": "Vùng đất có thác Cửa Thần (Liang Pông Yang), thác Vọng (Liang Pe Kbít); có chiêng, dệt thổ cẩm, làm rượu cần, đan chiếu Ndung, gùi, giàn bầu hồ lô.",
+   "trang": "Báo Nhân Dân, 16/3/2018",
+   "link_trang": "https://nhandan.vn/kham-pha-cung-duong-xanh-nam-tay-nguyen-post318864.html",
+   "do_chac": "vừa (một bài báo)"
+  },
+  {
+   "noi": "Xã Tà Nung (lập xã 1979 → tổ dân phố 2026)",
+   "nam": 1979,
+   "trich_goc": "Thành lập xã Tà Nung tại vùng kinh tế mới của thành phố Đà Lạt.",
+   "dien_giai": "Quyết định 116-CP ngày 14/3/1979 lập xã Tà Nung thuộc Đà Lạt. Từ 16/6/2025 (Nghị quyết 1671/NQ-UBTVQH15) xã Tà Nung cùng phường 5, phường 6 thành phường Cam Ly – Đà Lạt; ngày 25/6/2026 HĐND phường gộp các tổ Tà Nung 1–6 thành hai tổ dân phố Nam Tà Nung và Bắc Tà Nung.",
+   "trang": "Wikipedia tiếng Việt 'Cam Ly – Đà Lạt', bản sửa 75554362 (15/9/2026)",
+   "link_trang": "https://vi.wikipedia.org/w/index.php?title=Cam_Ly_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75554362",
+   "do_chac": "vừa — soát 05/12/2026: thực chất 1 nguồn (Wikipedia); Địa chí Đà Lạt chỉ thấy qua đoạn trích máy tìm kiếm, văn bản 116-CP không mở được (thuvienphapluat 403)"
+  },
+  {
+   "noi": "Lâm Hà (tên ghép), người Hà Nội lên Nam Ban",
+   "nam": 1987,
+   "trich_goc": "lập nên Lâm Hà (ghép của Lâm Đồng và Hà Nội) vào ngày 28/10/1987.",
+   "dien_giai": "TTXVN: từ 1976 tới 1987 vùng quê mới Lâm Hà đón hơn 5.100 hộ, 23.665 người Hà Nội và vùng Kinh Bắc vào lập nghiệp; huyện Lâm Hà lập ngày 28/10/1987, tên ghép Lâm Đồng + Hà Nội.",
+   "trang": "TTXVN — Ngày này năm xưa, '28/10/1976 Thành lập Vùng kinh tế mới Hà Nội tại Lâm Đồng'",
+   "link_trang": "https://nvsk.vnanet.vn/thanh-lap-vung-kinh-te-moi-ha-noi-tai-lam-dong-4-154922.vna",
+   "do_chac": "chắc (Wikipedia 'Nam Ban Lâm Hà' cũng giải tên Lâm Hà như vậy)"
+  },
+  {
+   "noi": "Nam Ban (tên thôn theo Hà Nội)",
+   "nam": 2026,
+   "trich_goc": "Thăng Long, Ba Đình, Đống Đa, Từ Liêm, Gia Lâm, Hoàn Kiếm, Đông Anh… Những địa danh gắn với Thủ đô được người dân mang theo",
+   "dien_giai": "Báo kể dấu ấn Hà Nội ở Nam Ban Lâm Hà hiện trong tên làng, tên xóm: Thăng Long, Ba Đình, Đống Đa, Từ Liêm, Gia Lâm, Hoàn Kiếm, Đông Anh…; người Hà Nội mang theo nghề đan lát, trồng dâu nuôi tằm, ươm tơ dệt lụa, cả phở, bánh cuốn, bún chả.",
+   "trang": "Báo Lâm Đồng, 25/10/2026, 'Một Hà Nội trên cao nguyên Lâm Đồng'",
+   "link_trang": "https://baolamdong.vn/mot-ha-noi-tren-cao-nguyen-lam-dong-471049.html",
+   "do_chac": "chắc (danh sách thôn trên Wikipedia và tên trên OpenStreetMap khớp)"
+  },
+  {
+   "noi": "Nam Ban (danh sách thôn sau 6/2026)",
+   "nam": 2026,
+   "trich_goc": "Xã Nam Ban Lâm Hà có 17 thôn: Ba Đình, Chi Lăng, Cill Cus, Đông Anh, Đông Thanh, Gia Lâm, Hai Bà Trưng, Hùng Vương, Long Biên, Mê Linh, Phù Đổng, Quang Trung, Tầm Xá, Thăng Long, Thanh Trì, Thực Nghiệm, Từ Liêm.",
+   "dien_giai": "Sau khi HĐND xã sắp xếp thôn tháng 6/2026, xã Nam Ban Lâm Hà có 17 thôn, nhiều thôn mang tên quận, huyện, làng của Hà Nội (Ba Đình, Đông Anh, Gia Lâm, Long Biên, Mê Linh, Phù Đổng, Tầm Xá, Thăng Long, Thanh Trì, Từ Liêm). Wikipedia cũng ghi tên Nam Ban 'được cho rằng' là đi về hướng nam có cây hoa ban (một nguồn, không dùng). OpenStreetMap có nút 'Ba Đình' (place=quarter) ngay cạnh thác Voi.",
+   "trang": "Wikipedia tiếng Việt 'Nam Ban Lâm Hà', bản sửa 75589020 (26/9/2026)",
+   "link_trang": "https://vi.wikipedia.org/w/index.php?title=Nam_Ban_L%C3%A2m_H%C3%A0&oldid=75589020",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Nam Ban (nghề dâu tằm mang từ Hà Nội)",
+   "nam": 2024,
+   "trich_goc": "những đoàn người di dân đến từ các vùng Hà Đông, Tầm Xá, Đông Anh, Gia Lâm của Thủ đô Hà Nội mang theo nghề truyền thống ngàn năm trồng dâu, nuôi tằm, kéo tơ",
+   "dien_giai": "Người từ Hà Đông, Tầm Xá, Đông Anh, Gia Lâm mang nghề trồng dâu, nuôi tằm, kéo tơ vào Nam Ban, Lâm Hà; nghề lan rộng tới nay.",
+   "trang": "Báo Lâm Đồng, 30/10/2024, 'Khơi sáng những miền quê đáng sống (Bài 4)'",
+   "link_trang": "https://baolamdong.vn/khoi-sang-nhung-mien-que-dang-song-bai-4-272851.html",
+   "do_chac": "chắc (Báo Lâm Đồng 2026, SGGP 2026 cùng ý)"
+  },
+  {
+   "noi": "Nam Ban (làng nghề dâu tằm)",
+   "nam": 2026,
+   "trich_goc": "Năm 2015, UBND tỉnh Lâm Đồng công nhận 2 làng nghề dâu tằm tơ tiêu biểu, gồm Làng nghề dâu tằm tơ Hùng Vương Đông Anh 3",
+   "dien_giai": "Năm 2015 tỉnh công nhận hai làng nghề dâu tằm tơ Hùng Vương Đông Anh 3 và Đông Anh 5 – Nam Ban; năm 2026 xã có hơn 685 ha dâu.",
+   "trang": "Báo Sài Gòn Giải Phóng, 13/6/2026, 'Khám phá nghề trồng dâu, ươm tơ vùng đất Nam Ban Lâm Hà'",
+   "link_trang": "https://www.sggp.org.vn/kham-pha-nghe-trong-dau-uom-to-vung-dat-nam-ban-lam-ha-post857216.html",
+   "do_chac": "vừa (một nguồn cho năm 2015)"
+  },
+  {
+   "noi": "Nam Ban (quan họ, tên đất tên làng)",
+   "nam": 2018,
+   "trich_goc": "Họ mang vào đây cả tên đất, tên làng cùng truyền thống văn hóa.",
+   "dien_giai": "Phó Chủ tịch UBND thị trấn Nam Ban (lời kể trên báo): vùng đất mới tập trung đông người vùng Kinh Bắc, mang theo tên đất, tên làng; ngày hội lớn hát quan họ không thể thiếu. Báo cũng tả dòng Cam Ly vắt ngang vùng Nam Ban.",
+   "trang": "Báo Nhân Dân, 16/3/2018",
+   "link_trang": "https://nhandan.vn/kham-pha-cung-duong-xanh-nam-tay-nguyen-post318864.html",
+   "do_chac": "vừa (lời một người, báo thuật lại)"
+  },
+  {
+   "noi": "Nam Ban (làng cót Từ Liêm 2)",
+   "nam": 2026,
+   "trich_goc": "từ năm 1988, bà con vùng đất Hà Nam vào Nam Ban sinh sống, mang theo nghề đan cót quê hương.",
+   "dien_giai": "Thôn Từ Liêm 2: người Hà Nam vào từ 1988 mang nghề đan cót (tấm tre thưng vách), về sau đan nong, né cho nhà nuôi tằm; nguyên liệu là lồ ô mua từ Đam Rông.",
+   "trang": "Báo Lâm Đồng, 6/2/2026, 'Làng nghề cót Từ Liêm làm du lịch'",
+   "link_trang": "https://baolamdong.vn/lang-nghe-cot-tu-liem-lam-du-lich-422881.html",
+   "do_chac": "vừa (lời một người, báo thuật lại)"
+  }
+ ]
+}

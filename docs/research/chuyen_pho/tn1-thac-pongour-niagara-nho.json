@@ -1,0 +1,60 @@
+{
+ "slug": "tn1-thac-pongour-niagara-nho",
+ "ten": "Thác Pongour",
+ "ten_cu": "Chutes de Pongour (sách Pháp viết Poungour, Pungur)",
+ "ten_noi": "Thác Pongour",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt thời Pháp",
+ "tieu_de": "Niagara nhỏ, mỗi sách một chiều cao",
+ "cau_mo": "Sắp tới thác Pongour rồi bà con. Hồi xưa, sách du lịch của người Pháp gọi con thác này là Niagara nhỏ.",
+ "bai_ke": "Bà con mình ơi, thác Pongour nằm trên sông Đa Nhim, xa Đà Lạt chừng năm chục cây số. Hồi người Pháp làm sách du lịch về Đà Lạt, con thác này đã có tên trong đó.\n\nCuốn sách in năm 1920 gọi đây là thác cao nhất vùng. Sách tả phía trên thác, khúc sông nằm phẳng như một cái hồ, dài hơn hai cây số, ngang chừng bốn trăm mét. Tới mép đá dựng đứng, nước đổ ào xuống. Mùa nước lớn, sách gọi nó là Niagara nhỏ, tiếng thác vang xa mấy cây số.\n\nSáu năm sau, một cuốn sách hướng dẫn khác cũng tả đúng khúc sông dài hai cây số, rộng bốn trăm mét đó, cũng nói tiếng thác dội đi xa.\n\nCó điều, chiều cao thì mỗi sách một con số. Sách 1920 ghi mép thác cao tám chục tới một trăm mét. Cuốn sau ghi nước hụt xuống tám chục mét. Tới năm 1930, cuốn sách nhỏ của ông André Bon lại ghi vách thác chỉ chừng ba chục mét, có lối mòn xuống tận chân. Còn trang Wikipedia tiếng Việt thì ghi thác đổ từ gần bốn chục mét, rộng hơn trăm mét, qua bảy bậc đá. Vì sao lệch nhiều vậy, tụi em chưa thấy tài liệu nào giải thích.\n\nSách năm 1930 còn tả cảnh mùa mưa. Nước đục phù sa ầm ầm đổ lên đá, tiếng dội xa hơn ba cây số, rồi trải ra thành một cái hồ rộng, lặng ở dưới chân thác.\n\nVậy đó bà con. Con thác thì vẫn đó, chỉ có người viết sách mỗi người ghi một kiểu. Xuống tới chân thác, bà con thử tự ước xem nó cao chừng nào.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Thác Pongour trên sông Đa Nhim, cách Đà Lạt chừng 50 km [Wikipedia tiếng Việt 'Thác Pongour' bản sửa 74689203; Cao nguyên miền Thượng 1969: 50 km]",
+   "nguon": [
+    "https://vi.wikipedia.org/w/index.php?title=Th%C3%A1c_Pongour&oldid=74689203",
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220 (Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng, 1969) — docs/research/tu_lieu_xua/tvld_cao_nguyen_mien_thuong_1969.json"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Sách 1920: thác Pongour 'les plus hautes de toute la région'; khúc sông (bief) phía trên dài hơn 2 km, rộng ít nhất 400 m; ngưỡng thác dựng đứng 80–100 m; 'ce petit Niagara', tiếng vang 'à plusieurs kilomètres' [Bouvard & Millet 1920, PDF 35–36]",
+   "nguon": [
+    "Bouvard & Millet 1920, tr. PDF 35 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json",
+    "Bouvard & Millet 1920, tr. PDF 36 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json",
+    "docs/research/tu_lieu_xua/tn1_ta_nung_nam_ban.json"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Sáu năm sau (Madrolle 1926): 1 km lối dọc 'une anse (2 k. sur 400 mèt.)', nước đổ 'd'une brusque dénivellation de 80 mèt.', tiếng 'se répercute au loin' — khớp khúc sông 2 km × 400 m và tiếng vang của sách 1920",
+   "nguon": [
+    "Madrolle 1926, tr. PDF 80 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/madrolle_1926_saigon_tourane.json",
+    "docs/research/tu_lieu_xua/tn1_ta_nung_nam_ban.json"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Năm 1930 André Bon: 'la cascade la plus grandiose de toute la région', lối mòn xuống chân vách 'environ trente mètres'; mùa mưa nước đục phù sa đổ lên đá, tiếng dội hơn 3 km, trải ra 'un vaste lac paisible' [Bon 1930, PDF 50–51]. Báo L'Avenir du Tonkin 22/6/1933 in lại theo Bon (cùng tác giả, không tính là nguồn thứ hai)",
+   "nguon": [
+    "André Bon 1930, Petit guide illustré de Dalat, tr. PDF 50 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bon_1930_petit_guide.json",
+    "André Bon 1930, Petit guide illustré de Dalat, tr. PDF 51 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bon_1930_petit_guide.json",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=114"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Nay: thác đổ từ gần 40 m, rộng hơn 100 m, 7 bậc đá [Wikipedia tiếng Việt 'Thác Pongour' bản sửa 74689203, 19/1/2026; mô tả ảnh Flickr của Arian Zwegers ghi cùng số 100 m × 40 m, bảy bậc]. Độ cao các nguồn lệch nhau (80–100 / 80 / ~30 / gần 40 m) → kể cả bốn, không chọn số nào",
+   "nguon": [
+    "https://vi.wikipedia.org/w/index.php?title=Th%C3%A1c_Pongour&oldid=74689203",
+    "https://www.flickr.com/photos/67769030@N07/6226122698/"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.6874998,
+ "lon": 108.2654399,
+ "ngay_kiem": "2026-12-05",
+ "chua_chac": false,
+ "ghi_chu": "Nơi mới. Toạ độ: nút OpenStreetMap 11964064649 'Thác Pongour' (waterway=waterfall), tra Nominatim 05/12/2026. Thuộc xã Tân Hội (OSM) — ngoài Đà Lạt, chừng 50 km. Bỏ truyền thuyết nàng Kanai (có cái chết) và tin đuối nước ở thác. Soát 05/12/2026: bỏ chữ 'bây giờ' (Wikipedia đổi theo bản sửa, câu dễ lỗi thời); bốn con số chiều cao đã so đúng trang: Bouvard 1920 PDF 36 '80 à 100m', Madrolle 1926 PDF 80 '80 mèt.', Bon 1930 PDF 51 'environ trente mètres', Wikipedia 74689203 'gần 40 mét'; 'Niagara nhỏ' chỉ có ở Bouvard 1920 PDF 36 ('ce petit Niagara')."
+}

@@ -1,0 +1,51 @@
+{
+ "slug": "tn1-thac-voi-dong-cam-ly",
+ "ten": "Thác Voi (Liêng Rơwoa)",
+ "ten_cu": "Liêng Rơwoa Jơi Biêng",
+ "ten_noi": "Thác Voi (Liêng Rơwoa)",
+ "loai": "chuyen_nay",
+ "chu_de": "Tên đất, truyền thuyết",
+ "tieu_de": "Cùng một dòng nước với hồ Xuân Hương",
+ "cau_mo": "Mình đang tới thác Voi. Nước đổ xuống đây là nước con suối Cam Ly, chính con suối chảy ngang Đà Lạt.",
+ "bai_ke": "Bà con mình ơi, ở Đà Lạt ai cũng biết suối Cam Ly, hồ Xuân Hương, thác Cam Ly. Mà dòng nước đó còn chảy tiếp xuống tận thác Voi ở Nam Ban.\n\nWikipedia tiếng Việt kể sông Cam Ly bắt nguồn từ vùng đồi phường Lâm Viên – Đà Lạt, chảy qua trung tâm Đà Lạt cũ, tới phường Cam Ly – Đà Lạt thì quẹo về hướng nam. Trên dòng sông có hồ Than Thở, hồ Xuân Hương, thác Cam Ly, rồi tới thác Voi. Bản đồ OpenStreetMap cũng vẽ suối Cam Ly chạy qua Tà Nung, xuống ngay chỗ thác Voi. Báo Lâm Đồng thì tả nước thác là nước từ thượng nguồn Cam Ly đổ xuống.\n\nTới đây, con suối đổ xuống từ độ cao hơn ba chục mét, Báo Lâm Đồng ghi chừng ba mươi lăm mét. Thác rộng chừng bốn chục mét. Muốn xuống chân thác phải đi hơn trăm rưỡi bậc đá theo triền núi. Dưới thấp có mấy khối đá lớn phủ rêu nằm giữa dòng, báo tả như đàn voi đang phủ phục tắm mát.\n\nNgười Cơ Ho gọi thác là Liêng Rơwoa Jơi Biêng. Chuyện kể rằng có một đàn voi phủ phục nghe một cô gái hát, rồi hóa đá bên dòng nước. Đó là truyền thuyết, Báo Lâm Đồng và Wikipedia cùng kể.\n\nNăm 2001, thác Voi được công nhận là danh lam thắng cảnh cấp quốc gia.\n\nVậy đó bà con. Nước hồ Xuân Hương chảy ra, đi một quãng xa qua Tà Nung, rồi đổ thành thác Voi ở đây.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Sông (suối) Cam Ly bắt nguồn ở phường Lâm Viên – Đà Lạt, qua trung tâm Đà Lạt cũ, tới phường Cam Ly – Đà Lạt đổi hướng nam, hợp lưu Đa Dâng; trên dòng có hồ Than Thở, hồ Xuân Hương, thác Cam Ly, thác Voi [Wikipedia tiếng Việt 'Sông Cam Ly' bản sửa 75217867]; OpenStreetMap: quan hệ 'Suối Cam Ly' 18762693 qua Tà Nung và ngay nút thác Voi 2706917665 (kiểm 05/12/2026)",
+   "nguon": [
+    "https://vi.wikipedia.org/w/index.php?title=S%C3%B4ng_Cam_Ly&oldid=75217867",
+    "https://www.openstreetmap.org/relation/18762693",
+    "docs/research/tu_lieu_xua/tn1_ta_nung_nam_ban.json"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Thác Voi (Liêng Rơwoa) nằm trên dòng sông Cam Ly, xã Nam Ban Lâm Hà; rộng khoảng 40 m, cao hơn 30 m [Wikipedia 'Thác Voi (Nam Ban)' bản sửa 75688029]; Báo Lâm Đồng 11/9/2026: nước 'từ thượng nguồn Cam Ly' đổ từ khoảng 35 m; hơn 150 bậc đá; khối đá phủ rêu 'như đàn voi đang phủ phục tắm mát'",
+   "nguon": [
+    "https://vi.wikipedia.org/w/index.php?title=Th%C3%A1c_Voi_(Nam_Ban)&oldid=75688029",
+    "https://baolamdong.vn/thac-voi-ngu-den-bao-gio-464168.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Người K'Ho gọi thác là Liêng Rơwoa Jơi Biêng, gắn với hình ảnh đàn voi phủ phục hóa đá nghe tiếng hát của sơn nữ [Báo Lâm Đồng 11/9/2026; Wikipedia kể cùng truyền thuyết]. Kể như truyền thuyết, bỏ đoạn chàng trai ra trận và cô gái kiệt sức (chiến tranh, cái chết)",
+   "nguon": [
+    "https://baolamdong.vn/thac-voi-ngu-den-bao-gio-464168.html",
+    "https://vi.wikipedia.org/w/index.php?title=Th%C3%A1c_Voi_(Nam_Ban)&oldid=75688029"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Năm 2001 thác Voi được Bộ Văn hóa – Thông tin công nhận di tích danh lam thắng cảnh cấp quốc gia [Báo Lâm Đồng 11/9/2026; Wikipedia]",
+   "nguon": [
+    "https://baolamdong.vn/thac-voi-ngu-den-bao-gio-464168.html",
+    "https://vi.wikipedia.org/w/index.php?title=Th%C3%A1c_Voi_(Nam_Ban)&oldid=75688029"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.8235094,
+ "lon": 108.3349037,
+ "ngay_kiem": "2026-12-05",
+ "chua_chac": false,
+ "ghi_chu": "Nơi mới. Toạ độ: nút OpenStreetMap 2706917665 'Thác Voi' (alt_name Thác Liêng Rơwoa), xã Nam Ban Lâm Hà. Báo Lâm Đồng 11/9/2026: từ năm 2021 thác đóng cửa hoàn toàn, khách chỉ đứng xa nhìn — tình trạng có thể đổi nên không đưa vào lời kể; phiên chính cân nhắc ghi ở thẻ. Chùa Linh Ẩn ngay cạnh thác: chưa viết chuyện (nguồn chỉ có trang du lịch; người lập chùa còn sống). Soát 05/12/2026: ý 'cùng dòng nước với hồ Xuân Hương' không phải suy luận riêng — Wikipedia 'Sông Cam Ly' (75217867) ghi rõ hồ Xuân Hương và thác Voi cùng trên dòng Cam Ly; quan hệ OSM 18762693 đo lại: đi qua nút thác Voi (0 m), cách hồ Xuân Hương ~0,2 km, cách điểm Tà Nung ~1 km; Báo Lâm Đồng 11/9/2026 'thượng nguồn Cam Ly'. Giữ nguyên."
+}

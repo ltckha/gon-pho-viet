@@ -1,0 +1,69 @@
+{
+ "slug": "tn1-thac-gougah-ben-duong-cai",
+ "ten": "Thác Gougah",
+ "ten_cu": "Lieng Gou-Gah / Lieng Gu-gah (thác Ổ Gà)",
+ "ten_noi": "Thác Gougah",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt thời Pháp",
+ "tieu_de": "Chỗ xe dừng ngắm thác, nay dưới mặt hồ",
+ "cau_mo": "Gần tới khúc thác Gougah rồi bà con. Hồi xưa, xe lên Đà Lạt chạy ngang đây có chỗ dừng cho khách xuống ngắm thác.",
+ "bai_ke": "Bà con mình ơi, thác Gougah nằm trên sông Đa Nhim, gần quốc lộ 20, cách Đà Lạt chừng bốn chục cây số. Hồi xưa, xe lên Đà Lạt chạy ngang là có chỗ dừng ngắm thác.\n\nSách du lịch năm 1920 kể trên đường Di Linh lên Đà Lạt có thác Gougah và thác Liên Khương. Ở đó có cột chỉ đường, có chỗ dừng xe ô tô cho khách xuống ngắm hai cảnh đẹp này. Vài năm sau, một cuốn sách hướng dẫn khác ghi sông Đa Nhim ở đây rộng năm chục mét, đổ xuống cao mười bảy mét, có bến đò qua sông. Ít năm nữa, cuốn sách nhỏ về Đà Lạt khen Gougah còn đẹp hơn thác Liên Khương, đi xe từ Đà Lạt chừng một tiếng rưỡi. Sách du lịch tiếng Anh sau đó cũng ghi thác ở ngay sát đường.\n\nNgười Kinh quen gọi là thác Ổ Gà. Mà vì sao có tên đó thì mỗi nguồn giải một kiểu. Báo Công an Nhân dân kể nhìn từ xa thác chia hai nhánh, một nhánh đỏ màu đất như lòng đỏ trứng gà, nhánh kia trắng bọt như lòng trắng. Wikipedia tiếng Việt lại kể hồi đường chưa trải nhựa, nhiều ổ gà, người ta nói đùa riết thành tên.\n\nRồi tới năm 2008, hồ thủy điện Đại Ninh bắt đầu tích nước. Báo kể từ đó phần lớn khu thắng cảnh bị ngập. Mùa mưa, nước hồ dâng lên che chừng hai phần ba con thác. Mùa khô thì thác lại thiếu nước, cỏ với bèo phủ kín lòng thác.\n\nVậy đó bà con. Con thác xưa xe chạy ngang là dừng lại ngắm, giờ phần lớn đã nằm dưới nước hồ Đại Ninh.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Thác trên sông Đa Nhim, gần quốc lộ 20 (Wikipedia: 'sát quốc lộ 20', cách Đà Lạt chừng 37 km; VnExpress 2026: cách QL20 khoảng 900 m — lệch nên viết 'gần'); Bon 1930: 41 km; Glimpses 1938: cây số 38 → 'chừng bốn chục cây số'",
+   "nguon": [
+    "https://vi.wikipedia.org/w/index.php?title=Th%C3%A1c_Gougah&oldid=75150912",
+    "https://vnexpress.net/thac-gougah-nguy-co-mat-danh-hieu-thang-canh-quoc-gia-do-tac-dong-thuy-dien-5084487.html",
+    "André Bon 1930, Petit guide illustré de Dalat, tr. PDF 50 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bon_1930_petit_guide.json",
+    "https://archive.org/details/ldpd_6345193_000 (Glimpses of a great tourist country, 1938, tr. 38) — docs/research/tu_lieu_xua/glimpses_1938.json"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Năm 1920: trên đường Di Linh – Đà Lạt có thác Lien Gou-Gah và Lien Khan; 'un poteau indicateur et un arrêt de l'auto permettent d'admirer ces deux sites merveilleux' [Bouvard & Millet 1920, PDF 38]",
+   "nguon": [
+    "Bouvard & Millet 1920, tr. PDF 38 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Vài năm sau (Madrolle 1926): 'Chute du Lieng Gu-gah. Le Da Nhim, large de 50 mèt., tombe d'une hauteur de 17 mèt. Bac.' ('Bac' = bến phà/đò ngang) [PDF 80]",
+   "nguon": [
+    "Madrolle 1926, tr. PDF 80 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/madrolle_1926_saigon_tourane.json",
+    "docs/research/tu_lieu_xua/tn1_ta_nung_nam_ban.json"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Ít năm nữa (Bon 1930): 'celle plus belle encore de Gougah à 41 km. (1 heure 1/2 de Dalat)' — đẹp hơn thác Liên Khương [PDF 50]; Glimpses 1938: 'Seeing the Gougah waterfalls close to the road' [tr. 38]",
+   "nguon": [
+    "André Bon 1930, Petit guide illustré de Dalat, tr. PDF 50 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bon_1930_petit_guide.json",
+    "https://archive.org/details/ldpd_6345193_000 (Glimpses of a great tourist country, 1938, tr. 38) — docs/research/tu_lieu_xua/glimpses_1938.json",
+    "docs/research/tu_lieu_xua/tn1_ta_nung_nam_ban.json"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Tên Ổ Gà: CAND 11/6/2026 — người Kinh quen gọi thác Ổ Gà, giải theo dân gian: hai nhánh đỏ/trắng như lòng đỏ, lòng trắng trứng gà; Wikipedia tiếng Việt (bản sửa 75150912) — đường nhiều ổ gà, nói đùa thành tên. Hai cách giải khác nhau → kể cả hai, ghi rõ ai nói",
+   "nguon": [
+    "https://cand.vn/vi-sao-lam-dong-de-xuat-huy-bo-danh-thang-quoc-gia-thac-gougah-post813623.html",
+    "https://vi.wikipedia.org/w/index.php?title=Th%C3%A1c_Gougah&oldid=75150912"
+   ],
+   "do_chac": "chưa chắc"
+  },
+  {
+   "du_kien": "Thủy điện Đại Ninh tích nước năm 2008; phần lớn khu thắng cảnh bị ngập; mùa mưa ngập khoảng 2/3 thác; mùa khô thiếu nước, cỏ dại và bèo phủ lòng thác [VnExpress 11/6/2026; CAND 11/6/2026]; Thanh Niên 3/6/2008: hồ Đại Ninh chắn dòng, mùa mưa ngập thác, mùa khô chỉ còn ghềnh hai dòng nước nhỏ",
+   "nguon": [
+    "https://vnexpress.net/thac-gougah-nguy-co-mat-danh-hieu-thang-canh-quoc-gia-do-tac-dong-thuy-dien-5084487.html",
+    "https://cand.vn/vi-sao-lam-dong-de-xuat-huy-bo-danh-thang-quoc-gia-thac-gougah-post813623.html",
+    "https://thanhnien.vn/chi-cuu-thac-pongour-hy-sinh-thac-gougah-185187076.htm"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.6846768,
+ "lon": 108.3493778,
+ "ngay_kiem": "2026-12-05",
+ "chua_chac": false,
+ "ghi_chu": "Nơi mới. Toạ độ: nút OpenStreetMap 11808257401 'Thác Gougah' (waterway=waterfall), tra Nominatim 05/12/2026 (xã Đức Trọng). Hai mốc năm: 1920, 2008. Không nhắc xếp hạng 2000 và việc tỉnh đề nghị huỷ xếp hạng (2026, đang thẩm định) để giữ một ý. Bỏ tên người chụp ảnh còn sống."
+}

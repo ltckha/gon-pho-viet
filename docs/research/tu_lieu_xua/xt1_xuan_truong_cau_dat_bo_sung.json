@@ -1,0 +1,220 @@
+{
+ "tai_lieu": {
+  "ten": "Bổ sung vùng Xuân Trường – Cầu Đất (đợt xt1): làng thợ chè Entrerays / Cầu Đất, đồi chè và xưởng chè (báo 1938, 1941; khảo cứu Teulières 1961), Le Bosquet (Tram-Bo) trên tuyến răng cưa (báo 1928), khu Đa Thọ (dụ 1941), rừng thông dốc Arbre-Broyé (Madrolle 1926), tổ dân phố phường Xuân Trường – Đà Lạt (Wikipedia 2026)",
+  "tac_gia": "Nhiều nguồn: La Dépêche d'Indochine 21/11/1928 và 8/10/1938; L'Écho annamite 18/6/1941 + La Dépêche d'Indochine 19/6/1941 (Arip); Bulletin administratif de l'Annam 5/3/1941; Roger Teulières, 'Le thé au Sud Viet-Nam', Les Cahiers d'Outre-Mer 14 (54), 1961, tr. 182–209 (DOI 10.3406/caoum.1961.2204) — đọc qua bản in lại trong tập trích entreprises-coloniales.fr; C. Madrolle 1926; Wikipedia tiếng Việt 'Xuân Trường – Đà Lạt' bản sửa 75563413",
+  "nam": "1926–2026",
+  "link": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf · https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf · https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf · https://doi.org/10.3406/caoum.1961.2204 · https://vi.wikipedia.org/w/index.php?title=Xu%C3%A2n_Tr%C6%B0%E1%BB%9Dng_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75563413",
+  "ban_quyen": "Báo 1928–1941, công báo 1941: hết bản quyền (tập trích entreprises-coloniales.fr: chỉ trích ngắn, không lấy ảnh). Teulières 1961 (Cahiers d'Outre-Mer, Persée): còn bản quyền — trích ngắn, ghi nguồn. Madrolle 1926: Gallica, dùng không thương mại, ghi nguồn. Wikipedia: CC BY-SA 4.0.",
+  "ngay_kiem": "2026-12-05",
+  "ghi_chu": "Đợt 'viet-chuyen-noi' vùng Xuân Trường – Cầu Đất (chuyện xt1-/xuaz-xt1-). Câu trích so máy với bản chữ từng trang PDF tải 05/12 (Plant._indoch._the.pdf bản sửa 22/6/2026; Ch._fer_Langbiang.pdf; Domaine_des_Belles-Vues-Dalat.pdf), Madrolle so với tai_lieu_goc_gallica/*.txt, Wikipedia so với bản chữ API ngày 05/12. Persée (bản gốc Teulières) hôm 05/12 báo 'momentanément indisponible' — chưa đối chiếu trang gốc, số trang in [204]–[207] lấy theo dấu trang trong bản in lại. Không chép lại dữ kiện đã có ở ec_che_arbre_broye_cau_dat_1927_1961.json, ec_duong_sat_langbiang_1904_1938.json, ec_tram_nghi_mat_da_lat_1898_1916.json (đường mòn 30 km 1914, khúc cua Entre-rays 1916), bouvard_millet_1920.json. Bỏ: giá tiền (gạo 0$09, may áo, hớt tóc), cựu binh người Hoa (quân sự), chiến sự 1945–1954, 'Thé des Plateaux Moïs' (tên thương hiệu có chữ miệt thị). Lỗi phát hiện ở tệp cũ: (1) ec_che_arbre_broye_cau_dat_1927_1961.json dữ kiện 1934 ghi 'xưởng lắp thêm máy Bolinders 150 mã lực' — báo (PDF tr. 10) nói máy này lắp ở xưởng Pleiku, không phải Arbre-Broyé; (2) bao_xua_nlv/trang_an_1936.json ghi 'Trambo (Trạm Hành)' — báo 1928 cho thấy Tram-Bo là Le Bosquet, cách Đà Lạt chưa tới 15 km, không phải Trạm Hành; (3) bao_xua_nlv/trang_an_1937.json ghi 'Le Bosquet (Trại Mát)' — chưa có nguồn, chưa chắc."
+ },
+ "du_kien": [
+  {
+   "noi": "Làng Cầu Đất (làng thợ sở chè Entrerays)",
+   "nam": 1938,
+   "trich_goc": "Les denrées de première nécessité : riz, nuoc-mâm, étoffe, couverture, poissons secs, sel, pétrole, etc., sont fournis aux coolies et employés à un prix excessivement bas.",
+   "dien_giai": "Tháng 10/1938 đoàn Cercle annamite de Dalat thăm đồn điền: cửa hàng của sở (économat) bán cho phu và nhân viên gạo, nước mắm, vải, chăn, cá khô, muối, dầu hỏa với giá rất rẻ; thợ may, thợ hớt tóc do đồn điền trả công. Bổ sung cho dữ kiện 1938 ở ec_che_arbre_broye_cau_dat_1927_1961.json (không chép giá tiền).",
+   "trang": "PDF tr. 17 · La Dépêche d'Indochine, 8/10/1938",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=17",
+   "do_chac": "chắc (báo đương thời; bài viết giọng ca ngợi chủ đồn điền)"
+  },
+  {
+   "noi": "Đồi chè Cầu Đất (hái chè)",
+   "nam": 1938,
+   "trich_goc": "Des centaines et des centaines de femmes d'une agilité remarquable remplissent de bourgeons tout verts leurs hottes suspendues au dos.",
+   "dien_giai": "Năm 1938 trên đồi chè hàng trăm phụ nữ hái búp chè non, bỏ vào gùi đeo sau lưng.",
+   "trang": "PDF tr. 18 · La Dépêche d'Indochine, 8/10/1938",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=18",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Xưởng chè Cầu Đất (Arbre-Broyé)",
+   "nam": 1938,
+   "trich_goc": "De la salle de flétrissage jusqu'à la salle d'expédition, partout, de l'ordre, de la discipline, du goût, de l'activité.",
+   "dien_giai": "Năm 1938 khách được dẫn xem xưởng chè từ phòng làm héo (flétrissage) tới phòng đóng gửi hàng; trong xưởng có dây curoa, quạt, sàng (courroies, ventilateurs, tamis).",
+   "trang": "PDF tr. 18 · La Dépêche d'Indochine, 8/10/1938",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=18",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Xưởng chè Cầu Đất (Arbre-Broyé)",
+   "nam": 1941,
+   "trich_goc": "La capacité de production de l'usine est de 250 tonnes par an, chiffre atteint en 1938.",
+   "dien_giai": "Năm 1941 xưởng chè Arbre-Broyé làm được 250 tấn chè một năm, mức ấy đã đạt năm 1938; năm 1941 thời tiết xấu nên ước chỉ 150 tấn.",
+   "trang": "PDF tr. 22 · L'Écho annamite 18/6/1941; La Dépêche d'Indochine 19/6/1941 (Arip)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=22",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Làng Cầu Đất (Entrerays)",
+   "nam": 1941,
+   "trich_goc": "Cette main-d'œuvre entièrement annamite et venue des diverses provinces de l'Annam a créé l'agglomération d'Entrerays où le climat lui a permis de s'installer à demeure.",
+   "dien_giai": "Năm 1941 đồn điền dùng 1.500 người, toàn người Việt từ các tỉnh Trung Kỳ lên; chính họ lập nên khu dân cư Entrerays, ở lại luôn vì hợp khí hậu. (Câu trích mới cho ý đã tóm ở dữ kiện 1941 của ec_che_arbre_broye_cau_dat_1927_1961.json.)",
+   "trang": "PDF tr. 22 · L'Écho annamite 18/6/1941; La Dépêche d'Indochine 19/6/1941 (Arip)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=22",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Làng Cầu Đất",
+   "nam": 1961,
+   "trich_goc": "Cette population habite le village voisin de Câu-Dât ou se pressent le long de la route de Dalat à Nha-Trang des cabanes en planches couvertes de chaume ou de tôle.",
+   "dien_giai": "Khoảng 1960 thợ đồn điền ở làng Cầu Đất kế bên: nhà ván lợp tranh hoặc tôn san sát dọc đường Đà Lạt – Nha Trang; có nhà thờ Công giáo, nhà thờ Tin Lành, chùa, thánh thất Cao Đài; giữa làng là một chợ nhỏ đông vui bán đồ bếp, đồ ăn; quanh nhà có chuối, phượng, hoa giấy, giàn su su. ('ou' = 'où', lỗi gốc.)",
+   "trang": "PDF tr. 38 · Teulières, \"Le thé au Sud Viet-Nam\", Cahiers d'outre-mer 1961, tr. 205 (in lại trong tập trích)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=38",
+   "do_chac": "chắc (khảo cứu địa lý đương thời)"
+  },
+  {
+   "noi": "Làng Cầu Đất (vườn rau)",
+   "nam": 1961,
+   "trich_goc": "Sur les terrasses soigneusement entretenues poussent des choux communs et des choux-fleurs, des carottes et des poireaux du Japon, des navets et des salades",
+   "dien_giai": "Khoảng 1960 trên các bậc thang quanh làng Cầu Đất người ta trồng bắp cải, súp lơ, cà rốt, tỏi tây Nhật, củ cải, xà lách, hàng lối thẳng tắp.",
+   "trang": "PDF tr. 38 · Teulières, \"Le thé au Sud Viet-Nam\", Cahiers d'outre-mer 1961, tr. 205",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=38",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Làng Cầu Đất (quê người thợ)",
+   "nam": 1961,
+   "trich_goc": "Elle se compose principalement de Vietnamiens venus des districts côtiers surpeuplés de Quang-Nam et Quang-Ngai entre Tourane et Qui-Nhon.",
+   "dien_giai": "Khoảng 1960 đồn điền có gần 600 người làm, phần lớn người Việt từ các huyện ven biển đông dân của Quảng Nam, Quảng Ngãi; thêm một số người Hoa (bài kể bỏ đoạn 'cựu lính' — quân sự).",
+   "trang": "PDF tr. 38 · Teulières, \"Le thé au Sud Viet-Nam\", Cahiers d'outre-mer 1961, tr. 205",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=38",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Làng Cầu Đất (trạm xá, trường)",
+   "nam": 1961,
+   "trich_goc": "Une infirmerie avec 20 lits, une installation pour secours d'urgence, une maternité et une école primaire sont à la charge de la société.",
+   "dien_giai": "Khoảng 1960 công ty chè lo một trạm xá 20 giường, chỗ cấp cứu, nhà hộ sinh và một trường tiểu học cho làng thợ; phát gạo cho thợ công nhật, trả phụ cấp gia đình cho thợ thường trực.",
+   "trang": "PDF tr. 38 · Teulières, \"Le thé au Sud Viet-Nam\", Cahiers d'outre-mer 1961, tr. 205",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=38",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đồi chè Cầu Đất (cách trồng)",
+   "nam": 1961,
+   "trich_goc": "Les théiers ont été plantés en suivant les courbes de niveau à intervalle de 0,90 m sur des lignes distantes de 1,50 m.",
+   "dien_giai": "Chè Cầu Đất trồng theo đường đồng mức, cây cách cây 0,9 m, hàng cách hàng 1,5 m; đồi nhiều giống: lai, Đức Phổ (đốt tím, giống vùng Đà Nẵng), Assam, Trung du, shan.",
+   "trang": "PDF tr. 38 · Teulières, \"Le thé au Sud Viet-Nam\", Cahiers d'outre-mer 1961, tr. 204–205",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=38",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đồi chè Cầu Đất (mùa tỉa)",
+   "nam": 1961,
+   "trich_goc": "Chaque opérateur porte deux de ces instruments, qu'il doit affûter fréquemment avec de la poudre de brique.",
+   "dien_giai": "Tỉa chè từ giữa tháng 11 tới cuối tháng 1, mỗi năm tỉa một phần ba đồi; tỉa từ dưới lên bằng dao phát (serpe), mỗi người mang hai con dao, mài thường xuyên bằng bột gạch. Đội chăm thường trực 250 người.",
+   "trang": "PDF tr. 38 · Teulières, \"Le thé au Sud Viet-Nam\", Cahiers d'outre-mer 1961, tr. 204",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=38",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đồi chè Cầu Đất (hái chè)",
+   "nam": 1961,
+   "trich_goc": "C'est une cueillette fine du type 1+2 (bourgeon et deux feuilles) en vue de l'exportation en Angleterre principalement",
+   "dien_giai": "Khoảng 1960 cần 350 người hái, trả theo khoán; mùa mưa mỗi cây hái một lần mỗi tuần, mùa khô hai tuần một lần; hái 'một tôm hai lá' để bán chủ yếu sang Anh; thử kéo cắt Nhật Bản thấy không lợi. Lá tươi cả đồi: 900 tấn (1958), 1.271 tấn (1959), 1.000 tấn (1960), theo lượng mưa.",
+   "trang": "PDF tr. 39 · Teulières, \"Le thé au Sud Viet-Nam\", Cahiers d'outre-mer 1961, tr. 205",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=39",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đồi chè Cầu Đất (cây che bóng)",
+   "nam": 1961,
+   "trich_goc": "Des Erythrina aux feuilles larges, à la végétation rapide mais aux branches facilement brisées par les vents, malheureuse- [206] ment fréquents et violents en ce lieu, servent d'arbres d'ombrage.",
+   "dien_giai": "Cây che bóng trên đồi chè là cây vông (Erythrina) lá to, lớn nhanh nhưng cành dễ gãy vì gió ở đây mạnh và hay có; trồng cách nhau 5 m, nhiều cây bị gió lốc bẻ ngọn, người ta tính nhổ bớt một nửa. ('[206]' là số trang gốc chen giữa chữ trong bản in lại.)",
+   "trang": "PDF tr. 39 · Teulières, \"Le thé au Sud Viet-Nam\", Cahiers d'outre-mer 1961, tr. 205–206",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=39",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đồi chè Cầu Đất (sâu bệnh, lan)",
+   "nam": 1961,
+   "trich_goc": "de nombreux champignons s'en prennent aux rameaux que parasitent aussi quantité d'orchidées qu'il faut arracher.",
+   "dien_giai": "Tháng 8–10 có bệnh phồng lá (cloque), chữa chủ yếu bằng hái dày hơn; nấm hại cành, và nhiều cây lan bám trên cành chè phải gỡ bỏ. Bệnh phồng lá cũng được báo cáo công ty 1937 nhắc cho mùa mưa 1934–1935.",
+   "trang": "PDF tr. 39 · Teulières, \"Le thé au Sud Viet-Nam\", Cahiers d'outre-mer 1961, tr. 206",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=39",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Xưởng chè Cầu Đất",
+   "nam": 1961,
+   "trich_goc": "L'usine qui emploie une quarantaine d'ouvriers est un haut bâtiment rectangulaire, réplique exacte d'une autre installation que possède la société à Pleiku. On ne prépare que du thé noir.",
+   "dien_giai": "Khoảng 1960 xưởng chè có chừng 40 thợ, là một toà nhà chữ nhật cao, giống y xưởng của công ty ở Pleiku; chỉ làm chè đen; chè chở về Sài Gòn xuống tàu.",
+   "trang": "PDF tr. 39 · Teulières, \"Le thé au Sud Viet-Nam\", Cahiers d'outre-mer 1961, tr. 206",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=39",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Xưởng chè Cầu Đất (làm héo)",
+   "nam": 1961,
+   "trich_goc": "Dans le local de flétrissage qui comporte trois étages, les toiles distantes de 15 cm reçoivent 1 kg de feuilles au mètre carré.",
+   "dien_giai": "Phòng làm héo ba tầng, tấm vải căng cách nhau 15 cm, mỗi mét vuông rải 1 kg lá; hai quạt hút đẩy gió ấm (lò đốt dầu) qua; mùa khô làm héo 12 tiếng, mùa mưa lâu hơn.",
+   "trang": "PDF tr. 39 · Teulières, \"Le thé au Sud Viet-Nam\", Cahiers d'outre-mer 1961, tr. 206",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=39",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Xưởng chè Cầu Đất (vò, lên men, sấy)",
+   "nam": 1961,
+   "trich_goc": "Des goulottes acheminent les feuilles flétries dans six rouleurs recevant chacun 180 kg de récolte.",
+   "dien_giai": "Máng dẫn lá héo xuống sáu máy vò, mỗi máy 180 kg; vò tới năm lượt, mỗi lượt 30 phút – 1 giờ 30; lên men 3–4 tiếng (trời khô thì tưới nước nóng xuống nền gạch cho nhanh); sấy trên sáu tầng khay sắt bằng gió 200°F (khoảng 93°C) trong 20–30 phút. Báo CAND 2016 kể xưởng còn 6 máy vò Marshalls — có lẽ cùng sáu máy này, chưa có giấy tờ nói chắc.",
+   "trang": "PDF tr. 39 · Teulières, \"Le thé au Sud Viet-Nam\", Cahiers d'outre-mer 1961, tr. 206",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=39",
+   "do_chac": "chắc (số máy 1961); nối với 2016 là suy ra"
+  },
+  {
+   "noi": "Xưởng chè Cầu Đất (phân loại, đóng thùng)",
+   "nam": 1961,
+   "trich_goc": "Fait curieux, la clientèle européenne ne recherche pas le meilleur thé mais exige les grades les moins fins (croyant par là se montrer difficile).",
+   "dien_giai": "Chè chia bảy hạng (F.O.P., O.P., B.O.P., B.P., B.T., F., D.), riêng B.O.P. chiếm một nửa; cất trong thùng lót kẽm, đóng hòm lót giấy nhôm khoảng 50 kg; mẫu gửi đi Luân Đôn và phòng thí nghiệm Sài Gòn. Lạ là khách châu Âu không đòi chè ngon nhất mà đòi hạng kém mịn hơn. Chè Arbre-Broyé nổi tiếng thơm.",
+   "trang": "PDF tr. 40 · Teulières, \"Le thé au Sud Viet-Nam\", Cahiers d'outre-mer 1961, tr. 207",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=40",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Le Bosquet (Tram-Bo) — ga trên tuyến răng cưa",
+   "nam": 1928,
+   "trich_goc": "Le 15 décembre, c'est la 4e section des travaux, celle qui permettra l'acheminement du rail jusqu'au Bosquet (Tram-Bo), qui sera mise en adjudication.",
+   "dien_giai": "Báo 1928 cho biết Le Bosquet còn gọi Tram-Bo; đoạn Arbre-Broyé – Bosquet dài 12,5 km, có ba hầm (một hầm 620 m). Báo 6/1929: xong đoạn này thì tàu chỉ còn cách Đà Lạt 'à 15 km à peine' — chừng 15 km (PDF tr. 34). Vậy 'Trambo' (Madrolle 1926, ga cây số 76) và 'Trambo' trong Tràng An 1936 là Le Bosquet, gần Đà Lạt — KHÔNG phải Trạm Hành như dien_giai ở bao_xua_nlv/trang_an_1936.json đang ghi. Chỗ Le Bosquet nay ở đâu: có lẽ ga Đa Thọ (km 72) — Wikipedia tiếng Anh bảng ga '72 Da Tho … aka Le Bosquet' (oldid 1360679255), Cao nguyên miền Thượng 1969 'Bosquet (km 72)'; không phải Trại Mát (km 77). (Soát 05/12/2026.)",
+   "trang": "PDF tr. 33 · La Dépêche d'Indochine, 21/11/1928",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=33",
+   "do_chac": "chắc (báo đương thời) — vị trí nay chưa chắc"
+  },
+  {
+   "noi": "Rừng thông trên dốc Arbre-Broyé (đường Dran – Đà Lạt)",
+   "nam": 1926,
+   "trich_goc": "un certain nombre de sujets atteignent 70 centi- mètres de diamètre et 16 à 20 mèt. de fût.",
+   "dien_giai": "Đường Dran – Đà Lạt qua đèo Arbre-Broyé leo 400 m rồi đi xuyên rừng thông ba lá thuần, ít nhựa; nhiều cây đường kính 70 cm, thân 16–20 m; rừng thông kéo tới Entrerays (sách in 'Entrays'). ('centi- mètres' = gạch nối cuối dòng của bản chữ.)",
+   "trang": "Gallica, bản anh Kha tải 04/12/2026, tr. PDF 83 (trang in 73)",
+   "nguon_trich": "Madrolle 1926, tr. PDF 83 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "vừa (một nguồn; Bouvard 1920 cũng tả sống đồi 1.500 m phủ thông)"
+  },
+  {
+   "noi": "Đa Thọ (khu thứ sáu của Đà Lạt)",
+   "nam": 1941,
+   "trich_goc": "Le 6e quartier ou quartier de Da-tho est limité à l'est par le chemin de fer, au sud par le km 96 de la route Coloniale no 11, au Nord par le km 974-200 de la même route",
+   "dien_giai": "Dụ 3/2/1941: khu Đa Thọ (khu người Việt thứ sáu của Đà Lạt) phía đông giáp đường xe lửa, phía nam là cây số 96 đường thuộc địa số 11, phía bắc cây số 97 + 200 m ('974-200' là lỗi OCR của '97 + 200'), phía tây là một đường song song cách đường số 11 bốn trăm mét; người Việt ở vùng ven phía đông nam thuộc khu này. Khu Đa Phước gồm xóm cũ Trại Mát và khu chia lô trồng rau. Chi tiết ranh giới bổ sung cho dữ kiện 1941 ở ec_cu_xa_bellevue_belles_vues_1937_1954.json.",
+   "trang": "PDF tr. 5 · Bulletin administratif de l'Annam, 5/3/1941, tr. 328–331",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=5",
+   "do_chac": "chắc (công báo đương thời)"
+  },
+  {
+   "noi": "Phường Xuân Trường – Đà Lạt (tổ dân phố Cầu Đất, Đa Thọ, Trường Xuân, Trạm Hành)",
+   "nam": 2026,
+   "trich_goc": "Phường Xuân Trường – Đà Lạt có 12 tổ dân phố: Cầu Đất, Đa Lộc, Đa Thọ, Phát Chi, Sào Nam, Tây Hồ, Trại Mát, Trạm Hành, Trường Xuân, Tự Tạo, Xuân Sơn, Xuân Thành.",
+   "dien_giai": "Sau khi gộp tổ dân phố (HĐND phường thông qua tháng 6/2026), phường còn 12 tổ dân phố, trong đó có Cầu Đất (gộp Cầu Đất, Trường Sơn, Trường Vinh), Đa Thọ (gộp Đa Thọ, Túy Sơn), Trường Xuân (gộp Đất Làng, Trường Xuân 1, 2), Trạm Hành. Phường lập 1/7/2025 từ phường 11 và các xã Xuân Thọ, Xuân Trường, Trạm Hành (NQ 1671).",
+   "trang": "mục Hành chính và Lịch sử (bản sửa 75563413)",
+   "link_trang": "https://vi.wikipedia.org/w/index.php?title=Xu%C3%A2n_Tr%C6%B0%E1%BB%9Dng_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75563413",
+   "do_chac": "vừa (Wikipedia; khớp NQ 1671 ở data/lam-dong/nq1671.json phần gộp)"
+  },
+  {
+   "noi": "Trạm Hành (xã tách từ Xuân Trường)",
+   "nam": 2009,
+   "trich_goc": "Thành lập xã Trạm Hành trên cơ sở 5.431,38 ha diện tích tự nhiên và quy mô dân số là 5.086 người của xã Xuân Trường.",
+   "dien_giai": "Nghị định 10/NĐ-CP ngày 6/3/2009 lập xã Trạm Hành từ 5.431,38 ha và 5.086 người của xã Xuân Trường; Xuân Trường còn 3.564,29 ha, 6.337 người. Cũng theo trang này: 1976 Xuân Trường, Xuân Thọ thuộc huyện Đơn Dương; Quyết định 51-CP ngày 10/3/1977 nhập hai xã về Đà Lạt.",
+   "trang": "mục Lịch sử (bản sửa 75563413)",
+   "link_trang": "https://vi.wikipedia.org/w/index.php?title=Xu%C3%A2n_Tr%C6%B0%E1%BB%9Dng_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75563413",
+   "do_chac": "vừa (Wikipedia dẫn văn bản nhà nước; khớp Biên niên sử Wikipedia 6/3/2009 đã có ở tu_lieu_2000_2009)"
+  }
+ ]
+}

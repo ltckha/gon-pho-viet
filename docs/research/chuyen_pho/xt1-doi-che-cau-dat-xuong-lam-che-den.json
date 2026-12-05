@@ -1,0 +1,53 @@
+{
+ "slug": "xt1-doi-che-cau-dat-xuong-lam-che-den",
+ "ten": "Đồi chè Cầu Đất",
+ "ten_cu": "Đồn điền chè Arbre-Broyé (Entrerays)",
+ "ten_noi": "Đồi chè Cầu Đất",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt thời Pháp",
+ "tieu_de": "Búp chè đi một vòng trong xưởng",
+ "cau_mo": "Búp chè hái trên mấy đồi này muốn thành chè đen thì phải đi một vòng khá dài trong xưởng đó bà con.",
+ "bai_ke": "Bà con mình ơi, búp chè hái trên đồi Cầu Đất muốn thành chè đen thì phải đi một vòng khá dài trong xưởng.\n\nNăm 1938, một đoàn khách Đà Lạt xuống thăm sở chè. Báo kể họ được dẫn đi từ phòng làm héo tới phòng đóng hàng, nghe máy chạy rền, thấy toàn dây curoa, quạt gió, cái sàng.\n\nMột bài khảo cứu in năm 1961 tả kỹ từng bước. Xưởng là một toà nhà chữ nhật cao, chừng bốn chục thợ, chỉ làm chè đen.\n\nĐầu tiên lá lên phòng làm héo ba tầng. Lá rải mỏng trên những tấm vải căng, mỗi thước vuông chừng một ký. Gió ấm thổi qua, mùa khô mất mười hai tiếng, mùa mưa lâu hơn.\n\nLá héo theo máng xuống sáu cái máy vò, mỗi máy ăn một trăm tám chục ký, vò tới năm lượt. Rồi để lá lên men ba, bốn tiếng. Trời khô thì người ta tưới nước nóng xuống nền gạch cho lá lên men nhanh. Sau cùng là sấy bằng gió nóng hơn chín chục độ, chừng hai, ba chục phút.\n\nChè khô được sàng ra bảy hạng, cất trong thùng lót kẽm, đóng hòm lót giấy nhôm, mỗi hòm chừng năm chục ký, chở về Sài Gòn xuống tàu. Bài viết còn kể một chuyện lạ: khách châu Âu không đòi hạng chè ngon nhất, mà đòi hạng kém mịn hơn.\n\nBáo sau này kể xưởng còn giữ sáu máy vò chè hiệu Marshalls từ thời mới lập sở. Có lẽ đó chính là sáu cái máy vò trong bài năm 1961, nhưng tụi em chưa có giấy tờ nói chắc.\n\nVậy đó bà con. Ly chè đen Cầu Đất đi qua héo, vò, ủ, sấy, sàng rồi mới tới tay người uống.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Tháng 10/1938 đoàn Cercle annamite de Dalat thăm xưởng: 'De la salle de flétrissage jusqu'à la salle d'expédition'; tiếng máy, courroies, ventilateurs, tamis [La Dépêche d'Indochine 8/10/1938, PDF tr. 18]. Xưởng có thật và làm chè đen: báo 1941 'depuis la cueillette jusqu'à l'emballage', 250 tấn/năm [PDF tr. 21–22]",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=18",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=21",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=22"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Năm 1961: xưởng ~40 thợ, nhà chữ nhật cao, chỉ làm chè đen; phòng làm héo 3 tầng, vải cách 15 cm, 1 kg lá/m², gió ấm (lò đốt dầu), 12 giờ mùa khô, lâu hơn mùa mưa; 6 máy vò × 180 kg, tới 5 lượt; lên men 3–4 giờ, trời khô tưới nước nóng xuống nền gạch; sấy khí 200°F (≈93°C) 20–30 phút [Teulières, Cahiers d'Outre-Mer 1961, tr. 206; bản in lại PDF tr. 39]. Một bài → kể 'bài khảo cứu tả'.",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=39",
+    "https://doi.org/10.3406/caoum.1961.2204",
+    "docs/research/tu_lieu_xua/xt1_xuan_truong_cau_dat_bo_sung.json"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "7 hạng (F.O.P. … D.), thùng lót kẽm, hòm lót giấy nhôm ~50 kg, chở về Sài Gòn xuống tàu; khách châu Âu đòi hạng kém mịn [Teulières 1961, tr. 206–207; PDF tr. 39–40]. Chè đen Cầu Đất bán sang châu Âu: cũng có ở chuyện 'Đồi chè gần trăm năm tuổi' (VnExpress) và báo 1935–37 bán sang Pháp [PDF tr. 7]",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=39",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=40",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=7"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Báo Công an Nhân dân 9/9/2016: xưởng còn 6 máy vò chè Marshalls và 1 máy sàng từ khi lập sở (1927). Nối với '6 rouleurs' năm 1961 là SUY LUẬN → 'có lẽ'.",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=ky-uc-vung-che-co-nhat-tay-nguyen_824",
+    "docs/research/tu_lieu_xua/tvld_cand_2016_che_cau_dat.json"
+   ],
+   "do_chac": "chưa chắc"
+  }
+ ],
+ "lat": 11.865,
+ "lon": 108.564,
+ "ngay_kiem": "2026-12-05",
+ "chua_chac": false,
+ "ghi_chu": "Chuyện thêm cho nơi 'Đồi chè Cầu Đất' (nơi có sẵn trong tệp câu ngắn). Xưởng chè Cầu Đất chưa có điểm trên OpenStreetMap (tra Nominatim 05/12: không ra) nên không tạo nơi riêng. Tránh chuyện cháy xưởng."
+}

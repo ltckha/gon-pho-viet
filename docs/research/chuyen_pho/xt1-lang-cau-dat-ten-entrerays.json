@@ -1,0 +1,68 @@
+{
+ "slug": "xt1-lang-cau-dat-ten-entrerays",
+ "ten": "Làng Cầu Đất",
+ "ten_cu": "Entrerays (Entre-rays)",
+ "ten_noi": "Làng Cầu Đất",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt thời Pháp",
+ "tieu_de": "Entrerays, cái tên có trước đồn điền chè",
+ "cau_mo": "Trước khi người ta gọi Cầu Đất, giấy tờ Pháp ghi chỗ này là Entrerays. Mà cái tên đó có trước cả đồn điền chè.",
+ "bai_ke": "Bà con mình ơi, trên giấy tờ Pháp, vùng Cầu Đất có một cái tên khác: Entrerays, có khi viết Entre-rays.\n\nCái tên này có trước cả đồn điền chè. Năm 1916, một bài báo Pháp bàn chuyện làm đường lên Đà Lạt đã nhắc tới mấy khúc cua quanh co ở Entre-rays, xe không đi nổi. Còn đồn điền chè thì hơn mười năm sau mới lập.\n\nSách hướng dẫn du lịch Đà Lạt hồi đó cũng ghi tên này. Một cuốn ghi Entrerays là một chặng trên tuyến đường sắt răng cưa đang làm. Cuốn in sau, khi đồn điền đã mở, ghi Entrerays là chỗ có đồn điền chè lớn.\n\nVậy Entrerays nghĩa là gì? Chữ entre tiếng Pháp là giữa. Còn chữ ray, nghe na ná chữ rẫy của mình, thì văn Pháp hồi đó dùng để gọi cái rẫy, đám nương đốt rừng mà làm. Một bài báo tiếng Pháp tả rừng thông Đà Lạt dùng chữ ray như vậy, bài khảo cứu về chè năm 1961 cũng vậy. Nên có lẽ Entrerays là giữa những cái rẫy. Có điều tụi em chưa thấy giấy tờ nào giải thích chắc.\n\nCũng bài khảo cứu năm 1961 viết rõ: đồn điền chè nằm ở nơi xưa gọi là Entre-rays, nay gọi là Cầu Đất. Cuối thập niên 1960, cuốn Cao nguyên miền Thượng kể tên các ga trong tỉnh cũng có ga Cầu Đất.\n\nCòn vì sao gọi là Cầu Đất, có cây cầu đất nào ở đây không, thì tụi em chưa tìm được nguồn nào kể. Bà con nào biết thì chỉ giùm.\n\nVậy đó bà con. Đi ngang Cầu Đất, nhớ là trên giấy tờ xưa, chỗ này từng mang một cái tên Pháp nghe rất lạ: Entrerays.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Năm 1916 đã có tên Entre-rays: 'pour éviter les lacets impraticables d'Entre-rays' [La Dépêche coloniale 26/4/1916, PDF tr. 37] — trước khi lập đồn điền chè (1927, báo xưa và báo nay cùng ghi; đã có ở kho)",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=37",
+    "docs/research/tu_lieu_xua/ec_tram_nghi_mat_da_lat_1898_1916.json",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=28"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Sách hướng dẫn thời đó: Madrolle 1926 ghi chặng '69 k., Entrerays' trên tuyến răng cưa đang làm [Gallica tr. PDF 82]; Bon 1930 ghi 'Entrerays (Grande plantation de thé des Cultures tropicales)' [Gallica tr. PDF 46]",
+   "nguon": [
+    "Madrolle 1926, tr. PDF 82 (Gallica, bản anh Kha tải 04/12/2026)",
+    "Bon 1930, tr. PDF 46 (Gallica, bản anh Kha tải 04/12/2026)"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Chữ 'ray' trong văn Pháp thời thuộc địa = rẫy: 'un coin de forêt propice au ray', 'un ancien ray' [Teulières 1961, PDF tr. 38, 40]; 'les pays que le ray attaque' [bài báo tiếng Pháp về rừng thông Đà Lạt, khoảng 1942, trong tập trích báo, PDF tr. 160]. Nghĩa 'giữa những cái rẫy' là SUY LUẬN của em → bài viết 'có lẽ', nói rõ chưa có giấy tờ giải thích.",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=38",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=40",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=160",
+    "https://fr.wiktionary.org/wiki/ray"
+   ],
+   "do_chac": "chưa chắc"
+  },
+  {
+   "du_kien": "'au lieu dit anciennement Entre-rays, actuellement Câu-Dât' [Teulières, Cahiers d'Outre-Mer 1961, tr. 203; bản in lại PDF tr. 37]",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=37",
+    "https://doi.org/10.3406/caoum.1961.2204"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Cuối thập niên 1960 có ga Cầu Đất: 'các ga: Đa Thọ, Cầu Đất, Trạm Hành, Đơn Dương và Eo Gió (Bellevue)' [Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng 1969, bản đăng lại TVLĐ]",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+    "docs/research/tu_lieu_xua/tvld_cao_nguyen_mien_thuong_1969.json"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Nguồn gốc tên 'Cầu Đất': đã tìm (web, báo SGGP 30/4/2026, các trang du lịch) — không nguồn nào giải thích → bài nói thẳng là chưa biết.",
+   "nguon": [
+    "https://www.sggp.org.vn/so-tra-dau-tien-cua-xu-dong-duong-post850083.html"
+   ],
+   "do_chac": "chưa chắc"
+  }
+ ],
+ "lat": 11.8829344,
+ "lon": 108.5518537,
+ "ngay_kiem": "2026-12-05",
+ "chua_chac": false,
+ "ghi_chu": "Chuyện thêm cho nơi 'Làng Cầu Đất' (tệp xt1-lang-cau-dat-lang-tho-che.json tạo nơi, xếp trước theo tên tệp). Soát 05/12/2026 (soat-chuyen): (1) câu cũ 'Rồi đồn điền chè mở. Sách hướng dẫn du lịch Đà Lạt thời đó ghi Entrerays là chỗ có đồn điền chè lớn, và là một ga trên tuyến đường sắt răng cưa đang làm.' gộp hai sách khác năm (Madrolle 1926 trước khi lập đồn điền; Bon 1930) và gọi chặng 69 k là 'ga' (Madrolle chỉ liệt kê điểm trên tuyến) → tách hai cuốn, 'một chặng'. (2) câu cũ 'người Pháp hồi đó mượn tiếng mình để gọi cái rẫy' — chưa có nguồn nói gốc chữ ray (Wiktionary tiếng Pháp: 'Culture sur brûlis en Asie', mục từ nguyên bỏ trống) → 'nghe na ná chữ rẫy của mình, văn Pháp hồi đó dùng để gọi cái rẫy'."
+}

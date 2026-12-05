@@ -1,0 +1,57 @@
+{
+ "slug": "xt1-da-tho-khu-thu-sau",
+ "ten": "Đa Thọ",
+ "ten_cu": "Quartier de Da-Tho (khu thứ sáu, 1941)",
+ "ten_noi": "Đa Thọ",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt thời Pháp",
+ "tieu_de": "Khu thứ sáu vẽ theo cột cây số",
+ "cau_mo": "Tới Đa Thọ rồi bà con. Cái tên này đã nằm trên giấy tờ từ năm 1941, ranh giới vẽ theo cột cây số với đường ray.",
+ "bai_ke": "Bà con mình ơi, Đa Thọ nằm ven con đường cái phía đông Đà Lạt, gần chỗ đường tàu răng cưa xưa chạy qua. Cái tên này đã có trên giấy tờ từ năm 1941.\n\nĐầu năm đó, một đạo dụ sắp lại các xóm người Việt trong thành phố. Làng Đà Lạt cũ gồm mười một xóm, ranh giới không rõ ràng, bị bỏ đi. Thay vào là sáu khu: Đa Hòa, Đa Nghĩa, Đa Thành, Đa Lợi, Đa Phước, và khu thứ sáu là Đa Thọ.\n\nRanh giới khu Đa Thọ ghi kỹ lắm. Phía đông là đường xe lửa. Phía nam là cây số 96 của đường số 11. Phía bắc là cây số 97 cộng thêm hai trăm mét. Phía tây là một đường song song với đường cái, cách bốn trăm mét. Tức là một dải đất dài hơn một cây số, chạy dọc đường cái, phía đông tới đường tàu. Người Việt sống ở vùng ven phía đông nam thành phố, ngoài ranh các khu, cũng tính vào khu này.\n\nCó lẽ khu Đa Thọ năm ấy nằm quanh chỗ Đa Thọ bây giờ. Còn cột cây số 96 ngày xưa đứng chỗ nào thì tụi em chưa dò ra.\n\nCuối thập niên 1960, cuốn Cao nguyên miền Thượng kể tên mấy ga tàu trong tỉnh, đầu tiên là ga Đa Thọ, rồi tới Cầu Đất, Trạm Hành.\n\nTới năm 2026, phường Xuân Trường – Đà Lạt vẫn còn một tổ dân phố mang tên Đa Thọ.\n\nVậy đó bà con. Một cái tên đặt trên giấy, ranh giới đo bằng cột cây số với đường ray, mà vẫn ở lại với vùng đất này.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Dụ 3/2/1941 (Bulletin administratif de l'Annam 5/3/1941): bỏ 'village de Dalat … avec ses onze hameaux sans limites définies', lập sáu khu người Việt Đa Hòa, Đa Nghĩa, Đa Thành, Đa Lợi, Đa Phước, Đa Thọ [PDF tr. 5]. Đã có ở kho (ec_cu_xa_bellevue) và câu trích ranh giới mới ở tệp xt1. Bài kể không nêu tên vua (tránh chính trị).",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=5",
+    "docs/research/tu_lieu_xua/ec_cu_xa_bellevue_belles_vues_1937_1954.json",
+    "docs/research/tu_lieu_xua/xt1_xuan_truong_cau_dat_bo_sung.json"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Ranh khu Đa Thọ: đông giáp đường xe lửa, nam cây số 96 đường thuộc địa số 11, bắc cây số 97 + 200 m (bản chữ OCR '974-200'), tây là đường song song cách 400 m; vùng ven phía đông nam ngoài ranh cũng thuộc Đa Thọ [PDF tr. 5]. 'Dài hơn một cây số' là phép trừ 97,2 − 96. 'Chạy dọc đường cái, phía đông tới đường tàu' theo ranh: đông là đường tàu, tây cách đường cái 400 m.",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=5"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Đa Thọ 1941 có nằm đúng chỗ Đa Thọ nay (nút OSM 12131489277) hay không: chưa có giấy tờ → 'có lẽ'; chưa biết cột km 96 cũ ở đâu.",
+   "nguon": [
+    "https://www.openstreetmap.org/node/12131489277"
+   ],
+   "do_chac": "chưa chắc"
+  },
+  {
+   "du_kien": "Ga Đa Thọ: 'các ga: Đa Thọ, Cầu Đất, Trạm Hành, Đơn Dương và Eo Gió (Bellevue)' [Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng 1969, bản đăng lại TVLĐ]",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+    "docs/research/tu_lieu_xua/tvld_cao_nguyen_mien_thuong_1969.json"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Năm 2026 phường Xuân Trường – Đà Lạt có 12 tổ dân phố, trong đó có Đa Thọ (gộp Đa Thọ + Túy Sơn sau đề án tháng 6/2026) [Wikipedia, bản sửa 75563413]; OSM có điểm làng 'Đa Thọ' thuộc phường Xuân Trường – Đà Lạt",
+   "nguon": [
+    "https://vi.wikipedia.org/w/index.php?title=Xu%C3%A2n_Tr%C6%B0%E1%BB%9Dng_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75563413",
+    "https://www.openstreetmap.org/node/12131489277"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.932402,
+ "lon": 108.5324527,
+ "ngay_kiem": "2026-12-05",
+ "chua_chac": false,
+ "ghi_chu": "Nơi mới. Toạ độ: nút OpenStreetMap 12131489277 'Đa Thọ' (place=village), tra Nominatim 05/12/2026. Soát 05/12/2026 (soat-chuyen): bỏ chữ 'rải rác' (nguồn không nói) trong câu vùng ven đông nam. Toạ độ khớp nút OSM 12131489277. Gợi ý cho phiên chính (chưa viết vào chuyện): ga Đa Thọ km 72 có lẽ chính là ga Le Bosquet / Tram-Bo thời Pháp (Wikipedia tiếng Anh bảng ga '72 Da Tho … aka Le Bosquet'; Cao nguyên miền Thượng 1969 'Bosquet (km 72)'; báo 21/11/1928 'Bosquet (Tram-Bo)')."
+}

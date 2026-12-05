@@ -1,0 +1,59 @@
+{
+ "slug": "xt1-doi-che-cau-dat-mot-nam-cham-doi",
+ "ten": "Đồi chè Cầu Đất",
+ "ten_cu": "Đồn điền chè Arbre-Broyé (Entrerays)",
+ "ten_noi": "Đồi chè Cầu Đất",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt thời Pháp",
+ "tieu_de": "Cây vông, dao phát và một tôm hai lá",
+ "cau_mo": "Đồi chè nhìn thì êm vậy chớ chăm nó quanh năm không ngơi tay đâu bà con.",
+ "bai_ke": "Bà con mình ơi, đồi chè Cầu Đất nhìn thì êm, mà chăm nó quanh năm không ngơi tay.\n\nMột bài khảo cứu về chè in năm 1961 tả kỹ công việc trên đồi. Chè trồng theo đường đồng mức, ôm vòng quanh sườn đồi. Cây cách cây chín tấc, hàng cách hàng một thước rưỡi.\n\nMùa hái cần chừng ba trăm rưỡi chị em hái chè, làm khoán. Mùa mưa, bụi chè nào cũng được hái mỗi tuần một lần. Mùa khô thì hai tuần một lần. Người ta hái kỹ, chỉ lấy một tôm hai lá, để bán chủ yếu sang nước Anh. Có thử cái kéo cắt chè của Nhật mà thấy không lợi.\n\nTừ giữa tháng 11 tới hết tháng 1 dương lịch là mùa tỉa. Mỗi năm tỉa một phần ba đồi. Người tỉa đeo hai con dao phát, chốc chốc lại mài bằng bột gạch.\n\nGiữa đồi có trồng cây vông che bóng, cứ năm thước một cây. Cây vông lớn nhanh, lá to, mà cành giòn. Gió ở đây mạnh, mấy trận lốc bẻ ngọn nhiều cây. Người ta lại thấy trồng vậy là dày quá, nên tính nhổ bớt một cây trên hai cho thưa.\n\nĐồi chè cũng có bệnh. Tháng 8 tới tháng 10 hay bị bệnh phồng lá, cách chữa chính là hái dày hơn. Báo cáo của công ty chè hồi giữa thập niên 1930 cũng ghi bệnh này vào mấy tháng mưa nhiều. Còn lạ nữa là lan mọc bám trên cành chè, phải gỡ bỏ.\n\nTrước đó, cuối thập niên 1930, một bài báo đã tả hàng trăm chị em hái chè tay lẹ làng, búp xanh bỏ đầy gùi đeo sau lưng.\n\nVậy đó bà con. Mỗi ly chè là công của người tỉa, người hái, và cả mấy hàng cây vông đứng chịu gió giữa đồi.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Trồng theo đường đồng mức, cây cách 0,9 m, hàng cách 1,5 m; tỉa giữa tháng 11 – cuối tháng 1, mỗi năm 1/3 đồi, dao phát (serpe), mỗi người 2 dao, mài bằng bột gạch [Teulières, Cahiers d'Outre-Mer 1961, tr. 204; bản in lại PDF tr. 38]. Một bài → 'bài khảo cứu tả'.",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=38",
+    "https://doi.org/10.3406/caoum.1961.2204",
+    "docs/research/tu_lieu_xua/xt1_xuan_truong_cau_dat_bo_sung.json"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "350 cueilleuses (nữ) làm khoán; mùa mưa hái mỗi tuần, mùa khô 2 tuần; hái 1+2 (một tôm hai lá) để xuất chủ yếu sang Anh; thử kéo cắt Nhật không lợi [Teulières 1961, tr. 205; PDF tr. 39]",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=39",
+    "https://doi.org/10.3406/caoum.1961.2204"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Cây che bóng Erythrina (cây vông) lá to, lớn nhanh, cành dễ gãy vì gió mạnh, trồng cách 5 m ('distance jugée insuffisante' — bị coi là quá gần), nhiều cây bị lốc bẻ ngọn, tính nhổ một cây trên hai cho thưa [Teulières 1961, tr. 205–206; PDF tr. 39]",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=39",
+    "docs/research/tu_lieu_xua/xt1_xuan_truong_cau_dat_bo_sung.json"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Bệnh phồng lá (cloque) tháng 8–10, chữa bằng hái dày hơn; lan bám cành phải gỡ [Teulières 1961, tr. 206; PDF tr. 39]. Nguồn thứ hai cho bệnh này: báo cáo công ty (L'Information d'Indochine 20/2/1937): đồi Arbre-Broyé bị 'cloque blanche' trong các tháng mưa nhiều, hai năm liền [PDF tr. 10]",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=39",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=10"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Tháng 10/1938: 'Des centaines et des centaines de femmes … remplissent de bourgeons tout verts leurs hottes suspendues au dos' [La Dépêche d'Indochine 8/10/1938, PDF tr. 18]",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=18",
+    "docs/research/tu_lieu_xua/xt1_xuan_truong_cau_dat_bo_sung.json"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.865,
+ "lon": 108.564,
+ "ngay_kiem": "2026-12-05",
+ "chua_chac": false,
+ "ghi_chu": "Chuyện thêm cho nơi 'Đồi chè Cầu Đất'. 'Tháng 1' ghi rõ dương lịch (nguồn Pháp 'fin janvier') để khỏi lẫn với tháng Giêng âm. Soát 05/12/2026 (soat-chuyen): câu cũ 'Gió ở đây mạnh, mấy trận lốc bẻ ngọn nhiều cây, nên người ta tính nhổ bớt một nửa.' viết như nhổ vì gió; nguồn nói khoảng cách 5 m 'jugée insuffisante' nên tính 'les espacer en arrachant un arbre sur deux' (PDF tr. 39) → tách hai ý."
+}

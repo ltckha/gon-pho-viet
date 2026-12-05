@@ -10,7 +10,7 @@ Quy ước:
 - Bỏ các đoạn về quân sự, chính trị, tai nạn (theo yêu cầu).
 - Sách thời thuộc địa gọi người Thượng là "Moï", "savages" — từ miệt thị; diễn giải dùng "người Thượng", "người Lạch, Cơ Ho, Chil…".
 
-## 71 tệp đã đọc (1085 dữ kiện)
+## 72 tệp đã đọc (1108 dữ kiện)
 
 Đợt 03/12/2026 thêm 17 tệp (136 dữ kiện): 14 tập trích báo xưa của entreprises-coloniales.fr (`ec_*`) và 3 bài Persée (`persee_*`). Ở tệp `ec_*`, `trang` ghi "PDF tr. N · <tên báo, ngày gốc>" và có thêm `link_trang` (mở PDF đúng trang).
 
@@ -29,6 +29,8 @@ Quy ước:
 Đợt 04/12/2026 (lần 7) thêm 2 tệp (51 dữ kiện) từ **PDF Gallica anh Kha tải** 04/12: `bon_1930_petit_guide.json` (30) — André Bon, *Petit guide illustré de Dalat* (1930); `madrolle_1926_saigon_tourane.json` (21) — Madrolle, *De Saïgon à Tourane… Dalat et le Lang-Biang* (1926, chỉ tuyến 18–20). PDF không có mã ark → `trang` ghi "Gallica, bản anh Kha tải 04/12/2026, tr. PDF N (trang in M)". Cùng đợt có 2 bản đồ (Đà Lạt 1:10.000 năm 1947 có bảng tên đường; bản đồ đường đi chơi 1942) ở `docs/research/ban_do_xua_gallica/` (không đăng). Soát lệch: `docs/research/soat_nam_lech.md` mục "Soát lần 5".
 
 Đợt 04/12/2026 (lần 8, vùng Lang Biang – Lạc Dương, chuyện `lb1-`/`xuaz-lb1-`) thêm 1 tệp (27 dữ kiện): `lb1_lang_biang_lac_duong_bo_sung.json` — nhiều nguồn: báo xưa qua entreprises-coloniales.fr (trạm Đankia cấp sữa, rau 1920–1925; ruộng lúa làng B'Neurr 1925; người Việt ở Đankia từ 1898; ba ngọn Lang Biang 1906; thác Ankroët giữ lại, hồ chèo thuyền — kế hoạch 1942), câu bổ sung Bouvard 1920 / Madrolle 1926 (chòi ngắm thác bờ trái, lan, đá ba-dan, đất đỏ từ đá núi lửa), bài Võ Tấn Tú *Nghề dệt cổ truyền của người Chil ở huyện Lạc Dương* (Tạp chí KHXH 1/2017) và Báo Pháp Luật 4/4/2022 (buôn B'nớ C). Câu trích so máy với bản chữ PDF/HTML tải 04/12. Bỏ cái chết (phu 1898), giá tiền.
+
+Đợt 05/12/2026 (lần 9, vùng Xuân Trường – Cầu Đất, chuyện `xt1-`/`xuaz-xt1-`) thêm 1 tệp (23 dữ kiện): `xt1_xuan_truong_cau_dat_bo_sung.json` — làng thợ chè Entrerays thành làng Cầu Đất (cửa hàng của sở 1938; thợ người Trung Kỳ lập khu Entrerays 1941; làng nhà ván dọc đường, nhà thờ, chùa, chợ, vườn rau, trạm xá, trường ~1960), cách trồng – tỉa – hái chè, cây vông che bóng, xưởng chè từ làm héo tới đóng thùng (khảo cứu Teulières, *Cahiers d'Outre-Mer* 1961, đọc qua bản in lại của entreprises-coloniales.fr; Persée 05/12 tạm ngưng), Le Bosquet = Tram-Bo (báo 1928), ranh khu Đa Thọ (dụ 1941), rừng thông dốc Arbre-Broyé (Madrolle 1926), tổ dân phố phường Xuân Trường – Đà Lạt (Wikipedia). Ghi lại 3 chỗ tệp cũ ghi sai/chưa chắc: máy Bolinders là của xưởng Pleiku (không phải Arbre-Broyé); 'Trambo' là Le Bosquet (không phải Trạm Hành); 'Le Bosquet = Trại Mát' chưa có nguồn.
 
 | File | Tài liệu | Năm | Bản quyền | Dùng tốt cho |
 |---|---|---|---|---|

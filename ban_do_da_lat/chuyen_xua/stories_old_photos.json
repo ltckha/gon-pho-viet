@@ -6429,6 +6429,120 @@
      "chua_chac": false
     },
     {
+     "tieu_de": "Cây vông, dao phát và một tôm hai lá",
+     "cau_mo": "Đồi chè nhìn thì êm vậy chớ chăm nó quanh năm không ngơi tay đâu bà con.",
+     "bai_ke": "Bà con mình ơi, đồi chè Cầu Đất nhìn thì êm, mà chăm nó quanh năm không ngơi tay.\n\nMột bài khảo cứu về chè in năm 1961 tả kỹ công việc trên đồi. Chè trồng theo đường đồng mức, ôm vòng quanh sườn đồi. Cây cách cây chín tấc, hàng cách hàng một thước rưỡi.\n\nMùa hái cần chừng ba trăm rưỡi chị em hái chè, làm khoán. Mùa mưa, bụi chè nào cũng được hái mỗi tuần một lần. Mùa khô thì hai tuần một lần. Người ta hái kỹ, chỉ lấy một tôm hai lá, để bán chủ yếu sang nước Anh. Có thử cái kéo cắt chè của Nhật mà thấy không lợi.\n\nTừ giữa tháng 11 tới hết tháng 1 dương lịch là mùa tỉa. Mỗi năm tỉa một phần ba đồi. Người tỉa đeo hai con dao phát, chốc chốc lại mài bằng bột gạch.\n\nGiữa đồi có trồng cây vông che bóng, cứ năm thước một cây. Cây vông lớn nhanh, lá to, mà cành giòn. Gió ở đây mạnh, mấy trận lốc bẻ ngọn nhiều cây. Người ta lại thấy trồng vậy là dày quá, nên tính nhổ bớt một cây trên hai cho thưa.\n\nĐồi chè cũng có bệnh. Tháng 8 tới tháng 10 hay bị bệnh phồng lá, cách chữa chính là hái dày hơn. Báo cáo của công ty chè hồi giữa thập niên 1930 cũng ghi bệnh này vào mấy tháng mưa nhiều. Còn lạ nữa là lan mọc bám trên cành chè, phải gỡ bỏ.\n\nTrước đó, cuối thập niên 1930, một bài báo đã tả hàng trăm chị em hái chè tay lẹ làng, búp xanh bỏ đầy gùi đeo sau lưng.\n\nVậy đó bà con. Mỗi ly chè là công của người tỉa, người hái, và cả mấy hàng cây vông đứng chịu gió giữa đồi.",
+     "nguon": [
+      "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=38",
+      "https://doi.org/10.3406/caoum.1961.2204",
+      "docs/research/tu_lieu_xua/xt1_xuan_truong_cau_dat_bo_sung.json",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=39",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=10",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=18"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Trồng theo đường đồng mức, cây cách 0,9 m, hàng cách 1,5 m; tỉa giữa tháng 11 – cuối tháng 1, mỗi năm 1/3 đồi, dao phát (serpe), mỗi người 2 dao, mài bằng bột gạch [Teulières, Cahiers d'Outre-Mer 1961, tr. 204; bản in lại PDF tr. 38]. Một bài → 'bài khảo cứu tả'.",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=38",
+        "https://doi.org/10.3406/caoum.1961.2204",
+        "docs/research/tu_lieu_xua/xt1_xuan_truong_cau_dat_bo_sung.json"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "350 cueilleuses (nữ) làm khoán; mùa mưa hái mỗi tuần, mùa khô 2 tuần; hái 1+2 (một tôm hai lá) để xuất chủ yếu sang Anh; thử kéo cắt Nhật không lợi [Teulières 1961, tr. 205; PDF tr. 39]",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=39",
+        "https://doi.org/10.3406/caoum.1961.2204"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Cây che bóng Erythrina (cây vông) lá to, lớn nhanh, cành dễ gãy vì gió mạnh, trồng cách 5 m ('distance jugée insuffisante' — bị coi là quá gần), nhiều cây bị lốc bẻ ngọn, tính nhổ một cây trên hai cho thưa [Teulières 1961, tr. 205–206; PDF tr. 39]",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=39",
+        "docs/research/tu_lieu_xua/xt1_xuan_truong_cau_dat_bo_sung.json"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Bệnh phồng lá (cloque) tháng 8–10, chữa bằng hái dày hơn; lan bám cành phải gỡ [Teulières 1961, tr. 206; PDF tr. 39]. Nguồn thứ hai cho bệnh này: báo cáo công ty (L'Information d'Indochine 20/2/1937): đồi Arbre-Broyé bị 'cloque blanche' trong các tháng mưa nhiều, hai năm liền [PDF tr. 10]",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=39",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=10"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Tháng 10/1938: 'Des centaines et des centaines de femmes … remplissent de bourgeons tout verts leurs hottes suspendues au dos' [La Dépêche d'Indochine 8/10/1938, PDF tr. 18]",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=18",
+        "docs/research/tu_lieu_xua/xt1_xuan_truong_cau_dat_bo_sung.json"
+       ],
+       "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-05",
+     "chua_chac": false
+    },
+    {
+     "tieu_de": "Búp chè đi một vòng trong xưởng",
+     "cau_mo": "Búp chè hái trên mấy đồi này muốn thành chè đen thì phải đi một vòng khá dài trong xưởng đó bà con.",
+     "bai_ke": "Bà con mình ơi, búp chè hái trên đồi Cầu Đất muốn thành chè đen thì phải đi một vòng khá dài trong xưởng.\n\nNăm 1938, một đoàn khách Đà Lạt xuống thăm sở chè. Báo kể họ được dẫn đi từ phòng làm héo tới phòng đóng hàng, nghe máy chạy rền, thấy toàn dây curoa, quạt gió, cái sàng.\n\nMột bài khảo cứu in năm 1961 tả kỹ từng bước. Xưởng là một toà nhà chữ nhật cao, chừng bốn chục thợ, chỉ làm chè đen.\n\nĐầu tiên lá lên phòng làm héo ba tầng. Lá rải mỏng trên những tấm vải căng, mỗi thước vuông chừng một ký. Gió ấm thổi qua, mùa khô mất mười hai tiếng, mùa mưa lâu hơn.\n\nLá héo theo máng xuống sáu cái máy vò, mỗi máy ăn một trăm tám chục ký, vò tới năm lượt. Rồi để lá lên men ba, bốn tiếng. Trời khô thì người ta tưới nước nóng xuống nền gạch cho lá lên men nhanh. Sau cùng là sấy bằng gió nóng hơn chín chục độ, chừng hai, ba chục phút.\n\nChè khô được sàng ra bảy hạng, cất trong thùng lót kẽm, đóng hòm lót giấy nhôm, mỗi hòm chừng năm chục ký, chở về Sài Gòn xuống tàu. Bài viết còn kể một chuyện lạ: khách châu Âu không đòi hạng chè ngon nhất, mà đòi hạng kém mịn hơn.\n\nBáo sau này kể xưởng còn giữ sáu máy vò chè hiệu Marshalls từ thời mới lập sở. Có lẽ đó chính là sáu cái máy vò trong bài năm 1961, nhưng tụi em chưa có giấy tờ nói chắc.\n\nVậy đó bà con. Ly chè đen Cầu Đất đi qua héo, vò, ủ, sấy, sàng rồi mới tới tay người uống.",
+     "nguon": [
+      "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=18",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=21",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=22",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=39",
+      "https://doi.org/10.3406/caoum.1961.2204",
+      "docs/research/tu_lieu_xua/xt1_xuan_truong_cau_dat_bo_sung.json",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=40",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=7",
+      "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=ky-uc-vung-che-co-nhat-tay-nguyen_824",
+      "docs/research/tu_lieu_xua/tvld_cand_2016_che_cau_dat.json"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Tháng 10/1938 đoàn Cercle annamite de Dalat thăm xưởng: 'De la salle de flétrissage jusqu'à la salle d'expédition'; tiếng máy, courroies, ventilateurs, tamis [La Dépêche d'Indochine 8/10/1938, PDF tr. 18]. Xưởng có thật và làm chè đen: báo 1941 'depuis la cueillette jusqu'à l'emballage', 250 tấn/năm [PDF tr. 21–22]",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=18",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=21",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=22"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Năm 1961: xưởng ~40 thợ, nhà chữ nhật cao, chỉ làm chè đen; phòng làm héo 3 tầng, vải cách 15 cm, 1 kg lá/m², gió ấm (lò đốt dầu), 12 giờ mùa khô, lâu hơn mùa mưa; 6 máy vò × 180 kg, tới 5 lượt; lên men 3–4 giờ, trời khô tưới nước nóng xuống nền gạch; sấy khí 200°F (≈93°C) 20–30 phút [Teulières, Cahiers d'Outre-Mer 1961, tr. 206; bản in lại PDF tr. 39]. Một bài → kể 'bài khảo cứu tả'.",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=39",
+        "https://doi.org/10.3406/caoum.1961.2204",
+        "docs/research/tu_lieu_xua/xt1_xuan_truong_cau_dat_bo_sung.json"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "7 hạng (F.O.P. … D.), thùng lót kẽm, hòm lót giấy nhôm ~50 kg, chở về Sài Gòn xuống tàu; khách châu Âu đòi hạng kém mịn [Teulières 1961, tr. 206–207; PDF tr. 39–40]. Chè đen Cầu Đất bán sang châu Âu: cũng có ở chuyện 'Đồi chè gần trăm năm tuổi' (VnExpress) và báo 1935–37 bán sang Pháp [PDF tr. 7]",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=39",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=40",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=7"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Báo Công an Nhân dân 9/9/2016: xưởng còn 6 máy vò chè Marshalls và 1 máy sàng từ khi lập sở (1927). Nối với '6 rouleurs' năm 1961 là SUY LUẬN → 'có lẽ'.",
+       "nguon": [
+        "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=ky-uc-vung-che-co-nhat-tay-nguyen_824",
+        "docs/research/tu_lieu_xua/tvld_cand_2016_che_cau_dat.json"
+       ],
+       "do_chac": "chưa chắc"
+      }
+     ],
+     "ngay_kiem": "2026-12-05",
+     "chua_chac": false
+    },
+    {
      "tieu_de": "Bảy héc ta chè cổ còn lại",
      "cau_mo": "Đồi chè Cầu Đất đây bà con. Giữa mấy trăm héc ta chè xanh, có một khoảnh chè cổ trồng từ thuở mới lập sở chè.",
      "bai_ke": "Bà con mình ơi, đồi chè Cầu Đất bây giờ xanh mút mắt. Mà trong đó có một khoảnh chè cổ, trồng từ thời mới lập sở chè.\n\nBáo Công an Nhân dân thuật lời người trong công ty chè: những gốc chè shan đầu tiên ở đây do một ông chủ người Pháp tên Lortholary cho gieo. Mà báo Pháp thời đó lại kể khác. Đồn điền do một công ty Pháp lập, buổi đầu người coi sở là ông La Moussaye. Ông Lortholary gần mười năm sau mới về làm giám đốc. Vậy ai cho gieo những hạt chè đầu tiên thì tụi em chưa dám nói chắc.\n\nCòn năm lập sở chè, 1927, thì báo xưa báo nay ghi giống nhau. Báo Văn hóa kể vài năm sau, chè đen Cầu Đất đã được bán sang Đức, Pháp, Hà Lan.\n\nCũng theo báo Công an Nhân dân, trong xưởng còn giữ sáu cái máy vò chè hiệu Marshalls với một máy sàng chè, chạy từ hồi sở chè mới lập. Nhà máy xưa cao bốn tầng, khung sắt, ván gỗ.\n\nRồi sở chè đổi chủ. Hai tờ báo cùng kể, từ năm 1960, mấy thương gia người Hoa mua lại sở trà, vẫn giữ nghề làm chè. Báo Văn hóa ghi họ quản sở trà được chừng mười lăm năm.\n\nTới lúc báo Công an Nhân dân viết bài, năm 2016, đồi chè shan cổ chỉ còn chừng bảy héc ta. Cây cao nhất chừng hai mét, gốc to nhất chưa tới bốn tấc, mà vẫn làm chè đen như thuở đầu.\n\nVậy đó bà con. Giữa đồi chè xanh mướt hôm nay, có một góc nhỏ chè cổ, đứng đó từ hồi sở chè mới gieo hạt.",
@@ -18082,6 +18196,220 @@
    ]
   },
   {
+   "id": "xt1_da_tho_khu_thu_sau",
+   "ten_nay": "Đa Thọ",
+   "ten_cu": "Quartier de Da-Tho (khu thứ sáu, 1941)",
+   "lat": 11.932402,
+   "lon": 108.5324527,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Khu thứ sáu vẽ theo cột cây số",
+    "cau_mo": "Tới Đa Thọ rồi bà con. Cái tên này đã nằm trên giấy tờ từ năm 1941, ranh giới vẽ theo cột cây số với đường ray.",
+    "bai_ke": "Bà con mình ơi, Đa Thọ nằm ven con đường cái phía đông Đà Lạt, gần chỗ đường tàu răng cưa xưa chạy qua. Cái tên này đã có trên giấy tờ từ năm 1941.\n\nĐầu năm đó, một đạo dụ sắp lại các xóm người Việt trong thành phố. Làng Đà Lạt cũ gồm mười một xóm, ranh giới không rõ ràng, bị bỏ đi. Thay vào là sáu khu: Đa Hòa, Đa Nghĩa, Đa Thành, Đa Lợi, Đa Phước, và khu thứ sáu là Đa Thọ.\n\nRanh giới khu Đa Thọ ghi kỹ lắm. Phía đông là đường xe lửa. Phía nam là cây số 96 của đường số 11. Phía bắc là cây số 97 cộng thêm hai trăm mét. Phía tây là một đường song song với đường cái, cách bốn trăm mét. Tức là một dải đất dài hơn một cây số, chạy dọc đường cái, phía đông tới đường tàu. Người Việt sống ở vùng ven phía đông nam thành phố, ngoài ranh các khu, cũng tính vào khu này.\n\nCó lẽ khu Đa Thọ năm ấy nằm quanh chỗ Đa Thọ bây giờ. Còn cột cây số 96 ngày xưa đứng chỗ nào thì tụi em chưa dò ra.\n\nCuối thập niên 1960, cuốn Cao nguyên miền Thượng kể tên mấy ga tàu trong tỉnh, đầu tiên là ga Đa Thọ, rồi tới Cầu Đất, Trạm Hành.\n\nTới năm 2026, phường Xuân Trường – Đà Lạt vẫn còn một tổ dân phố mang tên Đa Thọ.\n\nVậy đó bà con. Một cái tên đặt trên giấy, ranh giới đo bằng cột cây số với đường ray, mà vẫn ở lại với vùng đất này.",
+    "nguon": [
+     "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=5",
+     "docs/research/tu_lieu_xua/ec_cu_xa_bellevue_belles_vues_1937_1954.json",
+     "docs/research/tu_lieu_xua/xt1_xuan_truong_cau_dat_bo_sung.json",
+     "https://www.openstreetmap.org/node/12131489277",
+     "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+     "docs/research/tu_lieu_xua/tvld_cao_nguyen_mien_thuong_1969.json",
+     "https://vi.wikipedia.org/w/index.php?title=Xu%C3%A2n_Tr%C6%B0%E1%BB%9Dng_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75563413"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Dụ 3/2/1941 (Bulletin administratif de l'Annam 5/3/1941): bỏ 'village de Dalat … avec ses onze hameaux sans limites définies', lập sáu khu người Việt Đa Hòa, Đa Nghĩa, Đa Thành, Đa Lợi, Đa Phước, Đa Thọ [PDF tr. 5]. Đã có ở kho (ec_cu_xa_bellevue) và câu trích ranh giới mới ở tệp xt1. Bài kể không nêu tên vua (tránh chính trị).",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=5",
+       "docs/research/tu_lieu_xua/ec_cu_xa_bellevue_belles_vues_1937_1954.json",
+       "docs/research/tu_lieu_xua/xt1_xuan_truong_cau_dat_bo_sung.json"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Ranh khu Đa Thọ: đông giáp đường xe lửa, nam cây số 96 đường thuộc địa số 11, bắc cây số 97 + 200 m (bản chữ OCR '974-200'), tây là đường song song cách 400 m; vùng ven phía đông nam ngoài ranh cũng thuộc Đa Thọ [PDF tr. 5]. 'Dài hơn một cây số' là phép trừ 97,2 − 96. 'Chạy dọc đường cái, phía đông tới đường tàu' theo ranh: đông là đường tàu, tây cách đường cái 400 m.",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Domaine_des_Belles-Vues-Dalat.pdf#page=5"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Đa Thọ 1941 có nằm đúng chỗ Đa Thọ nay (nút OSM 12131489277) hay không: chưa có giấy tờ → 'có lẽ'; chưa biết cột km 96 cũ ở đâu.",
+      "nguon": [
+       "https://www.openstreetmap.org/node/12131489277"
+      ],
+      "do_chac": "chưa chắc"
+     },
+     {
+      "du_kien": "Ga Đa Thọ: 'các ga: Đa Thọ, Cầu Đất, Trạm Hành, Đơn Dương và Eo Gió (Bellevue)' [Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng 1969, bản đăng lại TVLĐ]",
+      "nguon": [
+       "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+       "docs/research/tu_lieu_xua/tvld_cao_nguyen_mien_thuong_1969.json"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Năm 2026 phường Xuân Trường – Đà Lạt có 12 tổ dân phố, trong đó có Đa Thọ (gộp Đa Thọ + Túy Sơn sau đề án tháng 6/2026) [Wikipedia, bản sửa 75563413]; OSM có điểm làng 'Đa Thọ' thuộc phường Xuân Trường – Đà Lạt",
+      "nguon": [
+       "https://vi.wikipedia.org/w/index.php?title=Xu%C3%A2n_Tr%C6%B0%E1%BB%9Dng_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75563413",
+       "https://www.openstreetmap.org/node/12131489277"
+      ],
+      "do_chac": "cao"
+     }
+    ],
+    "ngay_kiem": "2026-12-05",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "Đà Lạt thời Pháp",
+   "duong": null
+  },
+  {
+   "id": "xt1_lang_cau_dat_lang_tho_che",
+   "ten_nay": "Làng Cầu Đất",
+   "ten_cu": "Entrerays (Entre-rays)",
+   "lat": 11.8829344,
+   "lon": 108.5518537,
+   "sai_so_m": 300,
+   "the_1963": null,
+   "cau_ngan": [],
+   "chuyen_ke": {
+    "tieu_de": "Từ dãy nhà thợ chè thành làng",
+    "cau_mo": "Làng Cầu Đất hai bên đường này không tự nhiên mà có đâu bà con. Nó lớn lên từ dãy nhà của thợ sở chè.",
+    "bai_ke": "Bà con mình ơi, làng Cầu Đất bây giờ nằm dọc con đường cái, giữa mấy đồi chè. Mà cái làng này lớn lên từ chính sở chè.\n\nHồi người Pháp mở đồn điền chè ở đây, họ cần thật đông người hái, người làm xưởng. Báo Pháp năm 1941 kể thợ đồn điền toàn là người Việt từ các tỉnh miền Trung lên. Báo viết chính những người thợ đó lập nên khu dân cư Entrerays, tên Pháp của Cầu Đất. Thấy khí hậu hợp, họ ở lại luôn.\n\nCuối thập niên 1930, một đoàn hội viên người Việt ở Đà Lạt xuống thăm. Họ kể thợ được ở dãy nhà không mất tiền, có chợ riêng, có cửa hàng của sở bán gạo, nước mắm, vải, chăn, cá khô, muối, dầu hôi. Nước uống phát không, có Viện Pasteur Đà Lạt thử.\n\nTới năm 1961, một bài khảo cứu về cây chè tả lại cái làng. Thợ phần lớn quê Quảng Nam, Quảng Ngãi, thêm một số người Hoa. Họ ở làng Cầu Đất kế bên đồn điền: nhà ván lợp tranh, lợp tôn san sát dọc đường Đà Lạt đi Nha Trang. Trong làng có nhà thờ, nhà thờ Tin Lành, chùa, thánh thất Cao Đài. Giữa làng là cái chợ nhỏ đông vui. Quanh nhà trồng chuối, phượng, hoa giấy, giàn su su. Trên mấy bậc thang thì bắp cải, súp lơ, cà rốt, xà lách thẳng hàng.\n\nBài viết cũng kể công ty chè lo cho làng một trạm xá hai chục giường, một nhà hộ sinh và một trường tiểu học.\n\nVậy đó bà con. Từ dãy nhà thợ của sở chè, người miền Trung lên đây dựng thành cả một cái làng, có chợ, có chùa, có trường.",
+    "nguon": [
+     "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=22",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=38",
+     "docs/research/tu_lieu_xua/xt1_xuan_truong_cau_dat_bo_sung.json",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=37",
+     "https://doi.org/10.3406/caoum.1961.2204",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=17",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=18"
+    ],
+    "nguon_du_kien": [
+     {
+      "du_kien": "Năm 1941 đồn điền Arbre-Broyé dùng 1.500 người, toàn người Việt từ các tỉnh Trung Kỳ; họ lập nên khu dân cư Entrerays, ở lại vì hợp khí hậu [L'Écho annamite 18/6/1941 + La Dépêche d'Indochine 19/6/1941, PDF tr. 22]. Bài khảo cứu 1961: thợ phần lớn từ Quảng Nam, Quảng Ngãi [PDF tr. 38] — hai nguồn khác nhau cùng nói thợ từ miền Trung. Bài kể không nhắc lại con số 1.500 (đã có ở chuyện 'Nhà hát giữa đồi chè').",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=22",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=38",
+       "docs/research/tu_lieu_xua/xt1_xuan_truong_cau_dat_bo_sung.json"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Entre-rays = Cầu Đất: 'au lieu dit anciennement Entre-rays, actuellement Câu-Dât' [Teulières 1961, PDF tr. 37]",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=37",
+       "https://doi.org/10.3406/caoum.1961.2204"
+      ],
+      "do_chac": "cao"
+     },
+     {
+      "du_kien": "Tháng 10/1938 đoàn Cercle annamite de Dalat (hội người Việt ở Đà Lạt) thăm đồn điền: thợ ở nhà cấp không mất tiền, có chợ; cửa hàng của sở bán gạo, nước mắm, vải, chăn, cá khô, muối, dầu hỏa rất rẻ; nước uống phát không do Viện Pasteur Đà Lạt kiểm [La Dépêche d'Indochine 8/10/1938, PDF tr. 17–18]. Một nguồn → kể 'họ kể'. Không nêu giá tiền.",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=17",
+       "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=18"
+      ],
+      "do_chac": "vừa"
+     },
+     {
+      "du_kien": "Năm 1961: thợ phần lớn người Quảng Nam, Quảng Ngãi, thêm người Hoa (bỏ chi tiết cựu binh — quân sự); ở làng Cầu Đất kế bên, nhà ván lợp tranh hoặc tôn dọc đường Đà Lạt – Nha Trang; có nhà thờ Công giáo, nhà thờ Tin Lành, chùa, thánh thất Cao Đài, chợ giữa làng; chuối, phượng, hoa giấy, giàn su su; bậc thang trồng bắp cải, súp lơ, cà rốt, tỏi tây, củ cải, xà lách; công ty lo trạm xá 20 giường, nhà hộ sinh, trường tiểu học [Teulières, Cahiers d'Outre-Mer 1961, tr. 205, bản in lại PDF tr. 38]. Một bài → kể 'bài khảo cứu tả'.",
+      "nguon": [
+       "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=38",
+       "https://doi.org/10.3406/caoum.1961.2204",
+       "docs/research/tu_lieu_xua/xt1_xuan_truong_cau_dat_bo_sung.json"
+      ],
+      "do_chac": "vừa"
+     }
+    ],
+    "ngay_kiem": "2026-12-05",
+    "chua_chac": false
+   },
+   "anh": [],
+   "loai": "chuyen_xua",
+   "chu_de": "Đà Lạt thời Pháp",
+   "duong": null,
+   "chuyen_them": [
+    {
+     "tieu_de": "Entrerays, cái tên có trước đồn điền chè",
+     "cau_mo": "Trước khi người ta gọi Cầu Đất, giấy tờ Pháp ghi chỗ này là Entrerays. Mà cái tên đó có trước cả đồn điền chè.",
+     "bai_ke": "Bà con mình ơi, trên giấy tờ Pháp, vùng Cầu Đất có một cái tên khác: Entrerays, có khi viết Entre-rays.\n\nCái tên này có trước cả đồn điền chè. Năm 1916, một bài báo Pháp bàn chuyện làm đường lên Đà Lạt đã nhắc tới mấy khúc cua quanh co ở Entre-rays, xe không đi nổi. Còn đồn điền chè thì hơn mười năm sau mới lập.\n\nSách hướng dẫn du lịch Đà Lạt hồi đó cũng ghi tên này. Một cuốn ghi Entrerays là một chặng trên tuyến đường sắt răng cưa đang làm. Cuốn in sau, khi đồn điền đã mở, ghi Entrerays là chỗ có đồn điền chè lớn.\n\nVậy Entrerays nghĩa là gì? Chữ entre tiếng Pháp là giữa. Còn chữ ray, nghe na ná chữ rẫy của mình, thì văn Pháp hồi đó dùng để gọi cái rẫy, đám nương đốt rừng mà làm. Một bài báo tiếng Pháp tả rừng thông Đà Lạt dùng chữ ray như vậy, bài khảo cứu về chè năm 1961 cũng vậy. Nên có lẽ Entrerays là giữa những cái rẫy. Có điều tụi em chưa thấy giấy tờ nào giải thích chắc.\n\nCũng bài khảo cứu năm 1961 viết rõ: đồn điền chè nằm ở nơi xưa gọi là Entre-rays, nay gọi là Cầu Đất. Cuối thập niên 1960, cuốn Cao nguyên miền Thượng kể tên các ga trong tỉnh cũng có ga Cầu Đất.\n\nCòn vì sao gọi là Cầu Đất, có cây cầu đất nào ở đây không, thì tụi em chưa tìm được nguồn nào kể. Bà con nào biết thì chỉ giùm.\n\nVậy đó bà con. Đi ngang Cầu Đất, nhớ là trên giấy tờ xưa, chỗ này từng mang một cái tên Pháp nghe rất lạ: Entrerays.",
+     "nguon": [
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=37",
+      "docs/research/tu_lieu_xua/ec_tram_nghi_mat_da_lat_1898_1916.json",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=28",
+      "Madrolle 1926, tr. PDF 82 (Gallica, bản anh Kha tải 04/12/2026)",
+      "Bon 1930, tr. PDF 46 (Gallica, bản anh Kha tải 04/12/2026)",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=38",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=40",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=160",
+      "https://fr.wiktionary.org/wiki/ray",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=37",
+      "https://doi.org/10.3406/caoum.1961.2204",
+      "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+      "docs/research/tu_lieu_xua/tvld_cao_nguyen_mien_thuong_1969.json",
+      "https://www.sggp.org.vn/so-tra-dau-tien-cua-xu-dong-duong-post850083.html"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Năm 1916 đã có tên Entre-rays: 'pour éviter les lacets impraticables d'Entre-rays' [La Dépêche coloniale 26/4/1916, PDF tr. 37] — trước khi lập đồn điền chè (1927, báo xưa và báo nay cùng ghi; đã có ở kho)",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=37",
+        "docs/research/tu_lieu_xua/ec_tram_nghi_mat_da_lat_1898_1916.json",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=28"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Sách hướng dẫn thời đó: Madrolle 1926 ghi chặng '69 k., Entrerays' trên tuyến răng cưa đang làm [Gallica tr. PDF 82]; Bon 1930 ghi 'Entrerays (Grande plantation de thé des Cultures tropicales)' [Gallica tr. PDF 46]",
+       "nguon": [
+        "Madrolle 1926, tr. PDF 82 (Gallica, bản anh Kha tải 04/12/2026)",
+        "Bon 1930, tr. PDF 46 (Gallica, bản anh Kha tải 04/12/2026)"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Chữ 'ray' trong văn Pháp thời thuộc địa = rẫy: 'un coin de forêt propice au ray', 'un ancien ray' [Teulières 1961, PDF tr. 38, 40]; 'les pays que le ray attaque' [bài báo tiếng Pháp về rừng thông Đà Lạt, khoảng 1942, trong tập trích báo, PDF tr. 160]. Nghĩa 'giữa những cái rẫy' là SUY LUẬN của em → bài viết 'có lẽ', nói rõ chưa có giấy tờ giải thích.",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=38",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=40",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=160",
+        "https://fr.wiktionary.org/wiki/ray"
+       ],
+       "do_chac": "chưa chắc"
+      },
+      {
+       "du_kien": "'au lieu dit anciennement Entre-rays, actuellement Câu-Dât' [Teulières, Cahiers d'Outre-Mer 1961, tr. 203; bản in lại PDF tr. 37]",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=37",
+        "https://doi.org/10.3406/caoum.1961.2204"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Cuối thập niên 1960 có ga Cầu Đất: 'các ga: Đa Thọ, Cầu Đất, Trạm Hành, Đơn Dương và Eo Gió (Bellevue)' [Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng 1969, bản đăng lại TVLĐ]",
+       "nguon": [
+        "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+        "docs/research/tu_lieu_xua/tvld_cao_nguyen_mien_thuong_1969.json"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Nguồn gốc tên 'Cầu Đất': đã tìm (web, báo SGGP 30/4/2026, các trang du lịch) — không nguồn nào giải thích → bài nói thẳng là chưa biết.",
+       "nguon": [
+        "https://www.sggp.org.vn/so-tra-dau-tien-cua-xu-dong-duong-post850083.html"
+       ],
+       "do_chac": "chưa chắc"
+      }
+     ],
+     "ngay_kiem": "2026-12-05",
+     "chua_chac": false
+    }
+   ]
+  },
+  {
    "id": "xua_ben_suoi_cam_ly",
    "ten_nay": "Đà Lạt đầu tiên bên suối Cam Ly",
    "ten_cu": null,
@@ -19264,6 +19592,59 @@
       }
      ],
      "ngay_kiem": "2026-12-04",
+     "chua_chac": false
+    },
+    {
+     "tieu_de": "Đường mòn la ngựa qua rừng thông",
+     "cau_mo": "Con dốc từ Đơn Dương lên Trạm Hành giờ xe chạy ầm ầm. Mà hồi đầu, nó chỉ là lối mòn cho la, ngựa thồ hàng đó bà con.",
+     "bai_ke": "Bà con mình ơi, con dốc từ Đơn Dương leo lên Trạm Hành, Cầu Đất bây giờ xe chạy ầm ầm. Mà hồi đầu, nó chỉ là một lối mòn cho la, ngựa thồ hàng.\n\nNăm 1914, một người viết báo Pháp kể trên cao xe đã chạy được vài khúc, như khúc từ Arbre-Broyé tới chỗ gọi là les lacets, tức mấy khúc cua quanh co. Ông nói đường lên còn chừng ba chục cây số đường mòn la ngựa, chỉ cần gắng thêm chút nữa là thành đường cho xe hơi.\n\nTới năm 1920, sách hướng dẫn du lịch Đà Lạt ghi: đường Arbre-Broyé chính là đường mòn la ngựa cũ, nay được mở rộng. Từ Dran, tức Đơn Dương, lên Đà Lạt chỉ ba mươi ba cây số, gần hơn đường vòng qua Phi Nôm mười hai cây. Vì gần nên xe bò, người cưỡi ngựa, người Thượng hay dùng. Có điều đường dốc hơn, xóc hơn. Xe tải chở hàng nặng thì chạy đường Phi Nôm.\n\nCũng sách đó tả con đường chạy trên một dãy sống đồi cao chừng một ngàn rưỡi mét, phủ toàn thông, nhìn ra cảnh rất rộng. Một cuốn sách hướng dẫn khác, in mấy năm sau, kể đường leo gấp bốn trăm mét rồi xuyên qua một rừng thông ba lá. Có cây đường kính tới bảy tấc, thân cao mười sáu tới hai chục mét. Rừng thông chạy dài tới tận Entrerays, tức Cầu Đất.\n\nVậy đó bà con. Lần sau xe leo dốc Trạm Hành, ngó hai bên đồi thông, nhớ là ngày xưa chỗ này người ta dắt la, dắt ngựa mà đi.",
+     "nguon": [
+      "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=29",
+      "docs/research/tu_lieu_xua/ec_tram_nghi_mat_da_lat_1898_1916.json",
+      "Bouvard & Millet 1920, tr. PDF 42 (Gallica, bản anh Kha tải 04/12/2026)",
+      "Bouvard & Millet 1920, tr. PDF 43 (Gallica, bản anh Kha tải 04/12/2026)",
+      "docs/research/tu_lieu_xua/bouvard_millet_1920.json",
+      "Madrolle 1926, tr. PDF 83 (Gallica, bản anh Kha tải 04/12/2026)",
+      "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=37",
+      "docs/research/tu_lieu_xua/xt1_xuan_truong_cau_dat_bo_sung.json",
+      "https://archive.org/download/40BAVH/31_12BVH.PDF#page=242"
+     ],
+     "nguon_du_kien": [
+      {
+       "du_kien": "Năm 1914: 'les voitures peuvent déjà circuler entre le Bosquet et Dalat, entre l'Arbre-Broyé et le passage dit « les lacets » ; il suffit donc d'un effort pour transformer en route d'automobiles 30 kilomètres de sentier muletier' [La Dépêche coloniale 7/7/1914, Jacques Altar, PDF tr. 29]",
+       "nguon": [
+        "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=29",
+        "docs/research/tu_lieu_xua/ec_tram_nghi_mat_da_lat_1898_1916.json"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Năm 1920: 'La route de « l'Arbre Broyé » est l'ancien sentier muletier de Dalat élargi ; elle n'a que 33 km: de Dran à Dalat au lieu de 45' qua Fimnon; dùng cho xe bò (charrettes), người cưỡi ngựa, người Thượng; dốc và xóc hơn đường Fimnon; xe tải hàng nặng đi đường Krongpha – Dran – Fimnon – Dalat; chạy trên sống đồi 1.500 m phủ thông, cảnh rộng [Bouvard & Millet 1920, tr. in 38–39]. Hai nguồn (1914 và 1920) cùng nói đây là đường mòn la ngựa.",
+       "nguon": [
+        "Bouvard & Millet 1920, tr. PDF 42 (Gallica, bản anh Kha tải 04/12/2026)",
+        "Bouvard & Millet 1920, tr. PDF 43 (Gallica, bản anh Kha tải 04/12/2026)",
+        "docs/research/tu_lieu_xua/bouvard_millet_1920.json"
+       ],
+       "do_chac": "cao"
+      },
+      {
+       "du_kien": "Năm 1926: 'l'ancienne route de Da-lat (33 k.) par le col de l'Arbre broyé. Le chemin, carrossable, gravit rapidement les 400 mèt.'; rừng thông ba lá thuần, cây đường kính 70 cm, thân 16–20 m; 'Jusqu'à Entrays, la forêt de pins' [Madrolle 1926, tr. in 73]. Entrerays = Cầu Đất theo Teulières 1961 [PDF tr. 37].",
+       "nguon": [
+        "Madrolle 1926, tr. PDF 83 (Gallica, bản anh Kha tải 04/12/2026)",
+        "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=37",
+        "docs/research/tu_lieu_xua/xt1_xuan_truong_cau_dat_bo_sung.json"
+       ],
+       "do_chac": "vừa"
+      },
+      {
+       "du_kien": "Con dốc Arbre-Broyé thuộc đường số 11 lên Đà Lạt (dốc thứ hai của đường số 11) [BAVH 1931, tr. 216]; vùng Trạm Hành – Cầu Đất: điểm ghim nơi này là thôn Trạm Hành 1 (OSM), như chuyện 'Hai con dốc của đường số 11'",
+       "nguon": [
+        "https://archive.org/download/40BAVH/31_12BVH.PDF#page=242"
+       ],
+       "do_chac": "vừa"
+      }
+     ],
+     "ngay_kiem": "2026-12-05",
      "chua_chac": false
     }
    ]
@@ -21015,6 +21396,7 @@
     "bai_ke": "Bà con mình ơi, trên tuyến tàu răng cưa từ Tháp Chàm lên Đà Lạt, Trạm Hành là một ga nhỏ. Người Pháp gọi chỗ này là Arbre Broyé, chữ Pháp nghĩa là cái cây bị nghiền nát. Vì sao đặt tên vậy thì tụi em chưa thấy nguồn nào giải thích.\n\nBáo Pháp thời đó kể, tháng Tám năm 1928, đường tàu từ Dran, nay là Đơn Dương, leo tới được Arbre Broyé. Khúc này dài hơn năm cây số, dốc trung bình hơn chín phần trăm. Tới nơi, người ta dựng tạm một cái ga bằng ván.\n\nĐi tiếp lên Đà Lạt thì phải xuyên núi. Một tờ báo xưa kể chiều 24 tháng 12 năm 1931, hai toán thợ đào từ hai đầu đã gặp nhau trong lòng hầm, sau hơn ba năm đào. Hầm nằm cách đồn điền Entrerays, tức vùng Cầu Đất, chừng hai cây số. Cuốn Cao nguyên miền Thượng, in cuối thập niên 1960, gọi đây là hầm dài nhất tuyến, dài sáu trăm năm chục mét. Báo xưa và Wikipedia thì ghi chừng sáu trăm ba chục mét. Số lệch chút xíu, nhưng cũng cỡ đó.\n\nCũng cuốn sách đó kể tên mấy ga trong tỉnh mà tàu chạy qua: Eo Gió, Đơn Dương, Trạm Hành, Cầu Đất, Đa Thọ.\n\nRồi tàu ngưng chạy, đường ray bị tháo dần. Năm bắt đầu tháo thì mỗi nguồn ghi một kiểu: có bài viết kể từ mùa khô năm 1976, Wikipedia lại ghi một năm khác hẳn. Bây giờ cả tuyến chỉ còn chừng bảy cây số từ ga Đà Lạt xuống Trại Mát cho tàu du lịch chạy.\n\nVậy đó bà con. Ngang Trạm Hành bây giờ không còn tiếng tàu, mà ngọn núi phía sau từng có đoàn tàu chui qua, trong cái hầm người ta đào suốt hơn ba năm.",
     "nguon": [
      "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t",
+     "https://en.wikipedia.org/w/index.php?title=Da_Lat%E2%80%93Thap_Cham_railway&oldid=1360679255",
      "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=32",
      "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=42",
      "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
@@ -21023,9 +21405,10 @@
     ],
     "nguon_du_kien": [
      {
-      "du_kien": "Ga Trạm Hành, km 62, tên Pháp Arbre Broyé; hầm số 3 dài 630 m sau Trạm Hành, trước Cầu Đất (Entrerays) [Wikipedia Đường sắt Tháp Chàm – Đà Lạt]",
+      "du_kien": "Ga Trạm Hành, km 62, tên Pháp Arbre Broyé [Wikipedia tiếng Việt, bảng ga]; hầm dài nhất 630 m 'somewhere between Tram Hanh and Cau Dat', hai hầm ngắn 98 m và 129 m giữa Cầu Đất và Đa Thọ [Wikipedia tiếng Anh, oldid 1360679255]. Soát 05/12/2026: bản cũ dẫn 630 m cho Wikipedia tiếng Việt — trang tiếng Việt (bản 75750394) chỉ ghi 'có hầm dài đến 600m'; con số 630 m là của trang tiếng Anh.",
       "nguon": [
-       "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t"
+       "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t",
+       "https://en.wikipedia.org/w/index.php?title=Da_Lat%E2%80%93Thap_Cham_railway&oldid=1360679255"
       ],
       "do_chac": "vừa"
      },
@@ -21048,7 +21431,7 @@
       "nguon": [
        "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
        "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=42",
-       "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_Th%C3%A1p_Ch%C3%A0m_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t"
+       "https://en.wikipedia.org/w/index.php?title=Da_Lat%E2%80%93Thap_Cham_railway&oldid=1360679255"
       ],
       "do_chac": "cao"
      },
@@ -21077,14 +21460,14 @@
       "do_chac": "cao"
      },
      {
-      "du_kien": "Nghĩa chữ Arbre Broyé (cây bị nghiền) là dịch nghĩa đen, không suy nguồn gốc tên. Toạ độ: Nominatim \"Trạm Hành, Lâm Đồng\" → thôn Trạm Hành 1 (node 12131489282, 11.8605813, 108.5639774); chỗ ga cũ, cửa hầm chưa đo",
+      "du_kien": "Nghĩa chữ Arbre Broyé (cây bị nghiền) là dịch nghĩa đen, không suy nguồn gốc tên. Toạ độ: Nominatim \"Trạm Hành, Lâm Đồng\" → thôn Trạm Hành 1 (node 12131489282, 11.8605813, 108.5639774); chỗ ga cũ, cửa hầm chưa đo. Soát 05/12/2026: KHÔNG dời ghim sang nút OSM 4380328692 'hầm số 4, hầm Suối Dục gần ga Cầu Đất' (11.9008, 108.5306) — theo Wikipedia tiếng Anh, giữa Cầu Đất và Đa Thọ chỉ có hai hầm ngắn (98 m, 129 m); hầm 630 m nằm giữa Trạm Hành và Cầu Đất, khớp báo 28/12/1931 (hầm số 1 của đoạn Arbre-Broyé – Le Bosquet, 'à deux kilomètres d'Entrerays'). Cửa hầm 630 m chưa có điểm OSM → giữ ghim thôn Trạm Hành 1",
       "nguon": [
        "https://www.openstreetmap.org/node/12131489282"
       ],
       "do_chac": "vừa"
      }
     ],
-    "ngay_kiem": "2026-12-04",
+    "ngay_kiem": "2026-12-05",
     "chua_chac": false
    },
    "anh": [],

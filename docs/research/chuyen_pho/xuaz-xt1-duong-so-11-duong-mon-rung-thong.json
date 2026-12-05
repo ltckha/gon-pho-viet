@@ -1,0 +1,51 @@
+{
+ "slug": "xuaz-xt1-duong-so-11-duong-mon-rung-thong",
+ "ten": "Đường thuộc địa số 11 (Phan Rang – Đơn Dương – Đà Lạt)",
+ "ten_cu": "Route de l'Arbre Broyé (khúc Dran – Đà Lạt)",
+ "ten_noi": "Đường thuộc địa số 11 (Phan Rang – Đơn Dương – Đà Lạt)",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt thời Pháp",
+ "tieu_de": "Đường mòn la ngựa qua rừng thông",
+ "cau_mo": "Con dốc từ Đơn Dương lên Trạm Hành giờ xe chạy ầm ầm. Mà hồi đầu, nó chỉ là lối mòn cho la, ngựa thồ hàng đó bà con.",
+ "bai_ke": "Bà con mình ơi, con dốc từ Đơn Dương leo lên Trạm Hành, Cầu Đất bây giờ xe chạy ầm ầm. Mà hồi đầu, nó chỉ là một lối mòn cho la, ngựa thồ hàng.\n\nNăm 1914, một người viết báo Pháp kể trên cao xe đã chạy được vài khúc, như khúc từ Arbre-Broyé tới chỗ gọi là les lacets, tức mấy khúc cua quanh co. Ông nói đường lên còn chừng ba chục cây số đường mòn la ngựa, chỉ cần gắng thêm chút nữa là thành đường cho xe hơi.\n\nTới năm 1920, sách hướng dẫn du lịch Đà Lạt ghi: đường Arbre-Broyé chính là đường mòn la ngựa cũ, nay được mở rộng. Từ Dran, tức Đơn Dương, lên Đà Lạt chỉ ba mươi ba cây số, gần hơn đường vòng qua Phi Nôm mười hai cây. Vì gần nên xe bò, người cưỡi ngựa, người Thượng hay dùng. Có điều đường dốc hơn, xóc hơn. Xe tải chở hàng nặng thì chạy đường Phi Nôm.\n\nCũng sách đó tả con đường chạy trên một dãy sống đồi cao chừng một ngàn rưỡi mét, phủ toàn thông, nhìn ra cảnh rất rộng. Một cuốn sách hướng dẫn khác, in mấy năm sau, kể đường leo gấp bốn trăm mét rồi xuyên qua một rừng thông ba lá. Có cây đường kính tới bảy tấc, thân cao mười sáu tới hai chục mét. Rừng thông chạy dài tới tận Entrerays, tức Cầu Đất.\n\nVậy đó bà con. Lần sau xe leo dốc Trạm Hành, ngó hai bên đồi thông, nhớ là ngày xưa chỗ này người ta dắt la, dắt ngựa mà đi.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Năm 1914: 'les voitures peuvent déjà circuler entre le Bosquet et Dalat, entre l'Arbre-Broyé et le passage dit « les lacets » ; il suffit donc d'un effort pour transformer en route d'automobiles 30 kilomètres de sentier muletier' [La Dépêche coloniale 7/7/1914, Jacques Altar, PDF tr. 29]",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=29",
+    "docs/research/tu_lieu_xua/ec_tram_nghi_mat_da_lat_1898_1916.json"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Năm 1920: 'La route de « l'Arbre Broyé » est l'ancien sentier muletier de Dalat élargi ; elle n'a que 33 km: de Dran à Dalat au lieu de 45' qua Fimnon; dùng cho xe bò (charrettes), người cưỡi ngựa, người Thượng; dốc và xóc hơn đường Fimnon; xe tải hàng nặng đi đường Krongpha – Dran – Fimnon – Dalat; chạy trên sống đồi 1.500 m phủ thông, cảnh rộng [Bouvard & Millet 1920, tr. in 38–39]. Hai nguồn (1914 và 1920) cùng nói đây là đường mòn la ngựa.",
+   "nguon": [
+    "Bouvard & Millet 1920, tr. PDF 42 (Gallica, bản anh Kha tải 04/12/2026)",
+    "Bouvard & Millet 1920, tr. PDF 43 (Gallica, bản anh Kha tải 04/12/2026)",
+    "docs/research/tu_lieu_xua/bouvard_millet_1920.json"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Năm 1926: 'l'ancienne route de Da-lat (33 k.) par le col de l'Arbre broyé. Le chemin, carrossable, gravit rapidement les 400 mèt.'; rừng thông ba lá thuần, cây đường kính 70 cm, thân 16–20 m; 'Jusqu'à Entrays, la forêt de pins' [Madrolle 1926, tr. in 73]. Entrerays = Cầu Đất theo Teulières 1961 [PDF tr. 37].",
+   "nguon": [
+    "Madrolle 1926, tr. PDF 83 (Gallica, bản anh Kha tải 04/12/2026)",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=37",
+    "docs/research/tu_lieu_xua/xt1_xuan_truong_cau_dat_bo_sung.json"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Con dốc Arbre-Broyé thuộc đường số 11 lên Đà Lạt (dốc thứ hai của đường số 11) [BAVH 1931, tr. 216]; vùng Trạm Hành – Cầu Đất: điểm ghim nơi này là thôn Trạm Hành 1 (OSM), như chuyện 'Hai con dốc của đường số 11'",
+   "nguon": [
+    "https://archive.org/download/40BAVH/31_12BVH.PDF#page=242"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.8605813,
+ "lon": 108.5639774,
+ "ngay_kiem": "2026-12-05",
+ "chua_chac": false,
+ "ghi_chu": "Chuyện thêm cho nơi do tệp xua-duong-so-11-hai-con-doc.json tạo (tên tệp 'xuaz-' xếp sau 'xua-'). Không trùng góc: chuyện cũ kể hai con dốc, tàu, quán trọ, xe S.C.A.L.; chuyện này kể gốc đường mòn la ngựa và rừng thông. Soát 05/12/2026 (soat-chuyen): 'người Thượng đi bộ hay dùng' → 'người Thượng hay dùng' (Bouvard 1920 chỉ ghi 'les Moïs', không nói đi bộ)."
+}

@@ -1,0 +1,52 @@
+{
+ "slug": "xt1-lang-cau-dat-lang-tho-che",
+ "ten": "Làng Cầu Đất",
+ "ten_cu": "Entrerays (Entre-rays)",
+ "ten_noi": "Làng Cầu Đất",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt thời Pháp",
+ "tieu_de": "Từ dãy nhà thợ chè thành làng",
+ "cau_mo": "Làng Cầu Đất hai bên đường này không tự nhiên mà có đâu bà con. Nó lớn lên từ dãy nhà của thợ sở chè.",
+ "bai_ke": "Bà con mình ơi, làng Cầu Đất bây giờ nằm dọc con đường cái, giữa mấy đồi chè. Mà cái làng này lớn lên từ chính sở chè.\n\nHồi người Pháp mở đồn điền chè ở đây, họ cần thật đông người hái, người làm xưởng. Báo Pháp năm 1941 kể thợ đồn điền toàn là người Việt từ các tỉnh miền Trung lên. Báo viết chính những người thợ đó lập nên khu dân cư Entrerays, tên Pháp của Cầu Đất. Thấy khí hậu hợp, họ ở lại luôn.\n\nCuối thập niên 1930, một đoàn hội viên người Việt ở Đà Lạt xuống thăm. Họ kể thợ được ở dãy nhà không mất tiền, có chợ riêng, có cửa hàng của sở bán gạo, nước mắm, vải, chăn, cá khô, muối, dầu hôi. Nước uống phát không, có Viện Pasteur Đà Lạt thử.\n\nTới năm 1961, một bài khảo cứu về cây chè tả lại cái làng. Thợ phần lớn quê Quảng Nam, Quảng Ngãi, thêm một số người Hoa. Họ ở làng Cầu Đất kế bên đồn điền: nhà ván lợp tranh, lợp tôn san sát dọc đường Đà Lạt đi Nha Trang. Trong làng có nhà thờ, nhà thờ Tin Lành, chùa, thánh thất Cao Đài. Giữa làng là cái chợ nhỏ đông vui. Quanh nhà trồng chuối, phượng, hoa giấy, giàn su su. Trên mấy bậc thang thì bắp cải, súp lơ, cà rốt, xà lách thẳng hàng.\n\nBài viết cũng kể công ty chè lo cho làng một trạm xá hai chục giường, một nhà hộ sinh và một trường tiểu học.\n\nVậy đó bà con. Từ dãy nhà thợ của sở chè, người miền Trung lên đây dựng thành cả một cái làng, có chợ, có chùa, có trường.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Năm 1941 đồn điền Arbre-Broyé dùng 1.500 người, toàn người Việt từ các tỉnh Trung Kỳ; họ lập nên khu dân cư Entrerays, ở lại vì hợp khí hậu [L'Écho annamite 18/6/1941 + La Dépêche d'Indochine 19/6/1941, PDF tr. 22]. Bài khảo cứu 1961: thợ phần lớn từ Quảng Nam, Quảng Ngãi [PDF tr. 38] — hai nguồn khác nhau cùng nói thợ từ miền Trung. Bài kể không nhắc lại con số 1.500 (đã có ở chuyện 'Nhà hát giữa đồi chè').",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=22",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=38",
+    "docs/research/tu_lieu_xua/xt1_xuan_truong_cau_dat_bo_sung.json"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Entre-rays = Cầu Đất: 'au lieu dit anciennement Entre-rays, actuellement Câu-Dât' [Teulières 1961, PDF tr. 37]",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=37",
+    "https://doi.org/10.3406/caoum.1961.2204"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Tháng 10/1938 đoàn Cercle annamite de Dalat (hội người Việt ở Đà Lạt) thăm đồn điền: thợ ở nhà cấp không mất tiền, có chợ; cửa hàng của sở bán gạo, nước mắm, vải, chăn, cá khô, muối, dầu hỏa rất rẻ; nước uống phát không do Viện Pasteur Đà Lạt kiểm [La Dépêche d'Indochine 8/10/1938, PDF tr. 17–18]. Một nguồn → kể 'họ kể'. Không nêu giá tiền.",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=17",
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=18"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Năm 1961: thợ phần lớn người Quảng Nam, Quảng Ngãi, thêm người Hoa (bỏ chi tiết cựu binh — quân sự); ở làng Cầu Đất kế bên, nhà ván lợp tranh hoặc tôn dọc đường Đà Lạt – Nha Trang; có nhà thờ Công giáo, nhà thờ Tin Lành, chùa, thánh thất Cao Đài, chợ giữa làng; chuối, phượng, hoa giấy, giàn su su; bậc thang trồng bắp cải, súp lơ, cà rốt, tỏi tây, củ cải, xà lách; công ty lo trạm xá 20 giường, nhà hộ sinh, trường tiểu học [Teulières, Cahiers d'Outre-Mer 1961, tr. 205, bản in lại PDF tr. 38]. Một bài → kể 'bài khảo cứu tả'.",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Plant._indoch._the.pdf#page=38",
+    "https://doi.org/10.3406/caoum.1961.2204",
+    "docs/research/tu_lieu_xua/xt1_xuan_truong_cau_dat_bo_sung.json"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.8829344,
+ "lon": 108.5518537,
+ "ngay_kiem": "2026-12-05",
+ "chua_chac": false,
+ "ghi_chu": "Nơi mới. Toạ độ: nút OpenStreetMap 12131489273 'Cầu Đất' (place=village), tra Nominatim 05/12/2026. Persée (bản gốc Teulières) 05/12 tạm ngưng — đọc qua bản in lại trong tập trích entreprises-coloniales.fr. Soát 05/12/2026 (soat-chuyen): 'thêm một ít người Hoa' → 'thêm một số người Hoa' (nguồn không nói ít hay nhiều: 'S'y sont ajoutés des Chinois', PDF tr. 38). Toạ độ khớp nút OSM 12131489273."
+}

@@ -17471,14 +17471,16 @@
    "chuyen_ke": {
     "tieu_de": "Ba Đình, Đông Anh giữa cao nguyên",
     "cau_mo": "Để ý tên thôn ở Nam Ban nghen bà con: Ba Đình, Đông Anh, Gia Lâm, đều là tên đất Hà Nội.",
-    "bai_ke": "Bà con mình ơi, Nam Ban nằm cách Đà Lạt chừng ba chục cây số về hướng tây nam. Đi một vòng ở đây, bà con sẽ nghe nhiều tên quen của Hà Nội.\n\nThông tấn xã Việt Nam kể từ năm 1976 tới năm 1987, vùng đất Lâm Hà, trong đó có Nam Ban, đón hơn năm ngàn một trăm hộ, hơn hai mươi ba ngàn người từ Hà Nội và vùng Kinh Bắc vào lập nghiệp. Năm 1987 lập huyện mới, đặt tên là Lâm Hà, ghép chữ Lâm Đồng với chữ Hà Nội.\n\nNgười đi xa mang theo cả tên quê. Báo Lâm Đồng kể dấu Hà Nội ở Nam Ban còn trong tên làng, tên xóm: Thăng Long, Ba Đình, Đống Đa, Từ Liêm, Gia Lâm, Hoàn Kiếm, Đông Anh. Danh sách thôn của xã Nam Ban Lâm Hà trên Wikipedia tiếng Việt cũng có Ba Đình, Đông Anh, Gia Lâm, Long Biên, Phù Đổng, Tầm Xá, Thanh Trì, Từ Liêm.\n\nHọ mang theo cả nghề. Báo Lâm Đồng kể người từ Hà Đông, Tầm Xá, Đông Anh, Gia Lâm đem nghề trồng dâu, nuôi tằm, kéo tơ vào đây. Ở thôn Từ Liêm có người giữ nghề đan lát, đan nong, đan nia, thứ nghề cũng gắn với việc nuôi tằm. Báo Nhân Dân còn kể ngày hội lớn ở Nam Ban thì hát quan họ là món không thể thiếu.\n\nVậy đó bà con. Giữa đồi cà phê, vườn dâu trên cao nguyên, mấy cái tên Ba Đình, Đông Anh vẫn nhắc người ta nhớ quê cũ ngoài Hà Nội.",
+    "bai_ke": "Bà con mình ơi, Nam Ban nằm cách Đà Lạt chừng ba chục cây số về hướng tây nam. Đi một vòng ở đây, bà con sẽ nghe nhiều tên quen của Hà Nội.\n\nThông tấn xã Việt Nam kể từ năm 1976 tới năm 1987, vùng đất Lâm Hà, trong đó có Nam Ban, đón hơn năm ngàn một trăm hộ, hơn hai mươi ba ngàn người từ Hà Nội và vùng Kinh Bắc vào lập nghiệp. Năm 1987 lập huyện mới, đặt tên là Lâm Hà, ghép chữ Lâm Đồng với chữ Hà Nội.\n\nNgười đi xa mang theo cả tên quê. Báo Lâm Đồng kể dấu Hà Nội ở Nam Ban còn trong tên làng, tên xóm: Thăng Long, Ba Đình, Đống Đa, Từ Liêm, Gia Lâm, Hoàn Kiếm, Đông Anh. Danh sách thôn của xã Nam Ban Lâm Hà trên Wikipedia tiếng Việt cũng có Ba Đình, Đông Anh, Gia Lâm, Long Biên, Phù Đổng, Tầm Xá, Thanh Trì, Từ Liêm.\n\nHọ mang theo cả nghề. Báo Lâm Đồng kể người từ Hà Đông, Tầm Xá, Đông Anh, Gia Lâm đem nghề trồng dâu, nuôi tằm, kéo tơ vào đây. Còn ở thôn Từ Liêm, báo kể có bà con quê Hà Nam vào sau, mang theo nghề đan cót, rồi quay qua đan nong, đan né cho nhà nuôi tằm. Báo Nhân Dân còn kể ngày hội lớn ở Nam Ban thì hát quan họ là món không thể thiếu.\n\nVậy đó bà con. Giữa đồi cà phê, vườn dâu trên cao nguyên, mấy cái tên Ba Đình, Đông Anh vẫn nhắc người ta nhớ quê cũ ngoài Hà Nội.",
     "nguon": [
      "https://vi.wikipedia.org/w/index.php?title=Nam_Ban_L%C3%A2m_H%C3%A0&oldid=75589020",
      "https://baolamdong.vn/khoi-sang-nhung-mien-que-dang-song-bai-4-272851.html",
      "https://nvsk.vnanet.vn/thanh-lap-vung-kinh-te-moi-ha-noi-tai-lam-dong-4-154922.vna",
      "https://baolamdong.vn/mot-ha-noi-tren-cao-nguyen-lam-dong-471049.html",
      "https://nhandan.vn/kham-pha-cung-duong-xanh-nam-tay-nguyen-post318864.html",
-     "https://www.sggp.org.vn/kham-pha-nghe-trong-dau-uom-to-vung-dat-nam-ban-lam-ha-post857216.html"
+     "https://www.sggp.org.vn/kham-pha-nghe-trong-dau-uom-to-vung-dat-nam-ban-lam-ha-post857216.html",
+     "https://baolamdong.vn/lang-nghe-cot-tu-liem-lam-du-lich-422881.html",
+     "docs/research/tu_lieu_xua/tn1_ta_nung_nam_ban.json"
     ],
     "nguon_du_kien": [
      {
@@ -17516,6 +17518,14 @@
       "do_chac": "cao"
      },
      {
+      "du_kien": "Thôn Từ Liêm (2): 'từ năm 1988, bà con vùng đất Hà Nam vào Nam Ban sinh sống, mang theo nghề đan cót quê hương'; khi nghề tằm phát triển 'bà con chuyển sang làm nong, làm né chuyên phục vụ các nhà trồng dâu nuôi tằm' [Báo Lâm Đồng 6/2/2026]. Người đan là người Hà Nam, KHÔNG phải người Hà Nội — soát 05/12 sửa câu cũ 'Ở thôn Từ Liêm có người giữ nghề đan lát, đan nong, đan nia, thứ nghề cũng gắn với việc nuôi tằm' (đặt ngay sau 'Họ [người Hà Nội] mang theo cả nghề' nên hiểu nhầm là nghề người Hà Nội đem vào)",
+      "nguon": [
+       "https://baolamdong.vn/lang-nghe-cot-tu-liem-lam-du-lich-422881.html",
+       "docs/research/tu_lieu_xua/tn1_ta_nung_nam_ban.json"
+      ],
+      "do_chac": "vừa"
+     },
+     {
       "du_kien": "Ngày hội lớn hát quan họ 'trở thành món không thể thiếu' (lời Phó Chủ tịch UBND thị trấn Nam Ban, Báo Nhân Dân 16/3/2018) — một nguồn → 'Báo Nhân Dân kể'; không nêu tên người",
       "nguon": [
        "https://nhandan.vn/kham-pha-cung-duong-xanh-nam-tay-nguyen-post318864.html"
@@ -17542,8 +17552,8 @@
    "cau_ngan": [],
    "chuyen_ke": {
     "tieu_de": "Cái làng một dòng họ trong lòng chảo",
-    "cau_mo": "Đèo Tà Nung đổ xuống là bắt đầu thấy nhà của bà con Cơ Ho. Thuở xưa, cả vùng lòng chảo này chỉ là một cái làng, của một dòng họ.",
-    "bai_ke": "Bà con mình ơi, Tà Nung nằm phía tây nam Đà Lạt, cách trung tâm chừng mười lăm cây số. Đây là một vùng lòng chảo giữa đồi núi trập trùng.\n\nBáo Nhân Dân kể thuở ban đầu, đây là đất của người Cơ Ho Srê, có tên là bon Tơrnun. Cả làng chỉ có một dòng họ, là họ Da Cát. Về sau, nhiều dòng họ người Cơ Ho Lạch, Cơ Ho Chil tới lập nghiệp, làng đông dần, nhiều họ hơn.\n\nNăm 1979, Tà Nung được lập thành một xã của thành phố Đà Lạt.\n\nBáo cũng kể Tà Nung còn giữ nhiều thứ của người Cơ Ho. Còn tiếng chiêng. Còn nhà dệt thổ cẩm, làm rượu cần, đan chiếu Ndung, đan gùi. Có cả những giàn bầu hồ lô trông lạ mắt. Quanh vùng có thác Cửa Thần, tiếng Cơ Ho gọi Liang Pông Yang, với thác Vọng, gọi là Liang Pe Kbít.\n\nKhi sắp lại phường xã, xã Tà Nung cũ nhập vào phường Cam Ly – Đà Lạt. Tới năm 2026, sáu tổ dân phố mang tên Tà Nung được gộp lại thành hai tổ, đặt tên là Bắc Tà Nung và Nam Tà Nung.\n\nVậy đó bà con. Từ một cái bon Tơrnun chỉ có một dòng họ, giờ cái tên Tà Nung vẫn còn đó, trong hai tổ dân phố Bắc Tà Nung, Nam Tà Nung giữa lòng chảo.",
+    "cau_mo": "Đèo Tà Nung đổ xuống là bắt đầu thấy nhà của bà con Cơ Ho. Nghe kể thuở xưa, vùng lòng chảo này là bon Tơrnun, làng của một dòng họ.",
+    "bai_ke": "Bà con mình ơi, Tà Nung nằm phía tây nam Đà Lạt, cách trung tâm chừng mười lăm cây số. Đây là một vùng lòng chảo giữa đồi núi trập trùng.\n\nBáo Nhân Dân kể thuở ban đầu, đây là đất của người Cơ Ho Srê, có tên là bon Tơrnun. Cả làng chỉ có một dòng họ, là họ Da Cát. Về sau, nhiều dòng họ người Cơ Ho Lạch, Cơ Ho Chil tới lập nghiệp, làng đông dần, nhiều họ hơn.\n\nWikipedia ghi năm 1979, Tà Nung được lập thành một xã của thành phố Đà Lạt.\n\nBáo cũng kể Tà Nung còn giữ nhiều thứ của người Cơ Ho. Còn tiếng chiêng. Còn nhà dệt thổ cẩm, làm rượu cần, đan chiếu Ndung, đan gùi. Có cả những giàn bầu hồ lô trông lạ mắt. Quanh vùng có thác Cửa Thần, tiếng Cơ Ho gọi Liang Pông Yang, với thác Vọng, gọi là Liang Pe Kbít.\n\nKhi sắp lại phường xã, xã Tà Nung cũ nhập vào phường Cam Ly – Đà Lạt. Wikipedia cũng ghi tới năm 2026, sáu tổ dân phố mang tên Tà Nung được gộp lại thành hai tổ, đặt tên là Bắc Tà Nung và Nam Tà Nung.\n\nVậy đó bà con. Từ một cái bon Tơrnun chỉ có một dòng họ, giờ cái tên Tà Nung vẫn còn đó, trong hai tổ dân phố Bắc Tà Nung, Nam Tà Nung giữa lòng chảo.",
     "nguon": [
      "https://nhandan.vn/kham-pha-cung-duong-xanh-nam-tay-nguyen-post318864.html",
      "docs/research/tu_lieu_xua/tn1_ta_nung_nam_ban.json",
@@ -17570,12 +17580,12 @@
       "do_chac": "vừa"
      },
      {
-      "du_kien": "Quyết định 116-CP ngày 14/3/1979: 'Thành lập xã Tà Nung tại vùng kinh tế mới của thành phố Đà Lạt' [Wikipedia 'Cam Ly – Đà Lạt' bản sửa 75554362; Địa chí Đà Lạt qua đoạn trích máy tìm kiếm cũng ghi QĐ 116-CP 14/3/1979]",
+      "du_kien": "Quyết định 116-CP ngày 14/3/1979: 'Thành lập xã Tà Nung tại vùng kinh tế mới của thành phố Đà Lạt' [Wikipedia 'Cam Ly – Đà Lạt' bản sửa 75554362; Địa chí Đà Lạt qua đoạn trích máy tìm kiếm cũng ghi QĐ 116-CP 14/3/1979]. Soát 05/12/2026: Địa chí chưa đọc được trang gốc, văn bản 116-CP không mở được (thuvienphapluat 403; data/chuyen/lang-biang.json cũng ghi không tìm thấy) → thực chất 1 nguồn (Wikipedia), hạ 'cao' → 'vừa', lời kể ghi 'Wikipedia ghi'",
       "nguon": [
        "https://vi.wikipedia.org/w/index.php?title=Cam_Ly_%E2%80%93_%C4%90%C3%A0_L%E1%BA%A1t&oldid=75554362",
        "docs/research/tu_lieu_xua/tn1_ta_nung_nam_ban.json"
       ],
-      "do_chac": "cao"
+      "do_chac": "vừa"
      },
      {
       "du_kien": "Chiêng, dệt thổ cẩm, rượu cần, đan chiếu Ndung, gùi, giàn bầu hồ lô; thác Cửa Thần (Liang Pông Yang), thác Vọng (Liang Pe Kbít) [Báo Nhân Dân 16/3/2018]; OpenStreetMap có nút 'Thác Vọng' 11808242193",
@@ -17686,7 +17696,7 @@
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_tn1_thac_gougah_ben_duong_cai_1919_humazur_6288.webp",
      "nam": "1919 (chụp 1917–1919)",
      "nam_so": "1919",
-     "thay_gi": "Thác Gougah khoảng 1917–1919: dòng sông rộng nhiều ghềnh, nước trắng đổ qua mấy bậc đá giữa rừng, cây thông phía trước, một ngọn núi tròn phía sau.",
+     "thay_gi": "Theo chú thích in trong sách 1919, thác Gougah khoảng 1917–1919: dòng sông rộng nhiều ghềnh, nước trắng đổ qua mấy bậc đá giữa rừng, cây thông phía trước, một ngọn núi tròn phía sau.",
      "goc_chup": "",
      "giay_phep": "Domaine public — ghi trên trang tài liệu Hum@zur (Université Côte d'Azur): \"Droits : Domaine public\"",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/6288",
@@ -17725,7 +17735,7 @@
    "chuyen_ke": {
     "tieu_de": "Niagara nhỏ, mỗi sách một chiều cao",
     "cau_mo": "Sắp tới thác Pongour rồi bà con. Hồi xưa, sách du lịch của người Pháp gọi con thác này là Niagara nhỏ.",
-    "bai_ke": "Bà con mình ơi, thác Pongour nằm trên sông Đa Nhim, xa Đà Lạt chừng năm chục cây số. Hồi người Pháp làm sách du lịch về Đà Lạt, con thác này đã có tên trong đó.\n\nCuốn sách in năm 1920 gọi đây là thác cao nhất vùng. Sách tả phía trên thác, khúc sông nằm phẳng như một cái hồ, dài hơn hai cây số, ngang chừng bốn trăm mét. Tới mép đá dựng đứng, nước đổ ào xuống. Mùa nước lớn, sách gọi nó là Niagara nhỏ, tiếng thác vang xa mấy cây số.\n\nSáu năm sau, một cuốn sách hướng dẫn khác cũng tả đúng khúc sông dài hai cây số, rộng bốn trăm mét đó, cũng nói tiếng thác dội đi xa.\n\nCó điều, chiều cao thì mỗi sách một con số. Sách 1920 ghi mép thác cao tám chục tới một trăm mét. Cuốn sau ghi nước hụt xuống tám chục mét. Tới năm 1930, cuốn sách nhỏ của ông André Bon lại ghi vách thác chỉ chừng ba chục mét, có lối mòn xuống tận chân. Còn Wikipedia tiếng Việt bây giờ ghi thác đổ từ gần bốn chục mét, rộng hơn trăm mét, qua bảy bậc đá. Vì sao lệch nhiều vậy, tụi em chưa thấy tài liệu nào giải thích.\n\nSách năm 1930 còn tả cảnh mùa mưa. Nước đục phù sa ầm ầm đổ lên đá, tiếng dội xa hơn ba cây số, rồi trải ra thành một cái hồ rộng, lặng ở dưới chân thác.\n\nVậy đó bà con. Con thác thì vẫn đó, chỉ có người viết sách mỗi người ghi một kiểu. Xuống tới chân thác, bà con thử tự ước xem nó cao chừng nào.",
+    "bai_ke": "Bà con mình ơi, thác Pongour nằm trên sông Đa Nhim, xa Đà Lạt chừng năm chục cây số. Hồi người Pháp làm sách du lịch về Đà Lạt, con thác này đã có tên trong đó.\n\nCuốn sách in năm 1920 gọi đây là thác cao nhất vùng. Sách tả phía trên thác, khúc sông nằm phẳng như một cái hồ, dài hơn hai cây số, ngang chừng bốn trăm mét. Tới mép đá dựng đứng, nước đổ ào xuống. Mùa nước lớn, sách gọi nó là Niagara nhỏ, tiếng thác vang xa mấy cây số.\n\nSáu năm sau, một cuốn sách hướng dẫn khác cũng tả đúng khúc sông dài hai cây số, rộng bốn trăm mét đó, cũng nói tiếng thác dội đi xa.\n\nCó điều, chiều cao thì mỗi sách một con số. Sách 1920 ghi mép thác cao tám chục tới một trăm mét. Cuốn sau ghi nước hụt xuống tám chục mét. Tới năm 1930, cuốn sách nhỏ của ông André Bon lại ghi vách thác chỉ chừng ba chục mét, có lối mòn xuống tận chân. Còn trang Wikipedia tiếng Việt thì ghi thác đổ từ gần bốn chục mét, rộng hơn trăm mét, qua bảy bậc đá. Vì sao lệch nhiều vậy, tụi em chưa thấy tài liệu nào giải thích.\n\nSách năm 1930 còn tả cảnh mùa mưa. Nước đục phù sa ầm ầm đổ lên đá, tiếng dội xa hơn ba cây số, rồi trải ra thành một cái hồ rộng, lặng ở dưới chân thác.\n\nVậy đó bà con. Con thác thì vẫn đó, chỉ có người viết sách mỗi người ghi một kiểu. Xuống tới chân thác, bà con thử tự ước xem nó cao chừng nào.",
     "nguon": [
      "https://vi.wikipedia.org/w/index.php?title=Th%C3%A1c_Pongour&oldid=74689203",
      "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220 (Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng, 1969) — docs/research/tu_lieu_xua/tvld_cao_nguyen_mien_thuong_1969.json",
@@ -17819,8 +17829,8 @@
    "chuyen_them": [
     {
      "tieu_de": "Rẽ đường đất, chờ mùa khô",
-     "cau_mo": "Mình đang đi về phía thác Pongour. Hồi xưa muốn vô tới đây phải rẽ khỏi đường cái, đi đường đất, mà phải canh mùa khô.",
-     "bai_ke": "Bà con mình ơi, hồi xưa đi coi thác Pongour là cả một chuyến đi, không phải ghé ngang là tới.\n\nSách du lịch năm 1920 chỉ đường như vầy. Từ Di Linh lên, qua cầu sông Đa Nhim chừng một cây số rưỡi thì rẽ trái. Chạy mười hai cây số đường xe qua một cánh rừng thưa đẹp. Rồi xuống đi bộ thêm một cây số lối mòn, dọc theo khúc sông phẳng ở phía trên thác.\n\nMười năm sau, cuốn sách nhỏ về Đà Lạt tính đường từ phía Đà Lạt xuống. Chạy tới cây số 46 thì gặp ngã rẽ. Thác cách Đà Lạt năm mươi hai cây số, đi xe chừng hai tiếng.\n\nNăm 1938, một cuốn sách du lịch tiếng Anh khen thác Pongour rất đáng coi. Xe hơi rẽ khỏi đường chính bảy cây số, theo đường đất, mà đường đó chỉ đi được vào mùa khô. Cũng năm đó, báo Điễn tín kể dịp lễ Phục sinh có đoàn giáo viên Nam Kỳ lên Đà Lạt chơi. Họ đi bộ xem thác Cam Ly, rồi tính đi xe hơi xuống xem thác Pongour với thác Gougah.\n\nHơn hai chục năm sau, sách du lịch tiếng Anh vẫn rủ khách đi picnic tới thác Pongour hay thác Gougah, đi về trong ngày. Một cuốn sách in ở Sài Gòn sau đó cũng ghi muốn vô thác Pongour phải rẽ đường đất chừng bảy cây số.\n\nVậy đó bà con. Lần tới vô thác, nhớ là hồi xưa khách Đà Lạt phải canh mùa khô, đi xe đường đất mới tới được đây.",
+     "cau_mo": "Mình đang đi về phía thác Pongour. Có cuốn sách năm 1938 ghi muốn vô tới đây phải rẽ khỏi đường cái, đi đường đất, mà chỉ đi được mùa khô.",
+     "bai_ke": "Bà con mình ơi, hồi xưa đi coi thác Pongour là cả một chuyến đi, không phải ghé ngang là tới.\n\nSách du lịch năm 1920 chỉ đường như vầy. Từ Di Linh lên, qua cầu sông Đa Nhim chừng một cây số rưỡi thì rẽ trái. Chạy mười hai cây số đường xe qua một cánh rừng thưa đẹp. Rồi xuống đi bộ thêm một cây số lối mòn, dọc theo khúc sông phẳng ở phía trên thác.\n\nMười năm sau, cuốn sách nhỏ về Đà Lạt tính đường từ phía Đà Lạt xuống. Chạy tới cây số 46 thì gặp ngã rẽ. Thác cách Đà Lạt năm mươi hai cây số, đi xe chừng hai tiếng.\n\nNăm 1938, một cuốn sách du lịch tiếng Anh khen thác Pongour rất đáng coi. Xe hơi rẽ khỏi đường chính bảy cây số, theo đường đất, mà đường đó chỉ đi được vào mùa khô. Cũng năm đó, báo Điễn tín kể dịp lễ Phục sinh có đoàn giáo viên Nam Kỳ lên Đà Lạt chơi. Họ đi bộ xem thác Cam Ly, rồi tính đi xe hơi xuống xem thác Pongour với thác Gougah.\n\nHơn hai chục năm sau, sách du lịch tiếng Anh vẫn rủ khách đi picnic tới thác Pongour hay thác Gougah, đi về trong ngày. Một cuốn sách in ở Sài Gòn sau đó cũng ghi muốn vô thác Pongour phải rẽ đường đất chừng bảy cây số.\n\nVậy đó bà con. Lần tới vô thác, nhớ là có thời khách Đà Lạt phải canh mùa khô, đi xe đường đất mới tới được đây.",
      "nguon": [
       "Bouvard & Millet 1920, tr. PDF 35 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json",
       "Bouvard & Millet 1920, tr. PDF 36 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json",

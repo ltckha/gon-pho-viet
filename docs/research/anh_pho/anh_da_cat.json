@@ -2686,7 +2686,7 @@
  },
  {
   "da_soat_hinh": "2026-12-05",
-  "ghi_chu": "Cắt phần ảnh khỏi trang sách (bỏ khung, chú thích), thu về 1280 px. Chú thích IN trong sách 1919 ghi rõ 'Les cascades de Gou-Gah'; thẻ chủ đề do thư viện thêm sau lại ghi 'Thác Datanla' và toạ độ Datanla — em theo chú thích in: ảnh là dòng sông rộng nhiều ghềnh (Madrolle 1926: Đa Nhim rộng 50 m ở thác Gougah), không giống khe suối hẹp của Datanla. Kho trước để 'khong_ro_cho' (humazur/anh.json) — nhờ phiên soát xem lại.",
+  "ghi_chu": "Cắt phần ảnh khỏi trang sách (bỏ khung, chú thích), thu về 1280 px. Chú thích IN trong sách 1919 ghi rõ 'Les cascades de Gou-Gah'; thẻ chủ đề do thư viện thêm sau lại ghi 'Thác Datanla' và toạ độ Datanla — em theo chú thích in: ảnh là dòng sông rộng nhiều ghềnh (Madrolle 1926: Đa Nhim rộng 50 m ở thác Gougah), không giống khe suối hẹp của Datanla. Kho trước để 'khong_ro_cho' (humazur/anh.json) — nhờ phiên soát xem lại. Soát 05/12/2026: GIỮ ở Gougah. Trang Hum@zur ghi tiêu đề in 'Les cascades de Gou-Gah' (bản tiếng Anh 'The falls of Gou-Gah'); phần mô tả thư viện viết 'Vue des chutes de Gougah (Thac Datanla)' — tức người lập thẻ tưởng Gougah là tên khác của Datanla (hai thác cách nhau ~30 km), nên thẻ Datanla là lỗi đồng nhất tên, không phải bằng chứng riêng. Ảnh: sông rộng nhiều nhánh, nhiều ghềnh, núi cao phía sau — không giống khe suối Datanla; khớp sông Đa Nhim rộng 50 m (Madrolle 1926). Còn sót: có thể là một thác khác trên Đa Nhim (Liên Khương), nên lời mô tả ghi 'theo chú thích in'.",
   "giay_phep": "Domaine public — ghi trên trang tài liệu Hum@zur (Université Côte d'Azur): \"Droits : Domaine public\"",
   "goc_chup": "Từ bờ cao giữa bụi cây nhìn xuống dòng sông, núi phía sau",
   "khong_ro_cho": false,
@@ -2697,7 +2697,7 @@
   "tac_gia": "René Tétart — sách 'L'Indochine française. I, Annam' (Gouvernement général de l'Indochine, 1919), tr. 167",
   "ten_goc": "Au Lang-Bian. – Les cascades de Gou-Gah dans la forêt vierge.",
   "tep": "ban_do_da_lat/chuyen_xua/anh/photo_tn1_thac_gougah_ben_duong_cai_1919_humazur_6288.webp",
-  "thay_gi": "Thác Gougah khoảng 1917–1919: dòng sông rộng nhiều ghềnh, nước trắng đổ qua mấy bậc đá giữa rừng, cây thông phía trước, một ngọn núi tròn phía sau.",
+  "thay_gi": "Theo chú thích in trong sách 1919, thác Gougah khoảng 1917–1919: dòng sông rộng nhiều ghềnh, nước trắng đổ qua mấy bậc đá giữa rừng, cây thông phía trước, một ngọn núi tròn phía sau.",
   "the_1963": null,
   "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/6288"
  },

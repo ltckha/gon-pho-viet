@@ -1,0 +1,65 @@
+{
+ "slug": "lk1-lien-nghia-tung-nghia",
+ "ten": "Liên Nghĩa (Tùng Nghĩa xưa)",
+ "ten_cu": "Đại xã Tùng Nghĩa, xã Tùng Nghĩa",
+ "ten_noi": "Liên Nghĩa (Tùng Nghĩa xưa)",
+ "loai": "chuyen_xua",
+ "chu_de": "lập làng, tên ấp",
+ "tieu_de": "Tùng Nghĩa, những ấp mang tên quê Bắc",
+ "cau_mo": "Vô tới Liên Nghĩa rồi bà con. Một bài nghiên cứu kể chỗ này trước kia là xã Tùng Nghĩa, có mấy ấp mang tên những vùng quê ngoài Bắc.",
+ "bai_ke": "Bà con mình ơi, thị trấn Liên Nghĩa cũ bây giờ thuộc xã Đức Trọng. Tên xưa của vùng đất này là Tùng Nghĩa.\n\nMột bài nghiên cứu trên tạp chí của Đại học Sư phạm TP.HCM kể lại chuyện lập làng. Năm 1954, nhiều bà con người Tày, người Thái từ miền núi phía Bắc vào Lâm Đồng. Lúc đầu có ý cho bà con ở gần sân bay Cam Ly, nhưng đại diện bà con không chịu, vì đường vô khó, lại gần như không có sông suối lấy nước làm ăn.\n\nSau cùng, vùng đất từ thác Liên Khàng tới thác Gougah được chọn, đặt tên là Đại xã Tùng Nghĩa. Bài viết ghi những người tới đầu tiên có hơn bảy trăm người Tày, hơn năm trăm người Thái và ít người Kinh. Mấy tháng sau có thêm bà con người Nùng.\n\nRồi xã chia năm ấp: Cao Bắc Lạng, Cao Thái Sơn, Thái, Nam Sơn, Lục Nam. Bài viết giải tên ấp Nam Sơn là ghép từ Lục Nam với Sơn Động, quê bà con Nùng ở Bắc Giang. Hồi mới tới, người Nùng ở đây trồng lúa mùa mưa, mùa khô trồng rau cải, khoai tây, hành tỏi.\n\nNăm 1984, xã Tùng Nghĩa với một phần xã Liên Hiệp nhập thành thị trấn Liên Nghĩa. Có lẽ chữ Liên Nghĩa ghép từ Liên Hiệp với Tùng Nghĩa, nhưng chưa thấy nguồn nào nói rõ.\n\nVề sau các thôn đổi thành khu phố đánh số. Bài viết ghi ấp Cao Bắc Lạng thành khu 7 với khu 9, ấp Nam Sơn thành khu 8, 10, 12.\n\nVậy đó bà con. Tên ấp giờ thành con số, mà tên cũ của nhiều khu phố ở Liên Nghĩa vẫn gợi về những miền quê xa ngoài Bắc.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Nay thị trấn Liên Nghĩa cũ thuộc xã Đức Trọng (Nghị quyết 1671/NQ-UBTVQH15: Liên Nghĩa + Phú Hội → xã Đức Trọng) [Wikipedia 'Đức Trọng (xã)' 75837090; data/lam-dong/nq1671.json]",
+   "nguon": [
+    "https://vi.wikipedia.org/w/index.php?title=%C4%90%E1%BB%A9c_Tr%E1%BB%8Dng_(x%C3%A3)&oldid=75837090",
+    "data/lam-dong/nq1671.json"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Bài Nguyễn Thị Hà Giang, Tạp chí KH ĐHSP TP.HCM 17(10) 2020, tr. 1738 (dẫn Tran 1971): người Thái, Tày không nhận chỗ gần sân bay Cam Ly vì đường khó, hầu như không có sông ngòi lấy nước; chọn vùng từ thác Liên Khàng tới thác Gougah, đặt tên Đại xã Tùng Nghĩa; 16/11/1954: 745 người Tày ('Thổ'), 523 người Thái, ít người Kinh; 15/4/1955 thêm 363 người Nùng — một nguồn → bài giữ 'bài nghiên cứu kể', 'bài viết ghi'. Bỏ bối cảnh chính trị, quân sự (hiệp định, quân đội, chính quyền)",
+   "nguon": [
+    "https://journal.hcmue.edu.vn/index.php/hcmuejos/article/download/2877/2747/4133#page=2",
+    "docs/research/tu_lieu_xua/lk1_lien_khuong_duc_trong.json"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Năm ấp Cao Bắc Lạng, Cao Thái Sơn, Thái, Nam Sơn, Lục Nam [bài 2020, tr. 1739, dẫn Đảng bộ huyện Đức Trọng 2015]; Nam Sơn = Lục Nam + Sơn Động (Bắc Giang); người Nùng trồng lúa mùa mưa, rau cải, khoai tây, hành tỏi mùa khô [tr. 1740] — một nguồn → 'bài viết giải'",
+   "nguon": [
+    "https://journal.hcmue.edu.vn/index.php/hcmuejos/article/download/2877/2747/4133#page=3",
+    "https://journal.hcmue.edu.vn/index.php/hcmuejos/article/download/2877/2747/4133#page=4"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "6/3/1984 Quyết định 38-HĐBT lập thị trấn Liên Nghĩa từ xã Tùng Nghĩa và thôn Liên Hiệp, xóm I thôn Tân Hiệp (xã Liên Hiệp) [Wikipedia 'Đức Trọng (xã)' 75837090; bài 2020 tr. 1739] → hai nguồn. 'Liên Nghĩa ghép từ Liên Hiệp + Tùng Nghĩa' là suy luận → 'có lẽ… chưa thấy nguồn nào nói rõ'",
+   "nguon": [
+    "https://vi.wikipedia.org/w/index.php?title=%C4%90%E1%BB%A9c_Tr%E1%BB%8Dng_(x%C3%A3)&oldid=75837090",
+    "https://journal.hcmue.edu.vn/index.php/hcmuejos/article/download/2877/2747/4133#page=3"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "1993 đổi thôn thành 12 khu phố đánh số; Cao Bắc Lạng → khu 7, 9; Nam Sơn → khu 8, 10, 12 [bài 2020 tr. 1739] — một nguồn → 'bài viết ghi'; bài không nêu năm 1993 (giữ tối đa 2 mốc năm). Wikipedia 75837090: sau sáp nhập 2025 xã Đức Trọng có 49 thôn (thôn 1–34 và thôn có tên); Nghị quyết 37/NQ-HĐND 19/6/2026 gộp còn 24 thôn (thôn 1–17 và 7 thôn có tên) — vd. thôn 7 + thôn 9 cũ thành thôn 5. Bài chỉ kể việc đánh số khu phố theo bài 2020",
+   "nguon": [
+    "https://journal.hcmue.edu.vn/index.php/hcmuejos/article/download/2877/2747/4133#page=3",
+    "https://vi.wikipedia.org/w/index.php?title=%C4%90%E1%BB%A9c_Tr%E1%BB%8Dng_(x%C3%A3)&oldid=75837090"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Toạ độ: nút OpenStreetMap 12925900846 'Liên Nghĩa' (place=town) 11.7360349, 108.3740405, xã Đức Trọng; tra Nominatim 05/12/2026",
+   "nguon": [
+    "https://www.openstreetmap.org/node/12925900846"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.7360349,
+ "lon": 108.3740405,
+ "ngay_kiem": "2026-12-05",
+ "chua_chac": false,
+ "ghi_chu": "Nơi mới. Hai mốc năm: 1954, 1984. Lõi chuyện lập làng chỉ một bài nghiên cứu (dẫn luận văn 1971) → giữ chữ 'bài nghiên cứu kể / bài viết ghi' ở mọi câu; phần lập thị trấn 1984 hai nguồn. Bỏ: lý do đi (hiệp định, quân đội Pháp), chính sách chính quyền, tên người dẫn đầu, so sánh cách làm ruộng giữa các dân tộc. Chưa có ảnh tự do (ảnh Flickr bưu điện Liên Nghĩa của courthouselover: all rights reserved — ghi CSV). Soát độc lập 05/12/2026: câu cũ \"Người Nùng ở đây trồng lúa mùa mưa…\" (đọc như nay) → \"Hồi mới tới, người Nùng ở đây trồng lúa mùa mưa…\" (bài 2020 tr. 1740 tả giai đoạn mới định cư, dẫn Tran 1971). Dòng nguồn: sửa 'nay thôn đánh số 1–34' → 24 thôn sau Nghị quyết 37/NQ-HĐND 19/6/2026 (Wikipedia 75837090)."
+}

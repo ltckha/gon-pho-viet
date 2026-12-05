@@ -1,0 +1,256 @@
+{
+ "tai_lieu": {
+  "ten": "Bổ sung vùng Liên Khương – Đức Trọng (đợt lk1): thác Liên Khương (Lieng Khang) trong sách 1926, ảnh in 1934, sách 1930, sách du lịch 1992 và báo nay (đá bazan, tên 'kiến vàng'); thác 'Fimnon' 1906 (có lẽ Liên Khương); sân bay Liên Khương — công trường 1942, hồi ký 1949, năm '1933' của sách sau này, DC-3 1957, chuyến dân sự chạy lại 1992, nhà ga hình hoa cúc quỳ 2009; Phi Nôm — làng giữa ruộng, ngã ba đường Dran / Ban Mê Thuột (1920–1930), hai quốc lộ nay; Liên Nghĩa — Đại xã Tùng Nghĩa 1954, năm ấp, thị trấn 1984",
+  "tac_gia": "Nhiều nguồn: Cl. Madrolle 1926; André Bon 1930; P. Bouvard & F. Millet 1920 (Gallica, PDF anh Kha tải 04/12/2026); Agence économique de l'Indochine, album 'L'Indochine française : les montagnes' 1934 (Hum@zur 6899); báo xưa trích lại trong entreprises-coloniales.fr (La Dépêche coloniale 21/2/1906; L'Écho annamite 21/1/1942; hồi ký Decoux 1949); Võ Lê Hồng, Dalat Langbiang (in đầu thập niên 1990, Thư viện Lâm Đồng); Nguyễn Thị Hà Giang, Tạp chí KH ĐHSP TP.HCM 17(10) 2020; Báo CAND 30/10/2026; Tiền Phong 27/12/2009; Người Quan Sát 2/8/2026; Wikipedia (vi: Thác Liên Khương 74500750, Đức Trọng (xã) 75837090, Sân bay quốc tế Liên Khương 75618575; en: Lien Khuong International Airport 1379055027); OpenStreetMap",
+  "nam": "1906–2026",
+  "link": "Gallica (bản PDF anh Kha tải, không có mã ark) · https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf · https://humazur.univ-cotedazur.fr/s/humazur/item/6899 · https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29 · https://journal.hcmue.edu.vn/index.php/hcmuejos/article/download/2877/2747/4133 · https://cand.vn/da-nhim-dong-song-cua-nhung-huyen-tich-post825909.html · https://www.tienphong.vn/xa-hoi/san-bay-lien-khuong-tro-thanh-cang-hang-khong-quoc-te-181615.tpo · https://nguoiquansat.vn/san-bay-duy-nhat-cua-viet-nam-lay-cam-hung-tu-hoa-da-quy-duoc-phap-xay-dung-gan-100-nam-truoc-cua-ngo-giao-thong-quan-trong-cua-tieu-paris-307860.html",
+  "ban_quyen": "Madrolle 1926, Bon 1930, Bouvard 1920: Gallica, dùng không thương mại, ghi nguồn (chỉ dùng chữ). Báo xưa trong entreprises-coloniales.fr: tập trích để mở. Ảnh Hum@zur 1934: Domaine public. Sách 1992, bài nghiên cứu 2020, báo 2009–2026, Wikipedia (CC BY-SA 4.0): còn bản quyền — chỉ trích ngắn, ghi nguồn.",
+  "ngay_kiem": "2026-12-05",
+  "ghi_chu": "Đợt 'viet-chuyen-noi' vùng Liên Khương – Đức Trọng (chuyện lk1-). Câu trích sách so máy với chữ trang PDF trong docs/research/tai_lieu_goc_gallica/ (pdftotext); báo xưa so với bản chữ PDF entreprises-coloniales tải lại 05/12/2026 (Dalat_Station_d_altitude.pdf, 188 trang); Võ Lê Hồng và bài HCMUE so với bản chữ PDF tải 05/12; chú thích ảnh Hum@zur so với trang tài liệu; CAND, Tiền Phong, Người Quan Sát đọc qua công cụ đọc trang; Wikipedia so với bản chữ API 05/12. Không chép lại dữ kiện đã có: bouvard (thác Gougah và Liên Khương — cột chỉ đường; Phi Nôm, K'Long giữa ruộng), tvld_cao_nguyen_mien_thuong_1969 (thác 29 km; đường băng 1.480 m), tvld_xua_nay_2003 (sân bay Liên Khàng 1951, 34 km²), hal_truong_thi_lan_huong_2019 (1933 / 1947–48), vo_le_hong (đường băng 1.480 m; chỉ đường bộ 1991; Fimnom Fork), visit_vietnam_1961 (DC-3 55 phút), tuoitre_2003_2017 (nhà ga 26/12/2009), wikipedia_bien_nien_su (1947, 2/1961, 2004), eberhardt_1914 (thác Đa Nhim 4 km trước Phi Nôm), ec_tram_nghi_mat_1917_1954 (Fimnon 1.100 m, 1923), dd1 (Phi Nôm vào xứ Chu Ru). LỆCH ghi lại: năm mở sân bay — sách sau này (Võ Lê Hồng, luận án 2019, Wikipedia tiếng Anh, Người Quan Sát) ghi 1933; báo đúng thời (L'Écho annamite 1/1942) tả công trường 'sân bay mới' và hồi ký 1949 ghi đó là lần đầu Đà Lạt có sân bay riêng → chuyện không nêu 1933. Kích thước thác: Wikipedia 200 m × 50 m ≠ sách 1926 / ảnh 1934 / sách 1992 (100 m, tụt 15 m). Bỏ: quân sự (sân bay thời chiến, máy bay chiến đấu 1945, lính Pháp 1954), chính trị (hiệp định, chính quyền), giá vé, vốn đầu tư, tên người còn sống."
+ },
+ "du_kien": [
+  {
+   "noi": "Thác Liên Khương — lòng sông đá núi lửa",
+   "nam": 1926,
+   "trich_goc": "Cascades du Lieng Khang en contre-bas de la route. Le lit du Da Nhim, large de 100 mèt., subit une dénivellation [...] de 15 mèt. dans les coulées volcaniques.",
+   "dien_giai": "Sách 1926, tuyến Di Linh – Đà Lạt, cây số 143: thác Lieng Khang nằm thấp hơn mặt đường; lòng sông Đa Nhim rộng 100 m, tụt xuống 15 m trên các dòng nham thạch (đá núi lửa). Câu nằm vắt qua hai trang (PDF 80 → 81, chỗ [...] là đầu trang '[R. 19] MONTS DU PANDARANG 71').",
+   "trang": "tr. in 70–71 · PDF tr. 80–81",
+   "nguon_trich": "Madrolle 1926, tr. PDF 80–81 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc (ảnh in 1934 của Agence économique ghi cùng số 100 m, 15 m, đá bazan; Võ Lê Hồng 1992: rộng ~100 m, đá bazan)"
+  },
+  {
+   "noi": "Thác Liên Khương — chú thích ảnh in 1934",
+   "nam": 1934,
+   "trich_goc": "Ici, le Da Nhim, affluent du Dong Nai, large d'une centaine de mètres, saute une dénivellation de 15 m. dans une coulée de basaltes noirs et très durs.",
+   "dien_giai": "Chú thích tấm ảnh in 'Chutes de Lien Khang (Sud-Annam)' trong album 'L'Indochine française : les montagnes' (Agence économique de l'Indochine, 1934): sông Đa Nhim rộng chừng trăm mét, tụt 15 m trên dòng đá bazan đen rất cứng, ở độ cao chừng 1.000 m, hai bờ rừng rậm, các mỏm đá giữa dòng cũng phủ cây. Ảnh Hum@zur ghi 'Droits : Domaine public'; năm chụp ghi '1917-1934 ?' (1934 là năm album in).",
+   "trang": "Hum@zur item 6899 (cote PH19-24, ảnh số 25)",
+   "link_trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/6899",
+   "do_chac": "chắc (khớp Madrolle 1926)"
+  },
+  {
+   "noi": "Thác Liên Khương — truyền thuyết kiến",
+   "nam": "khoảng 1991",
+   "trich_goc": "There used to be a lot of red ants in the areaaround the falls, which the K'Ho ethnic people tried to burp many times but could not extinguish.Later, water rose and washed them away.",
+   "dien_giai": "Sách du lịch Dalat Langbiang (Võ Lê Hồng, in đầu thập niên 1990): quanh thác xưa có rất nhiều kiến đỏ, người Cơ Ho đốt nhiều lần không hết; sau nước dâng cuốn trôi chúng. Lỗi OCR giữ nguyên: 'areaaround' = 'area around', 'burp' = 'burn'.",
+   "trang": "tờ PDF 50",
+   "link_trang": "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=50",
+   "do_chac": "chắc cho lời sách (Wikipedia 'Thác Liên Khương' 74500750 và báo CAND 30/10/2026 kể cùng truyền thuyết, gọi là kiến vàng)"
+  },
+  {
+   "noi": "Thác Liên Khương — đá bazan, mùa khô cạn",
+   "nam": "khoảng 1991",
+   "trich_goc": "The waterfall is about 100m wide !tb ✓'.ÍIIOÍ slowly flows over a rugged bed of basalt.",
+   "dien_giai": "Sách Võ Lê Hồng: thác rộng chừng 100 m, nước chảy chậm trên lòng đá bazan gồ ghề; câu sau (OCR nát: 'In íh<ỉ •■■•nnyseason, the falls dries up exposing its rod…') có lẽ là 'mùa nắng thác cạn, lộ đá'. Thác cách Đà Lạt 30 km, bên trái Quốc lộ 20. Chữ rác '!tb ✓'.ÍIIOÍ' là lỗi OCR (có lẽ 'and the water').",
+   "trang": "tờ PDF 50",
+   "link_trang": "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=50",
+   "do_chac": "chắc phần 100 m, đá bazan; phần mùa khô cạn đọc qua OCR nát — 'có lẽ' (Wikipedia 74500750 cũng ghi tháng 12 – tháng 6 thác ít nước)"
+  },
+  {
+   "noi": "Thác Liên Khương — nghĩa tên Liên Khàng",
+   "nam": 2026,
+   "trich_goc": "Trước đây thác có tên Liên Khàng, \"liên\" là thác, \"khàng\" là kiến vàng.",
+   "dien_giai": "Báo Công an nhân dân 30/10/2026 ('Khám phá Đa Nhim: dòng sông của những huyền tích', Hoàng Ngọc Thanh): tên cũ Liên Khàng — 'liên' là thác, 'khàng' là kiến vàng; tên gắn với truyền thuyết búa sét đánh tan kiến chúa. Thác ở xã Đức Trọng, sát Quốc lộ 20, chỗ bắt đầu đoạn cao tốc lên Đà Lạt. Đọc bằng công cụ đọc trang 05/12/2026.",
+   "trang": "Báo CAND, 30/10/2026",
+   "link_trang": "https://cand.vn/da-nhim-dong-song-cua-nhung-huyen-tich-post825909.html",
+   "do_chac": "chắc (Wikipedia 'Thác Liên Khương' bản 74500750: 'Liêng: thác; Khàng: ong vò vẽ hay kiến vàng' — Wikipedia ghi thêm nghĩa 'ong vò vẽ')"
+  },
+  {
+   "noi": "Thác Liên Khương — tên trong Wikipedia",
+   "nam": 2026,
+   "trich_goc": "có tên cũ là Liên Khàng (Liêng: thác; Khàng: ong vò vẽ hay kiến vàng)",
+   "dien_giai": "Trang Wikipedia tiếng Việt 'Thác Liên Khương' (bản 74500750, đọc 05/12/2026): tên cũ Liên Khàng; thác trên sông Đa Nhim, xã Đức Trọng, cạnh Quốc lộ 20, cách sân bay khoảng 1 km; ghi thác 'rộng khoảng 200m, cao 50m' — LỆCH với sách 1926 / ảnh 1934 (100 m, tụt 15 m) và Võ Lê Hồng (100 m) → chuyện dùng số của nguồn xưa, ghi 'sách 1926'. Ghi 2008 Sở VH-TT đề nghị thu hồi xếp hạng di tích vì thác cạn — một nguồn, không dùng.",
+   "trang": "mục mở đầu",
+   "link_trang": "https://vi.wikipedia.org/w/index.php?title=Th%C3%A1c_Li%C3%AAn_Kh%C6%B0%C6%A1ng&oldid=74500750",
+   "do_chac": "vừa (Wikipedia; nghĩa tên khớp CAND 2026)"
+  },
+  {
+   "noi": "Thác Liên Khương — ngã rẽ cây số 33",
+   "nam": 1930,
+   "trich_goc": "bifurquer à gauche au kilomètre 33 (chute de Liênkhàng) — prendre alors la route de Banméthuot qui est automobilable pendant 26 kilomètres jusqu'au village de Fyan",
+   "dien_giai": "Sách Bon 1930, chuyến đi Ban Mê Thuột: từ Đà Lạt xuống phía Di Linh, rẽ trái ở cây số 33 (chỗ thác Liên Khàng), theo đường Ban Mê Thuột chạy ô tô được 26 km tới làng Fyan, xa hơn phải đi ngựa, có phu. ('Liênkhàng' = gạch nối cuối dòng 'Liên-khàng'.)",
+   "trang": "tr. in 28 · PDF tr. 52",
+   "nguon_trich": "Bon 1930, tr. PDF 52 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Thác 'Fimnon' (có lẽ thác Liên Khương) — ý lấy điện kéo tàu",
+   "nam": 1906,
+   "trich_goc": "Ce sont elles que le service des travaux publics s'était proposé d'utiliser pour trouver l'énergie nécessaire à la traction du chemin de fer du Langbian dans la montée de Dran à Dalat.",
+   "dien_giai": "La Dépêche coloniale 21/2/1906 (thư phóng viên đi theo đoàn từ Đà Lạt xuống Di Linh, 7/1/1906): đoàn ghé 'thác Fimmoun [Fimnon]' — Sở Công chánh từng tính dùng thác này lấy điện kéo tàu đường sắt Lang Biang lên dốc Dran – Đà Lạt. Thác nào: Eberhardt 1914 tả 'thác Đa Nhim' 4 km trước Phi Nôm, rộng chừng trăm mét (khớp bề rộng Liên Khương ở Madrolle 1926) → có lẽ là thác Liên Khương, CHƯA CHẮC. Chưa dùng vào chuyện.",
+   "trang": "PDF tr. 17 · La Dépêche coloniale, 21/2/1906, p. 1",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=17",
+   "do_chac": "chắc cho lời báo; thác nào là suy ra — chưa chắc"
+  },
+  {
+   "noi": "Sân bay Liên Khương — công trường 1942",
+   "nam": 1942,
+   "trich_goc": "le gouverneur général a inspecté les chantiers du nouveau terrain d'aviation de Liên-Khanh, destiné à desservir ultérieurement Dalat.",
+   "dien_giai": "L'Écho annamite 21/1/1942 (tr. 3): trên đường về, Toàn quyền xem các công trường của 'sân bay mới ở Liên-Khanh', làm để sau này phục vụ Đà Lạt. Báo đúng thời đó → sân bay lớn ở Liên Khương đang xây đầu năm 1942. LỆCH với Võ Lê Hồng 1992 / luận án Trương Thị Lan Hương 2019 / Wikipedia tiếng Anh ('hoạt động từ 1933, đường băng đất 700 m') — có lẽ trước đó đã có bãi đất nhỏ; nguồn đúng thời chưa thấy nói 1933.",
+   "trang": "PDF tr. 155 · L'Écho annamite, 21/1/1942, p. 3",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=155",
+   "do_chac": "chắc (báo đúng thời; khớp hồi ký 1949 và bài Prenn 1942 trong kho: 'sân máy bay người ta tính lập ở Liên Khương')"
+  },
+  {
+   "noi": "Sân bay Liên Khương — sân bay đầu tiên phục vụ Đà Lạt",
+   "nam": 1949,
+   "trich_goc": "Pour la première fois, un aérodrome desservant Dalat fut d'autre part équipé à Lien-Khan, dans la proximité immédiate de ce centre.",
+   "dien_giai": "Hồi ký của Toàn quyền Decoux 'À la barre de l'Indochine' (Plon, 1949, tr. 458, trích lại trong tập entreprises-coloniales): lần đầu có một sân bay phục vụ Đà Lạt được trang bị ở Lien-Khan; câu sau: 'Le terrain en question est, depuis quatre ans, utilisé à peu près exclusivement pou les liaisons courantes Saïgon-Dalat' (lỗi gốc 'pou' = 'pour') — bốn năm nay dùng gần như chỉ cho các chuyến bay thường Sài Gòn – Đà Lạt. Hồi ký của người trong cuộc, viết sau → hạng sách sau này.",
+   "trang": "PDF tr. 167 · Decoux 1949, tr. 458",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=167",
+   "do_chac": "chắc (khớp L'Écho annamite 1942)"
+  },
+  {
+   "noi": "Sân bay Liên Khương — năm mở theo sách 1992",
+   "nam": "khoảng 1991",
+   "trich_goc": "It came into operation in 1933 after three years of construction. The 700-metre runway was paved with earth and could only take aircraft with a carrying capacity under 2 tons.",
+   "dien_giai": "Võ Lê Hồng (Dalat Langbiang, in đầu thập niên 1990): sân bay cách Đà Lạt chừng 30 km, chạy từ 1933 sau ba năm xây, đường băng đất 700 m, chỉ đón máy bay dưới 2 tấn. LỆCH với báo 1942 / hồi ký 1949 (xem hai dữ kiện trên) → chuyện không nêu năm 1933, chỉ nói 'có sách sau này ghi sân bay có từ sớm hơn'. Bỏ câu kế tiếp (sửa sân bay cho máy bay chiến đấu 1945 — quân sự).",
+   "trang": "tờ PDF 17",
+   "link_trang": "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=17",
+   "do_chac": "vừa (sách sau này; năm lệch với báo đúng thời)"
+  },
+  {
+   "noi": "Sân bay Liên Khương — chuyến DC-3 Sài Gòn – Đà Lạt",
+   "nam": 1957,
+   "trich_goc": "In 1957 there was a commercial flight five days a week from Saigon to Dalat, operated by Air Vietnam utilising a Douglas DC-3.",
+   "dien_giai": "Wikipedia tiếng Anh 'Lien Khuong International Airport' (bản 1379055027): năm 1957 có chuyến bay thương mại năm ngày một tuần Sài Gòn – Đà Lạt của Air Vietnam bằng DC-3, bay tiếp đi Ban Mê Thuột; 1962 lên hai chuyến một ngày. Khớp sách Visit Fascinating Vietnam 1961 (trong kho: '55 minutes by DC3 from Saigon'). Bỏ phần quân sự của trang.",
+   "trang": "mục History",
+   "link_trang": "https://en.wikipedia.org/w/index.php?title=Lien_Khuong_International_Airport&oldid=1379055027",
+   "do_chac": "chắc (khớp visit_vietnam_1961.json)"
+  },
+  {
+   "noi": "Sân bay Liên Khương — chuyến bay dân sự chạy lại",
+   "nam": "1992",
+   "trich_goc": "Since 1992 Lien Khuong Airport resumed its civil services with Ho Chi Minh - Lien Khuong, and Huế – Lien Khuong on Yak-40, later replaced by ATR 72.",
+   "dien_giai": "Wikipedia tiếng Anh (bản 1379055027): từ 1992 sân bay chạy lại chuyến dân sự TP.HCM – Liên Khương, Huế – Liên Khương bằng Yak-40, sau đổi ATR 72. Khớp Võ Lê Hồng (viết ~1991): 'At present, the unique means of transport to Dalat is by land' (vo_le_hong_dalat_langbiang_1992.json).",
+   "trang": "mục History",
+   "link_trang": "https://en.wikipedia.org/w/index.php?title=Lien_Khuong_International_Airport&oldid=1379055027",
+   "do_chac": "vừa (Wikipedia; khớp ý với sách 1992)"
+  },
+  {
+   "noi": "Sân bay Liên Khương — nhà ga hình hoa cúc quỳ (2009)",
+   "nam": 2009,
+   "trich_goc": "được thiết kế như một đóa cúc quỳ khổng lồ với những cánh hoa vàng rực",
+   "dien_giai": "Tiền Phong 27/12/2009 (Kim Anh): 26/12 khánh thành nhà ga mới, một trệt một lầu, 12.400 m², vẽ như một đóa cúc quỳ khổng lồ cánh vàng; trước mắt khai thác chuyến bay quốc tế nối Đà Lạt – Lâm Đồng với vài nước Đông Nam Á. Đọc bằng công cụ đọc trang 05/12/2026.",
+   "trang": "Tiền Phong, 27/12/2009",
+   "link_trang": "https://www.tienphong.vn/xa-hoi/san-bay-lien-khuong-tro-thanh-cang-hang-khong-quoc-te-181615.tpo",
+   "do_chac": "chắc (Tuổi Trẻ 27/12/2009 trong kho: khánh thành 26/12; Người Quan Sát 2/8/2026 và Wikipedia tiếng Việt 75618575: lấy ý hoa dã quỳ / cúc quỳ)"
+  },
+  {
+   "noi": "Sân bay Liên Khương — mái hình cánh hoa dã quỳ",
+   "nam": 2026,
+   "trich_goc": "Ý tưởng thiết kế công trình được lấy cảm hứng từ hoa dã quỳ.",
+   "dien_giai": "Người Quan Sát 2/8/2026 (Khánh Linh): nhà ga lấy ý hoa dã quỳ, mái sảnh uốn cong theo hai phương mô phỏng cánh hoa; sân bay tạm dừng tháng 3/2026 để nâng cấp, dự kiến chạy lại 19/8/2026. Bài cũng ghi 'xây dựng và hoạt động … từ năm 1933' (chép lại, lệch báo 1942). Đọc bằng công cụ đọc trang 05/12/2026.",
+   "trang": "Người Quan Sát, 2/8/2026",
+   "link_trang": "https://nguoiquansat.vn/san-bay-duy-nhat-cua-viet-nam-lay-cam-hung-tu-hoa-da-quy-duoc-phap-xay-dung-gan-100-nam-truoc-cua-ngo-giao-thong-quan-trong-cua-tieu-paris-307860.html",
+   "do_chac": "chắc phần dã quỳ (khớp Tiền Phong 2009, Wikipedia 75618575)"
+  },
+  {
+   "noi": "Phi Nôm — làng giữa ruộng, có trạm",
+   "nam": 1926,
+   "trich_goc": "149 k., Phi-mun (1.043 mèt. alt.), avec de nombreuses rizières. Tram.",
+   "dien_giai": "Sách 1926, tuyến Di Linh – Đà Lạt, cây số 149: Phi Nôm (viết Phi-mun) cao 1.043 m, nhiều ruộng lúa, có trạm nghỉ (tram). Câu kế (vào xứ Chu Ru) đã có ở dd1_don_duong_da_nhim_ngoan_muc.json, không chép lại.",
+   "trang": "tr. in 71 · PDF tr. 81",
+   "nguon_trich": "Madrolle 1926, tr. PDF 81 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc (Bouvard 1920: làng Fimnon giữa ruộng lúa rộng)"
+  },
+  {
+   "noi": "Phi Nôm — ngã ba đi Dran và Ban Mê Thuột",
+   "nam": 1926,
+   "trich_goc": "ROUTES : 1° sur Dran, Krong-pha, Tour-Cham (95 k.) et Phan-rang [...] 2° de Ban Me-thuot (174 k.) par Juikra et Me-bac.",
+   "dien_giai": "Sách 1926, mục 'đường' ở Phi Nôm: một ngả đi Dran – Krông Pha – Tháp Chàm (95 km) rồi Phan Rang; một ngả đi Ban Mê Thuột (174 km) qua Juikra, Me-bac. Chỗ [...] là đoạn 'thung lũng thượng Đa Nhim rải rác làng Chu Ru' (đã có ở dd1). Câu trích so với bản chữ madrolle_1926_saigon_tourane_dalat_langbian.txt (hai cột in xen nhau).",
+   "trang": "tr. in 71 · PDF tr. 81",
+   "nguon_trich": "Madrolle 1926, tr. PDF 81 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Phi Nôm — chỗ rẽ lên thung lũng Đạ Tam",
+   "nam": 1920,
+   "trich_goc": "A Fimnon, on laisse à droite le Danhini et la route de Dran-Krongpha, pour suivre la vallée du Datam, affluent du Danhim, jusqu'au plateau du Lang-Bian.",
+   "dien_giai": "Sách 1920: tới Phi Nôm (Fimnon) thì bỏ sông Đa Nhim và đường Dran – Krông Pha bên tay phải, theo thung lũng suối Đạ Tam (nhánh Đa Nhim) lên cao nguyên Lang Biang. Bổ sung câu trích cho dữ kiện 'Phi Nôm, K'Long' của bouvard_millet_1920.json (chỉ trích câu làng giữa ruộng). Lỗi OCR giữ nguyên: 'Danhini' = 'Danhim'.",
+   "trang": "tr. in 34 · PDF tr. 38",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 38 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc (Annales coloniales 30/8/1923 trong kho: đường Dran 'rẽ trái rồi nhập Fimnon')"
+  },
+  {
+   "noi": "Phi Nôm – K'Long — đường thẳng, rừng thông bắt đầu",
+   "nam": 1930,
+   "trich_goc": "La route devient rectiligne après Fimnom et Klong et les pins font leur apparition couvrant bientôt toutes les pentes.",
+   "dien_giai": "Sách Bon 1930: qua Phi Nôm và K'Long đường chạy thẳng, thông bắt đầu xuất hiện rồi phủ hết các sườn đồi; sau đó vài cây số leo dốc gắt là thấy mái nhà Đà Lạt.",
+   "trang": "tr. in 17 · PDF tr. 42",
+   "nguon_trich": "Bon 1930, tr. PDF 42 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Phi Nôm — vòng xe Đà Lạt – Phi Nôm – Dran",
+   "nam": 1930,
+   "trich_goc": "c'est d'abord la descente sur Fimnom, où l'on bifurque à gauche après la concession de M. CAUSSIN et l'on s'engage le long de la fertile vallée du Danhim",
+   "dien_giai": "Sách Bon 1930, vòng xe Đà Lạt – Phi Nôm – Dran – Đà Lạt (chừng 2 giờ 45): xuống dốc tới Phi Nôm, rẽ trái sau đồn điền của ông Caussin, chạy dọc thung lũng Đa Nhim màu mỡ, qua đồn điền cà phê của hãng Cultures Tropicales, từ Dran leo lên Arbre Broyé. Không nêu tên người trong chuyện.",
+   "trang": "tr. in 27 · PDF tr. 52",
+   "nguon_trich": "Bon 1930, tr. PDF 52 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Phi Nôm — hai quốc lộ gặp nhau (nay)",
+   "nam": 2026,
+   "trich_goc": "QL.20 'Quốc lộ 20' (trunk) · QL.27 'Quốc lộ 27' (trunk) · place=village 'Phi Nôm'",
+   "dien_giai": "Dữ liệu OpenStreetMap tải 05/12/2026 (api.openstreetmap.org, ô 108.40–108.42 / 11.775–11.79): Quốc lộ 20 và Quốc lộ 27 cùng chạy qua quanh điểm làng Phi Nôm (nút 11618733335, 11.7819348, 108.4099417, xã Hiệp Thạnh), có thêm đường cao tốc Liên Khương – Prenn (CT.27). Không phải câu trích sách — ghi các thẻ OSM.",
+   "trang": "OSM, nút 11618733335",
+   "link_trang": "https://www.openstreetmap.org/node/11618733335",
+   "do_chac": "chắc (dữ liệu bản đồ; Võ Lê Hồng 1992 gọi chỗ này là 'Fimnom Fork')"
+  },
+  {
+   "noi": "Liên Nghĩa (Tùng Nghĩa xưa) — chọn đất có nước",
+   "nam": 1954,
+   "trich_goc": "vùng đất từ thác Liên Khàng (nay là thác Liên Khương) tại ngã ba Liên Khương đến thác Gougah (xã Phú Hội, huyện Đức Trọng ngày nay) đã được đề nghị chọn",
+   "dien_giai": "Nguyễn Thị Hà Giang, Tạp chí KH ĐHSP TP.HCM 17(10), 2020, tr. 1738 (dẫn Tran 1971): bà con người Thái, Tày mới tới không nhận chỗ gần sân bay Cam Ly vì đường khó, hầu như không có sông ngòi lấy nước; vùng từ thác Liên Khàng tới thác Gougah được chọn, đặt tên Đại xã Tùng Nghĩa (nay Liên Nghĩa). Bỏ phần bối cảnh chính trị, quân sự.",
+   "trang": "tr. 1738 · PDF tr. 2",
+   "link_trang": "https://journal.hcmue.edu.vn/index.php/hcmuejos/article/download/2877/2747/4133#page=2",
+   "do_chac": "vừa (một bài nghiên cứu, dẫn luận văn 1971)"
+  },
+  {
+   "noi": "Liên Nghĩa (Tùng Nghĩa xưa) — những người tới đầu tiên",
+   "nam": 1954,
+   "trich_goc": "Vùng đất này được đặt tên là Đại xã Tùng Nghĩa (nay là thị trấn Liên Nghĩa). Ngày 16/11/1954, có 745 người Thổ (thực chất là người Tày), 523 người Thái và một số ít người Kinh",
+   "dien_giai": "Bài 2020: ngày 16/11/1954 có 745 người Tày (sách cũ gọi 'Thổ'), 523 người Thái và ít người Kinh về vùng đất mới — cư dân đầu tiên của xã Tùng Nghĩa; 15/4/1955 thêm 363 người Nùng Phàn Sình (gốc Bắc Giang).",
+   "trang": "tr. 1738 · PDF tr. 2",
+   "link_trang": "https://journal.hcmue.edu.vn/index.php/hcmuejos/article/download/2877/2747/4133#page=2",
+   "do_chac": "vừa (một nguồn)"
+  },
+  {
+   "noi": "Liên Nghĩa (Tùng Nghĩa xưa) — năm ấp",
+   "nam": 1958,
+   "trich_goc": "Riêng ở xã Tùng Nghĩa (thị trấn Liên Nghĩa sau này) được bố trí thành 5 ấp: Cao Bắc Lạng, Cao Thái Sơn, Thái, Nam Sơn và Lục Nam",
+   "dien_giai": "Bài 2020 (dẫn Đảng bộ huyện Đức Trọng 2015, tr. 12): xã Tùng Nghĩa chia 5 ấp Cao Bắc Lạng, Cao Thái Sơn, Thái, Nam Sơn, Lục Nam — ứng với các khóm dân từng nhóm tộc người miền núi phía Bắc. Năm 1993 thị trấn đổi thôn thành 12 khu phố đánh số (Cao Thái Sơn → khu 1, 2; Thái → 3, 5; Liên Hiệp → 4, 6; Cao Bắc Lạng → 7, 9; Lục Nam → 11; Nam Sơn → 8, 10, 12).",
+   "trang": "tr. 1739 · PDF tr. 3",
+   "link_trang": "https://journal.hcmue.edu.vn/index.php/hcmuejos/article/download/2877/2747/4133#page=3",
+   "do_chac": "vừa (một nguồn; Wikipedia 'Đức Trọng (xã)' 75837090: sau sáp nhập 2025 có 49 thôn (thôn 1–34 và thôn có tên), Nghị quyết 37/NQ-HĐND 19/6/2026 gộp còn 24 thôn — soát 05/12)"
+  },
+  {
+   "noi": "Liên Nghĩa (Tùng Nghĩa xưa) — tên ấp Nam Sơn",
+   "nam": 1955,
+   "trich_goc": "Khu vực người Nùng cư trú được đặt tên là ấp Nam Sơn (ghép của 2 chữ Lục Nam và Sơn Động) và ấp Lục Nam",
+   "dien_giai": "Bài 2020: người Nùng tới 15/4/1955 ở hai ấp Nam Sơn (ghép Lục Nam + Sơn Động, hai huyện quê ở Bắc Giang) và Lục Nam; trồng lúa mùa mưa, rau cải, khoai tây, hành tỏi mùa khô (tr. 1740).",
+   "trang": "tr. 1740 · PDF tr. 4",
+   "link_trang": "https://journal.hcmue.edu.vn/index.php/hcmuejos/article/download/2877/2747/4133#page=4",
+   "do_chac": "vừa (một nguồn)"
+  },
+  {
+   "noi": "Liên Nghĩa — tiệm dọc Quốc lộ 20",
+   "nam": 1960,
+   "trich_goc": "Các tiệm tạp hóa của họ thường mở dọc quốc lộ 20 – là đường giao thông nối thành phố Đà Lạt và Sài Gòn",
+   "dien_giai": "Bài 2020: người Nùng Móng Cái (Hải Ninh) tới Tùng Nghĩa năm 1960, sống bằng buôn bán (cày cuốc, sách vở, đường, sữa, gạo nếp, quần áo…), tiệm tạp hóa mở dọc Quốc lộ 20.",
+   "trang": "tr. 1741 · PDF tr. 5",
+   "link_trang": "https://journal.hcmue.edu.vn/index.php/hcmuejos/article/download/2877/2747/4133#page=5",
+   "do_chac": "vừa (một nguồn)"
+  },
+  {
+   "noi": "Liên Nghĩa — lập thị trấn 1984, nay xã Đức Trọng",
+   "nam": 1984,
+   "trich_goc": "Thành lập thị trấn Liên Nghĩa trên cơ sở diện tích tự nhiên và quy mô dân số của xã Tùng Nghĩa và toàn bộ thôn Liên Hiệp và xóm I của thôn Tân Hiệp của xã Liên Hiệp.",
+   "dien_giai": "Wikipedia 'Đức Trọng (xã)' (bản 75837090): 6/3/1984 Quyết định 38-HĐBT lập thị trấn Liên Nghĩa (huyện lỵ Đức Trọng) từ xã Tùng Nghĩa và một phần xã Liên Hiệp; sau 1976 xã Tùng Nghĩa đã là huyện lỵ; theo Nghị quyết 1671/NQ-UBTVQH15 (16/6/2025) thị trấn Liên Nghĩa và xã Phú Hội nhập thành xã Đức Trọng. Bài 2020 tr. 1739 ghi cùng quyết định, cùng ngày.",
+   "trang": "mục Lịch sử",
+   "link_trang": "https://vi.wikipedia.org/w/index.php?title=%C4%90%E1%BB%A9c_Tr%E1%BB%8Dng_(x%C3%A3)&oldid=75837090",
+   "do_chac": "chắc (khớp bài 2020 và data/lam-dong/nq1671.json)"
+  }
+ ]
+}

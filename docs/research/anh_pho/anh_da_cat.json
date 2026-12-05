@@ -3196,5 +3196,38 @@
   "thay_gi": "Ảnh hãng Thụy Sĩ chụp một đầu máy hơi nước số 701, loại vừa chạy bám ray vừa chạy răng cưa, làm cho tuyến Krông Pha – Đà Lạt (theo mô tả của kho lưu trữ). Chụp ở xưởng, không phải ở Eo Gió.",
   "the_1963": null,
   "trang": "https://commons.wikimedia.org/wiki/File:SBB_Historic_-_083_-_4_4_gekuppelte_4-Zylinder_Adh%C3%A4sions-_und_Zahnrad-Lokomotive_f%C3%BCr_die_Krong_Pha-Dala-Bahn.tif"
+ },
+ {
+  "da_soat_hinh": "2026-12-05",
+  "ghi_chu": "Tải bản 1280 px qua IIIF của Hum@zur (iiif-img/13233/full/1280,/0/default.jpg), cắt đúng khung ảnh in (bỏ lề giấy, dấu thư viện CEDRASEMI, số mực tím '25' và dòng chú thích in dưới ảnh). Chú thích in dưới ảnh: 'CHUTES DE LIEN KHANG (SUD-ANNAM)' · 'F. C. 715' · 'Cliché Agence économique Indochine'. Trang tài liệu ghi 'Droits : Domaine public'. Album 'France. Métropole et colonies. 2e série : colonies. Album N° XXIV. L'Indochine française : les montagnes' (Librairie de l'enseignement, Paris, 1934), cote PH19-24. Năm chụp Hum@zur ghi '1917-1934 ?' — 1934 là năm in (soát 05/12).",
+  "giay_phep": "Domaine public — ghi trên trang tài liệu Hum@zur (Université Côte d'Azur): \"Droits : Domaine public\"",
+  "goc_chup": "Đứng trên bờ cao nhìn ngang dòng thác, rừng sương mù phía sau",
+  "khong_ro_cho": false,
+  "loai": "anh",
+  "nam": "1934",
+  "ngay_kiem": "2026-12-05",
+  "noi_id": "lk1_thac_lien_khuong_da_nui_lua",
+  "tac_gia": "Agence économique de l'Indochine (ảnh in trong album 'L'Indochine française : les montagnes', 1934), không ghi người chụp",
+  "tep": "ban_do_da_lat/chuyen_xua/anh/photo_lk1_thac_lien_khuong_da_nui_lua_1934_humazur_6899.webp",
+  "ten_goc": "Chutes de Lien Khang (Sud-Annam)",
+  "thay_gi": "Thác Liên Khàng (Liên Khương) in năm 1934: sông Đa Nhim trải rộng, nước trắng xóa tràn qua những bậc đá đen thấp, mỏm đá giữa dòng phủ cây, hai bờ rừng rậm chìm trong sương.",
+  "the_1963": null,
+  "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/6899"
+ },
+ {
+  "da_soat_hinh": "2026-12-05",
+  "ghi_chu": "Commons 'Lien Khuong Airport 01.jpg' (3072×2304, Canon PowerShot A570 IS, EXIF 16/4/2011), người tải lên chính là tác giả Diane Selwyn, ghi 'Own work', mẫu {{PD-self}}: 'I, the copyright holder of this work, release this work into the public domain.' Tải bản 1280 px bằng tai() với thẻ tên dự án. Ảnh chụp nhà ga mới mái vàng (khánh thành 26/12/2009), không có người ở tiền cảnh.",
+  "giay_phep": "Phạm vi công cộng (PD-self, tác giả tự đặt)",
+  "goc_chup": "Từ bãi đậu xe nhìn chéo vào mặt nhà ga, cầu cạn đường lên tầng đi",
+  "khong_ro_cho": false,
+  "loai": "anh",
+  "nam": "2011",
+  "ngay_kiem": "2026-12-05",
+  "noi_id": "lk1_san_bay_lien_khuong_cuc_quy",
+  "tac_gia": "Diane Selwyn (Wikimedia Commons)",
+  "tep": "ban_do_da_lat/chuyen_xua/anh/photo_lk1_san_bay_lien_khuong_cuc_quy_2011_commons_dianeselwyn.webp",
+  "thay_gi": "Nhà ga sân bay Liên Khương năm 2011: mái tôn vàng uốn cong như cánh hoa phủ lên khối kính, phía trước là cầu cạn và bãi đậu xe, trời xanh.",
+  "the_1963": null,
+  "trang": "https://commons.wikimedia.org/wiki/File:Lien_Khuong_Airport_01.jpg"
  }
 ]

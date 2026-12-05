@@ -1,0 +1,68 @@
+{
+ "slug": "lk1-thac-lien-khuong-da-nui-lua",
+ "ten": "Thác Liên Khương",
+ "ten_cu": "thác Liên Khàng (sách Pháp: Lieng Khang, Liên-khàng)",
+ "ten_noi": "Thác Liên Khương",
+ "loai": "chuyen_xua",
+ "chu_de": "thác trên sông Đa Nhim, tên gọi",
+ "tieu_de": "Liên Khàng, thác trải trên đá núi lửa",
+ "cau_mo": "Gần tới thác Liên Khương rồi bà con. Tên cũ của thác là Liên Khàng, mà báo Công an nhân dân giải \"khàng\" là kiến vàng.",
+ "bai_ke": "Bà con mình ơi, sát Quốc lộ 20, chỗ ngã ba Liên Khương, có một cái thác trên sông Đa Nhim. Tên cũ của nó là Liên Khàng.\n\nBáo Công an nhân dân giải: \"liên\" là thác, \"khàng\" là kiến vàng. Trang Wikipedia tiếng Việt thì ghi \"khàng\" là ong vò vẽ hay kiến vàng.\n\nCái tên đi kèm một chuyện kể. Cuốn sách du lịch Dalat Langbiang kể hồi xưa quanh thác có rất nhiều kiến. Người Cơ Ho đốt mấy lần cũng không hết. Sau nước dâng lên, cuốn trôi cả bầy kiến.\n\nCòn chính cái thác thì sách xưa tả kỹ. Sách hướng dẫn của Madrolle in năm 1926 ghi trên đường từ Di Linh lên Đà Lạt có thác Lieng Khang, nằm thấp hơn mặt đường. Lòng sông Đa Nhim chỗ này rộng chừng trăm mét, tụt xuống mười lăm mét trên các dòng đá núi lửa.\n\nMột tấm ảnh thác này in trong album của Pháp năm 1934 cũng chú thích gần y vậy: sông rộng chừng trăm mét, đổ xuống mười lăm mét trên dòng đá bazan đen, rất cứng. Hai bờ là rừng rậm, mấy mỏm đá giữa dòng cũng phủ cây.\n\nCuốn Dalat Langbiang cũng tả nước chảy chậm trên lòng đá bazan gồ ghề. Trang Wikipedia ghi khoảng tháng 12 tới tháng 6 thác ít nước. Có điều trang này ghi thác rộng chừng hai trăm mét, khác số của sách xưa.\n\nVậy đó bà con. Bầy kiến thì chỉ còn trong chuyện kể. Mùa nước ít, ghé thác Liên Khương, bà con ngó xuống lòng sông thử coi có thấy mấy mỏm đá đen mà sách xưa tả không.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Tên cũ Liên Khàng; 'liên' là thác, 'khàng' là kiến vàng [Báo CAND 30/10/2026]; Wikipedia tiếng Việt 'Thác Liên Khương' (74500750): 'Liêng: thác; Khàng: ong vò vẽ hay kiến vàng' → hai nguồn, nêu cả nghĩa 'ong vò vẽ' của Wikipedia. Thác sát Quốc lộ 20, chỗ ngã ba / bắt đầu đoạn cao tốc [CAND; Wikipedia]",
+   "nguon": [
+    "https://cand.vn/da-nhim-dong-song-cua-nhung-huyen-tich-post825909.html",
+    "https://vi.wikipedia.org/w/index.php?title=Th%C3%A1c_Li%C3%AAn_Kh%C6%B0%C6%A1ng&oldid=74500750",
+    "https://journal.hcmue.edu.vn/index.php/hcmuejos/article/download/2877/2747/4133#page=2",
+    "docs/research/tu_lieu_xua/lk1_lien_khuong_duc_trong.json"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Truyền thuyết: quanh thác nhiều kiến, người Cơ Ho đốt nhiều lần không hết, sau nước dâng cuốn trôi [Võ Lê Hồng, Dalat Langbiang, tờ PDF 50]; Wikipedia 74500750 và CAND 2026 kể cùng truyện (kiến vàng, nước Đa Nhim cuốn trôi). Bài kể theo sách, bỏ chi tiết cúng trâu, búa sét",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=50",
+    "https://vi.wikipedia.org/w/index.php?title=Th%C3%A1c_Li%C3%AAn_Kh%C6%B0%C6%A1ng&oldid=74500750",
+    "https://cand.vn/da-nhim-dong-song-cua-nhung-huyen-tich-post825909.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Madrolle 1926 (PDF tr. 80–81): cây số 143, 'Cascades du Lieng Khang en contre-bas de la route', lòng Đa Nhim rộng 100 m, tụt 15 m 'dans les coulées volcaniques'",
+   "nguon": [
+    "Madrolle 1926, tr. PDF 80–81 (Gallica, bản anh Kha tải 04/12/2026)",
+    "docs/research/tu_lieu_xua/lk1_lien_khuong_duc_trong.json"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Ảnh in 'Chutes de Lien Khang (Sud-Annam)', Agence économique de l'Indochine 1934: Đa Nhim rộng chừng trăm mét, tụt 15 m trên dòng bazan đen rất cứng, hai bờ rừng rậm, mỏm đá giữa dòng phủ cây (Hum@zur 6899, Domaine public) — khớp Madrolle 1926 → hai nguồn cho 100 m / 15 m / đá núi lửa. Hum@zur ghi năm 1934 là năm album in; 'dcterms:temporal' ghi '1917-1934 ?' → không rõ năm chụp, bài nói 'in năm 1934'",
+   "nguon": [
+    "https://humazur.univ-cotedazur.fr/s/humazur/item/6899",
+    "docs/research/tu_lieu_xua/lk1_lien_khuong_duc_trong.json"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Nước chảy chậm trên lòng đá bazan gồ ghề, rộng ~100 m [Võ Lê Hồng, tờ PDF 50]; Wikipedia 74500750: tháng 12 – tháng 6 thác ít nước; Wikipedia ghi rộng ~200 m (lệch sách xưa 100 m) → bài nêu cả hai, ghi rõ nguồn. Không dùng số 'cao 50 m' của Wikipedia (lệch 15 m của sách 1926 / ảnh 1934)",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/api/file/147b723f-133d-49ac-baf4-ded707ba7e29#page=50",
+    "https://vi.wikipedia.org/w/index.php?title=Th%C3%A1c_Li%C3%AAn_Kh%C6%B0%C6%A1ng&oldid=74500750"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Toạ độ: nút OpenStreetMap 5825064153 'Thác Liên Khương' (waterway=waterfall) 11.7490377, 108.3845928, xã Đức Trọng; tra Nominatim 05/12/2026",
+   "nguon": [
+    "https://www.openstreetmap.org/node/5825064153"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.7490377,
+ "lon": 108.3845928,
+ "ngay_kiem": "2026-12-05",
+ "chua_chac": false,
+ "ghi_chu": "Nơi mới. Hai mốc năm: 1926, 1934 (sách Dalat Langbiang không nêu năm in trong bài). Không lặp dữ kiện chuyện Gougah (tn1): cột chỉ đường 1920, 'Gougah đẹp hơn Liên Khương' 1930. Không kể việc 2008 đề nghị thu hồi xếp hạng di tích (một nguồn Wikipedia). Ảnh: Hum@zur 6899 (1934, Domaine public). Soát độc lập 05/12/2026: câu cũ \"Năm 1934, một tấm ảnh in của Pháp chụp thác này…\" → \"Một tấm ảnh thác này in trong album của Pháp năm 1934…\" (Hum@zur: năm chụp '1917-1934 ?', 1934 là năm in). Kích thước thác lệch đã ghi vào docs/research/soat_nam_lech.md."
+}

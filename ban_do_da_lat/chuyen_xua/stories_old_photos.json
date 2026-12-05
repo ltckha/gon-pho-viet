@@ -6329,6 +6329,19 @@
      "co": "1280×842",
      "loai": "anh",
      "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_doi_che_cau_dat_2011_commons_hmoong_2.webp",
+     "nam": "11/2011",
+     "nam_so": "2011",
+     "thay_gi": "Đồi chè Cầu Đất trong sương: hai hàng chè xanh thẫm, một lối mòn nhỏ ở giữa, hai cây cao thân mảnh đứng hai bên, trời trắng sương.",
+     "goc_chup": "",
+     "giay_phep": "CC BY 2.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%93i_ch%C3%A8_C%E1%BA%A7u_%C4%90%E1%BA%A5t,_th%C3%A1ng_11_n%C4%83m_2011_-_2.jpg",
+     "tac_gia": "ℍmoong (Khánh Hmoong, Flickr; Paris 16 chép lên Commons)",
+     "co": "1280×841",
+     "loai": "anh",
+     "khong_ro_cho": false
     }
    ],
    "slug_pho": "cau-dat",
@@ -8061,6 +8074,19 @@
      "trang": "https://commons.wikimedia.org/wiki/File:Lang_Biang_mountain_1.jpg",
      "tac_gia": "Nomad Tales",
      "co": "1280×853",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nui_langbiang_2008_commons_liangu.webp",
+     "nam": "08/2008",
+     "nam_so": "2008",
+     "thay_gi": "Từ một chỗ ngắm cảnh có lan can trên núi Lang Biang nhìn xuống: hồ Đankia – Suối Vàng uốn giữa rừng thông, đồi trọc và ruộng phía trước, dãy núi xa dưới mây trắng. Tiêu đề gốc \"Lang biang au mois d'août\" (Lang Biang tháng Tám).",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:Lang_biang_au_mois_d%27ao%C3%BBt.jpg",
+     "tac_gia": "Liangu (Commons, tự chụp — 'Own work')",
+     "co": "1280×960",
      "loai": "anh",
      "khong_ro_cho": false
     },
@@ -11959,6 +11985,19 @@
      "co": "888×1280",
      "loai": "anh",
      "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_lang_dankia_nguoi_lach_2009_flickr_bidalat_3734076100.webp",
+     "nam": "07/2009",
+     "nam_so": "2009",
+     "thay_gi": "Thung lũng Đankia nhìn từ trên núi Lang Biang: hồ Đankia bên trái, đồng cỏ và ruộng rau ở lòng thung, một con suối uốn khúc, đồi rừng và mây phía sau. Tiêu đề gốc \"Langbiang #2\" (album \"Hè DL 2009\").",
+     "goc_chup": "",
+     "giay_phep": "CC BY 2.0 (ghi trên trang Flickr)",
+     "trang": "https://www.flickr.com/photos/27956003@N02/3734076100/",
+     "tac_gia": "bidalat (Flickr 27956003@N02, người chụp và người đăng)",
+     "co": "1024×768",
+     "loai": "anh",
+     "khong_ro_cho": false
     }
    ],
    "loai": "chuyen_xua",
@@ -12399,7 +12438,21 @@
     "ngay_kiem": "2026-12-03",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_mon_banh_can_2017_commons_vinhnguyen1257.webp",
+     "nam": "02/2017",
+     "nam_so": "2017",
+     "thay_gi": "Bếp bánh căn: một khay đất lớn đặt hơn chục khuôn đất nung, nhiều khuôn đậy nắp đất, vài khuôn mở thấy bánh trắng đang chín; người bán đeo tạp dề đang rót bột (không thấy mặt).",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 4.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_c%C4%83n_(Vietnamese_mini_pancake)_clay_cooking_pots.jpg",
+     "tac_gia": "VinhNguyen.1257 (Commons, tự chụp)",
+     "co": "1280×720",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_nay",
    "chu_de": "món Đà Lạt",
    "duong": [
@@ -12615,7 +12668,21 @@
     "ngay_kiem": "2026-12-03",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_mon_banh_trang_nuong_2026_commons_blueconcorde.webp",
+     "nam": "10/2026",
+     "nam_so": "2026",
+     "thay_gi": "Làm bánh tráng nướng trong một gia đình ở Đà Lạt: mấy người ngồi ghế nhựa thấp quanh nền nhà, một mâm nhựa đỏ đầy bánh tráng nướng cắt miếng, chén hành lá, chai nước chấm, bánh đang nướng trên vỉ. Không thấy mặt người.",
+     "goc_chup": "",
+     "giay_phep": "CC0 1.0 (tác giả từ bỏ quyền)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Banh_trang_nuong_dalat.jpg",
+     "tac_gia": "Blueconcorde (Commons, tự chụp)",
+     "co": "1280×853",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_nay",
    "chu_de": "món Đà Lạt",
    "duong": [
@@ -13194,6 +13261,19 @@
      "khong_ro_cho": false
     },
     {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nay_leo_nui_lang_biang_2014_commons_freemanki_view.webp",
+     "nam": "08/2014",
+     "nam_so": "2014",
+     "thay_gi": "Nhìn từ lối mòn leo đỉnh Lang Biang: qua kẽ cành thông thấy thung lũng rừng thông dày phía dưới, một khoảnh trảng cỏ nhỏ giữa rừng. Tiêu đề gốc \"View from the trail to Langbiang Peak\".",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 4.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:View_from_the_trail_to_Langbiang_Peak.jpg",
+     "tac_gia": "FreemanKi (Commons, tự chụp — 'Own work')",
+     "co": "960×640",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nay_leo_nui_lang_biang_2017_flickr_namle_45453070704.webp",
      "nam": "11/2017",
      "nam_so": "2017",
@@ -13203,6 +13283,19 @@
      "trang": "https://www.flickr.com/photos/139784290@N06/45453070704/",
      "tac_gia": "Nam Lê (Flickr Nambian47, người chụp và người đăng)",
      "co": "1024×768",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nay_leo_nui_lang_biang_2018_flickr_damianvo_30157440018.webp",
+     "nam": "08/2018",
+     "nam_so": "2018",
+     "thay_gi": "Từ một điểm ngắm trên núi Lang Biang có lan can và hai chòi lợp tranh, nhìn xuống hồ Đankia, nhà kính và ruộng ở thung lũng, đồi rừng mờ sương phía xa. Tiêu đề gốc \"Langbiang Mountain (August 6, 2018)\".",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 2.0 (ghi trên trang Flickr)",
+     "trang": "https://www.flickr.com/photos/130056815@N04/30157440018/",
+     "tac_gia": "Damian Vo (Flickr khangggtheincred, 130056815@N04, người chụp và người đăng)",
+     "co": "768×1024",
      "loai": "anh",
      "khong_ro_cho": false
     }
@@ -13282,7 +13375,21 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nay_mua_co_hong_2009_commons_alphama.webp",
+     "nam": "04/2009",
+     "nam_so": "2009",
+     "thay_gi": "Theo mô tả của người chụp, dòng suối ở Thung lũng Vàng (Golden Valley): nước xanh chảy qua bãi đá xám, hai bên đồi thông. Chụp tháng 4 (mùa khô, chưa phải mùa cỏ hồng) nên không thấy cỏ hồng.",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:Golden_Valley_Dalat_Vietnam.jpg",
+     "tac_gia": "Alphama (Commons, tự chụp — 'Own work')",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_nay",
    "chu_de": "điểm mới nổi",
    "duong": null
@@ -13882,7 +13989,21 @@
     "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nay2_bao_tang_lam_dong_2011_commons_dianeselwyn_01.webp",
+     "nam": "2011",
+     "nam_so": "2011",
+     "thay_gi": "Toà nhà Bảo tàng Lâm Đồng năm 2011: khối nhà hai tầng sơn hồng, mái bằng, chữ \"Bảo tàng Lâm Đồng\" trên mặt tiền, bồn cây cảnh trước sân lát đá, thông phía sau.",
+     "goc_chup": "",
+     "giay_phep": "Phạm vi công cộng (tác giả tự đưa vào phạm vi công cộng — ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Lam_Dong_Museum_01.JPG",
+     "tac_gia": "Diane Selwyn (Commons, tự chụp)",
+     "co": "1280×907",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_nay",
    "chu_de": "Đà Lạt hôm nay",
    "duong": null
@@ -13968,7 +14089,21 @@
     "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nay2_biet_dien_luu_tru_moc_ban_2011_commons_dianeselwyn_01.webp",
+     "nam": "2011",
+     "nam_so": "2011",
+     "thay_gi": "Toà nhà chính khu Biệt điện Trần Lệ Xuân (Trung tâm Lưu trữ quốc gia IV) năm 2011: biệt thự ba tầng sơn vàng, mái ngói đỏ nhiều chóp, cầu thang đá dẫn lên sảnh, thông và cây kiểng xung quanh.",
+     "goc_chup": "",
+     "giay_phep": "Phạm vi công cộng (tác giả tự đưa vào phạm vi công cộng — ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Tran_Le_Xuan_Villa_01.jpg",
+     "tac_gia": "Diane Selwyn (Commons, tự chụp)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_nay",
    "chu_de": "Đà Lạt hôm nay",
    "duong": null
@@ -14058,7 +14193,34 @@
     "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nay2_chua_thien_vuong_co_sat_2008_commons_17396272.webp",
+     "nam": "07/2008",
+     "nam_so": "2008",
+     "thay_gi": "Chánh điện chùa Thiên Vương Cổ Sát: mái ngói đỏ cong, biển chữ Hán 天王古剎 (Thiên Vương Cổ Sát) trên cao, hai tượng sư tử đá trắng trước cửa, khách đứng trước điện; bồn hoa cẩm tú cầu xanh, trắng ở tiền cảnh, thông cao hai bên.",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:Thi%C3%AAn_V%C6%B0%C6%A1ng_C%E1%BB%95_S%C3%A1t_1.jpg",
+     "tac_gia": "Liftold (Wikipedia tiếng Việt, người tải lên đầu tiên; Paris 16 chuyển sang Commons)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nay2_chua_thien_vuong_co_sat_2008_commons_17396267.webp",
+     "nam": "07/2008",
+     "nam_so": "2008",
+     "thay_gi": "Một ngôi điện trong chùa Thiên Vương Cổ Sát: tường hồng, mái hai tầng viền vàng, biển chữ Hán 光明寶殿 (Quang Minh bảo điện) trên cửa, ba lư hương đồng trên sân trước, rừng thông phía sau.",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:C%E1%BB%95ng_Tam_Quan_-_ch%C3%B9a_Thi%C3%AAn_V%C6%B0%C6%A1ng_c%E1%BB%95_s%C3%A1t.jpg",
+     "tac_gia": "Liftold (Wikipedia tiếng Việt, người tải lên đầu tiên; Paris 16 chuyển sang Commons)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_nay",
    "chu_de": "Đà Lạt hôm nay",
    "duong": null
@@ -16829,7 +16991,21 @@
     "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_the1963_san_bay_cam_ly_2011_commons_dianeselwyn_04.webp",
+     "nam": "11/2011",
+     "nam_so": "2011",
+     "thay_gi": "Đường băng cũ sân bay Cam Ly năm 2011: mặt băng nhựa bạc màu chạy thẳng ra xa, cỏ hai bên, nhà cửa Đà Lạt ở cuối tầm mắt, trời xanh mây trắng.",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:Cam_Ly_Airport_04.jpg",
+     "tac_gia": "Diane Selwyn (Commons, tự chụp)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "sân bay",
    "duong": null
@@ -17053,7 +17229,21 @@
     "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_the1963_chua_linh_quang_2011_commons_dianeselwyn_03.webp",
+     "nam": "2011",
+     "nam_so": "2011",
+     "thay_gi": "Chánh điện chùa Linh Quang năm 2011: mái ngói hai tầng có rồng phượng đắp nổi, bậc thềm đá rộng, tượng Phật Di Lặc vàng bên phải, tượng rồng vàng bên trái, chậu cây cảnh trước hiên.",
+     "goc_chup": "",
+     "giay_phep": "Phạm vi công cộng (tác giả tự đưa vào phạm vi công cộng — ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Linh_Quang_Pagoda_03.JPG",
+     "tac_gia": "Diane Selwyn (Commons, tự chụp; Paris 16 tải bản hiện tại)",
+     "co": "1280×962",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "chùa",
    "duong": null
@@ -17536,7 +17726,21 @@
     "ngay_kiem": "2026-12-05",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_tn1_nam_ban_ten_ha_noi_2013_commons_tan218ntl.webp",
+     "nam": "03/2013",
+     "nam_so": "2013",
+     "thay_gi": "Đập tràn hồ Cam Ly thượng ở thị trấn Nam Ban cũ: mặt nước chảy qua tràn bê tông, bờ cỏ lau, phía sau là nhà cửa thị trấn và dãy đồi xanh.",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:Dap_tran_ho_Cam_Ly_thuong_(01).jpg",
+     "tac_gia": "Tan218ntl (Commons, tự chụp — 'Own work')",
+     "co": "960×720",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "Đà Lạt 1945–1999",
    "duong": null
@@ -17947,7 +18151,34 @@
     "ngay_kiem": "2026-12-05",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_tn1_thac_voi_dong_cam_ly_2013_commons_tan218ntl.webp",
+     "nam": "07/2013",
+     "nam_so": "2013",
+     "thay_gi": "Mép trên thác Voi: dòng nước trắng tràn qua gờ đá rồi đổ xuống vực, bãi cỏ và đất đỏ ở tiền cảnh, cây rừng và vài mái nhà phía xa. Mô tả gốc \"Thác Voi tại TT Nam Ban, Lâm Hà, Lâm Đồng\".",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:Thac_Voi_(01).jpg",
+     "tac_gia": "Tan218ntl (Commons, tự chụp — 'Own work')",
+     "co": "960×720",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_tn1_thac_voi_dong_cam_ly_2018_commons_annedavid.webp",
+     "nam": "02/2018",
+     "nam_so": "2018",
+     "thay_gi": "Toàn cảnh thác Voi: màn nước trắng rộng đổ xuống từ vách đá cao, cây xanh hai bên, phía trước là đá tảng đen phủ rêu và dòng nước chảy xiết qua khe đá.",
+     "goc_chup": "",
+     "giay_phep": "Phạm vi công cộng (Public Domain Mark trên Flickr; FlickreviewR 2 xác nhận 29/08/2022)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Vietnam._Da_Lat._Th%C3%A1c_Voi._Elephant_waterfalls.jpg",
+     "tac_gia": "Anne and David (Flickr annedavid2012, người chụp và người đăng)",
+     "co": "1280×853",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_nay",
    "chu_de": "Tên đất, truyền thuyết",
    "duong": null
@@ -18698,7 +18929,21 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": true
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ty_buu_dien_da_lat_2011_commons_dianeselwyn.webp",
+     "nam": "12/2011",
+     "nam_so": "2011",
+     "thay_gi": "Bưu điện Đà Lạt trên đường Trần Phú năm 2011: toà nhà hai tầng tường trắng, mái ngói đỏ, cửa sổ xanh, sân trước rộng, hàng thông bên trái.",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:DaLat_Post_office_04.jpg",
+     "tac_gia": "Diane Selwyn (Commons, tự chụp — 'Own work')",
+     "co": "1280×946",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "bưu điện",
    "duong": null,
@@ -18899,7 +19144,21 @@
     "ngay_kiem": "2026-12-05",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xt1_lang_cau_dat_lang_tho_che_2011_commons_hmoong.webp",
+     "nam": "2011",
+     "nam_so": "2011",
+     "thay_gi": "Đồi chè ở Cầu Đất: mặt đồi chè xanh mượt, một hàng cây cao bên trái, trời xanh nhiều mây trắng. Ảnh không thấy nhà cửa trong làng — chỉ là sở chè, nơi làng lớn lên. Mô tả gốc \"Đồi chè Cầu Đất, gần Đà Lạt\".",
+     "goc_chup": "",
+     "giay_phep": "CC BY 2.0 (Commons xác nhận giấy phép Flickr 14/11/2011)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Doi_che_Cau_Dat.jpg",
+     "tac_gia": "ℍmoong (Khánh Hmoong, Flickr hmoong; Paris 16 chép lên Commons)",
+     "co": "1280×886",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "Đà Lạt thời Pháp",
    "duong": null,
@@ -20791,7 +21050,21 @@
     "ngay_kiem": "2026-12-03",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_rung_thong_canh_lua_2008_commons_liftold.webp",
+     "nam": "12/2008",
+     "nam_so": "2008",
+     "thay_gi": "Rừng thông phủ kín các dãy đồi trên cao nguyên Lang Biang, nhìn từ núi Lang Biang; vài khoảnh đồi trọc và ruộng dưới thung, ngọn thông xanh ở tiền cảnh. Tiêu đề gốc \"Rừng thông nhìn từ đỉnh Langbiang\".",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:R%E1%BB%ABng_th%C3%B4ng_nh%C3%ACn_t%E1%BB%AB_%C4%91%E1%BB%89nh_Langbiang.JPG",
+     "tac_gia": "Liftold (Wikipedia tiếng Việt, tự chụp)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": null,
    "duong": null
@@ -22442,7 +22715,21 @@
     "ngay_kiem": "2026-12-03",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_thoi2000_cho_dem_khu_hoa_binh_2010_commons_ericachang.webp",
+     "nam": "07/2010",
+     "nam_so": "2010",
+     "thay_gi": "Chợ đêm Đà Lạt tối 31/7/2010, nhìn từ trên cao xuống bùng binh Khu Hòa Bình: người đông nghẹt quanh bồn hoa và tượng đài giữa bùng binh, xe cộ và hàng quán sáng đèn, toà khách sạn và bảng quảng cáo phía sau.",
+     "goc_chup": "",
+     "giay_phep": "CC BY 3.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:Dalat_night_market_-_panoramio.jpg",
+     "tac_gia": "The Erica Chang (Panoramio, Panoramio upload bot chuyển lên Commons)",
+     "co": "1190×640",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "Đà Lạt 2000–2009",
    "duong": null
@@ -22493,7 +22780,21 @@
     "ngay_kiem": "2026-12-03",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_thoi2000_cong_vien_yersin_2011_commons_dianeselwyn_01.webp",
+     "nam": "10/2011",
+     "nam_so": "2011",
+     "thay_gi": "Công viên Yersin năm 2011: sân lát đá xen cỏ, hai cây tùng tháp hai bên lối đi, phía xa là mặt hồ Xuân Hương, rừng thông và núi Lang Biang dưới mây trắng.",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:Yersin_park,_Da_Lat_01.jpg",
+     "tac_gia": "Diane Selwyn (Commons, tự chụp)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "Đà Lạt 2000–2009",
    "duong": null
@@ -22549,7 +22850,21 @@
     "ngay_kiem": "2026-12-03",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_thoi2000_doi_mong_mo_2011_commons_dianeselwyn_00.webp",
+     "nam": "2011",
+     "nam_so": "2011",
+     "thay_gi": "Cổng khu du lịch Đồi Mộng Mơ năm 2011: bảng lớn \"Khu du lịch Đồi Mộng Mơ – Welcome to Dreaming hill\", dòng chữ cây xén \"Đồi Mộng Mơ kính chào quý khách\" trên bãi cỏ, một mô hình trắng uốn cong bên trái.",
+     "goc_chup": "",
+     "giay_phep": "Phạm vi công cộng (tác giả tự đưa vào phạm vi công cộng — ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Doi_Mong_Mo_00.jpg",
+     "tac_gia": "Diane Selwyn (Commons, tự chụp)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "Đà Lạt 2000–2009",
    "duong": null

@@ -8128,6 +8128,19 @@
      "co": "1280×853",
      "loai": "anh",
      "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nui_langbiang_2014_commons_lamtrth_radar.webp",
+     "nam": "11/2014",
+     "nam_so": "2014",
+     "thay_gi": "Bãi đất trống trên đồi Ra Đa của núi Lang Biang: khách du lịch đứng ngắm cảnh (nhỏ, quay lưng hoặc nghiêng, không rõ mặt), mấy cây thông, ghế đá; phía dưới là hồ Đan Kia – Suối Vàng và thung lũng ruộng rẫy, xa là các dãy núi. Góc phải dưới có dấu ngày máy ảnh 15.11.2014.",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0 (Panoramio upload bot xác nhận giấy phép 12/05/2017)",
+     "trang": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%93i_Ra_%C4%90a_Lang_Biang_-_panoramio_(1).jpg",
+     "tac_gia": "Lam Tr Th (Panoramio, người dùng 6647071; Panoramio upload bot chép lên Commons)",
+     "co": "1280×853",
+     "loai": "anh",
+     "khong_ro_cho": false
     }
    ],
    "slug_pho": "lang-biang",
@@ -12089,7 +12102,21 @@
     "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_lb1_bnor_c_det_tho_cam_2014_commons_daderot.webp",
+     "nam": "08/2014",
+     "nam_so": "2014",
+     "thay_gi": "Bộ khung dệt đeo lưng của người Cơ Ho ở Lát (Lạc Dương), sưu tầm năm 1994, trưng ở Bảo tàng Phụ nữ Việt Nam (Hà Nội): tấm vải thổ cẩm nền chàm sọc màu đang dệt dở, một thanh gỗ dẹp to bản nhọn một đầu nằm ngang giữa khung, nhiều que tre, ống tre làm trục. Ảnh chụp trong bảo tàng, không phải ở buôn.",
+     "goc_chup": "",
+     "giay_phep": "CC0 1.0 (tác giả từ bỏ quyền)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Back_loom,_Co-ho,_Lat,_Lac_Duong,_Lam_Dong,_1994_-_Vietnamese_Women%27s_Museum_-_Hanoi,_Vietnam_-_DSC04306.JPG",
+     "tac_gia": "Daderot (Commons, tự chụp)",
+     "co": "1280×708",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "người Cơ Ho, Lạch, Chil",
    "duong": null,
@@ -14343,6 +14370,19 @@
      "trang": "https://www.flickr.com/photos/27956003@N02/3734077020/",
      "tac_gia": "bidalat (Flickr 27956003@N02, người chụp và người đăng)",
      "co": "1024×768",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nay2_ho_dankia_suoi_vang_2014_commons_lamtrth.webp",
+     "nam": "11/2014",
+     "nam_so": "2014",
+     "thay_gi": "Ảnh toàn cảnh từ đồi Ra Đa trên núi Lang Biang nhìn xuống: hồ Đan Kia – Suối Vàng uốn dài giữa các dãy đồi rừng thông, ven hồ bên trái là ruộng rẫy, nhà kính, nhà cửa; tiền cảnh mấy cây thông, vài khách đứng rất nhỏ ở góc trái (không thấy mặt).",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0 (Panoramio upload bot xác nhận giấy phép 12/05/2017)",
+     "trang": "https://commons.wikimedia.org/wiki/File:H%E1%BB%93_DanKia_t%E1%BB%AB_%C4%91%E1%BB%93i_Radar_-_panoramio.jpg",
+     "tac_gia": "Lam Tr Th (Panoramio, người dùng 6647071; Panoramio upload bot chép lên Commons)",
+     "co": "1280×518",
      "loai": "anh",
      "khong_ro_cho": false
     }
@@ -22315,7 +22355,21 @@
     "ngay_kiem": "2026-12-05",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua3_ham_arbre_broye_tram_hanh_slm_commons_sbbhistoric.webp",
+     "nam": "không ghi năm (ảnh xưởng SLM)",
+     "nam_so": "0000",
+     "thay_gi": "Tờ ảnh mẫu của hãng SLM (Thụy Sĩ): đầu máy hơi nước số 701 loại chạy cả ray thường lẫn ray răng cưa, đóng cho tuyến Krông Pha – Đà Lạt; ảnh chụp đầu máy đứng một mình trên nền trắng, chữ in tên hãng bằng tiếng Pháp và tiếng Anh, vài chữ số viết tay. Ảnh chụp ở xưởng, không phải ở Trạm Hành.",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 4.0 (SBB Historic)",
+     "trang": "https://commons.wikimedia.org/wiki/File:SBB_Historic_-_083_-_4_4_gekuppelte_4-Zylinder_Adh%C3%A4sions-_und_Zahnrad-Lokomotive_f%C3%BCr_die_Krong_Pha-Dala-Bahn.tif",
+     "tac_gia": "Schweizerische Lokomotiv- und Maschinenfabrik (SLM), Winterthur — SBB Historic tự đưa lên Commons",
+     "co": "1280×799",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "đường sắt răng cưa",
    "duong": null

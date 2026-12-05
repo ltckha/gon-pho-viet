@@ -8076,6 +8076,32 @@
      "co": "1280×960",
      "loai": "anh",
      "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nui_langbiang_2009_flickr_bidalat_3733277673.webp",
+     "nam": "07/2009",
+     "nam_so": "2009",
+     "thay_gi": "Từ núi Lang Biang nhìn xuống: thung lũng ruộng rau, nhà kính, khu dân cư trải tới chân trời; tán thông ở góc phải. Tiêu đề gốc \"Langbiang\" (album \"Hè DL 2009\").",
+     "goc_chup": "",
+     "giay_phep": "CC BY 2.0 (ghi trên trang Flickr)",
+     "trang": "https://www.flickr.com/photos/27956003@N02/3733277673/",
+     "tac_gia": "bidalat (Flickr 27956003@N02, người chụp và người đăng)",
+     "co": "1024×768",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nui_langbiang_2014_commons_lamtrth_panoramio.webp",
+     "nam": "11/2014",
+     "nam_so": "2014",
+     "thay_gi": "Dãy núi Lang Biang (hai đỉnh) nhìn từ xa, trời nhiều mây; phía trước là ruộng rau bậc thang, nhà kính, vài mái nhà. Góc phải dưới có in ngày 15.11.2014.",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%89nh_Lang_Biang_Nh%C3%ACn_t%E1%BB%AB_xa_-_panoramio.jpg",
+     "tac_gia": "Lam Tr Th (Panoramio, chuyển lên Commons bằng Panoramio upload bot)",
+     "co": "1280×853",
+     "loai": "anh",
+     "khong_ro_cho": false
     }
    ],
    "slug_pho": "lang-biang",
@@ -13166,6 +13192,19 @@
      "co": "1280×850",
      "loai": "anh",
      "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nay_leo_nui_lang_biang_2017_flickr_namle_45453070704.webp",
+     "nam": "11/2017",
+     "nam_so": "2017",
+     "thay_gi": "Trên đỉnh Lang Biang: một người ngồi quay lưng chụp ảnh, con chó vàng ngồi trên lối mòn cỏ tranh; phía dưới là thung lũng phủ nhà kính trắng. Tiêu đề gốc \"Trên đỉnh LangBiang\".",
+     "goc_chup": "",
+     "giay_phep": "CC BY 2.0 (ghi trên trang Flickr)",
+     "trang": "https://www.flickr.com/photos/139784290@N06/45453070704/",
+     "tac_gia": "Nam Lê (Flickr Nambian47, người chụp và người đăng)",
+     "co": "1024×768",
+     "loai": "anh",
+     "khong_ro_cho": false
     }
    ],
    "loai": "chuyen_nay",
@@ -14105,7 +14144,47 @@
     "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nay2_ho_dankia_suoi_vang_2008_commons_liftold.webp",
+     "nam": "12/2008",
+     "nam_so": "2008",
+     "thay_gi": "Mặt hồ Suối Vàng – Suối Bạc nhìn từ trên cao, nước cạn để lộ bãi cỏ; rừng thông phủ kín các dãy đồi phía sau; đồi cỏ và cây thông ở tiền cảnh.",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:Su%E1%BB%91i_V%C3%A0ng,_Su%E1%BB%91i_B%E1%BA%A1c_nh%C3%ACn_t%E1%BB%AB_tr%C3%AAn_cao.JPG",
+     "tac_gia": "Liftold (Wikipedia tiếng Việt, tự chụp)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nay2_ho_dankia_suoi_vang_2008_commons_bidalat.webp",
+     "nam": "02/2008",
+     "nam_so": "2008",
+     "thay_gi": "Bờ hồ Suối Vàng: hàng thông cao trên bãi cỏ khô, mặt hồ và đồi xa phía sau; một tượng hươu nhỏ giữa hai gốc thông.",
+     "goc_chup": "",
+     "giay_phep": "CC BY 2.0",
+     "trang": "https://commons.wikimedia.org/wiki/File:Su%E1%BB%91i_v%C3%A0ng_%C4%90%C3%A0_L%E1%BA%A1t_2008.jpg",
+     "tac_gia": "bidalat (Flickr 27956003@N02; Flickr upload bot chép lên Commons)",
+     "co": "640×480",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nay2_ho_dankia_suoi_vang_2009_flickr_bidalat_3734077020.webp",
+     "nam": "07/2009",
+     "nam_so": "2009",
+     "thay_gi": "Hồ Đan Kia – Suối Vàng uốn dài giữa đồi thông, bờ hồ lộ đất đỏ; bên trái là làng và ruộng rau; đồi cỏ và cây thông ở tiền cảnh. Tiêu đề gốc \"Langbiang #1\".",
+     "goc_chup": "",
+     "giay_phep": "CC BY 2.0 (ghi trên trang Flickr)",
+     "trang": "https://www.flickr.com/photos/27956003@N02/3734077020/",
+     "tac_gia": "bidalat (Flickr 27956003@N02, người chụp và người đăng)",
+     "co": "1024×768",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_nay",
    "chu_de": "Đà Lạt hôm nay",
    "duong": null

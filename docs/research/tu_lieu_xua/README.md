@@ -10,7 +10,7 @@ Quy ước:
 - Bỏ các đoạn về quân sự, chính trị, tai nạn (theo yêu cầu).
 - Sách thời thuộc địa gọi người Thượng là "Moï", "savages" — từ miệt thị; diễn giải dùng "người Thượng", "người Lạch, Cơ Ho, Chil…".
 
-## 72 tệp đã đọc (1108 dữ kiện)
+## 73 tệp đã đọc (1142 dữ kiện)
 
 Đợt 03/12/2026 thêm 17 tệp (136 dữ kiện): 14 tập trích báo xưa của entreprises-coloniales.fr (`ec_*`) và 3 bài Persée (`persee_*`). Ở tệp `ec_*`, `trang` ghi "PDF tr. N · <tên báo, ngày gốc>" và có thêm `link_trang` (mở PDF đúng trang).
 
@@ -31,6 +31,8 @@ Quy ước:
 Đợt 04/12/2026 (lần 8, vùng Lang Biang – Lạc Dương, chuyện `lb1-`/`xuaz-lb1-`) thêm 1 tệp (27 dữ kiện): `lb1_lang_biang_lac_duong_bo_sung.json` — nhiều nguồn: báo xưa qua entreprises-coloniales.fr (trạm Đankia cấp sữa, rau 1920–1925; ruộng lúa làng B'Neurr 1925; người Việt ở Đankia từ 1898; ba ngọn Lang Biang 1906; thác Ankroët giữ lại, hồ chèo thuyền — kế hoạch 1942), câu bổ sung Bouvard 1920 / Madrolle 1926 (chòi ngắm thác bờ trái, lan, đá ba-dan, đất đỏ từ đá núi lửa), bài Võ Tấn Tú *Nghề dệt cổ truyền của người Chil ở huyện Lạc Dương* (Tạp chí KHXH 1/2017) và Báo Pháp Luật 4/4/2022 (buôn B'nớ C). Câu trích so máy với bản chữ PDF/HTML tải 04/12. Bỏ cái chết (phu 1898), giá tiền.
 
 Đợt 05/12/2026 (lần 9, vùng Xuân Trường – Cầu Đất, chuyện `xt1-`/`xuaz-xt1-`) thêm 1 tệp (23 dữ kiện): `xt1_xuan_truong_cau_dat_bo_sung.json` — làng thợ chè Entrerays thành làng Cầu Đất (cửa hàng của sở 1938; thợ người Trung Kỳ lập khu Entrerays 1941; làng nhà ván dọc đường, nhà thờ, chùa, chợ, vườn rau, trạm xá, trường ~1960), cách trồng – tỉa – hái chè, cây vông che bóng, xưởng chè từ làm héo tới đóng thùng (khảo cứu Teulières, *Cahiers d'Outre-Mer* 1961, đọc qua bản in lại của entreprises-coloniales.fr; Persée 05/12 tạm ngưng), Le Bosquet = Tram-Bo (báo 1928), ranh khu Đa Thọ (dụ 1941), rừng thông dốc Arbre-Broyé (Madrolle 1926), tổ dân phố phường Xuân Trường – Đà Lạt (Wikipedia). Ghi lại 3 chỗ tệp cũ ghi sai/chưa chắc: máy Bolinders là của xưởng Pleiku (không phải Arbre-Broyé); 'Trambo' là Le Bosquet (không phải Trạm Hành); 'Le Bosquet = Trại Mát' chưa có nguồn.
+
+Đợt 05/12/2026 (lần 10, vùng Tà Nung – Thác Voi / Nam Ban – Pongour, chuyện `tn1-`) thêm 1 tệp (34 dữ kiện): `tn1_ta_nung_nam_ban.json` — thác Pongour trong ba sách Pháp (Bouvard 1920 'Niagara nhỏ', lối rẽ 1,5 km sau cầu Đa Nhim; Madrolle 1926 khúc sông 2 km × 400 m, hụt 80 m, cách Đà Lạt 62 km; Bon 1930 vách ~30 m, ngã rẽ cây số 46, mùa mưa nước đục trải thành hồ lặng) — **độ cao mỗi sách một số** (80–100 / 80 / ~30 m; Wikipedia nay gần 40 m); thác Gougah (Madrolle: Đa Nhim rộng 50 m đổ 17 m, có bến đò; Bon: 41 km, đẹp hơn Liên Khương; hồ Đại Ninh tích nước 2008 làm ngập — Thanh Niên 2008, VnExpress, CAND 2026; hai cách giải tên 'Ổ Gà'); thác Voi trên sông Cam Ly (Wikipedia 'Sông Cam Ly', 'Thác Voi (Nam Ban)', Báo Lâm Đồng 11/9/2026, OpenStreetMap); bon Tơrnun của người Cơ Ho Srê, họ Da Cát (Nhân Dân 2018; Địa chí Đà Lạt chỉ đọc qua đoạn trích máy tìm kiếm — 'chưa chắc'), xã Tà Nung lập 14/3/1979, tổ Bắc/Nam Tà Nung 2026; Nam Ban: tên Lâm Hà = Lâm Đồng + Hà Nội (TTXVN), tên thôn Ba Đình, Đông Anh, Gia Lâm…, nghề dâu tằm, đan lát, quan họ (Báo Lâm Đồng 2024–2026, SGGP 2026, Nhân Dân 2018). Câu trích sách so máy với chữ trang PDF trong `tai_lieu_goc_gallica/`, câu báo/Wikipedia so với bản chữ tải 05/12. Bỏ truyền thuyết có cái chết, tin đuối nước, dự án đầu tư, giá vé. Cổng lamdong.gov.vn (Địa chí Đà Lạt) 05/12 trả 404/503.
 
 | File | Tài liệu | Năm | Bản quyền | Dùng tốt cho |
 |---|---|---|---|---|

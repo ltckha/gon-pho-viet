@@ -1,0 +1,58 @@
+{
+ "slug": "tn1-thac-pongour-xe-hoi-mua-kho",
+ "ten": "Thác Pongour",
+ "ten_cu": "Chutes de Pongour",
+ "ten_noi": "Thác Pongour",
+ "loai": "chuyen_xua",
+ "chu_de": "Đà Lạt thời Pháp",
+ "tieu_de": "Rẽ đường đất, chờ mùa khô",
+ "cau_mo": "Mình đang đi về phía thác Pongour. Hồi xưa muốn vô tới đây phải rẽ khỏi đường cái, đi đường đất, mà phải canh mùa khô.",
+ "bai_ke": "Bà con mình ơi, hồi xưa đi coi thác Pongour là cả một chuyến đi, không phải ghé ngang là tới.\n\nSách du lịch năm 1920 chỉ đường như vầy. Từ Di Linh lên, qua cầu sông Đa Nhim chừng một cây số rưỡi thì rẽ trái. Chạy mười hai cây số đường xe qua một cánh rừng thưa đẹp. Rồi xuống đi bộ thêm một cây số lối mòn, dọc theo khúc sông phẳng ở phía trên thác.\n\nMười năm sau, cuốn sách nhỏ về Đà Lạt tính đường từ phía Đà Lạt xuống. Chạy tới cây số 46 thì gặp ngã rẽ. Thác cách Đà Lạt năm mươi hai cây số, đi xe chừng hai tiếng.\n\nNăm 1938, một cuốn sách du lịch tiếng Anh khen thác Pongour rất đáng coi. Xe hơi rẽ khỏi đường chính bảy cây số, theo đường đất, mà đường đó chỉ đi được vào mùa khô. Cũng năm đó, báo Điễn tín kể dịp lễ Phục sinh có đoàn giáo viên Nam Kỳ lên Đà Lạt chơi. Họ đi bộ xem thác Cam Ly, rồi tính đi xe hơi xuống xem thác Pongour với thác Gougah.\n\nHơn hai chục năm sau, sách du lịch tiếng Anh vẫn rủ khách đi picnic tới thác Pongour hay thác Gougah, đi về trong ngày. Một cuốn sách in ở Sài Gòn sau đó cũng ghi muốn vô thác Pongour phải rẽ đường đất chừng bảy cây số.\n\nVậy đó bà con. Lần tới vô thác, nhớ là hồi xưa khách Đà Lạt phải canh mùa khô, đi xe đường đất mới tới được đây.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Năm 1920: 1,5 km sau cầu Đa Nhim rẽ trái, 'route carrossable' 12 km qua 'une belle forêt clairière', rồi 1 km lối mòn dọc khúc sông (bief) phía trên thác [Bouvard & Millet 1920, PDF 35–36]; Madrolle 1926 ghi cùng lộ trình (1,5 km sau cầu, 12 km, rừng thưa, 1 km lối)",
+   "nguon": [
+    "Bouvard & Millet 1920, tr. PDF 35 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json",
+    "Bouvard & Millet 1920, tr. PDF 36 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bouvard_millet_1920.json",
+    "Madrolle 1926, tr. PDF 80 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/madrolle_1926_saigon_tourane.json",
+    "docs/research/tu_lieu_xua/tn1_ta_nung_nam_ban.json"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Mười năm sau (Bon 1930): ngã rẽ ở cây số 46 từ Đà Lạt, thác cách 52 km, 2 giờ xe [Bon 1930, PDF 50]",
+   "nguon": [
+    "André Bon 1930, Petit guide illustré de Dalat, tr. PDF 50 (Gallica, bản anh Kha tải 04/12/2026) — docs/research/tu_lieu_xua/bon_1930_petit_guide.json",
+    "docs/research/tu_lieu_xua/tn1_ta_nung_nam_ban.json"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Năm 1938 sách du lịch tiếng Anh: 'very interesting to see, are reached in car at 7 kms from main road, by track in dry season only' [Glimpses 1938, tr. 38]; sách 1969 cũng ghi rẽ đường đất ~7 km [Cao nguyên miền Thượng 1969]",
+   "nguon": [
+    "https://archive.org/details/ldpd_6345193_000 (Glimpses of a great tourist country, 1938, tr. 38) — docs/research/tu_lieu_xua/glimpses_1938.json",
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220 (Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng, 1969) — docs/research/tu_lieu_xua/tvld_cao_nguyen_mien_thuong_1969.json"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Lễ Phục sinh 1938 đoàn giáo viên Nam Kỳ lên Đà Lạt, đi bộ viếng thác Cam Ly, 'định đi xem thác Bongour và Gougah bằng xe hơi' [báo Điễn tín số 974, 26/4/1938, tr. 4]. Một nguồn → 'báo kể'; chỉ nói 'tính đi' vì báo ghi 'định'",
+   "nguon": [
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=WJLJ19380426.2.18 (Điễn tín số 974, 26/4/1938, tr. 4) — docs/research/bao_xua_nlv/dien_tin_1938.json"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Hơn hai chục năm sau (1961): 'Picnic excursions to the majestic waterfalls of Pongour or Gougah ... make wonderful outings for the day' [Visit Fascinating Vietnam, tr. 8]",
+   "nguon": [
+    "https://archive.org/details/VisitFascinatingVietnam (Visit Fascinating Vietnam, 1961, tr. 8) — docs/research/tu_lieu_xua/visit_vietnam_1961.json"
+   ],
+   "do_chac": "vừa"
+  }
+ ],
+ "lat": 11.6874998,
+ "lon": 108.2654399,
+ "ngay_kiem": "2026-12-05",
+ "chua_chac": false,
+ "ghi_chu": "Chuyện thêm cho nơi 'Thác Pongour' (tệp tn1-thac-pongour-niagara-nho tạo nơi; tên tệp này xếp sau). Hai mốc năm: 1920, 1938; các cuốn khác nói bằng 'mười năm sau', 'hơn hai chục năm sau', 'sau đó'."
+}

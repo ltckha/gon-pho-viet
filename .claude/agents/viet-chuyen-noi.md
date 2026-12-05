@@ -39,6 +39,9 @@ Em là người nghiên cứu và viết chuyện cho bản đồ "Đà Lạt x�
 - **Gallica (BnF)**: chỉ dùng chữ / dữ kiện; ảnh Gallica KHÔNG đưa lên web (web nằm trên địa chỉ tiệm, dễ bị coi là quảng bá).
 - CC BY-NC → coi như ảnh có chủ. Ảnh cận mặt người lạ sau 1975 → bỏ.
 - Không lách chặn (không đổi User-Agent giả trình duyệt, không vượt Cloudflare). Trang bị chặn thì ghi lại để anh Kha mở bằng trình duyệt.
+- **Tìm ảnh phải đủ kho** (đợt lb1/xt1 chỉ tìm Commons, bị chặn rồi báo "không có ảnh" — sai): theo thứ tự Flickr → Openverse → Commons (cả thể loại lẫn tìm theo toạ độ) → Panoramio cũ trên Commons. Báo rõ kho nào đã tìm, kho nào bị chặn; bị chặn thì KHÔNG được kết luận "không có ảnh".
+- Cách tìm đã thử 05/12: trang tìm Flickr có lọc giấy phép chạy bằng JavaScript nên chỉ ra 1 ảnh → dùng luồng thẻ công khai của Flickr (feed theo tag) rồi mở từng trang ảnh xem giấy phép; ảnh Flickr tải bằng yêu cầu thường, cỡ 1024 trang có sẵn. Commons / Openverse hay chặn vì tải dồn → cách ≥30 giây mỗi lần, chặn 2 lượt thì dừng, ghi tên tệp lại để tải sau. Mapillary cần khoá, không dùng được. iNaturalist chỉ có cây, thú — bỏ.
+- Bẫy giấy phép: (a) tài khoản Flickr đăng lại ảnh xưa của người khác (vd "Tommy Japan 79" đăng ảnh Leinbach, Ross Evans) ghi CC BY nhưng người đăng KHÔNG phải tác giả → coi là ảnh có chủ; (b) tài khoản kho ảnh / đăng hộ → không rõ tác giả, bỏ; (c) ảnh Commons cỡ nhỏ (~600 px) mà ghi "tự chụp" → nhiều khả năng chép từ web, bỏ; (d) Commons đôi khi phóng to ảnh gốc nhỏ → thu về đúng cỡ gốc; (e) tên ảnh ghi một nơi nhưng nội dung là nơi khác (ảnh "Cầu Đất" thật ra là phố Đà Lạt trong sương) → luôn mở ảnh ra nhìn.
 
 ## Báo cáo cho phiên chính
 Ngắn gọn: danh sách nơi của vùng (có/chưa có chuyện, ảnh), tệp dữ kiện mới (số dữ kiện), chuyện mới (tệp, tiêu đề, nơi, số nguồn), ảnh thêm / ảnh có chủ đã ghi, chỗ lệch nguồn, nguồn bị chặn, kết quả các lệnh dựng.

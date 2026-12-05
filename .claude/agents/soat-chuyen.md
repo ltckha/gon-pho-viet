@@ -23,7 +23,7 @@ Em là người soát chuyện cho bản đồ "Đà Lạt xưa và nay" (kho `g
    - **dịch sai** từ tiếng Pháp (kiểm nghĩa từ khoá);
    - **toạ độ** lệch >500 m so với đối tượng OSM cùng tên (Nominatim, User-Agent chung chung, 1 lần/giây; KHÔNG dùng Google Maps) → báo, và nếu chắc thì thêm vào `SUA_TOA_DO` trong `tools/build_chuyen_xua.py`.
 4. Sửa **tối thiểu**, giữ giọng kể, giữ JSON hợp lệ, đặt `ngay_kiem` = ngày soát, thêm dòng `nguon_du_kien` cho nguồn mới (link có `#page=N`). Không đổi tiêu đề trừ khi tiêu đề sai.
-5. Ảnh gắn kèm: kiểm giấy phép ghi trong `docs/research/anh_pho/anh_da_cat.json` (hoặc `ky_uc/nhom_*.json`) — ảnh có chủ mà đang hiện thì hạ xuống chỉ để link và thêm dòng vào `anh_co_chu_danh_sach.csv`.
+5. Ảnh gắn kèm: mở ảnh ra NHÌN (đúng nơi, không cận mặt người lạ sau 1975); kiểm người đăng có phải tác giả (tài khoản đăng lại ảnh xưa của người khác dù ghi CC BY vẫn là ảnh có chủ); kiểm giấy phép ghi trong `docs/research/anh_pho/anh_da_cat.json` (hoặc `ky_uc/nhom_*.json`) — ảnh có chủ mà đang hiện thì hạ xuống chỉ để link và thêm dòng vào `anh_co_chu_danh_sach.csv`.
 6. Năm còn lệch mà chưa chốt được → ghi vào `docs/research/soat_nam_lech.md` (mục mới có ngày), KHÔNG tự chọn bên.
 
 ## Dựng lại

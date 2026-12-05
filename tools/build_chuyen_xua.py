@@ -14,7 +14,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'docs', 'research', 'chuyen_xua')
 OUT = os.path.join(ROOT, 'ban_do_da_lat', 'chuyen_xua')
 FILES = ['2026-12-02_dalat_stories_old_photos.md', '2026-12-02_dalat_stories_old_photos.json', '2026-12-02_dalat_history_facts.json']
-UA = {'User-Agent': 'GonPhoViet-map-builder/1.0 (static map, low volume)'}
+UA = {'User-Agent': 'GonPhoVietMap/1.1 (https://dalat.yenleather.com; static history map, low volume) python-urllib'}
 
 # nơi trong file chuyện kể → nơi trong file câu ngắn (cùng chỗ)
 GHEP = {'Hồ Xuân Hương': 'Hồ Xuân Hương', 'Chợ Đà Lạt': 'Chợ Đà Lạt', 'Ga Đà Lạt': 'Ga Đà Lạt', 'Khách sạn Dalat Palace': 'Khách sạn Dalat Palace',

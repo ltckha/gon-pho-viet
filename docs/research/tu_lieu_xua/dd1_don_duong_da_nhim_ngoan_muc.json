@@ -1,0 +1,292 @@
+{
+ "tai_lieu": {
+  "ten": "Bổ sung vùng Đơn Dương – Đa Nhim – đèo Ngoạn Mục (đợt dd1): cảnh Bellevue trong ba sách Pháp 1920–1930 và ảnh báo 1941; dốc răng cưa Krông Pha – Bellevue (ga Eo Gió) qua sách 1926 và hai phóng sự khánh thành 1927; ý thác 800 m ở Dran (1923, 1926, dự án 1942) và nhà máy thủy điện Đa Nhim 1961–1964; đồn Dran giữa đồng Đa Nhim, ga tiếp tế 1930; làng Chu Ru trong thung lũng Đa Nhim và làng gốm Krăng Gọ",
+  "tac_gia": "Nhiều nguồn: P. Bouvard & F. Millet 1920; C. Madrolle 1926; André Bon 1930 (cả ba: Gallica, PDF anh Kha tải 04/12/2026); báo xưa trích lại trong entreprises-coloniales.fr (Saïgon républicain 20/1/1927; L'Éveil économique 20/2/1927; Les Annales coloniales 30/8/1923; L'Écho annamite 8/6/1942; thư Thị trưởng Đà Lạt 9/8/1930); Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (1969, bản đăng lại Thư viện Lâm Đồng); Indochine hebdomadaire illustré n°28 (13/3/1941, Hum@zur); Tạp chí Công Thương 21/5/2021; Báo Pháp Luật TP.HCM 3/11/2020; Báo Nhân Dân 21/11/2025; Báo Lâm Đồng 20/11/2025; Tiền Phong 4/2/2011; Wikipedia tiếng Việt (Đèo Ngoạn Mục 75856496, Nhà máy thủy điện Đa Nhim 75639139, Hồ Đơn Dương 75221089, D'Ran 75578291, Quảng Lập 75598817, Người Chu Ru 74654320)",
+  "nam": "1920–2026",
+  "link": "Gallica (bản PDF anh Kha tải, không có mã ark) · https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf · https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf · https://humazur.univ-cotedazur.fr/s/humazur/item/29570 · https://tapchicongthuong.vn/thuy-dien-da-nhim-ham-thuan-da-mi--khoi-nguon-tu-nhung-cong-trinh-lich-su-81136.htm · https://tuoitre.vn/plo/da-nhim-nha-may-thuy-dien-co-o-viet-nam-post599865.html · https://nhandan.vn/doc-dao-nghe-gom-cua-nguoi-chu-ru-post925634.html · https://baolamdong.vn/giu-hon-gom-moc-churu-404016.html · https://tienphong.vn/Van-Hoa/526935/Bi-an-toc-nguoi-xam-dat.html",
+  "ban_quyen": "Bouvard 1920, Madrolle 1926, Bon 1930: Gallica, dùng không thương mại, ghi nguồn (chỉ dùng chữ). Báo xưa trong entreprises-coloniales.fr: tập trích để mở. Ảnh Hum@zur 1941: Domaine public. Báo 2011–2025, Wikipedia (CC BY-SA 4.0): còn bản quyền — chỉ trích ngắn, ghi nguồn.",
+  "ngay_kiem": "2026-12-05",
+  "ghi_chu": "Đợt 'viet-chuyen-noi' vùng Đơn Dương – Đa Nhim – đèo Ngoạn Mục (chuyện dd1-). Câu trích sách so máy với chữ trang PDF trong docs/research/tai_lieu_goc_gallica/ (pdftotext); câu báo xưa so với bản chữ PDF entreprises-coloniales tải lại 05/12/2026 (Ch._fer_Langbiang.pdf, Dalat_Station_d_altitude.pdf); báo nay so với bản chữ HTML tải 05/12 (Nhân Dân, Công Thương, PLO) — Báo Lâm Đồng, Tiền Phong đọc qua công cụ đọc trang (máy tải bị chặn / không thử); Wikipedia so với bản chữ API 05/12. Không chép lại dữ kiện đã có: bouvard [39] (700 m / 23 km), [40] (la Mare aux Biches), [41] (đồn Dran, bưu điện, nhà nghỉ 4 phòng); madrolle [2] [4] [5]; bon [18] (Bellevue mát, người đau tim, khách sạn Beau Séjour); ec_duong_sat_langbiang [10] [11] [13] [14] [16]; ec_xe_cong_scal [2] (xe chạy luân phiên — đã có trong chuyện xua6-xe-cong-scal); tvld_cao_nguyen_mien_thuong_1969 [4] [24] [25]; vo_le_hong [25]. Bỏ: chuyện quân sự quanh đập Đa Nhim, nguồn vốn bồi thường chiến tranh, tên người còn sống (nghệ nhân, cán bộ), giá cả."
+ },
+ "du_kien": [
+  {
+   "noi": "Đèo Ngoạn Mục (Bellevue) — cảnh nhìn xuống",
+   "nam": 1920,
+   "trich_goc": "La plaine de Phanrang, comme une mer im- mense de verdure, vient, par faibles ondulations, mourir jusqu'au pied même de l'immense falaise.",
+   "dien_giai": "Sách 1920: cảnh Bellevue là một trong những cảnh đẹp nhất của chuyến đi; đồng Phan Rang như một biển xanh mênh mông, gợn nhẹ, trải tới tận chân vách núi khổng lồ. Bổ sung câu trích cho dữ kiện [39] của bouvard_millet_1920.json (chỉ trích câu 700 m / 23 km). ('im- mense' = gạch nối cuối dòng trong sách, đọc 'immense'.)",
+   "trang": "tr. in 37 · PDF tr. 41",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 41 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc (Madrolle 1926, Bon 1930 tả cùng cảnh)"
+  },
+  {
+   "noi": "Đèo Ngoạn Mục (Bellevue) — đường đèo",
+   "nam": 1920,
+   "trich_goc": "Les tournants vertigineux laissent apercevoir des échappées grandioses sur la plaine, étendue à l'infini et les gorges sauvages franchies en un clin d'oeil par l'auto.",
+   "dien_giai": "Sách 1920: đường từ Krông Pha lên Bellevue bám sườn núi dựng đứng; các khúc quanh chóng mặt hé ra cảnh đồng bằng trải tới vô tận và những hẻm núi hoang xe vượt qua trong chớp mắt.",
+   "trang": "tr. in 37 · PDF tr. 41",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 41 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đèo Ngoạn Mục (Bellevue) — thấy biển",
+   "nam": 1926,
+   "trich_goc": "Vers le S.-E., d'abord un semis de mamelons, puis la plaine de Phan-rang, enfin la ligne de la mer qu'on aperçoit par les jours de grande pureté.",
+   "dien_giai": "Sách 1926 ở Bellevue (cây số 64 từ Tháp Chàm, cao 980 m): nhìn về đông nam thấy trước là đồi gò lô nhô, rồi đồng Phan Rang, cuối cùng là đường biển — chỉ thấy vào những ngày trời thật trong. Bổ sung câu trích cho dữ kiện [4] của madrolle_1926_saigon_tourane.json.",
+   "trang": "trang in 72 · PDF tr. 82",
+   "nguon_trich": "Madrolle 1926, tr. PDF 82 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đèo Ngoạn Mục (Bellevue) — thác, đường răng cưa gần đó",
+   "nam": 1926,
+   "trich_goc": "Vers le S., le ravin où gronde le torrent descendant en cascades. — Dans le voisinage, passe la crémaillère.",
+   "dien_giai": "Sách 1926: từ Bellevue nhìn về phía nam là khe núi có dòng suối đổ thành nhiều thác ầm ầm; phía đông là một vùng đỉnh núi phủ rừng; đường tàu răng cưa chạy gần đó.",
+   "trang": "trang in 72 · PDF tr. 82",
+   "nguon_trich": "Madrolle 1926, tr. PDF 82 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Đèo Ngoạn Mục (Bellevue) — vạch trắng của biển",
+   "nam": 1930,
+   "trich_goc": "tantôt leur découvrent de vastes paysages s'étendant à l'infini, barrés par la ligne blanche de la mer.",
+   "dien_giai": "Sách 1930: từ Krông Pha đường bám sườn núi, leo 800 m trong 20 km bằng những khúc cua gắt; lúc thì xe quay mặt vào vách đá, lúc lại mở ra cảnh trải tới vô tận, chặn ngang bởi vạch trắng của biển. Sang trang sau: cảnh Bellevue rộng thêm, 'tấm thảm xanh mênh mông' trải dưới chân vách.",
+   "trang": "tr. in 21–22 · PDF tr. 45–46",
+   "nguon_trich": "Bon 1930, tr. PDF 45–46 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc (số đo khác Bouvard 1920: 700 m / 23 km)"
+  },
+  {
+   "noi": "Đèo Ngoạn Mục — tên Bellevue, độ dài, đỉnh đèo",
+   "nam": 2026,
+   "trich_goc": "Lộ trình ấy làm phác thảo một hướng đường bộ qua đèo Bellevue (tức đèo Ngoạn Mục ngày nay)",
+   "dien_giai": "Wikipedia tiếng Việt 'Đèo Ngoạn Mục' (bản sửa 75856496, 2/12/2026): đèo Bellevue tức đèo Ngoạn Mục, còn gọi đèo Sông Pha, trên quốc lộ 27, nối xã Lâm Sơn (Khánh Hòa) với xã D'Ran (Lâm Đồng); dài khoảng 18 km, thấp nhất ~200 m, đỉnh 980 m; ngày đẹp trời từ đèo thấy được bờ cát trắng. LỆCH: trang ghi đại úy 'Thouars' năm 1897 — báo 1906 và kho ghi Thouard, 1898 (ec_tram_nghi_mat_da_lat_1898_1916 [6]); không dùng đoạn này.",
+   "trang": "Wikipedia tiếng Việt 'Đèo Ngoạn Mục', bản sửa 75856496",
+   "link_trang": "https://vi.wikipedia.org/w/index.php?title=%C4%90%C3%A8o_Ngo%E1%BA%A1n_M%E1%BB%A5c&oldid=75856496",
+   "do_chac": "vừa (Wikipedia; độ cao đỉnh 980 m khớp Madrolle 1926)"
+  },
+  {
+   "noi": "Đèo Ngoạn Mục (Bellevue) — tên, độ dài (sách 1969)",
+   "nam": 1969,
+   "trich_goc": "Đèo Ngoạn Mục: (Bellevue) dài 20 cây số trên quốc lộ 11, nằm trên dãy núi ngăn cách Phan Rang với Tuyên Đức.",
+   "dien_giai": "Sách 1969, mục 'Thắng cảnh, cổ tích và du lịch' của tỉnh Tuyên Đức: đèo Ngoạn Mục, tên Pháp Bellevue, dài 20 km trên quốc lộ 11, trên dãy núi ngăn Phan Rang với Tuyên Đức → nguồn thứ hai (sau Wikipedia) cho 'Bellevue = Ngoạn Mục'. LỆCH độ dài: 20 km (sách 1969), ~18 km (Wikipedia 75856496), 23 km Krông Pha – Bellevue (Bouvard 1920), 20 km (Bon 1930). Soát 05/12/2026: cùng trang TVLĐ còn câu 'đèo Ngoạn Mục, trước người Pháp gọi là Bellevue dài 30 cây số' → thêm một con số lệch (30 km).",
+   "trang": "mục 'Thắng cảnh, cổ tích và du lịch' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · bản đăng lại TVLĐ 03/09/2015, không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "chắc cho tên (khớp Wikipedia); độ dài lệch"
+  },
+  {
+   "noi": "Đèo Ngoạn Mục (Bellevue) — ngắm biển (sách 1969)",
+   "nam": 1969,
+   "trich_goc": "đi Krongpha rồi lên đèo Bellevue ngắm cảnh biển rộng nước xanh và theo đường Fimnom về Đà Lạt.",
+   "dien_giai": "Sách 1969, đoạn 'Đường đi Dalat – Đường bộ' (sách ghi trích Đặc san Xây dựng mới số 3): ngoài hai đường chính từ Sài Gòn, có thể đi từ Phan Rang lên Krông Pha rồi lên đèo Bellevue 'ngắm cảnh biển rộng nước xanh', theo đường Fimnom về Đà Lạt. Đọc qua công cụ đọc trang 05/12/2026.",
+   "trang": "đoạn 'Đường đi Dalat – 1. Đường bộ' · Cửu Long Giang & Toan Ánh, Cao nguyên miền Thượng (Sài Gòn, 1969) · bản đăng lại TVLĐ 03/09/2015, không ghi trang",
+   "link_trang": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+   "do_chac": "chắc (khớp Madrolle 1926, Bon 1930, Wikipedia)"
+  },
+  {
+   "noi": "Đèo Ngoạn Mục (Bellevue) — ảnh chòi nghỉ 1941",
+   "nam": 1941,
+   "trich_goc": "Bellevue – la montée vers Dalat / Bellevue",
+   "dien_giai": "Tuần báo Indochine hebdomadaire illustré số 28 (13/3/1941), tr. 11 in hai ảnh: đường đèo có tường chắn đá giữa rừng thông ('Bellevue – con dốc lên Đà Lạt') và một chòi nghỉ mái tranh cột gỗ nhìn ra thung lũng ('Bellevue'). Chú thích in chỉ ghi tên, không ghi ai dựng chòi, dựng năm nào. Ảnh đã cắt: ban_do_da_lat/chuyen_xua/anh/photo_deo_ngoan_muc_1941_humazur_29570_1/_2.webp.",
+   "trang": "Indochine hebdomadaire illustré n°28, 13/3/1941, tr. 11 (Hum@zur item 29570)",
+   "link_trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29570",
+   "do_chac": "chắc (ảnh và chú thích in đương thời)"
+  },
+  {
+   "noi": "Dốc răng cưa Krông Pha – Bellevue (ga Eo Gió)",
+   "nam": 1926,
+   "trich_goc": "puis accentue son pendage à 120 m/m sur 7 k. 5 pour escalader, par le flanc montagneux opposé à celui de la route, 700 mèt. d'altitude.",
+   "dien_giai": "Sách 1926: rời Krông Pha (cây số 41), đường tàu thoai thoải 1.500 m, rồi dốc 55‰ trong 1 km, rồi dốc 120‰ (12%) suốt 7,5 km, leo 700 m theo sườn núi phía bên kia so với đường bộ; leo lên hé ra cảnh đồng bằng rộng.",
+   "trang": "trang in 71–72 · PDF tr. 81–82",
+   "nguon_trich": "Madrolle 1926, tr. PDF 81–82 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc (sách 1969 ghi 8 km dốc 12%, từ 180 m lên 1.000 m — tvld_cao_nguyen_mien_thuong_1969 [24])"
+  },
+  {
+   "noi": "Ga Kabo / Kabeu và ga Bellevue (Eo Gió)",
+   "nam": 1926,
+   "trich_goc": "51 k. 3, le rail atteint le rebord du premier gradin du plateau près de Bellevue (1.000 mèt. d'alt.), d'où l'oeil embrasse un * panorama splendide.",
+   "dien_giai": "Sách 1926: cây số 48 có ga Kabo' (750 m), gần đó có mỏ sắt từ; cây số 51,3 đường ray lên tới mép bậc thứ nhất của cao nguyên gần Bellevue (1.000 m), nhìn ra cảnh rất đẹp; rồi cầu qua sông Đa Nhim, cây số 56 tới Drang (Dran). Sách 1969 gọi ga này là 'Eo Gió (Bellevue)'.",
+   "trang": "trang in 72 · PDF tr. 82",
+   "nguon_trich": "Madrolle 1926, tr. PDF 82 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Dốc răng cưa Krông Pha – Bellevue (ngày khánh thành)",
+   "nam": 1927,
+   "trich_goc": "Des Moïs, qui nous suivent, ont entrepris de lutter de vitesse avec le train qui nous emporte.",
+   "dien_giai": "Phóng sự chuyến tàu khánh thành đoạn Krông Pha – Bellevue: người Thượng quanh vùng chạy theo, thi tốc độ với đoàn tàu (sách gốc dùng chữ miệt thị 'Moïs' — diễn giải: người Thượng). Cách Krông Pha 3 km chui hầm 160 m trong đá, khói cay; tới cây số 6 dừng cho máy 'uống nước'; thêm một hầm 60 m; chừng một giờ sau rời Krông Pha thì tới Bellevue, đông người quanh vùng kéo tới xem. Bổ sung cho ec_duong_sat_langbiang_1904_1938 [10].",
+   "trang": "PDF tr. 22 · Saïgon républicain, 20/1/1927",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=22",
+   "do_chac": "chắc (phóng sự đương thời)"
+  },
+  {
+   "noi": "Dốc răng cưa Krông Pha – Bellevue (cảm giác leo)",
+   "nam": 1927,
+   "trich_goc": "Nous avons l'impression de grimper un escalier, mais sans effort, et à l'allure soutenue de dix kilomètres à l'heure.",
+   "dien_giai": "Bài thứ hai về chuyến khánh thành: răng cưa vào khớp, dốc 80‰ rồi 100‰ rồi 120‰; người đi tàu thấy như leo cầu thang mà không mệt, đều đều mười cây số một giờ; cảm giác như bám vào thành một cái chậu khổng lồ. Bổ sung cho ec_duong_sat_langbiang_1904_1938 [11] (ga Kabeu trên cầu giữa hẻm núi, chỗ máy lấy nước — trang sau, PDF tr. 31).",
+   "trang": "PDF tr. 30 · L'Éveil économique de l'Indochine, 20/2/1927",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=30",
+   "do_chac": "chắc (phóng sự đương thời; Saïgon républicain cùng chuyến ghi 10 cây số/giờ sau tín hiệu răng cưa, PDF tr. 21)"
+  },
+  {
+   "noi": "Đường sắt Krông Pha – Đà Lạt (ba đoạn)",
+   "nam": 1927,
+   "trich_goc": "La première, commencée en 1922, est aujourd'hui terminée La seconde, de Bellevue à Dran, est également à peu près achevée",
+   "dien_giai": "Phóng sự 1/1927: tuyến Krông Pha – Đà Lạt chia ba đoạn; đoạn một (Krông Pha – Bellevue) làm từ 1922, nay xong; đoạn hai Bellevue – Dran gần xong, còn cây cầu sắt ba nhịp 60 m; đoạn ba Arbre-Broyé – Đà Lạt đang lo. LỆCH năm chạy tới Bellevue: Madrolle 1926 'exploitée jusqu'à Bellevue en 1926'; báo khánh thành 1/1927; sách 1969 (trích Đặc san Xây dựng mới) 'xong 1928' → chuyện không nêu năm thông đoạn này.",
+   "trang": "PDF tr. 21 · Saïgon républicain, 20/1/1927",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=21",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Hồ Đa Nhim — ý dẫn nước Đa Nhim xuống Krông Pha (1923)",
+   "nam": 1923,
+   "trich_goc": "Comme il côtoie d'assez près, à Dran, la grande falaise qu'escalade la route de Krong pha, il serait assez facile de dériver une partie de ses eaux",
+   "dien_giai": "Bài báo 1923: sông Đa Nhim chảy trên cao nguyên Dran sát mép vách núi mà đường Krông Pha leo lên, nên có thể rẽ một phần nước đổ xuống thung lũng Krông Pha — chênh gần 700 m — làm điện, đủ chạy cả đường sắt điện. Dữ kiện đã ghi ở ec_tram_nghi_mat_da_lat_1917_1954 [18] (phần diễn giải); đây là câu trích đúng ý Đa Nhim.",
+   "trang": "PDF tr. 56 · Les Annales coloniales, 30/8/1923 (Pierre Valude)",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=56",
+   "do_chac": "chắc (ý tưởng trên báo, chưa làm)"
+  },
+  {
+   "noi": "Hồ Đa Nhim — dự án 1942 (trạm đo nước ở Dran)",
+   "nam": 1942,
+   "trich_goc": "Le gouverneur général s'est arrêté à Dran où il s'est fait expliquer le fonctionnement du poste de jaugeage sur le Danhim",
+   "dien_giai": "Ngày 6/6/1942 có buổi xem dự án ống dẫn nước giữa sông Đa Nhim và Krông Pha: ở Dran có trạm đo lưu lượng sông Đa Nhim; xem bản vẽ các đập tạo hồ chứa 100 triệu m³; ống dài 2.200 m, thác 800 m, hai nhà máy, tổng 10.000 kW. SỬA NGÀY: tệp ec_tram_nghi_mat_da_lat_1917_1954 [114] ghi 'L'Écho annamite, 19/6/1942' — bản tin dự án Đa Nhim in số 8/6/1942 (tin 'Dalat, 6 juin'), số 19/6 là bài khác cùng trang. LỆCH: Wikipedia 'Nhà máy thủy điện Đa Nhim' (75639139) ghi '5/6/1938' — sai năm (theo báo, 1942). (Soát 05/12/2026: đã mở PDF tr. 157 — đúng số 8/6/1942, tin 'Dalat, 6 juin'; số 19/6/1942 ở cuối trang là bài khác. Báo ghi 'le vendredi 6 juin' nhưng 6/6/1942 là thứ Bảy — lệch thứ/ngày trong bản tin, chuyện không nêu ngày.)",
+   "trang": "PDF tr. 157 · L'Écho annamite, 8/6/1942",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=157",
+   "do_chac": "chắc (dự án, chưa làm thời Pháp)"
+  },
+  {
+   "noi": "Hồ Đa Nhim — khởi công, phát điện, xong",
+   "nam": 1964,
+   "trich_goc": "ngày 15/01/1964 Nhà máy Thủy điện Đa Nhim chính thức vận hành phát điện tổ máy số 1 và số 2, đến cuối năm 1964 thì hoàn thành toàn bộ công trình.",
+   "dien_giai": "Tạp chí Công Thương 21/5/2021: lễ khởi công 1/4/1961; 15/1/1964 phát điện hai tổ máy đầu; cuối 1964 xong toàn bộ; hồ chứa nhận nước sông Đa Nhim và sông Krông Lét; đường hầm áp lực dài 5 km thuộc Lâm Đồng; ống áp lực dài 2,3 km và nhà máy thuộc Ninh Thuận (cũ). PLO 3/11/2020 cùng các mốc (khởi công 1961, 15/1/1964, xong 12/1964). Bỏ chuyện nguồn vốn (bồi thường chiến tranh).",
+   "trang": "Tạp chí Công Thương, 21/5/2021",
+   "link_trang": "https://tapchicongthuong.vn/thuy-dien-da-nhim-ham-thuan-da-mi--khoi-nguon-tu-nhung-cong-trinh-lich-su-81136.htm",
+   "do_chac": "chắc (Công Thương 2021, PLO 2020, Wikipedia 75639139 khớp)"
+  },
+  {
+   "noi": "Hồ Đa Nhim — cột nước 800 m",
+   "nam": 2021,
+   "trich_goc": "Với cột áp 800m, suất tiêu hao nước 0,55 m3 cho mỗi kWh",
+   "dien_giai": "Tạp chí Công Thương 2021: cột nước 800 m. PLO 2020 cùng số 800 m ('0,56 m3/kWh'). Khớp con số 'chute de 800 mèt.' sách Madrolle tính từ năm 1926 (madrolle_1926_saigon_tourane [5]) và dự án 1942.",
+   "trang": "Tạp chí Công Thương, 21/5/2021",
+   "link_trang": "https://tapchicongthuong.vn/thuy-dien-da-nhim-ham-thuan-da-mi--khoi-nguon-tu-nhung-cong-trinh-lich-su-81136.htm",
+   "do_chac": "chắc (hai báo)"
+  },
+  {
+   "noi": "Hồ Đa Nhim — hai đường ống áp lực",
+   "nam": 2020,
+   "trich_goc": "bao gồm hai đường ống lắp song song nhau, mỗi đường ống có chiều dài 2,257m",
+   "dien_giai": "PLO 3/11/2020: đường ống xây từ 1963, hai ống song song, mỗi ống dài '2,257m' (cách viết lẫn dấu; có lẽ 2.257 m), đường kính nhỏ dần từ 2 m xuống 1,05 m, đặt trên núi nghiêng 20–45 độ; hồ chứa (hồ Đơn Dương) và đầu mối ở thị trấn D'Ran. LỆCH chiều dài ống: 2.257 m (PLO), 2,3 km (Công Thương), 2.040 m (Wikipedia 75639139) → chuyện chỉ nói 'hơn hai cây số'.",
+   "trang": "Báo Pháp Luật TP.HCM, 3/11/2020",
+   "link_trang": "https://tuoitre.vn/plo/da-nhim-nha-may-thuy-dien-co-o-viet-nam-post599865.html",
+   "do_chac": "vừa (số đo lệch giữa các nguồn)"
+  },
+  {
+   "noi": "Hồ Đa Nhim (hồ Đơn Dương) — tên, chỗ",
+   "nam": 2026,
+   "trich_goc": "Hồ Đơn Dương (còn gọi là hồ Đa Nhim) là hồ chứa của nhà máy thủy điện Đa Nhim tại xã D'Ran, tỉnh Lâm Đồng",
+   "dien_giai": "Wikipedia tiếng Việt 'Hồ Đơn Dương' (bản sửa 75221089): còn gọi hồ Đa Nhim; cách trung tâm Đà Lạt gần 40 km về hướng đông, trên đường đi Phan Rang; mặt hồ 9,7 km², cao ~1.042 m. LỆCH diện tích: trang 'Nhà máy thủy điện Đa Nhim' (75639139) ghi 11–12 km², dung tích 165 triệu m³, đập dài gần 1.500 m, cao gần 38 m → chuyện không nêu diện tích.",
+   "trang": "Wikipedia tiếng Việt 'Hồ Đơn Dương', bản sửa 75221089",
+   "link_trang": "https://vi.wikipedia.org/w/index.php?title=H%E1%BB%93_%C4%90%C6%A1n_D%C6%B0%C6%A1ng&oldid=75221089",
+   "do_chac": "vừa"
+  },
+  {
+   "noi": "Dran (D'Ran) — đồng Đa Nhim phù sa",
+   "nam": 1930,
+   "trich_goc": "il domine la vaste plaine du Danhim dont les bords formés de terrains alluvionnaires sont dune exceptionnelle fertilité.",
+   "dien_giai": "Sách 1930: sáu cây số sau Bellevue hiện ra đồn Dran (có bưu điện), nhìn xuống đồng Đa Nhim rộng; hai bờ là đất phù sa màu mỡ lạ thường; ở Dran có nhà nghỉ (bungalow), bán xăng, dầu. ('dune' = lỗi in/OCR của 'd'une'.) Sách 1920 cùng tả đồn trên mỏm đồi đầu tiên nhìn xuống đồng (bouvard_millet_1920 [41]).",
+   "trang": "tr. in 22 · PDF tr. 46",
+   "nguon_trich": "Bon 1930, tr. PDF 46 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc"
+  },
+  {
+   "noi": "Dran (D'Ran) — đồng là đáy hồ xưa",
+   "nam": 1920,
+   "trich_goc": "domine la vaste et fertile plaine du Danhim, qui est très probablement le fond d'un ancien lac.",
+   "dien_giai": "Sách 1920: đồn Dran (1.030 m) trên mỏm đồi đầu tiên, nhìn xuống đồng Đa Nhim rộng và màu mỡ, 'rất có thể là đáy một cái hồ xưa' (sách đoán, không phải kết luận địa chất). Câu trích cho ý đã diễn giải ở bouvard_millet_1920 [41].",
+   "trang": "tr. in 38 · PDF tr. 42",
+   "nguon_trich": "Bouvard & Millet 1920, tr. PDF 42 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "vừa (một sách đoán)"
+  },
+  {
+   "noi": "Dran (D'Ran) — ga tiếp tế",
+   "nam": 1930,
+   "trich_goc": "C'est par la gare de Dran que s'approvisionnent toutes les concessions du Haut-Donnaï",
+   "dien_giai": "Thư Thị trưởng Đà Lạt 9/8/1930: mọi đồn điền của tỉnh Đồng Nai Thượng (trừ ba bốn nơi sát Đà Lạt) và các cơ sở ở Blao đều nhận hàng qua ga Dran, rồi chở xe tải qua Fimnon – Di Linh – Blao; cùng thư: gần bảy tháng mỗi năm Sài Gòn ăn rau Âu phần lớn từ Dran, 'thành một trung tâm trồng rau lớn' (ec_duong_sat_langbiang [14]).",
+   "trang": "PDF tr. 38 · Thư Thị trưởng Đà Lạt gửi Khâm sứ Trung Kỳ, 9/8/1930",
+   "link_trang": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=38",
+   "do_chac": "chắc (văn thư đương thời)"
+  },
+  {
+   "noi": "Dran (D'Ran) — tên xã nay",
+   "nam": 2026,
+   "trich_goc": "sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của thị trấn D'Ran và xã Lạc Xuân (huyện Đơn Dương) thành xã mới có tên gọi là xã D'Ran.",
+   "dien_giai": "Wikipedia tiếng Việt 'D'Ran' (bản sửa 75578291): thị trấn D'Ran lập ngày 15/9/1989 từ xã Lạc Nghiệp; từ 16/6/2025 (NQ 1671) thị trấn D'Ran và xã Lạc Xuân thành xã D'Ran; 2026 xã có 14 thôn (Lạc Nghiệp, Lạc Xuân, Diom, Ha Ma Sing…).",
+   "trang": "Wikipedia tiếng Việt 'D'Ran', bản sửa 75578291",
+   "link_trang": "https://vi.wikipedia.org/w/index.php?title=D%27Ran&oldid=75578291",
+   "do_chac": "vừa (Wikipedia)"
+  },
+  {
+   "noi": "Thung lũng Đa Nhim — làng Chu Ru",
+   "nam": 1926,
+   "trich_goc": "par la vallée supérieure du Da Nhim semée de villages Chu-ru.",
+   "dien_giai": "Sách 1926: đường từ Phi Nôm đi Dran – Krông Pha – Tháp Chàm (95 km) chạy theo thung lũng thượng Đa Nhim, rải rác làng Chu Ru; ở Phi Nôm 'vào xứ của người Chu Ru (Tiou-rou), nói tiếng gốc Mã Lai'; Krông Pha gần ranh người Raglai và Chu Ru.",
+   "trang": "trang in 71 · PDF tr. 81",
+   "nguon_trich": "Madrolle 1926, tr. PDF 81 (Gallica, bản anh Kha tải 04/12/2026)",
+   "do_chac": "chắc (Wikipedia 'Người Chu Ru' 74654320: tiếng Chu Ru thuộc ngữ hệ Nam Đảo, 96,5% sống ở Lâm Đồng)"
+  },
+  {
+   "noi": "Làng gốm Krăng Gọ (Chu Ru) — cách làm",
+   "nam": 2025,
+   "trich_goc": "Người Chu Ru ở làng Krăng Gọ làm gốm không có khuôn và bàn xoay, cho nên sản phẩm làm ra “độc bản”",
+   "dien_giai": "Báo Nhân Dân 21/11/2025: làng Krăng Gọ, xã Quảng Lập, dưới chân núi T'rôm Ụ; làm gốm vào mùa khô sau việc đồng áng; lấy đất, phơi, giã, sàng, nhào, nặn tay đi vòng quanh vật để tạo dáng, phơi, nung lộ thiên chừng hai giờ rồi ủ tro thêm 1–2 giờ; sản phẩm chum, ché, bình, ly, lu, 'và nhất là nồi'.",
+   "trang": "Báo Nhân Dân, 21/11/2025, 'Độc đáo nghề gốm của người Chu Ru'",
+   "link_trang": "https://nhandan.vn/doc-dao-nghe-gom-cua-nguoi-chu-ru-post925634.html",
+   "do_chac": "chắc (Báo Lâm Đồng 20/11/2025, Tiền Phong 4/2/2011 cùng ý: nặn tay, không bàn xoay, nung ngoài trời bằng củi)"
+  },
+  {
+   "noi": "Làng gốm Krăng Gọ — tên làng",
+   "nam": 2025,
+   "trich_goc": "“Krăng” là tên ông chủ làng ngày xưa khai sinh ra vùng đất, còn “gọ” theo tiếng cư dân bản địa là chỉ nghề làm nồi đất.",
+   "dien_giai": "Báo Nhân Dân 2025 thuật lời người già vùng Chu Ru: 'Krăng' là tên ông chủ làng xưa lập đất, 'gọ' là nghề làm nồi đất. Tiền Phong 4/2/2011 cũng giải 'gọ trong tiếng Chu Ru có nghĩa là nồi đất' → phần 'gọ' hai nguồn; phần 'Krăng' một nguồn.",
+   "trang": "Báo Nhân Dân, 21/11/2025",
+   "link_trang": "https://nhandan.vn/doc-dao-nghe-gom-cua-nguoi-chu-ru-post925634.html",
+   "do_chac": "vừa ('gọ' = nồi đất: hai báo; 'Krăng' là tên chủ làng: một báo, lời kể)"
+  },
+  {
+   "noi": "Làng gốm Krăng Gọ — lễ trước khi lấy đất",
+   "nam": 2025,
+   "trich_goc": "Trước khi lấy đất nguyên liệu, phải làm lễ cúng chủ làng, Yàng Ụ (thần đất) thì mới làm được.",
+   "dien_giai": "Báo Nhân Dân 2025: đất chỉ lấy ở núi T'rôm Ụ; trước khi lấy phải cúng chủ làng và Yàng Ụ (thần đất); người lấy đất phải thấy trong người sạch sẽ, lòng thảnh thơi. Ngày xưa mùa nông nhàn nhà nào cũng nung gốm: phụ nữ lên núi chọn đất, đàn ông gùi về; nay chỉ còn vài nhà. LỆCH tên núi: Tiền Phong 2011 ghi đất lấy ở núi K'Lơl cách làng ~1 km → chuyện không nêu tên núi.",
+   "trang": "Báo Nhân Dân, 21/11/2025",
+   "link_trang": "https://nhandan.vn/doc-dao-nghe-gom-cua-nguoi-chu-ru-post925634.html",
+   "do_chac": "vừa (một báo; tên núi lệch)"
+  },
+  {
+   "noi": "Làng gốm Krăng Gọ — gốm mộc",
+   "nam": 2025,
+   "trich_goc": "không bàn xoay, không khuôn mẫu, không men phủ",
+   "dien_giai": "Báo Lâm Đồng 20/11/2025 'Giữ hồn gốm mộc Churu': làng K'răng Gọ, xã Quảng Lập; thợ nhồi đất, nối từng vòng, tạo dáng bằng tay trần; phơi nắng gió rồi nung lộ thiên bằng rơm và củi rừng; mỗi mẻ một màu riêng — đỏ cháy, đen khói, nâu đất. Đọc bằng công cụ đọc trang 05/12/2026 (máy tải thẳng bị trang chặn 'Access Denied').",
+   "trang": "Báo Lâm Đồng, 20/11/2025",
+   "link_trang": "https://baolamdong.vn/giu-hon-gom-moc-churu-404016.html",
+   "do_chac": "chắc (khớp Nhân Dân 2025)"
+  },
+  {
+   "noi": "Làng gốm Krăng Gọ — năm 2011",
+   "nam": 2011,
+   "trich_goc": "gọ trong tiếng Chu Ru có nghĩa là nồi đất",
+   "dien_giai": "Tiền Phong 4/2/2011 'Bí ẩn tộc người xâm đất': Krăng Gọ thuộc xã Pró, Đơn Dương, là làng gốm thủ công nổi tiếng nhất của người Chu Ru; thợ đặt khối đất lên bàn gỗ cố định rồi đi vòng quanh mà nặn; gốm thô xếp giữa vườn, chất củi quanh rồi đốt; làm nồi, lu, khạp, bát, lọ hoa, bình rượu. Đọc bằng công cụ đọc trang 05/12/2026.",
+   "trang": "Tiền Phong, 4/2/2011",
+   "link_trang": "https://tienphong.vn/Van-Hoa/526935/Bi-an-toc-nguoi-xam-dat.html",
+   "do_chac": "chắc (khớp Nhân Dân, Lâm Đồng 2025)"
+  },
+  {
+   "noi": "Làng gốm Krăng Gọ — xã cũ",
+   "nam": 2026,
+   "trich_goc": "Xã có làng gốm Krăng-gọ nổi tiếng của người Churu.",
+   "dien_giai": "Wikipedia tiếng Việt 'Quảng Lập' (bản sửa 75598817): xã Pró lập ngày 15/9/1989 từ một phần xã Ka Đơn; NQ 1245 (24/10/2024) nhập Pró vào Quảng Lập; từ 16/6/2025 Quảng Lập và Ka Đơn thành xã Quảng Lập; 2026 thôn Krăngọ gộp thôn Pró Trong.",
+   "trang": "Wikipedia tiếng Việt 'Quảng Lập', bản sửa 75598817",
+   "link_trang": "https://vi.wikipedia.org/w/index.php?title=Qu%E1%BA%A3ng_L%E1%BA%ADp&oldid=75598817",
+   "do_chac": "vừa (Wikipedia)"
+  }
+ ]
+}

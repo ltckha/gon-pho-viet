@@ -1,0 +1,87 @@
+{
+ "slug": "dd1-ho-da-nhim-thac-tam-tram-met",
+ "ten": "Hồ Đa Nhim (hồ Đơn Dương)",
+ "ten_cu": null,
+ "ten_noi": "Hồ Đa Nhim (hồ Đơn Dương)",
+ "loai": "chuyen_xua",
+ "chu_de": "hồ, thủy điện",
+ "tieu_de": "Cái thác tám trăm mét tính từ năm 1926",
+ "cau_mo": "Mặt hồ Đa Nhim phẳng lặng vậy, mà nước ở đây chui qua núi đổ xuống phía Sông Pha. Con số tám trăm mét của cú đổ đó, người ta đã ghi trong sách từ năm 1926.",
+ "bai_ke": "Bà con mình ơi, hồ Đa Nhim, có người gọi là hồ Đơn Dương, là hồ chứa nước cho nhà máy thủy điện Đa Nhim. Sông Đa Nhim chảy trên cao nguyên, tới Dran thì chạy khá gần mép vách núi. Dưới chân vách là thung lũng Krông Pha, thấp hơn mấy trăm mét.\n\nNgười Pháp để ý chuyện đó từ sớm. Đầu những năm 1920, một bài báo Pháp đã bàn: chỉ cần rẽ một phần nước sông Đa Nhim ở Dran, đổ xuống thung lũng Krông Pha, là có một cái thác rất mạnh để làm điện.\n\nCuốn sách hướng dẫn in năm 1926 ghi cụ thể hơn. Ở Dran, người ta đã tính cho nước trên cao nguyên chui hầm qua vách núi, làm thành một cái thác cao tám trăm mét.\n\nRồi ý đó nằm trên giấy rất lâu. Có lúc người ta đặt trạm đo nước sông ở Dran, vẽ các con đập, tính một đường ống hơn hai cây số xuống nhà máy ở Krông Pha. Báo đăng đó là dự án, chưa làm.\n\nMãi tới đầu những năm 1960 công trình mới khởi công. Tháng 1 năm 1964, hai tổ máy đầu tiên phát điện, cuối năm đó thì xong cả công trình.\n\nBáo kể nước từ hồ chảy vào một đường hầm dài chừng năm cây số xuyên núi. Ra khỏi hầm, nước đổ vào hai đường ống lớn nằm dốc trên sườn núi, dài hơn hai cây số, xuống nhà máy phía Sông Pha. Báo ghi cột nước ở đây cao tám trăm mét, đúng con số cuốn sách năm 1926 đã ghi.\n\nVậy đó bà con. Đứng bên mặt hồ lặng, nhớ là dưới chân mình có một dòng nước đang chui núi, đổ xuống tám trăm mét.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Hồ Đơn Dương còn gọi hồ Đa Nhim, hồ chứa của nhà máy thủy điện Đa Nhim, ở xã D'Ran [Wikipedia 'Hồ Đơn Dương' 75221089]; PLO 3/11/2020: 'có hồ chứa (hồ Đơn Dương) và tuyến đầu mối thuộc thị trấn D'ran' → hai nguồn",
+   "nguon": [
+    "https://vi.wikipedia.org/w/index.php?title=H%E1%BB%93_%C4%90%C6%A1n_D%C6%B0%C6%A1ng&oldid=75221089",
+    "https://tuoitre.vn/plo/da-nhim-nha-may-thuy-dien-co-o-viet-nam-post599865.html",
+    "docs/research/tu_lieu_xua/dd1_don_duong_da_nhim_ngoan_muc.json"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Sông Đa Nhim chảy sát mép vách núi ở Dran, dưới là thung lũng Krông Pha chênh gần 700 m; rẽ nước xuống đó làm điện [Les Annales coloniales 30/8/1923, PDF tr. 56]; Madrolle 1926 (PDF tr. 82): cho nước cao nguyên chui hầm dưới vách núi, thác 800 m → bài nói 'thấp hơn mấy trăm mét', không chọn số",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=56",
+    "Gallica, bản anh Kha tải 04/12/2026 — Madrolle 1926, tr. PDF 82",
+    "docs/research/tu_lieu_xua/dd1_don_duong_da_nhim_ngoan_muc.json"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Madrolle 1926 (PDF tr. 82): 'On a pensé dériver les eaux du plateau en les faisant passer en tunnel sous le rebord montagneux pour provoquer une chute de 800 mèt.' (madrolle_1926_saigon_tourane [5])",
+   "nguon": [
+    "Gallica, bản anh Kha tải 04/12/2026 — Madrolle 1926, tr. PDF 82",
+    "docs/research/tu_lieu_xua/madrolle_1926_saigon_tourane.json"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Dự án 6/6/1942: trạm đo lưu lượng sông Đa Nhim ở Dran, bản vẽ các đập tạo hồ 100 triệu m³, ống dẫn 2.200 m xuống nhà máy ở làng Krông Pha, thác 800 m [L'Écho annamite 8/6/1942, PDF tr. 157] — báo đăng là dự án; bài không nêu năm (giữ 2 mốc), không nêu tên quan chức",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=157",
+    "docs/research/tu_lieu_xua/dd1_don_duong_da_nhim_ngoan_muc.json"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Khởi công 1961 (lễ 1/4/1961), 15/1/1964 phát điện hai tổ máy đầu, cuối 1964 xong toàn bộ [Tạp chí Công Thương 21/5/2021; PLO 3/11/2020; Wikipedia 75639139: khởi công 4/1961, xong 12/1964] → bài nói 'đầu những năm 1960', 'tháng 1 năm 1964' (không viết 'tháng Giêng' vì dễ hiểu là tháng âm)",
+   "nguon": [
+    "https://tapchicongthuong.vn/thuy-dien-da-nhim-ham-thuan-da-mi--khoi-nguon-tu-nhung-cong-trinh-lich-su-81136.htm",
+    "https://tuoitre.vn/plo/da-nhim-nha-may-thuy-dien-co-o-viet-nam-post599865.html",
+    "https://vi.wikipedia.org/w/index.php?title=Nh%C3%A0_m%C3%A1y_th%E1%BB%A7y_%C4%91i%E1%BB%87n_%C4%90a_Nhim&oldid=75639139"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Đường hầm áp lực dài ~5 km [Công Thương 2021: 'đường hầm áp lực dài 5km thuộc tỉnh Lâm Đồng'; Wikipedia 75639139: 'đường hầm thủy áp dài 5 km xuyên qua lòng núi']; hai ống áp lực đặt dốc trên núi [PLO: hai ống song song, nghiêng 20–45 độ; Wikipedia: hai ống dốc 45°]; dài lệch 2.040 m / 2.257 m / 2,3 km → bài nói 'hơn hai cây số'; nhà máy ở xã Lâm Sơn, bên sông Krông Pha (PLO, Wikipedia)",
+   "nguon": [
+    "https://tapchicongthuong.vn/thuy-dien-da-nhim-ham-thuan-da-mi--khoi-nguon-tu-nhung-cong-trinh-lich-su-81136.htm",
+    "https://tuoitre.vn/plo/da-nhim-nha-may-thuy-dien-co-o-viet-nam-post599865.html",
+    "https://vi.wikipedia.org/w/index.php?title=Nh%C3%A0_m%C3%A1y_th%E1%BB%A7y_%C4%91i%E1%BB%87n_%C4%90a_Nhim&oldid=75639139"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Cột nước 800 m [Công Thương 2021 'Với cột áp 800m'; PLO 2020 'Với độ cao cột áp 800m'] — khớp con số Madrolle 1926",
+   "nguon": [
+    "https://tapchicongthuong.vn/thuy-dien-da-nhim-ham-thuan-da-mi--khoi-nguon-tu-nhung-cong-trinh-lich-su-81136.htm",
+    "https://tuoitre.vn/plo/da-nhim-nha-may-thuy-dien-co-o-viet-nam-post599865.html",
+    "Gallica, bản anh Kha tải 04/12/2026 — Madrolle 1926, tr. PDF 82"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Toạ độ: Nominatim 'Hồ Đơn Dương' → OpenStreetMap way 139098230 (water=reservoir) 11.879655, 108.6146509, xã D'Ran; đập: way 263276218 'Đập Đa Nhim' (11.8528948, 108.6069985); tra 05/12/2026",
+   "nguon": [
+    "https://www.openstreetmap.org/way/139098230",
+    "https://www.openstreetmap.org/way/263276218"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.879655,
+ "lon": 108.6146509,
+ "ngay_kiem": "2026-12-05",
+ "chua_chac": false,
+ "ghi_chu": "Nơi mới. Hai mốc năm: 1926, 1964 (báo 1923 kể 'đầu những năm 1920', khởi công kể 'đầu những năm 1960'). Theo lời dặn: không kể chuyện quân sự / chiến tranh quanh đập; bỏ nguồn vốn (bồi thường chiến tranh) và người đứng đầu chính quyền các thời. Không nêu diện tích hồ (9,7 km² ở trang 'Hồ Đơn Dương', 11–12 km² ở trang 'Nhà máy thủy điện Đa Nhim'). Lệch Wikipedia: trang nhà máy ghi 'ngày 5/6/1938 toàn quyền Decoux dẫn phái đoàn lên Dran' — báo đương thời cho thấy là 6/6/1942."
+}

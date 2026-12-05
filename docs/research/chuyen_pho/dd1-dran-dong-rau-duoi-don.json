@@ -1,0 +1,83 @@
+{
+ "slug": "dd1-dran-dong-rau-duoi-don",
+ "ten": "D'Ran (Dran xưa)",
+ "ten_cu": "Dran, Drang",
+ "ten_noi": "D'Ran (Dran xưa)",
+ "loai": "chuyen_xua",
+ "chu_de": "làng, đồng rau",
+ "tieu_de": "Trạm trên mỏm đồi, đồng rau dưới chân",
+ "cau_mo": "Tới D'Ran rồi bà con. Hồi xưa người Pháp viết là Dran, và có lá thư năm 1930 kể gần bảy tháng mỗi năm, rau Âu ở Sài Gòn phần lớn lấy từ vùng này.",
+ "bai_ke": "Bà con mình ơi, D'Ran bây giờ là tên một xã ở đầu đèo Ngoạn Mục. Sách báo Pháp xưa viết là Dran, có cuốn viết Drang.\n\nCuốn sách du lịch Đà Lạt in năm 1920 tả: qua cầu sông Đa Nhim, bên phải đường là làng Dran của người Thượng. Trạm Dran nằm trên mỏm đồi đầu tiên, cao chừng một ngàn lẻ ba chục mét. Ở đó có nhà bưu điện, có một nhà nghỉ bốn phòng cho khách đi đường.\n\nTừ mỏm đồi nhìn xuống là cánh đồng Đa Nhim rộng và màu mỡ. Sách còn đoán cánh đồng này rất có thể là đáy một cái hồ thời xưa. Cuốn sách nhỏ về Đà Lạt in năm 1930 cũng tả trạm Dran nhìn xuống đồng Đa Nhim, hai bên bờ sông là đất phù sa tốt lạ thường.\n\nĐất tốt thì trồng rau. Cũng năm 1930, ông thị trưởng Đà Lạt viết thư lên cấp trên, kể gần bảy tháng mỗi năm, Sài Gòn mua phần lớn rau Âu từ Dran. Ông viết Dran đang thành một vùng trồng rau lớn, có điều tiền chở tàu đắt quá, rau xuống tới Sài Gòn chỉ nhà khá giả mới mua nổi.\n\nÍt lâu sau, một tờ báo Hà Nội viết: rau sống ngày ngày đưa về Sài Gòn là rau trồng ở Dran, mà người Lục tỉnh cứ tưởng là rau Đà Lạt.\n\nCuốn Cao nguyên miền Thượng, in cuối thập niên 1960, tả cảnh hai bên đường tàu. Khúc từ Bellevue tới Dran là vườn rau.\n\nVậy đó bà con. Theo báo xưa, nhiều bó rau người Sài Gòn tưởng là rau Đà Lạt, thật ra trồng ở Dran, có lẽ ngay trên cánh đồng Đa Nhim dưới chân mỏm đồi.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "D'Ran nay là xã (thị trấn D'Ran lập 15/9/1989 từ xã Lạc Nghiệp; từ 16/6/2025 thị trấn D'Ran và xã Lạc Xuân thành xã D'Ran) [Wikipedia 'D'Ran' 75578291]; xã giáp phía đông với Lâm Sơn (Khánh Hòa), đèo Ngoạn Mục nối Lâm Sơn với D'Ran [Wikipedia 'Đèo Ngoạn Mục' 75856496]; Madrolle 1926 viết 'Drang' (PDF tr. 82), các sách khác viết 'Dran'",
+   "nguon": [
+    "https://vi.wikipedia.org/w/index.php?title=D%27Ran&oldid=75578291",
+    "https://vi.wikipedia.org/w/index.php?title=%C4%90%C3%A8o_Ngo%E1%BA%A1n_M%E1%BB%A5c&oldid=75856496",
+    "Gallica, bản anh Kha tải 04/12/2026 — Madrolle 1926, tr. PDF 82"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Sách 1920: qua cầu Đa Nhim, bên phải là làng Dran của người Thượng; 'poste de Dran' 1.030 m trên mỏm đồi đầu tiên, có bưu điện – điện báo, nhà nghỉ 4 phòng (sách còn nêu đồn lính — bỏ, giá phòng — bỏ) [Bouvard & Millet 1920, PDF tr. 41–42; bouvard_millet_1920 [41]]; Madrolle 1926: 'Drang, dont le poste à 1.030 mèt. d'alt., domine la vallée. P. et T.' (PDF tr. 82) → hai sách. Bài gọi 'trạm Dran' (chữ 'poste' ở đây là trạm hành chính có bưu điện)",
+   "nguon": [
+    "Gallica, bản anh Kha tải 04/12/2026 — Bouvard & Millet 1920, tr. PDF 41–42",
+    "Gallica, bản anh Kha tải 04/12/2026 — Madrolle 1926, tr. PDF 82",
+    "docs/research/tu_lieu_xua/dd1_don_duong_da_nhim_ngoan_muc.json"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Đồng Đa Nhim rộng, màu mỡ, 'très probablement le fond d'un ancien lac' [Bouvard 1920, PDF tr. 42] — sách đoán → bài viết 'sách còn đoán'",
+   "nguon": [
+    "Gallica, bản anh Kha tải 04/12/2026 — Bouvard & Millet 1920, tr. PDF 42",
+    "docs/research/tu_lieu_xua/dd1_don_duong_da_nhim_ngoan_muc.json"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Bon 1930 (PDF tr. 46): 'le poste de Dran (P.T.) … domine la vaste plaine du Danhim dont les bords formés de terrains alluvionnaires sont dune exceptionnelle fertilité'",
+   "nguon": [
+    "Gallica, bản anh Kha tải 04/12/2026 — Bon 1930, tr. PDF 46",
+    "docs/research/tu_lieu_xua/dd1_don_duong_da_nhim_ngoan_muc.json"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Thư Thị trưởng Đà Lạt gửi Khâm sứ Trung Kỳ 9/8/1930: gần bảy tháng mỗi năm Sài Gòn lấy phần lớn rau Âu từ Dran, 'qui devient un grand centre de cultures maraîchères'; cước chở làm rau ở Sài Gòn 'chỉ tới được tay những túi tiền lớn' [PDF tr. 38] — văn thư đương thời; bài không nêu tên ông thị trưởng",
+   "nguon": [
+    "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=38",
+    "docs/research/tu_lieu_xua/dd1_don_duong_da_nhim_ngoan_muc.json"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "'Dran là nơi đất giồng rau, hàng ngày vẫn cung-cấp rau sống cho Saigon mà người Lục-tỉnh vẫn tưởng lầm là rau Dalat' [Hà Thành ngọ báo, số 1424, 1/6/1932, tr. 1 — dữ kiện của chuyện bao-rau-dalat-o-sai-gon, đã xem ảnh trang] → kể 'một tờ báo Hà Nội viết', không nêu năm",
+   "nguon": [
+    "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=Rhc19320601.2.1",
+    "docs/research/chuyen_pho/bao-rau-dalat-o-sai-gon.json"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Sách Cao nguyên miền Thượng (1969), đoạn đường hỏa xa: 'Từ Bellevue đến Dran (km 56) là vườn rau.'",
+   "nguon": [
+    "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+    "docs/research/tu_lieu_xua/tvld_cao_nguyen_mien_thuong_1969.json"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Toạ độ: nút OpenStreetMap 12925900848 'D'Ran' (place=town) 11.8432482, 108.5979491; tra Nominatim 05/12/2026. Chỗ trạm Dran xưa chưa xác định trên bản đồ nay → bài không nói 'chính chỗ này'",
+   "nguon": [
+    "https://www.openstreetmap.org/node/12925900848"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.8432482,
+ "lon": 108.5979491,
+ "ngay_kiem": "2026-12-05",
+ "chua_chac": false,
+ "ghi_chu": "Nơi mới. Hai mốc năm: 1920, 1930 (báo Hà Nội 1932 kể 'ít lâu sau'; sách 1969 kể 'cuối thập niên 1960'). Không lặp góc chuyện 'Ngồi cáng lên Đà Lạt' (khách nghỉ đêm ở trạm Dran năm 1914, sương, vượn hú). Câu báo Hà Nội đã có trong chuyện 'Mục \"Rau Dalat\" ở chợ Bến Thành' — ở đây kể ngắn vì đúng là chuyện của Dran. Bỏ đồn lính (quân sự), giá phòng nghỉ, tên quan chức. Soát 05/12/2026 (soat-chuyen): tiêu đề 'Đồn trên mỏm đồi…' → 'Trạm trên mỏm đồi…' (chữ 'đồn' nghe ra đồn lính; trạm Dran thời Pháp có cả 'poste de milice' — nội dung quân sự đã bỏ, tiêu đề phải theo); câu mở 'có thời rau Âu của Sài Gòn phần lớn lấy từ cánh đồng dưới này' (một nguồn viết như chắc) → 'có lá thư năm 1930 kể…'; 'từ Bellevue xuống Dran' → 'tới Dran' (sách 1969 ghi 'đến'; Dran 1.030 m cao hơn Bellevue); câu kết thêm 'Theo báo xưa' và 'có lẽ' (nguồn chỉ nói rau trồng ở Dran, không nói đúng cánh đồng dưới mỏm đồi). Slug giữ 'duoi-don' để không đổi mã nơi."
+}

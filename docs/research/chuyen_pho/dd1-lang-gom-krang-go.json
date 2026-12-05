@@ -1,0 +1,85 @@
+{
+ "slug": "dd1-lang-gom-krang-go",
+ "ten": "Làng gốm Krăng Gọ",
+ "ten_cu": "làng Krăng Gọ, xã Pró cũ",
+ "ten_noi": "Làng gốm Krăng Gọ",
+ "loai": "chuyen_xua",
+ "chu_de": "người Chu Ru, nghề gốm",
+ "tieu_de": "Cái nồi đất mang tên làng",
+ "cau_mo": "Gần tới làng Krăng Gọ của bà con Chu Ru rồi. Ở đây gốm nặn bằng tay không, không bàn xoay, và chữ 'gọ' trong tên làng là cái nồi đất.",
+ "bai_ke": "Bà con mình ơi, người Chu Ru ở thung lũng sông Đa Nhim từ lâu. Cuốn sách hướng dẫn in năm 1926 đã ghi con đường từ Phi Nôm qua Dran xuống Krông Pha chạy dọc thung lũng thượng Đa Nhim, hai bên rải rác làng Chu Ru. Sách ghi tiếng Chu Ru gần với tiếng Mã Lai.\n\nKrăng Gọ là một làng Chu Ru có tiếng về nghề gốm, trước thuộc xã Pró, nay thuộc xã Quảng Lập. Báo Tiền Phong với báo Nhân Dân cùng giải: gọ, tiếng Chu Ru, là cái nồi đất. Người già trong vùng còn kể với báo Nhân Dân, Krăng là tên ông chủ làng ngày xưa lập ra vùng đất này.\n\nGốm ở đây làm hoàn toàn bằng tay. Không bàn xoay, không khuôn, không phủ men. Người thợ đặt cục đất một chỗ rồi đi vòng quanh mà nặn, nối từng vòng đất lên thành cái nồi, cái chum.\n\nBáo Nhân Dân kể trước khi lên núi lấy đất phải cúng chủ làng và thần đất, gọi là Yàng Ụ. Người đi lấy đất phải thấy trong người sạch sẽ, lòng thảnh thơi.\n\nNặn xong thì phơi cho khô, rồi đem nung ngay ngoài trời, chất củi, rơm xung quanh. Báo Lâm Đồng tả gốm ra lò mang màu đỏ cháy, đen khói, nâu đất.\n\nNgày xưa, mùa nông nhàn nhà nào trong buôn cũng nổi lửa nung gốm. Phụ nữ lên núi chọn đất, đàn ông gùi đất về. Tới năm 2025, báo kể chỉ còn vài nhà đỏ lửa.\n\nVậy đó bà con. Cái nồi đất nặn tay mang luôn tên làng. Ghé Krăng Gọ, bà con thử ngó kỹ, báo nói không có hai cái nào giống y nhau.",
+ "nguon_du_kien": [
+  {
+   "du_kien": "Madrolle 1926 (PDF tr. 81): đường Phi Nôm – Dran – Krông Pha – Tháp Chàm 'par la vallée supérieure du Da Nhim semée de villages Chu-ru'; ở Phi Nôm 'pays habité par les Chu-ru (Tiou-rou), de langue malaisienne'; Wikipedia 'Người Chu Ru' (74654320): tiếng Chu Ru thuộc nhóm Malay-Polynesia, ngữ hệ Nam Đảo → hai nguồn cho ý tiếng gần tiếng Mã Lai",
+   "nguon": [
+    "Gallica, bản anh Kha tải 04/12/2026 — Madrolle 1926, tr. PDF 81",
+    "https://vi.wikipedia.org/w/index.php?title=Ng%C6%B0%E1%BB%9Di_Chu_Ru&oldid=74654320",
+    "docs/research/tu_lieu_xua/dd1_don_duong_da_nhim_ngoan_muc.json"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Krăng Gọ là làng gốm Chu Ru: Tiền Phong 4/2/2011 (xã Pró, Đơn Dương, 'làng gốm thủ công truyền thống nổi tiếng nhất của người Chu Ru'); Nhân Dân 21/11/2025 và Báo Lâm Đồng 20/11/2025 (xã Quảng Lập); Wikipedia 'Quảng Lập' 75598817 (Pró nhập Quảng Lập 2024; 'làng gốm Krăng-gọ nổi tiếng của người Churu')",
+   "nguon": [
+    "https://tienphong.vn/Van-Hoa/526935/Bi-an-toc-nguoi-xam-dat.html",
+    "https://nhandan.vn/doc-dao-nghe-gom-cua-nguoi-chu-ru-post925634.html",
+    "https://baolamdong.vn/giu-hon-gom-moc-churu-404016.html",
+    "https://vi.wikipedia.org/w/index.php?title=Qu%E1%BA%A3ng_L%E1%BA%ADp&oldid=75598817"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "'gọ' = nồi đất: Tiền Phong 2011 ('gọ trong tiếng Chu Ru có nghĩa là nồi đất'); Nhân Dân 2025 ('gọ' là nghề làm nồi đất) → hai nguồn. 'Krăng' là tên ông chủ làng xưa: chỉ Nhân Dân 2025, lời người già → kể 'người già còn kể với báo Nhân Dân'",
+   "nguon": [
+    "https://tienphong.vn/Van-Hoa/526935/Bi-an-toc-nguoi-xam-dat.html",
+    "https://nhandan.vn/doc-dao-nghe-gom-cua-nguoi-chu-ru-post925634.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Nặn tay, không bàn xoay, không khuôn, không men: Nhân Dân 2025 ('không có khuôn và bàn xoay', 'nặn bằng tay và di chuyển chung quanh vật để tạo dáng'); Báo Lâm Đồng 2025 ('không bàn xoay, không khuôn mẫu, không men phủ', nối từng vòng); Tiền Phong 2011 (đặt khối đất lên bàn gỗ cố định, đi vòng quanh mà nặn) → ba nguồn",
+   "nguon": [
+    "https://nhandan.vn/doc-dao-nghe-gom-cua-nguoi-chu-ru-post925634.html",
+    "https://baolamdong.vn/giu-hon-gom-moc-churu-404016.html",
+    "https://tienphong.vn/Van-Hoa/526935/Bi-an-toc-nguoi-xam-dat.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Cúng chủ làng và Yàng Ụ (thần đất) trước khi lấy đất; người lấy đất phải sạch sẽ, thảnh thơi [Nhân Dân 2025] — một nguồn → 'Báo Nhân Dân kể'. Tên núi lấy đất lệch (T'rôm Ụ — Nhân Dân; K'Lơl — Tiền Phong) → bài không nêu tên núi",
+   "nguon": [
+    "https://nhandan.vn/doc-dao-nghe-gom-cua-nguoi-chu-ru-post925634.html",
+    "https://tienphong.vn/Van-Hoa/526935/Bi-an-toc-nguoi-xam-dat.html"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Phơi khô rồi nung ngoài trời: Báo Lâm Đồng 2025 (phơi nắng gió, nung lộ thiên bằng rơm và củi rừng; màu đỏ cháy, đen khói, nâu đất); Tiền Phong 2011 (xếp giữa vườn, chất củi chung quanh rồi đốt); Nhân Dân 2025 (nung lộ thiên) → nhiều nguồn; màu sắc chỉ Báo Lâm Đồng",
+   "nguon": [
+    "https://baolamdong.vn/giu-hon-gom-moc-churu-404016.html",
+    "https://tienphong.vn/Van-Hoa/526935/Bi-an-toc-nguoi-xam-dat.html",
+    "https://nhandan.vn/doc-dao-nghe-gom-cua-nguoi-chu-ru-post925634.html"
+   ],
+   "do_chac": "cao"
+  },
+  {
+   "du_kien": "Xưa mùa nông nhàn mọi nhà nung gốm, phụ nữ chọn đất, đàn ông gùi về; nay chỉ còn vài nhà; sản phẩm 'độc bản', không cái nào giống cái nào [Nhân Dân 21/11/2025] — một nguồn → 'báo kể', 'báo nói'. Không nêu tên nghệ nhân, cán bộ (người còn sống)",
+   "nguon": [
+    "https://nhandan.vn/doc-dao-nghe-gom-cua-nguoi-chu-ru-post925634.html"
+   ],
+   "do_chac": "vừa"
+  },
+  {
+   "du_kien": "Toạ độ: nút OpenStreetMap 11778164701 'Krăng Gọ' (place=village, xã Quảng Lập) 11.7234024, 108.5192099; tra Nominatim 05/12/2026",
+   "nguon": [
+    "https://www.openstreetmap.org/node/11778164701"
+   ],
+   "do_chac": "cao"
+  }
+ ],
+ "lat": 11.7234024,
+ "lon": 108.5192099,
+ "ngay_kiem": "2026-12-05",
+ "chua_chac": false,
+ "ghi_chu": "Nơi mới. Hai mốc năm: 1926, 2025. Báo Lâm Đồng: máy tải thẳng bị chặn ('Access Denied'), đọc trọn bài bằng công cụ đọc trang 05/12/2026; Tiền Phong cũng đọc bằng công cụ đọc trang. Không nêu tên người còn sống (nghệ nhân, chủ tịch xã), không nói giá, không nói chuyện bán cho khách. Soát 05/12/2026 (soat-chuyen): câu màu gốm (chỉ Báo Lâm Đồng) → 'Báo Lâm Đồng tả…' (một nguồn viết như chắc)."
+}

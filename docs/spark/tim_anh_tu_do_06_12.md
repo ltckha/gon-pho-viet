@@ -4,9 +4,11 @@ Chỉ lấy ảnh có giấy phép: phạm vi công cộng (Public Domain), CC0,
 Người đăng phải là người chụp (tài khoản đăng lại ảnh của người khác thì bỏ).
 Kho nên tìm: Wikimedia Commons, Flickr (bộ lọc "Commercial use allowed"), Openverse, Unsplash, Pexels, Pixabay. Thử nhiều cách gọi tên: có dấu, không dấu, tiếng Anh, tên cũ tiếng Pháp.
 
-Mỗi nơi tìm 1–3 ảnh rõ nhất. Ghi kết quả vào MỘT bảng tính Google Sheets, cột:
-số | tên nơi | link trang ảnh (trang gốc, không phải link file) | tác giả | năm chụp | giấy phép | ảnh thấy gì (1 câu) | chắc đúng nơi? (có / có lẽ)
-Nơi nào không tìm thấy thì vẫn ghi 1 dòng "không thấy".
+Mỗi nơi tìm 1–3 ảnh rõ nhất và TẢI ẢNH VỀ LUÔN (cỡ lớn khoảng 1000–2000 px, file .jpg), lưu vào Google Drive thư mục Spark/Inbox/Ban_do_Da_Lat/spark_anh/.
+Đặt tên file: <số nơi>_<tác giả không dấu>_<năm>.jpg (vd: 15_nguyenvana_2014.jpg).
+Kèm MỘT file ghi chú duy nhất "nguon_anh.txt" trong cùng thư mục, mỗi ảnh 1 dòng:
+tên file | tên nơi | link trang ảnh gốc | tác giả | năm | giấy phép | ảnh thấy gì (1 câu)
+(Cần dòng này để ghi tên người chụp đúng luật giấy phép.) Nơi nào không tìm thấy thì ghi 1 dòng "<số nơi>: không thấy".
 
 Danh sách nơi:
 TRONG ĐÀ LẠT
@@ -69,4 +71,4 @@ MÓN & NGHỀ
 55. Đồ len bán bên chợ Đà Lạt
 56. Thợ chụp ảnh dạo ở Đà Lạt (không cận mặt)
 
-Lưu bảng tính lên Google Drive vào Spark/Inbox/Ban_do_Da_Lat/, tên "tim_anh_tu_do_06_12".
+Lưu hết ảnh và nguon_anh.txt vào Google Drive: Spark/Inbox/Ban_do_Da_Lat/spark_anh/.

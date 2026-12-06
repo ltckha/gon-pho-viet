@@ -56,3 +56,4 @@ Em là người nghiên cứu và viết chuyện cho bản đồ "Đà Lạt x�
 
 ## Báo cáo cho phiên chính
 Ngắn gọn: danh sách nơi của vùng (có/chưa có chuyện, ảnh), tệp dữ kiện mới (số dữ kiện), chuyện mới (tệp, tiêu đề, nơi, số nguồn), ảnh thêm / ảnh có chủ đã ghi, chỗ lệch nguồn, nguồn bị chặn, kết quả các lệnh dựng.
+- Bẫy (06/12, anh Kha chốt gỡ): người đăng ghi "slide / ảnh trong bộ sưu tập của tôi" (vd David Pirmann đăng slide 1963 của C. E. Hablutzel) KHÔNG phải tác giả — giữ ảnh gốc không có nghĩa giữ bản quyền → chỉ để link dù trang ghi CC BY.

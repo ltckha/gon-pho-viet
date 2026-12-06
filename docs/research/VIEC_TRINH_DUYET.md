@@ -15,3 +15,16 @@ Phiên "Bản đồ Đà Lạt" chạy trên máy chủ, bị chặn ở các tr
 - Tìm "chợ Đà Lạt" 1933–1938 (năm xây chợ), "Hồ Than Thở" (đập 1917 hay 1937), "bưu điện Đà Lạt" 1974.
 
 Câu hỏi cần chốt: năm xây chợ nhà lồng · năm xây Dinh I · đập hồ Than Thở 1917/1937 · dữ kiện năm 2000.
+
+## Ảnh Flickr dùng tự do chờ tải (06/12/2026 — Flickr chặn máy chủ, anh Kha tải bằng trình duyệt)
+Tải cỡ "Large" (mũi tên góc dưới phải), bỏ vào Drive `Spark/Inbox/Ban_do_Da_Lat/anh_flickr/`, giữ tên file gốc.
+1. Làng Cù Lần — https://www.flickr.com/photos/101506959@N02/27672147059/
+2. Đập Suối Vàng (Ankroët) — https://www.flickr.com/photos/69117132@N08/6279138182/
+3. Đồi chè Cầu Đất (sương) — https://www.flickr.com/photos/23088553@N04/23694580012/
+4. Đồi chè Cầu Đất (luống chè) — https://www.flickr.com/photos/23088553@N04/23176206063/
+5. Buôn Lát — https://www.flickr.com/photos/43153309@N00/4076765445/
+6. Lang Biang (Damian Vo) — https://www.flickr.com/photos/damianvo/44026096731/
+7. Lang Biang (Damian Vo) — https://www.flickr.com/photos/damianvo/44026095701/
+8. Chợ đêm Đà Lạt — https://www.flickr.com/photos/ciaoho/16830749969/
+9. Vườn hoa thành phố — https://www.flickr.com/photos/chrisphan/476363039/
+10. Vườn hoa thành phố (đài phun nước) — https://www.flickr.com/photos/caitlinchilds/3599608166/

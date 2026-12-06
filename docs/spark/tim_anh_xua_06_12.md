@@ -4,7 +4,7 @@ Chỉ lấy ảnh được dùng tự do:
 - Wikimedia Commons có nhãn phạm vi công cộng (PD-old, PD-US-Gov, PD-Vietnam CÓ ghi nguồn gốc) hoặc CC BY / CC BY-SA do chính người chụp đăng.
 - Ảnh chính phủ Mỹ: NARA (catalog.archives.gov), Library of Congress (loc.gov) ghi "No known restrictions".
 - Flickr "The Commons" (nhãn "No known copyright restrictions" của bảo tàng, thư viện).
-- Europeana, Gallica KHÔNG lấy ảnh (chỉ chữ). Hum@zur / ANOM (Archives nationales d'outre-mer) ghi "Domaine public" thì lấy.
+- Europeana ghi "Public Domain" thì lấy. Gallica KHÔNG lấy ảnh. Hum@zur / ANOM (Archives nationales d'outre-mer) ghi "Domaine public" thì lấy.
 KHÔNG lấy: tài khoản đăng lại ảnh xưa của người khác (vd manhhai, Tommy Japan 79), Pinterest, blog, báo, ảnh ghi "All rights reserved" hay CC BY-NC, ảnh Leinbach / Ross Evans (có chủ).
 
 Mỗi ảnh phải: NHÌN ảnh rồi mới tả; chú thích gốc phải nói đúng nơi đó (chép nguyên chú thích gốc); năm = năm CHỤP (không phải năm đăng); không lấy ảnh chủ yếu là tượng hay bảng hiệu.
@@ -36,7 +36,7 @@ Danh sách (sau dấu – là nơi đó nay ở đâu, để khỏi nhầm):
 19. Trường Kiến trúc Đà Lạt (trước 1975)
 20. Trại kiểu mẫu Cam Ly (ferme O'Neill) – thung lũng suối Cam Ly, phía dưới thác Cam Ly
 21. Hội quán người Việt Đà Lạt (Cercle Annamite, thập niên 1930)
-22. Khách sạn đầu tiên ở Đà Lạt (Hôtel du Lang-Bian, Hôtel du Parc… trước 1925)
+22. Những khách sạn đầu tiên ở Đà Lạt (trước 1925)
 23. Đà Lạt thuở ban đầu (1897–1915): trạm, nhà gỗ đầu tiên, bên suối Cam Ly
 24. Điện Đà Lạt những năm đầu: nhà máy điện, cột điện gỗ (trước 1940)
 25. Hội thi nhà nông, hội chợ rau bên hồ Xuân Hương (1931)

@@ -28,3 +28,4 @@ Tải cỡ "Large" (mũi tên góc dưới phải), bỏ vào Drive `Spark/Inbox
 8. Chợ đêm Đà Lạt — https://www.flickr.com/photo.gne?id=16830749969
 9. Vườn hoa thành phố — https://www.flickr.com/photo.gne?id=476363039
 10. Vườn hoa thành phố (đài phun nước) — https://www.flickr.com/photo.gne?id=3599608166
+→ Xong 06/12: anh Kha tải đủ 10 ảnh. Dùng 7 (Cù Lần, đập Suối Vàng, chè Cầu Đất ×2, buôn Lát, Langbiang 44026096731, vườn hoa 3599608166). Bỏ 3: 44026095701 (miếu nhỏ, không tiêu biểu), 16830749969 (cận mặt người bán hàng), 476363039 (quán cà phê, không thấy vườn hoa).

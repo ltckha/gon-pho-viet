@@ -6342,6 +6342,19 @@
      "co": "1280×841",
      "loai": "anh",
      "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_doi_che_cau_dat_2015_flickr_thiendesign_23694580012.webp",
+     "nam": "17/12/2015",
+     "nam_so": "2015",
+     "thay_gi": "Đồi chè Cầu Đất trong sương mù tháng 12: hàng chè xanh, cây trơ cành giữa đồi.",
+     "goc_chup": "",
+     "giay_phep": "CC BY 2.0 (ghi trên trang Flickr)",
+     "trang": "https://www.flickr.com/photos/23088553@N04/23694580012/",
+     "tac_gia": "thiendesign (Flickr, người chụp và người đăng)",
+     "co": "1024×621",
+     "loai": "anh",
+     "khong_ro_cho": false
     }
    ],
    "slug_pho": "cau-dat",
@@ -12456,7 +12469,21 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": true
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_lang_cu_lan_2018_flickr_zcmgyu_27672147059.webp",
+     "nam": "01/01/2018",
+     "nam_so": "2018",
+     "thay_gi": "Khu du lịch Làng Cù Lần: dãy nhà gỗ mái nâu, bãi cỏ, hồ nhỏ bên trái, đồi thông phía sau. Người đi rất nhỏ, không thấy mặt.",
+     "goc_chup": "",
+     "giay_phep": "CC BY 2.0 (ghi trên trang Flickr)",
+     "trang": "https://www.flickr.com/photos/101506959@N02/27672147059/",
+     "tac_gia": "Zc D. Gyu Photography (Flickr zcmgyu, người chụp và người đăng)",
+     "co": "1024×550",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "người Cơ Ho, Lạch",
    "duong": null
@@ -12681,6 +12708,19 @@
     "chua_chac": false
    },
    "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_lb1_bnor_c_det_tho_cam_2009_flickr_rubixcuben_4076765445.webp",
+     "nam": "28/10/2009",
+     "nam_so": "2009",
+     "thay_gi": "Đường đất trong \"Lat Village\" (buôn Lát) năm 2009: nhà tường, nhà gỗ, cột điện, xe đạp dựng bên đường, dãy núi phía sau. Không rõ đúng xóm B'Nơr C hay xóm khác của Lát.",
+     "goc_chup": "",
+     "giay_phep": "CC BY 2.0 (ghi trên trang Flickr)",
+     "trang": "https://www.flickr.com/photos/43153309@N00/4076765445/",
+     "tac_gia": "rubixcuben (Flickr, người chụp và người đăng)",
+     "co": "1024×683",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
     {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_lb1_bnor_c_det_tho_cam_2014_commons_daderot.webp",
      "nam": "08/2014",
@@ -14287,6 +14327,19 @@
      "co": "768×1024",
      "loai": "anh",
      "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nay_leo_nui_lang_biang_2018_flickr_damianvo_44026096731.webp",
+     "nam": "06/08/2018",
+     "nam_so": "2018",
+     "thay_gi": "Điểm ngắm trên núi Langbiang có chữ LANGBIANG, vài khách đứng xa, nhìn xuống thung lũng nhà kính và Đà Lạt.",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 2.0 (ghi trên trang Flickr)",
+     "trang": "https://www.flickr.com/photos/130056815@N04/44026096731/",
+     "tac_gia": "Damian Vo (Flickr, người chụp và người đăng)",
+     "co": "1024×768",
+     "loai": "anh",
+     "khong_ro_cho": false
     }
    ],
    "loai": "chuyen_nay",
@@ -15430,7 +15483,21 @@
     "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nay2_vuon_hoa_thanh_pho_2009_flickr_caitlinchilds_3599608166.webp",
+     "nam": "22/05/2009",
+     "nam_so": "2009",
+     "thay_gi": "Lạch nước có vòi phun trong Vườn hoa thành phố Đà Lạt năm 2009 (tác giả đặt \"Fountains at the Dalat Flower Garden\"), chậu cây cảnh hai bên, trời mưa.",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 2.0 (ghi trên trang Flickr)",
+     "trang": "https://www.flickr.com/photos/51352098@N00/3599608166/",
+     "tac_gia": "Caitlin Childs (Flickr nerdcoregirl, người chụp và người đăng)",
+     "co": "1024×683",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_nay",
    "chu_de": "Đà Lạt hôm nay",
    "duong": null
@@ -20159,6 +20226,19 @@
      "co": "1280×886",
      "loai": "anh",
      "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xt1_lang_cau_dat_lang_tho_che_2015_flickr_thiendesign_23176206063.webp",
+     "nam": "17/12/2015",
+     "nam_so": "2015",
+     "thay_gi": "Luống chè Cầu Đất trải rộng trong sương, hai người rất xa trên đồi, không thấy mặt.",
+     "goc_chup": "",
+     "giay_phep": "CC BY 2.0 (ghi trên trang Flickr)",
+     "trang": "https://www.flickr.com/photos/23088553@N04/23176206063/",
+     "tac_gia": "thiendesign (Flickr, người chụp và người đăng)",
+     "co": "1024×576",
+     "loai": "anh",
+     "khong_ro_cho": false
     }
    ],
    "loai": "chuyen_xua",
@@ -20693,6 +20773,19 @@
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29874",
      "tac_gia": null,
      "co": "1280×947",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_dap_ankroet_2010_flickr_anhminhp11_6279138182.webp",
+     "nam": "15/11/2010",
+     "nam_so": "2010",
+     "thay_gi": "Tràn xả lũ cong của đập Suối Vàng, nước tràn qua mặt đập, cây cầu bê tông bên trên, hồ phía sau. Tác giả đặt tên \"Đập suối vàng\".",
+     "goc_chup": "",
+     "giay_phep": "CC BY 2.0 (ghi trên trang Flickr)",
+     "trang": "https://www.flickr.com/photos/69117132@N08/6279138182/",
+     "tac_gia": "minh nguyen anh (Flickr anhminhp11, người chụp và người đăng)",
+     "co": "1024×768",
      "loai": "anh",
      "khong_ro_cho": false
     }

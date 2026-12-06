@@ -15,18 +15,18 @@ tên file | số – tên nơi | link trang gốc | tác giả / cơ quan | năm
 Nơi không thấy: "<số>: không thấy".
 
 Danh sách (sau dấu – là nơi đó nay ở đâu, để khỏi nhầm):
-1. Đường Nguyễn Chí Thanh – dốc ven bờ bắc hồ Xuân Hương, từ chợ lên phía nhà thờ Con Gà
-2. Dốc Nhà Bò – dốc đường Trần Phú cũ / Nguyễn Văn Trỗi gần chợ (đặt tên theo lò mổ bò xưa)
+1. Đường Nguyễn Chí Thanh – con dốc nối từ phía hồ Xuân Hương lên khu chợ Đà Lạt; trước 1975 tên Đồng Khánh, Thành Thái
+2. Dốc Nhà Bò – đường Đào Duy Từ (tên Pháp Rue des Carrières)
 3. Dốc Nhà Làng – đường Nguyễn Biểu, sau chợ Đà Lạt
-4. Đường Nguyễn Công Trứ – phía bắc trung tâm, khu Đa Thiện
-5. Ấp Ánh Sáng – khu dân cư phía nam chợ, quanh đường Hai Bà Trưng / Phan Đình Phùng cũ
-6. Ấp Đa Lợi – Trại Hầm – phía tây nam trung tâm
-7. Ấp Đa Thiện – thung lũng phía bắc (gần Thung lũng Tình Yêu)
-8. Ấp Nghệ Tĩnh – phía tây bắc, quanh đường Xô Viết Nghệ Tĩnh
+4. Đường Nguyễn Công Trứ – đầu đường là ngã năm Đại học, sát cổng Trường Đại học Đà Lạt
+5. Ấp Ánh Sáng – xóm sát chợ Đà Lạt, cạnh chợ Cây (chợ gỗ cũ) và cầu Ông Đạo, ngó ra hồ Xuân Hương
+6. Ấp Đa Lợi (dân gọi Trại Hầm) – xóm người Việt xưa của Đà Lạt
+7. Ấp Đa Thiện – làng rau trên đường xuống Thung lũng Tình Yêu
+8. Ấp Nghệ Tĩnh – làng rau do người Nghệ An, Hà Tĩnh lập từ thập niên 1930
 9. Làng Hoa Thái Phiên – phía bắc thành phố
-10. Làng Hoa Vạn Thành – phía tây, cuối đường Hoàng Văn Thụ
+10. Làng Hoa Vạn Thành – còn gọi làng hoa Cam Ly
 11. Dinh Tỉnh trưởng Tuyên Đức (trước 1975)
-12. Lữ quán Thanh niên (Auberge de jeunesse) – đường Thông Thiên Học cũ, gần hồ Xuân Hương
+12. Lữ quán Thanh niên – toà nhà trắng xanh trên đỉnh đồi cạnh đường Võ Tánh cũ (xây cuối thập niên 1950)
 13. Sân vận động Đà Lạt – bên bờ hồ Xuân Hương (sân cỏ cạnh hồ)
 14. Câu lạc bộ thể thao Đà Lạt (Cercle sportif, dân gọi "Xẹc") – bên hồ Xuân Hương
 15. Nhà máy nước hồ Xuân Hương

@@ -3738,7 +3738,21 @@
     "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_da_lat_thuo_ban_dau_1919_commons_buu_anh_la_pagode.webp",
+     "nam": "trước 1919",
+     "nam_so": "1919",
+     "thay_gi": "Bưu ảnh \"180. LANG-BIAN. Panorama de Dalat pris de l'Hôtel\" (trước 1919): thung lũng Đà Lạt buổi đầu, cụm nhà mái thấp, cây cầu gỗ, đường đất, núi Lang Biang phía xa.",
+     "goc_chup": "",
+     "giay_phep": "Public domain (ghi trên Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Village_of_K%27Ho_people.jpg",
+     "tac_gia": "Không rõ tác giả (bưu ảnh Édition La Pagode, Sài Gòn; nguồn Địa chí Đà Lạt, dalat.gov.vn)",
+     "co": "575×357",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "chuyen_them": [
     {
      "tieu_de": "Đankia hay Đà Lạt?",
@@ -22119,7 +22133,34 @@
     "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_khach_san_buoi_dau_1925_commons_chagneau_palace.webp",
+     "nam": "những năm 1920",
+     "nam_so": "1920",
+     "thay_gi": "Mặt tiền khách sạn Langbian Palace những năm 1920, bậc thềm đá, một cây thông đứng trước bãi cỏ.",
+     "goc_chup": "",
+     "giay_phep": "Public domain (PD-Vietnam, ghi trên Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Langbian_Palace_1920s.jpg",
+     "tac_gia": "Raymond Chagneau (Commons)",
+     "co": "888×609",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_khach_san_buoi_dau_1925_commons_chagneau_emplacement.webp",
+     "nam": "khoảng 1925",
+     "nam_so": "1925",
+     "thay_gi": "Khu đất của khách sạn Lang Biang (Palace) chụp từ trên cao khoảng năm 1925: mấy căn nhà gỗ mái dốc giữa bãi cỏ, đường đất, hồ bên trái. Chú thích gốc: \"Da Lat 1920s, l'emplacement de l'hotel du Lang Biang\".",
+     "goc_chup": "",
+     "giay_phep": "Public domain (PD-Vietnam, ghi trên Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Emplacement_de_l%27hotel_du_Lang_Biang.jpg",
+     "tac_gia": "Raymond Chagneau (nguồn nguyentl.free.fr, tải lên Commons: Paris 16)",
+     "co": "900×597",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": null,
    "duong": null,

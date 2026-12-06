@@ -55,3 +55,9 @@ Danh sách (sau dấu – là nơi đó nay ở đâu, để khỏi nhầm):
 38. Cây ăn trái ở trạm Đankia (hồng, đào, mận) – trước 1945
 39. Cồng chiêng người Lạch dưới chân Lang Biang (không cận mặt)
 40. Cà phê, chợ sáng quanh chợ Đà Lạt (trước 1975)
+
+---
+## Kết quả (phiên chính soát 06/12)
+Spark tìm 9 ảnh. Nhận 3: 22 (khu đất khách sạn Lang Biang ~1925; Palace 1920s), 23 (bưu ảnh panorama Đà Lạt trước 1919).
+Bỏ 6: 29 ×3 (ảnh Lục quân Mỹ, rau chở cho quân đội — phạm luật quân sự, lại không phải rau xuống Sài Gòn), 31 ×2 (trường quân sự), 38 (Dankia Farm: giấy phép còn nghi từ 03/12, lại là trại bò).
+Bài học: dặn Spark loại ảnh có nội dung quân sự / chú thích quân đội.

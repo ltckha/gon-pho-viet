@@ -72,3 +72,14 @@ MÓN & NGHỀ
 56. Thợ chụp ảnh dạo ở Đà Lạt (không cận mặt)
 
 Lưu hết ảnh và nguon_anh.txt vào Google Drive: Spark/Inbox/Ban_do_Da_Lat/spark_anh/.
+
+---
+## Kết quả & bài học (phiên chính soát 06/12)
+Spark tải 56 ảnh cho 32 nơi; nhận 27, bỏ 29 (+3 ảnh Unsplash anh Kha tải tay, nhận cả 3). Giấy phép Spark ghi phần lớn đúng; lỗi chính là SAI NƠI và SAI NĂM.
+Khối nhờ Spark tìm ảnh lần sau phải thêm:
+- Mỗi nơi kèm 1 câu "nơi này nay là gì, ở đâu" (lấy từ chuyện) — Spark từng gán Phan Chu Trinh cho trường Tây Hồ, sân bay cho Liên Nghĩa, nhà máy Krông Pha cho hồ Đa Nhim, trại bò cho "cây ăn trái".
+- Kèm danh sách ảnh kho đã có (7 ảnh trùng).
+- Năm = năm CHỤP (xem ngày trong ảnh / EXIF), không phải năm tải lên.
+- Pexels/Unsplash: chỉ lấy ảnh mà trang ghi nơi chụp là Đà Lạt; chép nguyên dòng vị trí.
+- Phải NHÌN ảnh rồi mới tả (tượng thánh bị tả là "nhà thờ Tà Nung", chùa Linh Phước bị tả là "Trại Mát").
+- Cấm ảnh chủ yếu là tượng, bảng hiệu, biển quảng cáo; cấm ảnh cận mặt người.

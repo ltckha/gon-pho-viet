@@ -5174,7 +5174,21 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
-   "anh": []
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_duong_3_thang_4_2011_commons_dianeselwyn.webp",
+     "nam": "12/12/2011",
+     "nam_so": "2011",
+     "thay_gi": "Đường 3 Tháng 4 năm 2011 (tác giả đặt tên \"3 Thang 4 Street, Da Lat\"): mặt đường hai làn có vạch qua đường, dải phân cách trồng hoa, vài xe máy, rặng thông và dãy nhà phía sau, trời nhiều mây.",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0 (ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:3_Thang_4_Street,_Da_Lat.JPG",
+     "tac_gia": "Diane Selwyn (Commons, người chụp và người tải lên, ghi Own work)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ]
   },
   {
    "id": "duong_hung_vuong",
@@ -11496,7 +11510,34 @@
     "ngay_kiem": "2026-12-05",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_dd1_ho_da_nhim_thac_tam_tram_met_khongnam_commons_nguyenthanhquang_nhamay.webp",
+     "nam": "không ghi",
+     "nam_so": "0000",
+     "thay_gi": "Cổng Nhà máy thủy điện Đa Nhim dưới chân núi, hàng dừa, bảng tên nhà máy; trên sườn núi bên trái thấy đường ống dẫn nước chạy thẳng từ trên cao xuống.",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0 (ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_m%C3%A1y_th%E1%BB%A7y_%C4%91i%E1%BB%87n_%C4%90a_Nhim.JPG",
+     "tac_gia": "Nguyễn Thanh Quang (Commons, người chụp và người tải lên, ghi Own work)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_dd1_ho_da_nhim_thac_tam_tram_met_2009_commons_nguyenthanhquang_ongap.webp",
+     "nam": "24/05/2009",
+     "nam_so": "2009",
+     "thay_gi": "Đường ống áp lực bằng thép của thủy điện Đa Nhim chạy chéo qua đầu con đường nhỏ dưới chân núi, một người đi xe máy ở xa.",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0 (ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:%C4%90a_Nhim.JPG",
+     "tac_gia": "Nguyễn Thanh Quang (Commons, người chụp và người tải lên, ghi Own work)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "hồ, thủy điện",
    "duong": null
@@ -12411,7 +12452,21 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_hoang_hoa_tham_2026_unsplash_anniehatuanh.webp",
+     "nam": "2026",
+     "nam_so": "2026",
+     "thay_gi": "Quang cảnh nhìn qua cửa sổ một nhà trong hẻm Hoàng Hoa Thám (trang ghi vị trí 'Hẻm Hoàng Hoa Thám, Xuân Hương - Đà Lạt'): sườn đồi nhà cửa xen thông, nhà kính bên trái, núi phía xa. Góc trên trái có dòng chữ tác giả in lên ảnh.",
+     "goc_chup": "",
+     "giay_phep": "Unsplash License (ghi trên trang, không phải Unsplash+)",
+     "trang": "https://unsplash.com/photos/casas-na-encosta-verde-com-montanhas-d_6OkuFJbr0",
+     "tac_gia": "ANNIE HATUANH (Unsplash @anniehatuanh, người chụp và người đăng)",
+     "co": "1280×623",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": null,
    "chu_de": null,
    "duong": null,
@@ -13049,6 +13104,19 @@
     "chua_chac": false
    },
    "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_lk1_san_bay_lien_khuong_cuc_quy_2007_commons_andrewdinh.webp",
+     "nam": "18/12/2007",
+     "nam_so": "2007",
+     "thay_gi": "Nhà ga cũ sân bay Liên Khương năm 2007: chữ \"DA LAT LIEN KHUONG AIRPORT\" trên mái, mặt kính dài, tháp điều khiển bên phải, xe kéo hành lý trên sân đỗ, hai khách quay lưng đi vào.",
+     "goc_chup": "",
+     "giay_phep": "CC BY 2.0 (Flickr, FlickreviewR / Nguyễn Thanh Quang xác nhận 08/09/2008 trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Lien_Khuong_airport.jpg",
+     "tac_gia": "Andrew Dinh (Flickr, người chụp; Commons chép qua Flickr upload bot)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
     {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_lk1_san_bay_lien_khuong_cuc_quy_2011_commons_dianeselwyn.webp",
      "nam": "2011",
@@ -14762,7 +14830,34 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nay_san_may_2026_unsplash_manhngo_may.webp",
+     "nam": "2026",
+     "nam_so": "2026",
+     "thay_gi": "Biển mây ở Cầu Đất (trang ghi vị trí 'Cầu Đất, Đà Lạt'): hai đỉnh đồi nhỏ nhô lên khỏi lớp mây trắng dày.",
+     "goc_chup": "",
+     "giay_phep": "Unsplash License (ghi trên trang, không phải Unsplash+)",
+     "trang": "https://unsplash.com/photos/mountain-peaks-above-cloud-blanket-RynxZkHRGZU",
+     "tac_gia": "Mạnh Ngô (Unsplash @manhngo, người chụp và người đăng)",
+     "co": "854×1280",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nay_san_may_2026_unsplash_manhngo_dien_gio.webp",
+     "nam": "2026",
+     "nam_so": "2026",
+     "thay_gi": "Hai trụ điện gió trên đồi Cầu Đất trong sương sớm, nắng vàng (trang ghi vị trí 'Cầu Đất, Đà Lạt').",
+     "goc_chup": "",
+     "giay_phep": "Unsplash License (ghi trên trang, không phải Unsplash+)",
+     "trang": "https://unsplash.com/photos/wind-turbines-in-misty-landscape-pHBrtjaxO4E",
+     "tac_gia": "Mạnh Ngô (Unsplash @manhngo, người chụp và người đăng)",
+     "co": "1280×853",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_nay",
    "chu_de": "điểm mới nổi",
    "duong": null
@@ -14940,7 +15035,34 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nay_vuon_dau_du_khach_2024_pexels_maiinmay_29813125.webp",
+     "nam": "02/12/2024",
+     "nam_so": "2024",
+     "thay_gi": "Chùm dâu tây chín đỏ và còn xanh treo từ máng trồng trên giàn sắt xanh trong nhà kính ở Đà Lạt, phía sau nhòe.",
+     "goc_chup": "",
+     "giay_phep": "Pexels License (dùng tự do, kể cả thương mại)",
+     "trang": "https://www.pexels.com/photo/fresh-strawberries-growing-in-da-l-t-greenhouse-29813125/",
+     "tac_gia": "Mai In May (Pexels @mai-in-may-570133374)",
+     "co": "1280×852",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nay_vuon_dau_du_khach_2025_pexels_dingaodu_30855121.webp",
+     "nam": "23/02/2025",
+     "nam_so": "2025",
+     "thay_gi": "Dâu tây trồng trên giàn máng nhựa trắng cao ngang bụng, trái chín đỏ và hoa trắng rủ xuống mép máng, trong một vườn ở Đà Lạt.",
+     "goc_chup": "",
+     "giay_phep": "Pexels License (dùng tự do, kể cả thương mại)",
+     "trang": "https://www.pexels.com/photo/lush-strawberry-plants-in-dalat-vietnam-30855121/",
+     "tac_gia": "Đi Ngao Du (Pexels @di-ngao-du-2147888980)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_nay",
    "chu_de": "điểm mới nổi",
    "duong": null
@@ -16614,7 +16736,34 @@
     "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nha_tho_thanh_tam_2011_commons_dianeselwyn_02.webp",
+     "nam": "15/12/2011",
+     "nam_so": "2011",
+     "thay_gi": "Nhà thờ Thánh Tâm mới năm 2011, còn giàn giáo ở hiên: mái nhọn đỏ trắng, dãy vòm nhọn chạy dọc thân nhà thờ, cầu thang cong bên hông.",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0 (ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Thanh_Tam_Church,_Da_Lat_02.JPG",
+     "tac_gia": "Diane Selwyn (Commons, người chụp và người tải lên, ghi Own work)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nha_tho_thanh_tam_2011_commons_dianeselwyn_04.webp",
+     "nam": "15/12/2011",
+     "nam_so": "2011",
+     "thay_gi": "Nhà thờ Thánh Tâm nhìn từ đường năm 2011: tháp mái nhọn có thánh giá, mái đỏ, hàng thông và cây hoa trước cổng, bảng \"Khu phố văn hóa\".",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0 (ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Thanh_Tam_Church,_Da_Lat_04.JPG",
+     "tac_gia": "Diane Selwyn (Commons, người chụp và người tải lên, ghi Own work)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "nhà thờ",
    "duong": null
@@ -16809,7 +16958,21 @@
     "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nha_thuong_da_lat_2011_commons_dianeselwyn_04.webp",
+     "nam": "12/11/2011",
+     "nam_so": "2011",
+     "thay_gi": "Khối nhà chính Bệnh viện Đa khoa tỉnh Lâm Đồng năm 2011: sảnh có bốn cột lớn, chữ tên bệnh viện trên mái, tường vàng mái ngói đỏ.",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0 (ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Lam_Dong_General_Hospital_04.jpg",
+     "tac_gia": "Diane Selwyn (Commons, người chụp và người tải lên, ghi Own work)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "bệnh viện",
    "duong": null,
@@ -17391,7 +17554,34 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_pho_nghe_thuat_2011_commons_dianeselwyn_01.webp",
+     "nam": "12/11/2011",
+     "nam_so": "2011",
+     "thay_gi": "Một biệt thự cũ mái ngói nâu, ống khói gạch, tường vàng nhạt trên đường Lý Tự Trọng năm 2011, phía trước là vườn đang đào xới, mấy cây cau cảnh.",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0 (ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Villa,_Ly_Tu_Trong_street,_Da_Lat_01.jpg",
+     "tac_gia": "Diane Selwyn (Commons, người chụp và người tải lên, ghi Own work)",
+     "co": "1280×913",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_pho_nghe_thuat_2011_commons_dianeselwyn_02.webp",
+     "nam": "12/11/2011",
+     "nam_so": "2011",
+     "thay_gi": "Một biệt thự hai tầng kiểu hiện đại hơn (mái bằng, ốp đá, ban công có chậu hoa, cột ăng-ten) trên đường Lý Tự Trọng năm 2011, sân trước có lối xe vào.",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0 (ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Villa,_Ly_Tu_Trong_street,_Da_Lat_02.jpg",
+     "tac_gia": "Diane Selwyn (Commons, người chụp và người tải lên, ghi Own work)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "pho_mon",
    "chu_de": "nghệ thuật ngoài trời (ảnh, tượng, sắp đặt)",
    "duong": [
@@ -18151,7 +18341,34 @@
     "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_the1963_nha_dia_du_2011_commons_dianeselwyn_01.webp",
+     "nam": "2011",
+     "nam_so": "2011",
+     "thay_gi": "Mái ngói dốc và mặt tường đá có cửa sổ lá sách của toà Xí nghiệp Bản đồ Đà Lạt năm 2011, cửa sổ mái nhỏ hình vòm trên mái.",
+     "goc_chup": "",
+     "giay_phep": "Phạm vi công cộng (tác giả tự đưa vào phạm vi công cộng — ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Dalat_Map_Enterprise_01.JPG",
+     "tac_gia": "Diane Selwyn (Commons, người chụp và người tải lên, ghi Own work)",
+     "co": "1280×939",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_the1963_nha_dia_du_2011_commons_dianeselwyn_04.webp",
+     "nam": "2011",
+     "nam_so": "2011",
+     "thay_gi": "Toà nhà đá mái dốc của Xí nghiệp Bản đồ Đà Lạt năm 2011 bên đường, hàng thông trước cổng, xa xa thấy tháp gạch.",
+     "goc_chup": "",
+     "giay_phep": "Phạm vi công cộng (tác giả tự đưa vào phạm vi công cộng — ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Dalat_Map_Enterprise_04.JPG",
+     "tac_gia": "Diane Selwyn (Commons, người chụp và người tải lên, ghi Own work)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "công sở",
    "duong": null
@@ -18217,7 +18434,21 @@
     "ngay_kiem": "2026-12-04",
     "chua_chac": true
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_the1963_duong_duong_lemoine_2011_commons_dianeselwyn_08.webp",
+     "nam": "2011",
+     "nam_so": "2011",
+     "thay_gi": "Biệt thự trong khuôn viên Khách sạn Công Đoàn (số 1 Yersin) năm 2011: nhiều mái ngói dốc, đầu hồi tam giác tường xám có cửa sổ tròn, ống khói, vườn cây phía trước.",
+     "goc_chup": "",
+     "giay_phep": "Phạm vi công cộng (tác giả tự đưa vào phạm vi công cộng — ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Da_Lat_Trade_Union_Tourist_Hotel_08.jpg",
+     "tac_gia": "Diane Selwyn (Commons, người chụp và người tải lên, ghi Own work)",
+     "co": "1280×925",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "nhà thương",
    "duong": null
@@ -18467,7 +18698,21 @@
     "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_the1963_lang_nguyen_huu_hao_2011_commons_dianeselwyn_10.webp",
+     "nam": "2011",
+     "nam_so": "2011",
+     "thay_gi": "Bậc thềm đá dài có lan can chạm hoa văn dẫn lên nhà bia lăng Nguyễn Hữu Hào giữa rừng thông, năm 2011.",
+     "goc_chup": "",
+     "giay_phep": "Phạm vi công cộng (tác giả tự đưa vào phạm vi công cộng — ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Nguyen_Huu_Hoa_Mausoleum_10.jpg",
+     "tac_gia": "Diane Selwyn (Commons, người chụp và người tải lên, ghi Own work)",
+     "co": "1280×1005",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "lăng",
    "duong": null
@@ -18591,7 +18836,21 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_thu_vien_da_lat_2011_commons_dianeselwyn_02.webp",
+     "nam": "2011",
+     "nam_so": "2011",
+     "thay_gi": "Mặt trước Thư viện tỉnh Lâm Đồng năm 2011: toà nhà mới hai tầng màu hồng trắng, hiên có cột tròn, bảng tên \"Thư viện tỉnh Lâm Đồng\", cờ đỏ.",
+     "goc_chup": "",
+     "giay_phep": "Phạm vi công cộng (tác giả tự đưa vào phạm vi công cộng — ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Lam_Dong_Library_02.jpg",
+     "tac_gia": "Diane Selwyn (Commons, người chụp và người tải lên, ghi Own work)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "công trình công cộng",
    "duong": null
@@ -19335,7 +19594,21 @@
     "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_toa_hanh_chanh_tuyen_duc_2011_commons_dianeselwyn_02.webp",
+     "nam": "2011",
+     "nam_so": "2011",
+     "thay_gi": "Trụ sở Ủy ban nhân dân tỉnh Lâm Đồng năm 2011: toà nhà thấp mái ngói đỏ có hiên cột trắng nằm trên đồi, cột cờ, thông và bụi cẩm tú cầu trắng phía trước.",
+     "goc_chup": "",
+     "giay_phep": "Phạm vi công cộng (tác giả tự đưa vào phạm vi công cộng — ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Uy_ban_nhan_dan_tinh_Lam_Dong_02.jpg",
+     "tac_gia": "Diane Selwyn (Commons, người chụp và người tải lên, ghi Own work)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "công sở",
    "duong": null
@@ -19427,7 +19700,34 @@
     "ngay_kiem": "2026-12-03",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_truong_adran_2011_commons_dianeselwyn_02.webp",
+     "nam": "2011",
+     "nam_so": "2011",
+     "thay_gi": "Góc toà nhà Sở Giáo dục và Đào tạo Lâm Đồng năm 2011: nhà ba tầng tường vàng nhạt, cửa chớp nâu, cửa sổ tròn trên đầu hồi, bảng tên Sở ở góc trái.",
+     "goc_chup": "",
+     "giay_phep": "Phạm vi công cộng (tác giả tự đưa vào phạm vi công cộng — ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:So_giao_duc_va_dao_tao_Lam_Dong_02.jpg",
+     "tac_gia": "Diane Selwyn (Commons, người chụp và người tải lên, ghi Own work)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_truong_adran_2011_commons_dianeselwyn_03.webp",
+     "nam": "2011",
+     "nam_so": "2011",
+     "thay_gi": "Dãy nhà dài ba tầng tường trắng, cửa chớp nâu, mái ngói của Sở Giáo dục và Đào tạo Lâm Đồng năm 2011, khuất sau mấy cây thông lớn.",
+     "goc_chup": "",
+     "giay_phep": "Phạm vi công cộng (tác giả tự đưa vào phạm vi công cộng — ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:So_giao_duc_va_dao_tao_Lam_Dong_03.jpg",
+     "tac_gia": "Diane Selwyn (Commons, người chụp và người tải lên, ghi Own work)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "trường học xưa",
    "duong": null
@@ -19637,7 +19937,21 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_truong_doan_thi_diem_2011_commons_dianeselwyn_00.webp",
+     "nam": "11/12/2011",
+     "nam_so": "2011",
+     "thay_gi": "Cổng Trường Tiểu học Đoàn Thị Điểm (số 2 Nam Kỳ Khởi Nghĩa) năm 2011: hai trụ ốp gạch đỏ, bảng tên trường, sân trường và dãy lớp tường vàng phía trong.",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0 (ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Doan_Thi_Diem_primary_school,_0.jpg",
+     "tac_gia": "Diane Selwyn (Commons, người chụp và người tải lên, ghi Own work)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "trường học",
    "duong": null
@@ -19730,7 +20044,34 @@
     "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_truong_nazareth_2011_commons_dianeselwyn_06.webp",
+     "nam": "2011",
+     "nam_so": "2011",
+     "thay_gi": "Toà nhà chính Trường THPT chuyên Thăng Long năm 2011: hai tầng, mái ngói đỏ, đầu hồi có huy hiệu trường, hành lang vòm, sân trước có chậu cây.",
+     "goc_chup": "",
+     "giay_phep": "Phạm vi công cộng (tác giả tự đưa vào phạm vi công cộng — ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Thang_Long_High_School_Da_Lat_06.jpg",
+     "tac_gia": "Diane Selwyn (Commons, người chụp và người tải lên, ghi Own work)",
+     "co": "1280×901",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_truong_nazareth_2011_commons_dianeselwyn_07.webp",
+     "nam": "2011",
+     "nam_so": "2011",
+     "thay_gi": "Trường THPT chuyên Thăng Long năm 2011 nhìn từ góc khác: dãy hành lang vòm, cột cờ, phía sau là tháp ăng-ten truyền hình đỏ trắng, trời nhiều mây.",
+     "goc_chup": "",
+     "giay_phep": "Phạm vi công cộng (tác giả tự đưa vào phạm vi công cộng — ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Thang_Long_High_School_Da_Lat_07.jpg",
+     "tac_gia": "Diane Selwyn (Commons, người chụp và người tải lên, ghi Own work)",
+     "co": "1280×1131",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "trường của các bà sơ",
    "duong": null
@@ -19831,7 +20172,21 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_truong_tran_hung_dao_2011_commons_dianeselwyn_01.webp",
+     "nam": "2011",
+     "nam_so": "2011",
+     "thay_gi": "Toà nhà chính Trường Đại học Yersin Đà Lạt năm 2011: tường vàng, mái ngói đỏ, cầu thang lớn lên sảnh, chữ tên trường trên đầu hồi.",
+     "goc_chup": "",
+     "giay_phep": "Phạm vi công cộng (tác giả tự đưa vào phạm vi công cộng — ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Yersin_University_of_Da_Lat_01.jpg",
+     "tac_gia": "Diane Selwyn (Commons, người chụp và người tải lên, ghi Own work)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "trường học",
    "duong": null
@@ -20388,7 +20743,21 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_ben_suoi_cam_ly_2011_commons_dianeselwyn.webp",
+     "nam": "2011",
+     "nam_so": "2011",
+     "thay_gi": "Suối Cam Ly năm 2011, đoạn gần đường Hoàng Văn Thụ: lòng suối kè đá hai bên, lan can xanh, nhà dân và đồi thông phía sau.",
+     "goc_chup": "",
+     "giay_phep": "Phạm vi công cộng (tác giả tự đưa vào phạm vi công cộng — ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Cam_Ly_stream,_near_Hoang_Van_Thu_street.jpg",
+     "tac_gia": "Diane Selwyn (Commons, người chụp và người tải lên, ghi Own work)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": null,
    "duong": null,
@@ -23316,7 +23685,21 @@
     "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua3_cu_xa_decoux_2011_commons_dianeselwyn_07.webp",
+     "nam": "2011",
+     "nam_so": "2011",
+     "thay_gi": "Dãy lớp học ba tầng tường vàng hồng, mái ngói đỏ của Đại học Yersin năm 2011, một cây thông đứng giữa bãi cỏ.",
+     "goc_chup": "",
+     "giay_phep": "Phạm vi công cộng (tác giả tự đưa vào phạm vi công cộng — ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Yersin_University_of_Da_Lat_07.jpg",
+     "tac_gia": "Diane Selwyn (Commons, người chụp và người tải lên, ghi Own work)",
+     "co": "1280×883",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "biệt thự",
    "duong": null
@@ -23516,7 +23899,34 @@
     "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua5_cu_xa_ngoan_muc_bellevue_2011_commons_dianeselwyn_villa1.webp",
+     "nam": "16/12/2011",
+     "nam_so": "2011",
+     "thay_gi": "Biệt thự cũ số 74 đường Lê Lai năm 2011: tường vàng, mái ngói đỏ, đầu hồi viền xanh có ô tròn, tường rào đá ong nhiều tầng và cầu thang đá dẫn lên cổng.",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0 (ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Villa,_Le_Lai_Street,_Da_Lat_1.JPG",
+     "tac_gia": "Diane Selwyn (Commons, người chụp và người tải lên, ghi Own work)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua5_cu_xa_ngoan_muc_bellevue_2011_commons_dianeselwyn_street.webp",
+     "nam": "16/12/2011",
+     "nam_so": "2011",
+     "thay_gi": "Một đoạn đường Lê Lai năm 2011: đường nhựa nhỏ, nhà mái tôn và nhà xây mới hai bên, nhiều dây điện, một người đứng xa.",
+     "goc_chup": "",
+     "giay_phep": "CC BY-SA 3.0 (ghi trên trang Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Le_Lai_Street,_Da_Lat.JPG",
+     "tac_gia": "Diane Selwyn (Commons, người chụp và người tải lên, ghi Own work)",
+     "co": "1280×960",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "biệt thự",
    "duong": null

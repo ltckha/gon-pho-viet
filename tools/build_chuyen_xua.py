@@ -54,9 +54,16 @@ def slug(s):
     return re.sub(r'[^a-z0-9]+', '_', ''.join(c for c in s if unicodedata.category(c) != 'Mn').lower()).strip('_')
 
 
+# Ảnh trong file gốc (Ecosystem-Hub, chỉ đọc) mà soát lại thấy giấy phép chưa chắc → không hiện, chỉ để link trong CSV ảnh có chủ
+BO_ANH = {
+    'Annam._Dalat._Le_lac_artificiel_(PP0210079).jpg': '06/12: Commons ghi PD-Vietnam nhưng chép từ trang bảo tàng quai Branly, không bằng chứng đã in trước 1951; tác giả mất sau 1974',
+}
+
+
 def dung_duoc(a):
     """Chỉ ảnh có giấy phép rõ: phạm vi công cộng / CC; bỏ ảnh thiếu nhãn PD-US, bỏ link trang nhóm (không phải 1 ảnh)."""
     g = a.get('giay_phep', '')
+    if any(k in urllib.parse.unquote(a['link']) for k in BO_ANH): return False
     return '/File:' in a['link'] and 'THIẾU' not in g.upper() and 'thiếu' not in g and re.search(r'PD|Public domain|CC BY', g)
 
 

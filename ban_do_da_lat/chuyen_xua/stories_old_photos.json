@@ -134,18 +134,6 @@
      "khong_ro_cho": false
     },
     {
-     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ho_xuan_huong_1937_annam_dalat_le_lac_artificiel_pp0210079.webp",
-     "nam": "1937–1938",
-     "nam_so": "1937",
-     "thay_gi": "Tiền cảnh hàng thông; hồ uốn cong; giữa hồ có bán đảo tròn với công trình nhỏ; bên kia đồi cỏ rộng (vùng Đồi Cù nay); đường ven hồ còn trơ đất",
-     "goc_chup": "Đồi thông bờ nam (ước 11.9372, 108.4430, ±300 m), nhìn bắc",
-     "giay_phep": "PD (Lucienne Delmas, musée du quai Branly)",
-     "trang": "https://commons.wikimedia.org/wiki/File:Annam._Dalat._Le_lac_artificiel_(PP0210079).jpg",
-     "do_phan_giai_goc": "1900×1175",
-     "co": "1280×792",
-     "khong_ro_cho": false
-    },
-    {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ho_xuan_huong_1943_humazur_29846.webp",
      "nam": "1943",
      "nam_so": "1943",
@@ -3749,6 +3737,32 @@
      "trang": "https://commons.wikimedia.org/wiki/File:Village_of_K%27Ho_people.jpg",
      "tac_gia": "Không rõ tác giả (bưu ảnh Édition La Pagode, Sài Gòn; nguồn Địa chí Đà Lạt, dalat.gov.vn)",
      "co": "575×357",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_da_lat_thuo_ban_dau_1925_commons_chagneau_toan_canh_thung_lung.webp",
+     "nam": "khoảng 1925",
+     "nam_so": "1925",
+     "thay_gi": "Từ đồi thông nhìn xuống một thung lũng: cụm nhà mái thấp san sát, con đường đất sáng màu chạy giữa, mấy dãy nhà dài mái trắng trên triền đồi phía xa. Chú thích gốc: \"Da Lat ca. 1925\".",
+     "goc_chup": "",
+     "giay_phep": "Public domain (PD-Vietnam, ghi trên Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Da_Lat_ca._1925_(1).jpg",
+     "tac_gia": "Raymond Chagneau (nguồn nguyentl.free.fr, Commons)",
+     "co": "919×614",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_da_lat_thuo_ban_dau_1925_commons_chagneau_nha_tho_nho.webp",
+     "nam": "khoảng 1925",
+     "nam_so": "1925",
+     "thay_gi": "Qua tán thông thấy một nhà thờ nhỏ màu trắng có tháp chuông nhọn bên con đường đất, vài nhà mái ngói gần đó, núi phía xa. Chú thích gốc: \"Da Lat ca. 1925\" (không ghi tên nhà thờ).",
+     "goc_chup": "",
+     "giay_phep": "Public domain (PD-Vietnam, ghi trên Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Da_Lat_ca._1925_(2).jpg",
+     "tac_gia": "Raymond Chagneau (nguồn nguyentl.free.fr, Commons)",
+     "co": "907×630",
      "loai": "anh",
      "khong_ro_cho": false
     }
@@ -17907,7 +17921,21 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ten_da_lat_suoi_nguoi_lach_1925_commons_chagneau_thac_cam_ly.webp",
+     "nam": "khoảng 1925",
+     "nam_so": "1925",
+     "thay_gi": "Thác nước đổ trắng qua các tảng đá xuống một vũng nước phẳng, phía trên thác có cây cầu gỗ, cây thông hai bên bờ. Chú thích gốc: \"Cam Ly Waterfall\" (thác Cam Ly, khoảng 1925).",
+     "goc_chup": "",
+     "giay_phep": "Public domain (PD-Vietnam, ghi trên Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Cam_Ly_Waterfall_ca._1925.jpg",
+     "tac_gia": "Raymond Chagneau (nguồn nguyentl.free.fr, Commons)",
+     "co": "911×677",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "người Cơ Ho, Lạch",
    "duong": null
@@ -19609,6 +19637,19 @@
     "chua_chac": false
    },
    "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_toa_hanh_chanh_tuyen_duc_1925_commons_chagneau_dinh_thong_doc_nam_ky.webp",
+     "nam": "khoảng 1925",
+     "nam_so": "1925",
+     "thay_gi": "Con đường sỏi uốn cong dẫn lên một ngôi biệt thự trên đồi cỏ: hiên có hàng cột mảnh, lan can trắng chạy quanh, hai cầu thang ngoài trời, mái ngói dốc có ống khói, cột cờ bên phải; mép trái là trụ cổng vuông, ven đường có luống hoa. Chú thích gốc: \"Cochinchina Governor's Palace ca. 1925\" (dinh Thống đốc Nam Kỳ, khoảng 1925).",
+     "goc_chup": "",
+     "giay_phep": "Public domain (PD-Vietnam, ghi trên Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Cochinchina_Governor%27s_Palace_ca._1925.jpg",
+     "tac_gia": "Raymond Chagneau (nguồn nguyentl.free.fr, Commons)",
+     "co": "944×685",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
     {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_toa_hanh_chanh_tuyen_duc_2011_commons_dianeselwyn_02.webp",
      "nam": "2011",
@@ -21363,7 +21404,21 @@
     "ngay_kiem": "2026-12-04",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_den_dien_cot_go_1925_commons_chagneau_duong_cot_go.webp",
+     "nam": "khoảng 1925",
+     "nam_so": "1925",
+     "thay_gi": "Nhìn từ một mái ngói trên cao xuống một con đường rộng uốn cong; dọc đường là hàng cột gỗ có dây chăng, vài căn nhà mái dốc giữa bãi cỏ, rặng thông phía sau, một biệt thự lớn trên đồi bên phải. Chú thích gốc: \"A street of Da Lat ca. 1925\" (không ghi tên đường); Commons xếp ảnh vào thể loại trụ sở Ủy ban nhân dân tỉnh Lâm Đồng.",
+     "goc_chup": "",
+     "giay_phep": "Public domain (PD-Vietnam, ghi trên Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:A_street_of_Da_Lat_ca._1925_(2).jpg",
+     "tac_gia": "Raymond Chagneau (nguồn nguyentl.free.fr, Commons)",
+     "co": "932×594",
+     "loai": "anh",
+     "khong_ro_cho": false
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": null,
    "duong": null
@@ -22801,15 +22856,15 @@
    },
    "anh": [
     {
-     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_thanh_pho_dang_xay_1926_1925_toan_canh_thanh_pho_da_lat_chup_tu_tren_nui_nam_1925_1930_trung_tam_lu.webp",
-     "nam": "1925–1930",
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_thanh_pho_dang_xay_1926_1925_commons_chagneau_doi_tro.webp",
+     "nam": "khoảng 1925",
      "nam_so": "1925",
-     "thay_gi": "Toàn cảnh thành phố Đà Lạt chụp từ trên núi (Trung tâm Lưu trữ quốc gia I)",
+     "thay_gi": "Từ trên cao nhìn qua rừng thông sang các quả đồi cỏ trống: vài dãy nhà mái thấp rải rác, đường đất, mấy mảng đất trắng lộ ra, một toà nhà trên đỉnh đồi giữa ảnh, dãy núi phía xa bên phải. Chú thích gốc: \"Da Lat ca. 1925\".",
      "goc_chup": "",
-     "giay_phep": "Public domain (PD-1996, PD-Vietnam)",
-     "trang": "https://commons.wikimedia.org/wiki/File:To%C3%A0n_c%E1%BA%A3nh_th%C3%A0nh_ph%E1%BB%91_%C4%90%C3%A0_L%E1%BA%A1t_ch%E1%BB%A5p_t%E1%BB%AB_tr%C3%AAn_n%C3%BAi_n%C4%83m_1925-1930_-_Trung_t%C3%A2m_L%C6%B0u_tr%E1%BB%AF_qu%E1%BB%91c_gia_I.jpg",
-     "tac_gia": "Uncredited photographer.",
-     "co": "960×656",
+     "giay_phep": "Public domain (PD-Vietnam, ghi trên Commons)",
+     "trang": "https://commons.wikimedia.org/wiki/File:Da_Lat_ca._1925_(3).jpg",
+     "tac_gia": "Raymond Chagneau (nguồn nguyentl.free.fr, Commons)",
+     "co": "936×609",
      "loai": "anh",
      "khong_ro_cho": false
     },
@@ -24495,6 +24550,7 @@
   }
  ],
  "anh_khong_dung": [
+  "https://commons.wikimedia.org/wiki/File:Annam._Dalat._Le_lac_artificiel_(PP0210079).jpg",
   "https://commons.wikimedia.org/wiki/Category:Cathedral_of_Da_Lat",
   "https://commons.wikimedia.org/wiki/File:Cochinchina_Governor%27s_Palace_ca._1925.jpg",
   "https://commons.wikimedia.org/wiki/File:Cochinchina_Governor%27s_Palace_ca._1925_(2).jpg"

@@ -23,8 +23,8 @@ Tải cỡ "Large" (mũi tên góc dưới phải), bỏ vào Drive `Spark/Inbox
 3. Đồi chè Cầu Đất (sương) — https://www.flickr.com/photos/23088553@N04/23694580012/
 4. Đồi chè Cầu Đất (luống chè) — https://www.flickr.com/photos/23088553@N04/23176206063/
 5. Buôn Lát — https://www.flickr.com/photos/43153309@N00/4076765445/
-6. Lang Biang (Damian Vo) — https://www.flickr.com/photos/damianvo/44026096731/
-7. Lang Biang (Damian Vo) — https://www.flickr.com/photos/damianvo/44026095701/
-8. Chợ đêm Đà Lạt — https://www.flickr.com/photos/ciaoho/16830749969/
-9. Vườn hoa thành phố — https://www.flickr.com/photos/chrisphan/476363039/
-10. Vườn hoa thành phố (đài phun nước) — https://www.flickr.com/photos/caitlinchilds/3599608166/
+6. Lang Biang (Damian Vo) — https://www.flickr.com/photo.gne?id=44026096731
+7. Lang Biang (Damian Vo) — https://www.flickr.com/photo.gne?id=44026095701
+8. Chợ đêm Đà Lạt — https://www.flickr.com/photo.gne?id=16830749969
+9. Vườn hoa thành phố — https://www.flickr.com/photo.gne?id=476363039
+10. Vườn hoa thành phố (đài phun nước) — https://www.flickr.com/photo.gne?id=3599608166

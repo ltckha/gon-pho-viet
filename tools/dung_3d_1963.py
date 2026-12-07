@@ -152,7 +152,7 @@ def main(dem_path):
     meta['anh'] = {'2048': 'map_1963_2048.webp', '4096': 'map_1963_4096.webp', 'W': W, 'H': H}
     json.dump(meta, open(os.path.join(OUT, 'meta_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
-    # ---------- nhà nổi khối (anh Kha 07/12 "làm 1 2 3") ----------
+    # ---------- vị trí nhà (để cây tránh) ----------
     # mỗi nhà = một hình chữ nhật xoay: tâm (m, gốc ở giữa khung, x Đông, z Nam), dài, rộng (dm), góc (0,1°), loại (0 gạch, 1 gỗ/lá)
     lonc, latc = (lon0 + lon1) / 2, (lat0 + lat1) / 2
     MX, MY = rong_m / (lon1 - lon0), cao_m / (lat1 - lat0)
@@ -196,9 +196,7 @@ def main(dem_path):
     truoc = len(nha_ra)
     nha_ra[:] = [h for h in nha_ra if not HM[min(HM.shape[0] - 1, max(0, int((h[1] + cao_m / 2) / 5))), min(HM.shape[1] - 1, max(0, int((h[0] + rong_m / 2) / 5)))]]
     print('bỏ', truoc - len(nha_ra), 'khối nằm giữa mặt hồ')
-    A = np.array([(round(x), round(z), round(l * 10), round(w * 10), round(g * 10), t) for x, z, l, w, g, t in nha_ra], dtype='<i2')
-    A.tofile(os.path.join(OUT, 'houses_1963.bin'))
-    meta['nha'] = {'tep': 'houses_1963.bin', 'so': len(A), 'cach_ghi': 'int16 x6: x, z (m, gốc giữa khung, x Đông, z Nam), dài, rộng (dm), góc so hướng Đông (0,1°, ngược kim đồng hồ nhìn từ trên), loại (0 gạch, 1 gỗ/lá)'}
+    # (sa bàn, anh Kha 07/12: bỏ nhà 3D — danh sách nhà chỉ dùng để rừng thông tránh chỗ có nhà)
 
     # ---------- rừng thông: điểm trồng cây trong vùng rừng của bản đồ, tránh đường, nhà, hồ ----------
     R = 5.0                                            # mét mỗi ô mặt nạ
@@ -244,22 +242,40 @@ def main(dem_path):
 
     # ---------- nơi có chuyện trong khung ----------
     st = json.load(open(os.path.join(ROOT, 'ban_do_da_lat/chuyen_xua/stories_old_photos.json'), encoding='utf-8'))
-    ra = []
+    # Ghim đặt ĐÚNG chỗ in trên bản đồ 1963 (anh Kha 07/12 "vị trí tùm lum"): chỉ lấy nơi có liên kết bản đồ 1963
+    # (the_1963.so = công trình số N; the_1963.nhan = tên hồ, ấp in trên bản đồ, hoặc điểm ký ức toạ độ OSM).
+    # Toạ độ ước trong file chuyện (sai số tới 300 m) và chuyện chung (món ăn, nghề…) KHÔNG đặt ghim trên sa bàn.
+    CT = {str(c['so']): c for c in L.get('cong_trinh', [])}
+    DD = {d['ten']: d for d in L.get('dia_danh', [])}
+    KU = json.load(open(os.path.join(ROOT, 'ban_do_da_lat/1963/du_lieu/memories_1963.json'), encoding='utf-8')).get('nhan', {})
+    ra, bo_ghim = [], 0
     for n in st['noi']:
-        if n.get('lat') is None or not n.get('chuyen_ke'):
+        t = n.get('the_1963') or {}
+        if not n.get('chuyen_ke') or not t:
+            bo_ghim += 1
             continue
-        if not (lon0 <= n['lon'] <= lon1 and lat0 <= n['lat'] <= lat1):
+        if 'so' in t and str(t['so']) in CT:
+            c = CT[str(t['so'])]; vt = 'công trình số %s trên bản đồ 1963 (%s)' % (c['so'], c['ten'])
+        elif 'nhan' in t and t['nhan'] in DD:
+            c = DD[t['nhan']]; vt = 'tên "%s" in trên bản đồ 1963' % t['nhan']
+        elif 'nhan' in t and KU.get(t['nhan'], {}).get('lon') is not None:
+            c = KU[t['nhan']]; vt = 'bản đồ 1963 không in tên; toạ độ OpenStreetMap'
+        else:
+            bo_ghim += 1
             continue
+        if not (lon0 <= c['lon'] <= lon1 and lat0 <= c['lat'] <= lat1):
+            continue
+        n = dict(n, lon=c['lon'], lat=c['lat'], vi_tri=vt)
         ck = n['chuyen_ke']
         anh = [{'tep': '../../' + a['tep'].split('ban_do_da_lat/', 1)[1] if a['tep'].startswith('ban_do_da_lat/') else a['tep'],
                 'nam': a.get('nam', ''), 'thay_gi': a.get('thay_gi', ''), 'tac_gia': a.get('tac_gia', ''), 'giay_phep': a.get('giay_phep', ''),
                 'trang': a.get('trang', '')} for a in (n.get('anh') or [])[:3]]
         ra.append({'id': n['id'], 'ten': n['ten_nay'], 'ten_cu': n.get('ten_cu'), 'lon': n['lon'], 'lat': n['lat'],
                    'tieu_de': ck.get('tieu_de', ''), 'cau_mo': ck.get('cau_mo', ''), 'bai_ke': ck.get('bai_ke', ''),
-                   'nguon': (ck.get('nguon') or [])[:6], 'anh': anh})
+                   'nguon': (ck.get('nguon') or [])[:6], 'anh': anh, 'vi_tri': n['vi_tri']})
     json.dump({'nguon': 'ban_do_da_lat/chuyen_xua/stories_old_photos.json', 'noi': ra},
               open(os.path.join(OUT, 'places_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    print('lưới %dx%d, cao %.0f–%.0f m · ảnh %dx%d · %d nơi có chuyện · %d nhà · %d cây · %d hồ' % (nx, ny, g.min(), g.max(), W, H, len(ra), meta['nha']['so'], meta['cay']['so'], len(meta['nuoc'])))
+    print('lưới %dx%d, cao %.0f–%.0f m · ảnh %dx%d · %d nơi có ghim đúng chỗ 1963 (%d chuyện không có vị trí 1963, không ghim) · %d cây · %d hồ' % (nx, ny, g.min(), g.max(), W, H, len(ra), bo_ghim, meta['cay']['so'], len(meta['nuoc'])))
 
 
 if __name__ == '__main__':

@@ -36,24 +36,24 @@ Nguồn: bản đồ Đà Lạt tỉ lệ 1:12.500 của Army Map Service (quân
 | `tranh_ai/memory_*_1963.webp` | 45 tranh ký ức vẽ bằng AI (Spark), rộng 900 điểm ảnh. |
 | `tranh_ai/icon_*_1963.webp` | 6 hình mốc vẽ bằng AI theo dáng năm 1963 (chợ, ga, nhà thờ lớn, rạp Hoà Bình, sân vận động, Lãnh địa Đức Bà), 150 × 132 điểm ảnh. |
 
-## 1963/3d/ — Đà Lạt 1963 nổi 3D (anh Kha 07/12/2026)
+## 1963/3d/ — Sa bàn Đà Lạt 1963 (anh Kha 07/12/2026)
 
-Trang `ban_do_da_lat/1963/3d/` (trên web: dalat.yenleather.com/ban_do_da_lat/1963/3d/, nút "Xem nổi 3D" ở bản đồ 1963): bản đồ 1963 phủ lên địa hình thật, vuốt xoay, bấm một nơi thì máy quay bay tới và mở chuyện xưa.
+Trang `ban_do_da_lat/1963/3d/` (trên web: dalat.yenleather.com/ban_do_da_lat/1963/3d/, nút "Sa bàn 3D" ở bản đồ 1963): bản đồ 1963 phủ lên địa hình thật như một sa bàn trưng bày (khung gỗ, bảng tên, đèn phòng), có rừng thông mô hình và mặt hồ. Vuốt xoay, bấm một nơi thì máy quay bay tới và mở chuyện xưa.
+- 07/12: thử nhà dựng khối 3D, anh Kha thấy "như trong game, không ra Đà Lạt" → chọn kiểu **sa bàn**, bỏ nhà 3D (nhà vẫn in trên mặt bản đồ như tờ gốc).
+- Ghim tên đặt ĐÚNG chỗ in trên bản đồ 1963: công trình số N (`the_1963.so`), tên hồ / ấp in trên bản đồ (`the_1963.nhan`), riêng thác Cam Ly, Thung lũng Tình Yêu lấy toạ độ OpenStreetMap. Chuyện không có vị trí 1963 (món ăn, nghề, chuyện chung…) không đặt ghim — trước đó ghim lấy toạ độ ước của chuyện (sai số tới 300 m) nên lệch.
 - Độ cao: **Copernicus DEM GLO-30** (30 m), ô N11 E108 — © DLR e.V. 2010–2014 và © Airbus Defence and Space GmbH 2014–2018, cung cấp theo chương trình COPERNICUS của Liên minh châu Âu và ESA. Tải tự do: https://copernicus-dem-30m.s3.amazonaws.com/ (không lưu bản gốc 40 MB trong kho). Trên hình độ cao phóng ×1,6. Ghi nguồn bắt buộc khi dùng lại (kể cả trong video).
 - Dựng lại: `python3 tools/dung_3d_1963.py <tệp DEM .tif>` (cần `pip install tifffile imagecodecs`).
 - Phần mềm vẽ 3D: three.js r170 (MIT), chép sẵn `three.module.min.js`, `OrbitControls.js`, giấy phép `THREE_LICENSE.txt`.
-- 07/12 (anh Kha "làm 1 2 3"): nhà nổi khối, rừng thông, mặt hồ gợn sóng (đất trong lòng hồ hạ xuống dưới mặt nước), vòm trời, sương trôi ở các chỗ trũng, nắng chiều phía Tây. Nước, sương chạy theo đồng hồ của trang nên quay từng khung vẫn mượt.
 
 | File | Là gì |
 |---|---|
 | `map_1963_2048.webp`, `map_1963_4096.webp` | Mặt bản đồ 1963 vẽ lại từ `du_lieu/map_layers_1963.json`, không chữ. Điện thoại dùng bản 2048. |
 | `height_1963.bin` | Độ cao lưới 280 × 212 (~30 m/ô) đúng khung bản đồ 1963, uint16 đơn vị 0,1 m, hàng đầu là phía Bắc. |
-| `meta_3d.json` | Khung, cỡ lưới, độ cao thấp/cao nhất (1257–1663 m), nguồn. |
-| `houses_1963.bin` | 12.451 nhà dựng khối (tường có cửa sổ + mái; 08/12 làm lại theo anh Kha "nhà chưa đã": nhà nhỏ mái dốc, biệt thự 1–2 tầng có ống khói, nhà lớn >260 m² 2–3 tầng mái bốn chái, nhà gỗ mái tôn; màu tường, màu mái là minh hoạ), mỗi nhà một hình chữ nhật xoay lấy từ khối nhà in trên bản đồ 1963 (nhà gạch / nhà gỗ, lá); bỏ 43 khối nằm giữa mặt hồ. Cao nhà là ước (1–2 tầng), không đo. Cách đọc ở `meta_3d.json` → `nha`. |
-| `pines_1963.bin` | ~61.000 cây thông trồng trong vùng rừng thưa / rừng rậm của bản đồ 1963, tránh đường, nhà, hồ. **Minh hoạ**, không phải đếm cây thật. Điện thoại vẽ 26.000 cây đầu danh sách. |
-| `places_3d.json` | 127 nơi có chuyện xưa trong khung (mã, tên, toạ độ, chuyện, tối đa 3 ảnh) — rút từ `chuyen_xua/stories_old_photos.json`; chạy lại công cụ sau khi sửa chuyện. |
+| `pines_1963.bin` | ~61.000 cây thông mô hình trồng trong vùng rừng thưa / rừng rậm của bản đồ 1963, tránh đường, nhà, hồ. **Minh hoạ**, không phải đếm cây thật. Điện thoại vẽ 26.000 cây. |
+| `meta_3d.json` | Khung, cỡ lưới, độ cao thấp/cao nhất (1257–1663 m), mặt hồ, nguồn. |
+| `places_3d.json` | 51 nơi có chuyện xưa và có vị trí trên bản đồ 1963 (mã, tên, toạ độ đúng chỗ 1963, `vi_tri` ghi căn cứ, chuyện, tối đa 3 ảnh). Chạy lại công cụ sau khi sửa chuyện. |
 
-**Cho xưởng video:** `?bay=<mã nơi>&quay=1` tự bay 10 giây (lượn 2,5 s → bay 5,5 s → dừng 2 s), ẩn nút, giữ dòng nguồn. Quay ra mp4 theo từng khung: `node tools/quay_3d.js <mã nơi> <ra.mp4> [rộng] [cao] [khung/giây]` (mặc định 1080 × 1920, 30 khung/giây; máy chạy cần Playwright + ffmpeg, mở `python3 -m http.server 8765` trước).
+**Cho xưởng video:** `?bay=<mã nơi>&quay=1` tự bay 10 giây (lượn 2,5 s → bay 5,5 s → dừng 2 s), ẩn nút, giữ dòng nguồn. Quay ra mp4 theo từng khung: `node tools/quay_3d.js <mã nơi> <ra.mp4> [rộng] [cao] [khung/giây]` (mặc định 1080 × 1920, 30 khung/giây; cần Playwright + ffmpeg, mở `python3 -m http.server 8765` trước). Mã nơi phải có trong `places_3d.json`.
 
 ## hien_nay/
 

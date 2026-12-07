@@ -21,11 +21,6 @@
   "W": 4096,
   "H": 3099
  },
- "nha": {
-  "tep": "houses_1963.bin",
-  "so": 12451,
-  "cach_ghi": "int16 x6: x, z (m, gốc giữa khung, x Đông, z Nam), dài, rộng (dm), góc so hướng Đông (0,1°, ngược kim đồng hồ nhìn từ trên), loại (0 gạch, 1 gỗ/lá)"
- },
  "cay": {
   "tep": "pines_1963.bin",
   "so": 61084,

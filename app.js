@@ -1904,6 +1904,7 @@
     svg.classList.toggle('y63', !!layer.y1963);
     svg.classList.toggle('sg61', !!layer.sg);
     document.getElementById('timBox').hidden = !layer.y1963;
+    document.getElementById('nut3d').hidden = !(layer.y1963 && !layer.sg);   // Đà Lạt 1963 nổi 3D (anh Kha 07/12)
     if (layer.y1963) { document.getElementById('lichBtn').hidden = true; tim63.value = ''; timKq.hidden = true; timXoa.hidden = true; }
     var name = layer.crumb[layer.crumb.length - 1][0];
     svg.setAttribute('aria-label', layer.y1963 ? 'Bản đồ Đà Lạt năm 1963' : name === 'Việt Nam' ? 'Bản đồ 34 tỉnh, thành phố Việt Nam' : 'Bản đồ xã, phường tỉnh ' + name);

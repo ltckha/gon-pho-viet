@@ -1,0 +1,24 @@
+{
+ "khung": [
+  108.40608,
+  11.92111,
+  108.48305,
+  11.97847
+ ],
+ "rong_m": 8382.6,
+ "cao_m": 6342.5,
+ "nx": 280,
+ "ny": 212,
+ "h_min": 1257.2,
+ "h_max": 1662.7,
+ "don_vi": "0,1 m, uint16 little-endian, hàng 0 = phía Bắc",
+ "nguon_do_cao": "Copernicus DEM GLO-30, © DLR e.V. 2010–2014 và © Airbus Defence and Space GmbH 2014–2018, cung cấp theo chương trình COPERNICUS của Liên minh châu Âu và ESA",
+ "link_do_cao": "https://spacedata.copernicus.eu/collections/copernicus-digital-elevation-model",
+ "nguon_ban_do": "Bản đồ Đà Lạt 1:12.500, Army Map Service, loạt L909, ấn bản 1963 (NARA 74797741, phạm vi công cộng), vẽ lại thành nét; đường dò theo © OpenStreetMap contributors",
+ "anh": {
+  "2048": "map_1963_2048.webp",
+  "4096": "map_1963_4096.webp",
+  "W": 4096,
+  "H": 3099
+ }
+}

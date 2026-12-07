@@ -119,27 +119,95 @@ HO.forEach((h) => {
   scene.add(new THREE.Mesh(g, nuocMat));
 });
 
-// ---- 1. nhà nổi khối: tường + mái hai mái, nằm đúng chỗ và đúng hướng in trên bản đồ 1963 ----
+// ---- 1. nhà nổi khối (làm lại 07/12, anh Kha "nhà nhìn chưa đã"): nằm đúng chỗ, đúng hướng in trên bản đồ 1963 ----
+// nhà nhỏ mái dốc · biệt thự 1–2 tầng mái dốc có ống khói · nhà lớn (trường, công sở) 2–3 tầng mái bốn chái · nhà gỗ mái tôn;
+// tường có cửa sổ, chân tường tối dần, bóng đổ mềm dưới nền; mái ngói đỏ / ngói nâu / đá đen, nhà gỗ mái tôn. Màu là minh hoạ, không phải màu thật từng căn.
 {
   const A = new Int16Array(await fetch(meta.nha.tep).then((r) => r.arrayBuffer()));
-  const so = A.length / 6;
-  const tuong = new THREE.BoxGeometry(1, 1, 1); tuong.translate(0, 0.5, 0);
-  const mai = new THREE.BufferGeometry();          // lăng trụ tam giác: nóc chạy theo chiều dài (trục x)
-  mai.setAttribute('position', new THREE.Float32BufferAttribute([
-    -0.55, 1, -0.58, 0.55, 1, -0.58, 0.55, 1.6, 0, -0.55, 1, -0.58, 0.55, 1.6, 0, -0.55, 1.6, 0,
-    -0.55, 1, 0.58, -0.55, 1.6, 0, 0.55, 1.6, 0, -0.55, 1, 0.58, 0.55, 1.6, 0, 0.55, 1, 0.58,
-    -0.55, 1, -0.58, -0.55, 1.6, 0, -0.55, 1, 0.58, 0.55, 1, -0.58, 0.55, 1, 0.58, 0.55, 1.6, 0], 3));
-  const g = gop([[tuong, [1, 1, 1]], [mai, [0.66, 0.31, 0.22]]]);
-  const m = new THREE.InstancedMesh(g, new THREE.MeshLambertMaterial({ vertexColors: true }), so);
-  const gach = new THREE.Color(0xf2e8d4), go = new THREE.Color(0xc7a57a);
-  for (let i = 0; i < so; i++) {
-    const x = A[i * 6], z = A[i * 6 + 1], l = Math.max(4, A[i * 6 + 2] / 10), w = Math.max(4, A[i * 6 + 3] / 10), goc = A[i * 6 + 4] / 10 * Math.PI / 180, loai = A[i * 6 + 5];
-    const h = (loai ? 3.2 : 4.5 + ngau() * 2.5) * EX;                 // nhà gỗ thấp; nhà gạch 1–2 tầng
-    tamThoi.position.set(x, yXZ(x, z) - 1.5, z); tamThoi.rotation.set(0, goc, 0); tamThoi.scale.set(l, h, w); tamThoi.updateMatrix();
-    m.setMatrixAt(i, tamThoi.matrix);
-    m.setColorAt(i, mau.copy(loai ? go : gach).multiplyScalar(0.9 + ngau() * 0.18));
+  const so = A.length / 6, HS = 1.25;               // nhà phóng cao ít hơn đồi để không thành tháp
+  // tường: hộp 1×1×1, đáy tối dần (giả bóng chân tường)
+  const tuongGeo = (() => {
+    const g = new THREE.BoxGeometry(1, 1, 1).toNonIndexed(); g.translate(0, 0.5, 0);
+    const c = [], p = g.attributes.position;
+    for (let i = 0; i < p.count; i++) { const k = 0.6 + 0.4 * Math.min(1, p.getY(i) / 0.45); c.push(k, k, k); }
+    g.setAttribute('color', new THREE.Float32BufferAttribute(c, 3)); return g;
+  })();
+  // mái: r = nửa dài nóc (0,56 = hai mái có đầu hồi; nhỏ hơn = bốn chái); có thể kèm ống khói
+  function maiGeo(r, ongKhoi) {
+    const v = [-0.57, 0, -0.6, 0.57, 0, -0.6, r, 1, 0, -0.57, 0, -0.6, r, 1, 0, -r, 1, 0,
+      0.57, 0, 0.6, -0.57, 0, 0.6, -r, 1, 0, 0.57, 0, 0.6, -r, 1, 0, r, 1, 0,
+      -0.57, 0, 0.6, -0.57, 0, -0.6, -r, 1, 0, 0.57, 0, -0.6, 0.57, 0, 0.6, r, 1, 0];
+    let g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(v, 3)); g.computeVertexNormals();
+    const phan = [[g, [1, 1, 1]]];
+    if (ongKhoi) { const o = new THREE.BoxGeometry(0.08, 0.8, 0.12); o.translate(0.27, 0.62, 0.24); phan.push([o, [0.62, 0.55, 0.5]]); }
+    return gop(phan);
   }
-  scene.add(m);
+  // mặt tường: cửa sổ khung trắng, lá sách xanh rêu, cửa ra vào; nhà gỗ: ván dọc
+  function matTuong(tang, oCua, go) {
+    const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d');
+    g.fillStyle = '#ffffff'; g.fillRect(0, 0, 256, 256);
+    if (go) { g.strokeStyle = 'rgba(70,45,25,.35)'; g.lineWidth = 2; for (let x = 6; x < 256; x += 14) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, 256); g.stroke(); } }
+    g.fillStyle = 'rgba(90,70,55,.35)'; g.fillRect(0, 238, 256, 18);             // chân tường
+    const fh = 238 / tang;
+    for (let t = 0; t < tang; t++) {
+      const y0 = t * fh;
+      for (let k = 0; k < oCua; k++) {
+        const w = 150 / oCua * 0.42, x = (k + 0.5) * 256 / oCua - w / 2, y = y0 + fh * 0.3, h = fh * 0.38;
+        const cua = !go && t === tang - 1 && k === Math.floor(oCua / 2) && oCua > 1;
+        g.fillStyle = go ? '#6b4a2e' : '#f8f5ee'; g.fillRect(x - 4, y - 4, w + 8, (cua ? fh * 0.72 : h) + 8);
+        g.fillStyle = cua ? '#5a3a24' : '#46525c'; g.fillRect(x, y, w, cua ? fh * 0.72 : h);
+        if (!go && !cua) { g.fillStyle = '#5d7a5c'; g.fillRect(x - w * 0.42, y, w * 0.36, h); g.fillRect(x + w * 1.06, y, w * 0.36, h); }
+      }
+    }
+    const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t;
+  }
+  const LOAI = {                                      // tường: tầng, ô cửa, gỗ · mái: r, ống khói, độ dốc (cao mái / bề rộng)
+    go:  { tex: matTuong(1, 2, true),  mai: 'thap' },
+    nho: { tex: matTuong(1, 2, false), mai: 'doc' },
+    vua1: { tex: matTuong(1, 3, false), mai: 'ong' },
+    vua2: { tex: matTuong(2, 3, false), mai: 'ong' },
+    lon: { tex: matTuong(3, 6, false), mai: 'chai' },
+  };
+  const MAI = { thap: maiGeo(0.57, false), doc: maiGeo(0.57, false), ong: maiGeo(0.57, true), chai: maiGeo(0.26, false) };
+  const DOC = { thap: 0.32, doc: 0.62, ong: 0.68, chai: 0.42 };
+  const TUONG_GACH = [0xf4ecdc, 0xf8f6f0, 0xf0deb2, 0xeed2c4, 0xe6e9df].map((c) => new THREE.Color(c));
+  const TUONG_GO = [0xb48a5c, 0x9e7850, 0xc09a6c].map((c) => new THREE.Color(c));
+  const MAI_GACH = [0xa8472c, 0xa8472c, 0x9c3f27, 0x7a3c26, 0x4c525a, 0x5a5f66].map((c) => new THREE.Color(c));
+  const MAI_GO = [0x868c92, 0x8d5c3c, 0x7b8086].map((c) => new THREE.Color(c));
+  const nhom = {}, them = (k, v) => (nhom[k] = nhom[k] || []).push(v);
+  const BONG = [];
+  for (let i = 0; i < so; i++) {
+    const x = A[i * 6], z = A[i * 6 + 1], l = Math.max(4.5, A[i * 6 + 2] / 10), w = Math.max(4.5, A[i * 6 + 3] / 10), goc = A[i * 6 + 4] / 10 * Math.PI / 180, go = A[i * 6 + 5];
+    const dt = l * w, r = ngau();
+    const k = go ? 'go' : dt > 260 ? 'lon' : dt > 70 ? (r < 0.45 ? 'vua2' : 'vua1') : 'nho';
+    const tang = { go: 1, nho: 1, vua1: 1, vua2: 2, lon: 2 + (ngau() < 0.4 ? 1 : 0) }[k];
+    const hT = (3.4 * tang + 0.4) * HS, y0 = yXZ(x, z) - 1.2;
+    const mk = LOAI[k].mai, hM = Math.min(w, 14) * DOC[mk] * HS;
+    them(k, { x, y0, z, goc, l, w, h: hT, c: mau.copy((go ? TUONG_GO : TUONG_GACH)[Math.floor(ngau() * (go ? 3 : 5))]).multiplyScalar(0.94 + ngau() * 0.08).clone() });
+    them('mai_' + mk, { x, y0: y0 + hT, z, goc, l, w, h: hM, c: mau.copy((go ? MAI_GO : MAI_GACH)[Math.floor(ngau() * (go ? 3 : 6))]).multiplyScalar(0.9 + ngau() * 0.15).clone() });
+    BONG.push([x, y0 + 1.3, z, goc, l, w]);
+  }
+  for (const [k, ds] of Object.entries(nhom)) {
+    const laMai = k.startsWith('mai_');
+    const geo2 = laMai ? MAI[k.slice(4)] : tuongGeo;
+    const mat = laMai ? new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide }) : new THREE.MeshLambertMaterial({ map: LOAI[k].tex, vertexColors: true });
+    const m = new THREE.InstancedMesh(geo2, mat, ds.length);
+    ds.forEach((d, i) => {
+      tamThoi.position.set(d.x, d.y0, d.z); tamThoi.rotation.set(0, d.goc, 0); tamThoi.scale.set(d.l, d.h, d.w); tamThoi.updateMatrix();
+      m.setMatrixAt(i, tamThoi.matrix); m.setColorAt(i, d.c);
+    });
+    scene.add(m);
+  }
+  // bóng đổ mềm dưới mỗi nhà (vệt tối loang, nghiêng theo nắng chiều)
+  const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d');
+  const gr = g.createRadialGradient(32, 32, 6, 32, 32, 31); gr.addColorStop(0, 'rgba(40,30,20,.55)'); gr.addColorStop(1, 'rgba(40,30,20,0)');
+  g.fillStyle = gr; g.fillRect(0, 0, 64, 64);
+  const pg = new THREE.PlaneGeometry(1, 1); pg.rotateX(-Math.PI / 2);
+  const bm = new THREE.InstancedMesh(pg, new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(c), transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 }), BONG.length);
+  BONG.forEach(([x, y, z, goc, l, w], i) => {
+    tamThoi.position.set(x + 3, y, z + 1.5); tamThoi.rotation.set(0, goc, 0); tamThoi.scale.set(l * 1.7, 1, w * 1.9); tamThoi.updateMatrix(); bm.setMatrixAt(i, tamThoi.matrix);
+  });
+  scene.add(bm);
 }
 
 // ---- 2. rừng thông: hai tầng tán nón + thân, trồng trong vùng rừng của bản đồ 1963 ----
@@ -346,6 +414,7 @@ function buoc(t) {
   veNhan();
   if (kichBan && t >= kichBan.tong) document.body.dataset.xong = '1';
 }
+window.__canh = { camera, controls, BY };            // để kiểm thử chụp gần
 window.__ve = (t) => { tAo = t; buoc(t); return new Promise((r) => requestAnimationFrame(() => r(true))); };
 $('#goi').hidden = true;
 document.body.dataset.san = '1';

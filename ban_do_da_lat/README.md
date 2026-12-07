@@ -49,7 +49,7 @@ Trang `ban_do_da_lat/1963/3d/` (trên web: dalat.yenleather.com/ban_do_da_lat/19
 | `map_1963_2048.webp`, `map_1963_4096.webp` | Mặt bản đồ 1963 vẽ lại từ `du_lieu/map_layers_1963.json`, không chữ. Điện thoại dùng bản 2048. |
 | `height_1963.bin` | Độ cao lưới 280 × 212 (~30 m/ô) đúng khung bản đồ 1963, uint16 đơn vị 0,1 m, hàng đầu là phía Bắc. |
 | `meta_3d.json` | Khung, cỡ lưới, độ cao thấp/cao nhất (1257–1663 m), nguồn. |
-| `houses_1963.bin` | 12.451 nhà dựng khối (tường + mái), mỗi nhà một hình chữ nhật xoay lấy từ khối nhà in trên bản đồ 1963 (nhà gạch / nhà gỗ, lá); bỏ 43 khối nằm giữa mặt hồ. Cao nhà là ước (1–2 tầng), không đo. Cách đọc ở `meta_3d.json` → `nha`. |
+| `houses_1963.bin` | 12.451 nhà dựng khối (tường có cửa sổ + mái; 08/12 làm lại theo anh Kha "nhà chưa đã": nhà nhỏ mái dốc, biệt thự 1–2 tầng có ống khói, nhà lớn >260 m² 2–3 tầng mái bốn chái, nhà gỗ mái tôn; màu tường, màu mái là minh hoạ), mỗi nhà một hình chữ nhật xoay lấy từ khối nhà in trên bản đồ 1963 (nhà gạch / nhà gỗ, lá); bỏ 43 khối nằm giữa mặt hồ. Cao nhà là ước (1–2 tầng), không đo. Cách đọc ở `meta_3d.json` → `nha`. |
 | `pines_1963.bin` | ~61.000 cây thông trồng trong vùng rừng thưa / rừng rậm của bản đồ 1963, tránh đường, nhà, hồ. **Minh hoạ**, không phải đếm cây thật. Điện thoại vẽ 26.000 cây đầu danh sách. |
 | `places_3d.json` | 127 nơi có chuyện xưa trong khung (mã, tên, toạ độ, chuyện, tối đa 3 ảnh) — rút từ `chuyen_xua/stories_old_photos.json`; chạy lại công cụ sau khi sửa chuyện. |
 

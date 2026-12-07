@@ -41,5 +41,15 @@
    "khong_ro_cho": false
   }
  ],
- "ghi_chu": "Đã tìm trên Wikimedia Commons (thể loại của chính nơi này nếu có, các thể loại \"Da Lat in the 1920s…1960s\", \"Da Lat during the French protectorate\", và tìm chữ theo tên Việt/Anh/Pháp). Chưa xem ảnh (không tải ảnh), mô tả theo chú thích trên trang Commons. Thể loại \"Thuy Ta Restaurant, Da Lat\". Ảnh \"Thuy Ta Restaurant, Da Lat 02/06/07\" và \"Ho Xuan Huong 02–04\" cùng thể loại, cùng tác giả, bỏ cho khỏi trùng. Không thấy ảnh xưa."
+ "ghi_chu": "Đã tìm trên Wikimedia Commons (thể loại của chính nơi này nếu có, các thể loại \"Da Lat in the 1920s…1960s\", \"Da Lat during the French protectorate\", và tìm chữ theo tên Việt/Anh/Pháp). Chưa xem ảnh (không tải ảnh), mô tả theo chú thích trên trang Commons. Thể loại \"Thuy Ta Restaurant, Da Lat\". Ảnh \"Thuy Ta Restaurant, Da Lat 02/06/07\" và \"Ho Xuan Huong 02–04\" cùng thể loại, cùng tác giả, bỏ cho khỏi trùng. Không thấy ảnh xưa.",
+ "khong_gan": [
+  {
+   "link": "https://commons.wikimedia.org/wiki/File:Annam._Dalat._Le_lac_artificiel_(PP0210079).jpg",
+   "tac_gia": "Lucienne Delmas (Musée du quai Branly)",
+   "nam": "1937–1938",
+   "ngay": "2026-12-07",
+   "yeu_cau": "Phân tích · Xưởng video (qua Điều phối) xin gắn làm minh hoạ chuyện Thủy Tạ, chú thích đảo tròn là chỗ Thủy Tạ",
+   "ly_do": "KHÔNG gắn: giấy phép chưa chắc — Commons ghi PD-Vietnam nhưng ảnh chép từ trang bảo tàng quai Branly, không có bằng chứng đã in trước 1951, tác giả mất sau 1974; đã gỡ khỏi web 06/12 (BO_ANH trong tools/build_chuyen_xua.py, CSV ảnh có chủ). Về chỗ: bản đồ 1946 ghi La Grenouillère ở đảo tròn nên khớp được, nhưng giấy phép chặn trước. Xưởng video chỉ được kể ảnh có chủ bằng lời."
+  }
+ ]
 }

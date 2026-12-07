@@ -152,6 +152,96 @@ def main(dem_path):
     meta['anh'] = {'2048': 'map_1963_2048.webp', '4096': 'map_1963_4096.webp', 'W': W, 'H': H}
     json.dump(meta, open(os.path.join(OUT, 'meta_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
+    # ---------- nhà nổi khối (anh Kha 07/12 "làm 1 2 3") ----------
+    # mỗi nhà = một hình chữ nhật xoay: tâm (m, gốc ở giữa khung, x Đông, z Nam), dài, rộng (dm), góc (0,1°), loại (0 gạch, 1 gỗ/lá)
+    lonc, latc = (lon0 + lon1) / 2, (lat0 + lat1) / 2
+    MX, MY = rong_m / (lon1 - lon0), cao_m / (lat1 - lat0)
+
+    def xz(lon, lat):
+        return (lon - lonc) * MX, -(lat - latc) * MY
+
+    nha_ra = []
+
+    def tu_da_giac(lst, loai):
+        for f in lst:
+            x, y = f[0], f[1]
+            pts = [xz(lon0 + x / 1e5, lat0 + y / 1e5)]
+            for i in range(2, len(f) - 1, 2):
+                x += f[i]; y += f[i + 1]
+                pts.append(xz(lon0 + x / 1e5, lat0 + y / 1e5))
+            a = np.array(pts)
+            if len(a) < 3:
+                continue
+            c = a.mean(0)
+            u, s, vt = np.linalg.svd(a - c, full_matrices=False)
+            ax = vt[0]
+            pr = (a - c) @ vt.T
+            l, w = np.ptp(pr[:, 0]), np.ptp(pr[:, 1])
+            mid = c + vt[0] * (pr[:, 0].max() + pr[:, 0].min()) / 2 + vt[1] * (pr[:, 1].max() + pr[:, 1].min()) / 2
+            goc = math.degrees(math.atan2(-ax[1], ax[0]))      # góc so với hướng Đông, ngược chiều kim đồng hồ khi nhìn từ trên
+            nha_ra.append((mid[0], mid[1], max(l, 3), max(w, 3), goc, loai))
+
+    def tu_hcn(lst, loai):
+        for r in lst:
+            x, z = xz(lon0 + r[0] / 1e6, lat0 + r[1] / 1e6)
+            nha_ra.append((x, z, r[2] / 10, r[3] / 10, r[4] / 10, loai))
+
+    tu_da_giac(L.get('nha', []), 0); tu_hcn(L.get('nha_hcn', []), 0)
+    tu_da_giac(L.get('nha_go', []), 1); tu_hcn(L.get('nha_go_hcn', []), 1)
+    # bỏ khối "nhà" có tâm nằm giữa mặt hồ (nét chữ / ký hiệu in trên mặt nước bị dò nhầm thành nhà)
+    hm = Image.new('L', (int(rong_m / 5), int(cao_m / 5)), 0); hd = ImageDraw.Draw(hm)
+    for q in L.get('nuoc', []):
+        if len(q) >= 3: hd.polygon([((c[0] - lon0) / (lon1 - lon0) * hm.width, (lat1 - c[1]) / (lat1 - lat0) * hm.height) for c in q], fill=1)
+    HM = np.array(hm)
+    truoc = len(nha_ra)
+    nha_ra[:] = [h for h in nha_ra if not HM[min(HM.shape[0] - 1, max(0, int((h[1] + cao_m / 2) / 5))), min(HM.shape[1] - 1, max(0, int((h[0] + rong_m / 2) / 5)))]]
+    print('bỏ', truoc - len(nha_ra), 'khối nằm giữa mặt hồ')
+    A = np.array([(round(x), round(z), round(l * 10), round(w * 10), round(g * 10), t) for x, z, l, w, g, t in nha_ra], dtype='<i2')
+    A.tofile(os.path.join(OUT, 'houses_1963.bin'))
+    meta['nha'] = {'tep': 'houses_1963.bin', 'so': len(A), 'cach_ghi': 'int16 x6: x, z (m, gốc giữa khung, x Đông, z Nam), dài, rộng (dm), góc so hướng Đông (0,1°, ngược kim đồng hồ nhìn từ trên), loại (0 gạch, 1 gỗ/lá)'}
+
+    # ---------- rừng thông: điểm trồng cây trong vùng rừng của bản đồ, tránh đường, nhà, hồ ----------
+    R = 5.0                                            # mét mỗi ô mặt nạ
+    mw, mh = int(rong_m / R), int(cao_m / R)
+    mask = Image.new('L', (mw, mh), 0)
+    md = ImageDraw.Draw(mask)
+
+    def MP(lon, lat):
+        return ((lon - lon0) / (lon1 - lon0) * mw, (lat1 - lat) / (lat1 - lat0) * mh)
+    for q in L.get('rung', []):
+        if len(q) >= 3: md.polygon([MP(*c) for c in q], fill=1)
+    for q in L.get('rung_ram', []):
+        if len(q) >= 3: md.polygon([MP(*c) for c in q], fill=2)
+    for key in ('nuoc', 'khu', 'vuon'):
+        for q in L.get(key, []):
+            if len(q) >= 3: md.polygon([MP(*c) for c in q], fill=0)
+    for r in L['duong'] + L.get('duong_mat', []):
+        md.line([MP(*c) for c in r['pts']], fill=0, width=4)
+    for x, z, l, w, g_, t in nha_ra:
+        cx, cy = (x + rong_m / 2) / R, (z + cao_m / 2) / R
+        rr = max(l, w) / R / 2 + 2
+        md.ellipse((cx - rr, cy - rr, cx + rr, cy + rr), fill=0)
+    M = np.array(mask)
+    rng = np.random.default_rng(1963)
+    cay = []
+    for loai, buoc in ((1, 26.0), (2, 15.0)):          # rừng thưa: ~1 cây / 26 m; rừng rậm: ~1 cây / 15 m
+        gx_ = np.arange(-rong_m / 2, rong_m / 2, buoc); gz_ = np.arange(-cao_m / 2, cao_m / 2, buoc)
+        X, Z = np.meshgrid(gx_, gz_)
+        X = X + rng.uniform(-0.45, 0.45, X.shape) * buoc; Z = Z + rng.uniform(-0.45, 0.45, Z.shape) * buoc
+        ix = np.clip(((X + rong_m / 2) / R).astype(int), 0, mw - 1); iz = np.clip(((Z + cao_m / 2) / R).astype(int), 0, mh - 1)
+        ok = M[iz, ix] == loai
+        for x, z in zip(X[ok], Z[ok]):
+            cay.append((round(x), round(z), int(rng.integers(70, 130))))
+    rng.shuffle(cay)                                   # xáo để điện thoại chỉ vẽ một phần đầu danh sách mà vẫn đều khắp
+    C = np.array(cay, dtype='<i2')
+    C.tofile(os.path.join(OUT, 'pines_1963.bin'))
+    meta['cay'] = {'tep': 'pines_1963.bin', 'so': len(C), 'cach_ghi': 'int16 x3: x, z (m), cỡ (% so với cây chuẩn ~22 m); đã xáo thứ tự',
+                   'cach_dung': 'trồng trong vùng "rừng" (thưa ~26 m/cây) và "rừng rậm" (~15 m/cây) của bản đồ 1963, tránh đường, nhà, hồ — minh hoạ, không phải đếm cây thật'}
+
+    # ---------- mặt hồ ----------
+    meta['nuoc'] = [[[round(a, 1) for a in xz(*c)] for c in q] for q in L.get('nuoc', []) if len(q) >= 3]
+    json.dump(meta, open(os.path.join(OUT, 'meta_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
     # ---------- nơi có chuyện trong khung ----------
     st = json.load(open(os.path.join(ROOT, 'ban_do_da_lat/chuyen_xua/stories_old_photos.json'), encoding='utf-8'))
     ra = []
@@ -169,7 +259,7 @@ def main(dem_path):
                    'nguon': (ck.get('nguon') or [])[:6], 'anh': anh})
     json.dump({'nguon': 'ban_do_da_lat/chuyen_xua/stories_old_photos.json', 'noi': ra},
               open(os.path.join(OUT, 'places_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    print('lưới %dx%d, cao %.0f–%.0f m · ảnh %dx%d · %d nơi có chuyện trong khung' % (nx, ny, g.min(), g.max(), W, H, len(ra)))
+    print('lưới %dx%d, cao %.0f–%.0f m · ảnh %dx%d · %d nơi có chuyện · %d nhà · %d cây · %d hồ' % (nx, ny, g.min(), g.max(), W, H, len(ra), meta['nha']['so'], meta['cay']['so'], len(meta['nuoc'])))
 
 
 if __name__ == '__main__':

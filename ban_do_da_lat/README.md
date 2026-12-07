@@ -42,12 +42,15 @@ Trang `ban_do_da_lat/1963/3d/` (trên web: dalat.yenleather.com/ban_do_da_lat/19
 - Độ cao: **Copernicus DEM GLO-30** (30 m), ô N11 E108 — © DLR e.V. 2010–2014 và © Airbus Defence and Space GmbH 2014–2018, cung cấp theo chương trình COPERNICUS của Liên minh châu Âu và ESA. Tải tự do: https://copernicus-dem-30m.s3.amazonaws.com/ (không lưu bản gốc 40 MB trong kho). Trên hình độ cao phóng ×1,6. Ghi nguồn bắt buộc khi dùng lại (kể cả trong video).
 - Dựng lại: `python3 tools/dung_3d_1963.py <tệp DEM .tif>` (cần `pip install tifffile imagecodecs`).
 - Phần mềm vẽ 3D: three.js r170 (MIT), chép sẵn `three.module.min.js`, `OrbitControls.js`, giấy phép `THREE_LICENSE.txt`.
+- 07/12 (anh Kha "làm 1 2 3"): nhà nổi khối, rừng thông, mặt hồ gợn sóng (đất trong lòng hồ hạ xuống dưới mặt nước), vòm trời, sương trôi ở các chỗ trũng, nắng chiều phía Tây. Nước, sương chạy theo đồng hồ của trang nên quay từng khung vẫn mượt.
 
 | File | Là gì |
 |---|---|
 | `map_1963_2048.webp`, `map_1963_4096.webp` | Mặt bản đồ 1963 vẽ lại từ `du_lieu/map_layers_1963.json`, không chữ. Điện thoại dùng bản 2048. |
 | `height_1963.bin` | Độ cao lưới 280 × 212 (~30 m/ô) đúng khung bản đồ 1963, uint16 đơn vị 0,1 m, hàng đầu là phía Bắc. |
 | `meta_3d.json` | Khung, cỡ lưới, độ cao thấp/cao nhất (1257–1663 m), nguồn. |
+| `houses_1963.bin` | 12.451 nhà dựng khối (tường + mái), mỗi nhà một hình chữ nhật xoay lấy từ khối nhà in trên bản đồ 1963 (nhà gạch / nhà gỗ, lá); bỏ 43 khối nằm giữa mặt hồ. Cao nhà là ước (1–2 tầng), không đo. Cách đọc ở `meta_3d.json` → `nha`. |
+| `pines_1963.bin` | ~61.000 cây thông trồng trong vùng rừng thưa / rừng rậm của bản đồ 1963, tránh đường, nhà, hồ. **Minh hoạ**, không phải đếm cây thật. Điện thoại vẽ 26.000 cây đầu danh sách. |
 | `places_3d.json` | 127 nơi có chuyện xưa trong khung (mã, tên, toạ độ, chuyện, tối đa 3 ảnh) — rút từ `chuyen_xua/stories_old_photos.json`; chạy lại công cụ sau khi sửa chuyện. |
 
 **Cho xưởng video:** `?bay=<mã nơi>&quay=1` tự bay 10 giây (lượn 2,5 s → bay 5,5 s → dừng 2 s), ẩn nút, giữ dòng nguồn. Quay ra mp4 theo từng khung: `node tools/quay_3d.js <mã nơi> <ra.mp4> [rộng] [cao] [khung/giây]` (mặc định 1080 × 1920, 30 khung/giây; máy chạy cần Playwright + ffmpeg, mở `python3 -m http.server 8765` trước).

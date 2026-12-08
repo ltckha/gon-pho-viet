@@ -361,7 +361,7 @@ function veTenDuong(w, h, boxes, sv, len) {
       const mx = (ax + bx) / 2, my = (ay + by) / 2;
       if (mx < 20 || mx > w - 20 || my < 70 || my > h - 40) return;
       const dai = Math.hypot(bx - ax, by - ay), rong = d.ten.length * 6.4 + 6;
-      if (dai < rong * 0.95) return;                       // khúc trên màn hình ngắn hơn chữ → chưa đặt
+      if (dai < rong * 0.4) return;                        // khúc trên màn hình quá ngắn so với chữ → chưa đặt (chữ được thò ra hai đầu khúc thẳng)
       let g = Math.atan2(by - ay, bx - ax);
       if (g > Math.PI / 2) g -= Math.PI; else if (g < -Math.PI / 2) g += Math.PI;   // chữ luôn đọc xuôi
       ung.push({ di, ten: d.ten, mx, my, g, rong, uu: Math.hypot(mx - cx, my - cy) - di * 0.4 });

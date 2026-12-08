@@ -48,6 +48,7 @@ Trang `ban_do_da_lat/1963/3d/` (trên web: dalat.yenleather.com/ban_do_da_lat/19
 | File | Là gì |
 |---|---|
 | `map_1963_2048.webp`, `map_1963_4096.webp` | Mặt bản đồ 1963 vẽ lại từ `du_lieu/map_layers_1963.json`, không chữ. Điện thoại dùng bản 2048. |
+| `o/o_<hàng>_<cột>.webp` | 30 ô nét (lưới 6 × 5, hàng 0 phía Bắc), mỗi ô ~1400 × 1280 m, rộng 1536 điểm (~0,9 m/điểm). Trang chỉ tải ô đang nhìn gần (điện thoại tối đa 8 ô, máy tính 16), ra xa thì bỏ (anh Kha 08/12 "zoom vô còn chưa nét"). |
 | `height_1963.bin` | Độ cao lưới 280 × 212 (~30 m/ô) đúng khung bản đồ 1963, uint16 đơn vị 0,1 m, hàng đầu là phía Bắc. |
 | `pines_1963.bin` | ~61.000 cây thông mô hình trồng trong vùng rừng thưa / rừng rậm của bản đồ 1963, tránh đường, nhà, hồ. **Minh hoạ**, không phải đếm cây thật. Điện thoại vẽ 26.000 cây. |
 | `meta_3d.json` | Khung, cỡ lưới, độ cao thấp/cao nhất (1257–1663 m), mặt hồ, nguồn. |

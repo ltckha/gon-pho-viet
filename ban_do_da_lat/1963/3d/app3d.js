@@ -56,8 +56,7 @@ const big = Q.get('hd') === '1' || (!touch && renderer.capabilities.maxTextureSi
 const tex = await new THREE.TextureLoader().loadAsync(big ? meta.anh['4096'] : meta.anh['2048']);
 tex.colorSpace = THREE.SRGBColorSpace;
 tex.anisotropy = renderer.capabilities.getMaxAnisotropy();
-const dat = new THREE.Mesh(geo, new THREE.MeshLambertMaterial({ map: tex }));
-scene.add(dat);
+// (mặt đất vẽ bằng 30 ô bên dưới, sau khi hạ lòng hồ — mỗi ô có ảnh nét riêng, tải khi phóng tới)
 // chân đế: bốn vách quanh mép cho khối đất nhìn ra "nổi", không lơ lửng
 {
   const day = -160, mat = new THREE.MeshLambertMaterial({ color: 0xd9c7a4, side: THREE.DoubleSide });   // vách đất cắt của sa bàn
@@ -103,6 +102,54 @@ for (let i = 0; i < pos.count; i++) {
   for (const h of HO) if (x >= h.bx[0] - 40 && x <= h.bx[1] + 40 && z >= h.bx[2] - 40 && z <= h.bx[3] + 40 && trongDaGiac(x, z, h.q)) { pos.setY(i, Math.min(pos.getY(i), h.muc - 3)); break; }
 }
 pos.needsUpdate = true; geo.computeVertexNormals();
+
+// ---- ô nét (anh Kha 08/12 "zoom vô còn chưa nét"): mặt đất chia 6 × 5 ô; xa dùng tấm toàn cảnh, gần tải ảnh ô ~0,9 m/điểm ----
+const O_NET = [];
+{
+  const nrm = geo.attributes.normal, MAXO = touch ? 8 : 16;
+  meta.o_net.ds.forEach((o) => {
+    const w = o.i1 - o.i0 + 1, h = o.j1 - o.j0 + 1, p = [], n = [], uv = [], idx = [];
+    for (let j = o.j0; j <= o.j1; j++) for (let i = o.i0; i <= o.i1; i++) {
+      const k = j * NX + i;
+      p.push(pos.getX(k), pos.getY(k), pos.getZ(k)); n.push(nrm.getX(k), nrm.getY(k), nrm.getZ(k));
+      uv.push((i - o.i0) / (o.i1 - o.i0), 1 - (j - o.j0) / (o.j1 - o.j0));
+    }
+    for (let j = 0; j < h - 1; j++) for (let i = 0; i < w - 1; i++) { const a = j * w + i, b = a + 1, c = a + w, d = c + 1; idx.push(a, c, b, b, c, d); }
+    const g = new THREE.BufferGeometry();
+    g.setAttribute('position', new THREE.Float32BufferAttribute(p, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(n, 3));
+    g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx); g.computeBoundingSphere();
+    const thap = tex.clone();
+    thap.repeat.set((o.i1 - o.i0) / (NX - 1), (o.j1 - o.j0) / (NY - 1)); thap.offset.set(o.i0 / (NX - 1), 1 - o.j1 / (NY - 1)); thap.needsUpdate = true;
+    const m = new THREE.Mesh(g, new THREE.MeshLambertMaterial({ map: thap }));
+    scene.add(m);
+    O_NET.push({ o, m, thap, net: null, dang: null });
+  });
+  O_NET.max = MAXO;
+}
+const khung = new THREE.Frustum(), mt = new THREE.Matrix4();
+// chọn ô cần ảnh nét: trong khung nhìn và gần máy quay; trả về các lần tải đang chờ (quay từng khung thì đợi tải xong mới vẽ)
+function capNhatO() {
+  camera.updateMatrixWorld(); mt.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse); khung.setFromProjectionMatrix(mt);
+  const xs = O_NET.map((t) => ({ t, d: camera.position.distanceTo(t.m.geometry.boundingSphere.center), thay: khung.intersectsSphere(t.m.geometry.boundingSphere) }));
+  const can = xs.filter((x) => x.thay && x.d < 4200).sort((a, b) => a.d - b.d).slice(0, O_NET.max).map((x) => x.t);
+  const cho = [];
+  O_NET.forEach((t) => {
+    if (can.includes(t)) {
+      if (!t.net && !t.dang) {
+        t.dang = new THREE.TextureLoader().loadAsync(t.o.tep).then((x) => {
+          x.colorSpace = THREE.SRGBColorSpace; x.anisotropy = renderer.capabilities.getMaxAnisotropy();
+          t.dang = null;
+          if (!t.bo) { t.net = x; t.m.material.map = x; t.m.material.needsUpdate = true; } else x.dispose();
+          t.bo = false;
+        }).catch(() => { t.dang = null; });
+      }
+      t.bo = false;
+      if (t.dang) cho.push(t.dang);
+    } else if (t.net) { t.m.material.map = t.thap; t.m.material.needsUpdate = true; t.net.dispose(); t.net = null; }
+    else if (t.dang) t.bo = true;
+  });
+  return cho;
+}
 const songTex = (() => {                          // bản đồ gợn sóng tự tạo (không tải ảnh ngoài)
   const N = 128, d = new Uint8Array(N * N * 4);
   for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) {
@@ -112,7 +159,7 @@ const songTex = (() => {                          // bản đồ gợn sóng t�
   }
   const t = new THREE.DataTexture(d, N, N); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(1 / 90, 1 / 90); t.needsUpdate = true; return t;
 })();
-const nuocMat = new THREE.MeshPhongMaterial({ color: 0x4f8fae, specular: 0xfff2d8, shininess: 120, normalMap: songTex, normalScale: new THREE.Vector2(0.18, 0.18), transparent: true, opacity: 0.95 });
+const nuocMat = new THREE.MeshPhongMaterial({ color: 0x4f8fae, specular: 0x5a5650, shininess: 60, normalMap: songTex, normalScale: new THREE.Vector2(0.18, 0.18), transparent: true, opacity: 0.95 });
 HO.forEach((h) => {
   const sh = new THREE.Shape(h.q.map(([x, z]) => new THREE.Vector2(x, -z)));
   const g = new THREE.ShapeGeometry(sh); g.rotateX(-Math.PI / 2); g.translate(0, h.muc, 0);
@@ -286,8 +333,10 @@ if (QUAY && BAY && BY[BAY]) {
 }
 window.__tong = kichBan ? kichBan.tong : 0;
 
+let demO = 0;
 function buoc(t) {
   songVaSuong(t);
+  if (!BUOC && ++demO % 15 === 0) capNhatO();          // khoảng 4 lần mỗi giây
   if (kichBan) kichBan.cb(t);
   if (bay) {
     const u = Math.min(1, (t - bay.t0) / bay.dur), k = ease(u);
@@ -304,8 +353,8 @@ function buoc(t) {
   veNhan();
   if (kichBan && t >= kichBan.tong) document.body.dataset.xong = '1';
 }
-window.__canh = { camera, controls, BY };            // để kiểm thử chụp gần
-window.__ve = (t) => { tAo = t; buoc(t); return new Promise((r) => requestAnimationFrame(() => r(true))); };
+window.__canh = { camera, controls, BY, capNhatO };            // để kiểm thử chụp gần
+window.__ve = async (t) => { tAo = t; buoc(t); const cho = capNhatO(); if (cho.length) { await Promise.all(cho); buoc(t); } return new Promise((r) => requestAnimationFrame(() => r(true))); };
 $('#goi').hidden = true;
 document.body.dataset.san = '1';
 controls.addEventListener('start', () => { if (!QUAY) bay = null; });   // khách tự vuốt thì thôi bay

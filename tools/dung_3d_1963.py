@@ -65,91 +65,110 @@ def main(dem_path):
             'nguon_ban_do': 'Bản đồ Đà Lạt 1:12.500, Army Map Service, loạt L909, ấn bản 1963 (NARA 74797741, phạm vi công cộng), vẽ lại thành nét; đường dò theo © OpenStreetMap contributors'}
 
     # ---------- mặt bản đồ 1963 ----------
-    W = 4096
-    H = int(round(W * cao_m / rong_m))
-    S = 2                                              # vẽ gấp đôi rồi thu nhỏ cho nét mịn
-    im = Image.new('RGB', (W * S, H * S), '#f4efe2')
-    d = ImageDraw.Draw(im, 'RGBA')
-    mpp = rong_m / (W * S)                             # mét mỗi điểm ảnh khi vẽ
+    # ve(): vẽ một vùng [kinh độ a→b, vĩ độ a→b] ra ảnh Wt × Ht (vẽ gấp đôi rồi thu nhỏ cho nét mịn).
+    # Dùng cho tấm toàn cảnh (2048 / 4096) và 30 ô nét (anh Kha 08/12 "zoom vô còn chưa nét").
+    def ve(la0, fa0, la1, fa1, Wt, Ht):
+        S = 2
+        im = Image.new('RGB', (Wt * S, Ht * S), '#f4efe2')
+        d = ImageDraw.Draw(im, 'RGBA')
+        mpp = (la1 - la0) * 111320 * kx / (Wt * S)
 
-    def P(lon, lat):
-        return ((lon - lon0) / (lon1 - lon0) * W * S, (lat1 - lat) / (lat1 - lat0) * H * S)
+        def P(lon, lat):
+            return ((lon - la0) / (la1 - la0) * Wt * S, (fa1 - lat) / (fa1 - fa0) * Ht * S)
 
-    def polys(lst, fill, outline=None, w=1):
-        for q in lst:
-            if len(q) >= 3:
-                d.polygon([P(*c) for c in q], fill=fill, outline=outline, width=w)
+        def polys(lst, fill, outline=None, w=1):
+            for q in lst:
+                if len(q) >= 3:
+                    d.polygon([P(*c) for c in q], fill=fill, outline=outline, width=w)
 
-    def line(pts, color, wm, dash=None):
-        q = [P(*c) for c in pts]
-        wp = max(1, int(round(wm / mpp)))
-        if not dash:
-            d.line(q, fill=color, width=wp, joint='curve')
-            return
-        on, off = dash[0] / mpp, dash[1] / mpp
-        for (xa, ya), (xb, yb) in zip(q, q[1:]):
-            dl = math.hypot(xb - xa, yb - ya)
-            s = 0
-            while s < dl:
-                e = min(dl, s + on)
-                d.line([(xa + (xb - xa) * s / dl, ya + (yb - ya) * s / dl), (xa + (xb - xa) * e / dl, ya + (yb - ya) * e / dl)], fill=color, width=wp)
-                s = e + off
+        def line(pts, color, wm, dash=None):
+            q = [P(*c) for c in pts]
+            wp = max(1, int(round(wm / mpp)))
+            if not dash:
+                d.line(q, fill=color, width=wp, joint='curve')
+                return
+            on, off = dash[0] / mpp, dash[1] / mpp
+            for (xa, ya), (xb, yb) in zip(q, q[1:]):
+                dl = math.hypot(xb - xa, yb - ya)
+                s = 0
+                while s < dl:
+                    e = min(dl, s + on)
+                    d.line([(xa + (xb - xa) * s / dl, ya + (yb - ya) * s / dl), (xa + (xb - xa) * e / dl, ya + (yb - ya) * e / dl)], fill=color, width=wp)
+                    s = e + off
 
-    polys(L.get('khu', []), '#e7d9bf')
-    polys(L.get('vuon', []), '#ece6c8')
-    polys(L.get('dam', []), '#dceae8')
-    polys(L.get('rung', []), '#cfe3b5')
-    polys(L.get('rung_ram', []), '#b9d69c')
-    for kv in L.get('khuon_vien', []):
-        q = [P(*c) for c in kv['pts']]
-        d.line(q + q[:1], fill=(156, 112, 70, 110), width=max(1, int(2 / mpp)))
-    for q in L.get('dong_muc', []):
-        d.line([P(*c) for c in q], fill=(185, 138, 82, 120), width=max(1, int(1.6 / mpp)))
-    polys(L.get('nuoc', []), '#a9d3e3', '#6fa9c0', max(1, int(2 / mpp)))
+        polys(L.get('khu', []), '#e7d9bf')
+        polys(L.get('vuon', []), '#ece6c8')
+        polys(L.get('dam', []), '#dceae8')
+        polys(L.get('rung', []), '#cfe3b5')
+        polys(L.get('rung_ram', []), '#b9d69c')
+        for kv in L.get('khuon_vien', []):
+            q = [P(*c) for c in kv['pts']]
+            d.line(q + q[:1], fill=(156, 112, 70, 110), width=max(1, int(2 / mpp)))
+        for q in L.get('dong_muc', []):
+            d.line([P(*c) for c in q], fill=(185, 138, 82, 120), width=max(1, int(1.6 / mpp)))
+        polys(L.get('nuoc', []), '#a9d3e3', '#6fa9c0', max(1, int(2 / mpp)))
 
-    KX, KY = 111320 * math.cos(math.radians(11.94)), 110574
+        KX, KY = 111320 * math.cos(math.radians(11.94)), 110574
 
-    def nha(lst, color):
-        for f in lst:
-            x, y = f[0], f[1]
-            q = [P(lon0 + x / 1e5, lat0 + y / 1e5)]
-            for i in range(2, len(f) - 1, 2):
-                x += f[i]; y += f[i + 1]
-                q.append(P(lon0 + x / 1e5, lat0 + y / 1e5))
-            if len(q) >= 3:
+        def nha(lst, color):
+            for f in lst:
+                x, y = f[0], f[1]
+                q = [P(lon0 + x / 1e5, lat0 + y / 1e5)]
+                for i in range(2, len(f) - 1, 2):
+                    x += f[i]; y += f[i + 1]
+                    q.append(P(lon0 + x / 1e5, lat0 + y / 1e5))
+                if len(q) >= 3:
+                    d.polygon(q, fill=color)
+
+        def hcn(lst, color):
+            for r in lst:
+                cx, cy = lon0 + r[0] / 1e6, lat0 + r[1] / 1e6
+                w, hh, gg = r[2] / 20, r[3] / 20, math.radians(r[4] / 10)
+                ux, uy = math.cos(gg), math.sin(gg)
+                q = []
+                for ex0, ny0 in ((-w, -hh), (w, -hh), (w, hh), (-w, hh)):
+                    ex, ny = ex0 * ux - ny0 * uy, ex0 * uy + ny0 * ux
+                    q.append(P(cx + ex / KX, cy + ny / KY))
                 d.polygon(q, fill=color)
 
-    def hcn(lst, color):
-        for r in lst:
-            cx, cy = lon0 + r[0] / 1e6, lat0 + r[1] / 1e6
-            w, hh, gg = r[2] / 20, r[3] / 20, math.radians(r[4] / 10)
-            ux, uy = math.cos(gg), math.sin(gg)
-            q = []
-            for ex0, ny0 in ((-w, -hh), (w, -hh), (w, hh), (-w, hh)):
-                ex, ny = ex0 * ux - ny0 * uy, ex0 * uy + ny0 * ux
-                q.append(P(cx + ex / KX, cy + ny / KY))
-            d.polygon(q, fill=color)
+        nha(L.get('nha', []), '#9b7a58'); hcn(L.get('nha_hcn', []), '#9b7a58')
+        nha(L.get('nha_go', []), '#c4ae8e'); hcn(L.get('nha_go_hcn', []), '#c4ae8e')
 
-    nha(L.get('nha', []), '#9b7a58'); hcn(L.get('nha_hcn', []), '#9b7a58')
-    nha(L.get('nha_go', []), '#c4ae8e'); hcn(L.get('nha_go_hcn', []), '#c4ae8e')
+        for r in L.get('duong_mat', []):
+            line(r['pts'], (156, 112, 70, 170), 3, (10, 7))
+        for r in L.get('duong_mon', []):
+            line(r['pts'], (156, 112, 70, 150), 2, (6, 6))
+        # đường: bề rộng thật (m) theo loại — viền rồi lòng
+        vien = {1: ('#b89b74', 16), 2: ('#b89b74', 13), 3: ('#c8b79b', 10), 4: ('#c8b79b', 7)}
+        long_ = {1: ('#f0c975', 11), 2: ('#f8e4b4', 9), 3: ('#fffdf7', 6.5), 4: ('#f3ead6', 4)}
+        roads = sorted(L['duong'], key=lambda r: -r['loai'])
+        for r in roads:
+            c, wm = vien.get(r['loai'], vien[4]); line(r['pts'], c, wm)
+        for r in roads:
+            c, wm = long_.get(r['loai'], long_[4]); line(r['pts'], c, wm)
+        return im.resize((Wt, Ht), Image.LANCZOS)
 
-    for r in L.get('duong_mat', []):
-        line(r['pts'], (156, 112, 70, 170), 3, (10, 7))
-    for r in L.get('duong_mon', []):
-        line(r['pts'], (156, 112, 70, 150), 2, (6, 6))
-    # đường: bề rộng thật (m) theo loại — viền rồi lòng
-    vien = {1: ('#b89b74', 16), 2: ('#b89b74', 13), 3: ('#c8b79b', 10), 4: ('#c8b79b', 7)}
-    long_ = {1: ('#f0c975', 11), 2: ('#f8e4b4', 9), 3: ('#fffdf7', 6.5), 4: ('#f3ead6', 4)}
-    roads = sorted(L['duong'], key=lambda r: -r['loai'])
-    for r in roads:
-        c, wm = vien.get(r['loai'], vien[4]); line(r['pts'], c, wm)
-    for r in roads:
-        c, wm = long_.get(r['loai'], long_[4]); line(r['pts'], c, wm)
-
-    big = im.resize((W, H), Image.LANCZOS)
+    W = 4096
+    H = int(round(W * cao_m / rong_m))
+    big = ve(lon0, lat0, lon1, lat1, W, H)
     big.save(os.path.join(OUT, 'map_1963_4096.webp'), 'WEBP', quality=80)
     big.resize((2048, int(round(2048 * H / W))), Image.LANCZOS).save(os.path.join(OUT, 'map_1963_2048.webp'), 'WEBP', quality=82)
     meta['anh'] = {'2048': 'map_1963_2048.webp', '4096': 'map_1963_4096.webp', 'W': W, 'H': H}
+    # 30 ô nét: lưới 6 × 5 theo đúng ranh lưới độ cao (ô cạnh nhau chung mép), mỗi ô ~1400 × 1280 m, ~0,9 m mỗi điểm ảnh
+    OC, OR, TW = 6, 5, 1536
+    os.makedirs(os.path.join(OUT, 'o'), exist_ok=True)
+    o_ds = []
+    for r in range(OR):
+        for c in range(OC):
+            i0, i1 = round(c * (nx - 1) / OC), round((c + 1) * (nx - 1) / OC)
+            j0, j1 = round(r * (ny - 1) / OR), round((r + 1) * (ny - 1) / OR)
+            la0, la1 = lon0 + i0 / (nx - 1) * (lon1 - lon0), lon0 + i1 / (nx - 1) * (lon1 - lon0)
+            fa1, fa0 = lat1 - j0 / (ny - 1) * (lat1 - lat0), lat1 - j1 / (ny - 1) * (lat1 - lat0)
+            th = int(round(TW * ((fa1 - fa0) * 110574) / ((la1 - la0) * 111320 * kx)))
+            ten = 'o/o_%d_%d.webp' % (r, c)
+            ve(la0, fa0, la1, fa1, TW, th).save(os.path.join(OUT, ten), 'WEBP', quality=80)
+            o_ds.append({'tep': ten, 'i0': i0, 'i1': i1, 'j0': j0, 'j1': j1})
+    meta['o_net'] = {'cot': OC, 'hang': OR, 'rong_px': TW, 'ds': o_ds, 'cach_dung': 'ô (i0..i1, j0..j1) theo chỉ số lưới độ cao; hàng 0 = phía Bắc'}
     json.dump(meta, open(os.path.join(OUT, 'meta_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
     # ---------- vị trí nhà (để cây tránh) ----------

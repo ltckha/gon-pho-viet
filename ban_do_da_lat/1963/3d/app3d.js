@@ -348,6 +348,7 @@ const doChu = document.createElement('canvas').getContext('2d');
 doChu.font = "italic 700 12px Georgia, 'DejaVu Serif', serif";
 DUONG.forEach((d) => { d.rong = doChu.measureText(d.ten).width + 4; });
 const poolD = [];
+let DEM = {};                                              // đếm lý do bỏ chữ (để kiểm thử)
 const QUA = 36;                                            // số điểm mỗi phía tâm được chiếu (~900 m) — phóng vừa thì chữ cần đoạn đường dài
 function veTenDuong(w, h, boxes, sv, len) {
   let k = 0;
@@ -369,7 +370,7 @@ function veTenDuong(w, h, boxes, sv, len) {
       ung.push({ d, di, ti, x, y, uu: Math.hypot(x - cx, y - cy) - di * 0.4 });
     }));
     ung.sort((a, b) => a.uu - b.uu);
-    const daDat = [];
+    const daDat = []; DEM = { ung: ung.length, hong: 0, ngan: 0, cong: 0, ra: 0, de: 0 }; window.__dem = DEM;
     for (const u of ung) {
       if (k >= MAXD) break;
       if (daDat.some((q) => q.di === u.di && Math.hypot(q.x - u.x, q.y - u.y) < Math.max(w, h) * 0.45)) continue;
@@ -381,7 +382,7 @@ function veTenDuong(w, h, boxes, sv, len) {
         if (sv.z > 1) { hong = true; break; }
         P.push([(sv.x + 1) / 2 * w, (1 - sv.y) / 2 * h]);
       }
-      if (hong || P.length < 2) continue;
+      if (hong || P.length < 2) { DEM.hong++; continue; }
       // độ dài dồn trên màn hình, vị trí tâm
       const S = [0];
       for (let i = 1; i < P.length; i++) S.push(S[i - 1] + Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1]));
@@ -389,20 +390,31 @@ function veTenDuong(w, h, boxes, sv, len) {
       let a = sc - can / 2, b = sc + can / 2;
       if (a < 0) { b -= a; a = 0; }
       if (b > S[S.length - 1]) { a -= b - S[S.length - 1]; b = S[S.length - 1]; }
-      if (a < 0) continue;                                  // đoạn đường trên màn hình ngắn hơn chữ
+      if (a < 0) { DEM.ngan++; continue; }                  // đoạn đường trên màn hình ngắn hơn chữ
       const diem = (s) => { let i = 1; while (i < S.length - 1 && S[i] < s) i++; const t = (s - S[i - 1]) / ((S[i] - S[i - 1]) || 1); return [P[i - 1][0] + (P[i][0] - P[i - 1][0]) * t, P[i - 1][1] + (P[i][1] - P[i - 1][1]) * t]; };
-      const Q = [diem(a)];
-      for (let i = 0; i < P.length; i++) if (S[i] > a && S[i] < b) Q.push(P[i]);
-      Q.push(diem(b));
-      // bỏ đoạn cong gắt: mỗi chỗ gãy < 40°, tổng < 75°
-      let tong = 0, gat = false;
-      for (let i = 1; i < Q.length - 1; i++) {
-        const g1 = Math.atan2(Q[i][1] - Q[i - 1][1], Q[i][0] - Q[i - 1][0]), g2 = Math.atan2(Q[i + 1][1] - Q[i][1], Q[i + 1][0] - Q[i][0]);
-        let dg = Math.abs(g2 - g1); if (dg > Math.PI) dg = 2 * Math.PI - dg;
-        if (Math.hypot(Q[i + 1][0] - Q[i][0], Q[i + 1][1] - Q[i][1]) < 2) continue;
-        if (dg > 0.7) gat = true; tong += dg;
+      // lấy điểm cách đều ~12 điểm ảnh rồi làm mượt (Chaikin 2 lần): bỏ những chỗ lượn nhỏ của nét đường dò lại
+      let Q = [];
+      const nQ = Math.max(2, Math.round((b - a) / 12));
+      for (let i = 0; i <= nQ; i++) Q.push(diem(a + (b - a) * i / nQ));
+      for (let lan = 0; lan < 2; lan++) {
+        const R = [Q[0]];
+        for (let i = 0; i < Q.length - 1; i++) {
+          R.push([Q[i][0] * 0.75 + Q[i + 1][0] * 0.25, Q[i][1] * 0.75 + Q[i + 1][1] * 0.25]);
+          R.push([Q[i][0] * 0.25 + Q[i + 1][0] * 0.75, Q[i][1] * 0.25 + Q[i + 1][1] * 0.75]);
+        }
+        R.push(Q[Q.length - 1]); Q = R;
       }
-      if (gat || tong > 1.3) continue;
+      // bỏ đoạn cong gắt: đo hướng mỗi ~24 điểm ảnh, chỗ đổi hướng < 45°, tổng < 100°
+      let tong = 0, gat = false;
+      const M = [Q[0]];
+      for (const q of Q) if (Math.hypot(q[0] - M[M.length - 1][0], q[1] - M[M.length - 1][1]) >= 24) M.push(q);
+      if (M.length > 1 && M[M.length - 1] !== Q[Q.length - 1]) M[M.length - 1] = Q[Q.length - 1];
+      for (let i = 1; i < M.length - 1; i++) {
+        const g1 = Math.atan2(M[i][1] - M[i - 1][1], M[i][0] - M[i - 1][0]), g2 = Math.atan2(M[i + 1][1] - M[i][1], M[i + 1][0] - M[i][0]);
+        let dg = Math.abs(g2 - g1); if (dg > Math.PI) dg = 2 * Math.PI - dg;
+        if (dg > 0.79) gat = true; tong += dg;
+      }
+      if (gat || tong > 1.75) { DEM.cong++; continue; }
       if (Q[Q.length - 1][0] < Q[0][0]) Q.reverse();       // chữ luôn đọc từ trái sang phải
       // hộp nhỏ dọc theo chữ (mỗi ~10 điểm ảnh một hộp) — chữ chạy chéo không chiếm cả hình chữ nhật lớn
       const hop = [];
@@ -415,8 +427,8 @@ function veTenDuong(w, h, boxes, sv, len) {
           hop.push([x - 7, y - 8, x + 7, y + 8]);
         }
       }
-      if (ra) continue;                                     // chữ thò ra ngoài màn hình
-      if (hop.some((p_) => boxes.some((bb) => p_[0] < bb[2] && p_[2] > bb[0] && p_[1] < bb[3] && p_[3] > bb[1]))) continue;
+      if (ra) { DEM.ra++; continue; }                       // chữ thò ra ngoài màn hình
+      if (hop.some((p_) => boxes.some((bb) => p_[0] < bb[2] && p_[2] > bb[0] && p_[1] < bb[3] && p_[3] > bb[1]))) { DEM.de++; continue; }
       hop.forEach((p_) => boxes.push(p_)); daDat.push(u);
       let e = poolD[k];
       if (!e) {

@@ -136,7 +136,7 @@ function capNhatO() {
   O_NET.forEach((t) => {
     if (can.includes(t)) {
       if (!t.net && !t.dang) {
-        t.dang = new THREE.TextureLoader().loadAsync(t.o.tep).then((x) => {
+        t.dang = new THREE.TextureLoader().loadAsync(!touch && t.o.tep2 ? t.o.tep2 : t.o.tep).then((x) => {   // máy tính: ô nét gấp đôi
           x.colorSpace = THREE.SRGBColorSpace; x.anisotropy = renderer.capabilities.getMaxAnisotropy();
           t.dang = null;
           if (!t.bo) { t.net = x; t.m.material.map = x; t.m.material.needsUpdate = true; } else x.dispose();
@@ -170,23 +170,54 @@ HO.forEach((h) => {
 {
   const A = new Int16Array(await fetch(meta.cay.tep).then((r) => r.arrayBuffer()));
   const tong = A.length / 3, so = touch ? Math.min(tong, 26000) : tong;   // điện thoại vẽ ít cây hơn cho mượt (danh sách đã xáo nên vẫn đều)
-  // thông ba lá Đà Lạt (anh Kha 08/12 "cây thật hơn"): thân nâu đỏ cao mảnh, tán dồn lên nửa trên, ba tầng so le,
-  // tầng dưới tối, ngọn sáng hơn cho có khối; ~44 mặt mỗi cây (điện thoại vẫn nhẹ)
+  // thông ba lá Đà Lạt (anh Kha 08/12 "cây thật hơn", "thử hết"): thân nâu đỏ cao mảnh (khối riêng để giữ màu nâu),
+  // tán dồn lên nửa trên, ba tầng so le, phủ vân lá kim tự vẽ; mép dưới mỗi tầng răng cưa như chùm lá thật
   const than = new THREE.CylinderGeometry(0.035, 0.06, 0.62, 4, 1, true); than.translate(0, 0.31, 0);
-  const tan1 = new THREE.ConeGeometry(0.36, 0.34, 6, 1, true); tan1.translate(0, 0.6, 0);
-  const tan2 = new THREE.ConeGeometry(0.29, 0.32, 6, 1, true); tan2.rotateY(0.5); tan2.translate(0.02, 0.78, 0);
-  const tan3 = new THREE.ConeGeometry(0.17, 0.3, 6, 1, true); tan3.rotateY(1.1); tan3.translate(-0.01, 0.95, 0);
-  const g = gop([[than, [0.5, 0.31, 0.21]], [tan1, [0.82, 0.84, 0.82]], [tan2, [1, 1, 0.98]], [tan3, [1.16, 1.15, 1.08]]]);
-  const m = new THREE.InstancedMesh(g, new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide }), so);
-  const xanh = [new THREE.Color(0x2e4d2c), new THREE.Color(0x36583a), new THREE.Color(0x3f5f35), new THREE.Color(0x29462e), new THREE.Color(0x45683d)];
+  const tan1 = new THREE.ConeGeometry(0.36, 0.34, 7, 1, true); tan1.translate(0, 0.6, 0);
+  const tan2 = new THREE.ConeGeometry(0.29, 0.32, 7, 1, true); tan2.rotateY(0.5); tan2.translate(0.02, 0.78, 0);
+  const tan3 = new THREE.ConeGeometry(0.17, 0.3, 7, 1, true); tan3.rotateY(1.1); tan3.translate(-0.01, 0.95, 0);
+  const gopUV = (phan) => {                          // như gop() nhưng giữ cả toạ độ ảnh (uv) cho vân lá
+    const p = [], n = [], c = [], uv = [];
+    phan.forEach(([g, col]) => {
+      g = g.index ? g.toNonIndexed() : g; g.computeVertexNormals();
+      p.push(...g.attributes.position.array); n.push(...g.attributes.normal.array); uv.push(...g.attributes.uv.array);
+      for (let i = 0; i < g.attributes.position.count; i++) c.push(col[0], col[1], col[2]);
+    });
+    const out = new THREE.BufferGeometry();
+    out.setAttribute('position', new THREE.Float32BufferAttribute(p, 3)); out.setAttribute('normal', new THREE.Float32BufferAttribute(n, 3));
+    out.setAttribute('color', new THREE.Float32BufferAttribute(c, 3)); out.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2));
+    return out;
+  };
+  const gTan = gopUV([[tan1, [0.82, 0.84, 0.82]], [tan2, [1, 1, 0.98]], [tan3, [1.16, 1.15, 1.08]]]);
+  // vân lá kim: nét ngắn xiên sáng tối trên nền xanh, đáy ảnh (mép dưới tầng tán) cắt răng cưa trong suốt
+  const lv = document.createElement('canvas'); lv.width = lv.height = 128;
+  const lc = lv.getContext('2d');
+  lc.fillStyle = '#7f8f78'; lc.fillRect(0, 0, 128, 112);
+  let hn = 7;
+  const r_ = () => { hn = (hn * 16807) % 2147483647; return hn / 2147483647; };
+  for (let k = 0; k < 900; k++) {
+    const x = r_() * 128, y = r_() * 112, d = 5 + r_() * 7, g = 1.2 + r_() * 0.7;
+    lc.strokeStyle = r_() < 0.5 ? 'rgba(40,55,35,0.55)' : 'rgba(190,205,170,0.45)'; lc.lineWidth = 1;
+    lc.beginPath(); lc.moveTo(x, y); lc.lineTo(x + Math.cos(g) * d * (r_() < 0.5 ? 1 : -1), y + Math.sin(g) * d); lc.stroke();
+  }
+  lc.fillStyle = '#7f8f78';
+  lc.beginPath(); lc.moveTo(0, 112);
+  for (let x = 0; x <= 128; x += 8) { lc.lineTo(x + 4, 112 + 8 + r_() * 8); lc.lineTo(x + 8, 112); }
+  lc.closePath(); lc.fill();
+  const laKim = new THREE.CanvasTexture(lv); laKim.colorSpace = THREE.SRGBColorSpace; laKim.wrapS = THREE.RepeatWrapping; laKim.repeat.set(3, 1);
+  const m = new THREE.InstancedMesh(gTan, new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide, map: laKim, alphaTest: 0.45 }), so);
+  const mThan = new THREE.InstancedMesh(gop([[than, [1, 1, 1]]]), new THREE.MeshLambertMaterial({ vertexColors: true }), so);
+  const xanh = [new THREE.Color(0x3d6a3a), new THREE.Color(0x47753f), new THREE.Color(0x527c45), new THREE.Color(0x386036), new THREE.Color(0x5a8549)];
+  const nau = [new THREE.Color(0x6b4429), new THREE.Color(0x7a4e2e), new THREE.Color(0x5d3a24)];
   for (let i = 0; i < so; i++) {
     const x = A[i * 3], z = A[i * 3 + 1], s = A[i * 3 + 2] / 100;
     tamThoi.position.set(x, yXZ(x, z) - 1, z); tamThoi.rotation.set((ngau() - 0.5) * 0.08, ngau() * 6.28, (ngau() - 0.5) * 0.08);   // nghiêng nhẹ cho khỏi đều tăm tắp
     tamThoi.scale.set(11 * s, 22 * s * EX * 0.85, 11 * s); tamThoi.updateMatrix();
-    m.setMatrixAt(i, tamThoi.matrix);
+    m.setMatrixAt(i, tamThoi.matrix); mThan.setMatrixAt(i, tamThoi.matrix);
     m.setColorAt(i, mau.copy(xanh[i % 5]).multiplyScalar(0.82 + ngau() * 0.32));
+    mThan.setColorAt(i, mau.copy(nau[i % 3]));
   }
-  scene.add(m);
+  scene.add(m); scene.add(mThan);
   // bóng mờ dưới gốc mỗi cây (anh Kha 08/12 "cây đẹp hơn"): vệt tròn tối, lệch nhẹ về Đông Nam theo nắng
   const cv = document.createElement('canvas'); cv.width = cv.height = 64;
   const gc = cv.getContext('2d'), gr = gc.createRadialGradient(32, 32, 2, 32, 32, 31);

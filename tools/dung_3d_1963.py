@@ -267,13 +267,15 @@ def main(dem_path):
         # vân mặt đất / mặt đường: nhiễu thấp tần (mảng loang) + hạt mịn, cố định theo toạ độ để ô cạnh nhau khớp nhau
         a = np.asarray(im).astype(np.float32)
         H_, W_ = a.shape[:2]
-        gx = np.linspace(la0, la1, W_, dtype=np.float64) * 111320 * kx
-        gy = np.linspace(fa1, fa0, H_, dtype=np.float64) * 110574
-        X, Y = np.meshgrid(gx, gy)
-        loang = (np.sin(X / 37.0 + np.sin(Y / 53.0) * 2.1) + np.sin(Y / 41.0 + np.sin(X / 61.0) * 1.7) + 0.6 * np.sin((X + Y) / 23.0)) / 2.6
-        hat = (np.sin(X * 1.913 + Y * 0.771) * np.sin(X * 0.617 - Y * 2.239))
-        k = 1.0 + 0.07 * loang + (0.035 * hat if mpp < 1.5 else 0)
-        a = np.clip(a * k[..., None], 0, 255).astype(np.uint8)
+        # toạ độ mét tính từ góc khung lớn (số nhỏ → float32 đủ chính xác, đỡ tốn bộ nhớ khi ô 3072 điểm)
+        X = ((np.linspace(la0, la1, W_) - lon0) * 111320 * kx).astype(np.float32)[None, :]
+        Y = ((np.linspace(fa1, fa0, H_) - lat0) * 110574).astype(np.float32)[:, None]
+        k = (np.sin(X / 37.0 + np.sin(Y / 53.0) * 2.1) + np.sin(Y / 41.0 + np.sin(X / 61.0) * 1.7) + 0.6 * np.sin((X + Y) / 23.0)) * (0.07 / 2.6) + 1.0
+        if mpp < 1.5:
+            k += 0.035 * np.sin(X * 1.913 + Y * 0.771) * np.sin(X * 0.617 - Y * 2.239)
+        a *= k[..., None]
+        np.clip(a, 0, 255, out=a)
+        a = a.astype(np.uint8)
         return Image.fromarray(a).resize((Wt, Ht), Image.LANCZOS)
 
     W = 4096
@@ -284,7 +286,7 @@ def main(dem_path):
     meta['anh'] = {'2048': 'map_1963_2048.webp', '4096': 'map_1963_4096.webp', 'W': W, 'H': H}
     # 30 ô nét: lưới 6 × 5 theo đúng ranh lưới độ cao (ô cạnh nhau chung mép), mỗi ô ~1400 × 1280 m, ~0,9 m mỗi điểm ảnh
     OC, OR, TW = 6, 5, 1536
-    os.makedirs(os.path.join(OUT, 'o'), exist_ok=True)
+    os.makedirs(os.path.join(OUT, 'o'), exist_ok=True); os.makedirs(os.path.join(OUT, 'o2'), exist_ok=True)
     o_ds = []
     for r in range(OR):
         for c in range(OC):
@@ -295,7 +297,10 @@ def main(dem_path):
             th = int(round(TW * ((fa1 - fa0) * 110574) / ((la1 - la0) * 111320 * kx)))
             ten = 'o/o_%d_%d.webp' % (r, c)
             ve(la0, fa0, la1, fa1, TW, th).save(os.path.join(OUT, ten), 'WEBP', quality=80)
-            o_ds.append({'tep': ten, 'i0': i0, 'i1': i1, 'j0': j0, 'j1': j1})
+            # bản nét gấp đôi (~0,45 m/điểm) chỉ cho máy tính — điện thoại tốn bộ nhớ gấp 4 dễ treo (anh Kha 08/12 "thử hết")
+            ten2 = 'o2/o_%d_%d.webp' % (r, c)
+            ve(la0, fa0, la1, fa1, TW * 2, th * 2).save(os.path.join(OUT, ten2), 'WEBP', quality=78)
+            o_ds.append({'tep': ten, 'tep2': ten2, 'i0': i0, 'i1': i1, 'j0': j0, 'j1': j1})
     meta['o_net'] = {'cot': OC, 'hang': OR, 'rong_px': TW, 'ds': o_ds, 'cach_dung': 'ô (i0..i1, j0..j1) theo chỉ số lưới độ cao; hàng 0 = phía Bắc'}
     json.dump(meta, open(os.path.join(OUT, 'meta_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 

@@ -28,6 +28,8 @@ HINH = {
     2: 'khach_san_du_parc_1963', 24: 'dinh_1_1963', 25: 'dinh_2_1963', 37: 'toa_hanh_chanh_1963', 20: 'nha_dia_du_1963', 56: 'chua_linh_quang_1963', 67: 'chua_linh_phong_1963', 69: 'nha_tho_tin_lanh_1963', 70: 'tu_vien_cuu_the_1963', 71: 'domaine_de_marie_1963', 78: 'lang_nguyen_huu_hao_1963', 80: 'truong_bui_thi_xuan_1963', 81: 'dai_hoc_da_lat_1963', 87: 'vien_pasteur_1963',
     # Spark đợt 71 (lời tả, docs/spark/dot71_moc_1963_theo_loi_ta.md) và đợt 72 (ảnh tự do, docs/spark/dot72_moc_1963_bo_sung.md)
     18: 'dinh_thi_truong_1963', 39: 'lo_nguyen_tu_1963', 86: 'couvent_des_oiseaux_1963', 101: 'truong_tran_hung_dao_1963', 23: 'buu_dien_1963', 42: 'biet_thu_lemoine_1963', 45: 'nha_nguyen_bien_duc_1963', 63: 'dinh_da_lat_1963', 79: 'truong_adran_1963', 73: 'tu_vien_saint_paul_1963', 52: 'san_cu_1963',
+    # Spark đợt 73 (docs/spark/dot73_moc_1963_canh.md)
+    49: 'nha_tho_thanh_tam_1963', 54: 'thu_vien_1963', 41: 'benh_vien_1963', 103: 'petit_lycee_1963', 75: 'cau_lac_bo_xec_1963',
 }
 # không cắm hình: Lãnh địa Đức Bà (72) sát nhà thờ Domaine de Marie (71), hai hình nhà thờ hồng trông như lặp (anh Kha 08/12 "bỏ 72")
 BO_HINH = {72}

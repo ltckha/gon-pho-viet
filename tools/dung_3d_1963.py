@@ -419,6 +419,13 @@ def main(dem_path):
                    'nguon': (ck.get('nguon') or [])[:6], 'anh': anh, 'vi_tri': n['vi_tri']})
     json.dump({'nguon': 'ban_do_da_lat/chuyen_xua/stories_old_photos.json', 'noi': ra},
               open(os.path.join(OUT, 'places_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    # hình mốc cho CẢNH (thác, hồ, thung lũng — không phải công trình đánh số): cắm đúng chỗ ghim của nơi đó (Spark đợt 73)
+    MOC_CANH = {'thac_cam_ly': 'thac_cam_ly_1963', 'ho_than_tho': 'ho_than_tho_1963', 'thung_lung_tinh_yeu': 'thung_lung_tinh_yeu_1963'}
+    for r in ra:
+        h = MOC_CANH.get(r['id'])
+        if h and os.path.exists(os.path.join(ROOT, 'ban_do_da_lat/1963/tranh_ai/icon_%s.webp' % h)):
+            meta['moc'].append({'so': None, 'id': r['id'], 'ten': r['ten'], 'lon': r['lon'], 'lat': r['lat'], 'hinh': '../tranh_ai/icon_%s.webp' % h})
+    json.dump(meta, open(os.path.join(OUT, 'meta_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('lưới %dx%d, cao %.0f–%.0f m · ảnh %dx%d · %d nơi có ghim đúng chỗ 1963 (%d chuyện không có vị trí 1963, không ghim) · %d cây · %d hồ' % (nx, ny, g.min(), g.max(), W, H, len(ra), bo_ghim, meta['cay']['so'], len(meta['nuoc'])))
 
 

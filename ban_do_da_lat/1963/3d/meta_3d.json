@@ -8562,7 +8562,7 @@
    "ten": "Dân Y Viện",
    "lon": 108.43048,
    "lat": 11.94607,
-   "hinh": "../../../assets/vn/moc_benh_vien.webp"
+   "hinh": "../tranh_ai/icon_benh_vien_1963.webp"
   },
   {
    "so": 42,
@@ -8586,6 +8586,13 @@
    "hinh": "../tranh_ai/icon_nha_nguyen_bien_duc_1963.webp"
   },
   {
+   "so": 49,
+   "ten": "Nhà Thờ",
+   "lon": 108.43057,
+   "lat": 11.93704,
+   "hinh": "../tranh_ai/icon_nha_tho_thanh_tam_1963.webp"
+  },
+  {
    "so": 52,
    "ten": "Sân Cù",
    "lon": 108.44523,
@@ -8598,6 +8605,13 @@
    "lon": 108.43601,
    "lat": 11.94341,
    "hinh": "../tranh_ai/icon_rap_hoa_binh_1963.webp"
+  },
+  {
+   "so": 54,
+   "ten": "Thư Viện",
+   "lon": 108.43515,
+   "lat": 11.93708,
+   "hinh": "../tranh_ai/icon_thu_vien_1963.webp"
   },
   {
    "so": 56,
@@ -8663,6 +8677,13 @@
    "hinh": "../tranh_ai/icon_tu_vien_saint_paul_1963.webp"
   },
   {
+   "so": 75,
+   "ten": "Câu Lạc Bộ Thể Thao",
+   "lon": 108.44248,
+   "lat": 11.93895,
+   "hinh": "../tranh_ai/icon_cau_lac_bo_xec_1963.webp"
+  },
+  {
    "so": 76,
    "ten": "Sân Vận Động",
    "lon": 108.44523,
@@ -8726,6 +8747,13 @@
    "hinh": "../tranh_ai/icon_lycee_yersin_1963.webp"
   },
   {
+   "so": 103,
+   "ten": "Trường Tiểu Học Yersin",
+   "lon": 108.4278,
+   "lat": 11.93882,
+   "hinh": "../tranh_ai/icon_petit_lycee_1963.webp"
+  },
+  {
    "so": 104,
    "ten": "Sân Bay Cam Ly",
    "lon": 108.41025,
@@ -8738,6 +8766,30 @@
    "lon": 108.4562,
    "lat": 11.94269,
    "hinh": "../tranh_ai/icon_ga_da_lat_1963.webp"
+  },
+  {
+   "so": null,
+   "id": "thac_cam_ly",
+   "ten": "Thác Cam Ly",
+   "lon": 108.4204763,
+   "lat": 11.9418516,
+   "hinh": "../tranh_ai/icon_thac_cam_ly_1963.webp"
+  },
+  {
+   "so": null,
+   "id": "ho_than_tho",
+   "ten": "Hồ Than Thở",
+   "lon": 108.479,
+   "lat": 11.95763,
+   "hinh": "../tranh_ai/icon_ho_than_tho_1963.webp"
+  },
+  {
+   "so": null,
+   "id": "thung_lung_tinh_yeu",
+   "ten": "Thung lũng Tình Yêu",
+   "lon": 108.4499229,
+   "lat": 11.9781853,
+   "hinh": "../tranh_ai/icon_thung_lung_tinh_yeu_1963.webp"
   }
  ],
  "nuoc": [

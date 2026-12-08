@@ -341,7 +341,7 @@ function veNhan() {
     hopMoc.set(sp, b); boxes.push(b);
   });
   uu.sort((a, b) => (b === chon) - (a === chon) || (!b.ct) - (!a.ct) || (b.anh.length > 0) - (a.anh.length > 0) || a.d - b.d);
-  const MAX = QUAY ? 1 : w < 600 ? 7 : 18;
+  const MAX = QUAY ? 1 : diDao ? 3 : w < 600 ? 7 : 18;          // đang đi dạo: bớt chữ cho thoáng
   let k = 0;
   for (const n of uu) {
     if (k >= MAX) break;
@@ -379,7 +379,7 @@ const QUA = 36;                                            // số điểm mỗi
 function veTenDuong(w, h, boxes, sv, len) {
   let k = 0;
   if (!QUAY) {
-    const MAXD = w < 600 ? 10 : 24, cx = w / 2, cy = h / 2, ung = [];
+    const MAXD = diDao ? 4 : w < 600 ? 10 : 24, cx = w / 2, cy = h / 2, ung = [];
     DUONG.forEach((d, di) => d.tam.forEach((ti) => {
       sv.copy(d.v[ti]).project(camera);
       if (sv.z > 1) return;
@@ -543,7 +543,7 @@ function buoc(t) {
     controls.target.lerpVectors(bay.q0, bay.q1, k);
     camera.lookAt(controls.target);
     if (u >= 1) bay = null;
-  } else if (!kichBan) controls.update();
+  } else if (!kichBan && !(diDao && diDao.n)) controls.update();
   else camera.lookAt(controls.target);
   // giữ tâm nhìn trong khung bản đồ
   controls.target.x = Math.max(-RONG / 2, Math.min(RONG / 2, controls.target.x));
@@ -558,19 +558,40 @@ $('#goi').hidden = true;
 document.body.dataset.san = '1';
 controls.addEventListener('start', () => { if (!QUAY) { bay = null; dungDiDao(); } });   // khách tự vuốt thì thôi bay, thôi đi dạo
 
-// ---------- đi dạo tự động (anh Kha 08/12 "làm 1"): bay lần lượt qua các nơi quen, mỗi nơi mở thẻ chuyện ----------
+// ---------- đi dạo tự động (anh Kha 08/12 "làm 1"; "bảng chữ bung ra không thú vị") ----------
+// Như xem phim ngắn: bay tới từng nơi, máy quay lượn chậm quanh nơi đó, dưới màn hình chỉ có dải phụ đề nhỏ
+// (tên + một câu + ảnh xưa nhỏ). Muốn đọc thì bấm "Đọc chuyện" — lúc đó mới mở thẻ và tạm dừng đi dạo.
 const DI_DAO = ['cho_da_lat', 'nha_tho_chinh_toa_da_lat', 'ho_xuan_huong', 'khach_san_dalat_palace', 'ga_da_lat', 'dinh_iii', 'truong_cao_dang_da_lat', 'thac_cam_ly'].filter((id) => BY[id]);
-let diDao = null;                                    // { i, tiep }
-function dungDiDao() { if (!diDao) return; diDao = null; $('#didao').textContent = '▶ Đi dạo'; }
+const BAY_S = 4, DUNG_S = 5, LUON = 0.09;              // bay 4 giây, dừng 5 giây, lượn 0,09 rad mỗi giây
+let diDao = null;                                    // { i, tiep, n, t1 }
+const motCau = (x) => { const m = String(x || '').match(/^[^.!?]+[.!?]/); return (m ? m[0] : String(x || '')).slice(0, 140); };
+function dungDiDao() { if (!diDao) return; diDao = null; $('#didao').textContent = '▶ Đi dạo'; $('#phude').hidden = true; }
+function phuDe(n) {
+  const a = n.anh[0];
+  $('#phude').innerHTML = (a ? '<img src="' + esc(a.tep) + '" alt="">' : '') +
+    '<div><b>' + esc(n.tieu_de || n.ten) + '</b><span>' + esc(motCau(n.cau_mo)) + '</span>' +
+    '<button id="doc">Đọc chuyện</button></div>';
+  $('#phude').hidden = false;
+  $('#doc').onclick = () => { const m = diDao && diDao.n; dungDiDao(); if (m) moThe(m); };
+}
 function buocDiDao(t) {
-  if (!diDao || bay || t < diDao.tiep) return;
+  if (!diDao) return;
+  if (bay) return;
+  if (diDao.n && t < diDao.tiep) {                     // đang dừng ở một nơi: lượn chậm quanh nơi đó
+    const dt = Math.min(0.1, t - (diDao.tc || t)); diDao.tc = t;
+    const o = new THREE.Vector3().subVectors(camera.position, controls.target);
+    o.applyAxisAngle(new THREE.Vector3(0, 1, 0), LUON * dt);
+    camera.position.copy(controls.target).add(o); camera.lookAt(controls.target);
+    return;
+  }
   if (diDao.i >= DI_DAO.length) { dungDiDao(); return; }
   const n = BY[DI_DAO[diDao.i]];
-  bayToi(n, 4, t); moThe(n);
-  diDao.i++; diDao.tiep = t + 4 + 4;                 // bay 4 giây, dừng 4 giây (anh Kha 08/12: dừng 9 giây "lâu quá")
+  $('#the').hidden = true; lech();
+  bayToi(n, BAY_S, t); phuDe(n);
+  diDao.n = n; diDao.i++; diDao.tc = 0; diDao.tiep = t + BAY_S + DUNG_S;
   $('#didao').textContent = '■ Dừng (' + diDao.i + '/' + DI_DAO.length + ')';
 }
-$('#didao').onclick = () => { if (diDao) dungDiDao(); else { $('#tim_hop').hidden = true; diDao = { i: 0, tiep: 0 }; } };
+$('#didao').onclick = () => { if (diDao) dungDiDao(); else { $('#tim_hop').hidden = true; $('#the').hidden = true; chon = null; lech(); diDao = { i: 0, tiep: 0, n: null }; } };
 
 // ---------- tìm nơi (anh Kha 08/12 "làm 3") ----------
 const boDau = (x) => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'd').toLowerCase();

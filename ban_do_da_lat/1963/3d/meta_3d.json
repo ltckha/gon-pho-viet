@@ -15,6 +15,10 @@
  "nguon_do_cao": "Copernicus DEM GLO-30, © DLR e.V. 2010–2014 và © Airbus Defence and Space GmbH 2014–2018, cung cấp theo chương trình COPERNICUS của Liên minh châu Âu và ESA",
  "link_do_cao": "https://spacedata.copernicus.eu/collections/copernicus-digital-elevation-model",
  "nguon_ban_do": "Bản đồ Đà Lạt 1:12.500, Army Map Service, loạt L909, ấn bản 1963 (NARA 74797741, phạm vi công cộng), vẽ lại thành nét; đường dò theo © OpenStreetMap contributors",
+ "ten_duong": {
+  "so_cho": 1591,
+  "nguon": "ten_duong trong du_lieu/map_layers_1963.json (121 tên in trên bản đồ 1963)"
+ },
  "anh": {
   "2048": "map_1963_2048.webp",
   "4096": "map_1963_4096.webp",
@@ -245,6 +249,239 @@
   "cach_ghi": "int16 x3: x, z (m), cỡ (% so với cây chuẩn ~22 m); đã xáo thứ tự",
   "cach_dung": "trồng trong vùng \"rừng\" (thưa ~26 m/cây) và \"rừng rậm\" (~15 m/cây) của bản đồ 1963, tránh đường, nhà, hồ — minh hoạ, không phải đếm cây thật"
  },
+ "moc": [
+  {
+   "so": 2,
+   "ten": "Khách Sạn Đà Lạt",
+   "lon": 108.43883,
+   "lat": 11.93621,
+   "hinh": "../../../assets/vn/moc_khach_san_du_parc.webp"
+  },
+  {
+   "so": 3,
+   "ten": "Khách Sạn Đà Lạt Palace",
+   "lon": 108.44065,
+   "lat": 11.93803,
+   "hinh": "../../../assets/vn/moc_khach_san_palace.webp"
+  },
+  {
+   "so": 6,
+   "ten": "Chợ Mới",
+   "lon": 108.43693,
+   "lat": 11.94342,
+   "hinh": "../tranh_ai/icon_cho_da_lat_1963.webp"
+  },
+  {
+   "so": 18,
+   "ten": "Dinh Thị Trưởng",
+   "lon": 108.43782,
+   "lat": 11.94614,
+   "hinh": "../../../assets/vn/moc_dinh_tinh_truong.webp"
+  },
+  {
+   "so": 20,
+   "ten": "Nha Địa Dư Quốc Gia",
+   "lon": 108.45253,
+   "lat": 11.94356,
+   "hinh": "../../../assets/vn/moc_nha_dia_du.webp"
+  },
+  {
+   "so": 24,
+   "ten": "Dinh Tổng Thống",
+   "lon": 108.46995,
+   "lat": 11.94462,
+   "hinh": "../../../assets/vn/moc_dinh_1.webp"
+  },
+  {
+   "so": 25,
+   "ten": "Dinh Tổng Thống",
+   "lon": 108.44801,
+   "lat": 11.93539,
+   "hinh": "../../../assets/vn/moc_dinh_2.webp"
+  },
+  {
+   "so": 26,
+   "ten": "Dinh Tổng Thống",
+   "lon": 108.42972,
+   "lat": 11.9298,
+   "hinh": "../../../assets/vn/moc_dinh_3.webp"
+  },
+  {
+   "so": 37,
+   "ten": "Tòa Hành Chánh Tỉnh Tuyên Đức",
+   "lon": 108.4425,
+   "lat": 11.93624,
+   "hinh": "../../../assets/vn/moc_toa_hanh_chanh.webp"
+  },
+  {
+   "so": 39,
+   "ten": "Trung Tâm Nguyên Tử Lực Việt Nam",
+   "lon": 108.45241,
+   "lat": 11.95621,
+   "hinh": "../../../assets/vn/moc_vien_hat_nhan.webp"
+  },
+  {
+   "so": 41,
+   "ten": "Dân Y Viện",
+   "lon": 108.43048,
+   "lat": 11.94607,
+   "hinh": "../../../assets/vn/moc_benh_vien.webp"
+  },
+  {
+   "so": 44,
+   "ten": "Nhà Thờ Lớn",
+   "lon": 108.43791,
+   "lat": 11.9362,
+   "hinh": "../tranh_ai/icon_nha_tho_lon_1963.webp"
+  },
+  {
+   "so": 52,
+   "ten": "Sân Cù",
+   "lon": 108.44523,
+   "lat": 11.948,
+   "hinh": "../../../assets/vn/moc_san_golf.webp"
+  },
+  {
+   "so": 53,
+   "ten": "Hội Trường Hòa Bình",
+   "lon": 108.43601,
+   "lat": 11.94341,
+   "hinh": "../tranh_ai/icon_rap_hoa_binh_1963.webp"
+  },
+  {
+   "so": 56,
+   "ten": "Chùa Linh Quang",
+   "lon": 108.42854,
+   "lat": 11.9569,
+   "hinh": "../../../assets/vn/moc_chua_linh_quang.webp"
+  },
+  {
+   "so": 57,
+   "ten": "Chùa Linh Sơn",
+   "lon": 108.43687,
+   "lat": 11.94974,
+   "hinh": "../../../assets/vn/moc_chua_linh_son.webp"
+  },
+  {
+   "so": 66,
+   "ten": "Nhà Thủy Tạ",
+   "lon": 108.44247,
+   "lat": 11.93986,
+   "hinh": "../../../assets/vn/moc_thuy_ta.webp"
+  },
+  {
+   "so": 67,
+   "ten": "Chùa Sư Nữ",
+   "lon": 108.4655,
+   "lat": 11.93013,
+   "hinh": "../../../assets/vn/moc_chua_linh_phong.webp"
+  },
+  {
+   "so": 69,
+   "ten": "Nhà Thờ Tin Lành",
+   "lon": 108.43598,
+   "lat": 11.94703,
+   "hinh": "../../../assets/vn/moc_nha_tho_tin_lanh.webp"
+  },
+  {
+   "so": 70,
+   "ten": "Tu Viện Dòng Chúa Cứu Thế",
+   "lon": 108.42198,
+   "lat": 11.97129,
+   "hinh": "../../../assets/vn/moc_tu_vien_cuu_the.webp"
+  },
+  {
+   "so": 71,
+   "ten": "Nhà Thờ Đức Bà",
+   "lon": 108.43045,
+   "lat": 11.94969,
+   "hinh": "../../../assets/vn/moc_domaine_de_marie.webp"
+  },
+  {
+   "so": 72,
+   "ten": "Lãnh Địa Đức Bà",
+   "lon": 108.43044,
+   "lat": 11.95059,
+   "hinh": "../tranh_ai/icon_lanh_dia_duc_ba_1963.webp"
+  },
+  {
+   "so": 73,
+   "ten": "Tu Viện Saint Paul",
+   "lon": 108.43607,
+   "lat": 11.93709,
+   "hinh": "../../../assets/vn/moc_tu_vien_saint_paul.webp"
+  },
+  {
+   "so": 76,
+   "ten": "Sân Vận Động",
+   "lon": 108.44523,
+   "lat": 11.93898,
+   "hinh": "../tranh_ai/icon_san_van_dong_1963.webp"
+  },
+  {
+   "so": 78,
+   "ten": "Lăng Quận Công Long Mỹ",
+   "lon": 108.41491,
+   "lat": 11.94322,
+   "hinh": "../../../assets/vn/moc_lang_nguyen_huu_hao.webp"
+  },
+  {
+   "so": 80,
+   "ten": "Trường Trung Học Bùi Thị Xuân",
+   "lon": 108.44052,
+   "lat": 11.95159,
+   "hinh": "../../../assets/vn/moc_truong_bui_thi_xuan.webp"
+  },
+  {
+   "so": 81,
+   "ten": "Trường Đại Học Đà Lạt",
+   "lon": 108.44416,
+   "lat": 11.95523,
+   "hinh": "../../../assets/vn/moc_dai_hoc_da_lat.webp"
+  },
+  {
+   "so": 86,
+   "ten": "Trường Nữ Học Oiseaux",
+   "lon": 108.42229,
+   "lat": 11.93877,
+   "hinh": "../../../assets/vn/moc_couvent_des_oiseaux.webp"
+  },
+  {
+   "so": 87,
+   "ten": "Viện Pasteur",
+   "lon": 108.42693,
+   "lat": 11.93339,
+   "hinh": "../../../assets/vn/moc_vien_pasteur.webp"
+  },
+  {
+   "so": 101,
+   "ten": "Trường Trung Học Trần Hưng Đạo",
+   "lon": 108.43582,
+   "lat": 11.96419,
+   "hinh": "../../../assets/vn/moc_dai_hoc_yersin.webp"
+  },
+  {
+   "so": 102,
+   "ten": "Trường Trung Học Yersin",
+   "lon": 108.45342,
+   "lat": 11.94628,
+   "hinh": "../../../assets/vn/moc_lycee_yersin.webp"
+  },
+  {
+   "so": 104,
+   "ten": "Sân Bay Cam Ly",
+   "lon": 108.41025,
+   "lat": 11.9504,
+   "hinh": "../../../assets/vn/moc_san_bay_cam_ly.webp"
+  },
+  {
+   "so": 105,
+   "ten": "Ga Đà Lạt",
+   "lon": 108.4562,
+   "lat": 11.94269,
+   "hinh": "../tranh_ai/icon_ga_da_lat_1963.webp"
+  }
+ ],
  "nuoc": [
   [
    [

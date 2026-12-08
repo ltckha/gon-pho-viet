@@ -186,6 +186,28 @@ HO.forEach((h) => {
   scene.add(m);
 }
 
+// ---- hình mốc dựng đứng (anh Kha 08/12 "làm 1 2"): hình Spark đã có, cắm đúng công trình số N trên bản đồ 1963 ----
+const MOC = [];
+{
+  const nap = new THREE.TextureLoader();
+  meta.moc.forEach((m) => {
+    const x = toX(m.lon), z = toZ(m.lat);
+    const sp = new THREE.Sprite(new THREE.SpriteMaterial({ transparent: true, alphaTest: 0.08, depthWrite: true }));
+    sp.center.set(0.5, 0.08);                         // chân hình chạm đất
+    sp.position.set(x, yXZ(x, z) + 2, z);
+    sp.visible = false;
+    nap.load(m.hinh, (t) => { t.colorSpace = THREE.SRGBColorSpace; sp.material.map = t; sp.material.needsUpdate = true; sp.userData.tl = t.image.height / t.image.width; sp.visible = true; });
+    scene.add(sp); MOC.push(sp);
+  });
+}
+// cỡ mốc theo khoảng cách: xa thì to đủ nhận ra, gần thì nhỏ lại cho khỏi che đường
+function coMoc() {
+  MOC.forEach((sp) => {
+    const d = camera.position.distanceTo(sp.position), w = Math.max(55, Math.min(260, d * 0.045));
+    sp.scale.set(w, w * (sp.userData.tl || 0.88), 1);
+  });
+}
+
 // ---- sa bàn (anh Kha 07/12 "Sa bàn đi"): phòng trưng bày ấm, khung gỗ quanh mép, bảng tên trước mặt ----
 const NEN = new THREE.Color(0x3a332c);
 scene.background = NEN;
@@ -219,7 +241,8 @@ const BY = Object.fromEntries(NOI.map((n) => [n.id, n]));
   const g = c.getContext('2d');
   g.fillStyle = '#7a5230'; g.beginPath(); g.arc(32, 32, 26, 0, 7); g.fill();
   g.fillStyle = '#fffaf0'; g.beginPath(); g.arc(32, 32, 12, 0, 7); g.fill();
-  const gp = new THREE.BufferGeometry().setFromPoints(NOI.map((n) => n.v));
+  const coMocGan = (n) => meta.moc.some((m) => Math.hypot(toX(m.lon) - n.v.x, toZ(m.lat) - n.v.z) < 90);   // đã có hình mốc thì không chấm đè lên hình
+  const gp = new THREE.BufferGeometry().setFromPoints(NOI.filter((n) => !coMocGan(n)).map((n) => n.v));
   const pts = new THREE.Points(gp, new THREE.PointsMaterial({ size: 14, sizeAttenuation: false, map: new THREE.CanvasTexture(c), transparent: true, alphaTest: 0.4 }));
   if (!QUAY) scene.add(pts);
 }
@@ -336,6 +359,7 @@ window.__tong = kichBan ? kichBan.tong : 0;
 let demO = 0;
 function buoc(t) {
   songVaSuong(t);
+  coMoc();
   if (!BUOC && ++demO % 15 === 0) capNhatO();          // khoảng 4 lần mỗi giây
   if (kichBan) kichBan.cb(t);
   if (bay) {

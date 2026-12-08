@@ -64,6 +64,62 @@ def main(dem_path):
             'nguon_do_cao': NGUON_DEM, 'link_do_cao': LINK_DEM,
             'nguon_ban_do': 'Bản đồ Đà Lạt 1:12.500, Army Map Service, loạt L909, ấn bản 1963 (NARA 74797741, phạm vi công cộng), vẽ lại thành nét; đường dò theo © OpenStreetMap contributors'}
 
+    # ---------- tên đường 1963 in dọc theo đường (anh Kha 08/12 "làm 1 2") ----------
+    # Xếp chữ một lần theo mét (cùng một chỗ cho tấm toàn cảnh và 30 ô nét, nên chữ không đứt ở mép ô).
+    # Chọn khúc đủ thẳng (góc đổi < 30° trên bề dài chữ), mỗi ~900 m một lần, chữ luôn đọc từ trái sang phải.
+    from PIL import ImageFont
+    FONT = '/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf'
+    CHU_M = 15.0                                         # chữ cao ~15 m ngoài thực địa
+    ref = ImageFont.truetype(FONT, 100)
+    def m_xy(lon, lat):
+        return ((lon - lon0) * 111320 * kx, (lat - lat0) * 110574)
+    def xy_ll(x, y):
+        return (lon0 + x / (111320 * kx), lat0 + y / 110574)
+    NHAN = []                                            # (lon, lat, chữ, lon_hướng, lat_hướng)
+    for td in L.get('ten_duong', []):
+        ten = td['ten']
+        pts = [m_xy(*c) for c in td['pts']]
+        if len(pts) < 2:
+            continue
+        seg = [math.hypot(b[0] - a_[0], b[1] - a_[1]) for a_, b in zip(pts, pts[1:])]
+        cum = [0]
+        for d_ in seg: cum.append(cum[-1] + d_)
+        tong = cum[-1]
+        rong = ref.getlength(ten) / 100 * CHU_M
+        if tong < rong * 1.15:
+            continue
+        def diem(sv):
+            sv = max(0, min(tong, sv))
+            k = max(0, min(len(seg) - 1, next((i for i in range(len(seg)) if cum[i + 1] >= sv), len(seg) - 1)))
+            u = (sv - cum[k]) / seg[k] if seg[k] else 0
+            return (pts[k][0] + (pts[k + 1][0] - pts[k][0]) * u, pts[k][1] + (pts[k + 1][1] - pts[k][1]) * u, k)
+        def thang(s0):
+            ks = {diem(s0 + t * rong)[2] for t in (0, 0.25, 0.5, 0.75, 1)}
+            gocs = [math.atan2(pts[k + 1][1] - pts[k][1], pts[k + 1][0] - pts[k][0]) for k in range(min(ks), max(ks) + 1) if seg[k] > 0.5]
+            if not gocs: return 99
+            return max(abs((g - gocs[0] + math.pi) % (2 * math.pi) - math.pi) for g in gocs)
+        so_lan = max(1, min(3, int(tong // 900)))
+        for n_ in range(so_lan):
+            tam = tong * (n_ + 0.5) / so_lan
+            tot = None
+            for dlt in range(0, int(tong / 2), 20):
+                for s0 in (tam - rong / 2 + dlt, tam - rong / 2 - dlt):
+                    if 0 <= s0 <= tong - rong and thang(s0) < math.radians(30):
+                        tot = s0; break
+                if tot is not None: break
+            if tot is None:
+                continue
+            a0, b0 = diem(tot), diem(tot + rong)
+            nguoc = b0[0] < a0[0]                         # đi về phía Tây thì đảo chiều cho chữ đọc xuôi
+            x = 0.0
+            for ch in ten:
+                w_ = ref.getlength(ch) / 100 * CHU_M
+                sv = tot + (rong - x - w_ / 2 if nguoc else x + w_ / 2)
+                p0, p1 = diem(sv), diem(sv + (-3 if nguoc else 3))
+                NHAN.append((*xy_ll(p0[0], p0[1]), ch, *xy_ll(p1[0], p1[1])))
+                x += w_
+    meta['ten_duong'] = {'so_cho': sum(1 for _ in NHAN), 'nguon': 'ten_duong trong du_lieu/map_layers_1963.json (121 tên in trên bản đồ 1963)'}
+
     # ---------- mặt bản đồ 1963 ----------
     # ve(): vẽ một vùng [kinh độ a→b, vĩ độ a→b] ra ảnh Wt × Ht (vẽ gấp đôi rồi thu nhỏ cho nét mịn).
     # Dùng cho tấm toàn cảnh (2048 / 4096) và 30 ô nét (anh Kha 08/12 "zoom vô còn chưa nét").
@@ -146,6 +202,21 @@ def main(dem_path):
             c, wm = vien.get(r['loai'], vien[4]); line(r['pts'], c, wm)
         for r in roads:
             c, wm = long_.get(r['loai'], long_[4]); line(r['pts'], c, wm)
+        # tên đường: từng chữ xoay theo đường, viền sáng cho dễ đọc trên nền
+        cs = max(6, int(round(CHU_M / mpp)))
+        if cs >= 20:                                    # chỉ in trên 30 ô nét; tấm toàn cảnh quá thô, chữ nhoè thì bỏ
+            ft = ImageFont.truetype(FONT, cs)
+            for lo, la, ch, lo2, la2 in NHAN:
+                x0_, y0_ = P(lo, la)
+                if not (-cs * 2 < x0_ < Wt * S + cs * 2 and -cs * 2 < y0_ < Ht * S + cs * 2) or ch == ' ':
+                    continue
+                x1_, y1_ = P(lo2, la2)
+                goc_ = -math.degrees(math.atan2(y1_ - y0_, x1_ - x0_))
+                g_ = Image.new('RGBA', (cs * 3, cs * 3), (0, 0, 0, 0))
+                gd = ImageDraw.Draw(g_)
+                gd.text((cs * 1.5, cs * 1.5), ch, font=ft, fill=(74, 46, 22, 255), anchor='mm', stroke_width=max(2, cs // 7), stroke_fill=(250, 244, 230, 230))
+                g_ = g_.rotate(goc_, resample=Image.BICUBIC)
+                im.paste(g_, (int(x0_ - cs * 1.5), int(y0_ - cs * 1.5)), g_)
         return im.resize((Wt, Ht), Image.LANCZOS)
 
     W = 4096
@@ -255,6 +326,20 @@ def main(dem_path):
     meta['cay'] = {'tep': 'pines_1963.bin', 'so': len(C), 'cach_ghi': 'int16 x3: x, z (m), cỡ (% so với cây chuẩn ~22 m); đã xáo thứ tự',
                    'cach_dung': 'trồng trong vùng "rừng" (thưa ~26 m/cây) và "rừng rậm" (~15 m/cây) của bản đồ 1963, tránh đường, nhà, hồ — minh hoạ, không phải đếm cây thật'}
 
+    # ---------- hình mốc dựng đứng (anh Kha 08/12 "làm 1 2"): hình Spark đã có, đặt đúng công trình số N trên bản đồ 1963 ----------
+    P63 = json.load(open(os.path.join(ROOT, 'ban_do_da_lat/1963/du_lieu/places_1963.json'), encoding='utf-8'))['dia_diem']
+    CT_ = {c['so']: c for c in L.get('cong_trinh', [])}
+    moc = []
+    for q in P63:
+        h = q.get('hinh')
+        if not h or q.get('so') not in CT_ or 'Võ Bị' in (q.get('ten_1963') or ''):   # không đưa trường quân sự lên làm mốc
+            continue
+        tep = ('../tranh_ai/icon_%s.webp' % h) if h.endswith('_1963') else ('../../../assets/vn/moc_%s.webp' % h)
+        if not os.path.exists(os.path.normpath(os.path.join(OUT, tep))):
+            continue
+        c = CT_[q['so']]
+        moc.append({'so': q['so'], 'ten': q.get('ten_1963'), 'lon': c['lon'], 'lat': c['lat'], 'hinh': tep})
+    meta['moc'] = moc
     # ---------- mặt hồ ----------
     meta['nuoc'] = [[[round(a, 1) for a in xz(*c)] for c in q] for q in L.get('nuoc', []) if len(q) >= 3]
     json.dump(meta, open(os.path.join(OUT, 'meta_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

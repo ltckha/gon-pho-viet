@@ -48,10 +48,10 @@ Trang `ban_do_da_lat/1963/3d/` (trên web: dalat.yenleather.com/ban_do_da_lat/19
 | File | Là gì |
 |---|---|
 | `map_1963_2048.webp`, `map_1963_4096.webp` | Mặt bản đồ 1963 vẽ lại từ `du_lieu/map_layers_1963.json`, không chữ. Điện thoại dùng bản 2048. |
-| `o/o_<hàng>_<cột>.webp` | 30 ô nét (lưới 6 × 5, hàng 0 phía Bắc), mỗi ô ~1400 × 1280 m, rộng 1536 điểm (~0,9 m/điểm). Trang chỉ tải ô đang nhìn gần (điện thoại tối đa 8 ô, máy tính 16), ra xa thì bỏ (anh Kha 08/12 "zoom vô còn chưa nét"). |
+| `o/o_<hàng>_<cột>.webp` | 30 ô nét, có **in tên đường 1963** dọc theo đường (121 tên trên bản đồ 1963, khúc đủ thẳng, ~900 m một lần; chữ in trên mặt sa bàn như sa bàn thật — anh Kha 08/12), (lưới 6 × 5, hàng 0 phía Bắc), mỗi ô ~1400 × 1280 m, rộng 1536 điểm (~0,9 m/điểm). Trang chỉ tải ô đang nhìn gần (điện thoại tối đa 8 ô, máy tính 16), ra xa thì bỏ (anh Kha 08/12 "zoom vô còn chưa nét"). |
 | `height_1963.bin` | Độ cao lưới 280 × 212 (~30 m/ô) đúng khung bản đồ 1963, uint16 đơn vị 0,1 m, hàng đầu là phía Bắc. |
 | `pines_1963.bin` | ~61.000 cây thông mô hình trồng trong vùng rừng thưa / rừng rậm của bản đồ 1963, tránh đường, nhà, hồ. **Minh hoạ**, không phải đếm cây thật. Điện thoại vẽ 26.000 cây. |
-| `meta_3d.json` | Khung, cỡ lưới, độ cao thấp/cao nhất (1257–1663 m), mặt hồ, nguồn. |
+| `meta_3d.json` | Khung, cỡ lưới, độ cao thấp/cao nhất (1257–1663 m), mặt hồ, nguồn, ô nét, **33 hình mốc** (`moc`: hình Spark đã có trong `places_1963.json` trường `hinh`, cắm đúng công trình số N trên bản đồ 1963; bỏ trường Võ Bị vì luật không kể chuyện quân sự). |
 | `places_3d.json` | 51 nơi có chuyện xưa và có vị trí trên bản đồ 1963 (mã, tên, toạ độ đúng chỗ 1963, `vi_tri` ghi căn cứ, chuyện, tối đa 3 ảnh). Chạy lại công cụ sau khi sửa chuyện. |
 
 **Cho xưởng video:** `?bay=<mã nơi>&quay=1` tự bay 10 giây (lượn 2,5 s → bay 5,5 s → dừng 2 s), ẩn nút, giữ dòng nguồn. Quay ra mp4 theo từng khung: `node tools/quay_3d.js <mã nơi> <ra.mp4> [rộng] [cao] [khung/giây]` (mặc định 1080 × 1920, 30 khung/giây; cần Playwright + ffmpeg, mở `python3 -m http.server 8765` trước). Mã nơi phải có trong `places_3d.json`.

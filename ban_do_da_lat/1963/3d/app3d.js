@@ -236,6 +236,35 @@ function songVaSuong(t) { songTex.offset.set(t * 0.006, t * 0.004); }   // mặt
 // ---------- các nơi có chuyện ----------
 const NOI = noiData.noi.map((n) => ({ ...n, v: new THREE.Vector3(toX(n.lon), toY(n.lon, n.lat) + 18, toZ(n.lat)) }));
 const BY = Object.fromEntries(NOI.map((n) => [n.id, n]));
+// tên ngắn trên bản đồ (anh Kha 08/12: 'nhà thờ chánh toà thôi, cần gì ghi dài'); thẻ chuyện vẫn ghi tên đầy đủ
+const NGAN = {
+"Tu viện Dòng Chúa Cứu Thế (Viện sinh học Đà Lạt)": "Tu viện Chúa Cứu Thế",
+"Nhà nguyện Biển Đức (tu viện Franciscaines)": "Nhà nguyện Biển Đức",
+"Nhà thờ Chính tòa Đà Lạt (Nhà thờ Con Gà)": "Nhà thờ Chính tòa",
+"Sân vận động Đà Lạt (bên hồ Xuân Hương)": "Sân vận động",
+"Biệt thự Lemoine (Dưỡng đường Sohier)": "Biệt thự Lemoine",
+"Trường Nazareth (Tu viện Saint Paul)": "Trường Nazareth",
+"Petit Lycée (Trường Tiểu học Yersin)": "Petit Lycée",
+"Câu lạc bộ thể thao Đà Lạt (Xẹc)": "Câu lạc bộ thể thao",
+"Đồi Cù (sân golf Dalat Palace)": "Đồi Cù",
+"Trường Trung học Trần Hưng Đạo": "Trường Trần Hưng Đạo",
+"Nhà thương Đà Lạt (Dân Y Viện)": "Dân Y Viện",
+"Tòa Hành chánh tỉnh Tuyên Đức": "Tòa Hành chánh",
+"Trường Tiểu học Đoàn Thị Điểm": "Trường Đoàn Thị Điểm",
+"Rạp Hòa Bình (khu Hòa Bình)": "Rạp Hòa Bình",
+"Lò phản ứng hạt nhân Đà Lạt": "Lò nguyên tử",
+"Trường Couvent des Oiseaux": "Couvent des Oiseaux",
+"Đình Đà Lạt (Đình Đa Lạc)": "Đình Đà Lạt",
+"Nhà thờ Tin Lành Đà Lạt": "Nhà thờ Tin Lành",
+"Dinh III (Dinh Bảo Đại)": "Dinh III",
+"Trường Trí Đức (có lẽ)": "Trường Trí Đức (?)",
+"Trường Tiểu học Tây Hồ": "Trường Tây Hồ",
+"Trường Cao đẳng Đà Lạt": "Trường Cao đẳng",
+"Viện Pasteur Đà Lạt": "Viện Pasteur",
+"Nha Địa dư Quốc gia": "Nha Địa dư",
+"Ty Bưu điện Đà Lạt": "Bưu điện"
+};
+const tenNgan = (t) => NGAN[t] || t;
 // nơi nằm ngay chỗ hình mốc (≤90 m) → tên nơi bám theo đầu hình
 NOI.forEach((n) => { n.moc = MOC.find((sp) => Math.hypot(sp.position.x - n.v.x, sp.position.z - n.v.z) < 90) || null; });
 {
@@ -291,12 +320,12 @@ function veNhan() {
   let k = 0;
   for (const n of uu) {
     if (k >= MAX) break;
-    const bw = n.ten.length * 7.2 + 16, bh = 24, x0 = n.sx - bw / 2, y0 = n.sy - bh - 10;
+    const bw = tenNgan(n.ten).length * 7.2 + 16, bh = 24, x0 = n.sx - bw / 2, y0 = n.sy - bh - 10;
     if (n !== chon && (y0 < 64 || y0 + bh > h - 40)) continue;
     if (n !== chon && boxes.some((b) => x0 < b[2] && x0 + bw > b[0] && y0 < b[3] && y0 + bh > b[1])) continue;
     boxes.push([x0 - 4, y0 - 4, x0 + bw + 4, y0 + bh + 4]);
     let e = pool[k]; if (!e) { e = document.createElement('div'); e.className = 'ten'; nhan.appendChild(e); pool.push(e); }
-    e.textContent = n.ten; e.style.left = n.sx + 'px'; e.style.top = n.sy + 'px'; e.hidden = false;
+    e.textContent = tenNgan(n.ten); e.style.left = n.sx + 'px'; e.style.top = n.sy + 'px'; e.hidden = false;
     e.classList.toggle('chon', n === chon); e.dataset.id = n.id; k++;
   }
   for (; k < pool.length; k++) pool[k].hidden = true;

@@ -1915,9 +1915,13 @@
     var id = location.hash.replace('#', '') || (CONG_KHAI ? 'da-lat' : 'viet-nam');
     var phoSlug = null;
     if (/^pho-/.test(id)) { phoSlug = id.slice(4); id = 'da-lat'; }
+    // #da-lat-1963-ct6: mở bản đồ 1963 rồi mở thẻ công trình số 6 (nút "Xem trên bản đồ phẳng" của sa bàn 3D)
+    var ctSo = null, mct = id.match(/^(da-lat-1963)-ct(\d+)$/);
+    if (mct) { id = mct[1]; ctSo = Number(mct[2]); }
     if (!LAYERS[id]) id = CONG_KHAI ? 'da-lat' : 'viet-nam';
     if (CONG_KHAI && !TANG_CONG_KHAI[id]) id = 'da-lat';
     if (id === layerId) {
+      if (ctSo) { moThe63(ctSo); return; }
       if (phoSlug && phoById(phoSlug)) showPho(phoById(phoSlug));
       else if (!phoSlug && sheet.classList.contains('full')) { sheet.classList.remove('full'); sheet.hidden = true; }
       return;
@@ -1949,6 +1953,7 @@
       draw();
       loading.hidden = true;
       if (phoSlug && phoById(phoSlug)) showPho(phoById(phoSlug));
+      if (ctSo) moThe63(ctSo);
     }).catch(function () {
       loading.textContent = 'Chưa tải được bản đồ. Anh tải lại trang thử nhé.';
     });

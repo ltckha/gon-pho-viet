@@ -14,11 +14,16 @@ if (QUAY) document.body.classList.add('quay');
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
-const [meta, hbuf, noiData] = await Promise.all([
-  fetch('meta_3d.json').then((r) => r.json()),
-  fetch('height_1963.bin').then((r) => r.arrayBuffer()),
-  fetch('places_3d.json').then((r) => r.json()),
-]);
+let canVe = true;                                  // có gì đổi (máy quay, thẻ, hình) → tính lại chữ ở khung sau
+// rớt mạng / máy không vẽ được 3D: báo rõ, có nút Thử lại và đường về bản đồ phẳng (không treo "Đang dựng núi đồi…")
+function baoLoi() {
+  if (document.body.dataset.san) return;
+  const g = $('#goi'); g.hidden = false;
+  g.innerHTML = 'Chưa mở được sa bàn: mạng yếu hoặc máy chưa vẽ được hình 3D.<div class="goi_nut"><button onclick="location.reload()">Thử lại</button> <a href="../../../#da-lat-1963">Về bản đồ 1963</a></div>';
+}
+addEventListener('error', baoLoi); addEventListener('unhandledrejection', baoLoi);
+const lay = (u, kieu) => fetch(u).then((r) => { if (!r.ok) throw new Error(u + ' ' + r.status); return r[kieu](); });
+const [meta, hbuf, noiData] = await Promise.all([lay('meta_3d.json', 'json'), lay('height_1963.bin', 'arrayBuffer'), lay('places_3d.json', 'json')]);
 const H = new Uint16Array(hbuf);
 const [lon0, lat0, lon1, lat1] = meta.khung;
 const NX = meta.nx, NY = meta.ny, RONG = meta.rong_m, CAO = meta.cao_m, HMIN = meta.h_min;
@@ -35,7 +40,8 @@ const toY = (lon, lat) => (hAt(lon, lat) - HMIN) * EX;
 
 // ---------- cảnh ----------
 const canvas = $('#c');
-const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: BUOC });
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: BUOC }); } catch (e) { baoLoi(); throw e; }
 renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
 const scene = new THREE.Scene();
 scene.background = new THREE.Color(0xcfe0ea);
@@ -131,7 +137,8 @@ const khung = new THREE.Frustum(), mt = new THREE.Matrix4();
 function capNhatO() {
   camera.updateMatrixWorld(); mt.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse); khung.setFromProjectionMatrix(mt);
   const xs = O_NET.map((t) => ({ t, d: camera.position.distanceTo(t.m.geometry.boundingSphere.center), thay: khung.intersectsSphere(t.m.geometry.boundingSphere) }));
-  const can = xs.filter((x) => x.thay && x.d < 4200).sort((a, b) => a.d - b.d).slice(0, O_NET.max).map((x) => x.t);
+  const can = xs.filter((x) => x.thay && (x.d < 4200 || (x.t.net && x.d < 5200)))   // nạp dưới 4,2 km, giữ tới 5,2 km cho khỏi nhấp nháy
+   .sort((a, b) => a.d - b.d).slice(0, O_NET.max).map((x) => x.t);
   const cho = [];
   O_NET.forEach((t) => {
     if (can.includes(t)) {
@@ -244,7 +251,7 @@ const MOC = [];
     sp.center.set(0.5, 0.08);                         // chân hình chạm đất
     sp.position.set(x, yXZ(x, z) + 2, z);
     sp.visible = false;
-    nap.load(m.hinh, (t) => { t.colorSpace = THREE.SRGBColorSpace; sp.material.map = t; sp.material.needsUpdate = true; sp.userData.tl = t.image.height / t.image.width; sp.visible = true; });
+    nap.load(m.hinh, (t) => { t.colorSpace = THREE.SRGBColorSpace; sp.material.map = t; sp.material.needsUpdate = true; sp.userData.tl = t.image.height / t.image.width; sp.visible = true; canVe = true; });
     scene.add(sp); MOC.push(sp);
   });
 }
@@ -329,15 +336,27 @@ NOI.forEach((n) => {
   MOC.forEach((sp) => { const d = Math.hypot(sp.position.x - n.v.x, sp.position.z - n.v.z); if (d < dm) { dm = d; tot = sp; } });
   n.moc = tot;
 });
+let CHAM_CT = null;
+const NOI_CUA_MOC = new Map();                     // hình mốc → nơi (nơi có chuyện ưu tiên hơn thẻ ngắn)
+NOI.filter((n) => !n.ct).concat(NOI.filter((n) => n.ct)).forEach((n) => { if (n.moc && !NOI_CUA_MOC.has(n.moc)) NOI_CUA_MOC.set(n.moc, n); });
+const HOP_MOC = new Map();                         // hình mốc → hộp trên màn hình (tính trong veNhan)
 {
   const c = document.createElement('canvas'); c.width = c.height = 64;
   const g = c.getContext('2d');
   g.fillStyle = '#7a5230'; g.beginPath(); g.arc(32, 32, 26, 0, 7); g.fill();
   g.fillStyle = '#fffaf0'; g.beginPath(); g.arc(32, 32, 12, 0, 7); g.fill();
   const coMocGan = (n) => meta.moc.some((m) => Math.hypot(toX(m.lon) - n.v.x, toZ(m.lat) - n.v.z) < 90);   // đã có hình mốc thì không chấm đè lên hình
-  const gp = new THREE.BufferGeometry().setFromPoints(NOI.filter((n) => !coMocGan(n)).map((n) => n.v));
+  const gp = new THREE.BufferGeometry().setFromPoints(NOI.filter((n) => !coMocGan(n) && !n.ct).map((n) => n.v));
   const pts = new THREE.Points(gp, new THREE.PointsMaterial({ size: 14, sizeAttenuation: false, map: new THREE.CanvasTexture(c), transparent: true, alphaTest: 0.4 }));
   if (!QUAY) scene.add(pts);
+  // công trình 1963 chỉ có thẻ ngắn: chấm nhỏ, nhạt, chỉ hiện khi phóng gần (góp ý 08/12: đừng để khách bấm nhầm chấm sơ sài)
+  const c2 = document.createElement('canvas'); c2.width = c2.height = 64;
+  const g2 = c2.getContext('2d');
+  g2.fillStyle = 'rgba(122,82,48,0.75)'; g2.beginPath(); g2.arc(32, 32, 22, 0, 7); g2.fill();
+  g2.fillStyle = '#fffaf0'; g2.beginPath(); g2.arc(32, 32, 9, 0, 7); g2.fill();
+  const gp2 = new THREE.BufferGeometry().setFromPoints(NOI.filter((n) => !coMocGan(n) && n.ct).map((n) => n.v));
+  CHAM_CT = new THREE.Points(gp2, new THREE.PointsMaterial({ size: 9, sizeAttenuation: false, map: new THREE.CanvasTexture(c2), transparent: true, alphaTest: 0.3 }));
+  if (!QUAY) scene.add(CHAM_CT);
 }
 
 const controls = new OrbitControls(camera, canvas);
@@ -356,6 +375,7 @@ function resize() {
 }
 // thẻ chuyện che nửa dưới màn hình điện thoại → dời tâm hình lên, nơi đang chọn nằm ở phần trên, không bị che
 function lech() {
+  canVe = true;
   const w = innerWidth, h = innerHeight, mo = !$('#the').hidden && w < 900;
   const rong = !$('#the').hidden && w >= 900;       // máy tính: thẻ là cột bên phải 420 điểm → dời tâm sang trái
   if (mo) camera.setViewOffset(w, h, 0, h * 0.27, w, h); else if (rong) camera.setViewOffset(w, h, 210, 0, w, h); else camera.clearViewOffset();
@@ -375,10 +395,10 @@ function veNhan() {
     sv.project(camera);
     if (sv.z > 1 || sv.x < -1 || sv.x > 1 || sv.y < -1 || sv.y > 1) { n.sx = null; return; }
     n.sx = (sv.x + 1) / 2 * w; n.sy = (1 - sv.y) / 2 * h; n.d = camera.position.distanceTo(n.v);
-    if (!QUAY || n === chon) uu.push(n);
+    if ((!QUAY || n === chon) && (!n.ct || n === chon || n.d < 3500)) uu.push(n);
   });
   // hộp các hình mốc trên màn hình: tên nơi và tên đường đều né, chỉ tên của chính nơi đó được nằm sát đầu hình
-  const hopMoc = new Map();
+  const hopMoc = HOP_MOC; hopMoc.clear();
   if (!QUAY) MOC.forEach((sp) => {
     if (!sp.visible) return;
     sv.copy(sp.position).project(camera); if (sv.z > 1) return;
@@ -522,20 +542,23 @@ function bayToi(n, dur = 3.2, t0 = now()) {
   const xa = 1100, cao = 760;                      // dừng cách nơi ~1,3 km, nhìn chếch xuống
   const p1 = tg.clone().addScaledVector(huong, xa); p1.y = tg.y + cao;
   bay = { t0, dur, p0: camera.position.clone(), q0: controls.target.clone(), p1, q1: tg };
-  chon = n;
+  chon = n.id ? n : null; canVe = true;
 }
 function moThe(n) {
   if (QUAY) return;
-  const a = n.anh[0];
+  const anh = (n.anh || []).map((a) => '<figure><img src="' + esc(a.tep) + '" alt="' + esc(a.thay_gi) + '" loading="lazy"><figcaption class="ghi">' + esc(a.nam) + (a.thay_gi ? ' · ' + esc(a.thay_gi) : '') +
+      '<br>Ảnh: ' + esc(a.tac_gia) + ' · ' + esc(a.giay_phep) + (a.trang ? ' · <a href="' + esc(a.trang) + '" target="_blank" rel="noopener">nguồn</a>' : '') + '</figcaption></figure>').join('');
+  const so = (n.vi_tri || '').match(/công trình số (\d+)/);
   $('#the_nd').innerHTML =
     '<h2>' + esc(n.tieu_de || n.ten) + '</h2><p class="cu">' + (n.ct ? (n.nay ? 'Nay: ' + esc(n.nay) : 'Năm 1963') : esc(n.ten) + (n.ten_cu ? ' · xưa: ' + esc(n.ten_cu) : '')) + '</p>' + (n.vi_tri ? '<p class="ghi">📍 Ghim đặt theo ' + esc(n.vi_tri) + '</p>' : '') +
-    (a ? '<img src="' + esc(a.tep) + '" alt="' + esc(a.thay_gi) + '" loading="lazy"><p class="ghi">' + esc(a.nam) + (a.thay_gi ? ' · ' + esc(a.thay_gi) : '') +
-      '<br>Ảnh: ' + esc(a.tac_gia) + ' · ' + esc(a.giay_phep) + (a.trang ? ' · <a href="' + esc(a.trang) + '" target="_blank" rel="noopener">nguồn</a>' : '') + '</p>' : '') +
+    (anh ? '<div class="anh_ds' + (n.anh.length > 1 ? ' nhieu' : '') + '">' + anh + '</div>' + (n.anh.length > 1 ? '<p class="ghi">← vuốt ngang xem ' + n.anh.length + ' ảnh →</p>' : '') : '') +
     (n.cau_mo ? '<p class="mo">' + esc(n.cau_mo) + '</p>' : '') +
     (n.bai_ke ? '<details open><summary>' + (n.ct ? 'Mốc năm' : 'Nghe kể') + '</summary><div class="bai">' + esc(n.bai_ke) + '</div></details>' : '') +
-    '<p><button class="gui" id="gui">🔗 Gửi link nơi này</button> <span id="gui_bao" class="ghi"></span></p>' +
+    '<p class="hang_nut">' + (diDaoTiep > 0 ? '<button class="gui" id="ditiep">▶ Đi dạo tiếp (' + (diDaoTiep + 1) + '/' + DI_DAO.length + ')</button>' : '') +
+    '<button class="gui" id="gui">🔗 Gửi link nơi này</button><a class="gui" href="../../../#da-lat-1963' + (so ? '-ct' + so[1] : '') + '">🗺 Xem trên bản đồ phẳng</a></p><p id="gui_bao" class="ghi"></p>' +
     (n.nguon.length ? '<details class="nguon"><summary>Nguồn</summary>' + n.nguon.map((u) => '<div><a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(u) + '</a></div>').join('') + '</details>' : '');
   $('#the').hidden = false; $('#the').scrollTop = 0; lech();
+  if (!BUOC) history.replaceState(null, '', '?bay=' + encodeURIComponent(n.id));   // copy địa chỉ trình duyệt gửi bạn cũng bay đúng chỗ
   // gửi link: người nhận mở là sa bàn bay thẳng tới nơi này (?bay=mã nơi)
   $('#gui').onclick = async () => {
     const url = location.origin + location.pathname + '?bay=' + encodeURIComponent(n.id);
@@ -544,8 +567,16 @@ function moThe(n) {
       await navigator.clipboard.writeText(url); $('#gui_bao').textContent = 'Đã chép link, dán vào Zalo / Facebook là được';
     } catch (e) { if (e && e.name === 'AbortError') return; $('#gui_bao').textContent = url; }
   };
+  if ($('#ditiep')) $('#ditiep').onclick = () => batDauDiDao();
 }
-$('#dong').onclick = () => { $('#the').hidden = true; chon = null; lech(); };
+// thẻ tên đường: năm 1963 tên gì → nay tên gì (bảng tên đường đối chiếu trên bản đồ 1963)
+function moTheDuong(d) {
+  $('#the_nd').innerHTML = '<h2>' + esc(d.ten) + '</h2><p class="cu">Tên đường năm 1963</p>' +
+    (d.nay ? '<p class="mo">Nay là đường <b>' + esc(d.nay) + '</b>.</p>' : '<p class="mo">Chưa rõ nay là đường nào.</p>') +
+    '<p class="ghi">Theo bảng đối chiếu tên đường trên bản đồ Đà Lạt 1963 (AMS L909) với bản đồ nay' + (TEN_DOI.nguon ? ': ' + esc(TEN_DOI.nguon) : '') + '.</p>';
+  $('#the').hidden = false; $('#the').scrollTop = 0; lech();
+}
+$('#dong').onclick = () => { $('#the').hidden = true; chon = null; lech(); if (!BUOC) history.replaceState(null, '', location.pathname); };
 
 // bấm (không phải kéo): chọn nơi gần ngón tay nhất trong 30 điểm ảnh, kể cả bấm vào chữ tên
 let xuong = null;
@@ -553,12 +584,16 @@ canvas.addEventListener('pointerdown', (e) => { xuong = [e.clientX, e.clientY]; 
 canvas.addEventListener('pointerup', (e) => {
   if (!xuong || Math.hypot(e.clientX - xuong[0], e.clientY - xuong[1]) > 8) return;
   let best = null, bd = 30;
-  NOI.forEach((n) => { if (n.sx == null) return; const dd = Math.hypot(n.sx - e.clientX, n.sy - e.clientY); if (dd < bd) { bd = dd; best = n; } });
+  NOI.forEach((n) => { if (n.sx == null || (n.ct && CHAM_CT && !CHAM_CT.visible)) return; const dd = Math.hypot(n.sx - e.clientX, n.sy - e.clientY); if (dd < bd) { bd = dd; best = n; } });
+  // bấm trúng thân hình mốc (anh Kha 08/12, góp ý: bấm giữa ngôi nhà không ăn) — tên chữ vẫn ưu tiên nhất
+  for (const [sp, b] of HOP_MOC) {
+    if (e.clientX >= b[0] && e.clientX <= b[2] && e.clientY >= b[1] && e.clientY <= b[3] && NOI_CUA_MOC.get(sp)) { best = NOI_CUA_MOC.get(sp); break; }
+  }
   pool.forEach((el) => {
     if (el.hidden) return; const r = el.getBoundingClientRect();
     if (e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom) best = BY[el.dataset.id];
   });
-  if (best) { bayToi(best); moThe(best); }
+  if (best) { dungDiDao(); bayToi(best); moThe(best); }
 });
 
 // ---------- vòng vẽ ----------
@@ -578,7 +613,8 @@ if (QUAY && BAY && BY[BAY]) {
 }
 window.__tong = kichBan ? kichBan.tong : 0;
 
-let demO = 0;
+let demO = 0, demTinh = 0;
+const camCu = new THREE.Matrix4(), pjCu = new THREE.Matrix4();
 function buoc(t) {
   songVaSuong(t);
   coMoc();
@@ -587,7 +623,7 @@ function buoc(t) {
   buocDiDao(t);
   if (bay) {
     const u = Math.min(1, (t - bay.t0) / bay.dur), k = ease(u);
-    camera.position.lerpVectors(bay.p0, bay.p1, k).y += Math.sin(Math.PI * k) * 700;   // vồng lên giữa đường như máy bay
+    camera.position.lerpVectors(bay.p0, bay.p1, k).y += Math.sin(Math.PI * k) * (bay.cung ?? 700);   // vồng lên giữa đường như máy bay
     controls.target.lerpVectors(bay.q0, bay.q1, k);
     camera.lookAt(controls.target);
     if (u >= 1) bay = null;
@@ -596,14 +632,28 @@ function buoc(t) {
   // giữ tâm nhìn trong khung bản đồ
   controls.target.x = Math.max(-RONG / 2, Math.min(RONG / 2, controls.target.x));
   controls.target.z = Math.max(-CAO / 2, Math.min(CAO / 2, controls.target.z));
-  renderer.render(scene, camera);
-  veNhan();
   if (kichBan && t >= kichBan.tong) document.body.dataset.xong = '1';
+  // góp ý 08/12 (nóng máy): chữ, tên đường chỉ tính lại khi máy quay đổi; đứng yên thì vẽ ~15 hình/giây cho mặt hồ còn gợn
+  camera.updateMatrixWorld();
+  const doi = canVe || !camCu.equals(camera.matrixWorld) || !pjCu.equals(camera.projectionMatrix);
+  if (!doi && !BUOC && (++demTinh % 4)) return;
+  renderer.render(scene, camera);
+  if (doi || BUOC) {
+    veNhan(); camCu.copy(camera.matrixWorld); pjCu.copy(camera.projectionMatrix); canVe = false;
+    if (CHAM_CT) CHAM_CT.visible = camera.position.distanceTo(controls.target) < 4500;
+    const az = Math.atan2(camera.position.x - controls.target.x, camera.position.z - controls.target.z);
+    if ($('#kim')) $('#kim').style.transform = 'rotate(' + az.toFixed(3) + 'rad)';
+  }
 }
-window.__canh = { camera, controls, BY, capNhatO };            // để kiểm thử chụp gần
+window.__canh = { camera, controls, BY, capNhatO, HOP_MOC, NOI_CUA_MOC };            // để kiểm thử chụp gần
 window.__ve = async (t) => { tAo = t; buoc(t); const cho = capNhatO(); if (cho.length) { await Promise.all(cho); buoc(t); } return new Promise((r) => requestAnimationFrame(() => r(true))); };
 $('#goi').hidden = true;
 document.body.dataset.san = '1';
+if (!QUAY && !BAY) {                                // câu gợi ý cho người mới, tự tắt khi chạm lần đầu
+  $('#goiy').hidden = false;
+  const tat = () => { $('#goiy').hidden = true; canvas.removeEventListener('pointerdown', tat); };
+  canvas.addEventListener('pointerdown', tat); setTimeout(tat, 9000);
+}
 controls.addEventListener('start', () => { if (!QUAY) { bay = null; dungDiDao(); } });   // khách tự vuốt thì thôi bay, thôi đi dạo
 
 // ---------- đi dạo tự động (anh Kha 08/12 "làm 1"; "bảng chữ bung ra không thú vị") ----------
@@ -611,16 +661,20 @@ controls.addEventListener('start', () => { if (!QUAY) { bay = null; dungDiDao();
 // (tên + một câu + ảnh xưa nhỏ). Muốn đọc thì bấm "Đọc chuyện" — lúc đó mới mở thẻ và tạm dừng đi dạo.
 const DI_DAO = ['cho_da_lat', 'nha_tho_chinh_toa_da_lat', 'ho_xuan_huong', 'khach_san_dalat_palace', 'ga_da_lat', 'dinh_iii', 'truong_cao_dang_da_lat', 'thac_cam_ly'].filter((id) => BY[id]);
 const BAY_S = 4, DUNG_S = 5, LUON = 0.09;              // bay 4 giây, dừng 5 giây, lượn 0,09 rad mỗi giây
-let diDao = null;                                    // { i, tiep, n, t1 }
+let diDao = null, diDaoTiep = 0;                     // diDaoTiep: nơi sẽ đi tiếp khi bấm lại (góp ý 08/12: đừng quay về từ đầu)
 const motCau = (x) => { const m = String(x || '').match(/^[^.!?]+[.!?]/); return (m ? m[0] : String(x || '')).slice(0, 140); };
-function dungDiDao() { if (!diDao) return; diDao = null; $('#didao').textContent = '▶ Đi dạo'; $('#phude').hidden = true; }
+function nutDiDao() { $('#didao').textContent = diDao ? '■ Dừng (' + diDao.i + '/' + DI_DAO.length + ')' : diDaoTiep > 0 ? '▶ Đi tiếp (' + (diDaoTiep + 1) + '/' + DI_DAO.length + ')' : '▶ Đi dạo'; }
+function dungDiDao() { if (!diDao) return; diDaoTiep = diDao.i < DI_DAO.length ? diDao.i : 0; diDao = null; $('#phude').hidden = true; nutDiDao(); canVe = true; }
+function batDauDiDao() { $('#tim_hop').hidden = true; $('#the').hidden = true; chon = null; lech(); diDao = { i: diDaoTiep, tiep: 0, n: null }; diDaoTiep = 0; nutDiDao(); }
 function phuDe(n) {
   const a = n.anh[0];
   $('#phude').innerHTML = (a ? '<img src="' + esc(a.tep) + '" alt="">' : '') +
     '<div><b>' + esc(n.tieu_de || n.ten) + '</b><span>' + esc(motCau(n.cau_mo)) + '</span>' +
-    '<button id="doc">Đọc chuyện</button></div>';
+    '<p class="pd_nut"><button id="lui" aria-label="Nơi trước">‹</button><button id="doc">Đọc chuyện</button><button id="toi" aria-label="Nơi sau">›</button></p></div>';
   $('#phude').hidden = false;
   $('#doc').onclick = () => { const m = diDao && diDao.n; dungDiDao(); if (m) moThe(m); };
+  $('#lui').onclick = () => { if (!diDao) return; diDao.i = Math.max(0, diDao.i - 2); diDao.tiep = 0; bay = null; };
+  $('#toi').onclick = () => { if (!diDao) return; diDao.tiep = 0; bay = null; };
 }
 function buocDiDao(t) {
   if (!diDao) return;
@@ -632,14 +686,41 @@ function buocDiDao(t) {
     camera.position.copy(controls.target).add(o); camera.lookAt(controls.target);
     return;
   }
-  if (diDao.i >= DI_DAO.length) { dungDiDao(); return; }
+  if (diDao.i >= DI_DAO.length) { dungDiDao(); diDaoTiep = 0; nutDiDao(); return; }
   const n = BY[DI_DAO[diDao.i]];
   $('#the').hidden = true; lech();
   bayToi(n, BAY_S, t); phuDe(n);
   diDao.n = n; diDao.i++; diDao.tc = 0; diDao.tiep = t + BAY_S + DUNG_S;
-  $('#didao').textContent = '■ Dừng (' + diDao.i + '/' + DI_DAO.length + ')';
+  nutDiDao();
 }
-$('#didao').onclick = () => { if (diDao) dungDiDao(); else { $('#tim_hop').hidden = true; $('#the').hidden = true; chon = null; lech(); diDao = { i: 0, tiep: 0, n: null }; } };
+$('#didao').onclick = () => { if (diDao) dungDiDao(); else batDauDiDao(); };
+
+// ---------- la bàn, toàn cảnh (góp ý 08/12: xoay vài vòng là lạc hướng) ----------
+const GOC0 = { p: camera.position.clone(), q: controls.target.clone() };
+$('#labam').onclick = () => {
+  const o = new THREE.Vector3().subVectors(camera.position, controls.target), r = Math.hypot(o.x, o.z);
+  bay = { t0: now(), dur: 0.9, p0: camera.position.clone(), q0: controls.target.clone(), p1: new THREE.Vector3(controls.target.x, camera.position.y, controls.target.z + r), q1: controls.target.clone(), cung: 0 };
+};
+$('#toan').onclick = () => {
+  dungDiDao(); $('#the').hidden = true; chon = null; lech(); if (!BUOC) history.replaceState(null, '', location.pathname);
+  bay = { t0: now(), dur: 2, p0: camera.position.clone(), q0: controls.target.clone(), p1: GOC0.p.clone(), q1: GOC0.q.clone(), cung: 300 };
+};
+
+// ---------- tên đường 1963 → nay (bấm tên đường, tìm tên đường) ----------
+const TEN_DOI = { ds: [], nguon: '' };
+lay('../du_lieu/street_names_1963.json', 'json').then((d) => {
+  TEN_DOI.nguon = typeof d.nguon === 'string' ? d.nguon : '';
+  TEN_DOI.ds = (d.duong || []).filter((x) => x.pts && x.pts.length).map((x) => {
+    const c = x.pts[Math.floor(x.pts.length / 2)];
+    return { duong: true, id: 'duong' + x.so, ten: x.ten, nay: x.nay || '', lon: c[0], lat: c[1], khoa: boDau(x.ten + ' ' + (x.nay || '')) };
+  });
+}).catch(() => {});
+lopD.style.pointerEvents = 'none';
+lopD.addEventListener('click', (e) => {
+  const tx = e.target.closest('text'); if (!tx) return;
+  const ten = tx.textContent, d = TEN_DOI.ds.find((x) => x.ten === ten) || { ten, nay: '' };
+  dungDiDao(); moTheDuong(d);
+});
 
 // ---------- tìm nơi (anh Kha 08/12 "làm 3") ----------
 const boDau = (x) => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'd').toLowerCase();
@@ -647,11 +728,16 @@ NOI.forEach((n) => { n.khoa = boDau([n.ten, n.tieu_de, n.ten_cu, n.ten_1963, n.n
 $('#tim').onclick = () => { const h = $('#tim_hop'); h.hidden = !h.hidden; if (!h.hidden) { dungDiDao(); $('#tim_o').value = ''; veKetQua(); $('#tim_o').focus(); } };
 function veKetQua() {
   const q = boDau($('#tim_o').value.trim());
-  const ds = NOI.filter((n) => !q || n.khoa.includes(q)).sort((a, b) => (!!a.ct) - (!!b.ct) || a.ten.localeCompare(b.ten, 'vi')).slice(0, 40);
-  $('#tim_ds').innerHTML = ds.length ? ds.map((n) => '<button data-id="' + esc(n.id) + '">' + esc(n.ten) + (n.ct ? '<small> · số ' + esc(n.id.slice(2)) + ' năm 1963</small>' : (n.ten_cu ? '<small> · xưa: ' + esc(n.ten_cu) + '</small>' : '')) + '</button>').join('') : '<p class="ghi">Không thấy nơi nào.</p>';
+  const ds = NOI.filter((n) => !q || n.khoa.includes(q)).sort((a, b) => (!!a.ct) - (!!b.ct) || a.ten.localeCompare(b.ten, 'vi')).concat(q ? TEN_DOI.ds.filter((d) => d.khoa.includes(q)) : []).slice(0, 50);
+  $('#tim_ds').innerHTML = ds.length ? ds.map((n) => '<button data-id="' + esc(n.id) + '">' + (n.duong ? '🛣 ' : '') + esc(n.ten) + (n.duong ? '<small> · nay: ' + esc(n.nay || 'chưa rõ') + '</small>' : n.ct ? '<small> · số ' + esc(n.id.slice(2)) + ' năm 1963</small>' : (n.ten_cu ? '<small> · xưa: ' + esc(n.ten_cu) + '</small>' : '')) + '</button>').join('') : '<p class="ghi">Không thấy nơi nào.</p>';
 }
 $('#tim_o').oninput = veKetQua;
-$('#tim_ds').onclick = (e) => { const b = e.target.closest('button'); if (!b) return; const n = BY[b.dataset.id]; $('#tim_hop').hidden = true; bayToi(n); moThe(n); };
+$('#tim_ds').onclick = (e) => {
+  const b = e.target.closest('button'); if (!b) return; $('#tim_hop').hidden = true;
+  const d = TEN_DOI.ds.find((x) => x.id === b.dataset.id);
+  if (d) { bayToi({ v: new THREE.Vector3(toX(d.lon), toY(d.lon, d.lat) + 18, toZ(d.lat)) }); chon = null; moTheDuong(d); return; }
+  const n = BY[b.dataset.id]; bayToi(n); moThe(n);
+};
 if (!BUOC) {
   renderer.setAnimationLoop(() => buoc(now()));
   if (!QUAY && BAY && BY[BAY]) { bayToi(BY[BAY]); moThe(BY[BAY]); }

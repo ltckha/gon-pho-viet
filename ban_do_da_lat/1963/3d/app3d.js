@@ -265,8 +265,12 @@ const NGAN = {
 "Ty Bưu điện Đà Lạt": "Bưu điện"
 };
 const tenNgan = (t) => NGAN[t] || t;
-// nơi nằm ngay chỗ hình mốc (≤90 m) → tên nơi bám theo đầu hình
-NOI.forEach((n) => { n.moc = MOC.find((sp) => Math.hypot(sp.position.x - n.v.x, sp.position.z - n.v.z) < 90) || null; });
+// nơi nằm ngay chỗ hình mốc (≤90 m, lấy hình gần nhất; xa hơn thì dễ gắn nhầm tên nơi bên cạnh lên hình) → tên nơi bám theo đầu hình
+NOI.forEach((n) => {
+  let tot = null, dm = 90;
+  MOC.forEach((sp) => { const d = Math.hypot(sp.position.x - n.v.x, sp.position.z - n.v.z); if (d < dm) { dm = d; tot = sp; } });
+  n.moc = tot;
+});
 {
   const c = document.createElement('canvas'); c.width = c.height = 64;
   const g = c.getContext('2d');
@@ -315,6 +319,17 @@ function veNhan() {
     n.sx = (sv.x + 1) / 2 * w; n.sy = (1 - sv.y) / 2 * h; n.d = camera.position.distanceTo(n.v);
     if (!QUAY || n === chon) uu.push(n);
   });
+  // hộp các hình mốc trên màn hình: tên nơi và tên đường đều né, chỉ tên của chính nơi đó được nằm sát đầu hình
+  const hopMoc = new Map();
+  if (!QUAY) MOC.forEach((sp) => {
+    if (!sp.visible) return;
+    sv.copy(sp.position).project(camera); if (sv.z > 1) return;
+    const x = (sv.x + 1) / 2 * w, y = (1 - sv.y) / 2 * h;
+    sv.copy(sp.position).addScaledVector(len, sp.scale.y * 0.92).project(camera);
+    const yt = (1 - sv.y) / 2 * h, r = Math.max(8, (y - yt) * 0.55);
+    const b = [x - r, yt, x + r, y + 4];
+    hopMoc.set(sp, b); boxes.push(b);
+  });
   uu.sort((a, b) => (b === chon) - (a === chon) || (b.anh.length > 0) - (a.anh.length > 0) || a.d - b.d);
   const MAX = QUAY ? 1 : w < 600 ? 7 : 18;
   let k = 0;
@@ -322,7 +337,8 @@ function veNhan() {
     if (k >= MAX) break;
     const bw = tenNgan(n.ten).length * 7.2 + 16, bh = 24, x0 = n.sx - bw / 2, y0 = n.sy - bh - 10;
     if (n !== chon && (y0 < 64 || y0 + bh > h - 40)) continue;
-    if (n !== chon && boxes.some((b) => x0 < b[2] && x0 + bw > b[0] && y0 < b[3] && y0 + bh > b[1])) continue;
+    const cuaMinh = n.moc ? hopMoc.get(n.moc) : null;
+    if (n !== chon && boxes.some((b) => b !== cuaMinh && x0 < b[2] && x0 + bw > b[0] && y0 < b[3] && y0 + bh > b[1])) continue;
     boxes.push([x0 - 4, y0 - 4, x0 + bw + 4, y0 + bh + 4]);
     let e = pool[k]; if (!e) { e = document.createElement('div'); e.className = 'ten'; nhan.appendChild(e); pool.push(e); }
     e.textContent = tenNgan(n.ten); e.style.left = n.sx + 'px'; e.style.top = n.sy + 'px'; e.hidden = false;
@@ -353,14 +369,6 @@ const QUA = 36;                                            // số điểm mỗi
 function veTenDuong(w, h, boxes, sv, len) {
   let k = 0;
   if (!QUAY) {
-    MOC.forEach((sp) => {                                  // hộp hình mốc trên màn hình
-      if (!sp.visible) return;
-      sv.copy(sp.position).project(camera); if (sv.z > 1) return;
-      const x = (sv.x + 1) / 2 * w, y = (1 - sv.y) / 2 * h;
-      sv.copy(sp.position).addScaledVector(len, sp.scale.y * 0.9).project(camera);
-      const yt = (1 - sv.y) / 2 * h, r = Math.max(8, (y - yt) * 0.55);
-      boxes.push([x - r, yt, x + r, y + 4]);
-    });
     const MAXD = w < 600 ? 10 : 24, cx = w / 2, cy = h / 2, ung = [];
     DUONG.forEach((d, di) => d.tam.forEach((ti) => {
       sv.copy(d.v[ti]).project(camera);

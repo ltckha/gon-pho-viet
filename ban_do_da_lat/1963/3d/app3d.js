@@ -277,9 +277,10 @@ const nhan = $('#nhan'), pool = [];
 let chon = null;
 function veNhan() {
   const w = innerWidth, h = innerHeight, boxes = [], uu = [];
-  const sv = new THREE.Vector3();
+  const sv = new THREE.Vector3(), len = new THREE.Vector3(0, 1, 0).applyQuaternion(camera.quaternion);
   NOI.forEach((n) => {
-    if (n.moc) sv.copy(n.moc.position).y += n.moc.scale.y * 0.92; else sv.copy(n.v);   // có hình mốc: tên đặt trên đầu hình, không đè
+    // có hình mốc: tên đặt trên đầu hình (hình đứng theo màn hình nên nâng theo chiều 'lên' của máy quay, không theo mặt đất)
+    if (n.moc) sv.copy(n.moc.position).addScaledVector(len, n.moc.scale.y * 0.95); else sv.copy(n.v);
     sv.project(camera);
     if (sv.z > 1 || sv.x < -1 || sv.x > 1 || sv.y < -1 || sv.y > 1) { n.sx = null; return; }
     n.sx = (sv.x + 1) / 2 * w; n.sy = (1 - sv.y) / 2 * h; n.d = camera.position.distanceTo(n.v);

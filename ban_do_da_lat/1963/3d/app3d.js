@@ -352,7 +352,7 @@ function veTenDuong(w, h, boxes, sv, len) {
       const yt = (1 - sv.y) / 2 * h, r = Math.max(8, (y - yt) * 0.55);
       boxes.push([x - r, yt, x + r, y + 4]);
     });
-    const MAXD = w < 600 ? 8 : 22, cx = w / 2, cy = h / 2, ung = [];
+    const MAXD = w < 600 ? 10 : 24, cx = w / 2, cy = h / 2, ung = [];
     const A = new THREE.Vector3(), B = new THREE.Vector3();
     DUONG.forEach((d, di) => d.khuc.forEach((kh) => {
       A.copy(kh[0]).project(camera); B.copy(kh[1]).project(camera);
@@ -360,8 +360,8 @@ function veTenDuong(w, h, boxes, sv, len) {
       const ax = (A.x + 1) / 2 * w, ay = (1 - A.y) / 2 * h, bx = (B.x + 1) / 2 * w, by = (1 - B.y) / 2 * h;
       const mx = (ax + bx) / 2, my = (ay + by) / 2;
       if (mx < 20 || mx > w - 20 || my < 70 || my > h - 40) return;
-      const dai = Math.hypot(bx - ax, by - ay), rong = d.ten.length * 6.4 + 6;
-      if (dai < rong * 0.4) return;                        // khúc trên màn hình quá ngắn so với chữ → chưa đặt (chữ được thò ra hai đầu khúc thẳng)
+      const dai = Math.hypot(bx - ax, by - ay), rong = d.ten.length * 7 + 6;
+      if (dai < rong * 0.3) return;                        // khúc trên màn hình quá ngắn so với chữ → chưa đặt (chữ được thò ra hai đầu khúc thẳng)
       let g = Math.atan2(by - ay, bx - ax);
       if (g > Math.PI / 2) g -= Math.PI; else if (g < -Math.PI / 2) g += Math.PI;   // chữ luôn đọc xuôi
       ung.push({ di, ten: d.ten, mx, my, g, rong, uu: Math.hypot(mx - cx, my - cy) - di * 0.4 });

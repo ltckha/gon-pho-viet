@@ -122,7 +122,7 @@ def main(dem_path):
     meta['ten_duong'] = {'so_cho': sum(1 for _ in NHAN), 'nguon': 'ten_duong trong du_lieu/map_layers_1963.json (121 tên in trên bản đồ 1963)'}
     # Tên đường NỔI (anh Kha 08/12 "sa bàn chưa gắn tên đường"): chữ in trên ô nét chỉ đọc được khi phóng sát,
     # nên trang tự đặt tên đường lên màn hình dọc theo khúc đường thẳng. Ở đây chỉ dọn sẵn các khúc thẳng:
-    # cứ ~300 m lấy một chỗ, nới đều hai phía tới khi đường cong quá 20° hoặc dài 450 m; khúc ngắn dưới 90 m bỏ.
+    # cứ ~160 m lấy một chỗ, nới đều hai phía tới khi đường cong quá 28° hoặc dài 450 m; khúc ngắn dưới 60 m bỏ.
     TD3 = []
     for td in L.get('ten_duong', []):
         pts = [m_xy(*c) for c in td['pts']]
@@ -143,13 +143,13 @@ def main(dem_path):
             if not gocs: return 99
             return max(abs((g - gocs[0] + math.pi) % (2 * math.pi) - math.pi) for g in gocs)
         khuc = []
-        n_ = max(1, int(tong // 300))
+        n_ = max(1, int(tong // 160))
         for i in range(n_):
             tam = tong * (i + 0.5) / n_
             r = 0
-            while r < 225 and tam - r - 15 >= 0 and tam + r + 15 <= tong and lech_goc(tam - r - 15, tam + r + 15) < math.radians(20):
+            while r < 225 and tam - r - 15 >= 0 and tam + r + 15 <= tong and lech_goc(tam - r - 15, tam + r + 15) < math.radians(28):
                 r += 15
-            if 2 * r < 90:
+            if 2 * r < 60:
                 continue
             a0, b0 = diem2(tam - r), diem2(tam + r)
             khuc.append([*[round(v, 6) for v in xy_ll(a0[0], a0[1])], *[round(v, 6) for v in xy_ll(b0[0], b0[1])]])

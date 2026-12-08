@@ -234,7 +234,17 @@ function songVaSuong(t) { songTex.offset.set(t * 0.006, t * 0.004); }   // mặt
 
 
 // ---------- các nơi có chuyện ----------
-const NOI = noiData.noi.map((n) => ({ ...n, v: new THREE.Vector3(toX(n.lon), toY(n.lon, n.lat) + 18, toZ(n.lat)) }));
+// công trình đánh số trên bản đồ 1963 chưa có chuyện riêng: thẻ ngắn (tên 1963, nay là gì, mốc năm) — anh Kha 08/12 "làm 3"
+const CHUNG = /^(Miếu|Chùa|Nhà Thờ|Trường Học|Sân Vận Động|Thư Viện)$/;          // tên 1963 quá chung → nhãn lấy tên nay
+const CT = (noiData.cong_trinh || []).map((c) => {
+  const nayNgan = (c.nay || '').split(/[,(]/)[0].trim();
+  return { id: 'ct' + c.so, ct: true, lon: c.lon, lat: c.lat, anh: [], nguon: c.nguon || [],
+    ten: CHUNG.test(c.ten_1963) && nayNgan ? nayNgan : c.ten_1963, tieu_de: c.ten_1963, ten_cu: '', ten_1963: c.ten_1963, nay: c.nay,
+    cau_mo: c.mo_ta || '',
+    bai_ke: (c.moc || []).map((m) => (m.nam ? m.nam + ' — ' : '') + m.su_kien).join('\n'),
+    vi_tri: 'công trình số ' + c.so + ' trên bản đồ 1963 (' + c.ten_1963 + ')' };
+});
+const NOI = noiData.noi.concat(CT).map((n) => ({ ...n, v: new THREE.Vector3(toX(n.lon), toY(n.lon, n.lat) + 18, toZ(n.lat)) }));
 const BY = Object.fromEntries(NOI.map((n) => [n.id, n]));
 // tên ngắn trên bản đồ (anh Kha 08/12: 'nhà thờ chánh toà thôi, cần gì ghi dài'); thẻ chuyện vẫn ghi tên đầy đủ
 const NGAN = {
@@ -330,7 +340,7 @@ function veNhan() {
     const b = [x - r, yt, x + r, y + 4];
     hopMoc.set(sp, b); boxes.push(b);
   });
-  uu.sort((a, b) => (b === chon) - (a === chon) || (b.anh.length > 0) - (a.anh.length > 0) || a.d - b.d);
+  uu.sort((a, b) => (b === chon) - (a === chon) || (!b.ct) - (!a.ct) || (b.anh.length > 0) - (a.anh.length > 0) || a.d - b.d);
   const MAX = QUAY ? 1 : w < 600 ? 7 : 18;
   let k = 0;
   for (const n of uu) {
@@ -470,13 +480,22 @@ function moThe(n) {
   if (QUAY) return;
   const a = n.anh[0];
   $('#the_nd').innerHTML =
-    '<h2>' + esc(n.tieu_de || n.ten) + '</h2><p class="cu">' + esc(n.ten) + (n.ten_cu ? ' · xưa: ' + esc(n.ten_cu) : '') + '</p>' + (n.vi_tri ? '<p class="ghi">📍 Ghim đặt theo ' + esc(n.vi_tri) + '</p>' : '') +
+    '<h2>' + esc(n.tieu_de || n.ten) + '</h2><p class="cu">' + (n.ct ? (n.nay ? 'Nay: ' + esc(n.nay) : 'Năm 1963') : esc(n.ten) + (n.ten_cu ? ' · xưa: ' + esc(n.ten_cu) : '')) + '</p>' + (n.vi_tri ? '<p class="ghi">📍 Ghim đặt theo ' + esc(n.vi_tri) + '</p>' : '') +
     (a ? '<img src="' + esc(a.tep) + '" alt="' + esc(a.thay_gi) + '" loading="lazy"><p class="ghi">' + esc(a.nam) + (a.thay_gi ? ' · ' + esc(a.thay_gi) : '') +
       '<br>Ảnh: ' + esc(a.tac_gia) + ' · ' + esc(a.giay_phep) + (a.trang ? ' · <a href="' + esc(a.trang) + '" target="_blank" rel="noopener">nguồn</a>' : '') + '</p>' : '') +
     (n.cau_mo ? '<p class="mo">' + esc(n.cau_mo) + '</p>' : '') +
-    '<details open><summary>Nghe kể</summary><div class="bai">' + esc(n.bai_ke) + '</div></details>' +
+    (n.bai_ke ? '<details open><summary>' + (n.ct ? 'Mốc năm' : 'Nghe kể') + '</summary><div class="bai">' + esc(n.bai_ke) + '</div></details>' : '') +
+    '<p><button class="gui" id="gui">🔗 Gửi link nơi này</button> <span id="gui_bao" class="ghi"></span></p>' +
     (n.nguon.length ? '<details class="nguon"><summary>Nguồn</summary>' + n.nguon.map((u) => '<div><a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(u) + '</a></div>').join('') + '</details>' : '');
   $('#the').hidden = false; $('#the').scrollTop = 0; lech();
+  // gửi link: người nhận mở là sa bàn bay thẳng tới nơi này (?bay=mã nơi)
+  $('#gui').onclick = async () => {
+    const url = location.origin + location.pathname + '?bay=' + encodeURIComponent(n.id);
+    try {
+      if (navigator.share) { await navigator.share({ title: (n.tieu_de || n.ten) + ' — Sa bàn Đà Lạt 1963', url }); return; }
+      await navigator.clipboard.writeText(url); $('#gui_bao').textContent = 'Đã chép link, dán vào Zalo / Facebook là được';
+    } catch (e) { if (e && e.name === 'AbortError') return; $('#gui_bao').textContent = url; }
+  };
 }
 $('#dong').onclick = () => { $('#the').hidden = true; chon = null; lech(); };
 
@@ -517,6 +536,7 @@ function buoc(t) {
   coMoc();
   if (!BUOC && ++demO % 15 === 0) capNhatO();          // khoảng 4 lần mỗi giây
   if (kichBan) kichBan.cb(t);
+  buocDiDao(t);
   if (bay) {
     const u = Math.min(1, (t - bay.t0) / bay.dur), k = ease(u);
     camera.position.lerpVectors(bay.p0, bay.p1, k).y += Math.sin(Math.PI * k) * 700;   // vồng lên giữa đường như máy bay
@@ -536,7 +556,33 @@ window.__canh = { camera, controls, BY, capNhatO };            // để kiểm t
 window.__ve = async (t) => { tAo = t; buoc(t); const cho = capNhatO(); if (cho.length) { await Promise.all(cho); buoc(t); } return new Promise((r) => requestAnimationFrame(() => r(true))); };
 $('#goi').hidden = true;
 document.body.dataset.san = '1';
-controls.addEventListener('start', () => { if (!QUAY) bay = null; });   // khách tự vuốt thì thôi bay
+controls.addEventListener('start', () => { if (!QUAY) { bay = null; dungDiDao(); } });   // khách tự vuốt thì thôi bay, thôi đi dạo
+
+// ---------- đi dạo tự động (anh Kha 08/12 "làm 1"): bay lần lượt qua các nơi quen, mỗi nơi mở thẻ chuyện ----------
+const DI_DAO = ['cho_da_lat', 'nha_tho_chinh_toa_da_lat', 'ho_xuan_huong', 'khach_san_dalat_palace', 'ga_da_lat', 'dinh_iii', 'truong_cao_dang_da_lat', 'thac_cam_ly'].filter((id) => BY[id]);
+let diDao = null;                                    // { i, tiep }
+function dungDiDao() { if (!diDao) return; diDao = null; $('#didao').textContent = '▶ Đi dạo'; }
+function buocDiDao(t) {
+  if (!diDao || bay || t < diDao.tiep) return;
+  if (diDao.i >= DI_DAO.length) { dungDiDao(); return; }
+  const n = BY[DI_DAO[diDao.i]];
+  bayToi(n, 4, t); moThe(n);
+  diDao.i++; diDao.tiep = t + 4 + 9;                 // bay 4 giây, dừng đọc 9 giây
+  $('#didao').textContent = '■ Dừng (' + diDao.i + '/' + DI_DAO.length + ')';
+}
+$('#didao').onclick = () => { if (diDao) dungDiDao(); else { $('#tim_hop').hidden = true; diDao = { i: 0, tiep: 0 }; } };
+
+// ---------- tìm nơi (anh Kha 08/12 "làm 3") ----------
+const boDau = (x) => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'd').toLowerCase();
+NOI.forEach((n) => { n.khoa = boDau([n.ten, n.tieu_de, n.ten_cu, n.ten_1963, n.nay].join(' ')); });
+$('#tim').onclick = () => { const h = $('#tim_hop'); h.hidden = !h.hidden; if (!h.hidden) { dungDiDao(); $('#tim_o').value = ''; veKetQua(); $('#tim_o').focus(); } };
+function veKetQua() {
+  const q = boDau($('#tim_o').value.trim());
+  const ds = NOI.filter((n) => !q || n.khoa.includes(q)).sort((a, b) => (!!a.ct) - (!!b.ct) || a.ten.localeCompare(b.ten, 'vi')).slice(0, 40);
+  $('#tim_ds').innerHTML = ds.length ? ds.map((n) => '<button data-id="' + esc(n.id) + '">' + esc(n.ten) + (n.ct ? '<small> · số ' + esc(n.id.slice(2)) + ' năm 1963</small>' : (n.ten_cu ? '<small> · xưa: ' + esc(n.ten_cu) + '</small>' : '')) + '</button>').join('') : '<p class="ghi">Không thấy nơi nào.</p>';
+}
+$('#tim_o').oninput = veKetQua;
+$('#tim_ds').onclick = (e) => { const b = e.target.closest('button'); if (!b) return; const n = BY[b.dataset.id]; $('#tim_hop').hidden = true; bayToi(n); moThe(n); };
 if (!BUOC) {
   renderer.setAnimationLoop(() => buoc(now()));
   if (!QUAY && BAY && BY[BAY]) { bayToi(BY[BAY]); moThe(BY[BAY]); }

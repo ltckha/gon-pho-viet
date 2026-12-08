@@ -417,7 +417,23 @@ def main(dem_path):
         ra.append({'id': n['id'], 'ten': n['ten_nay'], 'ten_cu': n.get('ten_cu'), 'lon': n['lon'], 'lat': n['lat'],
                    'tieu_de': ck.get('tieu_de', ''), 'cau_mo': ck.get('cau_mo', ''), 'bai_ke': ck.get('bai_ke', ''),
                    'nguon': (ck.get('nguon') or [])[:6], 'anh': anh, 'vi_tri': n['vi_tri']})
-    json.dump({'nguon': 'ban_do_da_lat/chuyen_xua/stories_old_photos.json', 'noi': ra},
+    # công trình đánh số trên bản đồ 1963 có dữ liệu (places_1963.json) mà chưa có chuyện riêng → ghim + thẻ ngắn
+    # (tên 1963, nay là gì, mốc năm, nguồn) — anh Kha 08/12 "làm 3": đủ công trình + tìm được trên sa bàn
+    da_co = {str((n.get('the_1963') or {}).get('so')) for n in st['noi'] if (n.get('the_1963') or {}).get('so') is not None and n.get('chuyen_ke')}
+    P63 = json.load(open(os.path.join(ROOT, 'ban_do_da_lat/1963/du_lieu/places_1963.json'), encoding='utf-8'))['dia_diem']
+    ct_ra = []
+    for q in P63:
+        k = str(q['so'])
+        if k in da_co or k not in CT:
+            continue
+        c = CT[k]
+        if not (lon0 <= c['lon'] <= lon1 and lat0 <= c['lat'] <= lat1):
+            continue
+        nay = q.get('nay') or {}
+        ct_ra.append({'so': q['so'], 'ten_1963': q.get('ten_1963') or c.get('ten'), 'nay': nay.get('ten', ''), 'mo_ta': nay.get('mo_ta', ''),
+                      'moc': [{'nam': m.get('nam', ''), 'su_kien': m.get('su_kien', '')} for m in (q.get('moc') or [])][:8],
+                      'nguon': [u.get('link') if isinstance(u, dict) else u for u in (nay.get('nguon') or [])][:4], 'lon': c['lon'], 'lat': c['lat']})
+    json.dump({'nguon': 'ban_do_da_lat/chuyen_xua/stories_old_photos.json + ban_do_da_lat/1963/du_lieu/places_1963.json', 'noi': ra, 'cong_trinh': ct_ra},
               open(os.path.join(OUT, 'places_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     # hình mốc cho CẢNH (thác, hồ, thung lũng — không phải công trình đánh số): cắm đúng chỗ ghim của nơi đó (Spark đợt 73)
     MOC_CANH = {'thac_cam_ly': 'thac_cam_ly_1963', 'ho_than_tho': 'ho_than_tho_1963', 'thung_lung_tinh_yeu': 'thung_lung_tinh_yeu_1963'}
@@ -426,7 +442,7 @@ def main(dem_path):
         if h and os.path.exists(os.path.join(ROOT, 'ban_do_da_lat/1963/tranh_ai/icon_%s.webp' % h)):
             meta['moc'].append({'so': None, 'id': r['id'], 'ten': r['ten'], 'lon': r['lon'], 'lat': r['lat'], 'hinh': '../tranh_ai/icon_%s.webp' % h})
     json.dump(meta, open(os.path.join(OUT, 'meta_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    print('lưới %dx%d, cao %.0f–%.0f m · ảnh %dx%d · %d nơi có ghim đúng chỗ 1963 (%d chuyện không có vị trí 1963, không ghim) · %d cây · %d hồ' % (nx, ny, g.min(), g.max(), W, H, len(ra), bo_ghim, meta['cay']['so'], len(meta['nuoc'])))
+    print('lưới %dx%d, cao %.0f–%.0f m · ảnh %dx%d · %d nơi có ghim đúng chỗ 1963 (%d chuyện không có vị trí 1963, không ghim) · %d công trình 1963 thẻ ngắn · %d cây · %d hồ' % (nx, ny, g.min(), g.max(), W, H, len(ra), bo_ghim, len(ct_ra), meta['cay']['so'], len(meta['nuoc'])))
 
 
 if __name__ == '__main__':

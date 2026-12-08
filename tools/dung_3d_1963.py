@@ -194,7 +194,7 @@ def main(dem_path):
 
         polys(L.get('khu', []), '#e6d8bc')
         polys(L.get('vuon', []), '#cfd6a4')
-        polys(L.get('dam', []), '#dceae8')
+        polys(L.get('dam', []), '#c4d4ad')            # đầm cỏ ẩm (trước màu trắng xanh, nhìn như vết loang)
         polys(L.get('rung', []), '#cfe3b5')
         polys(L.get('rung_ram', []), '#b9d69c')
         for kv in L.get('khuon_vien', []):
@@ -202,7 +202,13 @@ def main(dem_path):
             d.line(q + q[:1], fill=(156, 112, 70, 110), width=max(1, int(2 / mpp)))
         for q in L.get('dong_muc', []):
             d.line([P(*c) for c in q], fill=(185, 138, 82, 120), width=max(1, int(1.6 / mpp)))
-        polys(L.get('nuoc', []), '#a9d3e3', '#6fa9c0', max(1, int(2 / mpp)))
+        # lòng hồ: giữa đậm, sát bờ nhạt (mặt nước trong suốt một phần nên thấy độ sâu)
+        polys(L.get('nuoc', []), '#5f93ab')
+        for q in L.get('nuoc', []):
+            if len(q) >= 3:
+                pq = [P(*c) for c in q]
+                for wb, col in ((30, (104, 152, 176, 255)), (20, (126, 174, 195, 255)), (11, (152, 196, 212, 255)), (4, (180, 214, 222, 255))):
+                    d.line(pq + pq[:1], fill=col, width=max(1, int(wb / mpp)), joint='curve')
 
         KX, KY = 111320 * math.cos(math.radians(11.94)), 110574
 
@@ -241,10 +247,10 @@ def main(dem_path):
         long_ = {1: ('#77726a', 12), 2: ('#837d73', 9.5), 3: ('#9b9588', 7), 4: ('#bd875a', 4.6)}
         roads = sorted(L['duong'], key=lambda r: -r['loai'])
         # bóng mép đường (nắng từ hướng Tây Bắc): một vệt tối mờ lệch ~2,5 m về Đông Nam → mặt đường như có gờ nổi
-        dlo, dla = 2.5 / (111320 * kx), -2.5 / 110574
+        dlo, dla = 1.6 / (111320 * kx), -1.6 / 110574
         for r in roads:
             c, wm = vien.get(r['loai'], vien[4])
-            line([[x_ + dlo, y_ + dla] for x_, y_ in r['pts']], (60, 52, 40, 70), wm + 2)
+            line([[x_ + dlo, y_ + dla] for x_, y_ in r['pts']], (60, 52, 40, 34), wm + 1.5)
         for r in roads:
             c, wm = vien.get(r['loai'], vien[4]); line(r['pts'], c, wm)
         for r in roads:
@@ -270,9 +276,19 @@ def main(dem_path):
         # toạ độ mét tính từ góc khung lớn (số nhỏ → float32 đủ chính xác, đỡ tốn bộ nhớ khi ô 3072 điểm)
         X = ((np.linspace(la0, la1, W_) - lon0) * 111320 * kx).astype(np.float32)[None, :]
         Y = ((np.linspace(fa1, fa0, H_) - lat0) * 110574).astype(np.float32)[:, None]
-        k = (np.sin(X / 37.0 + np.sin(Y / 53.0) * 2.1) + np.sin(Y / 41.0 + np.sin(X / 61.0) * 1.7) + 0.6 * np.sin((X + Y) / 23.0)) * (0.07 / 2.6) + 1.0
+        # nhiễu "giá trị" (value noise) nhiều tầng theo toạ độ mét: loang tự nhiên, không lặp thành sọc chéo như bản sin cũ
+        def tang(c, seed):
+            gx, gy = X / c, Y / c
+            ix, iy = np.floor(gx), np.floor(gy)
+            fx, fy = gx - ix, gy - iy
+            fx = fx * fx * (3 - 2 * fx); fy = fy * fy * (3 - 2 * fy)
+            def h(a, b):
+                v = np.sin(a * 127.1 + b * 311.7 + seed * 74.7) * 43758.5453
+                return v - np.floor(v)
+            return ((h(ix, iy) * (1 - fx) + h(ix + 1, iy) * fx) * (1 - fy) + (h(ix, iy + 1) * (1 - fx) + h(ix + 1, iy + 1) * fx) * fy) * 2 - 1
+        k = 1.0 + 0.045 * tang(140.0, 1) + 0.03 * tang(47.0, 2) + 0.02 * tang(17.0, 3)
         if mpp < 1.5:
-            k += 0.035 * np.sin(X * 1.913 + Y * 0.771) * np.sin(X * 0.617 - Y * 2.239)
+            k += 0.025 * tang(3.1, 4)
         a *= k[..., None]
         np.clip(a, 0, 255, out=a)
         a = a.astype(np.uint8)

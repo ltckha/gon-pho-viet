@@ -13,6 +13,7 @@
   .tren > * { pointer-events: auto; }
   .nut { font: inherit; font-size: 15px; background: rgba(255, 250, 240, .94); color: var(--muc); border: 2px solid var(--vien); border-radius: 999px; padding: 8px 14px; text-decoration: none; cursor: pointer; }
   .tua { font-weight: 700; font-size: 16px; background: rgba(255, 250, 240, .9); border-radius: 999px; padding: 7px 12px; }
+  #quang { position: fixed; inset: 0; pointer-events: none; z-index: 1; background: radial-gradient(ellipse 75% 70% at 50% 52%, rgba(0,0,0,0) 55%, rgba(25,18,12,.38) 100%); }   /* quầng đèn phòng trưng bày */
   #nhan { position: fixed; inset: 0; pointer-events: none; z-index: 3; }
   .ten { position: absolute; transform: translate(-50%, -100%); white-space: nowrap; font-size: 12px; font-weight: 600; color: #3b2a17;
          background: rgba(255, 250, 240, .88); border: 1px solid #c9ae86; border-radius: 8px; padding: 2px 7px; margin-top: -10px; }
@@ -71,20 +72,30 @@
   .goi_nut button, .goi_nut a { font: inherit; font-size: 14px; background: #fffaf0; border: 1.5px solid var(--vien); border-radius: 999px; padding: 6px 14px; color: var(--muc); text-decoration: none; cursor: pointer; }
   @media (max-width: 430px) { .dai { display: none; } .tren .nut, .tua { font-size: 14px; padding: 6px 10px; }
     #tim_hop { top: calc(env(safe-area-inset-top, 0px) + 58px); right: 72px; left: 10px; } }
+  #vong { position: fixed; top: calc(env(safe-area-inset-top, 0px) + 58px); right: 72px; z-index: 6; background: var(--giay); border: 2px solid var(--vien); border-radius: 14px; padding: 6px; box-shadow: 0 6px 20px rgba(0,0,0,.2); display: flex; flex-direction: column; min-width: 210px; }
+  #vong[hidden] { display: none !important; }
+  #vong button { font: inherit; font-size: 15px; text-align: left; background: none; border: 0; border-bottom: 1px solid #e2d6c0; padding: 9px 8px; cursor: pointer; color: var(--muc); }
+  #vong button:last-child { border-bottom: 0; } #vong small { color: #7a6a52; }
+  .gan { margin: 10px 0; padding: 8px 10px; background: #efe6d3; border-radius: 12px; }
+  .gan b { display: block; font-size: 13px; color: var(--nau); margin-bottom: 4px; }
+  .gan button { display: block; width: 100%; text-align: left; font: inherit; font-size: 15px; background: none; border: 0; border-top: 1px solid #ddd0b8; padding: 7px 2px; cursor: pointer; color: var(--muc); }
+  .gan button:first-of-type { border-top: 0; } .gan small { color: #7a6a52; }
   .gui { font: inherit; font-size: 14px; background: #fffaf0; border: 1.5px solid var(--vien); border-radius: 999px; padding: 6px 12px; cursor: pointer; color: var(--muc); }
-  body.quay .tren, body.quay #the, body.quay #goi, body.quay .phai, body.quay #tim_hop, body.quay #phude, body.quay #goiy { display: none !important; }
+  body.quay .tren, body.quay #the, body.quay #goi, body.quay .phai, body.quay #tim_hop, body.quay #phude, body.quay #goiy, body.quay #vong, body.quay #quang { display: none !important; }
   body.quay #cong { font-size: 14px; }
 </style>
 <script type="importmap">{ "imports": { "three": "./three.module.min.js" } }</script>
 </head>
 <body>
 <canvas id="c"></canvas>
+<div id="quang" aria-hidden="true"></div>
 <div id="nhan"></div>
 <div class="tren">
   <a class="nut" href="../../../#da-lat-1963">← Bản đồ<span class="dai"> 1963</span></a>
   <span class="tua">Sa bàn <span class="dai">Đà Lạt </span>1963</span>
 </div>
-<div class="phai"><button class="nut" id="didao">▶ Đi dạo</button><button class="nut" id="tim" aria-label="Tìm nơi, tìm tên đường">🔍 Tìm</button><button class="nut tron" id="labam" aria-label="Xoay về hướng Bắc" title="Xoay về hướng Bắc"><span id="kim">▲</span><small>B</small></button><button class="nut tron" id="toan" aria-label="Xem toàn cảnh" title="Xem toàn cảnh">⤢</button></div>
+<div class="phai"><button class="nut" id="didao">▶ Đi dạo</button><button class="nut" id="tim" aria-label="Tìm nơi, tìm tên đường">🔍 Tìm</button><button class="nut tron" id="labam" aria-label="Xoay về hướng Bắc" title="Xoay về hướng Bắc"><span id="kim">▲</span><small>B</small></button><button class="nut tron" id="toan" aria-label="Xem toàn cảnh" title="Xem toàn cảnh">⤢</button><button class="nut tron" id="den" aria-label="Đổi ánh sáng sáng sớm / chiều vàng" title="Chiều vàng">🌇</button></div>
+<div id="vong" hidden></div>
 <div id="goiy" hidden>Vuốt để xoay · Chụm hai ngón để phóng · Bấm vào hình để nghe chuyện</div>
 <div id="phude" hidden></div>
 <div id="tim_hop" hidden><input id="tim_o" type="search" placeholder="Gõ tên: chợ, ga, Palace, chùa…" autocomplete="off"><div id="tim_ds"></div></div>

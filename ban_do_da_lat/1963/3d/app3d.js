@@ -280,7 +280,7 @@ function veNhan() {
   const sv = new THREE.Vector3(), len = new THREE.Vector3(0, 1, 0).applyQuaternion(camera.quaternion);
   NOI.forEach((n) => {
     // có hình mốc: tên đặt trên đầu hình (hình đứng theo màn hình nên nâng theo chiều 'lên' của máy quay, không theo mặt đất)
-    if (n.moc) sv.copy(n.moc.position).addScaledVector(len, n.moc.scale.y * 0.95); else sv.copy(n.v);
+    if (n.moc) sv.copy(n.moc.position).addScaledVector(len, n.moc.scale.y * 0.62); else sv.copy(n.v);
     sv.project(camera);
     if (sv.z > 1 || sv.x < -1 || sv.x > 1 || sv.y < -1 || sv.y > 1) { n.sx = null; return; }
     n.sx = (sv.x + 1) / 2 * w; n.sy = (1 - sv.y) / 2 * h; n.d = camera.position.distanceTo(n.v);

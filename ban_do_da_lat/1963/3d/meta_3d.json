@@ -8506,7 +8506,7 @@
    "ten": "Dinh Thị Trưởng",
    "lon": 108.43782,
    "lat": 11.94614,
-   "hinh": "../../../assets/vn/moc_dinh_tinh_truong.webp"
+   "hinh": "../tranh_ai/icon_dinh_thi_truong_1963.webp"
   },
   {
    "so": 20,
@@ -8514,6 +8514,13 @@
    "lon": 108.45253,
    "lat": 11.94356,
    "hinh": "../tranh_ai/icon_nha_dia_du_1963.webp"
+  },
+  {
+   "so": 23,
+   "ten": "Ty Bưu Điện",
+   "lon": 108.43791,
+   "lat": 11.93711,
+   "hinh": "../tranh_ai/icon_buu_dien_1963.webp"
   },
   {
    "so": 24,
@@ -8548,7 +8555,7 @@
    "ten": "Trung Tâm Nguyên Tử Lực Việt Nam",
    "lon": 108.45241,
    "lat": 11.95621,
-   "hinh": "../../../assets/vn/moc_vien_hat_nhan.webp"
+   "hinh": "../tranh_ai/icon_lo_nguyen_tu_1963.webp"
   },
   {
    "so": 41,
@@ -8558,6 +8565,13 @@
    "hinh": "../../../assets/vn/moc_benh_vien.webp"
   },
   {
+   "so": 42,
+   "ten": "Dưỡng Đường",
+   "lon": 108.4498,
+   "lat": 11.94083,
+   "hinh": "../tranh_ai/icon_biet_thu_lemoine_1963.webp"
+  },
+  {
    "so": 44,
    "ten": "Nhà Thờ Lớn",
    "lon": 108.43791,
@@ -8565,11 +8579,18 @@
    "hinh": "../tranh_ai/icon_nha_tho_lon_1963.webp"
   },
   {
+   "so": 45,
+   "ten": "Nhà Thờ",
+   "lon": 108.46629,
+   "lat": 11.94369,
+   "hinh": "../tranh_ai/icon_nha_nguyen_bien_duc_1963.webp"
+  },
+  {
    "so": 52,
    "ten": "Sân Cù",
    "lon": 108.44523,
    "lat": 11.948,
-   "hinh": "../../../assets/vn/moc_san_golf.webp"
+   "hinh": "../tranh_ai/icon_san_cu_1963.webp"
   },
   {
    "so": 53,
@@ -8591,6 +8612,13 @@
    "lon": 108.43687,
    "lat": 11.94974,
    "hinh": "../tranh_ai/icon_chua_linh_son_1963.webp"
+  },
+  {
+   "so": 63,
+   "ten": "Miếu",
+   "lon": 108.43421,
+   "lat": 11.93978,
+   "hinh": "../tranh_ai/icon_dinh_da_lat_1963.webp"
   },
   {
    "so": 66,
@@ -8632,7 +8660,7 @@
    "ten": "Tu Viện Saint Paul",
    "lon": 108.43607,
    "lat": 11.93709,
-   "hinh": "../../../assets/vn/moc_tu_vien_saint_paul.webp"
+   "hinh": "../tranh_ai/icon_tu_vien_saint_paul_1963.webp"
   },
   {
    "so": 76,
@@ -8647,6 +8675,13 @@
    "lon": 108.41491,
    "lat": 11.94322,
    "hinh": "../tranh_ai/icon_lang_nguyen_huu_hao_1963.webp"
+  },
+  {
+   "so": 79,
+   "ten": "Trường Adran",
+   "lon": 108.44254,
+   "lat": 11.93173,
+   "hinh": "../tranh_ai/icon_truong_adran_1963.webp"
   },
   {
    "so": 80,
@@ -8667,7 +8702,7 @@
    "ten": "Trường Nữ Học Oiseaux",
    "lon": 108.42229,
    "lat": 11.93877,
-   "hinh": "../../../assets/vn/moc_couvent_des_oiseaux.webp"
+   "hinh": "../tranh_ai/icon_couvent_des_oiseaux_1963.webp"
   },
   {
    "so": 87,
@@ -8681,7 +8716,7 @@
    "ten": "Trường Trung Học Trần Hưng Đạo",
    "lon": 108.43582,
    "lat": 11.96419,
-   "hinh": "../../../assets/vn/moc_dai_hoc_yersin.webp"
+   "hinh": "../tranh_ai/icon_truong_tran_hung_dao_1963.webp"
   },
   {
    "so": 102,

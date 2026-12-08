@@ -200,8 +200,6 @@ const MOC = [];
     scene.add(sp); MOC.push(sp);
   });
 }
-// nơi nằm ngay chỗ hình mốc (≤90 m) → tên nơi bám theo đầu hình
-NOI.forEach((n) => { n.moc = MOC.find((sp) => Math.hypot(sp.position.x - n.v.x, sp.position.z - n.v.z) < 90) || null; });
 // cỡ mốc theo khoảng cách: xa thì to đủ nhận ra, gần thì nhỏ lại cho khỏi che đường
 function coMoc() {
   MOC.forEach((sp) => {
@@ -238,6 +236,8 @@ function songVaSuong(t) { songTex.offset.set(t * 0.006, t * 0.004); }   // mặt
 // ---------- các nơi có chuyện ----------
 const NOI = noiData.noi.map((n) => ({ ...n, v: new THREE.Vector3(toX(n.lon), toY(n.lon, n.lat) + 18, toZ(n.lat)) }));
 const BY = Object.fromEntries(NOI.map((n) => [n.id, n]));
+// nơi nằm ngay chỗ hình mốc (≤90 m) → tên nơi bám theo đầu hình
+NOI.forEach((n) => { n.moc = MOC.find((sp) => Math.hypot(sp.position.x - n.v.x, sp.position.z - n.v.z) < 90) || null; });
 {
   const c = document.createElement('canvas'); c.width = c.height = 64;
   const g = c.getContext('2d');

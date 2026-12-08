@@ -170,20 +170,37 @@ HO.forEach((h) => {
 {
   const A = new Int16Array(await fetch(meta.cay.tep).then((r) => r.arrayBuffer()));
   const tong = A.length / 3, so = touch ? Math.min(tong, 26000) : tong;   // điện thoại vẽ ít cây hơn cho mượt (danh sách đã xáo nên vẫn đều)
-  const than = new THREE.CylinderGeometry(0.045, 0.06, 0.32, 4, 1, true); than.translate(0, 0.16, 0);   // ~22 mặt mỗi cây cho điện thoại nhẹ
-  const tan1 = new THREE.ConeGeometry(0.42, 0.55, 7, 1, true); tan1.translate(0, 0.5, 0);
-  const tan2 = new THREE.ConeGeometry(0.3, 0.45, 7, 1, true); tan2.translate(0, 0.8, 0);
-  const g = gop([[than, [0.42, 0.3, 0.2]], [tan1, [1, 1, 1]], [tan2, [1.08, 1.08, 1.05]]]);
+  // thông ba lá Đà Lạt (anh Kha 08/12 "cây thật hơn"): thân nâu đỏ cao mảnh, tán dồn lên nửa trên, ba tầng so le,
+  // tầng dưới tối, ngọn sáng hơn cho có khối; ~44 mặt mỗi cây (điện thoại vẫn nhẹ)
+  const than = new THREE.CylinderGeometry(0.035, 0.06, 0.62, 4, 1, true); than.translate(0, 0.31, 0);
+  const tan1 = new THREE.ConeGeometry(0.36, 0.34, 6, 1, true); tan1.translate(0, 0.6, 0);
+  const tan2 = new THREE.ConeGeometry(0.29, 0.32, 6, 1, true); tan2.rotateY(0.5); tan2.translate(0.02, 0.78, 0);
+  const tan3 = new THREE.ConeGeometry(0.17, 0.3, 6, 1, true); tan3.rotateY(1.1); tan3.translate(-0.01, 0.95, 0);
+  const g = gop([[than, [0.5, 0.31, 0.21]], [tan1, [0.82, 0.84, 0.82]], [tan2, [1, 1, 0.98]], [tan3, [1.16, 1.15, 1.08]]]);
   const m = new THREE.InstancedMesh(g, new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide }), so);
-  const xanh = [new THREE.Color(0x2f5a33), new THREE.Color(0x3b6a3a), new THREE.Color(0x2a5030), new THREE.Color(0x46743f)];
+  const xanh = [new THREE.Color(0x2e4d2c), new THREE.Color(0x36583a), new THREE.Color(0x3f5f35), new THREE.Color(0x29462e), new THREE.Color(0x45683d)];
   for (let i = 0; i < so; i++) {
     const x = A[i * 3], z = A[i * 3 + 1], s = A[i * 3 + 2] / 100;
-    tamThoi.position.set(x, yXZ(x, z) - 1, z); tamThoi.rotation.set(0, ngau() * 6.28, 0);
+    tamThoi.position.set(x, yXZ(x, z) - 1, z); tamThoi.rotation.set((ngau() - 0.5) * 0.08, ngau() * 6.28, (ngau() - 0.5) * 0.08);   // nghiêng nhẹ cho khỏi đều tăm tắp
     tamThoi.scale.set(11 * s, 22 * s * EX * 0.85, 11 * s); tamThoi.updateMatrix();
     m.setMatrixAt(i, tamThoi.matrix);
-    m.setColorAt(i, mau.copy(xanh[i % 4]).multiplyScalar(0.85 + ngau() * 0.3));
+    m.setColorAt(i, mau.copy(xanh[i % 5]).multiplyScalar(0.82 + ngau() * 0.32));
   }
   scene.add(m);
+  // bóng mờ dưới gốc mỗi cây (anh Kha 08/12 "cây đẹp hơn"): vệt tròn tối, lệch nhẹ về Đông Nam theo nắng
+  const cv = document.createElement('canvas'); cv.width = cv.height = 64;
+  const gc = cv.getContext('2d'), gr = gc.createRadialGradient(32, 32, 2, 32, 32, 31);
+  gr.addColorStop(0, 'rgba(30,38,20,0.55)'); gr.addColorStop(1, 'rgba(30,38,20,0)');
+  gc.fillStyle = gr; gc.fillRect(0, 0, 64, 64);
+  const bg = new THREE.PlaneGeometry(1, 1); bg.rotateX(-Math.PI / 2);
+  const bong = new THREE.InstancedMesh(bg, new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(cv), transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2 }), so);
+  for (let i = 0; i < so; i++) {
+    const x = A[i * 3] + 3, z = A[i * 3 + 1] + 3, s = A[i * 3 + 2] / 100;
+    tamThoi.position.set(x, yXZ(x, z) + 2.5, z); tamThoi.rotation.set(0, 0, 0); tamThoi.scale.set(16 * s, 1, 16 * s); tamThoi.updateMatrix();
+    bong.setMatrixAt(i, tamThoi.matrix);
+  }
+  bong.renderOrder = 1;
+  scene.add(bong);
 }
 
 // ---- hình mốc dựng đứng (anh Kha 08/12 "làm 1 2"): hình Spark đã có, cắm đúng công trình số N trên bản đồ 1963 ----

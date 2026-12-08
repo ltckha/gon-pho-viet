@@ -165,7 +165,7 @@ def main(dem_path):
     # Dùng cho tấm toàn cảnh (2048 / 4096) và 30 ô nét (anh Kha 08/12 "zoom vô còn chưa nét").
     def ve(la0, fa0, la1, fa1, Wt, Ht):
         S = 2
-        im = Image.new('RGB', (Wt * S, Ht * S), '#f4efe2')
+        im = Image.new('RGB', (Wt * S, Ht * S), '#dcdcb8')          # nền đồi cỏ (anh Kha 08/12 "thật hơn"; trước là màu giấy #f4efe2)
         d = ImageDraw.Draw(im, 'RGBA')
         mpp = (la1 - la0) * 111320 * kx / (Wt * S)
 
@@ -192,8 +192,8 @@ def main(dem_path):
                     d.line([(xa + (xb - xa) * s / dl, ya + (yb - ya) * s / dl), (xa + (xb - xa) * e / dl, ya + (yb - ya) * e / dl)], fill=color, width=wp)
                     s = e + off
 
-        polys(L.get('khu', []), '#e7d9bf')
-        polys(L.get('vuon', []), '#ece6c8')
+        polys(L.get('khu', []), '#e6d8bc')
+        polys(L.get('vuon', []), '#cfd6a4')
         polys(L.get('dam', []), '#dceae8')
         polys(L.get('rung', []), '#cfe3b5')
         polys(L.get('rung_ram', []), '#b9d69c')
@@ -235,9 +235,16 @@ def main(dem_path):
         for r in L.get('duong_mon', []):
             line(r['pts'], (156, 112, 70, 150), 2, (6, 6))
         # đường: bề rộng thật (m) theo loại — viền rồi lòng
-        vien = {1: ('#b89b74', 16), 2: ('#b89b74', 13), 3: ('#c8b79b', 10), 4: ('#c8b79b', 7)}
-        long_ = {1: ('#f0c975', 11), 2: ('#f8e4b4', 9), 3: ('#fffdf7', 6.5), 4: ('#f3ead6', 4)}
+        # anh Kha 08/12 "làm đường thật hơn": đường lớn (loại 1–3, rộng ≥5 m trên bản đồ) như mặt nhựa xám, loại 1 đậm nhất;
+        # đường nhỏ / đường rừng (loại 4) như đường đất đỏ Đà Lạt. Bản đồ 1963 KHÔNG ghi rõ nhựa hay đất — chia theo bề rộng.
+        vien = {1: ('#57524b', 16), 2: ('#625d55', 13), 3: ('#7c766b', 10), 4: ('#8f6243', 7)}
+        long_ = {1: ('#77726a', 12), 2: ('#837d73', 9.5), 3: ('#9b9588', 7), 4: ('#bd875a', 4.6)}
         roads = sorted(L['duong'], key=lambda r: -r['loai'])
+        # bóng mép đường (nắng từ hướng Tây Bắc): một vệt tối mờ lệch ~2,5 m về Đông Nam → mặt đường như có gờ nổi
+        dlo, dla = 2.5 / (111320 * kx), -2.5 / 110574
+        for r in roads:
+            c, wm = vien.get(r['loai'], vien[4])
+            line([[x_ + dlo, y_ + dla] for x_, y_ in r['pts']], (60, 52, 40, 70), wm + 2)
         for r in roads:
             c, wm = vien.get(r['loai'], vien[4]); line(r['pts'], c, wm)
         for r in roads:
@@ -257,7 +264,17 @@ def main(dem_path):
                 gd.text((cs * 1.5, cs * 1.5), ch, font=ft, fill=(74, 46, 22, 255), anchor='mm', stroke_width=max(2, cs // 7), stroke_fill=(250, 244, 230, 230))
                 g_ = g_.rotate(goc_, resample=Image.BICUBIC)
                 im.paste(g_, (int(x0_ - cs * 1.5), int(y0_ - cs * 1.5)), g_)
-        return im.resize((Wt, Ht), Image.LANCZOS)
+        # vân mặt đất / mặt đường: nhiễu thấp tần (mảng loang) + hạt mịn, cố định theo toạ độ để ô cạnh nhau khớp nhau
+        a = np.asarray(im).astype(np.float32)
+        H_, W_ = a.shape[:2]
+        gx = np.linspace(la0, la1, W_, dtype=np.float64) * 111320 * kx
+        gy = np.linspace(fa1, fa0, H_, dtype=np.float64) * 110574
+        X, Y = np.meshgrid(gx, gy)
+        loang = (np.sin(X / 37.0 + np.sin(Y / 53.0) * 2.1) + np.sin(Y / 41.0 + np.sin(X / 61.0) * 1.7) + 0.6 * np.sin((X + Y) / 23.0)) / 2.6
+        hat = (np.sin(X * 1.913 + Y * 0.771) * np.sin(X * 0.617 - Y * 2.239))
+        k = 1.0 + 0.07 * loang + (0.035 * hat if mpp < 1.5 else 0)
+        a = np.clip(a * k[..., None], 0, 255).astype(np.uint8)
+        return Image.fromarray(a).resize((Wt, Ht), Image.LANCZOS)
 
     W = 4096
     H = int(round(W * cao_m / rong_m))
@@ -433,6 +450,49 @@ def main(dem_path):
         ct_ra.append({'so': q['so'], 'ten_1963': q.get('ten_1963') or c.get('ten'), 'nay': nay.get('ten', ''), 'mo_ta': nay.get('mo_ta', ''),
                       'moc': [{'nam': m.get('nam', ''), 'su_kien': m.get('su_kien', '')} for m in (q.get('moc') or [])][:8],
                       'nguon': [u.get('link') if isinstance(u, dict) else u for u in (nay.get('nguon') or [])][:4], 'lon': c['lon'], 'lat': c['lat']})
+    # ---- ghim / hình mốc không nằm chắn giữa đường (anh Kha 08/12): điểm nào cách mép đường < 22 m thì dời ra chỗ trống gần nhất (≤ 70 m) ----
+    HO_M = 22.0
+    NUA = {1: 8.0, 2: 6.5, 3: 5.0, 4: 3.5}
+    SA, SB, SW = [], [], []
+    for r in L['duong']:
+        q = [m_xy(*c) for c in r['pts']]
+        for a_, b_ in zip(q, q[1:]):
+            SA.append(a_); SB.append(b_); SW.append(NUA.get(r['loai'], 3.5))
+    SA, SB, SW = np.array(SA), np.array(SB), np.array(SW)
+    def ho_duong(x, y, chon):                          # khoảng trống tới mép đường gần nhất (m)
+        A_, B_, W_ = SA[chon], SB[chon], SW[chon]
+        d_ = B_ - A_; L2 = (d_ ** 2).sum(1); L2[L2 == 0] = 1
+        t_ = np.clip(((x - A_[:, 0]) * d_[:, 0] + (y - A_[:, 1]) * d_[:, 1]) / L2, 0, 1)
+        px_ = A_[:, 0] + t_ * d_[:, 0]; py_ = A_[:, 1] + t_ * d_[:, 1]
+        return (np.hypot(px_ - x, py_ - y) - W_).min() if len(W_) else 1e9
+    da_doi = []
+    def ne_duong(o, ten):
+        x, y = m_xy(o['lon'], o['lat'])
+        gan = (np.minimum(SA[:, 0], SB[:, 0]) < x + 120) & (np.maximum(SA[:, 0], SB[:, 0]) > x - 120) & (np.minimum(SA[:, 1], SB[:, 1]) < y + 120) & (np.maximum(SA[:, 1], SB[:, 1]) > y - 120)
+        if ho_duong(x, y, gan) >= HO_M:
+            return
+        for r_ in range(5, 75, 5):
+            tot = None
+            for k_ in range(24):
+                g_ = k_ * math.pi / 12
+                h_ = ho_duong(x + r_ * math.cos(g_), y + r_ * math.sin(g_), gan)
+                if h_ >= HO_M and (tot is None or h_ < tot[0]):
+                    tot = (h_, x + r_ * math.cos(g_), y + r_ * math.sin(g_))
+            if tot:
+                o['lon'], o['lat'] = [round(v, 6) for v in xy_ll(tot[1], tot[2])]
+                da_doi.append('%s (%d m)' % (ten, r_))
+                return
+    for o in meta['moc']:
+        ne_duong(o, o.get('ten') or '')
+    for o in ra + ct_ra:
+        ne_duong(o, o.get('ten') or o.get('ten_1963') or '')
+    # nơi có hình mốc thì ghim theo đúng chỗ hình (đã dời) cho tên bám đầu hình
+    for o in ra + ct_ra:
+        for m_ in meta['moc']:
+            if m_.get('so') is not None and str(m_['so']) in (o.get('vi_tri') or '') and ('số %s ' % m_['so']) in (o.get('vi_tri') or ''):
+                o['lon'], o['lat'] = m_['lon'], m_['lat']
+    json.dump(meta, open(os.path.join(OUT, 'meta_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print('dời khỏi mặt đường:', len(da_doi), '·', ', '.join(da_doi[:40]))
     json.dump({'nguon': 'ban_do_da_lat/chuyen_xua/stories_old_photos.json + ban_do_da_lat/1963/du_lieu/places_1963.json', 'noi': ra, 'cong_trinh': ct_ra},
               open(os.path.join(OUT, 'places_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     # hình mốc cho CẢNH (thác, hồ, thung lũng — không phải công trình đánh số): cắm đúng chỗ ghim của nơi đó (Spark đợt 73)

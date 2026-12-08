@@ -8497,8 +8497,8 @@
   {
    "so": 6,
    "ten": "Chợ Mới",
-   "lon": 108.43693,
-   "lat": 11.94342,
+   "lon": 108.436859,
+   "lat": 11.943682,
    "hinh": "../tranh_ai/icon_cho_da_lat_1963.webp"
   },
   {
@@ -8589,7 +8589,7 @@
    "so": 49,
    "ten": "Nhà Thờ",
    "lon": 108.43057,
-   "lat": 11.93704,
+   "lat": 11.937311,
    "hinh": "../tranh_ai/icon_nha_tho_thanh_tam_1963.webp"
   },
   {
@@ -8602,8 +8602,8 @@
   {
    "so": 53,
    "ten": "Hội Trường Hòa Bình",
-   "lon": 108.43601,
-   "lat": 11.94341,
+   "lon": 108.435921,
+   "lat": 11.943433,
    "hinh": "../tranh_ai/icon_rap_hoa_binh_1963.webp"
   },
   {
@@ -8630,8 +8630,8 @@
   {
    "so": 63,
    "ten": "Miếu",
-   "lon": 108.43421,
-   "lat": 11.93978,
+   "lon": 108.434302,
+   "lat": 11.939623,
    "hinh": "../tranh_ai/icon_dinh_da_lat_1963.webp"
   },
   {
@@ -8651,8 +8651,8 @@
   {
    "so": 69,
    "ten": "Nhà Thờ Tin Lành",
-   "lon": 108.43598,
-   "lat": 11.94703,
+   "lon": 108.435883,
+   "lat": 11.946934,
    "hinh": "../tranh_ai/icon_nha_tho_tin_lanh_1963.webp"
   },
   {
@@ -8679,8 +8679,8 @@
   {
    "so": 75,
    "ten": "Câu Lạc Bộ Thể Thao",
-   "lon": 108.44248,
-   "lat": 11.93895,
+   "lon": 108.442516,
+   "lat": 11.939081,
    "hinh": "../tranh_ai/icon_cau_lac_bo_xec_1963.webp"
   },
   {
@@ -8728,7 +8728,7 @@
   {
    "so": 87,
    "ten": "Viện Pasteur",
-   "lon": 108.42693,
+   "lon": 108.427068,
    "lat": 11.93339,
    "hinh": "../tranh_ai/icon_vien_pasteur_1963.webp"
   },

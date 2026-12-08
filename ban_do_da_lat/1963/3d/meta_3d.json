@@ -262,7 +262,7 @@
    "ten": "Khách Sạn Đà Lạt Palace",
    "lon": 108.44065,
    "lat": 11.93803,
-   "hinh": "../../../assets/vn/moc_khach_san_palace.webp"
+   "hinh": "../tranh_ai/icon_khach_san_palace_1963.webp"
   },
   {
    "so": 6,
@@ -304,7 +304,7 @@
    "ten": "Dinh Tổng Thống",
    "lon": 108.42972,
    "lat": 11.9298,
-   "hinh": "../../../assets/vn/moc_dinh_3.webp"
+   "hinh": "../tranh_ai/icon_dinh_3_1963.webp"
   },
   {
    "so": 37,
@@ -360,14 +360,14 @@
    "ten": "Chùa Linh Sơn",
    "lon": 108.43687,
    "lat": 11.94974,
-   "hinh": "../../../assets/vn/moc_chua_linh_son.webp"
+   "hinh": "../tranh_ai/icon_chua_linh_son_1963.webp"
   },
   {
    "so": 66,
    "ten": "Nhà Thủy Tạ",
    "lon": 108.44247,
    "lat": 11.93986,
-   "hinh": "../../../assets/vn/moc_thuy_ta.webp"
+   "hinh": "../tranh_ai/icon_thuy_ta_1963.webp"
   },
   {
    "so": 67,
@@ -465,7 +465,7 @@
    "ten": "Trường Trung Học Yersin",
    "lon": 108.45342,
    "lat": 11.94628,
-   "hinh": "../../../assets/vn/moc_lycee_yersin.webp"
+   "hinh": "../tranh_ai/icon_lycee_yersin_1963.webp"
   },
   {
    "so": 104,

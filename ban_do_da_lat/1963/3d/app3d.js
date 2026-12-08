@@ -200,6 +200,8 @@ const MOC = [];
     scene.add(sp); MOC.push(sp);
   });
 }
+// nơi nằm ngay chỗ hình mốc (≤90 m) → tên nơi bám theo đầu hình
+NOI.forEach((n) => { n.moc = MOC.find((sp) => Math.hypot(sp.position.x - n.v.x, sp.position.z - n.v.z) < 90) || null; });
 // cỡ mốc theo khoảng cách: xa thì to đủ nhận ra, gần thì nhỏ lại cho khỏi che đường
 function coMoc() {
   MOC.forEach((sp) => {
@@ -277,7 +279,8 @@ function veNhan() {
   const w = innerWidth, h = innerHeight, boxes = [], uu = [];
   const sv = new THREE.Vector3();
   NOI.forEach((n) => {
-    sv.copy(n.v).project(camera);
+    if (n.moc) sv.copy(n.moc.position).y += n.moc.scale.y * 0.92; else sv.copy(n.v);   // có hình mốc: tên đặt trên đầu hình, không đè
+    sv.project(camera);
     if (sv.z > 1 || sv.x < -1 || sv.x > 1 || sv.y < -1 || sv.y > 1) { n.sx = null; return; }
     n.sx = (sv.x + 1) / 2 * w; n.sy = (1 - sv.y) / 2 * h; n.d = camera.position.distanceTo(n.v);
     if (!QUAY || n === chon) uu.push(n);

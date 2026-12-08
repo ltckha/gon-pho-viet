@@ -34,7 +34,7 @@ Nguồn: bản đồ Đà Lạt tỉ lệ 1:12.500 của Army Map Service (quân
 | `du_lieu/nguon/*` | Bảng chép tay từ tờ bản đồ, dùng để dựng các file trên: bảng tên đường, công trình, địa danh, cao độ, vòng số, đường vẽ tay, khuôn viên. |
 | `anh_that/*.webp` | 34 ảnh thật có giấy phép mở (32 ảnh xưa + 2 ảnh 2011 của chùa Linh Quang, lăng Nguyễn Hữu Hào). Tác giả, giấy phép và link của từng ảnh ghi trong `memories_1963.json`. |
 | `tranh_ai/memory_*_1963.webp` | 45 tranh ký ức vẽ bằng AI (Spark), rộng 900 điểm ảnh. |
-| `tranh_ai/icon_*_1963.webp` | 6 hình mốc vẽ bằng AI theo dáng năm 1963 (chợ, ga, nhà thờ lớn, rạp Hoà Bình, sân vận động, Lãnh địa Đức Bà), 150 × 132 điểm ảnh. |
+| `tranh_ai/icon_*_1963.webp` | 11 hình mốc vẽ bằng AI. Rạp Hoà Bình, sân vận động, Lãnh địa Đức Bà: Spark đợt 51 theo dáng 1963, 150 × 132 điểm ảnh. Chợ, ga, nhà thờ lớn, Dinh III, Palace, Thủy Tạ, chùa Linh Sơn, Lycée Yersin: Spark đợt 69 vẽ lại theo ảnh thật dùng tự do (`docs/spark/dot69_moc_1963_theo_anh.md`), 300 × 264 điểm ảnh, dùng chung cho bản đồ 1963 và sa bàn. |
 
 ## 1963/3d/ — Sa bàn Đà Lạt 1963 (anh Kha 07/12/2026)
 

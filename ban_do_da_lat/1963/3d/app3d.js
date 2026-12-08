@@ -404,11 +404,20 @@ function veTenDuong(w, h, boxes, sv, len) {
       }
       if (gat || tong > 1.3) continue;
       if (Q[Q.length - 1][0] < Q[0][0]) Q.reverse();       // chữ luôn đọc từ trái sang phải
-      let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
-      Q.forEach((q) => { x0 = Math.min(x0, q[0]); y0 = Math.min(y0, q[1]); x1 = Math.max(x1, q[0]); y1 = Math.max(y1, q[1]); });
-      x0 -= 6; y0 -= 9; x1 += 6; y1 += 9;
-      if (boxes.some((bb) => x0 < bb[2] && x1 > bb[0] && y0 < bb[3] && y1 > bb[1])) continue;
-      boxes.push([x0, y0, x1, y1]); daDat.push(u);
+      // hộp nhỏ dọc theo chữ (mỗi ~10 điểm ảnh một hộp) — chữ chạy chéo không chiếm cả hình chữ nhật lớn
+      const hop = [];
+      let ra = false;
+      for (let i = 0; i < Q.length - 1 && !ra; i++) {
+        const dx = Q[i + 1][0] - Q[i][0], dy = Q[i + 1][1] - Q[i][1], n = Math.max(1, Math.ceil(Math.hypot(dx, dy) / 10));
+        for (let j = 0; j <= n; j++) {
+          const x = Q[i][0] + dx * j / n, y = Q[i][1] + dy * j / n;
+          if (x < 4 || x > w - 4 || y < 64 || y > h - 36) { ra = true; break; }
+          hop.push([x - 7, y - 8, x + 7, y + 8]);
+        }
+      }
+      if (ra) continue;                                     // chữ thò ra ngoài màn hình
+      if (hop.some((p_) => boxes.some((bb) => p_[0] < bb[2] && p_[2] > bb[0] && p_[1] < bb[3] && p_[3] > bb[1]))) continue;
+      hop.forEach((p_) => boxes.push(p_)); daDat.push(u);
       let e = poolD[k];
       if (!e) {
         const pa = document.createElementNS(SVGNS, 'path'); pa.id = 'td' + k;

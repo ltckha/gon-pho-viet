@@ -348,7 +348,7 @@ const doChu = document.createElement('canvas').getContext('2d');
 doChu.font = "italic 700 12px Georgia, 'DejaVu Serif', serif";
 DUONG.forEach((d) => { d.rong = doChu.measureText(d.ten).width + 4; });
 const poolD = [];
-const QUA = 13;                                            // số điểm mỗi phía tâm được chiếu (~325 m)
+const QUA = 36;                                            // số điểm mỗi phía tâm được chiếu (~900 m) — phóng vừa thì chữ cần đoạn đường dài
 function veTenDuong(w, h, boxes, sv, len) {
   let k = 0;
   if (!QUAY) {

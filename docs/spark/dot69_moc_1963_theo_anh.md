@@ -1,0 +1,16 @@
+Vẽ tiếp đợt 69: hình mốc công trình Đà Lạt cho sa bàn 1963 — nét vẽ y hệt đợt 51 (hình mốc Đà Lạt 1963: công trình đặt trên một đế đất tròn nhỏ có cỏ, nhìn chếch 3/4 từ trên xuống, màu ấm, nét sạch).
+
+QUAN TRỌNG — lần này phải GIỐNG THẬT: mỗi công trình có ảnh thật làm mẫu (link bên dưới, mở ra xem kỹ). Vẽ đúng dáng khối nhà, đúng hình mái (độ dốc, số mái, chóp, tháp), đúng số tầng, đúng màu tường và màu mái, đúng các chi tiết nhận ra ngay (tháp chuông con gà, 3 mái nhọn của ga, dãy nhà cong của Lycée Yersin…). Không tự thêm chi tiết không có trong ảnh. Không vẽ người, xe, chữ, biển hiệu.
+
+Quy cách: PNG 1024×1024, nền trong suốt (nếu không làm được thì nền trắng trơn), không chữ, công trình chiếm khoảng 80% khung, đế đất tròn ở dưới cùng.
+
+1. moc63_cho_da_lat: Chợ Đà Lạt (chợ mới xây 1958–1960) — mẫu: https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_cho_da_lat_2008_cho_da_lat.webp và https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_cho_da_lat_2003_dalat_blick_von_der_grossen_treppe_auf_d.webp
+2. moc63_ga_da_lat: Ga Đà Lạt — 3 mái nhọn ngói, mặt tiền phía tây — mẫu: https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_ga_da_lat_2011_da_lat_train_station_02.webp và https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_ga_da_lat_2007_da_lat_railway_station_01.webp
+3. moc63_nha_tho_con_ga: Nhà thờ Chính tòa Đà Lạt (Nhà thờ Con Gà) — tường hồng, tháp chuông có con gà — mẫu: https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_nha_tho_chinh_toa_da_lat_2006_cathedral_of_da_lat.webp và https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_nha_tho_con_ga_2011_cathedral_of_da_lat_07.webp
+4. moc63_dinh_iii: Dinh III (dinh Bảo Đại) — mẫu: https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_trieu_viet_vuong_2007_dinh_iii.webp và https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_trieu_viet_vuong_2009_bao_dai_s_summer_palace_1.webp
+5. moc63_palace: Khách sạn Dalat Palace — vẽ theo ảnh 2011 (dáng khối, mái), ảnh 1930 để xem thêm — mẫu: https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_khach_san_dalat_palace_2011_dalat_palace_hotel.webp và https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_khach_san_dalat_palace_1930_dalat_le_palace_hotel.webp
+6. moc63_thuy_ta: Nhà Thủy Tạ trên đảo tròn ven hồ Xuân Hương, có cầu nhỏ bắc vào, chân cột dưới nước — mẫu: https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_thuy_ta_2011_thuy_ta_restaurant_da_lat_05.webp và https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_thuy_ta_2015_la_grenouillere_23022176326.webp
+7. moc63_chua_linh_son: Chính điện chùa Linh Sơn — mẫu: https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_chua_linh_son_2014_chua_linh_son_1.webp
+8. moc63_lycee_yersin: Trường Lycée Yersin — dãy nhà cong nhiều tầng uốn vòng cung, vòm cuốn gạch, tháp chuông mái nhọn — mẫu: https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_lycee_yersin_1942_humazur_29690_1.webp và https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_lycee_yersin_1943_humazur_29853.webp
+
+Lưu lên Google Drive vào Spark/Inbox/Game_ve_thu/dot69_moc_1963/, đúng tên file trên (.png).

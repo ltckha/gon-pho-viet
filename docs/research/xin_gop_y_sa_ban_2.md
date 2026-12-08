@@ -3,7 +3,7 @@ Nhờ bạn góp ý lần 2 cho "Sa bàn Đà Lạt 1963": làm sao cho NHÌN TH
 Xem ở đây (mở trên điện thoại hoặc trình duyệt máy tính có WebGL):
 - Sa bàn: https://dalat.yenleather.com/ban_do_da_lat/1963/3d/
 - Mở thẳng một nơi: https://dalat.yenleather.com/ban_do_da_lat/1963/3d/?bay=cho_da_lat
-- Mã nguồn đọc được trực tiếp: https://dalat.yenleather.com/ban_do_da_lat/1963/3d/app3d.js · https://dalat.yenleather.com/ban_do_da_lat/1963/3d/index.html · https://dalat.yenleather.com/ban_do_da_lat/1963/3d/places_3d.json
+- Mã nguồn đọc được trực tiếp: https://dalat.yenleather.com/ban_do_da_lat/1963/3d/app3d.js · https://dalat.yenleather.com/ban_do_da_lat/1963/3d/places_3d.json
 Nếu không chụp được màn hình WebGL thì nói rõ, đánh giá theo mã và mô tả bên dưới, đừng đoán hình ảnh.
 
 Sa bàn là gì: bản đồ Đà Lạt năm 1963 (Army Map Service L909, vẽ lại thành nét) phủ lên độ cao thật (Copernicus DEM 30 m, phóng độ cao 1,6 lần), dựng bằng three.js r170, không thư viện ngoài khác. Mục tiêu: người Đà Lạt và du khách nhìn vào nhận ra thành phố xưa, bấm vào nơi nào nghe chuyện nơi đó.

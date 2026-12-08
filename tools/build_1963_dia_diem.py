@@ -24,6 +24,8 @@ HINH = {
     6: 'cho_da_lat_1963', 44: 'nha_tho_lon_1963', 53: 'rap_hoa_binh_1963', 105: 'ga_da_lat_1963', 76: 'san_van_dong_1963', 72: 'lanh_dia_duc_ba_1963',
     # Spark đợt 69 (docs/spark/dot69_moc_1963_theo_anh.md): vẽ lại theo ảnh thật dùng tự do
     3: 'khach_san_palace_1963', 26: 'dinh_3_1963', 57: 'chua_linh_son_1963', 66: 'thuy_ta_1963', 102: 'lycee_yersin_1963',
+    # Spark đợt 70 (docs/spark/dot70_moc_1963_theo_anh_2.md)
+    2: 'khach_san_du_parc_1963', 24: 'dinh_1_1963', 25: 'dinh_2_1963', 37: 'toa_hanh_chanh_1963', 20: 'nha_dia_du_1963', 56: 'chua_linh_quang_1963', 67: 'chua_linh_phong_1963', 69: 'nha_tho_tin_lanh_1963', 70: 'tu_vien_cuu_the_1963', 71: 'domaine_de_marie_1963', 78: 'lang_nguyen_huu_hao_1963', 80: 'truong_bui_thi_xuan_1963', 81: 'dai_hoc_da_lat_1963', 87: 'vien_pasteur_1963',
 }
 # hình chọn theo tên nay mà nghiên cứu xác định được (dinh I/II/III, khách sạn Du Parc, chùa Linh Phong, Lưu trữ IV…)
 THEO_TEN = [

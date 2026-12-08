@@ -329,6 +329,58 @@ function veNhan() {
     e.classList.toggle('chon', n === chon); e.dataset.id = n.id; k++;
   }
   for (; k < pool.length; k++) pool[k].hidden = true;
+  veTenDuong(w, h, boxes, sv, len);
+}
+
+// ---------- tên đường 1963 nổi theo đường (anh Kha 08/12 "sa bàn chưa gắn tên đường") ----------
+// Mỗi đường có vài khúc thẳng (dựng sẵn trong meta.ten_duong_noi). Khúc nào trên màn hình đủ dài cho chữ thì đặt tên
+// xoay theo khúc đó; không đè tên nơi, không đè hình mốc, không đè nhau; cùng một đường cách nhau xa mới lặp lại.
+const DUONG = (meta.ten_duong_noi ? meta.ten_duong_noi.ds : []).map((t) => ({ ten: t.ten, khuc: t.khuc.map((k) => {
+  const ax = toX(k[0]), az = toZ(k[1]), bx = toX(k[2]), bz = toZ(k[3]);
+  return [new THREE.Vector3(ax, yXZ(ax, az) + 6, az), new THREE.Vector3(bx, yXZ(bx, bz) + 6, bz)];
+}) }));
+const poolD = [];
+function veTenDuong(w, h, boxes, sv, len) {
+  let k = 0;
+  if (!QUAY) {
+    // hộp các hình mốc trên màn hình (chữ đường không che hình)
+    MOC.forEach((sp) => {
+      if (!sp.visible) return;
+      sv.copy(sp.position).project(camera); if (sv.z > 1) return;
+      const x = (sv.x + 1) / 2 * w, y = (1 - sv.y) / 2 * h;
+      sv.copy(sp.position).addScaledVector(len, sp.scale.y * 0.9).project(camera);
+      const yt = (1 - sv.y) / 2 * h, r = Math.max(8, (y - yt) * 0.55);
+      boxes.push([x - r, yt, x + r, y + 4]);
+    });
+    const MAXD = w < 600 ? 8 : 22, cx = w / 2, cy = h / 2, ung = [];
+    const A = new THREE.Vector3(), B = new THREE.Vector3();
+    DUONG.forEach((d, di) => d.khuc.forEach((kh) => {
+      A.copy(kh[0]).project(camera); B.copy(kh[1]).project(camera);
+      if (A.z > 1 || B.z > 1) return;
+      const ax = (A.x + 1) / 2 * w, ay = (1 - A.y) / 2 * h, bx = (B.x + 1) / 2 * w, by = (1 - B.y) / 2 * h;
+      const mx = (ax + bx) / 2, my = (ay + by) / 2;
+      if (mx < 20 || mx > w - 20 || my < 70 || my > h - 40) return;
+      const dai = Math.hypot(bx - ax, by - ay), rong = d.ten.length * 6.4 + 6;
+      if (dai < rong * 0.95) return;                       // khúc trên màn hình ngắn hơn chữ → chưa đặt
+      let g = Math.atan2(by - ay, bx - ax);
+      if (g > Math.PI / 2) g -= Math.PI; else if (g < -Math.PI / 2) g += Math.PI;   // chữ luôn đọc xuôi
+      ung.push({ di, ten: d.ten, mx, my, g, rong, uu: Math.hypot(mx - cx, my - cy) - di * 0.4 });
+    }));
+    ung.sort((a, b) => a.uu - b.uu);
+    const daDat = [];
+    for (const u of ung) {
+      if (k >= MAXD) break;
+      const c = Math.abs(Math.cos(u.g)), s_ = Math.abs(Math.sin(u.g)), hw = (u.rong * c + 14 * s_) / 2, hh = (u.rong * s_ + 14 * c) / 2;
+      const bx0 = u.mx - hw, by0 = u.my - hh, bx1 = u.mx + hw, by1 = u.my + hh;
+      if (boxes.some((b) => bx0 < b[2] && bx1 > b[0] && by0 < b[3] && by1 > b[1])) continue;
+      if (daDat.some((q) => q.di === u.di && Math.hypot(q.mx - u.mx, q.my - u.my) < Math.max(w, h) * 0.45)) continue;
+      boxes.push([bx0, by0, bx1, by1]); daDat.push(u);
+      let e = poolD[k]; if (!e) { e = document.createElement('div'); e.className = 'duong'; nhan.appendChild(e); poolD.push(e); }
+      e.textContent = u.ten; e.style.left = u.mx + 'px'; e.style.top = u.my + 'px';
+      e.style.transform = 'translate(-50%, -50%) rotate(' + u.g.toFixed(3) + 'rad)'; e.hidden = false; k++;
+    }
+  }
+  for (; k < poolD.length; k++) poolD[k].hidden = true;
 }
 
 // ---------- bay tới một nơi ----------

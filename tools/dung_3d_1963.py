@@ -69,6 +69,7 @@ def main(dem_path):
     # Chọn khúc đủ thẳng (góc đổi < 30° trên bề dài chữ), mỗi ~900 m một lần, chữ luôn đọc từ trái sang phải.
     from PIL import ImageFont
     FONT = '/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf'
+    IN_TEN_O = False                                     # 08/12: tên đường nổi trên màn hình (ten_duong_noi) thay cho chữ in cứng trong ô — tránh trùng hai lần
     CHU_M = 15.0                                         # chữ cao ~15 m ngoài thực địa
     ref = ImageFont.truetype(FONT, 100)
     def m_xy(lon, lat):
@@ -119,6 +120,43 @@ def main(dem_path):
                 NHAN.append((*xy_ll(p0[0], p0[1]), ch, *xy_ll(p1[0], p1[1])))
                 x += w_
     meta['ten_duong'] = {'so_cho': sum(1 for _ in NHAN), 'nguon': 'ten_duong trong du_lieu/map_layers_1963.json (121 tên in trên bản đồ 1963)'}
+    # Tên đường NỔI (anh Kha 08/12 "sa bàn chưa gắn tên đường"): chữ in trên ô nét chỉ đọc được khi phóng sát,
+    # nên trang tự đặt tên đường lên màn hình dọc theo khúc đường thẳng. Ở đây chỉ dọn sẵn các khúc thẳng:
+    # cứ ~300 m lấy một chỗ, nới đều hai phía tới khi đường cong quá 20° hoặc dài 450 m; khúc ngắn dưới 90 m bỏ.
+    TD3 = []
+    for td in L.get('ten_duong', []):
+        pts = [m_xy(*c) for c in td['pts']]
+        if len(pts) < 2:
+            continue
+        seg = [math.hypot(b[0] - a_[0], b[1] - a_[1]) for a_, b in zip(pts, pts[1:])]
+        cum = [0]
+        for d_ in seg: cum.append(cum[-1] + d_)
+        tong = cum[-1]
+        def diem2(sv):
+            sv = max(0, min(tong, sv))
+            k = max(0, min(len(seg) - 1, next((i for i in range(len(seg)) if cum[i + 1] >= sv), len(seg) - 1)))
+            u = (sv - cum[k]) / seg[k] if seg[k] else 0
+            return (pts[k][0] + (pts[k + 1][0] - pts[k][0]) * u, pts[k][1] + (pts[k + 1][1] - pts[k][1]) * u, k)
+        def lech_goc(s0, s1):
+            k0, k1 = diem2(s0)[2], diem2(s1)[2]
+            gocs = [math.atan2(pts[k + 1][1] - pts[k][1], pts[k + 1][0] - pts[k][0]) for k in range(k0, k1 + 1) if seg[k] > 0.5]
+            if not gocs: return 99
+            return max(abs((g - gocs[0] + math.pi) % (2 * math.pi) - math.pi) for g in gocs)
+        khuc = []
+        n_ = max(1, int(tong // 300))
+        for i in range(n_):
+            tam = tong * (i + 0.5) / n_
+            r = 0
+            while r < 225 and tam - r - 15 >= 0 and tam + r + 15 <= tong and lech_goc(tam - r - 15, tam + r + 15) < math.radians(20):
+                r += 15
+            if 2 * r < 90:
+                continue
+            a0, b0 = diem2(tam - r), diem2(tam + r)
+            khuc.append([*[round(v, 6) for v in xy_ll(a0[0], a0[1])], *[round(v, 6) for v in xy_ll(b0[0], b0[1])]])
+        if khuc:
+            TD3.append({'ten': td['ten'], 'dai': round(tong), 'khuc': khuc})
+    TD3.sort(key=lambda t: -t['dai'])
+    meta['ten_duong_noi'] = {'ds': TD3, 'cach_dung': 'khuc = [kinh độ A, vĩ độ A, kinh độ B, vĩ độ B]: khúc đường thẳng để đặt tên; dài = chiều dài cả đường (m), đường dài ưu tiên'}
 
     # ---------- mặt bản đồ 1963 ----------
     # ve(): vẽ một vùng [kinh độ a→b, vĩ độ a→b] ra ảnh Wt × Ht (vẽ gấp đôi rồi thu nhỏ cho nét mịn).
@@ -204,7 +242,7 @@ def main(dem_path):
             c, wm = long_.get(r['loai'], long_[4]); line(r['pts'], c, wm)
         # tên đường: từng chữ xoay theo đường, viền sáng cho dễ đọc trên nền
         cs = max(6, int(round(CHU_M / mpp)))
-        if cs >= 20:                                    # chỉ in trên 30 ô nét; tấm toàn cảnh quá thô, chữ nhoè thì bỏ
+        if IN_TEN_O and cs >= 20:                       # chỉ in trên 30 ô nét; tấm toàn cảnh quá thô, chữ nhoè thì bỏ
             ft = ImageFont.truetype(FONT, cs)
             for lo, la, ch, lo2, la2 in NHAN:
                 x0_, y0_ = P(lo, la)

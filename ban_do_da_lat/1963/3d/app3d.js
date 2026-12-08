@@ -567,7 +567,7 @@ function buocDiDao(t) {
   if (diDao.i >= DI_DAO.length) { dungDiDao(); return; }
   const n = BY[DI_DAO[diDao.i]];
   bayToi(n, 4, t); moThe(n);
-  diDao.i++; diDao.tiep = t + 4 + 9;                 // bay 4 giây, dừng đọc 9 giây
+  diDao.i++; diDao.tiep = t + 4 + 4;                 // bay 4 giây, dừng 4 giây (anh Kha 08/12: dừng 9 giây "lâu quá")
   $('#didao').textContent = '■ Dừng (' + diDao.i + '/' + DI_DAO.length + ')';
 }
 $('#didao').onclick = () => { if (diDao) dungDiDao(); else { $('#tim_hop').hidden = true; diDao = { i: 0, tiep: 0 }; } };

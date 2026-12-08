@@ -332,19 +332,27 @@ function veNhan() {
   veTenDuong(w, h, boxes, sv, len);
 }
 
-// ---------- tên đường 1963 nổi theo đường (anh Kha 08/12 "sa bàn chưa gắn tên đường") ----------
-// Mỗi đường có vài khúc thẳng (dựng sẵn trong meta.ten_duong_noi). Khúc nào trên màn hình đủ dài cho chữ thì đặt tên
-// xoay theo khúc đó; không đè tên nơi, không đè hình mốc, không đè nhau; cùng một đường cách nhau xa mới lặp lại.
-const DUONG = (meta.ten_duong_noi ? meta.ten_duong_noi.ds : []).map((t) => ({ ten: t.ten, khuc: t.khuc.map((k) => {
-  const ax = toX(k[0]), az = toZ(k[1]), bx = toX(k[2]), bz = toZ(k[3]);
-  return [new THREE.Vector3(ax, yXZ(ax, az) + 6, az), new THREE.Vector3(bx, yXZ(bx, bz) + 6, bz)];
-}) }));
+// ---------- tên đường 1963 chạy cong theo đường (anh Kha 08/12 "chữ chạy cong theo tên đường") ----------
+// Mỗi đường là chuỗi điểm cách ~25 m (meta.ten_duong_noi). Mỗi khung hình: chiếu các tâm chữ lên màn hình, tâm nào
+// gần giữa màn hình xét trước; lấy đoạn đường quanh tâm đủ dài cho chữ, đoạn cong gắt thì bỏ, rồi cho chữ chạy theo
+// đoạn đó (SVG textPath). Không đè tên nơi, hình mốc, không đè nhau; cùng một đường cách xa mới lặp.
+const SVGNS = 'http://www.w3.org/2000/svg';
+const DUONG = (meta.ten_duong_noi ? meta.ten_duong_noi.ds : []).map((t) => {
+  const v = [];
+  for (let i = 0; i < t.pts.length; i += 2) { const x = toX(t.pts[i]), z = toZ(t.pts[i + 1]); v.push(new THREE.Vector3(x, yXZ(x, z) + 6, z)); }
+  return { ten: t.ten, v, tam: t.tam };
+});
+const lopD = document.createElementNS(SVGNS, 'svg');
+lopD.setAttribute('class', 'lop-duong'); nhan.appendChild(lopD);
+const doChu = document.createElement('canvas').getContext('2d');
+doChu.font = "italic 700 12px Georgia, 'DejaVu Serif', serif";
+DUONG.forEach((d) => { d.rong = doChu.measureText(d.ten).width + 4; });
 const poolD = [];
+const QUA = 13;                                            // số điểm mỗi phía tâm được chiếu (~325 m)
 function veTenDuong(w, h, boxes, sv, len) {
   let k = 0;
   if (!QUAY) {
-    // hộp các hình mốc trên màn hình (chữ đường không che hình)
-    MOC.forEach((sp) => {
+    MOC.forEach((sp) => {                                  // hộp hình mốc trên màn hình
       if (!sp.visible) return;
       sv.copy(sp.position).project(camera); if (sv.z > 1) return;
       const x = (sv.x + 1) / 2 * w, y = (1 - sv.y) / 2 * h;
@@ -353,34 +361,67 @@ function veTenDuong(w, h, boxes, sv, len) {
       boxes.push([x - r, yt, x + r, y + 4]);
     });
     const MAXD = w < 600 ? 10 : 24, cx = w / 2, cy = h / 2, ung = [];
-    const A = new THREE.Vector3(), B = new THREE.Vector3();
-    DUONG.forEach((d, di) => d.khuc.forEach((kh) => {
-      A.copy(kh[0]).project(camera); B.copy(kh[1]).project(camera);
-      if (A.z > 1 || B.z > 1) return;
-      const ax = (A.x + 1) / 2 * w, ay = (1 - A.y) / 2 * h, bx = (B.x + 1) / 2 * w, by = (1 - B.y) / 2 * h;
-      const mx = (ax + bx) / 2, my = (ay + by) / 2;
-      if (mx < 20 || mx > w - 20 || my < 70 || my > h - 40) return;
-      const dai = Math.hypot(bx - ax, by - ay), rong = d.ten.length * 7 + 6;
-      if (dai < rong * 0.3) return;                        // khúc trên màn hình quá ngắn so với chữ → chưa đặt (chữ được thò ra hai đầu khúc thẳng)
-      let g = Math.atan2(by - ay, bx - ax);
-      if (g > Math.PI / 2) g -= Math.PI; else if (g < -Math.PI / 2) g += Math.PI;   // chữ luôn đọc xuôi
-      ung.push({ di, ten: d.ten, mx, my, g, rong, uu: Math.hypot(mx - cx, my - cy) - di * 0.4 });
+    DUONG.forEach((d, di) => d.tam.forEach((ti) => {
+      sv.copy(d.v[ti]).project(camera);
+      if (sv.z > 1) return;
+      const x = (sv.x + 1) / 2 * w, y = (1 - sv.y) / 2 * h;
+      if (x < 10 || x > w - 10 || y < 70 || y > h - 40) return;
+      ung.push({ d, di, ti, x, y, uu: Math.hypot(x - cx, y - cy) - di * 0.4 });
     }));
     ung.sort((a, b) => a.uu - b.uu);
     const daDat = [];
     for (const u of ung) {
       if (k >= MAXD) break;
-      const c = Math.abs(Math.cos(u.g)), s_ = Math.abs(Math.sin(u.g)), hw = (u.rong * c + 14 * s_) / 2, hh = (u.rong * s_ + 14 * c) / 2;
-      const bx0 = u.mx - hw, by0 = u.my - hh, bx1 = u.mx + hw, by1 = u.my + hh;
-      if (boxes.some((b) => bx0 < b[2] && bx1 > b[0] && by0 < b[3] && by1 > b[1])) continue;
-      if (daDat.some((q) => q.di === u.di && Math.hypot(q.mx - u.mx, q.my - u.my) < Math.max(w, h) * 0.45)) continue;
-      boxes.push([bx0, by0, bx1, by1]); daDat.push(u);
-      let e = poolD[k]; if (!e) { e = document.createElement('div'); e.className = 'duong'; nhan.appendChild(e); poolD.push(e); }
-      e.textContent = u.ten; e.style.left = u.mx + 'px'; e.style.top = u.my + 'px';
-      e.style.transform = 'translate(-50%, -50%) rotate(' + u.g.toFixed(3) + 'rad)'; e.hidden = false; k++;
+      if (daDat.some((q) => q.di === u.di && Math.hypot(q.x - u.x, q.y - u.y) < Math.max(w, h) * 0.45)) continue;
+      const d = u.d, i0 = Math.max(0, u.ti - QUA), i1 = Math.min(d.v.length - 1, u.ti + QUA);
+      const P = [];
+      let hong = false;
+      for (let i = i0; i <= i1; i++) {
+        sv.copy(d.v[i]).project(camera);
+        if (sv.z > 1) { hong = true; break; }
+        P.push([(sv.x + 1) / 2 * w, (1 - sv.y) / 2 * h]);
+      }
+      if (hong || P.length < 2) continue;
+      // độ dài dồn trên màn hình, vị trí tâm
+      const S = [0];
+      for (let i = 1; i < P.length; i++) S.push(S[i - 1] + Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1]));
+      const sc = S[u.ti - i0], can = d.rong * 1.08;
+      let a = sc - can / 2, b = sc + can / 2;
+      if (a < 0) { b -= a; a = 0; }
+      if (b > S[S.length - 1]) { a -= b - S[S.length - 1]; b = S[S.length - 1]; }
+      if (a < 0) continue;                                  // đoạn đường trên màn hình ngắn hơn chữ
+      const diem = (s) => { let i = 1; while (i < S.length - 1 && S[i] < s) i++; const t = (s - S[i - 1]) / ((S[i] - S[i - 1]) || 1); return [P[i - 1][0] + (P[i][0] - P[i - 1][0]) * t, P[i - 1][1] + (P[i][1] - P[i - 1][1]) * t]; };
+      const Q = [diem(a)];
+      for (let i = 0; i < P.length; i++) if (S[i] > a && S[i] < b) Q.push(P[i]);
+      Q.push(diem(b));
+      // bỏ đoạn cong gắt: mỗi chỗ gãy < 40°, tổng < 75°
+      let tong = 0, gat = false;
+      for (let i = 1; i < Q.length - 1; i++) {
+        const g1 = Math.atan2(Q[i][1] - Q[i - 1][1], Q[i][0] - Q[i - 1][0]), g2 = Math.atan2(Q[i + 1][1] - Q[i][1], Q[i + 1][0] - Q[i][0]);
+        let dg = Math.abs(g2 - g1); if (dg > Math.PI) dg = 2 * Math.PI - dg;
+        if (Math.hypot(Q[i + 1][0] - Q[i][0], Q[i + 1][1] - Q[i][1]) < 2) continue;
+        if (dg > 0.7) gat = true; tong += dg;
+      }
+      if (gat || tong > 1.3) continue;
+      if (Q[Q.length - 1][0] < Q[0][0]) Q.reverse();       // chữ luôn đọc từ trái sang phải
+      let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+      Q.forEach((q) => { x0 = Math.min(x0, q[0]); y0 = Math.min(y0, q[1]); x1 = Math.max(x1, q[0]); y1 = Math.max(y1, q[1]); });
+      x0 -= 6; y0 -= 9; x1 += 6; y1 += 9;
+      if (boxes.some((bb) => x0 < bb[2] && x1 > bb[0] && y0 < bb[3] && y1 > bb[1])) continue;
+      boxes.push([x0, y0, x1, y1]); daDat.push(u);
+      let e = poolD[k];
+      if (!e) {
+        const pa = document.createElementNS(SVGNS, 'path'); pa.id = 'td' + k;
+        const tx = document.createElementNS(SVGNS, 'text'); tx.setAttribute('class', 'duong'); tx.setAttribute('dy', '4');
+        const tp = document.createElementNS(SVGNS, 'textPath'); tp.setAttribute('href', '#td' + k); tp.setAttribute('startOffset', '50%'); tp.setAttribute('text-anchor', 'middle');
+        tx.appendChild(tp); lopD.appendChild(pa); lopD.appendChild(tx);
+        e = poolD[k] = { pa, tx, tp };
+      }
+      e.pa.setAttribute('d', 'M' + Q.map((q) => q[0].toFixed(1) + ' ' + q[1].toFixed(1)).join('L'));
+      e.tp.textContent = d.ten; e.tx.style.display = ''; k++;
     }
   }
-  for (; k < poolD.length; k++) poolD[k].hidden = true;
+  for (; k < poolD.length; k++) poolD[k].tx.style.display = 'none';
 }
 
 // ---------- bay tới một nơi ----------

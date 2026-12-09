@@ -195,6 +195,38 @@ const O_NET = [];
   });
   O_NET.max = MAXO;
 }
+// ---- sương sớm trong thung lũng (anh Kha 09/12 "làm"): tấm sương mỏng lơ lửng ~20 m trên chỗ trũng hơn vùng quanh ~300 m,
+// dày ở lòng hồ, khe suối, mỏng dần lên đồi; trôi chậm theo vân mây. Chiều thì ngả vàng, mỏng hơn. ----
+const SUONG_TL = { uMau: { value: new THREE.Color(0xe6ebeb) }, uDay: { value: 1 } };
+{
+  const B2 = 2, nx2 = Math.floor((NX - 1) / B2) + 1, ny2 = Math.floor((NY - 1) / B2) + 1, R_ = 10;
+  // độ cao trung bình quanh mỗi điểm (hộp ±10 ô ≈ ±300 m), làm bằng bảng cộng dồn cho nhanh
+  const S = new Float64Array((NX + 1) * (NY + 1));
+  for (let j = 0; j < NY; j++) for (let i = 0; i < NX; i++) S[(j + 1) * (NX + 1) + i + 1] = H[j * NX + i] / 10 + S[j * (NX + 1) + i + 1] + S[(j + 1) * (NX + 1) + i] - S[j * (NX + 1) + i];
+  const tb = (i, j) => { const i0 = Math.max(0, i - R_), i1 = Math.min(NX - 1, i + R_), j0 = Math.max(0, j - R_), j1 = Math.min(NY - 1, j + R_);
+    const s_ = S[(j1 + 1) * (NX + 1) + i1 + 1] - S[j0 * (NX + 1) + i1 + 1] - S[(j1 + 1) * (NX + 1) + i0] + S[j0 * (NX + 1) + i0]; return s_ / ((i1 - i0 + 1) * (j1 - j0 + 1)); };
+  const p = [], a = [], idx = [];
+  for (let j2 = 0; j2 < ny2; j2++) for (let i2 = 0; i2 < nx2; i2++) {
+    const i = Math.min(NX - 1, i2 * B2), j = Math.min(NY - 1, j2 * B2), k = j * NX + i;
+    const trung = tb(i, j) - H[k] / 10;                   // dương = thấp hơn xung quanh
+    const bien = Math.min(i, j, NX - 1 - i, NY - 1 - j) < 4 ? 0 : 1;   // sát mép sa bàn thì không có sương
+    p.push(pos.getX(k), Math.max(pos.getY(k), (H[k] / 10 - HMIN) * EX - 2) + 22, pos.getZ(k));
+    const x_ = pos.getX(k), z_ = pos.getZ(k);
+    const tren_ho = HO.some((h) => x_ >= h.bx[0] - 60 && x_ <= h.bx[1] + 60 && z_ >= h.bx[2] - 60 && z_ <= h.bx[3] + 60 && trongDaGiac(x_, z_, h.q));
+    a.push(bien * Math.max(tren_ho ? 0.85 : 0, Math.min(1, Math.max(0, (trung - 1) / 16))));   // mặt hồ luôn có sương sớm
+  }
+  for (let j = 0; j < ny2 - 1; j++) for (let i = 0; i < nx2 - 1; i++) { const q = j * nx2 + i; idx.push(q, q + nx2, q + 1, q + 1, q + nx2, q + nx2 + 1); }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(p, 3)); g.setAttribute('a', new THREE.Float32BufferAttribute(a, 1)); g.setIndex(idx);
+  const m = new THREE.ShaderMaterial({
+    uniforms: { ...SUONG_TL, uMay: MAY.uMay, uT: MAY.uT }, transparent: true, depthWrite: false,
+    // nhìn từ xa thì sương mỏng đi (tránh trông như tuyết phủ rừng), lại gần mới rõ lớp sương lơ lửng
+    vertexShader: 'attribute float a; varying float vA; varying vec2 vXZ; void main(){ vec4 mv = modelViewMatrix * vec4(position, 1.0); vA = a * (1.0 - 0.75 * smoothstep(3500.0, 11000.0, -mv.z)); vXZ = position.xz; gl_Position = projectionMatrix * mv; }',
+    fragmentShader: 'uniform vec3 uMau; uniform float uDay; uniform sampler2D uMay; uniform float uT; varying float vA; varying vec2 vXZ;' +
+      'void main(){ float n = texture2D(uMay, vXZ / 2400.0 + uT * vec2(-0.006, 0.003)).r;' +
+      ' float al = vA * uDay * (0.24 + 0.6 * n); gl_FragColor = vec4(uMau, clamp(al, 0.0, 0.55)); }',
+  });
+  const suong = new THREE.Mesh(g, m); suong.renderOrder = 3; suong.frustumCulled = false; scene.add(suong);
+}
 const khung = new THREE.Frustum(), mt = new THREE.Matrix4();
 // chọn ô cần ảnh nét: trong khung nhìn và gần máy quay; trả về các lần tải đang chờ (quay từng khung thì đợi tải xong mới vẽ)
 function capNhatO() {
@@ -822,7 +854,7 @@ function buoc(t) {
   if (kichBan) kichBan.cb(t);
   buocDiDao(t);
   if (bay) {
-    const u = Math.min(1, (t - bay.t0) / bay.dur), k = ease(u);
+    const u = Math.max(0, Math.min(1, (t - bay.t0) / bay.dur)), k = ease(u);
     camera.position.lerpVectors(bay.p0, bay.p1, k).y += Math.sin(Math.PI * k) * (bay.cung ?? 700);   // vồng lên giữa đường như máy bay
     controls.target.lerpVectors(bay.q0, bay.q1, k);
     camera.lookAt(controls.target);
@@ -930,6 +962,7 @@ let chieu = false;
 $('#den').onclick = () => {
   chieu = !chieu;
   // mặt hồ: sáng thì lấp lánh trắng, chiều thì vệt nắng vàng trên mặt nước (09/12)
+  SUONG_TL.uMau.value.set(chieu ? 0xf3dcb4 : 0xe6ebeb); SUONG_TL.uDay.value = chieu ? 0.6 : 1;   // sương chiều ngả vàng, mỏng hơn
   nuocMat.specular.set(chieu ? 0xffc46a : 0x8a8272); nuocMat.shininess = chieu ? 60 : 110; nuocMat.normalScale.setScalar(chieu ? 0.26 : 0.18);
   if (chieu) { sun.position.set(-7500, 2600, 1800); sun.color.set(0xffc27e); sun.intensity = 1.75; troi.color.set(0xffdcb0); troi.groundColor.set(0x56392a); troi.intensity = 0.85; renderer.toneMappingExposure = 1.06; }
   else { sun.position.set(-5000, 7000, -3500); sun.color.set(0xfff0d8); sun.intensity = 1.6; troi.color.set(0xfff4e2); troi.groundColor.set(0x4a3a2c); troi.intensity = 1.05; renderer.toneMappingExposure = 1.12; }
@@ -979,4 +1012,10 @@ $('#tim_ds').onclick = (e) => {
 if (!BUOC) {
   renderer.setAnimationLoop(() => buoc(now()));
   if (!QUAY && BAY && BY[BAY]) { bayToi(BY[BAY]); moThe(BY[BAY]); }
+  // mở sa bàn bằng một cú bay (09/12): từ trên mây hạ xuống, lướt qua hồ Xuân Hương rồi dừng ở toàn cảnh; chạm vào là dừng ngay
+  else if (!QUAY && !BAY && BY.ho_xuan_huong) {
+    const ho = BY.ho_xuan_huong.v;
+    camera.position.set(ho.x - 300, ho.y + 15000, ho.z + 600); controls.target.copy(ho); camera.lookAt(ho);
+    bay = { t0: now() + 0.3, dur: 4.6, p0: camera.position.clone(), q0: ho.clone(), p1: GOC0.p.clone(), q1: GOC0.q.clone(), cung: -6500 };
+  }
 }

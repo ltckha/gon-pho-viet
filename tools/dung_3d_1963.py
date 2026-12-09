@@ -219,7 +219,46 @@ def main(dem_path):
                     s = e + off
 
         polys(L.get('khu', []), '#e6d8bc')
-        polys(L.get('vuon', []), '#cfd6a4')
+        polys(L.get('vuon', []), '#b5c287')
+        # vườn rau có luống (anh Kha 09/12 "làm"): luống chạy theo đường đồng mức (ngang sườn đồi), rãnh đất nâu cách ~3 m,
+        # luống rau xanh đậm nhạt xen nhau. Hướng luống lấy theo độ dốc tại giữa vườn. (Không vẽ nhà kính: năm 1963 chưa có.)
+        for q in L.get('vuon', []):
+            if len(q) < 3:
+                continue
+            pq = [P(*c) for c in q]
+            xs_, ys_ = [a_[0] for a_ in pq], [a_[1] for a_ in pq]
+            bx0, by0, bx1, by1 = int(min(xs_)) - 2, int(min(ys_)) - 2, int(max(xs_)) + 3, int(max(ys_)) + 3
+            if bx1 < 0 or by1 < 0 or bx0 > Wt * S or by0 > Ht * S or bx1 - bx0 < 3 or by1 - by0 < 3:
+                continue
+            clo, cla = sum(c[0] for c in q) / len(q), sum(c[1] for c in q) / len(q)
+            gi = int(round((clo - lon0) / (lon1 - lon0) * (nx - 1))); gj = int(round((lat1 - cla) / (lat1 - lat0) * (ny - 1)))
+            gi = min(nx - 1, max(0, gi)); gj = min(ny - 1, max(0, gj))
+            gE, gN = d_cot[gj, gi], -d_hang[gj, gi]
+            if abs(gE) + abs(gN) < 1e-6:
+                gE, gN = 1.0, 0.0
+            dx_, dy_ = -gN, -gE                              # hướng luống trên ảnh (x Đông, y xuống = Nam)
+            dl = math.hypot(dx_, dy_); dx_, dy_ = dx_ / dl, dy_ / dl
+            nx_, ny_ = -dy_, dx_
+            w_, h_ = bx1 - bx0, by1 - by0
+            lop = Image.new('RGBA', (w_, h_), (0, 0, 0, 0)); ld = ImageDraw.Draw(lop)
+            sp = 3.0 / mpp; Ld = math.hypot(w_, h_)
+            cx_, cy_ = w_ / 2, h_ / 2
+            if sp >= 2.2:
+                k_ = 0; t_ = -Ld
+                while t_ < Ld:
+                    ox, oy = cx_ + nx_ * t_, cy_ + ny_ * t_
+                    mau_ = (169, 189, 120, 255) if k_ % 2 else (150, 175, 104, 255)
+                    ld.line([(ox - dx_ * Ld, oy - dy_ * Ld), (ox + dx_ * Ld, oy + dy_ * Ld)], fill=mau_, width=max(1, int(round(sp * 0.7))))
+                    ld.line([(ox + nx_ * sp * 0.5 - dx_ * Ld, oy + ny_ * sp * 0.5 - dy_ * Ld), (ox + nx_ * sp * 0.5 + dx_ * Ld, oy + ny_ * sp * 0.5 + dy_ * Ld)], fill=(150, 118, 82, 255), width=max(1, int(round(sp * 0.3))))
+                    t_ += sp; k_ += 1
+            else:                                            # ảnh xa thô quá: chỉ lốm đốm sọc nhạt
+                t_ = -Ld
+                while t_ < Ld:
+                    ox, oy = cx_ + nx_ * t_, cy_ + ny_ * t_
+                    ld.line([(ox - dx_ * Ld, oy - dy_ * Ld), (ox + dx_ * Ld, oy + dy_ * Ld)], fill=(150, 125, 88, 110), width=1)
+                    t_ += max(3, sp * 2)
+            mk = Image.new('L', (w_, h_), 0); ImageDraw.Draw(mk).polygon([(a_[0] - bx0, a_[1] - by0) for a_ in pq], fill=255)
+            im.paste(lop, (bx0, by0), Image.composite(lop.getchannel('A'), Image.new('L', (w_, h_), 0), mk))
         polys(L.get('dam', []), '#c4d4ad')            # đầm cỏ ẩm (trước màu trắng xanh, nhìn như vết loang)
         polys(L.get('rung', []), '#cfe3b5')
         polys(L.get('rung_ram', []), '#b9d69c')

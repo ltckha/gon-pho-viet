@@ -689,7 +689,7 @@ function buoc(t) {
     if ($('#kim')) $('#kim').style.transform = 'rotate(' + az.toFixed(3) + 'rad)';
   }
 }
-window.__canh = { camera, controls, BY, capNhatO, HOP_MOC, NOI_CUA_MOC };            // để kiểm thử chụp gần
+window.__canh = { camera, controls, BY, capNhatO, HOP_MOC, NOI_CUA_MOC, renderer };            // để kiểm thử chụp gần
 window.__ve = async (t) => { tAo = t; buoc(t); const cho = capNhatO(); if (cho.length) { await Promise.all(cho); buoc(t); } return new Promise((r) => requestAnimationFrame(() => r(true))); };
 $('#goi').hidden = true;
 document.body.dataset.san = '1';

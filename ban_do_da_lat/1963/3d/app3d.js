@@ -10,6 +10,13 @@ const Q = new URLSearchParams(location.search);
 const QUAY = Q.get('quay') === '1', BUOC = Q.get('buoc') === '1', BAY = Q.get('bay');
 const EX = 1.6;                                   // phóng độ cao cho dễ thấy đồi (ghi ở dòng nguồn)
 if (QUAY) document.body.classList.add('quay');
+// cho xưởng video (09/12): khi quay=1 mặc định không chữ cho khung sạch; bật thêm bằng tham số
+//   &nhan=all            → tên nơi như trang thường        &nhan=cho_da_lat,ga_da_lat → chỉ tên các nơi đó
+//   &tenduong=1          → tên đường 1963 chạy theo đường   &suong=0.5 → sương mỏng một nửa (0 = tắt sương)
+//   window.__chon('<mã nơi>') → chọn nơi đó (tên nổi, ưu tiên) mà không bay;  window.__chon(null) bỏ chọn
+const NHAN = new Set((Q.get('nhan') || '').split(',').filter(Boolean)), NHAN_HET = NHAN.has('all');
+const TEN_DUONG_QUAY = Q.get('tenduong') === '1', SUONG = Q.has('suong') ? Math.max(0, +Q.get('suong') || 0) : 1;
+const QUAY_SACH = QUAY && !NHAN_HET;                 // quay=1 mà không xin hiện hết tên
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -24,8 +31,20 @@ function baoLoi() {
 }
 addEventListener('error', baoLoi); addEventListener('unhandledrejection', baoLoi);
 const lay = (u, kieu) => fetch(u).then((r) => { if (!r.ok) throw new Error(u + ' ' + r.status); return r[kieu](); });
-const [meta, hbuf, noiData] = await Promise.all([lay('meta_3d.json', 'json'), lay('height_1963.bin', 'arrayBuffer'), lay('places_3d.json', 'json')]);
-const H = new Uint16Array(hbuf);
+// độ cao, cây gửi dạng nén gzip (09/12: máy chủ không tự nén tệp .bin) — máy cũ không giải nén được thì tải tệp .bin cũ
+const GZ = typeof DecompressionStream !== 'undefined';
+const layGz = async (u) => {
+  let b = new Uint8Array(await lay(u, 'arrayBuffer'));
+  if (b[0] === 0x1f && b[1] === 0x8b) b = new Uint8Array(await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
+  return b;
+};
+const lop16 = (b, k, n) => { const o = new Int16Array(n), a = k * 2 * n; for (let i = 0; i < n; i++) o[i] = ((b[a + n + i] << 8) | b[a + i]) << 16 >> 16; return o; };   // dãy int16 tách 2 lớp byte
+const [meta, hraw, noiData] = await Promise.all([lay('meta_3d.json', 'json'), GZ ? layGz('height_1963.gz').catch(() => null) : null, lay('places_3d.json', 'json')]);
+let H;
+if (hraw) {                                          // hiệu số theo hàng → cộng dồn
+  const n = meta.nx * meta.ny, D = lop16(hraw, 0, n); H = new Uint16Array(n);
+  for (let j = 0; j < meta.ny; j++) { let v = 0; for (let i = 0; i < meta.nx; i++) { v += D[j * meta.nx + i]; H[j * meta.nx + i] = v; } }
+} else H = new Uint16Array(await lay('height_1963.bin', 'arrayBuffer'));
 const [lon0, lat0, lon1, lat1] = meta.khung;
 const NX = meta.nx, NY = meta.ny, RONG = meta.rong_m, CAO = meta.cao_m, HMIN = meta.h_min;
 const lonc = (lon0 + lon1) / 2, latc = (lat0 + lat1) / 2;
@@ -68,11 +87,25 @@ tex.anisotropy = renderer.capabilities.getMaxAnisotropy();
 // (mặt đất vẽ bằng 30 ô bên dưới, sau khi hạ lòng hồ — mỗi ô có ảnh nét riêng, tải khi phóng tới)
 // chân đế: bốn vách quanh mép cho khối đất nhìn ra "nổi", không lơ lửng
 {
-  const day = -160, mat = new THREE.MeshLambertMaterial({ color: 0xd9c7a4, side: THREE.DoubleSide });   // vách đất cắt của sa bàn
+  // vách đất cắt của sa bàn có tầng đất (09/12 "đẹp hơn"): viền cỏ, đất mặt sẫm, đất đỏ bazan, sét vàng, đá xám dưới đáy — tự vẽ, không tải ảnh
+  const vt = (() => {
+    const c = document.createElement('canvas'); c.width = 256; c.height = 256; const g = c.getContext('2d');
+    const TANG = [[0, '#6f7f45'], [0.025, '#4a3526'], [0.09, '#8e4a2e'], [0.34, '#a65d36'], [0.55, '#c49a62'], [0.78, '#8d8679'], [1, '#77716a']];
+    const gr = g.createLinearGradient(0, 0, 0, 256); TANG.forEach(([k, m]) => gr.addColorStop(k, m)); g.fillStyle = gr; g.fillRect(0, 0, 256, 256);
+    let h = 9; const r = () => ((h = (h * 16807) % 2147483647) / 2147483647);
+    for (let i = 0; i < 900; i++) { const y = 10 + r() * 246, x = r() * 256, w = 4 + r() * 26; g.fillStyle = r() < 0.5 ? 'rgba(0,0,0,0.09)' : 'rgba(255,240,220,0.08)'; g.fillRect(x, y, w, 1 + r() * 2); }
+    for (let i = 0; i < 70; i++) { const y = 150 + r() * 106, x = r() * 256, rr = 2 + r() * 5; g.fillStyle = 'rgba(70,66,60,0.35)'; g.beginPath(); g.ellipse(x, y, rr * 1.4, rr, 0, 0, 7); g.fill(); }
+    const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = THREE.RepeatWrapping; return t;
+  })();
+  const day = -160, mat = new THREE.MeshLambertMaterial({ map: vt, side: THREE.DoubleSide });
   const canh = (pts) => {
-    const v = [], idx = [];
-    pts.forEach(([x, y, z], i) => { v.push(x, y, z, x, day, z); if (i) idx.push(2 * i - 2, 2 * i - 1, 2 * i, 2 * i - 1, 2 * i + 1, 2 * i); });
-    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(v, 3)); g.setIndex(idx); g.computeVertexNormals();
+    const v = [], idx = [], uv = []; let dai = 0;
+    pts.forEach(([x, y, z], i) => {
+      if (i) dai += Math.hypot(x - pts[i - 1][0], z - pts[i - 1][2]);
+      v.push(x, y, z, x, day, z); uv.push(dai / 600, 1, dai / 600, 0);          // tầng đất chạy theo mặt đồi phía trên
+      if (i) idx.push(2 * i - 2, 2 * i - 1, 2 * i, 2 * i - 1, 2 * i + 1, 2 * i);
+    });
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(v, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx); g.computeVertexNormals();
     scene.add(new THREE.Mesh(g, mat));
   };
   const P = (i, j) => [pos.getX(j * NX + i), pos.getY(j * NX + i), pos.getZ(j * NX + i)];
@@ -112,6 +145,32 @@ for (let i = 0; i < pos.count; i++) {
 }
 pos.needsUpdate = true; geo.computeVertexNormals();
 
+// ---- bóng mây trôi chầm chậm trên đồi (09/12 "đẹp hơn"): một tấm vân mây tự vẽ, lặp liền mạch, trượt theo giờ — không thêm hình nào ----
+const MAY = { uMay: { value: null }, uT: { value: 0 } };
+{
+  const c = document.createElement('canvas'), N = 256; c.width = c.height = N; const g = c.getContext('2d');
+  g.fillStyle = '#000'; g.fillRect(0, 0, N, N);
+  let h = 5; const r = () => ((h = (h * 16807) % 2147483647) / 2147483647);
+  for (let i = 0; i < 26; i++) {
+    const x = r() * N, y = r() * N, rr = 14 + r() * 34;
+    for (const dx of [-N, 0, N]) for (const dy of [-N, 0, N]) {   // vẽ cả bản sao quanh mép → tấm lặp không thấy đường nối
+      const gr = g.createRadialGradient(x + dx, y + dy, 0, x + dx, y + dy, rr); gr.addColorStop(0, 'rgba(255,255,255,0.75)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
+      g.fillStyle = gr; g.fillRect(x + dx - rr, y + dy - rr, rr * 2, rr * 2);
+    }
+  }
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; MAY.uMay.value = t;
+}
+const coMay = (m) => {
+  m.onBeforeCompile = (sh) => {
+    Object.assign(sh.uniforms, MAY);
+    sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying vec2 vXZ;')
+      .replace('#include <project_vertex>', '#include <project_vertex>\nvXZ = (modelMatrix * vec4(transformed, 1.0)).xz;');
+    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec2 vXZ; uniform sampler2D uMay; uniform float uT;')
+      .replace('#include <map_fragment>', '#include <map_fragment>\nfloat may = texture2D(uMay, vXZ / 3400.0 + uT * vec2(0.0045, 0.0016)).r;\ndiffuseColor.rgb *= 1.0 - 0.22 * smoothstep(0.25, 0.75, may);');
+  };
+  return m;
+};
+
 // ---- ô nét (anh Kha 08/12 "zoom vô còn chưa nét"): mặt đất chia 6 × 5 ô; xa dùng tấm toàn cảnh, gần tải ảnh ô ~0,9 m/điểm ----
 const O_NET = [];
 {
@@ -129,7 +188,7 @@ const O_NET = [];
     g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx); g.computeBoundingSphere();
     const thap = tex.clone();
     thap.repeat.set((o.i1 - o.i0) / (NX - 1), (o.j1 - o.j0) / (NY - 1)); thap.offset.set(o.i0 / (NX - 1), 1 - o.j1 / (NY - 1)); thap.needsUpdate = true;
-    const m = new THREE.Mesh(g, new THREE.MeshLambertMaterial({ map: thap }));
+    const m = new THREE.Mesh(g, coMay(new THREE.MeshLambertMaterial({ map: thap })));
     scene.add(m);
     O_NET.push({ o, m, thap, net: null, dang: null });
   });
@@ -140,7 +199,9 @@ const khung = new THREE.Frustum(), mt = new THREE.Matrix4();
 function capNhatO() {
   camera.updateMatrixWorld(); mt.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse); khung.setFromProjectionMatrix(mt);
   const xs = O_NET.map((t) => ({ t, d: camera.position.distanceTo(t.m.geometry.boundingSphere.center), thay: khung.intersectsSphere(t.m.geometry.boundingSphere) }));
-  const can = xs.filter((x) => x.thay && (x.d < 4200 || (x.t.net && x.d < 5200)))   // nạp dưới 4,2 km, giữ tới 5,2 km cho khỏi nhấp nháy
+  // nạp dưới 4,2 km (điện thoại 2,5 km: xa hơn thì ảnh toàn cảnh đã đủ nét cho màn hình nhỏ — 09/12), giữ thêm 1 km cho khỏi nhấp nháy
+  const NAP = touch ? 2500 : 4200;
+  const can = xs.filter((x) => x.thay && (x.d < NAP || (x.t.net && x.d < NAP + 1000)))
    .sort((a, b) => a.d - b.d).slice(0, O_NET.max).map((x) => x.t);
   const cho = [];
   O_NET.forEach((t) => {
@@ -169,7 +230,7 @@ const songTex = (() => {                          // bản đồ gợn sóng t�
   }
   const t = new THREE.DataTexture(d, N, N); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(1 / 90, 1 / 90); t.needsUpdate = true; return t;
 })();
-const nuocMat = new THREE.MeshPhongMaterial({ color: 0x6fa6bf, specular: 0x6a6458, shininess: 80, normalMap: songTex, normalScale: new THREE.Vector2(0.18, 0.18), transparent: true, opacity: 0.62, depthWrite: false });   // trong hơn: thấy lòng hồ đậm dần ra giữa
+const nuocMat = new THREE.MeshPhongMaterial({ color: 0x6fa6bf, specular: 0x8a8272, shininess: 110, normalMap: songTex, normalScale: new THREE.Vector2(0.18, 0.18), transparent: true, opacity: 0.62, depthWrite: false });   // trong hơn: thấy lòng hồ đậm dần ra giữa
 HO.forEach((h) => {
   const sh = new THREE.Shape(h.q.map(([x, z]) => new THREE.Vector2(x, -z)));
   const g = new THREE.ShapeGeometry(sh); g.rotateX(-Math.PI / 2); g.translate(0, h.muc, 0);
@@ -178,17 +239,25 @@ HO.forEach((h) => {
 
 // ---- 2. rừng thông: hai tầng tán nón + thân, trồng trong vùng rừng của bản đồ 1963 ----
 {
-  const A = new Int16Array(await fetch(meta.cay.tep).then((r) => r.arrayBuffer()));
+  let A;
+  const cz = GZ && meta.cay.tep_gz ? await layGz(meta.cay.tep_gz).catch(() => null) : null;
+  if (cz) {                                           // 3 dãy (hiệu z, hiệu x, cỡ) → x, z, cỡ xen kẽ như tệp cũ
+    const n = cz.length / 6, dz = lop16(cz, 0, n), dx = lop16(cz, 1, n), sc = lop16(cz, 2, n); A = new Int16Array(n * 3);
+    let x = 0, z = 0; for (let i = 0; i < n; i++) { z += dz[i]; x += dx[i]; A[i * 3] = x; A[i * 3 + 1] = z; A[i * 3 + 2] = sc[i]; }
+  } else A = new Int16Array(await fetch(meta.cay.tep).then((r) => r.arrayBuffer()));
   // 09/12 (anh Kha "làm 1 2 3"): điện thoại cũng trồng đủ cây như máy tính. Cây gần vẽ đủ tầng lá;
   // cây xa (mắt không phân biệt nổi) thay bằng một tấm hình chụp chính cây thông đó, luôn quay về phía người xem.
   const tong = A.length / 3, so = tong;
   const GAN_MAX = touch ? 5000 : 12000, GAN_R = touch ? 650 : 900;   // tối đa bao nhiêu cây vẽ đủ, trong bán kính (m)
   // thông ba lá Đà Lạt (anh Kha 08/12 "cây thật hơn", "thử hết"): thân nâu đỏ cao mảnh (khối riêng để giữ màu nâu),
   // tán dồn lên nửa trên, ba tầng so le, phủ vân lá kim tự vẽ; mép dưới mỗi tầng răng cưa như chùm lá thật
-  const than = new THREE.CylinderGeometry(0.035, 0.06, 0.62, 4, 1, true); than.translate(0, 0.31, 0);
-  const tan1 = new THREE.ConeGeometry(0.36, 0.34, 7, 1, true); tan1.translate(0, 0.6, 0);
-  const tan2 = new THREE.ConeGeometry(0.29, 0.32, 7, 1, true); tan2.rotateY(0.5); tan2.translate(0.02, 0.78, 0);
-  const tan3 = new THREE.ConeGeometry(0.17, 0.3, 7, 1, true); tan3.rotateY(1.1); tan3.translate(-0.01, 0.95, 0);
+  // 09/12 "đẹp hơn": dáng thông ba lá Đà Lạt — thân cao thẳng, tán gom ở phần ngọn thành 3 cụm dẹt lệch nhau (như cây trong mô hình 3D)
+  // mỗi cụm là khối 8 mặt (cùng số mặt với tán nón cũ, máy không nặng thêm)
+  const than = new THREE.CylinderGeometry(0.03, 0.055, 0.84, 4, 1, true); than.translate(0, 0.42, 0);
+  const cum = (r, h, x, y, z, q) => { const g = new THREE.OctahedronGeometry(1, 0); g.scale(r, h, r * 0.9); g.rotateY(q); g.translate(x, y, z); return g; };
+  const tan1 = cum(0.5, 0.1, 0.06, 0.64, 0.04, 0.3);
+  const tan2 = cum(0.42, 0.1, -0.08, 0.78, -0.05, 1.1);
+  const tan3 = cum(0.27, 0.09, 0.03, 0.91, 0.02, 0.7);
   const gopUV = (phan) => {                          // như gop() nhưng giữ cả toạ độ ảnh (uv) cho vân lá
     const p = [], n = [], c = [], uv = [];
     phan.forEach(([g, col]) => {
@@ -217,8 +286,9 @@ HO.forEach((h) => {
   lc.beginPath(); lc.moveTo(0, 112);
   for (let x = 0; x <= 128; x += 8) { lc.lineTo(x + 4, 112 + 8 + r_() * 8); lc.lineTo(x + 8, 112); }
   lc.closePath(); lc.fill();
-  const laKim = new THREE.CanvasTexture(lv); laKim.colorSpace = THREE.SRGBColorSpace; laKim.wrapS = THREE.RepeatWrapping; laKim.repeat.set(3, 1);
-  const matTan = new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide, map: laKim, alphaTest: 0.45 });
+  const laKim = new THREE.CanvasTexture(lv); laKim.colorSpace = THREE.SRGBColorSpace; laKim.wrapS = THREE.RepeatWrapping;
+  laKim.repeat.set(2, 112 / 128); laKim.offset.set(0, 16 / 128);      // chỉ dùng phần vân kín (bỏ dải răng cưa của tán nón cũ)
+  const matTan = new THREE.MeshLambertMaterial({ vertexColors: true, map: laKim, flatShading: true });
   const matThan = new THREE.MeshLambertMaterial({ vertexColors: true });
   const gThan = gop([[than, [1, 1, 1]]]);
   const m = new THREE.InstancedMesh(gTan, matTan, GAN_MAX);
@@ -238,7 +308,7 @@ HO.forEach((h) => {
     VT[i * 3] = x; VT[i * 3 + 1] = y + 15 * s; VT[i * 3 + 2] = z;
   }
   // chụp một cây thông thật (cùng hình, cùng đèn) thành tấm hình 128×128 cho cây xa
-  const rt = new THREE.WebGLRenderTarget(96, 128, { generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter, magFilter: THREE.LinearFilter });
+  const rt = new THREE.WebGLRenderTarget(128, 128, { generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter, magFilter: THREE.LinearFilter });
   {
     const sc = new THREE.Scene(), c1 = new THREE.Mesh(gTan, matTan), c2 = new THREE.Mesh(gThan, matThan);
     // một cây lẻ không có màu từng cây → gắn màu trung bình vào màu đỉnh tạm thời
@@ -248,13 +318,13 @@ HO.forEach((h) => {
     c1.geometry = t1; c2.geometry = t2; sc.add(c1, c2);
     sc.add(new THREE.HemisphereLight(0xfff4e2, 0x4a3a2c, 1.05));
     const den = new THREE.DirectionalLight(0xfff0d8, 1.6); den.position.set(-0.5, 0.8, -0.6);   // nắng chếch sau lưng như lúc xem sa bàn từ phía Nam sc.add(den);
-    const cam = new THREE.OrthographicCamera(-0.42, 0.42, 1.12, 0, 0.1, 10); cam.position.set(0, 0, 3); cam.lookAt(0, 0, 0);
+    const cam = new THREE.OrthographicCamera(-0.56, 0.56, 1.12, 0, 0.1, 10); cam.position.set(0, 0, 3); cam.lookAt(0, 0, 0);
     const cu = renderer.getRenderTarget(), mauNen = renderer.getClearColor(new THREE.Color()), anNen = renderer.getClearAlpha();
     renderer.setRenderTarget(rt); renderer.setClearColor(0x2c4a2a, 0); renderer.clear(); renderer.render(sc, cam);
     renderer.setRenderTarget(cu); renderer.setClearColor(mauNen, anNen);
     t1.dispose(); t2.dispose();
   }
-  const gXa = new THREE.PlaneGeometry(0.84, 1.12); gXa.translate(0, 0.56, 0);
+  const gXa = new THREE.PlaneGeometry(1.12, 1.12); gXa.translate(0, 0.56, 0);
   const matXa = new THREE.MeshBasicMaterial({ map: rt.texture, alphaTest: 0.5, alphaToCoverage: true });
   // tấm hình luôn quay mặt về máy quay, gốc cây giữ đúng chỗ trên mặt đất
   matXa.onBeforeCompile = (sh) => {
@@ -266,7 +336,7 @@ HO.forEach((h) => {
       gl_Position = projectionMatrix * mvPosition;`);
     // cây càng nhỏ trên màn hình thì độ đặc càng được bù lên, kẻo cây xa tí hon mờ thành vệt nhạt
     sh.fragmentShader = sh.fragmentShader.replace('#include <alphatest_fragment>', `
-      float lodC = log2(max(length(fwidth(vMapUv * vec2(96.0, 128.0))), 1.0));
+      float lodC = log2(max(length(fwidth(vMapUv * vec2(128.0, 128.0))), 1.0));
       diffuseColor.a = min(1.0, diffuseColor.a * (1.0 + lodC * 0.7));
       #include <alphatest_fragment>`);
   };
@@ -330,13 +400,19 @@ const BONG_G = new THREE.PlaneGeometry(1, 1).rotateX(-Math.PI / 2);
 const BONG_M = new THREE.MeshBasicMaterial({ map: BONG_TEX, transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2 });
 {
   const nap = new THREE.TextureLoader();
+  // 44 hình mốc nằm chung MỘT tấm ghép (09/12: 44 lần tải → 1, 1,1 MB → ~0,43 MB); mỗi hình chỉ là một khung cắt trên tấm đó
+  const tam = meta.moc_atlas ? await nap.loadAsync(meta.moc_atlas).catch(() => null) : null;
+  if (tam) tam.colorSpace = THREE.SRGBColorSpace;
   meta.moc.forEach((m) => {
     const x = toX(m.lon), z = toZ(m.lat);
     const sp = new THREE.Sprite(new THREE.SpriteMaterial({ transparent: true, alphaTest: 0.08, depthWrite: true }));
     sp.center.set(0.5, 0.08);                         // chân hình chạm đất
     sp.position.set(x, yXZ(x, z) + 2, z);
     sp.visible = false;
-    nap.load(m.hinh, (t) => { t.colorSpace = THREE.SRGBColorSpace; sp.material.map = t; sp.material.needsUpdate = true; sp.userData.tl = t.image.height / t.image.width; sp.visible = true; canVe = true; });
+    if (tam && m.o) {
+      const t = tam.clone(); t.offset.set(m.o[0], m.o[1]); t.repeat.set(m.o[2] - m.o[0], m.o[3] - m.o[1]);
+      sp.material.map = t; sp.material.needsUpdate = true; sp.userData.tl = m.o[4]; sp.visible = true;
+    } else nap.load(m.hinh, (t) => { t.colorSpace = THREE.SRGBColorSpace; sp.material.map = t; sp.material.needsUpdate = true; sp.userData.tl = t.image.height / t.image.width; sp.visible = true; canVe = true; });
     // bóng mềm dưới chân hình (góp ý 08/12: hình như miếng dán lơ lửng) — vệt bầu dục lệch về Đông Nam theo nắng
     const bo = new THREE.Mesh(BONG_G, BONG_M); bo.position.set(x + 8, yXZ(x + 8, z + 8) + 3, z + 8); bo.renderOrder = 1;
     sp.userData.bong = bo; if (!QUAY || true) scene.add(bo);
@@ -390,7 +466,7 @@ scene.fog = new THREE.Fog(0xb9c3bd, 9000, 40000);   // sương mỏng: chỉnh t
   const bang = new THREE.Mesh(new THREE.PlaneGeometry(1500, 234), new THREE.MeshLambertMaterial({ map: t }));
   bang.position.set(0, y + 6, CAO / 2 + d + 1); scene.add(bang);
 }
-function songVaSuong(t) { songTex.offset.set(t * 0.006, t * 0.004); }   // mặt hồ gợn rất nhẹ như nhựa trong của sa bàn
+function songVaSuong(t) { songTex.offset.set(t * 0.006, t * 0.004); MAY.uT.value = t; }   // mặt hồ gợn rất nhẹ như nhựa trong của sa bàn
 
 
 // ---------- các nơi có chuyện ----------
@@ -500,11 +576,11 @@ function veNhan() {
     sv.project(camera);
     if (sv.z > 1 || sv.x < -1 || sv.x > 1 || sv.y < -1 || sv.y > 1) { n.sx = null; return; }
     n.sx = (sv.x + 1) / 2 * w; n.sy = (1 - sv.y) / 2 * h; n.d = camera.position.distanceTo(n.v);
-    if ((!QUAY || n === chon) && (!n.ct || n === chon || n.d < 3500)) uu.push(n);
+    if ((!QUAY_SACH || n === chon || NHAN.has(n.id)) && (!n.ct || n === chon || n.d < 3500)) uu.push(n);
   });
   // hộp các hình mốc trên màn hình: tên nơi và tên đường đều né, chỉ tên của chính nơi đó được nằm sát đầu hình
   const hopMoc = HOP_MOC; hopMoc.clear();
-  if (!QUAY) MOC.forEach((sp) => {
+  if (!QUAY_SACH || NHAN.size || TEN_DUONG_QUAY) MOC.forEach((sp) => {
     if (!sp.visible) return;
     sv.copy(sp.position).project(camera); if (sv.z > 1) return;
     const x = (sv.x + 1) / 2 * w, y = (1 - sv.y) / 2 * h;
@@ -514,7 +590,7 @@ function veNhan() {
     hopMoc.set(sp, b); boxes.push(b);
   });
   uu.sort((a, b) => (b === chon) - (a === chon) || (!b.ct) - (!a.ct) || (b.anh.length > 0) - (a.anh.length > 0) || a.d - b.d);
-  const MAX = QUAY ? 1 : diDao ? 3 : w < 600 ? 7 : 18;          // đang đi dạo: bớt chữ cho thoáng
+  const MAX = QUAY_SACH ? 1 + NHAN.size : diDao ? 3 : w < 600 ? 7 : 18;          // đang đi dạo: bớt chữ cho thoáng
   let k = 0;
   for (const n of uu) {
     if (k >= MAX) break;
@@ -551,7 +627,7 @@ let DEM = {};                                              // đếm lý do bỏ
 const QUA = 36;                                            // số điểm mỗi phía tâm được chiếu (~900 m) — phóng vừa thì chữ cần đoạn đường dài
 function veTenDuong(w, h, boxes, sv, len) {
   let k = 0;
-  if (!QUAY) {
+  if (!QUAY || TEN_DUONG_QUAY) {
     const MAXD = diDao ? 4 : w < 600 ? 10 : 24, cx = w / 2, cy = h / 2, ung = [];
     DUONG.forEach((d, di) => d.tam.forEach((ti) => {
       sv.copy(d.v[ti]).project(camera);
@@ -766,12 +842,13 @@ function buoc(t) {
     veNhan(); camCu.copy(camera.matrixWorld); pjCu.copy(camera.projectionMatrix); canVe = false;
     const kc = camera.position.distanceTo(controls.target);
     if (CHAM_CT) CHAM_CT.visible = kc < 4500;
-    scene.fog.near = kc * 1.15; scene.fog.far = kc * 4.2;   // sau tâm nhìn mới mờ dần: đồi xa có không khí, chỗ đang xem vẫn rõ
+    scene.fog.near = SUONG ? kc * 1.15 / SUONG : 1e9; scene.fog.far = SUONG ? kc * 4.2 / SUONG : 2e9;   // sau tâm nhìn mới mờ dần: đồi xa có không khí, chỗ đang xem vẫn rõ
     const az = Math.atan2(camera.position.x - controls.target.x, camera.position.z - controls.target.z);
     if ($('#kim')) $('#kim').style.transform = 'rotate(' + az.toFixed(3) + 'rad)';
   }
 }
 window.__canh = { camera, controls, BY, capNhatO, HOP_MOC, NOI_CUA_MOC, renderer };            // để kiểm thử chụp gần
+window.__chon = (id) => { chon = id ? BY[id] || null : null; canVe = true; return !!chon || !id; };   // xưởng video: chọn nơi mà không bay            // để kiểm thử chụp gần
 window.__ve = async (t) => { tAo = t; buoc(t); const cho = capNhatO(); if (cho.length) { await Promise.all(cho); buoc(t); } return new Promise((r) => requestAnimationFrame(() => r(true))); };
 $('#goi').hidden = true;
 document.body.dataset.san = '1';
@@ -851,6 +928,8 @@ const GOC0 = { p: camera.position.clone(), q: controls.target.clone() };
 let chieu = false;
 $('#den').onclick = () => {
   chieu = !chieu;
+  // mặt hồ: sáng thì lấp lánh trắng, chiều thì vệt nắng vàng trên mặt nước (09/12)
+  nuocMat.specular.set(chieu ? 0xffc46a : 0x8a8272); nuocMat.shininess = chieu ? 60 : 110; nuocMat.normalScale.setScalar(chieu ? 0.26 : 0.18);
   if (chieu) { sun.position.set(-7500, 2600, 1800); sun.color.set(0xffc27e); sun.intensity = 1.75; troi.color.set(0xffdcb0); troi.groundColor.set(0x56392a); troi.intensity = 0.85; renderer.toneMappingExposure = 1.06; }
   else { sun.position.set(-5000, 7000, -3500); sun.color.set(0xfff0d8); sun.intensity = 1.6; troi.color.set(0xfff4e2); troi.groundColor.set(0x4a3a2c); troi.intensity = 1.05; renderer.toneMappingExposure = 1.12; }
   $('#den').textContent = chieu ? '☀' : '🌇'; $('#den').title = chieu ? 'Sáng sớm' : 'Chiều vàng'; canVe = true;

@@ -548,6 +548,9 @@ def main(dem_path):
         h = MOC_CANH.get(r['id'])
         if h and os.path.exists(os.path.join(ROOT, 'ban_do_da_lat/1963/tranh_ai/icon_%s.webp' % h)):
             meta['moc'].append({'so': None, 'id': r['id'], 'ten': r['ten'], 'lon': r['lon'], 'lat': r['lat'], 'hinh': '../tranh_ai/icon_%s.webp' % h})
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from goi_3d_1963 import goi                      # tấm ghép hình mốc + độ cao, cây nén gzip (09/12: nhẹ hơn khi tải)
+    goi(OUT, meta)
     json.dump(meta, open(os.path.join(OUT, 'meta_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))   # ghi gọn (09/12: nhẹ hơn khi tải)
     print('lưới %dx%d, cao %.0f–%.0f m · ảnh %dx%d · %d nơi có ghim đúng chỗ 1963 (%d chuyện không có vị trí 1963, không ghim) · %d công trình 1963 thẻ ngắn · %d cây · %d hồ' % (nx, ny, g.min(), g.max(), W, H, len(ra), bo_ghim, len(ct_ra), meta['cay']['so'], len(meta['nuoc'])))
 

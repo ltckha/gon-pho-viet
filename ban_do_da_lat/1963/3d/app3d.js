@@ -458,7 +458,7 @@ if (meta.co_mask) {
       const v = MK[(mz * MW + mx) * 4]; if (!v) continue;
       const co_ = v > 230 ? 0.5 : v > 180 ? 0.85 : 0.3;       // đầm dày búi hơn, rừng thưa ít hơn
       if (bam(i + 7, j - 3) > co_) continue;
-      const s_ = 4.2 + bam(i - 5, j + 9) * 3.2;
+      const s_ = 3.0 + bam(i - 5, j + 9) * 2.2;   // nhìn gần lúc đi dạo: búi nhỏ lại cho khỏi thành gai
       tamThoi.position.set(x, yXZ(x, z) - 0.2, z); tamThoi.rotation.set(0, r * 6.28, 0); tamThoi.scale.set(s_ * 1.3, s_ * (v > 180 && v < 230 ? 1.0 : 0.75), s_ * 1.3); tamThoi.updateMatrix();
       bui.setMatrixAt(n, tamThoi.matrix);
       mau.copy(XANH_CO[Math.floor(bam(j + 3, i + 11) * 4)]); if (v > 180 && v < 230) mau.multiplyScalar(0.85); bui.setColorAt(n, mau); n++;
@@ -501,7 +501,7 @@ const BONG_M = new THREE.MeshBasicMaterial({ map: BONG_TEX, transparent: true, d
 // cỡ mốc theo khoảng cách: xa thì to đủ nhận ra, gần thì nhỏ lại cho khỏi che đường
 function coMoc() {
   MOC.forEach((sp) => {
-    const d = camera.position.distanceTo(sp.position), w = Math.max(55, Math.min(190, d * 0.04));
+    const d = camera.position.distanceTo(sp.position), w = Math.max(diDao ? 80 : 55, Math.min(190, d * 0.04));   // đi dạo đứng gần: hình mốc to hơn chút cho rõ
     sp.scale.set(w, w * (sp.userData.tl || 0.88), 1);
     if (sp.userData.bong) { sp.userData.bong.scale.set(w * 0.95, 1, w * 0.42); sp.userData.bong.visible = sp.visible; }
   });
@@ -794,8 +794,41 @@ function veTenDuong(w, h, boxes, sv, len) {
 // ---------- bay tới một nơi ----------
 let bay = null;                                    // {t0, dur, p0, q0, p1, q1}
 const ease = (u) => (u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2);
-function bayToi(n, dur = 3.2, t0 = now()) {
+// góc dạo đẹp nhất cho từng nơi (anh Kha 09/12 "đi dạo còn ở xa quá… kiếm góc nào dạo đẹp nhất"):
+// thử 16 hướng quanh nơi đó, cách ~430 m, cao ~170 m trên nơi đó; chấm điểm: không bị đồi che (nặng nhất), nắng sau lưng
+// (thấy sườn đồi sáng), phía sau nơi đó có mặt hồ làm nền, máy quay không sát đất. Tính một lần rồi nhớ.
+const GOC_DEP = new Map();
+function gocDep(n) {
+  if (GOC_DEP.has(n.id)) return GOC_DEP.get(n.id);
+  const tg = n.v, R0 = 430, H0 = 170, nang = new THREE.Vector2(sun.position.x, sun.position.z).normalize();
+  let tot = null, diemTot = -1e9;
+  for (let k = 0; k < 16; k++) {
+    const a = k * Math.PI / 8, dx = Math.sin(a), dz = Math.cos(a);
+    const cx = tg.x + dx * R0, cz = tg.z + dz * R0, dat = yXZ(cx, cz);
+    const cy = Math.max(tg.y + H0, dat + 110);
+    let diem = 0;
+    for (let i = 1; i < 24; i++) {                    // đồi che giữa máy quay và nơi đó
+      const u = i / 24, x = cx + (tg.x - cx) * u, z = cz + (tg.z - cz) * u, y = cy + (tg.y - cy) * u;
+      const hoi = yXZ(x, z) + 12 - y; if (hoi > 0) diem -= 40 + hoi;
+    }
+    diem += 18 * (dx * nang.x + dz * nang.y);         // máy quay đứng phía nắng → nhìn thấy mặt đồi được chiếu
+    let ho = 0;
+    for (let i = 1; i <= 12; i++) {                   // nền phía sau: mặt hồ
+      const x = tg.x - dx * i * 110, z = tg.z - dz * i * 110;
+      if (HO.some((h) => x >= h.bx[0] && x <= h.bx[1] && z >= h.bx[2] && z <= h.bx[3] && trongDaGiac(x, z, h.q))) ho++;
+    }
+    diem += Math.min(ho, 6) * 3;
+    diem -= Math.max(0, cy - tg.y - H0) * 0.08;       // phải nâng cao vì đất dốc thì kém đẹp hơn chút
+    if (diem > diemTot) { diemTot = diem; tot = new THREE.Vector3(cx, cy, cz); }
+  }
+  GOC_DEP.set(n.id, tot); return tot;
+}
+function bayToi(n, dur = 3.2, t0 = now(), gan = false) {
   const tg = n.v.clone();
+  if (gan) {                                         // đi dạo: bay sát, đúng góc đẹp
+    bay = { t0, dur, p0: camera.position.clone(), q0: controls.target.clone(), p1: gocDep(n).clone(), q1: tg, cung: 350 };
+    chon = n.id ? n : null; canVe = true; return;
+  }
   const huong = new THREE.Vector3().subVectors(camera.position, controls.target).setY(0);
   if (huong.lengthSq() < 1) huong.set(0, 0, 1);
   huong.normalize();
@@ -951,7 +984,7 @@ const VONG = {
 };
 Object.values(VONG).forEach((v) => { v.ds = v.ds.filter((id) => BY[id]); });
 let DI_DAO = VONG.noi_tieng.ds;
-const BAY_S = 4, DUNG_S = 5, LUON = 0.09;              // bay 4 giây, dừng 5 giây, lượn 0,09 rad mỗi giây
+const BAY_S = 4, DUNG_S = 5, LUON = 0.07;              // bay 4 giây, dừng 5 giây, lượn 0,07 rad mỗi giây (đứng gần nên lượn chậm lại)
 let diDao = null, diDaoTiep = 0;                     // diDaoTiep: nơi sẽ đi tiếp khi bấm lại (góp ý 08/12: đừng quay về từ đầu)
 const motCau = (x) => { const m = String(x || '').match(/^[^.!?]+[.!?]/); return (m ? m[0] : String(x || '')).slice(0, 140); };
 function nutDiDao() { $('#didao').textContent = diDao ? '■ Dừng (' + diDao.i + '/' + DI_DAO.length + ')' : diDaoTiep > 0 ? '▶ Đi tiếp (' + (diDaoTiep + 1) + '/' + DI_DAO.length + ')' : '▶ Đi dạo'; }
@@ -973,14 +1006,15 @@ function buocDiDao(t) {
   if (diDao.n && t < diDao.tiep) {                     // đang dừng ở một nơi: lượn chậm quanh nơi đó
     const dt = Math.min(0.1, t - (diDao.tc || t)); diDao.tc = t;
     const o = new THREE.Vector3().subVectors(camera.position, controls.target);
-    o.applyAxisAngle(new THREE.Vector3(0, 1, 0), LUON * dt);
+    o.applyAxisAngle(new THREE.Vector3(0, 1, 0), LUON * dt).multiplyScalar(1 - 0.03 * dt);   // lượn chậm và tiến lại gần một chút
+    const day = yXZ(controls.target.x + o.x, controls.target.z + o.z) + 60 - controls.target.y; if (o.y < day) o.y = day;   // không chui vào đồi
     camera.position.copy(controls.target).add(o); camera.lookAt(controls.target);
     return;
   }
   if (diDao.i >= DI_DAO.length) { dungDiDao(); diDaoTiep = 0; nutDiDao(); return; }
   const n = BY[DI_DAO[diDao.i]];
   $('#the').hidden = true; lech();
-  veNetNoi(diDao.n, n); bayToi(n, BAY_S, t); phuDe(n);
+  veNetNoi(diDao.n, n); bayToi(n, BAY_S, t, true); phuDe(n);
   diDao.n = n; diDao.i++; diDao.tc = 0; diDao.tiep = t + BAY_S + DUNG_S;
   nutDiDao();
 }

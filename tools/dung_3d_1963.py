@@ -160,6 +160,32 @@ def main(dem_path):
     TD3.sort(key=lambda t: -t['dai'])
     meta['ten_duong_noi'] = {'ds': TD3, 'buoc_m': BUOC, 'cach_dung': 'pts = [kinh độ, vĩ độ, …] cách đều ~25 m dọc đường; tam = chỉ số điểm làm tâm chữ; dài = chiều dài cả đường (m), đường dài ưu tiên'}
 
+    # ---------- bóng đồi in sẵn (anh Kha 09/12 "làm 1 2 3": đồi nổi khối, khe trũng tối như sa bàn thạch cao tô bóng) ----------
+    # Tính từ chính lưới độ cao 30 m: (1) sườn hướng nắng Tây Bắc sáng, sườn khuất tối; (2) khe, thung lũng tối nhẹ, đỉnh gò sáng nhẹ.
+    # Không tốn thêm gì khi xem vì bóng nằm sẵn trong hình nền.
+    from scipy.ndimage import gaussian_filter
+    from scipy.interpolate import RectBivariateSpline
+    EX_ = 1.6
+    gz = gaussian_filter(g.astype(np.float64) * EX_, 0.6)
+    dxm, dym = rong_m / (nx - 1), cao_m / (ny - 1)
+    d_hang, d_cot = np.gradient(gz, dym, dxm)                  # hàng tăng về phía Nam
+    nE, nN, nU = -d_cot, d_hang, np.ones_like(gz)
+    nl = np.sqrt(nE ** 2 + nN ** 2 + 1)
+    alt, az = math.radians(40), math.radians(315)
+    LE, LN, LU = math.sin(az) * math.cos(alt), math.cos(az) * math.cos(alt), math.sin(alt)
+    hs = np.clip((nE * LE + nN * LN + nU * LU) / nl, 0, 1) / LU
+    rel = gz - gaussian_filter(gz, 4)                            # cao hơn / thấp hơn vùng ~120 m quanh đó
+    BONG = np.clip(1 + 0.24 * (hs - 1) + 0.07 * np.clip(rel / 25, -1, 1), 0.7, 1.14)
+    BONG_F = RectBivariateSpline(np.arange(ny), np.arange(nx), BONG, kx=3, ky=3)
+
+    def to_bong(im, la0, fa0, la1, fa1):
+        Wt, Ht = im.size
+        xq = (np.linspace(la0, la1, Wt) - lon0) / (lon1 - lon0) * (nx - 1)
+        yq = (lat1 - np.linspace(fa1, fa0, Ht)) / (lat1 - lat0) * (ny - 1)
+        k = BONG_F(yq, xq).astype(np.float32)
+        a = np.asarray(im).astype(np.float32) * k[..., None]
+        return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+
     # ---------- mặt bản đồ 1963 ----------
     # ve(): vẽ một vùng [kinh độ a→b, vĩ độ a→b] ra ảnh Wt × Ht (vẽ gấp đôi rồi thu nhỏ cho nét mịn).
     # Dùng cho tấm toàn cảnh (2048 / 4096) và 30 ô nét (anh Kha 08/12 "zoom vô còn chưa nét").
@@ -292,7 +318,7 @@ def main(dem_path):
         a *= k[..., None]
         np.clip(a, 0, 255, out=a)
         a = a.astype(np.uint8)
-        return Image.fromarray(a).resize((Wt, Ht), Image.LANCZOS)
+        return to_bong(Image.fromarray(a).resize((Wt, Ht), Image.LANCZOS), la0, fa0, la1, fa1)
 
     W = 4096
     H = int(round(W * cao_m / rong_m))
@@ -318,7 +344,7 @@ def main(dem_path):
             ve(la0, fa0, la1, fa1, TW * 2, th * 2).save(os.path.join(OUT, ten2), 'WEBP', quality=78)
             o_ds.append({'tep': ten, 'tep2': ten2, 'i0': i0, 'i1': i1, 'j0': j0, 'j1': j1})
     meta['o_net'] = {'cot': OC, 'hang': OR, 'rong_px': TW, 'ds': o_ds, 'cach_dung': 'ô (i0..i1, j0..j1) theo chỉ số lưới độ cao; hàng 0 = phía Bắc'}
-    json.dump(meta, open(os.path.join(OUT, 'meta_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(meta, open(os.path.join(OUT, 'meta_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))   # ghi gọn (09/12: nhẹ hơn khi tải)
 
     # ---------- vị trí nhà (để cây tránh) ----------
     # mỗi nhà = một hình chữ nhật xoay: tâm (m, gốc ở giữa khung, x Đông, z Nam), dài, rộng (dm), góc (0,1°), loại (0 gạch, 1 gỗ/lá)
@@ -420,7 +446,7 @@ def main(dem_path):
     meta['moc'] = moc
     # ---------- mặt hồ ----------
     meta['nuoc'] = [[[round(a, 1) for a in xz(*c)] for c in q] for q in L.get('nuoc', []) if len(q) >= 3]
-    json.dump(meta, open(os.path.join(OUT, 'meta_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(meta, open(os.path.join(OUT, 'meta_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))   # ghi gọn (09/12: nhẹ hơn khi tải)
 
     # ---------- nơi có chuyện trong khung ----------
     st = json.load(open(os.path.join(ROOT, 'ban_do_da_lat/chuyen_xua/stories_old_photos.json'), encoding='utf-8'))
@@ -512,7 +538,7 @@ def main(dem_path):
         for m_ in meta['moc']:
             if m_.get('so') is not None and str(m_['so']) in (o.get('vi_tri') or '') and ('số %s ' % m_['so']) in (o.get('vi_tri') or ''):
                 o['lon'], o['lat'] = m_['lon'], m_['lat']
-    json.dump(meta, open(os.path.join(OUT, 'meta_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(meta, open(os.path.join(OUT, 'meta_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))   # ghi gọn (09/12: nhẹ hơn khi tải)
     print('dời khỏi mặt đường:', len(da_doi), '·', ', '.join(da_doi[:40]))
     json.dump({'nguon': 'ban_do_da_lat/chuyen_xua/stories_old_photos.json + ban_do_da_lat/1963/du_lieu/places_1963.json', 'noi': ra, 'cong_trinh': ct_ra},
               open(os.path.join(OUT, 'places_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
@@ -522,7 +548,7 @@ def main(dem_path):
         h = MOC_CANH.get(r['id'])
         if h and os.path.exists(os.path.join(ROOT, 'ban_do_da_lat/1963/tranh_ai/icon_%s.webp' % h)):
             meta['moc'].append({'so': None, 'id': r['id'], 'ten': r['ten'], 'lon': r['lon'], 'lat': r['lat'], 'hinh': '../tranh_ai/icon_%s.webp' % h})
-    json.dump(meta, open(os.path.join(OUT, 'meta_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(meta, open(os.path.join(OUT, 'meta_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))   # ghi gọn (09/12: nhẹ hơn khi tải)
     print('lưới %dx%d, cao %.0f–%.0f m · ảnh %dx%d · %d nơi có ghim đúng chỗ 1963 (%d chuyện không có vị trí 1963, không ghim) · %d công trình 1963 thẻ ngắn · %d cây · %d hồ' % (nx, ny, g.min(), g.max(), W, H, len(ra), bo_ghim, len(ct_ra), meta['cay']['so'], len(meta['nuoc'])))
 
 

@@ -14,6 +14,7 @@ if (QUAY) document.body.classList.add('quay');
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
+let chiaCay = null;                                 // chia cây gần (đủ lá) / cây xa (tấm hình), gọi khi máy quay đi xa
 let canVe = true;                                  // có gì đổi (máy quay, thẻ, hình) → tính lại chữ ở khung sau
 // rớt mạng / máy không vẽ được 3D: báo rõ, có nút Thử lại và đường về bản đồ phẳng (không treo "Đang dựng núi đồi…")
 function baoLoi() {
@@ -42,7 +43,7 @@ const toY = (lon, lat) => (hAt(lon, lat) - HMIN) * EX;
 const canvas = $('#c');
 let renderer;
 try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: BUOC }); } catch (e) { baoLoi(); throw e; }
-renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, matchMedia('(pointer: coarse)').matches ? 1.5 : 2));   // điện thoại 1,5: mắt gần như không thấy khác, máy đỡ ~40% việc vẽ (09/12)
 renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.12;   // nén sáng mềm: đồi kem không bệt trắng
 const scene = new THREE.Scene();
 scene.background = new THREE.Color(0xcfe0ea);
@@ -178,7 +179,10 @@ HO.forEach((h) => {
 // ---- 2. rừng thông: hai tầng tán nón + thân, trồng trong vùng rừng của bản đồ 1963 ----
 {
   const A = new Int16Array(await fetch(meta.cay.tep).then((r) => r.arrayBuffer()));
-  const tong = A.length / 3, so = touch ? Math.min(tong, 26000) : tong;   // điện thoại vẽ ít cây hơn cho mượt (danh sách đã xáo nên vẫn đều)
+  // 09/12 (anh Kha "làm 1 2 3"): điện thoại cũng trồng đủ cây như máy tính. Cây gần vẽ đủ tầng lá;
+  // cây xa (mắt không phân biệt nổi) thay bằng một tấm hình chụp chính cây thông đó, luôn quay về phía người xem.
+  const tong = A.length / 3, so = tong;
+  const GAN_MAX = touch ? 5000 : 12000, GAN_R = touch ? 650 : 900;   // tối đa bao nhiêu cây vẽ đủ, trong bán kính (m)
   // thông ba lá Đà Lạt (anh Kha 08/12 "cây thật hơn", "thử hết"): thân nâu đỏ cao mảnh (khối riêng để giữ màu nâu),
   // tán dồn lên nửa trên, ba tầng so le, phủ vân lá kim tự vẽ; mép dưới mỗi tầng răng cưa như chùm lá thật
   const than = new THREE.CylinderGeometry(0.035, 0.06, 0.62, 4, 1, true); than.translate(0, 0.31, 0);
@@ -214,19 +218,86 @@ HO.forEach((h) => {
   for (let x = 0; x <= 128; x += 8) { lc.lineTo(x + 4, 112 + 8 + r_() * 8); lc.lineTo(x + 8, 112); }
   lc.closePath(); lc.fill();
   const laKim = new THREE.CanvasTexture(lv); laKim.colorSpace = THREE.SRGBColorSpace; laKim.wrapS = THREE.RepeatWrapping; laKim.repeat.set(3, 1);
-  const m = new THREE.InstancedMesh(gTan, new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide, map: laKim, alphaTest: 0.45 }), so);
-  const mThan = new THREE.InstancedMesh(gop([[than, [1, 1, 1]]]), new THREE.MeshLambertMaterial({ vertexColors: true }), so);
+  const matTan = new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide, map: laKim, alphaTest: 0.45 });
+  const matThan = new THREE.MeshLambertMaterial({ vertexColors: true });
+  const gThan = gop([[than, [1, 1, 1]]]);
+  const m = new THREE.InstancedMesh(gTan, matTan, GAN_MAX);
+  const mThan = new THREE.InstancedMesh(gThan, matThan, GAN_MAX);
   const xanh = [new THREE.Color(0x3d6a3a), new THREE.Color(0x47753f), new THREE.Color(0x527c45), new THREE.Color(0x386036), new THREE.Color(0x5a8549)];
   const nau = [new THREE.Color(0x6b4429), new THREE.Color(0x7a4e2e), new THREE.Color(0x5d3a24)];
+  const XANH_TB = new THREE.Color(0x47703f);                                // màu trung bình, dùng khi chụp hình cây xa
+  const MT = new Float32Array(so * 16), MC = new Float32Array(so * 3), TC = new Float32Array(so * 3), MX = new Float32Array(so * 16), VT = new Float32Array(so * 3);
   for (let i = 0; i < so; i++) {
-    const x = A[i * 3], z = A[i * 3 + 1], s = A[i * 3 + 2] / 100;
-    tamThoi.position.set(x, yXZ(x, z) - 1, z); tamThoi.rotation.set((ngau() - 0.5) * 0.08, ngau() * 6.28, (ngau() - 0.5) * 0.08);   // nghiêng nhẹ cho khỏi đều tăm tắp
+    const x = A[i * 3], z = A[i * 3 + 1], s = A[i * 3 + 2] / 100, y = yXZ(x, z) - 1;
+    tamThoi.position.set(x, y, z); tamThoi.rotation.set((ngau() - 0.5) * 0.08, ngau() * 6.28, (ngau() - 0.5) * 0.08);   // nghiêng nhẹ cho khỏi đều tăm tắp
     tamThoi.scale.set(11 * s, 22 * s * EX * 0.85, 11 * s); tamThoi.updateMatrix();
-    m.setMatrixAt(i, tamThoi.matrix); mThan.setMatrixAt(i, tamThoi.matrix);
-    m.setColorAt(i, mau.copy(xanh[i % 5]).multiplyScalar(0.82 + ngau() * 0.32));
-    mThan.setColorAt(i, mau.copy(nau[i % 3]));
+    tamThoi.matrix.toArray(MT, i * 16);
+    mau.copy(xanh[i % 5]).multiplyScalar(0.82 + ngau() * 0.32); mau.toArray(MC, i * 3);
+    mau.copy(nau[i % 3]).toArray(TC, i * 3);
+    tamThoi.rotation.set(0, 0, 0); tamThoi.updateMatrix(); tamThoi.matrix.toArray(MX, i * 16);   // hình cây xa: chỉ chỗ đứng + cỡ
+    VT[i * 3] = x; VT[i * 3 + 1] = y + 15 * s; VT[i * 3 + 2] = z;
   }
-  scene.add(m); scene.add(mThan);
+  // chụp một cây thông thật (cùng hình, cùng đèn) thành tấm hình 128×128 cho cây xa
+  const rt = new THREE.WebGLRenderTarget(96, 128, { generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter, magFilter: THREE.LinearFilter });
+  {
+    const sc = new THREE.Scene(), c1 = new THREE.Mesh(gTan, matTan), c2 = new THREE.Mesh(gThan, matThan);
+    // một cây lẻ không có màu từng cây → gắn màu trung bình vào màu đỉnh tạm thời
+    const t1 = gTan.clone(), t2 = gThan.clone();
+    const cc = t1.attributes.color.array; for (let k = 0; k < cc.length; k += 3) { cc[k] *= XANH_TB.r; cc[k + 1] *= XANH_TB.g; cc[k + 2] *= XANH_TB.b; }
+    const c3 = t2.attributes.color.array, NAU = new THREE.Color(0x6b4429); for (let k = 0; k < c3.length; k += 3) { c3[k] = NAU.r; c3[k + 1] = NAU.g; c3[k + 2] = NAU.b; }
+    c1.geometry = t1; c2.geometry = t2; sc.add(c1, c2);
+    sc.add(new THREE.HemisphereLight(0xfff4e2, 0x4a3a2c, 1.05));
+    const den = new THREE.DirectionalLight(0xfff0d8, 1.6); den.position.set(-0.5, 0.8, -0.6);   // nắng chếch sau lưng như lúc xem sa bàn từ phía Nam sc.add(den);
+    const cam = new THREE.OrthographicCamera(-0.42, 0.42, 1.12, 0, 0.1, 10); cam.position.set(0, 0, 3); cam.lookAt(0, 0, 0);
+    const cu = renderer.getRenderTarget(), mauNen = renderer.getClearColor(new THREE.Color()), anNen = renderer.getClearAlpha();
+    renderer.setRenderTarget(rt); renderer.setClearColor(0x2c4a2a, 0); renderer.clear(); renderer.render(sc, cam);
+    renderer.setRenderTarget(cu); renderer.setClearColor(mauNen, anNen);
+    t1.dispose(); t2.dispose();
+  }
+  const gXa = new THREE.PlaneGeometry(0.84, 1.12); gXa.translate(0, 0.56, 0);
+  const matXa = new THREE.MeshBasicMaterial({ map: rt.texture, alphaTest: 0.5, alphaToCoverage: true });
+  // tấm hình luôn quay mặt về máy quay, gốc cây giữ đúng chỗ trên mặt đất
+  matXa.onBeforeCompile = (sh) => {
+    sh.vertexShader = sh.vertexShader.replace('#include <project_vertex>', `
+      vec4 mvPosition = modelViewMatrix * instanceMatrix * vec4(0.0, 0.0, 0.0, 1.0);
+      float sx = length(instanceMatrix[0].xyz), sy = length(instanceMatrix[1].xyz);
+      float f = length((viewMatrix * vec4(0.0, 1.0, 0.0, 0.0)).xy);   // nhìn từ trên xuống thì cây thấp lại, tán bè ra như cây thật
+      mvPosition.xy += vec2(position.x * sx * (1.0 + 0.45 * (1.0 - f)), position.y * sy * max(f, 0.3));
+      gl_Position = projectionMatrix * mvPosition;`);
+    // cây càng nhỏ trên màn hình thì độ đặc càng được bù lên, kẻo cây xa tí hon mờ thành vệt nhạt
+    sh.fragmentShader = sh.fragmentShader.replace('#include <alphatest_fragment>', `
+      float lodC = log2(max(length(fwidth(vMapUv * vec2(96.0, 128.0))), 1.0));
+      diffuseColor.a = min(1.0, diffuseColor.a * (1.0 + lodC * 0.7));
+      #include <alphatest_fragment>`);
+  };
+  const xa = new THREE.InstancedMesh(gXa, matXa, so);
+  xa.instanceColor = new THREE.InstancedBufferAttribute(new Float32Array(so * 3), 3);
+  [m, mThan, xa].forEach((k) => { k.frustumCulled = false; if (!k.instanceColor) k.setColorAt(0, mau); });
+  const d2 = new Float32Array(so), camChia = new THREE.Vector3(1e9, 0, 0);
+  chiaCay = (ep) => {                                 // chia lại cây gần / cây xa khi máy quay đã đi xa chỗ chia lần trước
+    const p = camera.position;
+    if (!ep && p.distanceToSquared(camChia) < 60 * 60) return;
+    camChia.copy(p);
+    let r2 = GAN_R * GAN_R, dem = 0;
+    for (let i = 0; i < so; i++) { const dx = VT[i * 3] - p.x, dy = VT[i * 3 + 1] - p.y, dz = VT[i * 3 + 2] - p.z; d2[i] = dx * dx + dy * dy + dz * dz; if (d2[i] < r2) dem++; }
+    if (dem > GAN_MAX) { const sx = d2.slice().sort(); r2 = sx[GAN_MAX - 1]; }
+    const aM = m.instanceMatrix.array, aT = mThan.instanceMatrix.array, cM = m.instanceColor.array, cT = mThan.instanceColor.array;
+    const aX = xa.instanceMatrix.array, cX = xa.instanceColor.array;
+    let g = 0, k = 0;
+    for (let i = 0; i < so; i++) {
+      if (d2[i] <= r2 && g < GAN_MAX) {
+        aM.set(MT.subarray(i * 16, i * 16 + 16), g * 16); aT.set(MT.subarray(i * 16, i * 16 + 16), g * 16);
+        cM.set(MC.subarray(i * 3, i * 3 + 3), g * 3); cT.set(TC.subarray(i * 3, i * 3 + 3), g * 3); g++;
+      } else {
+        aX.set(MX.subarray(i * 16, i * 16 + 16), k * 16);
+        cX[k * 3] = MC[i * 3] / XANH_TB.r; cX[k * 3 + 1] = MC[i * 3 + 1] / XANH_TB.g; cX[k * 3 + 2] = MC[i * 3 + 2] / XANH_TB.b; k++;
+      }
+    }
+    m.count = mThan.count = g; xa.count = k;
+    [m, mThan, xa].forEach((q) => { q.instanceMatrix.needsUpdate = true; q.instanceColor.needsUpdate = true; });
+  };
+  chiaCay(true);
+  scene.add(m); scene.add(mThan); scene.add(xa);
   // bóng mờ dưới gốc mỗi cây (anh Kha 08/12 "cây đẹp hơn"): vệt tròn tối, lệch nhẹ về Đông Nam theo nắng
   const cv = document.createElement('canvas'); cv.width = cv.height = 64;
   const gc = cv.getContext('2d'), gr = gc.createRadialGradient(32, 32, 2, 32, 32, 31);
@@ -679,6 +750,7 @@ function buoc(t) {
   camera.updateMatrixWorld();
   const doi = canVe || !camCu.equals(camera.matrixWorld) || !pjCu.equals(camera.projectionMatrix);
   if (!doi && !BUOC && (++demTinh % 4)) return;
+  if ((doi || BUOC) && chiaCay) chiaCay();
   renderer.render(scene, camera);
   if (doi || BUOC) {
     veNhan(); camCu.copy(camera.matrixWorld); pjCu.copy(camera.projectionMatrix); canVe = false;

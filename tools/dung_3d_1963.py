@@ -670,8 +670,39 @@ def main(dem_path):
                 o['lon'], o['lat'] = [round(v, 6) for v in xy_ll(tot[1], tot[2])]
                 da_doi.append('%s (%d m)' % (ten, r_))
                 return
+    # hình mốc cho CẢNH (thác, hồ, thung lũng — không phải công trình đánh số): cắm đúng chỗ ghim của nơi đó (Spark đợt 73)
+    MOC_CANH = {'thac_cam_ly': 'thac_cam_ly_1963', 'ho_than_tho': 'ho_than_tho_1963', 'thung_lung_tinh_yeu': 'thung_lung_tinh_yeu_1963'}
+    for r in ra:
+        h = MOC_CANH.get(r['id'])
+        if h and os.path.exists(os.path.join(ROOT, 'ban_do_da_lat/1963/tranh_ai/icon_%s.webp' % h)):
+            meta['moc'].append({'so': None, 'id': r['id'], 'ten': r['ten'], 'lon': r['lon'], 'lat': r['lat'], 'hinh': '../tranh_ai/icon_%s.webp' % h})
+    # hình mốc to (bề ngang ~55–190 m tuỳ khoảng nhìn) nên cần chỗ trống rộng hơn ghim (anh Kha 09/12 "biểu tượng bị đè ra đường"):
+    # cách mép đường ≥ 40 m, tìm trong 80 m quanh chỗ in trên bản đồ 1963, không rơi xuống hồ; ghi khoảng trống còn lại (ho) để trang thu nhỏ hình nếu chật
+    HO_MOC = 40.0
+    NUOC_XY = [[m_xy(*c) for c in q] for q in L.get('nuoc', []) if len(q) >= 3]
+    def tren_nuoc(x, y):
+        return any(trong(np.array([x]), np.array([y]), q)[0] for q in NUOC_XY)
+    def ne_moc(o, ten):
+        x, y = m_xy(o['lon'], o['lat'])
+        gan = (np.minimum(SA[:, 0], SB[:, 0]) < x + 220) & (np.maximum(SA[:, 0], SB[:, 0]) > x - 220) & (np.minimum(SA[:, 1], SB[:, 1]) < y + 220) & (np.maximum(SA[:, 1], SB[:, 1]) > y - 220)
+        h0 = ho_duong(x, y, gan)
+        if h0 >= HO_MOC:
+            o['ho'] = round(float(min(h0, 200)), 1); return
+        tot = (h0, x, y, 0)
+        for r_ in range(5, 85, 5):                       # dời tối đa 80 m; vẫn chật thì trang thu nhỏ hình (ho)
+            for k_ in range(24):
+                g_ = k_ * math.pi / 12; xx, yy = x + r_ * math.cos(g_), y + r_ * math.sin(g_)
+                h_ = ho_duong(xx, yy, gan)
+                if h_ > tot[0] + 0.5 and not tren_nuoc(xx, yy):
+                    tot = (h_, xx, yy, r_)
+            if tot[0] >= HO_MOC:
+                break
+        if tot[3]:
+            o['lon'], o['lat'] = [round(v, 6) for v in xy_ll(tot[1], tot[2])]
+            da_doi.append('%s (%d m, trống %d m)' % (ten, tot[3], tot[0]))
+        o['ho'] = round(float(min(tot[0], 200)), 1)
     for o in meta['moc']:
-        ne_duong(o, o.get('ten') or '')
+        ne_moc(o, o.get('ten') or o.get('id') or '')
     for o in ra + ct_ra:
         ne_duong(o, o.get('ten') or o.get('ten_1963') or '')
     # nơi có hình mốc thì ghim theo đúng chỗ hình (đã dời) cho tên bám đầu hình
@@ -679,16 +710,15 @@ def main(dem_path):
         for m_ in meta['moc']:
             if m_.get('so') is not None and str(m_['so']) in (o.get('vi_tri') or '') and ('số %s ' % m_['so']) in (o.get('vi_tri') or ''):
                 o['lon'], o['lat'] = m_['lon'], m_['lat']
+    for m_ in meta['moc']:                                # cảnh (thác, hồ…): ghim theo hình đã dời
+        if m_.get('so') is None and m_.get('id'):
+            for o in ra:
+                if o['id'] == m_['id']:
+                    o['lon'], o['lat'] = m_['lon'], m_['lat']
     json.dump(meta, open(os.path.join(OUT, 'meta_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))   # ghi gọn (09/12: nhẹ hơn khi tải)
     print('dời khỏi mặt đường:', len(da_doi), '·', ', '.join(da_doi[:40]))
     json.dump({'nguon': 'ban_do_da_lat/chuyen_xua/stories_old_photos.json + ban_do_da_lat/1963/du_lieu/places_1963.json', 'noi': ra, 'cong_trinh': ct_ra},
               open(os.path.join(OUT, 'places_3d.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    # hình mốc cho CẢNH (thác, hồ, thung lũng — không phải công trình đánh số): cắm đúng chỗ ghim của nơi đó (Spark đợt 73)
-    MOC_CANH = {'thac_cam_ly': 'thac_cam_ly_1963', 'ho_than_tho': 'ho_than_tho_1963', 'thung_lung_tinh_yeu': 'thung_lung_tinh_yeu_1963'}
-    for r in ra:
-        h = MOC_CANH.get(r['id'])
-        if h and os.path.exists(os.path.join(ROOT, 'ban_do_da_lat/1963/tranh_ai/icon_%s.webp' % h)):
-            meta['moc'].append({'so': None, 'id': r['id'], 'ten': r['ten'], 'lon': r['lon'], 'lat': r['lat'], 'hinh': '../tranh_ai/icon_%s.webp' % h})
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     from goi_3d_1963 import goi                      # tấm ghép hình mốc + độ cao, cây nén gzip (09/12: nhẹ hơn khi tải)
     goi(OUT, meta)

@@ -488,6 +488,7 @@ const BONG_M = new THREE.MeshBasicMaterial({ map: BONG_TEX, transparent: true, d
     const sp = new THREE.Sprite(new THREE.SpriteMaterial({ transparent: true, alphaTest: 0.08, depthWrite: true }));
     sp.center.set(0.5, 0.08);                         // chân hình chạm đất
     sp.position.set(x, yXZ(x, z) + 2, z);
+    sp.userData.ho = m.ho || 200;                   // khoảng trống tới mép đường (m): chật thì hình nhỏ lại kẻo đè ra đường
     sp.visible = false;
     if (tam && m.o) {
       const t = tam.clone(); t.offset.set(m.o[0], m.o[1]); t.repeat.set(m.o[2] - m.o[0], m.o[3] - m.o[1]);
@@ -502,7 +503,7 @@ const BONG_M = new THREE.MeshBasicMaterial({ map: BONG_TEX, transparent: true, d
 // cỡ mốc theo khoảng cách: xa thì to đủ nhận ra, gần thì nhỏ lại cho khỏi che đường
 function coMoc() {
   MOC.forEach((sp) => {
-    const d = camera.position.distanceTo(sp.position), w = Math.max(diDao ? 80 : 55, Math.min(190, d * 0.04));   // đi dạo đứng gần: hình mốc to hơn chút cho rõ
+    const d = camera.position.distanceTo(sp.position), w = Math.min(Math.max(diDao ? 80 : 55, Math.min(190, d * 0.04)), d < 3000 ? Math.max(46, sp.userData.ho * 2.4) : 999);   // đi dạo đứng gần: hình to hơn chút; nhìn gần mà chỗ chật thì nhỏ lại cho khỏi đè ra đường
     sp.scale.set(w, w * (sp.userData.tl || 0.88), 1);
     if (sp.userData.bong) { sp.userData.bong.scale.set(w * 0.95, 1, w * 0.42); sp.userData.bong.visible = sp.visible; }
   });

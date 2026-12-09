@@ -21,7 +21,7 @@ const QUAY_SACH = QUAY && !NHAN_HET;                 // quay=1 mà không xin hi
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
-let chiaCay = null;                                 // chia cây gần (đủ lá) / cây xa (tấm hình), gọi khi máy quay đi xa
+let chiaCay = null, capNhatCo = null;   // capNhatCo: búi cỏ 3D quanh chỗ đang xem khi bay sát                                 // chia cây gần (đủ lá) / cây xa (tấm hình), gọi khi máy quay đi xa
 let canVe = true;                                  // có gì đổi (máy quay, thẻ, hình) → tính lại chữ ở khung sau
 // rớt mạng / máy không vẽ được 3D: báo rõ, có nút Thử lại và đường về bản đồ phẳng (không treo "Đang dựng núi đồi…")
 function baoLoi() {
@@ -419,6 +419,52 @@ HO.forEach((h) => {
   }
   bong.renderOrder = 1;
   scene.add(bong);
+}
+
+// ---- búi cỏ 3D (anh Kha 09/12 "làm 4"): chỉ mọc trong vài trăm mét quanh chỗ đang xem khi bay sát; chỗ mọc theo mặt nạ
+// co_mask_1963.png (đồi cỏ, đầm, rừng thưa — không mọc trên đường, nhà, hồ, vườn). Phóng to như sa bàn (búi ~4 m) cho thấy được. ----
+if (meta.co_mask) {
+  const MAXB = touch ? 3000 : 6000, BUOC_C = touch ? 9 : 7, BAN_KINH = touch ? 330 : 430, GAN = 1500;
+  // một búi = 4 lá mảnh xoè ra, gốc sẫm, ngọn sáng
+  const p = [], c = [];
+  for (let k = 0; k < 4; k++) {
+    const a = k * Math.PI / 4 + 0.3, ca = Math.cos(a), sa = Math.sin(a), ng = 0.35;
+    const x0 = -ca * 0.18, z0 = -sa * 0.18, x1 = ca * 0.18, z1 = sa * 0.18, tx = Math.sin(a + 1.2) * ng, tz = Math.cos(a + 1.2) * ng;
+    p.push(x0, 0, z0, x1, 0, z1, tx, 1, tz); c.push(0.85, 0.88, 0.8, 0.85, 0.88, 0.8, 1.25, 1.22, 1.05);
+  }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(p, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(c, 3)); g.computeVertexNormals();
+  const bui = new THREE.InstancedMesh(g, new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide }), MAXB);
+  bui.count = 0; bui.frustumCulled = false; bui.setColorAt(0, mau); scene.add(bui);
+  let MK = null, MW = 0, MH = 0, daNap = false;
+  const napMk = () => { daNap = true; new THREE.ImageLoader().load(meta.co_mask.tep, (img) => {
+    const cv = document.createElement('canvas'); cv.width = MW = img.width; cv.height = MH = img.height;
+    const g2 = cv.getContext('2d', { willReadFrequently: true }); g2.drawImage(img, 0, 0); MK = g2.getImageData(0, 0, MW, MH).data; canVe = true;
+  }); };                                              // chỉ tải mặt nạ (~95 KB) lần đầu bay sát, lúc mở sa bàn không tải
+  const bam = (i, j) => { let h = (i * 374761393 + j * 668265263) | 0; h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
+  const XANH_CO = [new THREE.Color(0x9cb46a), new THREE.Color(0xadb874), new THREE.Color(0xc2bd80), new THREE.Color(0x8fab62)];   // gần màu nền cỏ: thêm vân, không thành chấm đen
+  const tamCo = new THREE.Vector3(1e9, 0, 0);
+  capNhatCo = () => {
+    const kc = camera.position.distanceTo(controls.target);
+    if (kc < GAN && !daNap) napMk();
+    if (!MK || kc > GAN) { if (bui.count) { bui.count = 0; tamCo.set(1e9, 0, 0); } return; }
+    const t = controls.target; if (t.distanceToSquared(tamCo) < 50 * 50) return; tamCo.copy(t);
+    let n = 0;
+    const i0 = Math.floor((t.x - BAN_KINH) / BUOC_C), i1 = Math.ceil((t.x + BAN_KINH) / BUOC_C), j0 = Math.floor((t.z - BAN_KINH) / BUOC_C), j1 = Math.ceil((t.z + BAN_KINH) / BUOC_C);
+    for (let j = j0; j <= j1 && n < MAXB; j++) for (let i = i0; i <= i1 && n < MAXB; i++) {
+      const r = bam(i, j), x = (i + bam(j, i) - 0.5) * BUOC_C, z = (j + r - 0.5) * BUOC_C;
+      if ((x - t.x) ** 2 + (z - t.z) ** 2 > BAN_KINH * BAN_KINH) continue;
+      const mx = Math.floor((x + RONG / 2) / RONG * MW), mz = Math.floor((z + CAO / 2) / CAO * MH);
+      if (mx < 0 || mz < 0 || mx >= MW || mz >= MH) continue;
+      const v = MK[(mz * MW + mx) * 4]; if (!v) continue;
+      const co_ = v > 230 ? 0.5 : v > 180 ? 0.85 : 0.3;       // đầm dày búi hơn, rừng thưa ít hơn
+      if (bam(i + 7, j - 3) > co_) continue;
+      const s_ = 4.2 + bam(i - 5, j + 9) * 3.2;
+      tamThoi.position.set(x, yXZ(x, z) - 0.2, z); tamThoi.rotation.set(0, r * 6.28, 0); tamThoi.scale.set(s_ * 1.3, s_ * (v > 180 && v < 230 ? 1.0 : 0.75), s_ * 1.3); tamThoi.updateMatrix();
+      bui.setMatrixAt(n, tamThoi.matrix);
+      mau.copy(XANH_CO[Math.floor(bam(j + 3, i + 11) * 4)]); if (v > 180 && v < 230) mau.multiplyScalar(0.85); bui.setColorAt(n, mau); n++;
+    }
+    bui.count = n; bui.instanceMatrix.needsUpdate = true; if (bui.instanceColor) bui.instanceColor.needsUpdate = true;
+  };
 }
 
 // ---- hình mốc dựng đứng (anh Kha 08/12 "làm 1 2"): hình Spark đã có, cắm đúng công trình số N trên bản đồ 1963 ----
@@ -870,6 +916,7 @@ function buoc(t) {
   const doi = canVe || !camCu.equals(camera.matrixWorld) || !pjCu.equals(camera.projectionMatrix);
   if (!doi && !BUOC && (++demTinh % 4)) return;
   if ((doi || BUOC) && chiaCay) chiaCay();
+  if ((doi || BUOC) && capNhatCo) capNhatCo();
   renderer.render(scene, camera);
   if (doi || BUOC) {
     veNhan(); camCu.copy(camera.matrixWorld); pjCu.copy(camera.projectionMatrix); canVe = false;

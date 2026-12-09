@@ -186,12 +186,75 @@ def main(dem_path):
         a = np.asarray(im).astype(np.float32) * k[..., None]
         return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
 
+    # ---------- đồi cỏ có màu theo địa hình (anh Kha 09/12 "làm 1 2 3 4") ----------
+    # sườn đón nắng ngả vàng cỏ tranh, khe ẩm / chân suối xanh đậm, đỉnh cao hơi bạc — tính từ chính lưới độ cao
+    am = np.clip(-rel / 14.0, 0, 1)                              # thấp hơn vùng quanh → ẩm
+    nang = np.clip((hs - 1.0) * 2.2, 0, 1)                       # sườn hướng nắng Tây Bắc
+    cao_ = np.clip((gaussian_filter(g.astype(np.float64), 2) - 1560.0) / 70.0, 0, 1)
+    GOC_ = np.array([216, 214, 176], np.float64); XANH_ = np.array([168, 186, 126], np.float64)
+    VANG_ = np.array([222, 206, 150], np.float64); BAC_ = np.array([206, 208, 188], np.float64)
+    CO = GOC_[None, None, :] * np.ones((ny, nx, 1))
+    CO = CO * (1 - (am * 0.85)[..., None]) + XANH_ * (am * 0.85)[..., None]
+    CO = CO * (1 - (nang * 0.55)[..., None]) + VANG_ * (nang * 0.55)[..., None]
+    CO = CO * (1 - (cao_ * 0.35)[..., None]) + BAC_ * (cao_ * 0.35)[..., None]
+    CO_F = [RectBivariateSpline(np.arange(ny), np.arange(nx), gaussian_filter(CO[..., c], 0.8), kx=3, ky=3) for c in range(3)]
+
+    def nen_co(la0, fa0, la1, fa1, Wt, Ht, S):
+        xq = (np.linspace(la0, la1, Wt) - lon0) / (lon1 - lon0) * (nx - 1)
+        yq = (lat1 - np.linspace(fa1, fa0, Ht)) / (lat1 - lat0) * (ny - 1)
+        a = np.stack([np.clip(f(yq, xq), 0, 255) for f in CO_F], -1).astype(np.uint8)
+        return Image.fromarray(a).resize((Wt * S, Ht * S), Image.BILINEAR)
+
+    # điểm trong đa giác (tia ngang, chạy theo mảng)
+    def trong(xs, ys, poly):
+        px = np.array([c[0] for c in poly]); py = np.array([c[1] for c in poly]); o = np.zeros(len(xs), bool)
+        j = len(poly) - 1
+        for i in range(len(poly)):
+            c = ((py[i] > ys) != (py[j] > ys)) & (xs < (px[j] - px[i]) * (ys - py[i]) / (py[j] - py[i] + 1e-12) + px[i])
+            o ^= c; j = i
+        return o
+    MLON, MLAT = 111320 * kx, 110574
+    rng_ct = np.random.default_rng(91963)
+    # đầm lầy: vũng nước nhỏ + búi cỏ nước (toạ độ thật, sinh một lần)
+    DAM_VUNG, DAM_BUI = [], []
+    for q in L.get('dam', []):
+        if len(q) < 3: continue
+        xs0, xs1 = min(c[0] for c in q), max(c[0] for c in q); ys0, ys1 = min(c[1] for c in q), max(c[1] for c in q)
+        dien = (xs1 - xs0) * MLON * (ys1 - ys0) * MLAT
+        for loai, mat_do, ds in ((0, 1 / 900.0, DAM_VUNG), (1, 1 / 70.0, DAM_BUI)):
+            n_ = int(dien * mat_do) + 1
+            X_ = rng_ct.uniform(xs0, xs1, n_); Y_ = rng_ct.uniform(ys0, ys1, n_); ok = trong(X_, Y_, q)
+            for x_, y_ in zip(X_[ok], Y_[ok]):
+                ds.append((x_, y_, rng_ct.uniform(0.6, 1.4), rng_ct.uniform(0, 3.14)))
+    # vườn: dốc gắt → vườn cây trái (hàng cây chấm tròn), còn lại luống rau. Bản đồ 1963 gộp "vườn rau, vườn cây trái" (Jardin, Verger) — chia theo dốc là MINH HOẠ.
+    VUON_CT = {}
+    for vi, q in enumerate(L.get('vuon', [])):
+        if len(q) < 3: continue
+        clo, cla = sum(c[0] for c in q) / len(q), sum(c[1] for c in q) / len(q)
+        gi = min(nx - 1, max(0, int(round((clo - lon0) / (lon1 - lon0) * (nx - 1))))); gj = min(ny - 1, max(0, int(round((lat1 - cla) / (lat1 - lat0) * (ny - 1)))))
+        doc = math.hypot(d_cot[gj, gi], d_hang[gj, gi]) / EX_
+        if doc < 0.13: continue                                 # dưới ~7,5° → luống rau
+        gE, gN = d_cot[gj, gi], -d_hang[gj, gi]; dl = math.hypot(gE, gN) or 1
+        ux, uy = -gN / dl, gE / dl                               # hướng hàng cây (theo đường đồng mức), mét Đông / Bắc
+        vx, vy = -uy, ux
+        xs0, xs1 = min(c[0] for c in q), max(c[0] for c in q); ys0, ys1 = min(c[1] for c in q), max(c[1] for c in q)
+        cx_m, cy_m = (clo - lon0) * MLON, (cla - lat0) * MLAT; R_ = math.hypot((xs1 - xs0) * MLON, (ys1 - ys0) * MLAT)
+        pts_ = []
+        for a_ in np.arange(-R_, R_, 6.0):
+            for b_ in np.arange(-R_, R_, 5.0):
+                pts_.append((cx_m + ux * b_ + vx * a_ + rng_ct.uniform(-0.6, 0.6), cy_m + uy * b_ + vy * a_ + rng_ct.uniform(-0.6, 0.6)))
+        if not pts_: continue
+        A_ = np.array(pts_); LO = lon0 + A_[:, 0] / MLON; LA = lat0 + A_[:, 1] / MLAT; ok = trong(LO, LA, q)
+        VUON_CT[vi] = list(zip(LO[ok], LA[ok], rng_ct.uniform(0.8, 1.2, ok.sum())))
+    meta['vuon_minh_hoa'] = {'cay_trai': len(VUON_CT), 'luong_rau': len(L.get('vuon', [])) - len(VUON_CT),
+                             'ghi': 'Chú giải AMS 1963 gộp "vườn rau, vườn cây trái"; vườn dốc ≥ ~7,5° vẽ cây trái, còn lại luống rau — minh hoạ'}
+
     # ---------- mặt bản đồ 1963 ----------
     # ve(): vẽ một vùng [kinh độ a→b, vĩ độ a→b] ra ảnh Wt × Ht (vẽ gấp đôi rồi thu nhỏ cho nét mịn).
     # Dùng cho tấm toàn cảnh (2048 / 4096) và 30 ô nét (anh Kha 08/12 "zoom vô còn chưa nét").
     def ve(la0, fa0, la1, fa1, Wt, Ht):
         S = 2
-        im = Image.new('RGB', (Wt * S, Ht * S), '#dcdcb8')          # nền đồi cỏ (anh Kha 08/12 "thật hơn"; trước là màu giấy #f4efe2)
+        im = nen_co(la0, fa0, la1, fa1, Wt, Ht, S)                   # nền đồi cỏ màu theo địa hình (09/12; trước một màu #dcdcb8)
         d = ImageDraw.Draw(im, 'RGBA')
         mpp = (la1 - la0) * 111320 * kx / (Wt * S)
 
@@ -222,10 +285,22 @@ def main(dem_path):
         polys(L.get('vuon', []), '#b5c287')
         # vườn rau có luống (anh Kha 09/12 "làm"): luống chạy theo đường đồng mức (ngang sườn đồi), rãnh đất nâu cách ~3 m,
         # luống rau xanh đậm nhạt xen nhau. Hướng luống lấy theo độ dốc tại giữa vườn. (Không vẽ nhà kính: năm 1963 chưa có.)
-        for q in L.get('vuon', []):
+        for vi, q in enumerate(L.get('vuon', [])):
             if len(q) < 3:
                 continue
             pq = [P(*c) for c in q]
+            if vi in VUON_CT:                                # vườn cây trái: hàng cây tròn tán xanh đậm có đốm sáng
+                d.polygon(pq, fill=(176, 186, 128, 255))
+                r_ = max(1.0, 1.7 / mpp)
+                for lo_, la_, k_ in VUON_CT[vi]:
+                    x_, y_ = P(lo_, la_)
+                    if -6 < x_ < Wt * S + 6 and -6 < y_ < Ht * S + 6:
+                        rr = r_ * k_
+                        d.ellipse((x_ - rr + rr * 0.3, y_ - rr + rr * 0.3, x_ + rr + rr * 0.3, y_ + rr + rr * 0.3), fill=(60, 70, 40, 90))
+                        d.ellipse((x_ - rr, y_ - rr, x_ + rr, y_ + rr), fill=(84, 118, 62, 255))
+                        if rr > 2.5: d.ellipse((x_ - rr * 0.55, y_ - rr * 0.6, x_ + rr * 0.05, y_), fill=(128, 160, 92, 255))
+                d.line(pq + pq[:1], fill=(70, 96, 52, 230), width=max(1, int(round(1.6 / mpp))), joint='curve')   # hàng rào cây
+                continue
             xs_, ys_ = [a_[0] for a_ in pq], [a_[1] for a_ in pq]
             bx0, by0, bx1, by1 = int(min(xs_)) - 2, int(min(ys_)) - 2, int(max(xs_)) + 3, int(max(ys_)) + 3
             if bx1 < 0 or by1 < 0 or bx0 > Wt * S or by0 > Ht * S or bx1 - bx0 < 3 or by1 - by0 < 3:
@@ -259,7 +334,22 @@ def main(dem_path):
                     t_ += max(3, sp * 2)
             mk = Image.new('L', (w_, h_), 0); ImageDraw.Draw(mk).polygon([(a_[0] - bx0, a_[1] - by0) for a_ in pq], fill=255)
             im.paste(lop, (bx0, by0), Image.composite(lop.getchannel('A'), Image.new('L', (w_, h_), 0), mk))
-        polys(L.get('dam', []), '#c4d4ad')            # đầm cỏ ẩm (trước màu trắng xanh, nhìn như vết loang)
+            d.line(pq + pq[:1], fill=(70, 96, 52, 230), width=max(1, int(round(1.6 / mpp))), joint='curve')   # hàng rào cây quanh vườn
+        polys(L.get('dam', []), '#b4c99f')            # đầm cỏ ẩm (trước màu trắng xanh, nhìn như vết loang)
+        # đầm lầy ven suối (chú giải: "búi cỏ, đất ngập"): vũng nước nhỏ ánh trời + búi cỏ nước
+        for lo_, la_, k_, g_ in DAM_VUNG:
+            x_, y_ = P(lo_, la_)
+            if -20 < x_ < Wt * S + 20 and -20 < y_ < Ht * S + 20:
+                a_, b_ = 6.0 * k_ / mpp, 3.4 * k_ / mpp
+                d.ellipse((x_ - a_, y_ - b_, x_ + a_, y_ + b_), fill=(110, 150, 165, 255))
+                d.ellipse((x_ - a_ * 0.7, y_ - b_ * 0.75, x_ + a_ * 0.35, y_ - b_ * 0.05), fill=(160, 196, 206, 200))
+        if mpp < 1.6:
+            for lo_, la_, k_, g_ in DAM_BUI:
+                x_, y_ = P(lo_, la_)
+                if -6 < x_ < Wt * S + 6 and -6 < y_ < Ht * S + 6:
+                    L_ = 1.8 * k_ / mpp
+                    for t_ in (-0.5, 0, 0.5):
+                        d.line([(x_, y_), (x_ + math.sin(g_ + t_) * L_ * 0.5, y_ - L_)], fill=(78, 112, 70, 220), width=max(1, int(0.35 / mpp)))
         polys(L.get('rung', []), '#cfe3b5')
         polys(L.get('rung_ram', []), '#b9d69c')
         for kv in L.get('khuon_vien', []):
@@ -365,6 +455,18 @@ def main(dem_path):
     big.save(os.path.join(OUT, 'map_1963_4096.webp'), 'WEBP', quality=80)
     big.resize((2048, int(round(2048 * H / W))), Image.LANCZOS).save(os.path.join(OUT, 'map_1963_2048.webp'), 'WEBP', quality=82)
     meta['anh'] = {'2048': 'map_1963_2048.webp', '4096': 'map_1963_4096.webp', 'W': W, 'H': H}
+    # mặt nạ "chỗ mọc cỏ" cho búi cỏ 3D khi bay sát (09/12 "làm 4"): 6 m mỗi điểm, 255 = đồi cỏ, 210 = đầm, 120 = rừng thưa,
+    # 0 = đường, nhà, khu dân cư, hồ, vườn, rừng rậm (không mọc búi cỏ)
+    MW, MH = int(round(rong_m / 6)), int(round(cao_m / 6))
+    mk = Image.new('L', (MW, MH), 255); md_ = ImageDraw.Draw(mk)
+    def MPt(lon, lat): return ((lon - lon0) / (lon1 - lon0) * MW, (lat1 - lat) / (lat1 - lat0) * MH)
+    for ten_, v_ in (('rung', 120), ('dam', 210), ('khu', 0), ('vuon', 0), ('rung_ram', 0), ('nuoc', 0)):
+        for q in L.get(ten_, []):
+            if len(q) >= 3: md_.polygon([MPt(*c) for c in q], fill=v_)
+    for r in L['duong']:
+        md_.line([MPt(*c) for c in r['pts']], fill=0, width=3)
+    mk.save(os.path.join(OUT, 'co_mask_1963.png'), optimize=True)
+    meta['co_mask'] = {'tep': 'co_mask_1963.png', 'm_moi_diem': 6, 'cach_dung': 'xám: 255 đồi cỏ, 210 đầm, 120 rừng thưa, 0 không mọc cỏ; hàng 0 = phía Bắc'}
     # 30 ô nét: lưới 6 × 5 theo đúng ranh lưới độ cao (ô cạnh nhau chung mép), mỗi ô ~1400 × 1280 m, ~0,9 m mỗi điểm ảnh
     OC, OR, TW = 6, 5, 1536
     os.makedirs(os.path.join(OUT, 'o'), exist_ok=True); os.makedirs(os.path.join(OUT, 'o2'), exist_ok=True)

@@ -91,13 +91,6 @@
   body.phim #hat { opacity: .22; }
   body.phim #quang { box-shadow: inset 0 0 160px 40px rgba(40, 22, 8, .55); }
   #c { transition: filter 1.2s; }
-  /* "đứng đúng chỗ người chụp năm xưa": ảnh xưa hiện dần phủ lên cảnh */
-  #xua { position: fixed; inset: 0; z-index: 9; display: grid; place-items: center; background: rgba(20, 14, 8, .0); opacity: 0; transition: opacity 1.4s, background 1.4s; padding: 16px; }
-  #xua.hien { opacity: 1; background: rgba(20, 14, 8, .55); }
-  #xua figure { margin: 0; max-width: min(96vw, 980px); background: #f3ead8; padding: 10px 10px 8px; box-shadow: 0 10px 40px rgba(0,0,0,.5); transform: rotate(-.8deg); }
-  #xua img { display: block; max-width: 100%; max-height: 68vh; filter: sepia(.15); }
-  #xua figcaption { font: 600 15px/1.35 Georgia, "Times New Roman", serif; color: #3b2a1a; padding: 8px 4px 2px; }
-  #xua .xua_nguon { position: absolute; bottom: calc(env(safe-area-inset-bottom, 0px) + 48px); left: 16px; right: 16px; margin: 0; font-size: 11px; color: #eadcc4; text-align: center; }
 </style>
 <script type="importmap">{ "imports": { "three": "./three.module.min.js" } }</script>
 </head>
@@ -111,7 +104,7 @@
 </div>
 <div class="phai"><button class="nut" id="didao">▶ Đi dạo</button><button class="nut" id="tim" aria-label="Tìm nơi, tìm tên đường">🔍 Tìm</button><button class="nut tron" id="labam" aria-label="Xoay về hướng Bắc" title="Xoay về hướng Bắc"><span id="kim">▲</span><small>B</small></button><button class="nut tron" id="toan" aria-label="Xem toàn cảnh" title="Xem toàn cảnh">⤢</button><button class="nut tron" id="den" aria-label="Đổi ánh sáng sáng sớm / chiều vàng" title="Chiều vàng">🌇</button><button class="nut tron" id="phim" aria-label="Màu phim xưa" title="Màu phim xưa">🎞</button></div>
 <div id="hat" aria-hidden="true"></div>
-<div id="xua" hidden><figure><img alt=""><figcaption></figcaption></figure><p class="xua_nguon"></p></div>
+
 <div id="vong" hidden></div>
 <div id="goiy" hidden>Vuốt để xoay · Chụm hai ngón để phóng · Bấm vào hình để nghe chuyện</div>
 <div id="phude" hidden></div>

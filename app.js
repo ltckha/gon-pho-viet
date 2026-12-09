@@ -1299,33 +1299,67 @@
   function hinhMoc63(h) { return /_1963$/.test(h) ? 'ban_do_da_lat/1963/tranh_ai/icon_' + h + '.webp' : 'assets/vn/moc_' + h + '.webp'; }
   function napKyUc() { return P_KY_UC || (P_KY_UC = loadJSON('ban_do_da_lat/1963/du_lieu/memories_1963.json').then(function (d) { KY_UC = d; KY_UC_NHAN = d.nhan || {}; }).catch(function () {})); }
   // chuyện kể của một nơi (ban_do_da_lat/chuyen_xua/stories_old_photos.json): gập lại, chạm mới mở (anh Kha "ít chữ, nhiều hình")
+  // câu mở viết cho giọng dẫn video ("bà con", "xe mình đang chạy…"): trên web bỏ câu kiểu dẫn xe và tiếng gọi "bà con" (đánh giá 09/12). Dữ liệu gốc giữ nguyên cho xưởng video.
+  function giongWeb(t) {
+    if (!t) return t;
+    let c = (t.match(/[^.!?…]+[.!?…]*/g) || [t]).map((x) => x.trim()).filter(Boolean);
+    const dan = /^(Xe (mình|chạy)|Mình (đang|sắp|vừa)|Bà con)|hiện ra rồi|đang chạy (qua|trên|ngang)|sắp chạy|phía trước (kìa|mặt)|bên tay (trái|phải)|nhìn (sang|qua) bên|bà con (thấy|để ý|nghe|có biết|thử|sẽ thấy|đang đi|nhìn)|kể bà con|nếu mình chạy|nghen bà con/i;
+    const giu = c.filter((x) => !dan.test(x));
+    c = giu;   // bỏ hết câu kiểu dẫn xe; không còn câu nào thì trang không hiện câu mở
+    return c.map((x) => x.replace(/,?\s*(rồi\s+)?(đó|nha|nghen|nè|đấy)?\s*bà con( ơi)?(?=[.!?…,]|$)/gi, '').replace(/\s+([.!?…,])/g, '$1').replace(/^bà con ơi,?\s*/i, '')).join(' ').trim();
+  }
+  // thân chuyện: gỡ lời gọi kiểu dẫn đoàn ("Bà con mình ơi," … "vậy đó bà con.") cho trang web; dữ liệu gốc giữ cho Xưởng video
+  function thanWeb(p) {
+    return p.replace(/(^|[.!?…]\s+)bà con mình ơi,?\s*(.)/gi, function (m, a, c) { return a + c.toUpperCase(); })
+      .replace(/,?\s+(đó|nha|nghen|nè|đấy) bà con( mình)?( ơi)?(?=[.!?…])/gi, ' $1');
+  }
   function keHtml(ke) {
     if (!ke) return '';
     return '<details class="ku-ke"><summary>📖 Nghe kể: ' + esc(ke.tieu_de) + (ke.chua_chac ? ' <i class="chua-chac" title="chưa chắc">?</i>' : '') + '</summary>' +
-      '<p class="ku-mo">' + esc(ke.cau_mo) + '</p>' + ke.bai_ke.split(/\n\n+/).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') +
+      (giongWeb(ke.cau_mo) ? '<p class="ku-mo">' + esc(giongWeb(ke.cau_mo)) + '</p>' : '') + ke.bai_ke.split(/\n\n+/).map(function (p) { return '<p>' + esc(thanWeb(p)) + '</p>'; }).join('') +
       '<span class="src">Nguồn: ' + ke.nguon.map(function (u) { return '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(u.replace(/^https?:\/\/(www\.)?/, '').split('/')[0]) + '</a>'; }).join(' · ') +
       (ke.ngay_kiem ? ' · kiểm ' + esc(ke.ngay_kiem.split('-').reverse().join('/')) : '') + '</span></details>';
   }
-  var P_KE = null;
+  // mỗi nơi một tệp nhỏ (~8 KB) thay vì tải cả tệp chuyện 1,65 MB (09/12, tools/tach_chuyen.py)
+  // chạm ảnh → xem to ngay trong bản đồ, ảnh gốc (anh Kha 28/11 "ảnh nào cũng chuyển tới bài viết ko hay")
+  function ganXemTo(cho) {
+    Array.prototype.forEach.call(cho.querySelectorAll('.ku-xem:not([data-gan])'), function (im) {
+      im.setAttribute('data-gan', '1');
+      im.addEventListener('click', function () {
+        var f = im.closest('figure'), o = document.createElement('div');
+        o.className = 'ku-to';
+        o.innerHTML = '<button type="button" class="close" aria-label="Đóng">×</button><img src="' + esc(im.getAttribute('data-to') || im.currentSrc || im.src) + '" alt=""><p>' + f.querySelector('figcaption').innerHTML + '</p>';
+        o.addEventListener('click', function (e) { if (e.target.tagName !== 'A') { if (history.state && history.state.anhTo) history.back(); else o.remove(); } });
+        document.body.appendChild(o);
+        history.pushState({ anhTo: 1 }, '');            // nút quay lại của điện thoại đóng ảnh to, không rời trang
+      });
+    });
+  }
+  var P_MUC = null, P_NOI = {};
+  function nho(u) { return String(u || '').replace('chuyen_xua/anh/', 'chuyen_xua/anh_nho/'); }   // bản ảnh nhỏ ~55 KB cho khung ảnh (tools/anh_nho.py); xem to dùng ảnh gốc
   function napKeId(id, cho) { napKe(null, cho, id); }
   function napKe(slug, cho, id) {
     if (!cho) return;
-    (P_KE || (P_KE = loadJSON('ban_do_da_lat/chuyen_xua/stories_old_photos.json').catch(function () { return { noi: [] }; }))).then(function (d) {
-      var n = d.noi.filter(function (x) { return (id ? x.id === id : x.slug_pho === slug) && x.chuyen_ke; })[0];
-      if (!n) return;
+    var timId = id ? Promise.resolve(id) : (P_MUC || (P_MUC = loadJSON('ban_do_da_lat/chuyen_xua/noi/muc_luc.json').catch(function () { return {}; }))).then(function (m) { return m[slug]; });
+    timId.then(function (ma) {
+      if (!ma) return null;
+      return P_NOI[ma] || (P_NOI[ma] = loadJSON('ban_do_da_lat/chuyen_xua/noi/' + encodeURIComponent(ma) + '.json').catch(function () { return null; }));
+    }).then(function (n) {
+      if (!n || !n.chuyen_ke) return;
       // ảnh mọi thời kỳ của nơi này (phạm vi công cộng / CC), xưa trước nay sau; ảnh "không rõ chỗ" ghi rõ
       var anh = n.anh.length ? '<div class="ku-anh">' + n.anh.map(function (a) {
-        return '<figure><img loading="lazy" src="' + esc(a.tep) + '" alt="' + esc(a.thay_gi) + '"><figcaption>' + (a.khong_ro_cho ? 'Phố Đà Lạt xưa, không rõ chỗ. ' : '') + esc(a.thay_gi) +
+        return '<figure><img class="ku-xem" loading="lazy" src="' + esc(nho(a.tep)) + '" data-to="' + esc(a.tep) + '" alt="' + esc(a.thay_gi) + '"><figcaption>' + (a.khong_ro_cho ? 'Phố Đà Lạt xưa, không rõ chỗ. ' : '') + esc(a.thay_gi) +
           '<br><span>' + esc([a.nam, a.tac_gia, a.giay_phep].filter(Boolean).join(' · ')) + ' · <a href="' + esc(a.trang) + '" target="_blank" rel="noopener">Nguồn</a></span></figcaption></figure>';
       }).join('') + '</div>' : '';
       cho.innerHTML = '<section class="phan ky-uc">' + anh + keHtml(n.chuyen_ke) + (n.chuyen_them || []).map(keHtml).join('') + '</section>';
+      ganXemTo(cho);
     });
   }
   function veKyUc(cho, k) {
     if (!cho || !k) return;
     var h = '<section class="phan ky-uc"><h3>💭 Ký ức</h3>';
     if (k.anh.length) h += '<div class="ku-anh">' + k.anh.map(function (a) {
-      return '<figure><img class="ku-xem" loading="lazy" src="' + esc(a.src) + '" data-goc="' + esc(a.goc || '') + '" alt="' + esc(a.mo_ta) + '" onerror="var g=this.getAttribute(\'data-goc\');if(g&&this.src!==g){this.src=g}else{this.closest(\'figure\').remove()}">' +
+      return '<figure><img class="ku-xem" loading="lazy" src="' + esc(nho(a.src)) + '" data-to="' + esc(a.src) + '" data-goc="' + esc(a.goc || '') + '" alt="' + esc(a.mo_ta) + '" onerror="var g=this.getAttribute(\'data-goc\');if(g&&this.src!==g){this.src=g}else{this.closest(\'figure\').remove()}">' +
         '<figcaption>' + esc(a.mo_ta) + '<br><span>' + esc([a.nam, a.tac_gia, a.giay_phep].filter(Boolean).join(' · ')) +
         (a.trang ? ' · <a href="' + esc(a.trang) + '" target="_blank" rel="noopener">Nguồn</a>' : '') + '</span></figcaption></figure>';
     }).join('') + '</div>';
@@ -1339,16 +1373,7 @@
     }).join('') + '</ul><p class="note">Ảnh có chủ — mở trang gốc để xem.</p></details>';
     cho.innerHTML = h + '</section>';
     // chạm ảnh → xem to ngay trong bản đồ (anh Kha 28/11 "ảnh nào cũng chuyển tới bài viết ko hay")
-    Array.prototype.forEach.call(cho.querySelectorAll('.ku-xem'), function (im) {
-      im.addEventListener('click', function () {
-        var f = im.closest('figure'), o = document.createElement('div');
-        o.className = 'ku-to';
-        o.innerHTML = '<button type="button" class="close" aria-label="Đóng">×</button><img src="' + esc(im.currentSrc || im.src) + '" alt=""><p>' + f.querySelector('figcaption').innerHTML + '</p>';
-        o.addEventListener('click', function (e) { if (e.target.tagName !== 'A') { if (history.state && history.state.anhTo) history.back(); else o.remove(); } });
-        document.body.appendChild(o);
-        history.pushState({ anhTo: 1 }, '');            // nút quay lại của điện thoại đóng ảnh to, không rời trang
-      });
-    });
+    ganXemTo(cho);
   }
   function moKyUc(ten) {
     var k = KY_UC_NHAN[ten]; if (!k) return;

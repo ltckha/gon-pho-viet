@@ -59,6 +59,18 @@ BO_ANH = {
     'Annam._Dalat._Le_lac_artificiel_(PP0210079).jpg': '06/12: Commons ghi PD-Vietnam nhưng chép từ trang bảo tàng quai Branly, không bằng chứng đã in trước 1951; tác giả mất sau 1974',
 }
 
+# Tác giả ảnh mà file gốc bỏ trống (tra trang Commons / Hum@zur 09/12) — khoá: đoạn cuối link trang ảnh
+TAC_GIA = {
+    'Xuan_Huong_Lake_1920s.jpg': 'Raymond Chagneau', 'Le_Grand_Lac_and_LangBiang.jpg': 'Raymond Chagneau',
+    'A_street_of_Da_Lat_ca._1925_(3).jpg': 'Raymond Chagneau', 'A_street_of_Da_Lat_ca._1925.jpg': 'Raymond Chagneau',
+    'A_chinese_shop_in_Da_Lat_ca._1925.jpg': 'Raymond Chagneau', 'Langbian_Palace_1920s.jpg': 'Raymond Chagneau',
+    'The_Dalat_Lake_(3599592258).jpg': 'Caitlin Childs', 'Dalat_-_Blick_von_der_grossen_Treppe_auf_den_Kreisel_beim_Markt.jpg': 'Srml',
+    'Chợ_Đà_Lạt.jpg': 'DHN', 'Vegetable_vendors_bring_their_goods_to_Dalat_train_station_for_loading_and_shipment_to_Phan_Rang_Air_Base.jpg': 'SP5 Allan K. Holm (Lục quân Mỹ)',
+    '474_Vietnam_Bahnhof_Dalat.jpg': 'Alice Stoecklin', 'Dalat_Bf_1.jpg': 'MPW57', 'Cathedral_of_Da_Lat.jpg': 'qiv',
+    'Dalat._Le_Palace_Hôtel.jpg': 'Không rõ tác giả (Hum@zur)', 'Dalat_Palace_Hotel.jpg': 'Diane Selwyn',
+    'Tran_Hung_Dao_Street,_Da_Lat_01.jpg': 'Diane Selwyn', 'Dinh_2.jpg': 'Diane Selwyn',
+}
+
 
 def dung_duoc(a):
     """Chỉ ảnh có giấy phép rõ: phạm vi công cộng / CC; bỏ ảnh thiếu nhãn PD-US, bỏ link trang nhóm (không phải 1 ảnh)."""
@@ -179,7 +191,19 @@ def main():
     out = {'ngay': ke['ngay'], 'nguon': 'Ecosystem-Hub/docs/research/2026-12-02_dalat_* (phiên Nghiên cứu ngoài), bản chép: docs/research/chuyen_xua/',
            'cach_dung': facts['cach_dung'] + ke['cach_dung'] + ["anh[].khong_ro_cho = true: ảnh phố Đà Lạt xưa, KHÔNG nói là ảnh của nơi này"],
            'he_toa_do': 'WGS84 (GPS), lat/lon độ', 'ban_do_1947': ke.get('ban_do_nen'), 'noi': noi, 'anh_khong_dung': bo}
+    def _dien(o):
+        if isinstance(o, dict):
+            if 'tep' in o and 'trang' in o and not str(o.get('tac_gia') or '').strip():
+                k = urllib.parse.unquote(o['trang'].rsplit('/File:', 1)[-1])
+                if k in TAC_GIA: o['tac_gia'] = TAC_GIA[k]
+                elif 'humazur' in o['trang']: o['tac_gia'] = 'Không rõ tác giả (Hum@zur)'
+            for v in o.values(): _dien(v)
+        elif isinstance(o, list):
+            for v in o: _dien(v)
+    _dien(out)
     json.dump(out, open(os.path.join(OUT, 'stories_old_photos.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    import sys as _s; _s.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from tach_chuyen import tach; tach()                  # từng nơi một tệp nhỏ cho trang (09/12)
     print('nơi:', len(noi), '· có chuyện kể:', sum(1 for n in noi if n['chuyen_ke']), '· ảnh:', sum(len(n['anh']) for n in noi), '· bỏ:', len(bo))
 
 

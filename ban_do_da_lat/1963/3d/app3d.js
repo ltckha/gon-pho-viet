@@ -849,14 +849,14 @@ function bayToi(n, dur = 3.2, t0 = now(), gan = false) {
 }
 function moThe(n) {
   if (QUAY) return;
-  const anh = (n.anh || []).map((a) => '<figure><img src="' + esc(a.tep) + '" alt="' + esc(a.thay_gi) + '" loading="lazy"><figcaption class="ghi">' + esc(a.nam) + (a.thay_gi ? ' · ' + esc(a.thay_gi) : '') +
+  const anh = (n.anh || []).map((a) => '<figure><img src="' + esc(String(a.tep).replace('chuyen_xua/anh/', 'chuyen_xua/anh_nho/')) + '" alt="' + esc(a.thay_gi) + '" loading="lazy"><figcaption class="ghi">' + esc(a.nam) + (a.thay_gi ? ' · ' + esc(a.thay_gi) : '') +
       '<br>Ảnh: ' + esc(a.tac_gia) + ' · ' + esc(a.giay_phep) + (a.trang ? ' · <a href="' + esc(a.trang) + '" target="_blank" rel="noopener">nguồn</a>' : '') + '</figcaption></figure>').join('');
   const so = (n.vi_tri || '').match(/công trình số (\d+)/);
   $('#the_nd').innerHTML =
     '<h2>' + esc(n.tieu_de || n.ten) + '</h2><p class="cu">' + (n.ct ? (n.nay ? 'Nay: ' + esc(n.nay) : 'Năm 1963') : esc(n.ten) + (n.ten_cu ? ' · xưa: ' + esc(n.ten_cu) : '')) + '</p>' + (n.vi_tri ? '<p class="ghi">📍 Ghim đặt theo ' + esc(n.vi_tri) + '</p>' : '') +
     (anh ? '<div class="anh_ds' + (n.anh.length > 1 ? ' nhieu' : '') + '">' + anh + '</div>' + (n.anh.length > 1 ? '<p class="ghi">← vuốt ngang xem ' + n.anh.length + ' ảnh →</p>' : '') : '') +
-    (n.cau_mo ? '<p class="mo">' + esc(n.cau_mo) + '</p>' : '') +
-    (n.bai_ke ? '<details open><summary>' + (n.ct ? 'Mốc năm' : 'Nghe kể') + '</summary><div class="bai">' + esc(n.bai_ke) + '</div></details>' : '') +
+    (giongWeb(n.cau_mo) ? '<p class="mo">' + esc(giongWeb(n.cau_mo)) + '</p>' : '') +
+    (n.bai_ke ? '<details open><summary>' + (n.ct ? 'Mốc năm' : 'Nghe kể') + '</summary><div class="bai">' + esc(thanWeb(n.bai_ke)) + '</div></details>' : '') +
     ganDay(n) +
     '<p class="hang_nut">' + (XEM3D[n.id] ? '<button class="gui" id="xem3d">🏛 Xem mô hình 3D</button>' : '') + (diDaoTiep > 0 ? '<button class="gui" id="ditiep">▶ Đi dạo tiếp (' + (diDaoTiep + 1) + '/' + DI_DAO.length + ')</button>' : '') +
     '<button class="gui" id="gui">🔗 Gửi link nơi này</button><a class="gui" href="../../../#da-lat-1963' + (so ? '-ct' + so[1] : '') + '">🗺 Xem trên bản đồ phẳng</a></p><p id="gui_bao" class="ghi"></p>' +
@@ -886,6 +886,21 @@ function moXem3D(ma) {
 }
 addEventListener('message', (e) => { if (e.data === 'dong3d' && $('#khung3d')) { if (history.state && history.state.xem3d) history.back(); else $('#khung3d').remove(); } });
 addEventListener('popstate', () => { if ($('#khung3d')) $('#khung3d').remove(); });
+// câu mở viết cho giọng dẫn video ("bà con", "xe mình đang chạy…"): trên web bỏ câu kiểu dẫn xe và tiếng gọi "bà con" (đánh giá 09/12). Dữ liệu gốc giữ nguyên cho xưởng video.
+// thân chuyện: gỡ lời gọi kiểu dẫn đoàn cho trang web (dữ liệu gốc giữ cho Xưởng video) — giống thanWeb trong app.js
+function thanWeb(p) {
+  return String(p || '').replace(/(^|[.!?…]\s+)bà con mình ơi,?\s*(.)/gi, (m, a, c) => a + c.toUpperCase())
+    .replace(/,?\s+(đó|nha|nghen|nè|đấy) bà con( mình)?( ơi)?(?=[.!?…])/gi, ' $1');
+}
+function giongWeb(t) {
+  if (!t) return t;
+  let c = (t.match(/[^.!?…]+[.!?…]*/g) || [t]).map((x) => x.trim()).filter(Boolean);
+  const dan = /^(Xe (mình|chạy)|Mình (đang|sắp|vừa)|Bà con)|hiện ra rồi|đang chạy (qua|trên|ngang)|sắp chạy|phía trước (kìa|mặt)|bên tay (trái|phải)|nhìn (sang|qua) bên|bà con (thấy|để ý|nghe|có biết|thử|sẽ thấy|đang đi|nhìn)|kể bà con|nếu mình chạy|nghen bà con/i;
+  const giu = c.filter((x) => !dan.test(x));
+  c = giu;   // bỏ hết câu kiểu dẫn xe; không còn câu nào thì trang không hiện câu mở
+  return c.map((x) => x.replace(/,?\s*(rồi\s+)?(đó|nha|nghen|nè|đấy)?\s*bà con( ơi)?(?=[.!?…,]|$)/gi, '').replace(/\s+([.!?…,])/g, '$1').replace(/^bà con ơi,?\s*/i, '')).join(' ').trim();
+}
+
 // "Gần đây còn có…" (góp ý 08/12: đọc xong một nơi, bấm một cái sang nơi kề bên): 3 nơi có chuyện gần nhất trong 1,2 km
 function ganDay(n) {
   const ds = NOI.filter((m) => m !== n && !m.ct && m.v.distanceTo(n.v) < 1200).sort((a, b) => a.v.distanceTo(n.v) - b.v.distanceTo(n.v)).slice(0, 3);
@@ -1004,8 +1019,8 @@ function dungDiDao() { boNetNoi(); if (!diDao) return; diDaoTiep = diDao.i < DI_
 function batDauDiDao() { $('#vong').hidden = true; $('#tim_hop').hidden = true; $('#the').hidden = true; chon = null; lech(); diDao = { i: diDaoTiep, tiep: 0, n: null }; diDaoTiep = 0; nutDiDao(); }
 function phuDe(n) {
   const a = n.anh[0];
-  $('#phude').innerHTML = (a ? '<img src="' + esc(a.tep) + '" alt="">' : '') +
-    '<div><b>' + esc(n.tieu_de || n.ten) + '</b><span>' + esc(motCau(n.cau_mo)) + '</span>' +
+  $('#phude').innerHTML = (a ? '<img src="' + esc(String(a.tep).replace('chuyen_xua/anh/', 'chuyen_xua/anh_nho/')) + '" alt="">' : '') +
+    '<div><b>' + esc(n.tieu_de || n.ten) + '</b><span>' + esc(motCau(giongWeb(n.cau_mo) || thanWeb(n.bai_ke))) + '</span>' +
     '<p class="pd_nut"><button id="lui" aria-label="Nơi trước">‹</button><button id="doc">Đọc chuyện</button><button id="toi" aria-label="Nơi sau">›</button></p></div>';
   $('#phude').hidden = false;
   $('#doc').onclick = () => { const m = diDao && diDao.n; dungDiDao(); if (m) moThe(m); };

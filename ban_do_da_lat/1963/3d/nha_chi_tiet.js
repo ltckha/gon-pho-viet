@@ -398,7 +398,7 @@ export function nhaTho() {
 }
 
 // ======================= GA ĐÀ LẠT =======================
-// Kích thước theo vi.wikipedia (Ga Đà Lạt): dài 66,5 m, ngang 11,4 m, cao 11 m; xây 1932–1938. Hướng theo OSM way 263418648.
+// Kích thước theo vi.wikipedia (Ga Đà Lạt): dài 66,5 m, ngang 11,4 m, cao 11 m; nhà ga mở thầu 11/1936, khánh thành 11/1938 (báo xưa, soat_nam_lech.md). Hướng theo OSM way 263418648.
 export function gaDaLat() {
   const B = Bo(), G = new THREE.Group();
   const VANG = '#d9b966', DO = '#7a3631', TRANG = '#f1ede3', MAI = '#74503f', COT = '#7e322d';   // dịu ~15% (góp ý 09/12)
@@ -507,7 +507,7 @@ export function gaDaLat() {
   de(G, B, 46, 56, 16, -15);
   for (const [x, z, c] of [[-39, -12, 15], [38, -16, 14], [-32, 24, 15], [30, 25, 17], [-6, 34, 13]]) cumThong(G, B, x, z, c);
   for (const [x, z, m] of [[-12, -9.5, ['#d9a3b8', '#c58aa6']], [12, -9.5, ['#7d86c4', '#9aa3d8']]]) buiHoa(G, B, x, z, m);
-  G.userData = { ten: 'Ga Đà Lạt', tam: new THREE.Vector3(0, 5, -1), xa: 98, phu: 'Xây 1932–1938 · ba mái nhọn như núi Lang Biang',
-    ghi: 'Mô hình dựng lại, tỉ lệ gần đúng. Kích thước (dài 66,5 m, ngang 11,4 m, cao 11 m) và năm xây theo vi.wikipedia; hướng nhà theo OpenStreetMap; dáng và màu theo ảnh thật của Anh Khoa (CC BY-SA 2.0, Wikimedia Commons). Mặt sau và mái là phỏng đoán.' };
+  G.userData = { ten: 'Ga Đà Lạt', tam: new THREE.Vector3(0, 5, -1), xa: 98, phu: 'Xây 1936–1938 · ba mái nhọn như núi Lang Biang',
+    ghi: 'Mô hình dựng lại, tỉ lệ gần đúng. Kích thước (dài 66,5 m, ngang 11,4 m, cao 11 m) theo vi.wikipedia; năm xây theo báo xưa (mở thầu 11/1936, khánh thành 11/1938); hướng nhà theo OpenStreetMap; dáng và màu theo ảnh thật của Anh Khoa (CC BY-SA 2.0, Wikimedia Commons). Mặt sau và mái là phỏng đoán.' };
   return G;
 }

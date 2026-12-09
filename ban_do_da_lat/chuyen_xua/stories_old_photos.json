@@ -42,9 +42,11 @@
      "do_chac": "cao"
     },
     {
-     "cau": "Tháng 3 năm 1932, một trận bão lớn làm vỡ cả hai con đập cũ của hồ.",
-     "nguon": "https://vi.wikipedia.org/wiki/Hồ_Xuân_Hương_(Đà_Lạt)",
-     "do_chac": "cao"
+     "cau": "Đầu tháng 5 năm 1932, một trận bão lớn làm vỡ đê của cả hai hồ cũ.",
+     "nguon": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=107",
+     "do_chac": "cao",
+     "ghi_chu": "Soát 09/12/2026. Câu cũ: 'Tháng 3 năm 1932… vỡ cả hai con đập cũ' (Wikipedia, không chú thích nguồn). Báo xưa: Sài Gòn số 55 (7/5/1932) ghi bão 'đêm mùng 3 rạng mùng 4' tháng 5; L'Impartial 7/5/1932, La Tribune indochinoise 9/5/1932 (PDF tr. 107): đê của cả hai hồ đều vỡ; báo cáo chính thức 1932–1933 ghi bão ngày 2/5/1932 → chỉ ghi 'đầu tháng 5'.",
+     "ngay_kiem": "2026-12-09"
     },
     {
      "cau": "Khoảng năm 1934–1935, kỹ sư Trần Đăng Khoa xây đập đá chắc hơn, và hồ có dáng như ta thấy ngày nay.",
@@ -52,9 +54,11 @@
      "do_chac": "cao"
     },
     {
-     "cau": "Hồ rộng khoảng 25 héc-ta, đi một vòng quanh hồ chừng 5 cây số.",
+     "cau": "Diện tích hồ mỗi nguồn ghi một khác: 25 héc-ta (Wikipedia), 33 héc-ta (mia.vn), 38 héc-ta (báo nói về vùng đạp vịt); đi một vòng quanh hồ chừng 5 cây số.",
      "nguon": "https://vi.wikipedia.org/wiki/Hồ_Xuân_Hương_(Đà_Lạt)",
-     "do_chac": "vừa"
+     "do_chac": "vừa",
+     "ghi_chu": "Soát 09/12/2026. Câu cũ: 'Hồ rộng khoảng 25 héc-ta' — vênh với điểm tham quan (~38 ha) và mia (33 ha); data/chuyen/ho-xuan-huong.json đã quyết không ghi một con số. Wikipedia: '25ha' (dẫn VnExpress 23/4/2022), 'chu vi chừng 5 km' (dẫn Phạm Côn Sơn, Đất Việt Mến Yêu, tr. 37).",
+     "ngay_kiem": "2026-12-09"
     }
    ],
    "chuyen_ke": {
@@ -1444,9 +1448,11 @@
    },
    "cau_ngan": [
     {
-     "cau": "Nhà ga xây từ năm 1932, xong năm 1938, do hai kiến trúc sư người Pháp là Moncet và Reveron thiết kế.",
-     "nguon": "https://nhandan.vn/doc-dao-kien-truc-ga-da-lat-post968689.html",
-     "do_chac": "cao"
+     "cau": "Năm 1932 tàu mới lên tới Đà Lạt; nhà ga mở thầu cuối năm 1936, khánh thành cuối tháng 11 năm 1938, do hai kiến trúc sư người Pháp là Révéron và Moncet thiết kế.",
+     "nguon": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=55",
+     "do_chac": "cao",
+     "ghi_chu": "Soát 09/12/2026. Câu cũ: 'Nhà ga xây từ năm 1932, xong năm 1938' (Nhân Dân). Báo xưa (soat_nam_lech.md): Tràng An báo 14/11/1936 mở thầu 21/11/1936; L'Avenir du Tonkin 2/12/1938 Graffeuil khánh thành ga, kiến trúc sư 'Révéron et Moncet'; 1/12/1932 là ngày tàu chạy thẳng lên Đà Lạt (Les Annales coloniales 8/12/1932, Ch._fer_Langbiang.pdf#page=45).",
+     "ngay_kiem": "2026-12-09"
     },
     {
      "cau": "Ba chóp mái nhà ga được cho là gợi dáng núi Lang Biang, cũng có người thấy giống nhà rông Tây Nguyên.",
@@ -1999,9 +2005,11 @@
    },
    "cau_ngan": [
     {
-     "cau": "Khách sạn khởi công năm 1916 và mở cửa đón khách năm 1922.",
-     "nguon": "https://www.dalatpalacehotel.com/en/history",
-     "do_chac": "cao"
+     "cau": "Bản vẽ đầu tiên của khách sạn làm năm 1916; khách sạn khánh thành cuối mùa nghỉ năm 1921, đóng cửa sửa lớn năm 1922 rồi mở lại ngày 1/2/1923.",
+     "nguon": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=6",
+     "do_chac": "cao",
+     "ghi_chu": "Soát 09/12/2026. Câu cũ: 'khởi công năm 1916 và mở cửa đón khách năm 1922' (trang khách sạn, Wikipedia). Báo xưa: L'Éveil économique 9/7/1922 'L'hôtel fut inauguré l'an dernier en fin de saison', đóng sửa 1/6–15/11/1922; L'Éveil économique 19/11/1922: bản vẽ đầu tháng 6/1916; Les Annales coloniales 23/3/1923: mở lại 1/2/1923 (soat_nam_lech.md).",
+     "ngay_kiem": "2026-12-09"
     },
     {
      "cau": "Tên đầu tiên của khách sạn là Langbian Palace.",
@@ -2016,14 +2024,15 @@
    ],
    "chuyen_ke": {
     "tieu_de": "Một toà nhà, hai dáng mặt tiền",
-    "cau_mo": "Toà nhà trắng trên đồi bên hồ kia, gần trăm năm trước trông khác hẳn bây giờ.",
-    "bai_ke": "Khoảng năm 1925, khách sạn Langbian Palace vừa xây xong trên ngọn đồi cạnh hồ. Trong ảnh thấy bãi cỏ phía trước còn trống trơn. Chỉ có một cây thông non đứng trước mặt nhà. Mặt tiền ngày ấy cầu kỳ lắm: lan can trên mái, chóp nhọn, cửa vòm. Nay khách sạn tên là Dalat Palace. Ảnh chụp năm 2011 cho thấy mặt tiền trắng, phẳng, gọn gàng, khác hẳn ngày đầu. Trước cửa còn đậu một chiếc xe cổ màu vàng đen. Cùng một ngọn đồi, cùng một toà nhà, mà hai tấm ảnh nhìn như hai khách sạn khác nhau.",
+    "cau_mo": "Toà nhà trắng trên đồi bên hồ kia, hồi thập niên 1920 trông khác hẳn bây giờ.",
+    "bai_ke": "Ảnh xưa chụp khoảng năm 1925, vài năm sau khi khách sạn Langbian Palace khánh thành trên ngọn đồi cạnh hồ. Trong ảnh thấy bãi cỏ phía trước còn trống trơn. Chỉ có một cây thông non đứng trước mặt nhà. Mặt tiền ngày ấy cầu kỳ lắm: lan can trên mái, chóp nhọn, cửa vòm. Nay khách sạn tên là Dalat Palace. Ảnh chụp năm 2011 cho thấy mặt tiền trắng, phẳng, gọn gàng, khác hẳn ngày đầu. Trước cửa còn đậu một chiếc xe cổ màu vàng đen. Cùng một ngọn đồi, cùng một toà nhà, mà hai tấm ảnh nhìn như hai khách sạn khác nhau.",
     "nguon": [
      "https://commons.wikimedia.org/wiki/File:Langbian_Palace_1920s.jpg",
      "https://commons.wikimedia.org/wiki/File:Dalat_Palace_Hotel.jpg",
-     "https://en.wikipedia.org/wiki/Dalat_Palace_Hotel"
+     "https://en.wikipedia.org/wiki/Dalat_Palace_Hotel",
+     "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=6"
     ],
-    "ngay_kiem": "2026-12-02"
+    "ngay_kiem": "2026-12-09"
    },
    "anh": [
     {
@@ -2983,9 +2992,11 @@
    },
    "cau_ngan": [
     {
-     "cau": "Trường được lập năm 1927 với tên Petit Lycée, đến năm 1935 mới đổi tên thành Lycée Yersin.",
-     "nguon": "https://en.wikipedia.org/wiki/Lyc%C3%A9e_Yersin",
-     "do_chac": "cao"
+     "cau": "Trường Petit Lycée lập năm 1927, học ở khu nhà nay là số 1 Hoàng Văn Thụ; khu Grand Lycée trên đồi này giao thầu xây đầu năm 1931, các toà nhà mới của kiến trúc sư Moncet làm tiếp tới khoảng năm 1941; năm 1935 trường mang tên Lycée Yersin.",
+     "nguon": "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=3",
+     "do_chac": "cao",
+     "ghi_chu": "Soát 09/12/2026. Câu cũ: 'Trường được lập năm 1927 với tên Petit Lycée, đến năm 1935 mới đổi tên thành Lycée Yersin' — gộp Petit Lycée (số 103 trên bản đồ 1963, 01 Hoàng Văn Thụ) với Grand Lycée (số 102, 109 Yersin). Nguồn: places_1963 số 102 (mốc 1931–1941, Lycee_Yersin-Dalat.pdf#page=3, #page=4), số 103 (nghị định 16/7/1927), ky_uc/nhom_b.json (10/5/1935 mang tên Yersin).",
+     "ngay_kiem": "2026-12-09"
     },
     {
      "cau": "Dãy lớp học uốn cong như vầng trăng: vòng ngoài dài 90 mét, vòng trong 77 mét.",
@@ -3000,7 +3011,9 @@
     {
      "cau": "Đây là công trình duy nhất của Việt Nam nằm trong danh sách 1.000 công trình kiến trúc tiêu biểu thế kỷ 20 của Hiệp hội Kiến trúc sư quốc tế.",
      "nguon": "https://kienthuc.net.vn/kho-tri-thuc/loat-cong-trinh-khien-da-lat-duoc-menh-danh-la-bao-tang-kien-truc-co-1897060.html",
-     "do_chac": "cao"
+     "do_chac": "vừa",
+     "ghi_chu": "Soát 09/12/2026: hạ 'cao' → 'vừa' — báo Việt (kienthuc.net.vn, Báo Lâm Đồng, Nhân Dân) đều nhắc, nhưng chưa thấy danh sách gốc của Hiệp hội Kiến trúc sư quốc tế (UIA).",
+     "ngay_kiem": "2026-12-09"
     }
    ],
    "chuyen_ke": {
@@ -3167,9 +3180,11 @@
    },
    "cau_ngan": [
     {
-     "cau": "Viện Pasteur Đà Lạt ra đời năm 1936, do bác sĩ Alexandre Yersin lập và đứng đầu những ngày đầu.",
-     "nguon": "https://en.wikipedia.org/wiki/Institut_Pasteur_de_Dalat",
-     "do_chac": "vừa"
+     "cau": "Viện Pasteur Đà Lạt mở cửa ngày 1/1/1936, lập theo đề xuất của bác sĩ Alexandre Yersin; giám đốc đầu tiên là bác sĩ Louis Souchard.",
+     "nguon": "https://www.entreprises-coloniales.fr/inde-indochine/Institut_Pasteur_Dalat.pdf#page=2",
+     "do_chac": "cao",
+     "ghi_chu": "Soát 09/12/2026. Câu cũ: '…do bác sĩ Alexandre Yersin lập và đứng đầu những ngày đầu' (Wikipedia tiếng Anh). Báo 1936 (L'Avenir du Tonkin 21/9/1936, ghi chú của Dr L. Souchard, PDF tr. 2): 'a ouvert ses portes le 1er janvier 1936'; DAVAC và báo 25/8/1936: giám đốc đầu tiên Souchard; Báo Lâm Đồng, Wikipedia tiếng Việt, Thanh Niên: lập 'theo đề xuất của bác sĩ Yersin' (data/chuyen/vien-pasteur.json).",
+     "ngay_kiem": "2026-12-09"
     },
     {
      "cau": "Thuở đầu, viện làm vắc xin phòng đậu mùa và bệnh dịch tả trâu bò.",
@@ -3303,9 +3318,11 @@
    },
    "cau_ngan": [
     {
-     "cau": "Nhà thờ khởi công năm 1940 và khánh thành tháng 11 năm 1942.",
+     "cau": "Khu tu viện khởi công khoảng năm 1940; Wikipedia tiếng Anh ghi tu viện khánh thành tháng 11 năm 1942, còn viên đá đầu tiên của nhà nguyện mới đặt ngày 23/8/1942.",
      "nguon": "https://en.wikipedia.org/wiki/Domaine_de_Marie",
-     "do_chac": "vừa"
+     "do_chac": "vừa",
+     "ghi_chu": "Soát 09/12/2026. Câu cũ: 'Nhà thờ khởi công năm 1940 và khánh thành tháng 11 năm 1942' — Wikipedia tiếng Anh nói tu viện (convent) khánh thành 11/1942; báo L'Écho annamite 24/8/1942 (Dalat_Station_d_altitude.pdf#page=159): 23/8/1942 Đức cha Cassaigne đặt viên đá đầu tiên nhà nguyện → nhà nguyện chưa thể xong 1942 (năm xong 1943 hay 1944 chưa rõ). Xem data/chuyen/domaine-de-marie.json.",
+     "ngay_kiem": "2026-12-09"
     },
     {
      "cau": "Tường nhà thờ màu hồng, người dân gọi là nhà thờ Mai Anh vì đồi này xưa trồng nhiều hoa anh đào.",
@@ -4170,9 +4187,11 @@
      "do_chac": "vừa"
     },
     {
-     "cau": "Khách sạn Palace ở số 2 Trần Phú lúc mới mở chỉ có 38 phòng, nhưng có cả dàn nhạc, rạp chiếu phim, sân quần vợt và phòng khiêu vũ.",
+     "cau": "Khách sạn Palace ở số 2 Trần Phú năm 1922 mới có 32 phòng ngủ (sách năm 1938 ghi 38 phòng), có dàn nhạc, rạp chiếu phim, sân quần vợt và phòng khiêu vũ.",
      "nguon": "https://en.wikipedia.org/wiki/Dalat_Palace_Hotel",
-     "do_chac": "vừa"
+     "do_chac": "vừa",
+     "ghi_chu": "Soát 09/12/2026. Câu cũ: 'lúc mới mở chỉ có 38 phòng' — 38 phòng là số năm 1938 (Glimpses of a great tourist country, tr. 64); năm 1922 báo L'Éveil économique 9/7/1922 ghi 'n'a encore que 32 chambres' (Dalat-Langbiang_Palace.pdf#page=6). Xem docs/research/chuyen_pho/tran-phu.json.",
+     "ngay_kiem": "2026-12-09"
     },
     {
      "cau": "Con gà đồng trên tháp chuông nhà thờ Con Gà cao 66 cm.",
@@ -5352,9 +5371,11 @@
      "do_chac": "vừa"
     },
     {
-     "cau": "Nhà ga Đà Lạt nằm trên con dốc đường Yersin, xây từ năm 1932 đến 1938.",
-     "nguon": "https://kienthuc.net.vn/kho-tri-thuc/tan-muc-nha-ga-xe-lua-dep-doc-la-nhat-viet-nam-1571883.html",
-     "do_chac": "cao"
+     "cau": "Nhà ga Đà Lạt nằm cuối con dốc đường Yersin, mở thầu cuối năm 1936 và khánh thành cuối năm 1938.",
+     "nguon": "https://www.entreprises-coloniales.fr/inde-indochine/Ch._fer_Langbiang.pdf#page=55",
+     "do_chac": "cao",
+     "ghi_chu": "Soát 09/12/2026. Câu cũ: 'xây từ năm 1932 đến 1938' (kienthuc.net.vn) — 1932 là năm tàu lên tới, không phải năm xây ga (xem data/chuyen/ga-da-lat.json, soat_nam_lech.md).",
+     "ngay_kiem": "2026-12-09"
     }
    ],
    "chuyen_ke": {
@@ -5411,7 +5432,7 @@
       "do_chac": "vừa"
      },
      {
-      "du_kien": "Yersin là bác sĩ tìm ra cao nguyên Lang Biang; trường mang tên Lycée Yersin để tưởng nhớ ông",
+      "du_kien": "Yersin là bác sĩ tìm ra cao nguyên Lang Biang; trường mang tên Lycée Yersin để vinh danh ông (năm 1935 ông còn sống — soát 09/12/2026, câu cũ ghi \"tưởng nhớ\")",
       "nguon": [
        "https://nhandan.vn/doc-dao-kien-truc-truong-cao-dang-da-lat-post958014.html",
        "https://en.wikipedia.org/wiki/Lyc%C3%A9e_Yersin"
@@ -5816,9 +5837,11 @@
      "do_chac": "vừa"
     },
     {
-     "cau": "Viện Pasteur Đà Lạt do bác sĩ Yersin lập năm 1936, ngày nay là công ty vắc xin Pasteur Đà Lạt.",
-     "nguon": "https://en.wikipedia.org/wiki/Institut_Pasteur_de_Dalat",
-     "do_chac": "vừa"
+     "cau": "Viện Pasteur Đà Lạt mở cửa năm 1936 theo đề xuất của bác sĩ Yersin, ngày nay là công ty vắc xin Pasteur Đà Lạt.",
+     "nguon": "https://www.entreprises-coloniales.fr/inde-indochine/Institut_Pasteur_Dalat.pdf#page=2",
+     "do_chac": "cao",
+     "ghi_chu": "Soát 09/12/2026. Câu cũ: 'do bác sĩ Yersin lập năm 1936' — giám đốc đầu tiên là Dr Louis Souchard (báo 1936); Yersin đề xuất (data/chuyen/vien-pasteur.json).",
+     "ngay_kiem": "2026-12-09"
     }
    ],
    "chuyen_ke": {

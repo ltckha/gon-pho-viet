@@ -15673,8 +15673,8 @@
       "muc": "chac"
      },
      {
-      "nam": "1949",
-      "su_kien": "Hoàng hậu Nam Phương đưa các con sang Pháp sống và học. Các phòng của hoàng hậu, hoàng tử, công chúa trong dinh được giữ lại như cũ.",
+      "nam": "1949 hoặc 1950–1953 (nguồn vênh)",
+      "su_kien": "Hoàng hậu Nam Phương đưa các con sang Pháp sống và học (Wikipedia, báo Pháp Luật ghi năm 1949; VietNamNet ghi 1950–1953). Các phòng của hoàng hậu, hoàng tử, công chúa trong dinh được giữ lại như cũ.",
       "nguon": [
        {
         "link": "https://vi.wikipedia.org/wiki/Dinh_III",
@@ -15683,6 +15683,10 @@
        {
         "link": "https://plo.vn/biet-dien-mua-he-cua-vua-bao-dai-o-da-lat-post318549.html",
         "trang": "plo.vn"
+       },
+       {
+        "link": "https://vietnamnet.vn/cuu-hoang-bao-dai-va-chung-tich-tinh-yeu-o-da-lat-64026.html",
+        "trang": "vietnamnet.vn"
        }
       ],
       "mot_nguon": false,
@@ -17689,7 +17693,7 @@
      },
      {
       "nam": "1935",
-      "su_kien": "Trường mang tên Lycée Yersin, để tưởng nhớ bác sĩ Alexandre Yersin, người tìm ra cao nguyên Lang Biang.",
+      "su_kien": "Trường mang tên Lycée Yersin, vinh danh bác sĩ Alexandre Yersin (khi ấy ông còn sống), người tìm ra cao nguyên Lang Biang.",
       "nguon": [
        {
         "link": "https://nhandan.vn/doc-dao-kien-truc-truong-cao-dang-da-lat-post958014.html",
@@ -17705,6 +17709,10 @@
        },
        {
         "link": "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=8",
+        "trang": "entreprises-coloniales.fr"
+       },
+       {
+        "link": "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=9",
         "trang": "entreprises-coloniales.fr"
        }
       ],

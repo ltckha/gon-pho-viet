@@ -2,7 +2,7 @@
  {
   "ten": "Hồ Xuân Hương",
   "loai": "diem_tham_quan",
-  "mon_hoac_dac_trung": "Hồ giữa trung tâm, ~38 ha, đi dạo quanh hồ",
+  "mon_hoac_dac_trung": "Hồ giữa trung tâm, đi dạo quanh hồ (diện tích nguồn ghi khác nhau: 25 ha theo Wikipedia, 38 ha theo báo về vùng đạp vịt)",
   "khu_vuc": "trung tâm, Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
   "toa_do": {
    "lon": 108.448722,
@@ -877,7 +877,7 @@
  {
   "ten": "Viện Pasteur Đà Lạt",
   "loai": "diem_tham_quan",
-  "mon_hoac_dac_trung": "Viện do Yersin lập, nay sản xuất vắc-xin (DAVAC)",
+  "mon_hoac_dac_trung": "Viện lập theo đề xuất của bác sĩ Yersin (mở cửa 1/1/1936), nay sản xuất vắc-xin (DAVAC)",
   "khu_vuc": "Phường Xuân Hương - Đà Lạt (theo toạ độ OSM)",
   "toa_do": {
    "lon": 108.427245,

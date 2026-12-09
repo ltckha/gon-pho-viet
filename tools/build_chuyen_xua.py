@@ -116,7 +116,7 @@ def main():
         c = m['chuyen']
         bai = chuyen_tran_hung_dao(md) if c['bai_ke'].startswith('(Dùng chuyện') else c['bai_ke']
         if bai and (not n['chuyen_ke'] or n['chuyen_ke']['bai_ke'].startswith('(')):
-            n['chuyen_ke'] = {'tieu_de': TIEU_DE[k], 'cau_mo': c['cau_mo_khi_toi_gan'], 'bai_ke': bai, 'nguon': c['nguon']}
+            n['chuyen_ke'] = {'tieu_de': TIEU_DE[k], 'cau_mo': c['cau_mo_khi_toi_gan'], 'bai_ke': bai, 'nguon': c['nguon'], **({'ngay_kiem': c['ngay_kiem']} if c.get('ngay_kiem') else {})}
         n['ten_cu'] = n['ten_cu'] or m['noi'].get('ten_cu')
         n['do_chac'] = m.get('do_chac')
         for a in m['anh']:

@@ -629,15 +629,18 @@ def main(dem_path):
     ct_ra = []
     for q in P63:
         k = str(q['so'])
-        if k in da_co or k not in CT or 'Võ Bị' in (q.get('ten_1963') or ''):   # không kể chuyện quân sự: không thẻ ngắn cho trường Võ Bị
+        if k in da_co or k not in CT or k in ('77', '82', '83', '84') or 'Võ Bị' in (q.get('ten_1963') or ''):   # không kể chuyện quân sự: không thẻ ngắn cho Võ Bị (84), sân tập (77), Hiến binh (82), ĐH Quân sự (83)
             continue
         c = CT[k]
         if not (lon0 <= c['lon'] <= lon1 and lat0 <= c['lat'] <= lat1):
             continue
         nay = q.get('nay') or {}
         ct_ra.append({'so': q['so'], 'ten_1963': q.get('ten_1963') or c.get('ten'), 'nay': nay.get('ten', ''), 'mo_ta': nay.get('mo_ta', ''),
-                      'moc': [{'nam': m.get('nam', ''), 'su_kien': m.get('su_kien', '')} for m in (q.get('moc') or [])][:8],
-                      'nguon': [u.get('link') if isinstance(u, dict) else u for u in (nay.get('nguon') or [])][:4], 'lon': c['lon'], 'lat': c['lat']})
+                      # mốc một nguồn ghi "(chưa chắc)"; nguồn = nguồn phần "nay" + nguồn các mốc (soát 09/12: thẻ 9, 34, 55 có mốc mà không hiện nguồn)
+                      'moc': [{'nam': m.get('nam', ''), 'su_kien': m.get('su_kien', '') + (' (một nguồn, chưa chắc)' if m.get('mot_nguon') else '')} for m in (q.get('moc') or [])][:8],
+                      'nguon': list(dict.fromkeys([u.get('link') if isinstance(u, dict) else u for u in (nay.get('nguon') or [])][:4]
+                                                  + [u.get('link') if isinstance(u, dict) else u for m in (q.get('moc') or [])[:8] for u in (m.get('nguon') or [])]))[:6],
+                      'lon': c['lon'], 'lat': c['lat']})
     # ---- ghim / hình mốc không nằm chắn giữa đường (anh Kha 08/12): điểm nào cách mép đường < 22 m thì dời ra chỗ trống gần nhất (≤ 70 m) ----
     HO_M = 22.0
     NUA = {1: 8.0, 2: 6.5, 3: 5.0, 4: 3.5}

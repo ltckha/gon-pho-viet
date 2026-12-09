@@ -671,11 +671,12 @@
  {
   "so": 102,
   "nam": "1935",
-  "chi_tiet": "Ngày 10/5/1935, trường lấy tên Lycée Yersin để tưởng nhớ bác sĩ Alexandre Yersin, người tìm ra cao nguyên Lang Biang và đề xuất lập Đà Lạt. Trường dạy con em người Pháp và con nhà khá giả người Việt, có cả học sinh Xiêm (Thái Lan) và Campuchia. Bảo Đại và Norodom Sihanouk từng học ở đây.",
+  "chi_tiet": "Ngày 10/5/1935, trường lấy tên Lycée Yersin để vinh danh bác sĩ Alexandre Yersin, người tìm ra cao nguyên Lang Biang và đề xuất lập Đà Lạt; khi ấy ông còn sống, và tháng 6/1935 chính ông dự lễ phát thưởng của trường. Trường dạy con em người Pháp và con nhà khá giả người Việt, có cả học sinh Xiêm (Thái Lan) và Campuchia. Wikipedia tiếng Anh còn ghi Bảo Đại và Norodom Sihanouk từng học ở đây (một nguồn, chưa chắc).",
   "nguon": [
    "https://nhandan.vn/doc-dao-kien-truc-truong-cao-dang-da-lat-post958014.html",
    "https://en.wikipedia.org/wiki/Lyc%C3%A9e_Yersin",
-   "https://localvietnam.com/lam-dong/dalat/da-lat-pedagogy-college/"
+   "https://localvietnam.com/lam-dong/dalat/da-lat-pedagogy-college/",
+   "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=9"
   ],
   "chua_chac": false,
   "khong_them": false
@@ -834,8 +835,8 @@
  },
  {
   "so": 105,
-  "nam": "1972",
-  "chi_tiet": "Năm 1972, chiến tranh ác liệt, tuyến đường sắt Tháp Chàm – Đà Lạt bị hư hỏng nặng và ngừng chạy; nhà ga cũng ngưng hoạt động. Sau năm 1975 tuyến được sửa lại, chạy được một số chuyến rồi ngưng hẳn và đường ray dần bị dỡ bỏ. Đường ray răng cưa để leo đèo của tuyến này từng được xem là hiếm có trên thế giới.",
+  "nam": "1968",
+  "chi_tiet": "Năm tuyến đường sắt Tháp Chàm – Đà Lạt ngừng chạy mỗi nguồn ghi một khác: báo Nhân Dân ngày 7/6/1975 viết đoạn Đà Lạt – Krông Pha đã bị bỏ từ năm 1968, còn Wikipedia và VinWonders ghi năm 1972. Tuyến bị hư hỏng nặng, nhà ga cũng ngưng hoạt động. Sau năm 1975 tuyến được sửa lại, chạy được một số chuyến rồi ngưng hẳn và đường ray dần bị dỡ bỏ. Đường ray răng cưa để leo đèo của tuyến này từng được xem là hiếm có trên thế giới.",
   "nguon": [
    "https://vi.wikipedia.org/wiki/Ga_%C4%90%C3%A0_L%E1%BA%A1t",
    "https://vinwonders.com/vi/wonderpedia/news/ga-xe-lua-da-lat/",

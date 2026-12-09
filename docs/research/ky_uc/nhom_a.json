@@ -1256,10 +1256,10 @@
     "chua_chac": false
    },
    {
-    "dong": "Tàu thưa chuyến dần; chạy đều tới 1968, đến 1972 thì dừng hẳn.",
+    "dong": "Tàu thưa chuyến dần; Wikipedia tiếng Anh ghi chạy đều tới 1968, đến 1972 thì dừng hẳn (báo Nhân Dân 1975 ghi đoạn Đà Lạt – Krông Pha bỏ từ 1968; nguồn khác ghi 1964, 1969).",
     "nguon": "https://en.wikipedia.org/wiki/Da_Lat%E2%80%93Thap_Cham_railway",
     "chua_chac": false,
-    "ghi_chu": "Soát 04/12/2026 (bỏ chuyện gài mìn, phá hoại — luật không quân sự). Câu cũ: \"Đường tàu bị gài mìn, phá hoại nên thưa dần; chạy đều tới 1968, đến 1972 thì dừng hẳn.\""
+    "ghi_chu": "Soát 04/12/2026 (bỏ chuyện gài mìn, phá hoại — luật không quân sự). Câu cũ: \"Đường tàu bị gài mìn, phá hoại nên thưa dần; chạy đều tới 1968, đến 1972 thì dừng hẳn.\" Soát 09/12/2026: câu viết như chắc → ghi rõ là Wikipedia tiếng Anh (\"regular operations coming to an end in 1968\", \"completely stopped operating since 1972\"), thêm năm các nguồn khác (Nhân Dân 07/06/1975: 1968; Mạnh Thường 2000: 1964; Saigoneer 2019: 1969) cho khớp data/chuyen/ga-da-lat.json."
    },
    {
     "dong": "Sau 1975 ray, sắt tuyến răng cưa bị tháo đem sửa đường sắt Bắc – Nam; năm 1990 vài đầu máy về Thụy Sĩ.",

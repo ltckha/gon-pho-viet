@@ -413,14 +413,15 @@
   "cung_cho_ghi_chu": "OpenStreetMap: Công ty Vắc xin Pasteur Đà Lạt cách toạ độ ~35 m. Mốc chép từ data/chuyen/vien-pasteur.json (đã có mốc 1963: dây chuyền thứ hai, 1 nguồn DAVAC).",
   "moc": [
    {
-    "nam": "1932–1935",
-    "su_kien": "Xây toà nhà viện bằng tiền trợ cấp của Phủ Toàn quyền Đông Dương.",
+    "nam": "1932/1933 – 1935",
+    "su_kien": "Xây toà nhà viện bằng tiền trợ cấp của Phủ Toàn quyền Đông Dương. Nguồn ghi khác nhau: khởi công 1932, xong 6/1935 (DAVAC, Wikipedia tiếng Việt) / xây 1933–1934, làm nội thất 1935 (ghi chú của giám đốc Souchard, báo 1936).",
     "nguon": [
      "https://www.davac.com.vn/gioi-thieu/lich-su-hinh-thanh/",
      "https://vi.wikipedia.org/wiki/C%C3%B4ng_ty_V%E1%BA%AFc_xin_Pasteur_%C4%90%C3%A0_L%E1%BA%A1t",
-     "https://www.entreprises-coloniales.fr/inde-indochine/Institut_Pasteur_Dalat.pdf"
+     "https://www.entreprises-coloniales.fr/inde-indochine/Institut_Pasteur_Dalat.pdf#page=2"
     ],
-    "chua_chac": false
+    "chua_chac": false,
+    "ghi_chu": "Soát 09/12/2026 (năm cũ ghi: 1932–1935, chỉ theo DAVAC): cho khớp data/chuyen/vien-pasteur.json — L'Avenir du Tonkin 21/9/1936 (PDF tr. 2): 'construit au cours des années 1933-1934, aménagé intérieurement en 1935 et a ouvert ses portes le 1er janvier 1936'."
    },
    {
     "nam": "1936",
@@ -616,7 +617,8 @@
    },
    {
     "nam": "1935",
-    "su_kien": "Trường mang tên Lycée Yersin, để tưởng nhớ bác sĩ Alexandre Yersin, người tìm ra cao nguyên Lang Biang.",
+    "su_kien": "Trường mang tên Lycée Yersin, vinh danh bác sĩ Alexandre Yersin (khi ấy ông còn sống), người tìm ra cao nguyên Lang Biang.",
+    "ghi_chu": "Soát 09/12/2026. Câu cũ: '…để tưởng nhớ bác sĩ Alexandre Yersin…' — ông mất 1943, còn dự lễ phát thưởng 28/6/1935 (ky_uc/nhom_b.json); Wikipedia tiếng Anh: 'in honor of'.",
     "nguon": [
      "https://nhandan.vn/doc-dao-kien-truc-truong-cao-dang-da-lat-post958014.html",
      "https://en.wikipedia.org/wiki/Lyc%C3%A9e_Yersin",

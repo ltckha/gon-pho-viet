@@ -1249,9 +1249,14 @@
   }
 
   // Thẻ địa điểm trên bản đồ 1963: năm 1963 là gì · nay là gì · qua các năm (chạm năm mới mở chi tiết + nguồn)
+  var KHONG_KE = { 77: 1, 82: 1, 83: 1, 84: 1 };   // trường Võ Bị, sân tập, Hiến binh, ĐH Quân sự (10/12)
   function moThe63(so) {
     var x = ((cache.dd63 && cache.dd63.dia_diem) || []).filter(function (d) { return d.so === so; })[0];
     if (!x) return;
+    if (KHONG_KE[so]) {                                 // không kể chuyện quân sự (luật chung): chỉ ghi tên in trên bản đồ 1963
+      sheetBody.innerHTML = the('', x.ten_1963 || ('Công trình số ' + so), 'Tên in trên bản đồ năm 1963');
+      srcSheet.hidden = true; sheet.hidden = false; return;
+    }
     function nguon(list, one) {
       return '<span class="src">' + (one ? 'Mới có 1 nguồn: ' : 'Nguồn: ') + list.map(function (n) {
         return '<a href="' + esc(n.link) + '" target="_blank" rel="noopener">' + esc(n.trang) + '</a>';

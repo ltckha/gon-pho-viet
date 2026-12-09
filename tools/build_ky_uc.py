@@ -77,7 +77,7 @@ for n in (json.load(open(_cx, encoding='utf-8'))['noi'] if os.path.exists(_cx) e
             i = sum(1 for b in e['anh'] if b.get('ve') or str(b.get('nam', ''))[:4] < x['nam_so'])   # sau tranh vẽ + ảnh xưa hơn
             e['anh'].insert(i, a)
 # không kể chuyện quân sự (luật chung): ẩn thẻ ký ức của Trường Võ Bị Quốc Gia (công trình số 84) — anh Kha 10/12 "làm toàn bộ" (ẩn theo đề xuất)
-KHONG_HIEN = {'84'}
+KHONG_HIEN = {'77', '82', '83', '84'}
 so = {k: v for k, v in so.items() if str(k) not in KHONG_HIEN}
 json.dump({'nguon': 'docs/research/ky_uc (nghiên cứu 28/11/2026)', 'so': so, 'nhan': nhan},
           open('ban_do_da_lat/1963/du_lieu/memories_1963.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

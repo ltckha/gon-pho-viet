@@ -174,9 +174,10 @@
     "chua_chac": false
    },
    {
-    "dong": "Khoảng 1950–1953 Nam Phương đưa các con sang Pháp; từ đó Bảo Đại gần như ở hẳn biệt điện.",
+    "dong": "Nam Phương đưa các con sang Pháp — năm các nguồn ghi khác nhau: 1949 (Wikipedia, báo Pháp Luật) hay khoảng 1950–1953 (VietNamNet); từ đó Bảo Đại gần như ở hẳn biệt điện.",
     "nguon": "https://vietnamnet.vn/cuu-hoang-bao-dai-va-chung-tich-tinh-yeu-o-da-lat-64026.html",
-    "chua_chac": false
+    "chua_chac": false,
+    "ghi_chu": "Soát 09/12/2026. Câu cũ: \"Khoảng 1950–1953 Nam Phương đưa các con sang Pháp; …\" (chỉ VietNamNet) — vênh với Wikipedia Dinh III, Pháp Luật (1949) ở data/chuyen/trieu-viet-vuong.json và places_1963 số 26 → ghi cả hai."
    },
    {
     "dong": "Sau 1963, biệt điện thành chỗ nghỉ mát của Tổng thống Nguyễn Văn Thiệu.",

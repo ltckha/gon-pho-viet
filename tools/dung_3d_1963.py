@@ -629,7 +629,7 @@ def main(dem_path):
     ct_ra = []
     for q in P63:
         k = str(q['so'])
-        if k in da_co or k not in CT:
+        if k in da_co or k not in CT or 'Võ Bị' in (q.get('ten_1963') or ''):   # không kể chuyện quân sự: không thẻ ngắn cho trường Võ Bị
             continue
         c = CT[k]
         if not (lon0 <= c['lon'] <= lon1 and lat0 <= c['lat'] <= lat1):

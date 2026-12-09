@@ -53,7 +53,7 @@ for x in json.load(open('docs/research/ky_uc/soat_anh_bao.json', encoding='utf-8
 for t in json.load(open('docs/research/ky_uc/tranh_spark.json', encoding='utf-8')):
     e = so.get(t['noi']) or nhan.get(t['noi'])
     if e and os.path.exists(t['tep']) and all(b['src'] != t['tep'] for b in e['anh']):
-        e['anh'].insert(0, {'src': t['tep'], 'goc': '', 'trang': '', 'nam': 'thập niên 1960', 'tac_gia': 'Tranh vẽ lại (Spark) theo tư liệu', 'giay_phep': '', 'mo_ta': t['mo_ta'], 've': 1})
+        e['anh'].insert(0, {'src': t['tep'], 'goc': '', 'trang': '', 'nam': 'thập niên 1960', 'tac_gia': 'Tranh minh hoạ do máy vẽ theo tư liệu (không phải ảnh chụp)', 'giay_phep': '', 'mo_ta': t['mo_ta'], 've': 1})
 # chuyện kể + ảnh xưa của phiên Nghiên cứu ngoài (tools/build_chuyen_xua.py → ban_do_da_lat/chuyen_xua/stories_old_photos.json, 02/12/2026)
 def _ten_file(u):
     t = urllib.parse.unquote(u.split('/File:')[-1]).replace(' ', '_')

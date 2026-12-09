@@ -521,3 +521,10 @@ details.mau-chuyen { padding: 2px 10px; border-radius: 10px; background: #fbf1dc
 .sw.diemnay { background: #fffaf0; border-color: #6b8f71; border-radius: 50%; }
 .pin.an { display: none; }
 .dn-nen.dn-mua { stroke: #b0466e; }
+
+/* màn hình đầu Đà Lạt hôm nay (10/12, theo đánh giá tổng thể): hai nút lớn dời xuống đáy cho khỏi che tên ghim; nút Sa bàn ở góc phải */
+body.tang-duong .lich-btn { top: auto; left: max(12px, env(safe-area-inset-left, 0px)); transform: none; bottom: calc(env(safe-area-inset-bottom, 0px) + 54px); font-size: .85rem; padding: 7px 14px; }
+body.tang-duong .sang-btn { top: auto; left: auto; right: max(12px, env(safe-area-inset-right, 0px)); transform: none; bottom: calc(env(safe-area-inset-bottom, 0px) + 54px); }
+body.tang-duong .nut3d { bottom: calc(env(safe-area-inset-bottom, 0px) + 100px); font-size: .95rem; padding: 10px 16px; }
+body.tang-duong .osm-credit { bottom: calc(env(safe-area-inset-bottom, 0px) + 12px); right: auto; left: 50%; transform: translateX(-50%); }
+body.tang-duong .src-btn ~ .osm-credit, body.tang-duong .osm-credit { white-space: nowrap; }

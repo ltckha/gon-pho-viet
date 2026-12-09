@@ -105,7 +105,7 @@
       context: { layer: 'lam-dong' },
       extra: { key: 'pho', file: 'ban_do_da_lat/hien_nay/du_lieu/places_now.json' },
       sang: ['Xem Đà Lạt 1963', 'da-lat-1963'],        // nút sang bản đồ 1963
-      legend: [['pin', 'Phố đã nghiên cứu'], ['road', 'Đường thật (OpenStreetMap)'], ['water', 'Hồ'], ['diemnay', 'Phóng gần: 🏞 chơi 🍜 ăn 🛍 mua 📖 kể']],
+      legend: [['pin', 'Nơi đáng biết — bấm để xem'], ['road', 'Đường thật (OpenStreetMap)'], ['water', 'Hồ'], ['diemnay', 'Phóng gần: 🏞 chơi 🍜 ăn 🛍 mua 📖 kể']],
       card: cardPho
     },
     // Đà Lạt 1963: vẽ lại hoàn toàn từ bản đồ AMS L909 Đà Lạt 1:12.500 (tools/dung_1963.py) — không hiện gì của hiện tại
@@ -1876,16 +1876,18 @@
   /* ---------- đường dẫn tầng, chú thích ---------- */
   function veLegend(list) {
     var lg = document.getElementById('legend');
-    lg.classList.toggle('gap', !!(layer && layer.y1963));    // Đà Lạt 1963: chú thích gập lại thành một nút nhỏ
+    var gap = !!(layer && (layer.y1963 || layer.kind === 'duong'));   // chú thích gập lại thành một nút nhỏ (1963; Đà Lạt hôm nay từ 10/12 — bảng chú giải chiếm 1/8 màn hình)
+    lg.classList.toggle('gap', gap);
     lg.classList.remove('mo');
-    if (layer && layer.y1963) lg.removeAttribute('aria-hidden'); else lg.setAttribute('aria-hidden', 'true');
-    lg.innerHTML = (layer && layer.y1963 ? '<button type="button" class="lg-nut" aria-label="Chú thích">Chú thích</button>' : '') + list.map(function (l) {
+    if (gap) lg.removeAttribute('aria-hidden'); else lg.setAttribute('aria-hidden', 'true');
+    lg.innerHTML = (gap ? '<button type="button" class="lg-nut" aria-label="Chú thích">Chú thích</button>' : '') + list.map(function (l) {
       var sw = l[0] === 'cao63' ? '<i class="star cao63-ico">•</i>' : l[0] === 'star' ? '<i class="star">★</i>' : l[0] === 'pin' ? '<i class="star pin-ico">⬤</i>' : '<i class="sw ' + l[0] + '"></i>';
       return '<span>' + sw + esc(l[1]) + '</span>';
     }).join('');
     var nut = lg.querySelector('.lg-nut');
     if (nut) nut.addEventListener('click', function () { lg.classList.toggle('mo'); });
   }
+  var layerIdMoi = null;
   function renderChrome() {
     var c = document.getElementById('crumb');
     var crumb = CONG_KHAI ? layer.crumb.filter(function (b) { return TANG_CONG_KHAI[b[1]]; }) : layer.crumb;   // bản công khai: bỏ nấc Việt Nam, Lâm Đồng
@@ -1905,7 +1907,8 @@
     svg.classList.toggle('y63', !!layer.y1963);
     svg.classList.toggle('sg61', !!layer.sg);
     document.getElementById('timBox').hidden = !layer.y1963;
-    document.getElementById('nut3d').hidden = !(layer.y1963 && !layer.sg);   // Đà Lạt 1963 nổi 3D (anh Kha 07/12)
+    document.getElementById('nut3d').hidden = !((layer.y1963 && !layer.sg) || layerIdMoi === 'da-lat');   // sa bàn: ở tầng 1963 và ngay màn hình đầu Đà Lạt (10/12: thứ hay nhất phải 1 lần bấm là tới)
+    document.body.classList.toggle('tang-duong', layer.kind === 'duong' && !layer.y1963);
     if (layer.y1963) { document.getElementById('lichBtn').hidden = true; tim63.value = ''; timKq.hidden = true; timXoa.hidden = true; }
     var name = layer.crumb[layer.crumb.length - 1][0];
     svg.setAttribute('aria-label', layer.y1963 ? 'Bản đồ Đà Lạt năm 1963' : name === 'Việt Nam' ? 'Bản đồ 34 tỉnh, thành phố Việt Nam' : 'Bản đồ xã, phường tỉnh ' + name);
@@ -1946,7 +1949,7 @@
       loadExtra({ key: 'ngoai', file: 'data/lang-gieng.json' }).catch(function () { return null; }),
       L.y1963 && !L.sg ? napKyUc() : null]).then(function (res) {
       var d = res[0];
-      data = d; layer = L; layerId = id;
+      data = d; layer = L; layerId = id; layerIdMoi = id;
       document.getElementById('map').classList.toggle('nen-spark', id === 'viet-nam' || id === 'lam-dong');
       document.getElementById('map').classList.toggle('tang-tinh', id === 'lam-dong');   // tầng cả nước: nét bản đồ game Gọn Phố
       document.querySelector('.osm-credit').hidden = L.kind !== 'duong';   // cả tầng 1963: đường dò theo mốc OpenStreetMap → phải ghi công (ODbL)   // chỉ tầng đường dùng dữ liệu OpenStreetMap
@@ -1954,6 +1957,7 @@
       draw();
       loading.hidden = true;
       if (phoSlug && phoById(phoSlug)) showPho(phoById(phoSlug));
+      else if (id === 'da-lat') zoomTo({ minX: px(108.4275), maxX: px(108.4575), minY: py(11.9525), maxY: py(11.9265) });   // mở là thấy trung tâm: hồ, chợ, nhà thờ (10/12)
       if (ctSo) moThe63(ctSo);
     }).catch(function () {
       loading.textContent = 'Chưa tải được bản đồ. Anh tải lại trang thử nhé.';

@@ -5,29 +5,32 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Mô hình 3D</title>
 <style>
-  :root { --nen: #e9eef2; --chu: #2b2622; --the: rgba(255,252,246,0.92); }
+  :root { --nen: #e4e6e2; --chu: #2b2622; --kinh: rgba(250,248,242,0.62); }
   html, body { margin: 0; height: 100%; overflow: hidden; background: var(--nen); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--chu); }
   canvas { display: block; width: 100%; height: 100%; touch-action: none; }
-  .tren { position: fixed; top: max(10px, env(safe-area-inset-top)); left: 12px; right: 12px; display: flex; gap: 8px; align-items: center; pointer-events: none; }
-  .tren h1 { margin: 0; font-size: 17px; background: var(--the); padding: 7px 12px; border-radius: 18px; box-shadow: 0 1px 4px rgba(0,0,0,.15); pointer-events: auto; }
-  .tren .gian { flex: 1; }
-  button { font: inherit; border: 0; background: var(--the); color: var(--chu); border-radius: 18px; padding: 8px 13px; box-shadow: 0 1px 4px rgba(0,0,0,.15); pointer-events: auto; cursor: pointer; }
-  #dong { font-size: 18px; width: 38px; height: 38px; padding: 0; }
-  .duoi { position: fixed; left: 12px; right: 12px; bottom: max(10px, env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 8px; align-items: center; pointer-events: none; }
-  .nut { display: flex; gap: 8px; }
-  #ghi { font-size: 11.5px; line-height: 1.4; background: var(--the); padding: 6px 10px; border-radius: 10px; max-width: 560px; pointer-events: auto; }
+  .tren { position: fixed; top: max(10px, env(safe-area-inset-top)); left: 12px; right: 12px; display: flex; gap: 8px; align-items: flex-start; pointer-events: none; }
+  .tieu { pointer-events: auto; background: var(--kinh); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); padding: 6px 12px 7px; border-radius: 14px; }
+  .tieu h1 { margin: 0; font-size: 16px; }
+  .tieu p { margin: 1px 0 0; font-size: 12.5px; opacity: .78; }
+  .gian { flex: 1; }
+  button { font: inherit; border: 0; background: var(--kinh); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); color: var(--chu); border-radius: 50%; width: 38px; height: 38px; padding: 0; font-size: 17px; line-height: 38px; pointer-events: auto; cursor: pointer; }
+  button:active { transform: scale(.94); }
+  .duoi { position: fixed; right: 12px; bottom: max(14px, env(safe-area-inset-bottom)); display: flex; gap: 8px; pointer-events: none; }
+  #ghi { position: fixed; top: calc(max(10px, env(safe-area-inset-top)) + 52px); right: 12px; left: 12px; max-width: 440px; margin-left: auto; font-size: 12px; line-height: 1.45; background: rgba(250,248,242,0.92); padding: 8px 11px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,.12); }
   #cho { position: fixed; inset: 0; display: grid; place-items: center; font-size: 15px; }
+  [hidden] { display: none !important; }
 </style>
 <script type="importmap">{ "imports": { "three": "./three.module.min.js" } }</script>
 </head>
 <body>
 <canvas id="c"></canvas>
 <div id="cho">Đang dựng mô hình…</div>
-<div class="tren"><h1 id="ten">Mô hình 3D</h1><span class="gian"></span><button id="dong" aria-label="Đóng">✕</button></div>
-<div class="duoi">
-  <div class="nut"><button id="xoay">⏸ Dừng xoay</button><button id="truoc">Mặt tiền</button><button id="sang">🌇 Chiều</button></div>
-  <div id="ghi"></div>
+<div class="tren">
+  <div class="tieu"><h1 id="ten">Mô hình 3D</h1><p id="phu"></p></div><span class="gian"></span>
+  <button id="nguon" aria-label="Nguồn" title="Nguồn">ⓘ</button><button id="dong" aria-label="Đóng" title="Đóng">✕</button>
 </div>
+<div id="ghi" hidden></div>
+<div class="duoi"><button id="truoc" aria-label="Về mặt tiền" title="Về mặt tiền">⌂</button><button id="sang" aria-label="Nắng chiều" title="Nắng chiều">🌅</button><button id="xoay" aria-label="Dừng xoay" title="Dừng xoay">⏸</button></div>
 <script type="module" src="xem_nha.js"></script>
 </body>
 </html>

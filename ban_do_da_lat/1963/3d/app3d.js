@@ -446,6 +446,7 @@ if (meta.co_mask) {
   capNhatCo = () => {
     const kc = camera.position.distanceTo(controls.target);
     if (kc < GAN && !daNap) napMk();
+    bui.visible = camera.position.y - yXZ(camera.position.x, camera.position.z) > 45;   // máy quay sát đất (lúc xem ảnh xưa) thì ẩn búi cỏ kẻo thành gai to
     if (!MK || kc > GAN) { if (bui.count) { bui.count = 0; tamCo.set(1e9, 0, 0); } return; }
     const t = controls.target; if (t.distanceToSquared(tamCo) < 50 * 50) return; tamCo.copy(t);
     let n = 0;
@@ -823,6 +824,63 @@ function gocDep(n) {
   }
   GOC_DEP.set(n.id, tot); return tot;
 }
+// ---- "Đứng đúng chỗ người chụp năm xưa" (anh Kha 09/12 "làm đợt 1") ----
+// Mỗi ảnh xưa (dùng tự do) gắn một chỗ đứng ước theo các mốc thấy trong ảnh: lệch so với ghim của nơi đó (m, Đông / Bắc),
+// cao (m trên mặt đất), hướng nhìn (độ, 0 = Bắc, theo chiều kim đồng hồ), cúi / ngửa (m lên xuống ở điểm nhìn cách 320 m).
+// Đây là góc GẦN ĐÚNG để dẫn người xem tới cảnh xưa, không phải đo đạc.
+const ANH_XUA = {
+  ho_xuan_huong: { tep: 'photo_ho_xuan_huong_1925_xuan_huong_lake_1920s.webp', dong: -250, bac: -620, cao: 45, huong: 15, cui: -55,
+    chu: 'Khoảng 1925 · từ đồi phía Nam nhìn qua Hồ Lớn, xa xa là hai đỉnh Lang Biang' },
+  khach_san_dalat_palace: { tep: 'photo_khach_san_dalat_palace_1925_langbian_palace_1920s.webp', dong: 10, bac: 95, cao: 6, huong: 190, cui: 25,
+    chu: 'Khoảng 1925 · đứng trên bãi cỏ trước khách sạn Langbian Palace, cây thông non mới trồng' },
+  ga_da_lat: { tep: 'photo_ga_da_lat_1966_vegetable_vendors_bring_their_goods_to_d.webp', dong: 70, bac: -95, cao: 14, huong: 320, cui: -30,
+    chu: 'Ngày 3/10/1966 · sân ga đầy sọt rau chờ lên toa hàng, mái nhà ga ló ở góc trên' },
+  thac_cam_ly: { tep: 'photo_thac_cam_ly_1919_humazur_6290.webp', dong: 20, bac: -75, cao: 4, huong: 350, cui: 10,
+    chu: 'Khoảng 1917–1919 · đứng dưới chân thác Cam Ly, bên trái là thân thông lớn, bên phải một chòi lá' },
+};
+let HT = null;                                     // đang "hồi tưởng": { n, x, pha, tHet, cu: {p, q}, phimCu }
+function choXua(n) {
+  const x = ANH_XUA[n.id]; if (!x) return null;
+  const a = (n.anh || []).find((k) => (k.tep || '').endsWith(x.tep)); if (!a) return null;
+  const cx = n.v.x + x.dong, cz = n.v.z - x.bac, cy = yXZ(cx, cz) + Math.max(4, x.cao * EX);
+  const h = x.huong * Math.PI / 180, dx = Math.sin(h), dz = -Math.cos(h);
+  return { a, p: new THREE.Vector3(cx, cy, cz), q: new THREE.Vector3(cx + dx * 320, cy + x.cui, cz + dz * 320) };
+}
+function hoiTuong(n) {
+  const c = choXua(n); if (!c) return false;
+  HT = { n, c, pha: 'xuong', cu: { p: camera.position.clone(), q: controls.target.clone() }, phimCu: document.body.classList.contains('phim') };
+  document.body.classList.add('phim');             // hạ xuống thì cảnh ngả màu phim xưa
+  bay = { t0: now(), dur: 2.8, p0: camera.position.clone(), q0: controls.target.clone(), p1: c.p, q1: c.q, cung: 120 };
+  $('#phude').hidden = true;
+  return true;
+}
+function hetHoiTuong() {
+  if (!HT) return;
+  $('#xua').classList.remove('hien'); setTimeout(() => { if (!HT || HT.pha !== 'anh') $('#xua').hidden = true; }, 1400);
+  if (!HT.phimCu) document.body.classList.remove('phim');
+  bay = { t0: now(), dur: 2.2, p0: camera.position.clone(), q0: controls.target.clone(), p1: HT.cu.p, q1: HT.cu.q, cung: 150 };
+  const n = HT.n; HT = null;
+  if (diDao) { diDao.tiep = now() + 2.2 + 1.5; phuDe(n); }
+}
+function buocHoiTuong(t) {
+  if (!HT) return;
+  if (HT.pha === 'xuong' && (!bay || (t - bay.t0) / bay.dur > 0.6)) {   // sắp tới chỗ đứng: ảnh xưa hiện dần phủ lên cảnh (cảnh sát đất không bị lộ lâu)
+    HT.pha = 'anh'; HT.tHet = t + 6.5;
+    const a = HT.c.a, el = $('#xua');
+    el.querySelector('img').src = a.tep; el.querySelector('figcaption').textContent = ANH_XUA[HT.n.id].chu;
+    const gp = (a.giay_phep || '').split('(')[0].split(';')[0].trim();
+    el.querySelector('.xua_nguon').textContent = 'Ảnh: ' + (a.tac_gia ? a.tac_gia.split('(')[0].trim() : 'không rõ tác giả') + (gp ? ' · ' + gp : '') + ' · góc đứng ước gần đúng · chạm để đóng';
+    el.hidden = false; requestAnimationFrame(() => el.classList.add('hien'));
+  } else if (HT.pha === 'anh' && t > HT.tHet) hetHoiTuong();
+}
+$('#xua').onclick = () => { if (HT && HT.pha === 'anh') hetHoiTuong(); };
+// nút màu phim xưa + hạt phim tự vẽ (tấm nhiễu nhỏ lặp lại)
+{
+  const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d'), im = g.createImageData(128, 128);
+  for (let i = 0; i < im.data.length; i += 4) { const v = 128 + (Math.random() - 0.5) * 200; im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = 255; }
+  g.putImageData(im, 0, 0); $('#hat').style.backgroundImage = 'url(' + c.toDataURL() + ')';
+  $('#phim').onclick = () => { document.body.classList.toggle('phim'); if (HT) HT.phimCu = document.body.classList.contains('phim'); };
+}
 function bayToi(n, dur = 3.2, t0 = now(), gan = false) {
   const tg = n.v.clone();
   if (gan) {                                         // đi dạo: bay sát, đúng góc đẹp
@@ -848,7 +906,7 @@ function moThe(n) {
     (n.cau_mo ? '<p class="mo">' + esc(n.cau_mo) + '</p>' : '') +
     (n.bai_ke ? '<details open><summary>' + (n.ct ? 'Mốc năm' : 'Nghe kể') + '</summary><div class="bai">' + esc(n.bai_ke) + '</div></details>' : '') +
     ganDay(n) +
-    '<p class="hang_nut">' + (XEM3D[n.id] ? '<button class="gui" id="xem3d">🏛 Xem mô hình 3D</button>' : '') + (diDaoTiep > 0 ? '<button class="gui" id="ditiep">▶ Đi dạo tiếp (' + (diDaoTiep + 1) + '/' + DI_DAO.length + ')</button>' : '') +
+    '<p class="hang_nut">' + (ANH_XUA[n.id] ? '<button class="gui" id="dungxua">📷 Đứng chỗ chụp ảnh xưa</button>' : '') + (XEM3D[n.id] ? '<button class="gui" id="xem3d">🏛 Xem mô hình 3D</button>' : '') + (diDaoTiep > 0 ? '<button class="gui" id="ditiep">▶ Đi dạo tiếp (' + (diDaoTiep + 1) + '/' + DI_DAO.length + ')</button>' : '') +
     '<button class="gui" id="gui">🔗 Gửi link nơi này</button><a class="gui" href="../../../#da-lat-1963' + (so ? '-ct' + so[1] : '') + '">🗺 Xem trên bản đồ phẳng</a></p><p id="gui_bao" class="ghi"></p>' +
     (n.nguon.length ? '<details class="nguon"><summary>Nguồn</summary>' + n.nguon.map((u) => '<div><a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(u) + '</a></div>').join('') + '</details>' : '');
   $('#the').hidden = false; $('#the').scrollTop = 0; lech();
@@ -863,6 +921,7 @@ function moThe(n) {
   };
   if ($('#ditiep')) $('#ditiep').onclick = () => batDauDiDao();
   if ($('#xem3d')) $('#xem3d').onclick = () => moXem3D(XEM3D[n.id]);
+  if ($('#dungxua')) $('#dungxua').onclick = () => { $('#the').hidden = true; lech(); hoiTuong(n); };
   $('#the_nd').querySelectorAll('[data-gan]').forEach((b) => { b.onclick = () => { const m = BY[b.dataset.gan]; bayToi(m); moThe(m); }; });
 }
 // mô hình 3D chi tiết (anh Kha 09/12: "nhấn vô mới hiện ra"): mở trang xem_nha.html phủ kín màn hình, sa bàn giữ nguyên phía sau
@@ -931,6 +990,7 @@ function buoc(t) {
   coMoc();
   if (!BUOC && ++demO % 15 === 0) capNhatO();          // khoảng 4 lần mỗi giây
   if (kichBan) kichBan.cb(t);
+  buocHoiTuong(t);
   buocDiDao(t);
   if (bay) {
     const u = Math.max(0, Math.min(1, (t - bay.t0) / bay.dur)), k = ease(u);
@@ -961,6 +1021,7 @@ function buoc(t) {
   }
 }
 window.__canh = { camera, controls, BY, capNhatO, HOP_MOC, NOI_CUA_MOC, renderer };            // để kiểm thử chụp gần
+window.__hoiTuong = (id) => (BY[id] ? hoiTuong(BY[id]) : false);   // kiểm thử / xưởng video: chạy cảnh ảnh xưa của một nơi
 window.__chon = (id) => { chon = id ? BY[id] || null : null; canVe = true; return !!chon || !id; };   // xưởng video: chọn nơi mà không bay            // để kiểm thử chụp gần
 window.__ve = async (t) => { tAo = t; buoc(t); const cho = capNhatO(); if (cho.length) { await Promise.all(cho); buoc(t); } return new Promise((r) => requestAnimationFrame(() => r(true))); };
 $('#goi').hidden = true;
@@ -970,7 +1031,7 @@ if (!QUAY && !BAY) {                                // câu gợi ý cho ngườ
   const tat = () => { $('#goiy').hidden = true; canvas.removeEventListener('pointerdown', tat); };
   canvas.addEventListener('pointerdown', tat); setTimeout(tat, 9000);
 }
-controls.addEventListener('start', () => { if (!QUAY) { bay = null; dungDiDao(); } });   // khách tự vuốt thì thôi bay, thôi đi dạo
+controls.addEventListener('start', () => { if (!QUAY) { if (HT) { hetHoiTuong(); return; } bay = null; dungDiDao(); } });   // khách tự vuốt thì thôi bay, thôi đi dạo
 
 // ---------- đi dạo tự động (anh Kha 08/12 "làm 1"; "bảng chữ bung ra không thú vị") ----------
 // Như xem phim ngắn: bay tới từng nơi, máy quay lượn chậm quanh nơi đó, dưới màn hình chỉ có dải phụ đề nhỏ
@@ -1003,6 +1064,8 @@ function phuDe(n) {
 function buocDiDao(t) {
   if (!diDao) return;
   if (bay) return;
+  if (HT) return;                                      // đang xem ảnh xưa: đứng yên chờ
+  if (diDao.n && !diDao.daXua && ANH_XUA[diDao.n.id] && t > diDao.tiep - DUNG_S + 1.2) { diDao.daXua = true; if (hoiTuong(diDao.n)) { diDao.tiep = Infinity; return; } }
   if (diDao.n && t < diDao.tiep) {                     // đang dừng ở một nơi: lượn chậm quanh nơi đó
     const dt = Math.min(0.1, t - (diDao.tc || t)); diDao.tc = t;
     const o = new THREE.Vector3().subVectors(camera.position, controls.target);
@@ -1015,7 +1078,7 @@ function buocDiDao(t) {
   const n = BY[DI_DAO[diDao.i]];
   $('#the').hidden = true; lech();
   veNetNoi(diDao.n, n); bayToi(n, BAY_S, t, true); phuDe(n);
-  diDao.n = n; diDao.i++; diDao.tc = 0; diDao.tiep = t + BAY_S + DUNG_S;
+  diDao.n = n; diDao.i++; diDao.tc = 0; diDao.tiep = t + BAY_S + DUNG_S; diDao.daXua = false;
   nutDiDao();
 }
 $('#didao').onclick = () => {

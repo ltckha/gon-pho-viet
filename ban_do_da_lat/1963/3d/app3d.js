@@ -35,13 +35,14 @@ const lay = (u, kieu) => fetch(u).then((r) => { if (!r.ok) throw new Error(u + '
 const GZ = typeof DecompressionStream !== 'undefined';
 const layGz = async (u) => {
   let b = new Uint8Array(await lay(u, 'arrayBuffer'));
+  if (b[0] === 0x3c) throw new Error(u + ' trả về trang web thay vì dữ liệu');   // tệp chưa có trên máy chủ → dùng tệp .bin cũ
   if (b[0] === 0x1f && b[1] === 0x8b) b = new Uint8Array(await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
   return b;
 };
 const lop16 = (b, k, n) => { const o = new Int16Array(n), a = k * 2 * n; for (let i = 0; i < n; i++) o[i] = ((b[a + n + i] << 8) | b[a + i]) << 16 >> 16; return o; };   // dãy int16 tách 2 lớp byte
 const [meta, hraw, noiData] = await Promise.all([lay('meta_3d.json', 'json'), GZ ? layGz('height_1963.gz').catch(() => null) : null, lay('places_3d.json', 'json')]);
 let H;
-if (hraw) {                                          // hiệu số theo hàng → cộng dồn
+if (hraw && hraw.length === meta.nx * meta.ny * 2) {   // hiệu số theo hàng → cộng dồn
   const n = meta.nx * meta.ny, D = lop16(hraw, 0, n); H = new Uint16Array(n);
   for (let j = 0; j < meta.ny; j++) { let v = 0; for (let i = 0; i < meta.nx; i++) { v += D[j * meta.nx + i]; H[j * meta.nx + i] = v; } }
 } else H = new Uint16Array(await lay('height_1963.bin', 'arrayBuffer'));
@@ -241,7 +242,7 @@ HO.forEach((h) => {
 {
   let A;
   const cz = GZ && meta.cay.tep_gz ? await layGz(meta.cay.tep_gz).catch(() => null) : null;
-  if (cz) {                                           // 3 dãy (hiệu z, hiệu x, cỡ) → x, z, cỡ xen kẽ như tệp cũ
+  if (cz && cz.length % 6 === 0) {                    // 3 dãy (hiệu z, hiệu x, cỡ) → x, z, cỡ xen kẽ như tệp cũ
     const n = cz.length / 6, dz = lop16(cz, 0, n), dx = lop16(cz, 1, n), sc = lop16(cz, 2, n); A = new Int16Array(n * 3);
     let x = 0, z = 0; for (let i = 0; i < n; i++) { z += dz[i]; x += dx[i]; A[i * 3] = x; A[i * 3 + 1] = z; A[i * 3 + 2] = sc[i]; }
   } else A = new Int16Array(await fetch(meta.cay.tep).then((r) => r.arrayBuffer()));

@@ -118,6 +118,12 @@ button:focus-visible { outline: 3px solid var(--pick); outline-offset: 2px; }
   .sheet { left: auto; right: 16px; bottom: 16px; width: 380px; border: 2px solid var(--edge); border-radius: 16px; }
 }
 .sheet.full { max-height: 88vh; }
+/* trang nơi không được rộng hơn màn hình (dải ảnh cuộn ngang từng làm cả trang phình ra 570 điểm) */
+.sheet { grid-template-columns: minmax(0, 1fr); }
+.sheet > *, #sheetBody > * { min-width: 0; max-width: 100%; }
+#sheetBody img { max-width: 100%; height: auto; }
+/* nút × ghim ở góc trên khi cuộn trang nơi */
+.sheet > .close { position: sticky; top: 0; justify-self: end; margin: -6px -6px -46px 0; z-index: 3; background: var(--card); box-shadow: 0 1px 6px rgba(59,42,30,.18); }
 .sheet .banner.none { aspect-ratio: 2 / 1; display: grid; place-items: center; color: var(--muted); background: #efe6cf; font-size: .9rem; }
 .sheet .banner { width: 100%; border-radius: 12px; border: 2px solid var(--edge); display: block; }
 .sheet h3 { margin: 6px 0 0; font-size: 1.02rem; }

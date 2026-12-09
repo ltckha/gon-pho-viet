@@ -116,5 +116,12 @@ Bản đồ: Army Map Service, loạt L909 Đà Lạt 1:12.500, ấn bản 1963 
 Độ cao: Copernicus DEM GLO-30 (30 m) — © DLR e.V. 2010–2014 và © Airbus Defence and Space GmbH 2014–2018, cung cấp theo chương trình COPERNICUS của Liên minh châu Âu và ESA; mọi quyền được bảo lưu. Độ cao trên hình phóng lên 1,6 lần cho dễ thấy đồi.<br>
 Chuyện và ảnh: nguồn ghi trong từng thẻ. Phần mềm vẽ 3D: three.js (giấy phép MIT).</details>
 <script type="module" src="./app3d.js"></script>
+<script>
+// máy đời cũ (iPhone iOS dưới 16.4) không chạy được trang 3D: báo rõ thay vì đứng mãi ở "Đang dựng núi đồi…" (10/12)
+if (!(window.HTMLScriptElement && HTMLScriptElement.supports && HTMLScriptElement.supports('importmap'))) {
+  var g = document.getElementById('goi');
+  g.innerHTML = 'Máy này chưa mở được sa bàn 3D (cần iPhone iOS 16.4 trở lên hoặc trình duyệt mới). <div class="goi_nut"><a href="../../../#da-lat-1963">Xem bản đồ 1963 phẳng</a></div>';
+}
+</script>
 </body>
 </html>

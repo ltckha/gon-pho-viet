@@ -93,7 +93,55 @@ const URL = process.env.URL || 'http://localhost:8765/';
   await p.goBack(); await p.waitForTimeout(1200);
   if ((await p.locator('#land path.prov:not(.ctx):not(.ngoai)').count()) !== 124) fail('Nút quay lại không về tầng Lâm Đồng');
 
+  // ---- thêm 10/12 (đánh giá tổng thể chỉ ra lỗi mà bộ kiểm thử cũ không bắt) ----
+  // 1. trang nơi không được rộng hơn màn hình (chữ, ảnh bị cắt bên phải)
+  for (const slug of ['quanh-ho-xuan-huong', 'khu-hoa-binh', 'tran-phu', 'lang-biang', 'ho-xuan-huong', 'hoang-dieu']) {
+    await p.goto(URL + '#pho-' + slug); await p.waitForTimeout(1500);
+    const rong = await p.evaluate(() => { const s = document.getElementById('sheet'); return [s.scrollWidth, s.clientWidth, document.documentElement.scrollWidth, innerWidth]; });
+    if (rong[0] > rong[1] + 2 || rong[2] > rong[3] + 2) fail('Trang #pho-' + slug + ' rộng hơn màn hình (' + rong.join('/') + ')');
+  }
+  // 2. đóng bằng × rồi bấm lại đúng ghim đó phải mở lại; nút × còn thấy khi cuộn
+  await p.goto(URL + '#da-lat'); await p.waitForTimeout(2000);
+  const ghim = p.locator('g.pin:not(.an) .pin-body').first(); const gb = await ghim.boundingBox();
+  const bam = async () => { await p.touchscreen.tap(gb.x + gb.width / 2, gb.y + gb.height / 3); await p.waitForTimeout(1200); };
+  await bam(); await p.click('#close'); await p.waitForTimeout(800); await bam();
+  if (!(await p.isVisible('#sheet'))) fail('Đóng trang nơi bằng × rồi bấm lại đúng ghim đó không mở');
+  await p.evaluate(() => { document.getElementById('sheet').scrollTop = 800; }); await p.waitForTimeout(300);
+  const xb = await p.locator('#close').boundingBox();
+  if (!xb || xb.y < 0 || xb.y > 900) fail('Nút × trôi mất khi cuộn trang nơi');
+  // 3. bản đồ 1963: mở thẻ công trình, ảnh to đóng được bằng nút quay lại
+  await p.goto(URL + '#da-lat-1963'); await p.waitForTimeout(2500);
+  await p.evaluate(() => { location.hash = '#da-lat-1963-ct44'; }); await p.waitForTimeout(2000);
+  if (!(await p.isVisible('#sheet'))) fail('Bản đồ 1963: link #da-lat-1963-ct44 không mở thẻ công trình');
+  await shot('20_ban_do_1963_the');
+  if (await p.locator('.ku-xem').count()) {
+    await p.locator('.ku-xem').first().click(); await p.waitForTimeout(400);
+    await p.goBack(); await p.waitForTimeout(800);
+    if (await p.locator('.ku-to').count()) fail('Bản đồ 1963: nút quay lại không đóng ảnh to');
+  }
+  // 4. mã chạy được trên iPhone đời cũ (iOS dưới 16.4 không hiểu (?<=…) / (?<!…) trong biểu thức tìm chữ)
+  const ma = require('fs').readFileSync(require('path').join(__dirname, '..', 'app.js'), 'utf8');
+  if (/\(\?<[=!]/.test(ma)) fail('app.js có (?<=…) hoặc (?<!…): iPhone iOS dưới 16.4 sẽ đứng ở "Đang tải bản đồ…"');
   await b.close();
+
+  // 5. sa bàn 3D (cần vẽ 3D bằng phần mềm, chậm hơn): mở được, có hình mốc, mô hình 3D mở / đóng bằng nút quay lại
+  const b3 = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
+  const p3 = await b3.newPage({ ...devices['iPhone 13'], deviceScaleFactor: 1 });
+  p3.on('pageerror', (e) => fail('Sa bàn lỗi trang: ' + e.message));
+  await p3.goto(URL + 'ban_do_da_lat/1963/3d/?bay=ga_da_lat');
+  try { await p3.waitForFunction(() => document.body.dataset.san === '1', null, { timeout: 240000 }); } catch (e) { fail('Sa bàn 3D không mở được sau 4 phút'); }
+  await p3.waitForTimeout(5000);
+  const soMoc = await p3.evaluate(() => (window.__canh && window.__canh.HOP_MOC ? window.__canh.HOP_MOC.size : -1));
+  await p3.screenshot({ path: `${OUT}/30_sa_ban.png` });
+  if (await p3.locator('#xem3d').count()) {
+    await p3.click('#xem3d'); await p3.waitForTimeout(3000);
+    if (!(await p3.locator('#khung3d').count())) fail('Sa bàn: nút "Xem mô hình 3D" không mở');
+    await p3.goBack(); await p3.waitForTimeout(1200);
+    if (await p3.locator('#khung3d').count()) fail('Sa bàn: nút quay lại không đóng mô hình 3D');
+    if (!/\/3d\//.test(p3.url())) fail('Sa bàn: nút quay lại văng khỏi sa bàn');
+  } else fail('Sa bàn: thẻ Ga Đà Lạt không có nút "Xem mô hình 3D"');
+  if (soMoc === 0) fail('Sa bàn: không thấy hình mốc nào trên màn hình');
+  await b3.close();
   if (errs.length) { console.log('CÓ LỖI:\n- ' + errs.join('\n- ')); process.exit(1); }
-  console.log('Ổn: 34 tỉnh, 124 xã/phường, ' + nPin + ' ghim, ' + nName + ' tên đường hiện khi phóng gần, trang phố đủ ' + nPlace + ' phần. Ảnh ở ' + OUT);
+  console.log('Ổn: 34 tỉnh, 124 xã/phường, ' + nPin + ' ghim, ' + nName + ' tên đường hiện khi phóng gần, trang phố đủ ' + nPlace + ' phần; trang nơi vừa màn hình, bấm lại ghim, bản đồ 1963, sa bàn 3D. Ảnh ở ' + OUT);
 })();

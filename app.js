@@ -1239,7 +1239,7 @@
     }
     if (layer.kind === 'duong') {          // ghim phố → mở trang phố
       var ph = phoById(((cache.pho && cache.pho.pho) || data.pho)[Number(i)].id);
-      if (ph) { location.hash = 'pho-' + ph.slug; return; }
+      if (ph) { if (location.hash === '#pho-' + ph.slug) showPho(ph); else location.hash = 'pho-' + ph.slug; return; }
     }
     sheetBody.innerHTML = layer.card(data[layer.kind === 'duong' ? 'pho' : layer.list][Number(i)]);
     var btn = sheetBody.querySelector('[data-go]');
@@ -1339,8 +1339,9 @@
         var f = im.closest('figure'), o = document.createElement('div');
         o.className = 'ku-to';
         o.innerHTML = '<button type="button" class="close" aria-label="Đóng">×</button><img src="' + esc(im.currentSrc || im.src) + '" alt=""><p>' + f.querySelector('figcaption').innerHTML + '</p>';
-        o.addEventListener('click', function (e) { if (e.target.tagName !== 'A') o.remove(); });
+        o.addEventListener('click', function (e) { if (e.target.tagName !== 'A') { if (history.state && history.state.anhTo) history.back(); else o.remove(); } });
         document.body.appendChild(o);
+        history.pushState({ anhTo: 1 }, '');            // nút quay lại của điện thoại đóng ảnh to, không rời trang
       });
     });
   }
@@ -1477,7 +1478,7 @@
     }
     // một dòng ngắn: câu đầu, tối đa ~70 chữ cái
     function ngan(t) {
-      var a = (t || '').split(/(?<=[.;])\s|\s\(/)[0].replace(/[.;]$/, '');
+      var a = (t || '').split(/[.;]\s|\s\(/)[0].replace(/[.;]$/, '');   // không dùng kiểu "nhìn ngược" trong biểu thức tìm chữ: iPhone iOS dưới 16.4 không hiểu, cả trang đứng
       return a.length > 72 ? a.slice(0, a.lastIndexOf(' ', 70)) + '…' : a;
     }
     function dau(muc, one) { return muc === 'blog' || one ? ' <i class="chua-chac" title="chưa chắc">?</i>' : ''; }
@@ -1868,7 +1869,7 @@
     sheet.hidden = true;
     if (picked) { picked.classList.remove('picked'); picked = null; }
   }
-  document.getElementById('close').addEventListener('click', closeSheet);
+  document.getElementById('close').addEventListener('click', function () { closeSheet(); });   // không truyền sự kiện vào giuDiaChi (trước đây giữ nguyên #pho-… nên bấm lại đúng ghim không mở)
   document.getElementById('srcBtn').addEventListener('click', function () { closeSheet(); srcSheet.hidden = false; });
   document.getElementById('srcClose').addEventListener('click', function () { srcSheet.hidden = true; });
 
@@ -1958,6 +1959,7 @@
       loading.textContent = 'Chưa tải được bản đồ. Anh tải lại trang thử nhé.';
     });
   }
+  window.addEventListener('popstate', function () { var o = document.querySelector('.ku-to'); if (o) o.remove(); });
   window.addEventListener('hashchange', go);
   go();
 })();

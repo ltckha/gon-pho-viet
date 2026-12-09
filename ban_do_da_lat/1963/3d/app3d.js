@@ -307,7 +307,7 @@ HO.forEach((h) => {
   // vân lá kim: nét ngắn xiên sáng tối trên nền xanh, đáy ảnh (mép dưới tầng tán) cắt răng cưa trong suốt
   const lv = document.createElement('canvas'); lv.width = lv.height = 128;
   const lc = lv.getContext('2d');
-  lc.fillStyle = '#7f8f78'; lc.fillRect(0, 0, 128, 112);
+  lc.fillStyle = '#b3c1a7'; lc.fillRect(0, 0, 128, 112);   // nền vân lá sáng hơn (10/12: tán từng ra gần đen)
   let hn = 7;
   const r_ = () => { hn = (hn * 16807) % 2147483647; return hn / 2147483647; };
   for (let k = 0; k < 900; k++) {
@@ -326,9 +326,9 @@ HO.forEach((h) => {
   const gThan = gop([[than, [1, 1, 1]]]);
   const m = new THREE.InstancedMesh(gTan, matTan, GAN_MAX);
   const mThan = new THREE.InstancedMesh(gThan, matThan, GAN_MAX);
-  const xanh = [new THREE.Color(0x3d6a3a), new THREE.Color(0x47753f), new THREE.Color(0x527c45), new THREE.Color(0x386036), new THREE.Color(0x5a8549)];
+  const xanh = [new THREE.Color(0x4f7d47), new THREE.Color(0x5a8850), new THREE.Color(0x669257), new THREE.Color(0x4a7444), new THREE.Color(0x6d9a5c)];   // sáng hơn (10/12: rừng thông từng ra gần đen)
   const nau = [new THREE.Color(0x6b4429), new THREE.Color(0x7a4e2e), new THREE.Color(0x5d3a24)];
-  const XANH_TB = new THREE.Color(0x47703f);                                // màu trung bình, dùng khi chụp hình cây xa
+  const XANH_TB = new THREE.Color(0x5a8650);                                // màu trung bình, dùng khi chụp hình cây xa
   const MT = new Float32Array(so * 16), MC = new Float32Array(so * 3), TC = new Float32Array(so * 3), MX = new Float32Array(so * 16), VT = new Float32Array(so * 3);
   for (let i = 0; i < so; i++) {
     const x = A[i * 3], z = A[i * 3 + 1], s = A[i * 3 + 2] / 100, y = yXZ(x, z) - 1;
@@ -350,8 +350,9 @@ HO.forEach((h) => {
     const c3 = t2.attributes.color.array, NAU = new THREE.Color(0x6b4429); for (let k = 0; k < c3.length; k += 3) { c3[k] = NAU.r; c3[k + 1] = NAU.g; c3[k + 2] = NAU.b; }
     c1.geometry = t1; c2.geometry = t2; sc.add(c1, c2);
     sc.add(new THREE.HemisphereLight(0xfff4e2, 0x4a3a2c, 1.05));
-    const den = new THREE.DirectionalLight(0xfff0d8, 1.6); den.position.set(-0.5, 0.8, -0.6);   // nắng chếch sau lưng như lúc xem sa bàn từ phía Nam sc.add(den);
-    const cam = new THREE.OrthographicCamera(-0.56, 0.56, 1.12, 0, 0.1, 10); cam.position.set(0, 0, 3); cam.lookAt(0, 0, 0);
+    const den = new THREE.DirectionalLight(0xfff0d8, 1.6); den.position.set(-0.5, 0.8, 0.6); sc.add(den);   // nắng chếch trước mặt (sửa 10/12: dòng sc.add từng bị lẫn vào ghi chú → cây xa gần đen)
+    // chụp chếch từ trên xuống ~35° như góc nhìn sa bàn (tán thông ba lá dẹt: chụp ngang chỉ thấy mặt dưới tối → cây xa ra que đen)
+    const cam = new THREE.OrthographicCamera(-0.56, 0.56, 0.62, -0.5, 0.1, 10); cam.position.set(0, 0.55 + 1.7, 2.45); cam.lookAt(0, 0.55, 0);
     const cu = renderer.getRenderTarget(), mauNen = renderer.getClearColor(new THREE.Color()), anNen = renderer.getClearAlpha();
     renderer.setRenderTarget(rt); renderer.setClearColor(0x2c4a2a, 0); renderer.clear(); renderer.render(sc, cam);
     renderer.setRenderTarget(cu); renderer.setClearColor(mauNen, anNen);
@@ -881,8 +882,10 @@ function moXem3D(ma) {
   const k = document.createElement('div'); k.id = 'khung3d';
   k.innerHTML = '<iframe title="Mô hình 3D" src="xem_nha.html?nha=' + ma + '"></iframe>';
   document.body.appendChild(k);
+  history.pushState({ xem3d: 1 }, '', location.href);   // nút quay lại của điện thoại đóng mô hình, không văng khỏi sa bàn (10/12)
 }
-addEventListener('message', (e) => { if (e.data === 'dong3d' && $('#khung3d')) $('#khung3d').remove(); });
+addEventListener('message', (e) => { if (e.data === 'dong3d' && $('#khung3d')) { if (history.state && history.state.xem3d) history.back(); else $('#khung3d').remove(); } });
+addEventListener('popstate', () => { if ($('#khung3d')) $('#khung3d').remove(); });
 // "Gần đây còn có…" (góp ý 08/12: đọc xong một nơi, bấm một cái sang nơi kề bên): 3 nơi có chuyện gần nhất trong 1,2 km
 function ganDay(n) {
   const ds = NOI.filter((m) => m !== n && !m.ct && m.v.distanceTo(n.v) < 1200).sort((a, b) => a.v.distanceTo(n.v) - b.v.distanceTo(n.v)).slice(0, 3);

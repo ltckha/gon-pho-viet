@@ -5,9 +5,6 @@
 // Dữ liệu dựng bằng tools/dung_3d_1963.py. three.js r170 (giấy phép MIT) chép sẵn cạnh trang, không tải từ trang khác.
 import * as THREE from 'three';
 import { OrbitControls } from './OrbitControls.js';
-// thử công trình 3D (09/12): ?nha3d=mau | thach_cao — chưa bật mặc định, chờ anh Kha duyệt ảnh
-const KIEU3D = new URLSearchParams(location.search).get('nha3d');
-const NHA3D = KIEU3D ? (await import('./nha3d.js')).NHA3D : null;
 
 const Q = new URLSearchParams(location.search);
 const QUAY = Q.get('quay') === '1', BUOC = Q.get('buoc') === '1', BAY = Q.get('bay');
@@ -334,7 +331,6 @@ const BONG_M = new THREE.MeshBasicMaterial({ map: BONG_TEX, transparent: true, d
 {
   const nap = new THREE.TextureLoader();
   meta.moc.forEach((m) => {
-    if (NHA3D && NHA3D[m.so]) return;                // công trình đã có mô hình 3D thì không cắm hình phẳng
     const x = toX(m.lon), z = toZ(m.lat);
     const sp = new THREE.Sprite(new THREE.SpriteMaterial({ transparent: true, alphaTest: 0.08, depthWrite: true }));
     sp.center.set(0.5, 0.08);                         // chân hình chạm đất
@@ -346,21 +342,6 @@ const BONG_M = new THREE.MeshBasicMaterial({ map: BONG_TEX, transparent: true, d
     sp.userData.bong = bo; if (!QUAY || true) scene.add(bo);
     scene.add(sp); MOC.push(sp);
   });
-}
-// ---- công trình 3D dựng bằng code (anh Kha 09/12 "thử 2 cái đó đi"): đang thử, chỉ bật khi địa chỉ có ?nha3d=mau hoặc ?nha3d=thach_cao ----
-if (NHA3D) {
-  const K = +(new URLSearchParams(location.search).get('nk')) || 2.2;   // phóng cỡ như sa bàn (nhà thật nhỏ quá so với đồi)
-  for (const [so, d] of Object.entries(NHA3D)) {
-    const G = d.dung(KIEU3D);
-    const x = toX(d.lon), z = toZ(d.lat);
-    let yMin = Infinity; for (const dx of [-35, 0, 35]) for (const dz of [-35, 0, 35]) yMin = Math.min(yMin, yXZ(x + dx, z + dz));
-    // chân đế: khối nền chìm xuống đất để sườn dốc không hở gầm
-    const de = new THREE.Mesh(new THREE.BoxGeometry(48, 12, 48), new THREE.MeshLambertMaterial({ color: KIEU3D === 'thach_cao' ? 0xd9d2c4 : 0xb9ad98 }));
-    de.position.set(0, -6 + 0.3, 0); de.scale.set(1, 1, 1); G.add(de);
-    G.scale.setScalar(K); G.rotation.y = d.goc * Math.PI / 180; G.position.set(x, yMin, z);
-    const bo = new THREE.Mesh(BONG_G, BONG_M); bo.position.set(x + 10, yXZ(x + 10, z + 10) + 3, z + 10); bo.scale.set(48 * K * 1.4, 1, 48 * K); bo.renderOrder = 1;
-    scene.add(G); scene.add(bo);
-  }
 }
 // cỡ mốc theo khoảng cách: xa thì to đủ nhận ra, gần thì nhỏ lại cho khỏi che đường
 function coMoc() {
@@ -679,7 +660,7 @@ function moThe(n) {
     (n.cau_mo ? '<p class="mo">' + esc(n.cau_mo) + '</p>' : '') +
     (n.bai_ke ? '<details open><summary>' + (n.ct ? 'Mốc năm' : 'Nghe kể') + '</summary><div class="bai">' + esc(n.bai_ke) + '</div></details>' : '') +
     ganDay(n) +
-    '<p class="hang_nut">' + (diDaoTiep > 0 ? '<button class="gui" id="ditiep">▶ Đi dạo tiếp (' + (diDaoTiep + 1) + '/' + DI_DAO.length + ')</button>' : '') +
+    '<p class="hang_nut">' + (XEM3D[n.id] ? '<button class="gui" id="xem3d">🏛 Xem mô hình 3D</button>' : '') + (diDaoTiep > 0 ? '<button class="gui" id="ditiep">▶ Đi dạo tiếp (' + (diDaoTiep + 1) + '/' + DI_DAO.length + ')</button>' : '') +
     '<button class="gui" id="gui">🔗 Gửi link nơi này</button><a class="gui" href="../../../#da-lat-1963' + (so ? '-ct' + so[1] : '') + '">🗺 Xem trên bản đồ phẳng</a></p><p id="gui_bao" class="ghi"></p>' +
     (n.nguon.length ? '<details class="nguon"><summary>Nguồn</summary>' + n.nguon.map((u) => '<div><a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(u) + '</a></div>').join('') + '</details>' : '');
   $('#the').hidden = false; $('#the').scrollTop = 0; lech();
@@ -693,8 +674,18 @@ function moThe(n) {
     } catch (e) { if (e && e.name === 'AbortError') return; $('#gui_bao').textContent = url; }
   };
   if ($('#ditiep')) $('#ditiep').onclick = () => batDauDiDao();
+  if ($('#xem3d')) $('#xem3d').onclick = () => moXem3D(XEM3D[n.id]);
   $('#the_nd').querySelectorAll('[data-gan]').forEach((b) => { b.onclick = () => { const m = BY[b.dataset.gan]; bayToi(m); moThe(m); }; });
 }
+// mô hình 3D chi tiết (anh Kha 09/12: "nhấn vô mới hiện ra"): mở trang xem_nha.html phủ kín màn hình, sa bàn giữ nguyên phía sau
+const XEM3D = { nha_tho_chinh_toa_da_lat: 'nha_tho', ga_da_lat: 'ga' };
+function moXem3D(ma) {
+  dungDiDao();
+  const k = document.createElement('div'); k.id = 'khung3d';
+  k.innerHTML = '<iframe title="Mô hình 3D" src="xem_nha.html?nha=' + ma + '"></iframe>';
+  document.body.appendChild(k);
+}
+addEventListener('message', (e) => { if (e.data === 'dong3d' && $('#khung3d')) $('#khung3d').remove(); });
 // "Gần đây còn có…" (góp ý 08/12: đọc xong một nơi, bấm một cái sang nơi kề bên): 3 nơi có chuyện gần nhất trong 1,2 km
 function ganDay(n) {
   const ds = NOI.filter((m) => m !== n && !m.ct && m.v.distanceTo(n.v) < 1200).sort((a, b) => a.v.distanceTo(n.v) - b.v.distanceTo(n.v)).slice(0, 3);

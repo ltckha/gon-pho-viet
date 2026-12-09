@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mô hình 3D</title>
+<style>
+  :root { --nen: #e9eef2; --chu: #2b2622; --the: rgba(255,252,246,0.92); }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: var(--nen); font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--chu); }
+  canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+  .tren { position: fixed; top: max(10px, env(safe-area-inset-top)); left: 12px; right: 12px; display: flex; gap: 8px; align-items: center; pointer-events: none; }
+  .tren h1 { margin: 0; font-size: 17px; background: var(--the); padding: 7px 12px; border-radius: 18px; box-shadow: 0 1px 4px rgba(0,0,0,.15); pointer-events: auto; }
+  .tren .gian { flex: 1; }
+  button { font: inherit; border: 0; background: var(--the); color: var(--chu); border-radius: 18px; padding: 8px 13px; box-shadow: 0 1px 4px rgba(0,0,0,.15); pointer-events: auto; cursor: pointer; }
+  #dong { font-size: 18px; width: 38px; height: 38px; padding: 0; }
+  .duoi { position: fixed; left: 12px; right: 12px; bottom: max(10px, env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 8px; align-items: center; pointer-events: none; }
+  .nut { display: flex; gap: 8px; }
+  #ghi { font-size: 11.5px; line-height: 1.4; background: var(--the); padding: 6px 10px; border-radius: 10px; max-width: 560px; pointer-events: auto; }
+  #cho { position: fixed; inset: 0; display: grid; place-items: center; font-size: 15px; }
+</style>
+<script type="importmap">{ "imports": { "three": "./three.module.min.js" } }</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="cho">Đang dựng mô hình…</div>
+<div class="tren"><h1 id="ten">Mô hình 3D</h1><span class="gian"></span><button id="dong" aria-label="Đóng">✕</button></div>
+<div class="duoi">
+  <div class="nut"><button id="xoay">⏸ Dừng xoay</button><button id="truoc">Mặt tiền</button><button id="sang">🌇 Chiều</button></div>
+  <div id="ghi"></div>
+</div>
+<script type="module" src="xem_nha.js"></script>
+</body>
+</html>

@@ -882,10 +882,16 @@ function moXem3D(ma) {
   const k = document.createElement('div'); k.id = 'khung3d';
   k.innerHTML = '<iframe title="Mô hình 3D" src="xem_nha.html?nha=' + ma + '"></iframe>';
   document.body.appendChild(k);
+  if (!BUOC) renderer.setAnimationLoop(null);           // sa bàn bị che kín: ngừng vẽ cho đỡ nóng máy, tốn pin (đánh giá 09/12)
   history.pushState({ xem3d: 1 }, '', location.href);   // nút quay lại của điện thoại đóng mô hình, không văng khỏi sa bàn (10/12)
 }
-addEventListener('message', (e) => { if (e.data === 'dong3d' && $('#khung3d')) { if (history.state && history.state.xem3d) history.back(); else $('#khung3d').remove(); } });
-addEventListener('popstate', () => { if ($('#khung3d')) $('#khung3d').remove(); });
+function dongXem3D() {
+  if (!$('#khung3d')) return;
+  $('#khung3d').remove();
+  if (!BUOC) { canVe = true; renderer.setAnimationLoop(() => buoc(now())); }
+}
+addEventListener('message', (e) => { if (e.data === 'dong3d' && $('#khung3d')) { if (history.state && history.state.xem3d) history.back(); else dongXem3D(); } });
+addEventListener('popstate', dongXem3D);
 // câu mở viết cho giọng dẫn video ("bà con", "xe mình đang chạy…"): trên web bỏ câu kiểu dẫn xe và tiếng gọi "bà con" (đánh giá 09/12). Dữ liệu gốc giữ nguyên cho xưởng video.
 // thân chuyện: gỡ lời gọi kiểu dẫn đoàn cho trang web (dữ liệu gốc giữ cho Xưởng video) — giống thanWeb trong app.js
 function thanWeb(p) {
@@ -992,7 +998,8 @@ window.__chon = (id) => { chon = id ? BY[id] || null : null; canVe = true; retur
 window.__ve = async (t) => { tAo = t; buoc(t); const cho = capNhatO(); if (cho.length) { await Promise.all(cho); buoc(t); } return new Promise((r) => requestAnimationFrame(() => r(true))); };
 $('#goi').hidden = true;
 document.body.dataset.san = '1';
-if (!QUAY && !BAY) {                                // câu gợi ý cho người mới, tự tắt khi chạm lần đầu
+if (!QUAY && !(BAY && BY[BAY])) {                  // câu gợi ý cho người mới, tự tắt khi chạm lần đầu
+  if (BAY) $('#goiy').textContent = 'Link này ghi một nơi sa bàn chưa có — đang mở toàn cảnh. Bấm 🔍 Tìm để tìm nơi.';   // đánh giá 09/12 L8
   $('#goiy').hidden = false;
   const tat = () => { $('#goiy').hidden = true; canvas.removeEventListener('pointerdown', tat); };
   canvas.addEventListener('pointerdown', tat); setTimeout(tat, 9000);
@@ -1121,7 +1128,7 @@ if (!BUOC) {
   renderer.setAnimationLoop(() => buoc(now()));
   if (!QUAY && BAY && BY[BAY]) { bayToi(BY[BAY]); moThe(BY[BAY]); }
   // mở sa bàn bằng một cú bay (09/12): từ trên mây hạ xuống, lướt qua hồ Xuân Hương rồi dừng ở toàn cảnh; chạm vào là dừng ngay
-  else if (!QUAY && !BAY && BY.ho_xuan_huong) {
+  else if (!QUAY && !(BAY && BY[BAY]) && BY.ho_xuan_huong) {
     const ho = BY.ho_xuan_huong.v;
     camera.position.set(ho.x - 300, ho.y + 15000, ho.z + 600); controls.target.copy(ho); camera.lookAt(ho);
     bay = { t0: now() + 0.3, dur: 4.6, p0: camera.position.clone(), q0: ho.clone(), p1: GOC0.p.clone(), q1: GOC0.q.clone(), cung: -6500 };

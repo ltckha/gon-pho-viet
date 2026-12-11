@@ -1673,6 +1673,15 @@
 
   /* ---------- bản đồ phố minh hoạ (nền: bản đồ Đà Lạt nét Spark, hướng Bắc ở trên, đúng tỉ lệ) ---------- */
   function loadJSON(url) { return fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+  // rớt mạng: dải báo nhỏ dưới đáy kèm nút Thử lại (đánh giá 09/12 L6: trước đây im lặng hoặc câu viết cho anh Kha)
+  function baoLoi(chu, thuLai) {
+    var cu = document.getElementById('baoLoi'); if (cu) cu.remove();
+    var b = document.createElement('div'); b.id = 'baoLoi'; b.className = 'bao-loi'; b.setAttribute('role', 'alert');
+    b.innerHTML = '<span>' + esc(chu) + '</span>' + (thuLai ? '<button type="button">Thử lại</button>' : '') + '<button type="button" class="x" aria-label="Đóng">×</button>';
+    if (thuLai) b.querySelector('button').addEventListener('click', function () { b.remove(); thuLai(); });
+    b.querySelector('.x').addEventListener('click', function () { b.remove(); });
+    document.body.appendChild(b);
+  }
   var banDo = null;
 
   function renderSoDo(ph) {
@@ -1868,7 +1877,7 @@
       Array.prototype.forEach.call(sheetBody.querySelectorAll('[data-lich]'), function (b) {
         b.addEventListener('click', function () { veLich(lich.lich[Number(b.getAttribute('data-lich'))]); });
       });
-    });
+    }).catch(function () { baoLoi('Mạng chập chờn, chưa mở được lịch đi bộ.', moLich); });
   }
 
   function veLich(l) {
@@ -1955,6 +1964,7 @@
     if (!LAYERS[id]) id = CONG_KHAI ? 'da-lat' : 'viet-nam';
     if (CONG_KHAI && !TANG_CONG_KHAI[id]) id = 'da-lat';
     if (id === layerId) {
+      loading.hidden = true;   // quay về tầng đang có sau lần tải hỏng: bỏ dòng "Đang tải" còn treo
       if (ctSo) { moThe63(ctSo); return; }
       if (phoSlug && phoById(phoSlug)) showPho(phoById(phoSlug));
       else if (!phoSlug && sheet.classList.contains('full')) { sheet.classList.remove('full'); sheet.hidden = true; }
@@ -1976,7 +1986,7 @@
       }).then(function (d) { cache[x.key] = d; return d; });
     }
     Promise.all([load(id), L.context ? load(L.context.layer) : null, L.extra ? loadExtra(L.extra) : null,
-      loadExtra({ key: 'ngoai', file: 'data/lang-gieng.json' }).catch(function () { return null; }),
+      (id === 'viet-nam' || id === 'lam-dong') ? loadExtra({ key: 'ngoai', file: 'data/lang-gieng.json' }).catch(function () { return null; }) : null,   // nước láng giềng chỉ cần ở tầng cả nước / tỉnh (105 KB)
       L.y1963 && !L.sg ? napKyUc() : null]).then(function (res) {
       var d = res[0];
       data = d; layer = L; layerId = id; layerIdMoi = id;
@@ -1990,7 +2000,8 @@
       else if (id === 'da-lat') zoomTo({ minX: px(108.4275), maxX: px(108.4575), minY: py(11.9525), maxY: py(11.9265) });   // mở là thấy trung tâm: hồ, chợ, nhà thờ (10/12)
       if (ctSo) moThe63(ctSo);
     }).catch(function () {
-      loading.textContent = 'Chưa tải được bản đồ. Anh tải lại trang thử nhé.';
+      loading.hidden = true;
+      baoLoi(navigator.onLine === false ? 'Máy đang mất mạng, chưa tải được bản đồ.' : 'Mạng chập chờn, chưa tải được bản đồ.', go);
     });
   }
   window.addEventListener('popstate', function () { var o = document.querySelector('.ku-to'); if (o) o.remove(); });

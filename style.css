@@ -99,7 +99,7 @@ body {
 .zoom button, .src-btn, .close, .go {
   font: inherit; color: var(--ink); background: var(--card); border: 1.5px solid var(--edge); border-radius: 10px; cursor: pointer;
 }
-.zoom button { width: 42px; height: 42px; font-size: 1.3rem; line-height: 1; }
+.zoom button { width: 44px; height: 44px; font-size: 1.3rem; line-height: 1; }
 .src-btn { position: fixed; right: max(12px, env(safe-area-inset-right, 0px)); bottom: calc(env(safe-area-inset-bottom, 0px) + 12px); padding: 6px 10px; font-size: .78rem; }
 button:focus-visible { outline: 3px solid var(--pick); outline-offset: 2px; }
 .loading { position: fixed; inset: 50% 0 auto; text-align: center; color: var(--muted); margin: 0; }
@@ -123,7 +123,7 @@ button:focus-visible { outline: 3px solid var(--pick); outline-offset: 2px; }
 .sheet > *, #sheetBody > * { min-width: 0; max-width: 100%; }
 #sheetBody img { max-width: 100%; height: auto; }
 /* nút × ghim ở góc trên khi cuộn trang nơi */
-.sheet > .close { position: sticky; top: 0; justify-self: end; margin: -6px -6px -46px 0; z-index: 3; background: var(--card); box-shadow: 0 1px 6px rgba(59,42,30,.18); }
+.sheet > .close { position: sticky; top: 0; justify-self: end; margin: -6px -6px -54px 0; z-index: 3; background: var(--card); box-shadow: 0 1px 6px rgba(59,42,30,.18); }
 .sheet .banner.none { aspect-ratio: 2 / 1; display: grid; place-items: center; color: var(--muted); background: #efe6cf; font-size: .9rem; }
 .sheet .banner { width: 100%; border-radius: 12px; border: 2px solid var(--edge); display: block; }
 .sheet h3 { margin: 6px 0 0; font-size: 1.02rem; }
@@ -202,7 +202,7 @@ details.all summary { cursor: pointer; font-weight: 700; padding: 6px 0; }
 .sheet p { margin: 0; line-height: 1.5; }
 .sheet ul { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; line-height: 1.45; font-size: .9rem; }
 .sheet a { color: var(--accent); word-break: break-word; }
-.close { position: absolute; top: 12px; right: 12px; width: 36px; height: 36px; font-size: 1.3rem; line-height: 1; }
+.close { position: absolute; top: 12px; right: 12px; width: 44px; height: 44px; font-size: 1.3rem; line-height: 1; }
 .tag { display: inline-block; font-size: .75rem; font-weight: 600; padding: 2px 9px; border-radius: 999px; background: #f6e2c0; color: #7a4a14; }
 .tag.open { background: #dcefe1; color: #1f4d33; }
 .facts { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; font-size: .92rem; }
@@ -528,3 +528,15 @@ body.tang-duong .sang-btn { top: auto; left: auto; right: max(12px, env(safe-are
 body.tang-duong .nut3d { bottom: calc(env(safe-area-inset-bottom, 0px) + 100px); font-size: .95rem; padding: 10px 16px; }
 body.tang-duong .osm-credit { bottom: calc(env(safe-area-inset-bottom, 0px) + 12px); right: auto; left: 50%; transform: translateX(-50%); }
 body.tang-duong .src-btn ~ .osm-credit, body.tang-duong .osm-credit { white-space: nowrap; }
+
+/* Đủ cỡ ngón tay 44 điểm mà không đổi dáng nút (đánh giá 09/12 L9): nới vùng bấm vô hình ra quanh nút */
+.src-btn::after, .nut3d::after, .quan-card .close::after { content: ''; position: absolute; inset: -8px; }
+.quan-card .close { position: absolute; }
+.osm-credit a { display: inline-block; padding: 12px 8px; margin: -12px -8px; }
+/* Báo rớt mạng, có nút Thử lại */
+.bao-loi { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(env(safe-area-inset-bottom, 0px) + 64px); z-index: 30;
+  display: flex; align-items: center; gap: 8px; width: calc(100% - 32px); max-width: 420px; box-sizing: border-box; padding: 8px 8px 8px 14px;
+  background: #3b2a1e; color: #fff8ec; border-radius: 14px; box-shadow: 0 4px 14px rgba(0,0,0,.25); font-size: .92rem; }
+.bao-loi span { flex: 1; }
+.bao-loi button { flex: none; white-space: nowrap; font: inherit; min-height: 44px; padding: 0 14px; border: 0; border-radius: 10px; background: #fff8ec; color: #3b2a1e; font-weight: 700; cursor: pointer; }
+.bao-loi button.x { background: none; color: #fff8ec; font-size: 1.3rem; padding: 0 10px; min-width: 44px; }

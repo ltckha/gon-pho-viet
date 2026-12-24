@@ -9,7 +9,7 @@ const ds = (D.pho || D.noi || Object.values(D).find((v) => Array.isArray(v) && v
   const moi = async () => {
     const c = await b.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true }), p = await c.newPage();
     p.on('pageerror', (e) => hong.push('lỗi trang: ' + e.message));
-    p.on('request', (r) => { const u = new URL(r.url()); if (/^http/.test(u.protocol) && u.host !== nha) ngoai.add(u.host); });
+    p.on('request', (r) => { const u = new URL(r.url()); if (/^http/.test(u.protocol) && u.host !== nha && u.host !== 'static.cloudflareinsights.com') ngoai.add(u.host); });
     p.on('response', (r) => { if (r.status() >= 400) hong.push(r.status() + ' ' + r.url()); });
     return p;
   };

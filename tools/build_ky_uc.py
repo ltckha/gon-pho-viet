@@ -51,6 +51,7 @@ for x in json.load(open('docs/research/ky_uc/soat_anh_bao.json', encoding='utf-8
     else: e['anh'].insert(0, a)                                    # ảnh xưa hơn xếp trước
 # tranh ký ức Spark đợt 68 (vẽ từ mô tả bằng lời, không theo ảnh của ai) — ảnh đầu thẻ, ghi rõ là tranh vẽ lại
 for t in json.load(open('docs/research/ky_uc/tranh_spark.json', encoding='utf-8')):
+    if t.get('an'): continue   # tranh vẽ sai dáng, anh Kha cho ẩn (tệp vẫn giữ)
     e = so.get(t['noi']) or nhan.get(t['noi'])
     if e and os.path.exists(t['tep']) and all(b['src'] != t['tep'] for b in e['anh']):
         e['anh'].insert(0, {'src': t['tep'], 'goc': '', 'trang': '', 'nam': 'thập niên 1960', 'tac_gia': 'Tranh minh hoạ do máy vẽ theo tư liệu (không phải ảnh chụp)', 'giay_phep': '', 'mo_ta': t['mo_ta'], 've': 1})

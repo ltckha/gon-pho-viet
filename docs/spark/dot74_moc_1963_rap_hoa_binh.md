@@ -19,3 +19,5 @@ Lưu lên Google Drive vào Spark/Inbox/Game_ve_thu/dot74_moc_1963_6/, đúng t�
 ```
 
 Về thì: so với 2 ảnh mẫu (tháp góc phải, nhà dài thấp, không đồng hồ / chữ / sao), đúng thì thay `icon_rap_hoa_binh_1963.webp` (số 53 trong `HINH` của `tools/build_1963_dia_diem.py`), chạy lại `dung_3d_1963.py` (atlas tự dựng lại).
+
+Xong 24/12/2026: hình về đúng dáng, đã ghép (tách dấu ✦ nằm rời ngoài đế). Chỉ thay hình, không đổi vị trí thì chạy `python3 tools/goi_3d_1963.py` là đủ, và tăng số `?v=` trong `hinhMoc63` (app.js). Còn lệch: tranh ký ức `memory_rap_hoa_binh_1963.webp` cũng vẽ tháp đồng hồ.

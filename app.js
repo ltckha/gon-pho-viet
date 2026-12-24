@@ -1298,7 +1298,8 @@
   var KY_UC = {}, KY_UC_NHAN = {};
   var P_KY_UC = null;
   // hình mốc dáng năm 1963 (Spark đợt 51) nằm ở ban_do_da_lat/1963/tranh_ai/, mốc khác dùng chung assets/vn/
-  function hinhMoc63(h) { return /_1963$/.test(h) ? 'ban_do_da_lat/1963/tranh_ai/icon_' + h + '.webp' : 'assets/vn/moc_' + h + '.webp'; }
+  // ?v= số đợt vẽ gần nhất: vẽ lại hình thì tăng số, kẻo máy khách giữ hình cũ 7 ngày
+  function hinhMoc63(h) { return /_1963$/.test(h) ? 'ban_do_da_lat/1963/tranh_ai/icon_' + h + '.webp?v=74' : 'assets/vn/moc_' + h + '.webp'; }
   function napKyUc() { return P_KY_UC || (P_KY_UC = loadJSON('ban_do_da_lat/1963/du_lieu/memories_1963.json').then(function (d) { KY_UC = d; KY_UC_NHAN = d.nhan || {}; }).catch(function () {})); }
   // chuyện kể của một nơi (ban_do_da_lat/chuyen_xua/stories_old_photos.json): gập lại, chạm mới mở (anh Kha "ít chữ, nhiều hình")
   // câu mở viết cho giọng dẫn video ("bà con", "xe mình đang chạy…"): trên web bỏ câu kiểu dẫn xe và tiếng gọi "bà con" (đánh giá 09/12). Dữ liệu gốc giữ nguyên cho xưởng video.

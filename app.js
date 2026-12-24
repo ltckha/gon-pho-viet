@@ -1216,7 +1216,9 @@
   document.getElementById('zin').addEventListener('click', function () { centerZoom(1.6); });
   document.getElementById('zout').addEventListener('click', function () { centerZoom(1 / 1.6); });
   document.getElementById('zfit').addEventListener('click', fitAll);
-  window.addEventListener('resize', function () { if (bounds) fitAll(); });
+  // chỉ căn lại khi bề NGANG đổi (xoay máy); bàn phím bật lên chỉ đổi bề cao, đừng kéo bản đồ về toàn cảnh lúc đang gõ tìm
+  var ngangCu = window.innerWidth;
+  window.addEventListener('resize', function () { if (bounds && window.innerWidth !== ngangCu) { ngangCu = window.innerWidth; fitAll(); } });
 
   /* ---------- thẻ thông tin ---------- */
   function tap(target) {

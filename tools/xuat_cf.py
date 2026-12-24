@@ -17,7 +17,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 TEP = ['style.css', 'data/lam-dong/phuong.json', 'data/viet-nam.json', 'data/lang-gieng.json']
-THU_MUC = ['assets/vn', 'assets/bt', 'assets/dau_pho', 'ban_do_da_lat']
+THU_MUC = ['assets/font', 'assets/vn', 'assets/bt', 'assets/dau_pho', 'ban_do_da_lat']
 BO = ('/nguon/', '/hien_nay/tranh_ai/')          # bảng chép tay; tranh bản đồ minh hoạ (đang tắt)
 
 
@@ -58,6 +58,7 @@ def main(out):
     # bộ nhớ đệm: ảnh giữ lâu, dữ liệu / code hỏi lại mỗi lần để bản mới hiện ngay
     open(os.path.join(out, '_headers'), 'w', encoding='utf-8').write(
         '/*.webp\n  Cache-Control: public, max-age=604800\n'
+        '/*.woff2\n  Cache-Control: public, max-age=31536000\n'
         '/*.json\n  Cache-Control: public, max-age=0, must-revalidate\n'
         '/*.js\n  Cache-Control: public, max-age=0, must-revalidate\n')
     n += 1

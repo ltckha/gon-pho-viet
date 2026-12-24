@@ -8,7 +8,7 @@
 Chạy riêng: python3 tools/goi_3d_1963.py   (đọc/ghi ban_do_da_lat/1963/3d/meta_3d.json)
 dung_3d_1963.py gọi goi(OUT, meta) trước khi ghi meta lần cuối.
 """
-import gzip, json, os, sys
+import gzip, hashlib, json, os, sys
 import numpy as np
 from PIL import Image
 
@@ -47,6 +47,13 @@ def goi(OUT, meta):
         m['o'] = [round(x0 / W, 5), round(1 - (y0 + im.height) / Hh, 5), round((x0 + im.width) / W, 5), round(1 - y0 / Hh, 5), round(im.height / im.width, 4)]
     tam.save(os.path.join(OUT, 'moc_atlas_1963.webp'), 'WEBP', quality=78, alpha_quality=70, method=6)
     meta['moc_atlas'] = 'moc_atlas_1963.webp'
+    # số bản = mã băm mọi ảnh sa bàn: đổi ảnh thì địa chỉ đổi theo, khách cũ không giữ hình cũ 7 ngày
+    bam = hashlib.md5()
+    for goc, thu, files in os.walk(OUT):
+        thu.sort()
+        for f in sorted(files):
+            if f.endswith('.webp'): bam.update(open(os.path.join(goc, f), 'rb').read())
+    meta['ban'] = bam.hexdigest()[:8]
     return meta
 
 

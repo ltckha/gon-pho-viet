@@ -13,7 +13,7 @@ QUAN TRỌNG — phải GIỐNG THẬT: vẽ theo ảnh mẫu (link bên dưới
 
 Quy cách: PNG 1024×1024, nền trong suốt (nếu không làm được thì nền trắng trơn), không chữ, công trình chiếm khoảng 80% khung, đế đất tròn ở dưới cùng.
 
-1. moc63_rap_hoa_binh: Rạp Hòa Bình — nhà một tầng rưỡi DÀI và THẤP chạy về phía sau, mái tôn xám dốc thoải gần như bằng, tường màu kem; mặt tiền phẳng hình chữ nhật, phía trước có mái hiên bằng mỏng chìa dài đỡ bằng hàng cột tròn mảnh màu trắng, vài bậc thềm thấp; dọc hông nhà là dãy sạp nhỏ có mái bạt; ở GÓC PHẢI mặt tiền là một tháp vuông trơn, cao mảnh gấp khoảng 3 lần mái nhà, màu kem xám, KHÔNG đồng hồ, KHÔNG chữ, KHÔNG ngôi sao; gần đỉnh tháp có một ô lam gạch hoa nhỏ — mẫu: https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_khu_hoa_binh_2011_cinema_da_lat_01.webp và https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_rap_hoa_binh_2011_cinema_da_lat_02.webp
+1. moc63_rap_hoa_binh: Rạp Hòa Bình — nhà một tầng rưỡi DÀI và THẤP chạy về phía sau, mái tôn xám dốc thoải gần như bằng, tường màu kem; mặt tiền phẳng hình chữ nhật, phía trước có mái hiên bằng mỏng chìa dài đỡ bằng hàng cột tròn mảnh màu trắng, vài bậc thềm thấp; dọc hông nhà là dãy sạp nhỏ có mái bạt; ở GÓC PHẢI mặt tiền là một tháp vuông trơn, cao mảnh vượt hẳn mái nhà, màu xám kem, KHÔNG đồng hồ, KHÔNG chữ, KHÔNG ngôi sao — mẫu: https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_khu_hoa_binh_2011_cinema_da_lat_01.webp và https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_rap_hoa_binh_2011_cinema_da_lat_02.webp
 
 Lưu lên Google Drive vào Spark/Inbox/Game_ve_thu/dot74_moc_1963_6/, đúng tên file trên (.png).
 ```

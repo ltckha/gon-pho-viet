@@ -41,6 +41,8 @@ const layGz = async (u) => {
 };
 const lop16 = (b, k, n) => { const o = new Int16Array(n), a = k * 2 * n; for (let i = 0; i < n; i++) o[i] = ((b[a + n + i] << 8) | b[a + i]) << 16 >> 16; return o; };   // dãy int16 tách 2 lớp byte
 const [meta, hraw, noiData] = await Promise.all([lay('meta_3d.json', 'json'), GZ ? layGz('height_1963.gz').catch(() => null) : null, lay('places_3d.json', 'json')]);
+// ảnh trên máy khách giữ 7 ngày: gắn số bản của bộ ảnh vào địa chỉ để hình mới hiện ngay (tools/goi_3d_1963.py)
+if (meta.ban) THREE.DefaultLoadingManager.setURLModifier((u) => (/\.webp$/.test(u) && !/^(data|blob):/.test(u) ? u + '?v=' + meta.ban : u));
 let H;
 if (hraw && hraw.length === meta.nx * meta.ny * 2) {   // hiệu số theo hàng → cộng dồn
   const n = meta.nx * meta.ny, D = lop16(hraw, 0, n); H = new Uint16Array(n);
@@ -239,13 +241,13 @@ function capNhatO() {
   const cho = [];
   O_NET.forEach((t) => {
     if (can.includes(t)) {
-      if (!t.net && !t.dang) {
+      if (!t.net && !t.dang && (BUOC || performance.now() >= (t.hen || 0))) {
         t.dang = new THREE.TextureLoader().loadAsync(!touch && t.o.tep2 ? t.o.tep2 : t.o.tep).then((x) => {   // máy tính: ô nét gấp đôi
           x.colorSpace = THREE.SRGBColorSpace; x.anisotropy = renderer.capabilities.getMaxAnisotropy();
-          t.dang = null;
+          t.dang = null; t.hong = 0;
           if (!t.bo) { t.net = x; t.m.material.map = x; t.m.material.needsUpdate = true; } else x.dispose();
           t.bo = false;
-        }).catch(() => { t.dang = null; });
+        }).catch(() => { t.dang = null; t.hong = (t.hong || 0) + 1; t.hen = performance.now() + Math.min(60000, 2000 * 2 ** t.hong); });   // rớt mạng: chờ 4, 8, 16… giây rồi mới thử lại
       }
       t.bo = false;
       if (t.dang) cho.push(t.dang);
@@ -497,7 +499,7 @@ const BONG_M = new THREE.MeshBasicMaterial({ map: BONG_TEX, transparent: true, d
     } else nap.load(m.hinh, (t) => { t.colorSpace = THREE.SRGBColorSpace; sp.material.map = t; sp.material.needsUpdate = true; sp.userData.tl = t.image.height / t.image.width; sp.visible = true; canVe = true; });
     // bóng mềm dưới chân hình (góp ý 08/12: hình như miếng dán lơ lửng) — vệt bầu dục lệch về Đông Nam theo nắng
     const bo = new THREE.Mesh(BONG_G, BONG_M); bo.position.set(x + 8, yXZ(x + 8, z + 8) + 3, z + 8); bo.renderOrder = 1;
-    sp.userData.bong = bo; if (!QUAY || true) scene.add(bo);
+    sp.userData.bong = bo; scene.add(bo);
     scene.add(sp); MOC.push(sp);
   });
 }
@@ -924,7 +926,7 @@ $('#dong').onclick = () => { $('#the').hidden = true; chon = null; lech(); if (!
 
 // bấm (không phải kéo): chọn nơi gần ngón tay nhất trong 30 điểm ảnh, kể cả bấm vào chữ tên
 let xuong = null;
-canvas.addEventListener('pointerdown', (e) => { xuong = [e.clientX, e.clientY]; });
+canvas.addEventListener('pointerdown', (e) => { xuong = e.isPrimary ? [e.clientX, e.clientY] : null; });   // ngón thứ hai đặt xuống = đang chụm, không phải bấm
 canvas.addEventListener('pointerup', (e) => {
   if (!xuong || Math.hypot(e.clientX - xuong[0], e.clientY - xuong[1]) > 8) return;
   let best = null, bd = 30;
@@ -1004,7 +1006,7 @@ if (!QUAY && !(BAY && BY[BAY])) {                  // câu gợi ý cho người
   const tat = () => { $('#goiy').hidden = true; canvas.removeEventListener('pointerdown', tat); };
   canvas.addEventListener('pointerdown', tat); setTimeout(tat, 9000);
 }
-controls.addEventListener('start', () => { if (!QUAY) { bay = null; dungDiDao(); } });   // khách tự vuốt thì thôi bay, thôi đi dạo
+controls.addEventListener('start', () => { if (!QUAY) { bay = bay && bay.moDau ? { ...bay, t0: now(), dur: 0.7, p0: camera.position.clone(), q0: controls.target.clone(), cung: 0 } : null; dungDiDao(); } });   // chạm sớm lúc bay mở đầu: về nhanh toàn cảnh, đừng kẹt trên cao   // khách tự vuốt thì thôi bay, thôi đi dạo
 
 // ---------- đi dạo tự động (anh Kha 08/12 "làm 1"; "bảng chữ bung ra không thú vị") ----------
 // Như xem phim ngắn: bay tới từng nơi, máy quay lượn chậm quanh nơi đó, dưới màn hình chỉ có dải phụ đề nhỏ
@@ -1131,6 +1133,6 @@ if (!BUOC) {
   else if (!QUAY && !(BAY && BY[BAY]) && BY.ho_xuan_huong) {
     const ho = BY.ho_xuan_huong.v;
     camera.position.set(ho.x - 300, ho.y + 15000, ho.z + 600); controls.target.copy(ho); camera.lookAt(ho);
-    bay = { t0: now() + 0.3, dur: 4.6, p0: camera.position.clone(), q0: ho.clone(), p1: GOC0.p.clone(), q1: GOC0.q.clone(), cung: -6500 };
+    bay = { t0: now() + 0.3, dur: 4.6, p0: camera.position.clone(), q0: ho.clone(), p1: GOC0.p.clone(), q1: GOC0.q.clone(), cung: -6500, moDau: true };
   }
 }

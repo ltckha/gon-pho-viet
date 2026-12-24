@@ -28,11 +28,11 @@ Nguồn: bản đồ Đà Lạt tỉ lệ 1:12.500 của Army Map Service (quân
 | File | Là gì |
 |---|---|
 | `du_lieu/map_layers_1963.json` | Các lớp bản đồ: đường (`duong`), đường đất đã mất, đường mòn, nhà, khu dân cư, hồ, rừng, vườn, đầm, đường đồng mức cách 5 m, điểm cao độ, khuôn viên. Khung bản đồ ở trường `khung`. Riêng nhà được nén, cách đọc ghi trong trường `nha_cach_ghi`. |
-| `du_lieu/street_names_1963.json` | 121 tên đường năm 1963, kèm tên hiện nay. |
-| `du_lieu/places_1963.json` | 109 công trình đánh số in trên bản đồ (số, tên năm 1963, tên nay, toạ độ, mốc lịch sử có nguồn). |
+| `du_lieu/street_names_1963.json` | 81 đường năm 1963, kèm tên hiện nay. |
+| `du_lieu/places_1963.json` | 70 công trình đánh số in trên bản đồ (số, tên năm 1963, tên nay, toạ độ, mốc lịch sử có nguồn). |
 | `du_lieu/memories_1963.json` | Thẻ "Ký ức" của từng nơi: tranh, ảnh, câu chuyện, nguồn. |
 | `du_lieu/nguon/*` | Bảng chép tay từ tờ bản đồ, dùng để dựng các file trên: bảng tên đường, công trình, địa danh, cao độ, vòng số, đường vẽ tay, khuôn viên. |
-| `anh_that/*.webp` | 34 ảnh thật có giấy phép mở (32 ảnh xưa + 2 ảnh 2011 của chùa Linh Quang, lăng Nguyễn Hữu Hào). Tác giả, giấy phép và link của từng ảnh ghi trong `memories_1963.json`. |
+| `anh_that/*.webp` | 27 ảnh thật có giấy phép mở. Tác giả, giấy phép và link của từng ảnh ghi trong `memories_1963.json`. |
 | `tranh_ai/memory_*_1963.webp` | 45 tranh ký ức vẽ bằng AI (Spark), rộng 900 điểm ảnh. |
 | `tranh_ai/icon_*_1963.webp` | 44 hình mốc vẽ bằng AI (đợt 73 thêm 8: Thánh Tâm, Thư viện, Bệnh viện, Petit Lycée, Xẹc, thác Cam Ly, hồ Than Thở, Thung lũng Tình Yêu — 3 cảnh chỉ cắm trên sa bàn; trước đó thêm 11 hình đợt 71 theo lời tả + đợt 72 theo ảnh tự do: Dinh Thị trưởng, Lò nguyên tử, Couvent des Oiseaux, Trần Hưng Đạo, Bưu điện, Biệt thự Lemoine, Nhà nguyện Biển Đức, Đình Đà Lạt, Adran, Saint Paul, Sân Cù). Rạp Hoà Bình, sân vận động, Lãnh địa Đức Bà: Spark đợt 51 theo dáng 1963, 150 × 132 điểm ảnh. 22 công trình (chợ, ga, nhà thờ lớn, Dinh I/II/III, Palace, Du Parc, Thủy Tạ, chùa Linh Sơn / Linh Quang / Linh Phong, Lycée Yersin, Tòa Hành chánh, Nha Địa dư, Tin Lành, Chúa Cứu Thế, Domaine de Marie, lăng Nguyễn Hữu Hào, Bùi Thị Xuân, Đại học, Pasteur): Spark đợt 69–70 vẽ lại theo ảnh thật dùng tự do (`docs/spark/dot69_*.md`, `dot70_*.md`), 300 × 264 điểm ảnh, dùng chung cho bản đồ 1963 và sa bàn. |
 

@@ -313,5 +313,253 @@
   "tep": "mon_qua/vh_ruou_can.webp",
   "dot": 79,
   "ta": "ché rượu cần có cần trúc"
+ },
+ "moc26_lo_phan_ung": {
+  "tep": "moc_nay_3/moc26_lo_phan_ung.webp",
+  "dot": 80,
+  "ta": "Viện Nghiên cứu hạt nhân: khối nhà tròn lớn màu be có gờ dọc quanh thân, sảnh thấp mái cong chìa ra phía trước, ống khói cao mảnh sọc đỏ trắng, hàng cây nhọn",
+  "mau": [
+   "https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_lo_phan_ung_da_lat_2011_da_lat_nuclear_research_institute_01.webp"
+  ]
+ },
+ "moc26_thac_voi": {
+  "tep": "moc_nay_3/moc26_thac_voi.webp",
+  "dot": 80,
+  "ta": "Thác Voi: màn nước trắng rộng đổ từ vách cao, bên dưới là những tảng đá nâu rất lớn phủ rêu xanh, dòng nước len giữa đá",
+  "mau": [
+   "https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_tn1_thac_voi_dong_cam_ly_2018_commons_annedavid.webp"
+  ]
+ },
+ "moc26_doi_che": {
+  "tep": "moc_nay_3/moc26_doi_che.webp",
+  "dot": 80,
+  "ta": "Đồi chè Cầu Đất: đồi thoải phủ kín luống chè xanh non chạy song song, vài cây cao thưa trong sương phía sau",
+  "mau": [
+   "https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_xt1_lang_cau_dat_lang_tho_che_2015_flickr_thiendesign_23176206063.webp"
+  ]
+ },
+ "moc26_dien_gio": {
+  "tep": "moc_nay_3/moc26_dien_gio.webp",
+  "dot": 80,
+  "ta": "Điện gió Cầu Đất: hai trụ quay gió trắng cao mảnh ba cánh trên đồi chè, sương mỏng dưới chân",
+  "mau": [
+   "https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_nay_san_may_2026_unsplash_manhngo_dien_gio.webp"
+  ]
+ },
+ "moc26_ho_xuan_huong": {
+  "tep": "moc_nay_3/moc26_ho_xuan_huong.webp",
+  "dot": 80,
+  "ta": "Hồ Xuân Hương: mặt hồ xanh rộng có bờ kè cong, thảm cỏ và lối đi ven hồ, dãy nhà phố xa bên kia bờ",
+  "mau": [
+   "https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_ho_xuan_huong_2015_da_lat_xuan_huong_lake.webp"
+  ]
+ },
+ "moc26_doi_cu": {
+  "tep": "moc_nay_3/moc26_doi_cu.webp",
+  "dot": 80,
+  "ta": "Đồi Cù: đồi cỏ xanh thoải mượt, một hồ nước nhỏ uốn cong, rừng thông viền quanh",
+  "mau": [
+   "https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_doi_cu_2011_dalat_palace_golf_club_08.webp"
+  ]
+ },
+ "moc26_nha_kinh": {
+  "tep": "moc_nay_3/moc26_nha_kinh.webp",
+  "dot": 80,
+  "ta": "Nhà kính trồng hoa: mấy nhà kính khung sắt mái nhọn phủ màng trong, luống đất đỏ mới cày phía trước",
+  "mau": [
+   "https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_nay_nha_kinh_den_dem_2013_forcejoj_apud_da_lat_02.webp"
+  ]
+ },
+ "moc26_biet_thu_go": {
+  "tep": "moc_nay_3/moc26_biet_thu_go.webp",
+  "dot": 80,
+  "ta": "Biệt thự cổ Lý Tự Trọng: nhà một tầng tường gỗ và vữa màu nâu hồng, mái ngói nâu có ống khói, hiên nhiều cửa sổ, vườn cau cảnh trên dốc",
+  "mau": [
+   "https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_pho_nghe_thuat_2011_commons_dianeselwyn_01.webp"
+  ]
+ },
+ "ng_co_ao_dai": {
+  "tep": "nguoi_1960/ng_co_ao_dai.webp",
+  "dot": 81,
+  "ta": "cô gái mặc áo dài trắng khoác áo len, ôm cặp sách"
+ },
+ "ng_hoc_tro_nam": {
+  "tep": "nguoi_1960/ng_hoc_tro_nam.webp",
+  "dot": 81,
+  "ta": "cậu học trò áo sơ mi trắng, áo len, quần tây, đeo cặp"
+ },
+ "ng_ba_ganh_rau": {
+  "tep": "nguoi_1960/ng_ba_ganh_rau.webp",
+  "dot": 81,
+  "ta": "bà cụ áo bà ba, khăn len trùm đầu, gánh hai thúng rau"
+ },
+ "ng_co_ban_hoa": {
+  "tep": "nguoi_1960/ng_co_ban_hoa.webp",
+  "dot": 81,
+  "ta": "cô bán hoa ngồi bên mấy xô hoa tươi"
+ },
+ "ng_ong_ban_bap": {
+  "tep": "nguoi_1960/ng_ong_ban_bap.webp",
+  "dot": 81,
+  "ta": "ông cụ đội mũ len ngồi quạt lò bắp nướng"
+ },
+ "ng_nong_dan": {
+  "tep": "nguoi_1960/ng_nong_dan.webp",
+  "dot": 81,
+  "ta": "bác nông dân đội nón lá tưới luống bắp cải bằng đôi thùng tưới"
+ },
+ "ng_dap_xe": {
+  "tep": "nguoi_1960/ng_dap_xe.webp",
+  "dot": 81,
+  "ta": "người đàn ông mặc áo măng tô đạp xe"
+ },
+ "ng_doi_dao_ho": {
+  "tep": "nguoi_1960/ng_doi_dao_ho.webp",
+  "dot": 81,
+  "ta": "đôi vợ chồng áo len, áo khoác dài đi dạo, chụp từ phía sau"
+ },
+ "ng_tho_anh": {
+  "tep": "nguoi_1960/ng_tho_anh.webp",
+  "dot": 81,
+  "ta": "ông thợ chụp ảnh dạo đeo máy ảnh cũ trước ngực"
+ },
+ "ng_me_con": {
+  "tep": "nguoi_1960/ng_me_con.webp",
+  "dot": 81,
+  "ta": "mẹ mặc áo dài dắt em bé đội mũ len"
+ },
+ "ng_co_det": {
+  "tep": "nguoi_1960/ng_co_det.webp",
+  "dot": 81,
+  "ta": "người phụ nữ K'Ho ngồi dệt thổ cẩm, váy áo thổ cẩm sẫm màu",
+  "luu_y": "Khung dệt có chân gỗ, không giống khung K'Ho thật (dệt căng lưng) → đừng dùng khi kể về nghề dệt; vẽ lại đợt 84"
+ },
+ "ng_phu_xep_rau": {
+  "tep": "nguoi_1960/ng_phu_xep_rau.webp",
+  "dot": 81,
+  "ta": "hai người khuân sọt rau",
+  "luu_y": "Chỉ vẽ một người (tả là hai) → vẽ lại đợt 84"
+ },
+ "goc_biet_thu_phap": {
+  "tep": "nha_goc_nho/goc_biet_thu_phap.webp",
+  "dot": 82,
+  "ta": "biệt thự kiểu Pháp tường vàng, mái ngói đỏ dốc, ống khói đá, giàn hoa trước hiên"
+ },
+ "goc_biet_thu_go_suon": {
+  "tep": "nha_goc_nho/goc_biet_thu_go_suon.webp",
+  "dot": 82,
+  "ta": "biệt thự đầu hồi có sườn gỗ lộ ra trên tường trắng, chân tường đá chẻ"
+ },
+ "goc_nha_go": {
+  "tep": "nha_goc_nho/goc_nha_go.webp",
+  "dot": 82,
+  "ta": "nhà gỗ nhỏ của người trồng rau, vách ván, mái tôn, luống rau trước nhà"
+ },
+ "goc_day_pho_doc": {
+  "tep": "nha_goc_nho/goc_day_pho_doc.webp",
+  "dot": 82,
+  "ta": "dãy nhà phố 2 tầng có ban công gỗ nằm theo con dốc bậc thang"
+ },
+ "goc_tiem_ca_phe": {
+  "tep": "nha_goc_nho/goc_tiem_ca_phe.webp",
+  "dot": 82,
+  "ta": "quán cà phê nhỏ cửa kính khung gỗ, ánh đèn vàng, vài ghế thấp"
+ },
+ "goc_tiem_giay": {
+  "tep": "nha_goc_nho/goc_tiem_giay.webp",
+  "dot": 82,
+  "ta": "tiệm giày xưa cửa gỗ mở, kệ bày giày da và guốc"
+ },
+ "goc_xuong_da": {
+  "tep": "nha_goc_nho/goc_xuong_da.webp",
+  "dot": 82,
+  "ta": "xưởng đồ da nhỏ, bàn gỗ có đồ nghề, da thuộc cuộn trên kệ"
+ },
+ "goc_vuon_rau": {
+  "tep": "nha_goc_nho/goc_vuon_rau.webp",
+  "dot": 82,
+  "ta": "vườn rau bậc thang bên sườn đồi, chòi canh nhỏ"
+ },
+ "goc_vuon_hoa": {
+  "tep": "nha_goc_nho/goc_vuon_hoa.webp",
+  "dot": 82,
+  "ta": "vườn hoa sau nhà: lay ơn, cúc, hoa hồng, giếng nước"
+ },
+ "goc_cau_go": {
+  "tep": "nha_goc_nho/goc_cau_go.webp",
+  "dot": 82,
+  "ta": "cầu gỗ nhỏ bắc qua suối, hai bờ có hoa dại"
+ },
+ "goc_doc_thong": {
+  "tep": "nha_goc_nho/goc_doc_thong.webp",
+  "dot": 82,
+  "ta": "con dốc đất đỏ giữa hàng thông cao, sương mỏng"
+ },
+ "goc_ben_thuyen": {
+  "tep": "nha_goc_nho/goc_ben_thuyen.webp",
+  "dot": 82,
+  "ta": "bến thuyền gỗ nhỏ ven hồ có liễu rủ"
+ },
+ "tt_suong_som": {
+  "tep": "mua_thoi_tiet/tt_suong_som.webp",
+  "dot": 83,
+  "ta": "dải sương sớm vắt qua ba ngọn thông",
+  "luu_y": "Thông dáng cây Noel, không phải thông ba lá → vẽ lại đợt 84"
+ },
+ "tt_san_may": {
+  "tep": "mua_thoi_tiet/tt_san_may.webp",
+  "dot": 83,
+  "ta": "biển mây trắng với đỉnh núi nhô lên và mặt trời mới mọc"
+ },
+ "tt_mua": {
+  "tep": "mua_thoi_tiet/tt_mua.webp",
+  "dot": 83,
+  "ta": "đám mây xám đổ mưa, cây dù"
+ },
+ "tt_nang": {
+  "tep": "mua_thoi_tiet/tt_nang.webp",
+  "dot": 83,
+  "ta": "mặt trời ấm trên ngọn đồi xanh"
+ },
+ "tt_lanh": {
+  "tep": "mua_thoi_tiet/tt_lanh.webp",
+  "dot": 83,
+  "ta": "khăn len và ly sữa đậu nành bốc khói"
+ },
+ "tt_dem_trang": {
+  "tep": "mua_thoi_tiet/tt_dem_trang.webp",
+  "dot": 83,
+  "ta": "trăng tròn trên rừng thông, vài ngôi sao"
+ },
+ "mua_xuan": {
+  "tep": "mua_thoi_tiet/mua_xuan.webp",
+  "dot": 83,
+  "ta": "cành mai anh đào nở"
+ },
+ "mua_he": {
+  "tep": "mua_thoi_tiet/mua_he.webp",
+  "dot": 83,
+  "ta": "cành phượng tím"
+ },
+ "mua_thu": {
+  "tep": "mua_thoi_tiet/mua_thu.webp",
+  "dot": 83,
+  "ta": "bông dã quỳ vàng",
+  "luu_y": "Giống hoa hướng dương hơn dã quỳ → vẽ lại đợt 84"
+ },
+ "mua_dong": {
+  "tep": "mua_thoi_tiet/mua_dong.webp",
+  "dot": 83,
+  "ta": "bụi cỏ hồng dưới nắng xiên"
+ },
+ "mua_tet": {
+  "tep": "mua_thoi_tiet/mua_tet.webp",
+  "dot": 83,
+  "ta": "bình lay ơn đỏ và mứt Đà Lạt"
+ },
+ "mua_giang_sinh": {
+  "tep": "mua_thoi_tiet/mua_giang_sinh.webp",
+  "dot": 83,
+  "ta": "cây thông nhỏ treo đèn, quà gói giấy nâu"
  }
 }

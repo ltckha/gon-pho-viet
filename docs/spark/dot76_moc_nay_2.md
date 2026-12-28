@@ -5,7 +5,7 @@
 ```
 Vẽ tiếp đợt 76: hình mốc Đà Lạt hôm nay, vẽ lại theo ảnh thật (phần 2) — nét vẽ y hệt đợt 74 (đặt trên một đế đất tròn nhỏ có cỏ, nhìn chếch 3/4 từ trên xuống, màu ấm, nét sạch).
 
-PHẢI GIỐNG THẬT: mỗi nơi mở ảnh mẫu ra xem kỹ, vẽ đúng dáng khối, mái, số tầng, màu, địa hình. Không thêm chi tiết không có trong ảnh. Không người, xe, chữ, biển hiệu, cờ.
+PHẢI GIỐNG THẬT: mỗi nơi mở ảnh mẫu ra xem kỹ, vẽ đúng dáng khối, mái, số tầng, màu, địa hình. Không thêm chi tiết không có trong ảnh. Không người, xe (trừ đầu máy ở hình 4), chữ, biển hiệu, cờ.
 
 Quy cách: mỗi hình một tệp PNG 1024×1024 riêng, nền trong suốt (không được thì nền trắng trơn), không chữ, công trình / cảnh chiếm khoảng 80% khung. Vẽ lần lượt từng hình, đủ 8 hình mới dừng.
 

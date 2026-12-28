@@ -102,3 +102,7 @@ Nguồn: phiên Nghiên cứu ngoài (Ecosystem-Hub `docs/research/2026-12-02_da
 - Code vẽ các bản đồ: `app.js`.
 - Công cụ dựng dữ liệu: `tools/dung_1963.py`, `gan_ten_1963.py`, `dia_hinh_1963.py`, `build_streets.py`, `ve_ban_do_dalat.py`.
 - Ghi chép chi tiết cách dựng bản 1963: `docs/research/ban_do_1963.md`.
+
+## kho_hinh/ (hình Spark lưu kho, cỡ gốc 1024, nền trong)
+
+Vẽ bằng AI (Spark), KHÔNG phải ảnh thật. `muc_luc.json`: tên hình → tệp, số đợt, tả, ảnh thật làm mẫu, `luu_y`. Đợt 75–79 (52 hình, 28/12/2026): `moc_nay_1`, `moc_nay_2` (hình mốc hôm nay theo ảnh thật), `hoa_cay`, `do_vat_1960`, `mon_qua`. Cất đợt mới: `python3 -I tools/lay_spark.py N <tạm>/dN` rồi `python3 tools/cat_kho_hinh.py <tạm> N` (tự gỡ dấu ✦; cần numpy, scipy, Pillow). Không đưa lên trang công khai (`BO` trong `xuat_cf.py`); dùng hình nào thì chép bản nhỏ sang chỗ dùng.

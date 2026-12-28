@@ -18,7 +18,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 TEP = ['style.css', 'data/lam-dong/phuong.json', 'data/viet-nam.json', 'data/lang-gieng.json']
 THU_MUC = ['assets/font', 'assets/vn', 'assets/bt', 'assets/dau_pho', 'ban_do_da_lat']
-BO = ('/nguon/', '/hien_nay/tranh_ai/')          # bảng chép tay; tranh bản đồ minh hoạ (đang tắt)
+BO = ('/nguon/', '/hien_nay/tranh_ai/', '/kho_hinh/')          # bảng chép tay; tranh bản đồ minh hoạ (đang tắt)
 
 
 def main(out):

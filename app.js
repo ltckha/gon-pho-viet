@@ -962,7 +962,7 @@
         var inner = el('g', { 'data-i': i });
         var sz = c === 'open' ? 54 : 40;
         if (c === 'open') inner.appendChild(el('image', { href: 'assets/vn/bd_ghim_tinh_mo.webp', x: sz * 0.18, y: -sz * 0.8 - 10, width: 22, height: 22, 'data-i': i }));
-        inner.appendChild(el('image', { href: 'assets/vn/moc_' + layer.moc[t.ma] + '.webp', x: -sz / 2, y: -sz * 0.8, width: sz, height: sz * 132 / 150, 'data-i': i }));
+        inner.appendChild(el('image', { href: hinhVn(layer.moc[t.ma]), x: -sz / 2, y: -sz * 0.8, width: sz, height: sz * 132 / 150, 'data-i': i }));
         inner.appendChild(el('text', { x: 0, y: sz * 0.32 + 8, 'class': 'moc-ten', 'data-i': i }, layer.label(t)));
         g.appendChild(inner); pinsRoot.appendChild(g); pins.push(inner);
         // chữ tên dự phòng: hiện khi mốc bị ẩn vì chồng lên mốc khác
@@ -985,7 +985,7 @@
       data[layer.list].forEach(function (t, k) { if (t.ma === m[4]) i = k; });
       var g = el('g', { 'class': 'moc', transform: 'translate(' + px(m[1]).toFixed(1) + ' ' + py(m[2]).toFixed(1) + ')' });
       var inner = el('g', { 'data-i': i }), sz = 40;
-      inner.appendChild(el('image', { href: 'assets/vn/moc_' + m[0] + '.webp', x: -sz / 2, y: -sz * 0.8, width: sz, height: sz * 132 / 150, 'data-i': i }));
+      inner.appendChild(el('image', { href: hinhVn(m[0]), x: -sz / 2, y: -sz * 0.8, width: sz, height: sz * 132 / 150, 'data-i': i }));
       inner.appendChild(el('text', { x: 0, y: sz * 0.32 + 8, 'class': 'moc-ten', 'data-i': i }, m[3]));
       g.appendChild(inner); pinsRoot.appendChild(g); pins.push(inner);
       var du = el('text', { x: px(m[1]).toFixed(1), y: py(m[2]).toFixed(1), 'class': 'lbl', 'data-min': 99 }, '');   // không có chữ dự phòng
@@ -1300,6 +1300,14 @@
   // hình mốc dáng năm 1963 (Spark đợt 51) nằm ở ban_do_da_lat/1963/tranh_ai/, mốc khác dùng chung assets/vn/
   // ?v= số đợt vẽ gần nhất: vẽ lại hình thì tăng số, kẻo máy khách giữ hình cũ 7 ngày
   function hinhMoc63(h) { return /_1963$/.test(h) ? 'ban_do_da_lat/1963/tranh_ai/icon_' + h + '.webp?v=74' : 'assets/vn/moc_' + h + '.webp'; }
+  // Hình mốc vẽ theo ảnh thật thay hình cũ vẽ theo tưởng tượng (anh Kha 29/12): đợt 75–80 ở assets/vn/moc26_*, nơi nào sa bàn 1963 đã có hình đúng dáng thì dùng chung
+  var MOC26 = { bao_tang_lam_dong: 'bao_tang', luu_tru_iv: 'biet_dien', chua_ve_chai: 'chua_linh_phuoc', thap_chuong_linh_phuoc: 'thap_chuong_linh_phuoc', truc_lam: 'truc_lam', hang_nga: 'hang_nga', thac_prenn: 'thac_prenn', datanla: 'datanla', cap_treo: 'cap_treo', ga_trai_mat: 'tau_trai_mat', pongour: 'pongour', thuy_dien_ankroet: 'dap_ankroet', doi_che: 'doi_che', ho_xuan_huong: 'ho_xuan_huong', san_golf: 'doi_cu', lang_hoa: 'nha_kinh', vien_hat_nhan: 'lo_phan_ung' };
+  var MOC26_63 = { cho_da_lat: 'cho_da_lat', ga_da_lat: 'ga_da_lat', nha_tho_con_ga: 'nha_tho_lon', domaine_de_marie: 'domaine_de_marie', dinh_1: 'dinh_1', dinh_2: 'dinh_2', dinh_3: 'dinh_3', chua_linh_son: 'chua_linh_son', chua_linh_quang: 'chua_linh_quang', chua_linh_phong: 'chua_linh_phong', thac_cam_ly: 'thac_cam_ly', ho_than_tho: 'ho_than_tho', thung_lung_tinh_yeu: 'thung_lung_tinh_yeu', khach_san_palace: 'khach_san_palace', khach_san_du_parc: 'khach_san_du_parc', rap_hoa_binh: 'rap_hoa_binh', lycee_yersin: 'lycee_yersin', dai_hoc_da_lat: 'dai_hoc_da_lat', vien_pasteur: 'vien_pasteur', couvent_des_oiseaux: 'couvent_des_oiseaux', lang_nguyen_huu_hao: 'lang_nguyen_huu_hao', thuy_ta: 'thuy_ta' };
+  function hinhVn(k) {
+    if (Object.prototype.hasOwnProperty.call(MOC26, k)) return 'assets/vn/moc26_' + MOC26[k] + '.webp';
+    if (Object.prototype.hasOwnProperty.call(MOC26_63, k)) return hinhMoc63(MOC26_63[k] + '_1963');
+    return 'assets/vn/moc_' + k + '.webp';
+  }
   function napKyUc() { return P_KY_UC || (P_KY_UC = loadJSON('ban_do_da_lat/1963/du_lieu/memories_1963.json').then(function (d) { KY_UC = d; KY_UC_NHAN = d.nhan || {}; }).catch(function () {})); }
   // chuyện kể của một nơi (ban_do_da_lat/chuyen_xua/stories_old_photos.json): gập lại, chạm mới mở (anh Kha "ít chữ, nhiều hình")
   // câu mở viết cho giọng dẫn video ("bà con", "xe mình đang chạy…"): trên web bỏ câu kiểu dẫn xe và tiếng gọi "bà con" (đánh giá 09/12). Dữ liệu gốc giữ nguyên cho xưởng video.
@@ -1393,7 +1401,7 @@
   function cardTinh(t) {
     var moc = LAYERS['viet-nam'].moc[t.ma];
     var tp = t.loai === 'Thành phố';
-    var h = the(moc ? 'assets/vn/moc_' + moc + '.webp' : '', (tp ? 'Thành phố ' : 'Tỉnh ') + t.ten,
+    var h = the(moc ? hinhVn(moc) : '', (tp ? 'Thành phố ' : 'Tỉnh ') + t.ten,
       t.da_mo ? '🟢 Có bản đồ phố' : '🔒 Bản đồ phố: sắp có');
     h += '<div class="o-bt">' + (tp ? '<span>★ Thành phố trực thuộc trung ương</span>' : '') +
       '<span>📐 ' + fmt(t.dien_tich_km2) + ' km²</span><span>🏘️ ' + fmt(t.so_xa_phuong) + ' xã, phường</span>' +
@@ -1407,7 +1415,7 @@
 
   function cardPhuong(p) {
     var mocs = (LAYERS['lam-dong'].mocDiem || []).filter(function (m) { return m[4] === p.ma && !m[6]; });
-    var h = the(mocs.length ? 'assets/vn/moc_' + mocs[0][0] + '.webp' : '', p.loai + ' ' + p.ten,
+    var h = the(mocs.length ? hinhVn(mocs[0][0]) : '', p.loai + ' ' + p.ten,
       p.so_pho ? '🟢 ' + p.so_pho + ' nơi đã có trang' : (p.da_lat ? '🛣️ Có bản đồ đường thật' : ''));
     var cu = (p.gop_tu || '').normalize('NFC').replace(/\s*\([^)]*\)/g, '').replace(/^(các |cả )/, '').split(/,\s*|\s+và\s+|\s+và các\s+/).map(function (x) { return x.trim(); }).filter(Boolean);
     h += '<div class="o-bt"><span>📐 ' + fmt(p.dien_tich_km2, 1) + ' km²</span>' +
@@ -1582,7 +1590,7 @@
     [/vạn thành|làng hoa/i, 'lang_hoa'], [/vườn hoa/i, 'vuon_hoa'], [/quảng trường/i, 'quang_truong']
   ];
   function hinhMoc(d) {
-    for (var i = 0; i < MOC_HINH.length; i++) if (MOC_HINH[i][0].test(d.ten)) return '<img class="moc-hinh" src="assets/vn/moc_' + MOC_HINH[i][1] + '.webp" alt="">';
+    for (var i = 0; i < MOC_HINH.length; i++) if (MOC_HINH[i][0].test(d.ten)) return '<img class="moc-hinh" src="' + hinhVn(MOC_HINH[i][1]) + '" alt="">';
     // quán lâu đời: dùng hình món (đợt 45)
     return '<span class="moc-hinh bt">' + hinhMon(d.ten + ' ' + d.loai) + '</span>';
   }

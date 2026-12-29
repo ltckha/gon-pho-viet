@@ -884,5 +884,225 @@
   "tep": "hoa_thu_2/vat_chim_se.webp",
   "dot": 89,
   "ta": "hai con chim nhỏ đậu trên cành mai anh đào"
+ },
+ "moc26_lang_biang": {
+  "tep": "moc_nay_4/moc26_lang_biang.webp",
+  "dot": 90,
+  "ta": "Núi Lang Biang: dãy núi xanh sẫm nhiều đỉnh ở phía xa, chân núi là ruộng rau bậc thang, vài mái nhà nhỏ, mây xám thấp",
+  "mau": [
+   "https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_nui_langbiang_2014_commons_lamtrth_panoramio.webp"
+  ]
+ },
+ "moc26_ho_tuyen_lam": {
+  "tep": "moc_nay_4/moc26_ho_tuyen_lam.webp",
+  "dot": 90,
+  "ta": "Hồ Tuyền Lâm: mặt hồ xanh ngọc rộng, tháp nước đỏ có cầu nối ra bờ, đồi thông dày phía sau",
+  "mau": [
+   "https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_ho_tuyen_lam_2015_tuyen_lam_lake_16373058330.webp"
+  ]
+ },
+ "moc26_ho_suoi_vang": {
+  "tep": "moc_nay_4/moc26_ho_suoi_vang.webp",
+  "dot": 90,
+  "ta": "Hồ Đankia – Suối Vàng: hàng thông thưa cao đứng ven hồ, bãi cỏ vàng, mặt nước và núi xa",
+  "mau": [
+   "https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_nay2_ho_dankia_suoi_vang_2008_commons_bidalat.webp"
+  ]
+ },
+ "moc26_dat_set": {
+  "tep": "moc_nay_4/moc26_dat_set.webp",
+  "dot": 90,
+  "ta": "Cổng Đường hầm đất sét: cổng gỗ thân cây thô, mái lợp vỏ cây, đàn chim gỗ đậu trên mái, lối vào giữa rừng thông, bảng để trống",
+  "mau": [
+   "https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_duong_ham_dat_set_2018_da_lat_nam_2018_con_duong_dat_set_quang_canh_cong_vao_2.webp"
+  ]
+ },
+ "moc26_dai_hong_chung": {
+  "tep": "moc_nay_4/moc26_dai_hong_chung.webp",
+  "dot": 90,
+  "ta": "Đại hồng chung chùa Linh Phước: quả chuông đồng rất lớn treo trong khung gỗ, thân chuông có hoa văn nổi",
+  "mau": [
+   "https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_chua_linh_phuoc_2009_chuong_chua_linh_phuoc.webp"
+  ],
+  "luu_y": "SAI chỗ: chuông thật treo trong tháp, thân trụ thẳng dán giấy; hình vẽ nhà chuông ngoài trời → không dùng, vẽ lại đợt 95"
+ },
+ "moc26_cong_vien_yersin": {
+  "tep": "moc_nay_4/moc26_cong_vien_yersin.webp",
+  "dot": 90,
+  "ta": "Công viên Yersin: sân lát đá có cỏ mọc giữa khe, hai cây bách cắt tỉa hai bên, bậc thềm nhìn ra hồ",
+  "mau": [
+   "https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_thoi2000_cong_vien_yersin_2011_commons_dianeselwyn_01.webp"
+  ]
+ },
+ "moc26_deo_prenn": {
+  "tep": "moc_nay_4/moc26_deo_prenn.webp",
+  "dot": 90,
+  "ta": "Đèo Prenn: đoạn đường đèo cong ôm sườn đồi thông, hộ lan bên đường, nắng xuyên qua cây",
+  "mau": [
+   "https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_deo_prenn_2015_deo_prenn.webp"
+  ]
+ },
+ "moc26_con_ga": {
+  "tep": "moc_nay_4/moc26_con_ga.webp",
+  "dot": 90,
+  "ta": "Đỉnh tháp nhà thờ Con Gà: CHỈ vẽ phần chóp tháp chuông màu đỏ gạch, trên cùng là thánh giá có con gà nhỏ chỉ hướng gió",
+  "mau": [
+   "https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_nha_tho_chinh_toa_da_lat_2006_cathedral_of_da_lat.webp"
+  ]
+ },
+ "moc26_quang_truong": {
+  "tep": "moc_nay_5/moc26_quang_truong.webp",
+  "dot": 91,
+  "ta": "Quảng trường Lâm Viên: hai khối nhà kính trên sân lát đá rộng, một khối hình nụ hoa atisô bằng kính xanh lá cao khoảng 15 m, một khối hình bông dã quỳ kính vàng thấp và rộng hơn"
+ },
+ "moc26_vuon_hoa": {
+  "tep": "moc_nay_5/moc26_vuon_hoa.webp",
+  "dot": 91,
+  "ta": "Vườn hoa thành phố: cổng vòm lớn kết đầy hoa, sau cổng là các luống hoa nhiều màu, một góc vườn xương rồng, mô hình xe ngựa chở hoa"
+ },
+ "moc26_nha_tho_cam_ly": {
+  "tep": "moc_nay_5/moc26_nha_tho_cam_ly.webp",
+  "dot": 91,
+  "ta": "Nhà thờ Cam Ly: nhà thờ kiểu nhà rông Tây Nguyên, hai mái dốc đứng rất cao lợp ngói gần chạm đất, tường đá thấp, rừng thông quanh"
+ },
+ "moc26_xe_truot": {
+  "tep": "moc_nay_5/moc26_xe_truot.webp",
+  "dot": 91,
+  "ta": "Đường xe trượt Datanla: máng trượt kim loại uốn lượn giữa rừng thông dốc, một xe trượt hai chỗ có cần phanh đậu trên máng"
+ },
+ "moc26_rong_ve_chai": {
+  "tep": "moc_nay_5/moc26_rong_ve_chai.webp",
+  "dot": 91,
+  "ta": "Rồng ve chai chùa Linh Phước: con rồng dài uốn lượn quanh sân, thân khảm mảnh vỏ chai thuỷ tinh nâu và xanh, tượng Phật Di Lặc ngồi giữa vòng uốn"
+ },
+ "moc26_nha_dat_set": {
+  "tep": "moc_nay_5/moc26_nha_dat_set.webp",
+  "dot": 91,
+  "ta": "Ngôi nhà đất sét: nhà nhỏ một tầng nặn hoàn toàn bằng đất đỏ bazan, tường cong mềm, mái đất để trơn, nhìn ra hồ nhỏ"
+ },
+ "moc26_ham_hoa_xa": {
+  "tep": "moc_nay_5/moc26_ham_hoa_xa.webp",
+  "dot": 91,
+  "ta": "Hầm xe lửa cổ: cửa hầm vòm xây đá rêu phong đâm vào sườn đồi, lối đất trước cửa hầm không còn đường ray, cây dại rủ xuống"
+ },
+ "moc26_xuong_tra": {
+  "tep": "moc_nay_5/moc26_xuong_tra.webp",
+  "dot": 91,
+  "ta": "Xưởng chè cổ Cầu Đất xây năm 1929: nhà xưởng dài khung sắt kiểu Pháp, nhiều cửa sổ, đồi chè bao quanh",
+  "luu_y": "SAI dáng: xưởng thật khung gỗ thông bọc tôn, nay sơn đỏ sẫm; hình vẽ tường trát khung gỗ, thêm ống khói → không dùng, vẽ lại đợt 95"
+ },
+ "moc26_thap_sao": {
+  "tep": "moc_nay_5/moc26_thap_sao.webp",
+  "dot": 91,
+  "ta": "Tháp chuông Đại học Đà Lạt: tháp khối tam giác cao mảnh, trên đỉnh có ngôi sao, chân tháp là dãy nhà thấp, đồi thông"
+ },
+ "moc26_ho_da_thien": {
+  "tep": "moc_nay_5/moc26_ho_da_thien.webp",
+  "dot": 91,
+  "ta": "Hồ Đa Thiện: hồ nhỏ dưới đáy thung lũng thông, bờ đập thoai thoải, vài thuyền đạp vịt"
+ },
+ "bt26_banh_can": {
+  "tep": "mon_nay_1/bt26_banh_can.webp",
+  "dot": 92,
+  "ta": "bánh căn: lò đất tròn nhiều khuôn nhỏ có nắp đất, vài cái bánh vàng, chén nước chấm có xíu mại",
+  "mau": [
+   "https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_mon_banh_can_2017_commons_vinhnguyen1257.webp"
+  ]
+ },
+ "bt26_banh_mi_xiu_mai": {
+  "tep": "mon_nay_1/bt26_banh_mi_xiu_mai.webp",
+  "dot": 92,
+  "ta": "chén xíu mại nóng và ổ bánh mì giòn"
+ },
+ "bt26_banh_trang_nuong": {
+  "tep": "mon_nay_1/bt26_banh_trang_nuong.webp",
+  "dot": 92,
+  "ta": "bánh tráng nướng tròn giòn, trứng, hành lá, trên vỉ than"
+ },
+ "bt26_bun_pho": {
+  "tep": "mon_nay_1/bt26_bun_pho.webp",
+  "dot": 92,
+  "ta": "tô bún bò nóng có rau thơm"
+ },
+ "bt26_ca_phe": {
+  "tep": "mon_nay_1/bt26_ca_phe.webp",
+  "dot": 92,
+  "ta": "ly cà phê phin đang nhỏ giọt"
+ },
+ "bt26_kem_bo": {
+  "tep": "mon_nay_1/bt26_kem_bo.webp",
+  "dot": 92,
+  "ta": "ly kem bơ xanh có viên kem dừa"
+ },
+ "bt26_lau_bo": {
+  "tep": "mon_nay_1/bt26_lau_bo.webp",
+  "dot": 92,
+  "ta": "nồi lẩu bò Ba Toa bốc khói, dĩa rau",
+  "luu_y": "còn dấu ✦ mờ ở mép dĩa rau (góc dưới phải)"
+ },
+ "bt26_lau_ga_la_e": {
+  "tep": "mon_nay_1/bt26_lau_ga_la_e.webp",
+  "dot": 92,
+  "ta": "nồi lẩu gà lá é, rổ lá é xanh"
+ },
+ "bt26_nem_nuong": {
+  "tep": "mon_nay_1/bt26_nem_nuong.webp",
+  "dot": 92,
+  "ta": "dĩa nem nướng, bánh tráng cuốn, rau sống, chén nước chấm"
+ },
+ "bt26_sua_dau_nanh": {
+  "tep": "mon_nay_1/bt26_sua_dau_nanh.webp",
+  "dot": 92,
+  "ta": "ly sữa đậu nành nóng và dĩa bánh ngọt"
+ },
+ "bt26_tra": {
+  "tep": "mon_nay_1/bt26_tra.webp",
+  "dot": 92,
+  "ta": "bình trà gốm và chén trà, vài búp chè tươi"
+ },
+ "bt26_ga_nuong_com_lam": {
+  "tep": "mon_nay_1/bt26_ga_nuong_com_lam.webp",
+  "dot": 92,
+  "ta": "gà nướng và ống cơm lam"
+ },
+ "bt26_oc_nhoi": {
+  "tep": "mon_nay_2/bt26_oc_nhoi.webp",
+  "dot": 93,
+  "ta": "dĩa ốc nhồi thịt hấp lá gừng"
+ },
+ "bt26_mut": {
+  "tep": "mon_nay_2/bt26_mut.webp",
+  "dot": 93,
+  "ta": "mấy hũ mứt trái cây và hộp mứt dâu, nhãn để trống"
+ },
+ "bt26_ruou_vang": {
+  "tep": "mon_nay_2/bt26_ruou_vang.webp",
+  "dot": 93,
+  "ta": "chai vang đỏ để trống nhãn, ly vang và chùm nho"
+ },
+ "bt26_che": {
+  "tep": "mon_nay_2/bt26_che.webp",
+  "dot": 93,
+  "ta": "chén chè nóng nhiều màu"
+ },
+ "bt26_dau_tay": {
+  "tep": "mon_nay_2/bt26_dau_tay.webp",
+  "dot": 93,
+  "ta": "rổ dâu tây chín đỏ"
+ },
+ "bt26_atiso": {
+  "tep": "mon_nay_2/bt26_atiso.webp",
+  "dot": 93,
+  "ta": "hai bông atisô xanh tươi"
+ },
+ "bt26_ao_len": {
+  "tep": "mon_nay_2/bt26_ao_len.webp",
+  "dot": 93,
+  "ta": "áo len đan tay xếp gọn và khăn len"
+ },
+ "bt26_xe_dap_doi": {
+  "tep": "mon_nay_2/bt26_xe_dap_doi.webp",
+  "dot": 93,
+  "ta": "chiếc xe đạp đôi"
  }
 }

@@ -919,12 +919,11 @@
  },
  "moc26_dai_hong_chung": {
   "tep": "moc_nay_4/moc26_dai_hong_chung.webp",
-  "dot": 90,
-  "ta": "Đại hồng chung chùa Linh Phước: quả chuông đồng rất lớn treo trong khung gỗ, thân chuông có hoa văn nổi",
+  "dot": 95,
+  "ta": "Đại hồng chung chùa Linh Phước: CHỈ quả chuông đồng rất lớn, thân trụ thẳng cao, có các băng hoa văn nổi, treo dưới một xà ngang trên hai cột khung màu nâu tím, sàn gạch dưới chuông; KHÔNG mái, KHÔNG nhà chuông",
   "mau": [
    "https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_chua_linh_phuoc_2009_chuong_chua_linh_phuoc.webp"
-  ],
-  "luu_y": "SAI chỗ: chuông thật treo trong tháp, thân trụ thẳng dán giấy; hình vẽ nhà chuông ngoài trời → không dùng, vẽ lại đợt 95"
+  ]
  },
  "moc26_cong_vien_yersin": {
   "tep": "moc_nay_4/moc26_cong_vien_yersin.webp",
@@ -987,9 +986,8 @@
  },
  "moc26_xuong_tra": {
   "tep": "moc_nay_5/moc26_xuong_tra.webp",
-  "dot": 91,
-  "ta": "Xưởng chè cổ Cầu Đất xây năm 1929: nhà xưởng dài khung sắt kiểu Pháp, nhiều cửa sổ, đồi chè bao quanh",
-  "luu_y": "SAI dáng: xưởng thật khung gỗ thông bọc tôn, nay sơn đỏ sẫm; hình vẽ tường trát khung gỗ, thêm ống khói → không dùng, vẽ lại đợt 95"
+  "dot": 95,
+  "ta": "Xưởng trà cổ Cầu Đất: nhà xưởng dài hình chữ nhật, mái dốc thấp lợp tôn, tường bọc tôn sóng đứng sơn đỏ sẫm, một dãy cửa sổ ô vuông nhỏ, đồi chè bao quanh; KHÔNG ống khói, KHÔNG tường vàng, KHÔNG khung gỗ lộ ra ngoài"
  },
  "moc26_thap_sao": {
   "tep": "moc_nay_5/moc26_thap_sao.webp",
@@ -1145,5 +1143,25 @@
   "tep": "nguoi_kho/kho_gio_soi.webp",
   "dot": 94,
   "ta": "giỏ tre đựng các cuộn sợi nhuộm xanh chàm, đỏ, vàng, không có người"
+ },
+ "bt26_hoa": {
+  "tep": "ve_bu/bt26_hoa.webp",
+  "dot": 95,
+  "ta": "bó hoa Đà Lạt gồm hồng, cẩm tú cầu xanh tím và cúc"
+ },
+ "bt26_khach_san": {
+  "tep": "ve_bu/bt26_khach_san.webp",
+  "dot": 95,
+  "ta": "chiếc giường gỗ có gối trắng, chăn dày, đèn ngủ nhỏ bên cạnh"
+ },
+ "bt26_bar": {
+  "tep": "ve_bu/bt26_bar.webp",
+  "dot": 95,
+  "ta": "hai ly nước pha có lát cam và lá bạc hà"
+ },
+ "bt26_cho": {
+  "tep": "ve_bu/bt26_cho.webp",
+  "dot": 95,
+  "ta": "sạp chợ nhỏ có mái che vải sọc, rổ rau, rổ trái cây"
  }
 }

@@ -1302,7 +1302,7 @@
   function hinhMoc63(h) { return /_1963$/.test(h) ? 'ban_do_da_lat/1963/tranh_ai/icon_' + h + '.webp?v=74' : 'assets/vn/moc_' + h + '.webp'; }
   // Hình mốc vẽ theo ảnh thật thay hình cũ vẽ theo tưởng tượng (anh Kha 29/12): đợt 75–80 ở assets/vn/moc26_*, nơi nào sa bàn 1963 đã có hình đúng dáng thì dùng chung
   var MOC26 = { bao_tang_lam_dong: 'bao_tang', luu_tru_iv: 'biet_dien', chua_ve_chai: 'chua_linh_phuoc', thap_chuong_linh_phuoc: 'thap_chuong_linh_phuoc', truc_lam: 'truc_lam', hang_nga: 'hang_nga', thac_prenn: 'thac_prenn', datanla: 'datanla', cap_treo: 'cap_treo', ga_trai_mat: 'tau_trai_mat', pongour: 'pongour', thuy_dien_ankroet: 'dap_ankroet', doi_che: 'doi_che', ho_xuan_huong: 'ho_xuan_huong', san_golf: 'doi_cu', lang_hoa: 'nha_kinh', vien_hat_nhan: 'lo_phan_ung',
-    lang_biang: 'lang_biang', ho_tuyen_lam: 'ho_tuyen_lam', ho_suoi_vang: 'ho_suoi_vang', duong_ham_dat_set: 'dat_set', cong_vien_yersin: 'cong_vien_yersin', deo_prenn: 'deo_prenn', thap_con_ga: 'con_ga', quang_truong: 'quang_truong', vuon_hoa: 'vuon_hoa', nha_tho_cam_ly: 'nha_tho_cam_ly', xe_truot_datanla: 'xe_truot', rong_ve_chai: 'rong_ve_chai', nha_dat_set: 'nha_dat_set', duong_ham_hoa_xa: 'ham_hoa_xa', thap_sao: 'thap_sao', ho_da_thien: 'ho_da_thien' };
+    lang_biang: 'lang_biang', ho_tuyen_lam: 'ho_tuyen_lam', ho_suoi_vang: 'ho_suoi_vang', duong_ham_dat_set: 'dat_set', cong_vien_yersin: 'cong_vien_yersin', deo_prenn: 'deo_prenn', thap_con_ga: 'con_ga', quang_truong: 'quang_truong', vuon_hoa: 'vuon_hoa', nha_tho_cam_ly: 'nha_tho_cam_ly', xe_truot_datanla: 'xe_truot', rong_ve_chai: 'rong_ve_chai', nha_dat_set: 'nha_dat_set', duong_ham_hoa_xa: 'ham_hoa_xa', thap_sao: 'thap_sao', ho_da_thien: 'ho_da_thien', bao_tang_tra: 'xuong_tra', dai_hong_chung: 'dai_hong_chung' };
   var MOC26_63 = { cho_da_lat: 'cho_da_lat', ga_da_lat: 'ga_da_lat', nha_tho_con_ga: 'nha_tho_lon', domaine_de_marie: 'domaine_de_marie', dinh_1: 'dinh_1', dinh_2: 'dinh_2', dinh_3: 'dinh_3', chua_linh_son: 'chua_linh_son', chua_linh_quang: 'chua_linh_quang', chua_linh_phong: 'chua_linh_phong', thac_cam_ly: 'thac_cam_ly', ho_than_tho: 'ho_than_tho', thung_lung_tinh_yeu: 'thung_lung_tinh_yeu', khach_san_palace: 'khach_san_palace', khach_san_du_parc: 'khach_san_du_parc', rap_hoa_binh: 'rap_hoa_binh', lycee_yersin: 'lycee_yersin', dai_hoc_da_lat: 'dai_hoc_da_lat', vien_pasteur: 'vien_pasteur', couvent_des_oiseaux: 'couvent_des_oiseaux', lang_nguyen_huu_hao: 'lang_nguyen_huu_hao', thuy_ta: 'thuy_ta' };
   function hinhVn(k) {
     if (Object.prototype.hasOwnProperty.call(MOC26, k)) return 'assets/vn/moc26_' + MOC26[k] + '.webp';
@@ -1562,7 +1562,7 @@
     [/chè|trà/i, '🍵'], [/cà phê|cafe|café|coffee/i, '☕'], [/kem|chè|bánh ngọt|tiệm bánh|dâu/i, '🍨'],
     [/lẩu|nướng|nem|gà|bò|ốc|dê|cá|cơm|phở|bún|mì|hủ tiếu|bánh căn|bánh mì|bánh ướt|bánh bèo|bánh tráng|xíu mại|cháo|ăn/i, '🍲'],
     [/bar|bia|rượu|vang/i, '🍷'], [/áo len|đặc sản|thổ cẩm|nhà sách|thuốc|thuê xe/i, '🛍️'], [/golf|quảng trường|công viên|bảo tàng|cáp treo|tuabin|điện gió|khu du lịch|vui chơi|cắm trại|leo núi/i, '🎟️']];
-  // Hình Spark đợt 45 cho món, đặc sản, nghề (assets/bt/): khớp từ khoá cụ thể trước, không khớp thì dùng biểu tượng cũ
+  // Hình Spark đợt 92–95 (bt26_*) cho món, đặc sản, nghề (assets/bt/): khớp từ khoá cụ thể trước, không khớp thì dùng biểu tượng cũ
   var BT_HINH = [[/bánh căn/i, 'banh_can'], [/bánh mì|xíu mại/i, 'banh_mi_xiu_mai'], [/bánh tráng/i, 'banh_trang_nuong'],
     [/lẩu gà|lá é/i, 'lau_ga_la_e'], [/lẩu/i, 'lau_bo'], [/nem/i, 'nem_nuong'], [/gà nướng|cơm lam/i, 'ga_nuong_com_lam'],
     [/ốc/i, 'oc_nhoi'], [/kem/i, 'kem_bo'], [/sữa đậu nành|bánh bò/i, 'sua_dau_nanh'], [/trà|đồi chè|chè cầu đất/i, 'tra'], [/chè/i, 'che'],
@@ -1595,10 +1595,8 @@
     // quán lâu đời: dùng hình món (đợt 45)
     return '<span class="moc-hinh bt">' + hinhMon(d.ten + ' ' + d.loai) + '</span>';
   }
-  // 20 hình món vẽ lại (đợt 92–93, bt26_*); 4 nhóm này chưa có bản mới nên còn dùng hình đợt 45
-  var BT_CU = { hoa: 1, khach_san: 1, bar: 1, cho: 1 };
   function hinhMon(t) {
-    for (var i = 0; i < BT_HINH.length; i++) if (BT_HINH[i][0].test(t)) return '<img class="bt-hinh" src="assets/bt/' + (BT_CU[BT_HINH[i][1]] ? 'bt_' : 'bt26_') + BT_HINH[i][1] + '.webp" alt="">';
+    for (var i = 0; i < BT_HINH.length; i++) if (BT_HINH[i][0].test(t)) return '<img class="bt-hinh" src="assets/bt/bt26_' + BT_HINH[i][1] + '.webp" alt="">';
     return bieuTuong(t);
   }
   function bieuTuong(t) { for (var i = 0; i < BT.length; i++) if (BT[i][0].test(t)) return BT[i][1]; return '•'; }

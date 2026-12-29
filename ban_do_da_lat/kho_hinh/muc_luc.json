@@ -430,15 +430,13 @@
  },
  "ng_co_det": {
   "tep": "nguoi_1960/ng_co_det.webp",
-  "dot": 81,
-  "ta": "người phụ nữ K'Ho ngồi dệt thổ cẩm, váy áo thổ cẩm sẫm màu",
-  "luu_y": "Khung dệt có chân gỗ, không giống khung K'Ho thật (dệt căng lưng) → đừng dùng khi kể về nghề dệt; vẽ lại đợt 84"
+  "dot": 84,
+  "ta": "người phụ nữ K'Ho ngồi bệt trên chiếu dệt thổ cẩm, váy áo thổ cẩm sẫm màu; khung dệt KHÔNG có chân gỗ, KHÔNG có giá đỡ: tấm vải căng giữa đai lưng của người dệt và một thanh gỗ tròn do hai bàn chân duỗi thẳng đạp giữ, giữa vải gài nhiều que gỗ mảnh và một thanh gỗ dẹt đầu nhọn — mẫu bộ que và tấm vải: https://dalat.yenleather.com/ban_do_da_lat/chuyen_xua/anh/photo_lb1_bnor_c_det_tho_cam_2014_commons_daderot.webp"
  },
  "ng_phu_xep_rau": {
   "tep": "nguoi_1960/ng_phu_xep_rau.webp",
-  "dot": 81,
-  "ta": "hai người khuân sọt rau",
-  "luu_y": "Chỉ vẽ một người (tả là hai) → vẽ lại đợt 84"
+  "dot": 84,
+  "ta": "ĐÚNG HAI người đàn ông thập niên 1960 cùng khiêng một sọt tre lớn đầy bắp cải và cà rốt, mỗi người một bên sọt, thấy đủ người từ đầu tới chân"
  },
  "goc_biet_thu_phap": {
   "tep": "nha_goc_nho/goc_biet_thu_phap.webp",
@@ -502,9 +500,8 @@
  },
  "tt_suong_som": {
   "tep": "mua_thoi_tiet/tt_suong_som.webp",
-  "dot": 83,
-  "ta": "dải sương sớm vắt qua ba ngọn thông",
-  "luu_y": "Thông dáng cây Noel, không phải thông ba lá → vẽ lại đợt 84"
+  "dot": 84,
+  "ta": "dải sương sớm vắt ngang ba cây thông ba lá Đà Lạt: thân cao trơ trụi màu nâu, tán lá chỉ ở ngọn xoè như mây; KHÔNG phải cây thông Noel tán nhọn"
  },
  "tt_san_may": {
   "tep": "mua_thoi_tiet/tt_san_may.webp",
@@ -543,9 +540,8 @@
  },
  "mua_thu": {
   "tep": "mua_thoi_tiet/mua_thu.webp",
-  "dot": 83,
-  "ta": "bông dã quỳ vàng",
-  "luu_y": "Giống hoa hướng dương hơn dã quỳ → vẽ lại đợt 84"
+  "dot": 84,
+  "ta": "cành dã quỳ (Tithonia diversifolia) có 3 bông: cánh vàng thon thưa khoảng 13 cánh, nhuỵ giữa NHỎ màu vàng cam, lá xẻ thuỳ 3–5; KHÔNG phải hoa hướng dương, không nhuỵ nâu to"
  },
  "mua_dong": {
   "tep": "mua_thoi_tiet/mua_dong.webp",
@@ -561,5 +557,331 @@
   "tep": "mua_thoi_tiet/mua_giang_sinh.webp",
   "dot": 83,
   "ta": "cây thông nhỏ treo đèn, quà gói giấy nâu"
+ },
+ "giay_tay_nam": {
+  "tep": "giay_dep/giay_tay_nam.webp",
+  "dot": 85,
+  "ta": "đôi giày tây nam da nâu buộc dây",
+  "luu_y": "Hình minh hoạ, không dùng thay ảnh sản phẩm thật đang bán"
+ },
+ "giay_luoi_nam": {
+  "tep": "giay_dep/giay_luoi_nam.webp",
+  "dot": 85,
+  "ta": "đôi giày lười nam da đen",
+  "luu_y": "Hình minh hoạ, không dùng thay ảnh sản phẩm thật đang bán"
+ },
+ "giay_bup_be": {
+  "tep": "giay_dep/giay_bup_be.webp",
+  "dot": 85,
+  "ta": "đôi giày búp bê nữ mũi tròn",
+  "luu_y": "Hình minh hoạ, không dùng thay ảnh sản phẩm thật đang bán"
+ },
+ "giay_cao_got": {
+  "tep": "giay_dep/giay_cao_got.webp",
+  "dot": 85,
+  "ta": "đôi giày cao gót nữ gót vuông thấp",
+  "luu_y": "Hình minh hoạ, không dùng thay ảnh sản phẩm thật đang bán"
+ },
+ "boot_co_ngan": {
+  "tep": "giay_dep/boot_co_ngan.webp",
+  "dot": 85,
+  "ta": "đôi boot da cổ ngắn",
+  "luu_y": "Hình minh hoạ, không dùng thay ảnh sản phẩm thật đang bán"
+ },
+ "giay_the_thao": {
+  "tep": "giay_dep/giay_the_thao.webp",
+  "dot": 85,
+  "ta": "đôi giày thể thao trắng đơn giản",
+  "luu_y": "Hình minh hoạ, không dùng thay ảnh sản phẩm thật đang bán"
+ },
+ "sandal_nu": {
+  "tep": "giay_dep/sandal_nu.webp",
+  "dot": 85,
+  "ta": "đôi sandal nữ quai mảnh",
+  "luu_y": "Hình minh hoạ, không dùng thay ảnh sản phẩm thật đang bán"
+ },
+ "dep_da_nam": {
+  "tep": "giay_dep/dep_da_nam.webp",
+  "dot": 85,
+  "ta": "đôi dép da nam quai ngang",
+  "luu_y": "Hình minh hoạ, không dùng thay ảnh sản phẩm thật đang bán"
+ },
+ "dep_di_trong_nha": {
+  "tep": "giay_dep/dep_di_trong_nha.webp",
+  "dot": 85,
+  "ta": "đôi dép bông đi trong nhà ấm áp",
+  "luu_y": "Hình minh hoạ, không dùng thay ảnh sản phẩm thật đang bán"
+ },
+ "ung_di_mua": {
+  "tep": "giay_dep/ung_di_mua.webp",
+  "dot": 85,
+  "ta": "đôi ủng đi mưa",
+  "luu_y": "Hình minh hoạ, không dùng thay ảnh sản phẩm thật đang bán"
+ },
+ "giay_tre_em": {
+  "tep": "giay_dep/giay_tre_em.webp",
+  "dot": 85,
+  "ta": "đôi giày trẻ em quai dán",
+  "luu_y": "Hình minh hoạ, không dùng thay ảnh sản phẩm thật đang bán"
+ },
+ "guoc_moc": {
+  "tep": "giay_dep/guoc_moc.webp",
+  "dot": 85,
+  "ta": "đôi guốc gỗ xưa",
+  "luu_y": "Hình minh hoạ, không dùng thay ảnh sản phẩm thật đang bán"
+ },
+ "da_vi_gap": {
+  "tep": "do_da_nghe/da_vi_gap.webp",
+  "dot": 86,
+  "ta": "ví da gập màu nâu bò",
+  "luu_y": "Hình minh hoạ, không dùng thay ảnh sản phẩm thật đang bán"
+ },
+ "da_vi_dai": {
+  "tep": "do_da_nghe/da_vi_dai.webp",
+  "dot": 86,
+  "ta": "ví da dài",
+  "luu_y": "Hình minh hoạ, không dùng thay ảnh sản phẩm thật đang bán"
+ },
+ "da_that_lung": {
+  "tep": "do_da_nghe/da_that_lung.webp",
+  "dot": 86,
+  "ta": "thắt lưng da cuộn tròn, khoá đồng",
+  "luu_y": "Hình minh hoạ, không dùng thay ảnh sản phẩm thật đang bán"
+ },
+ "da_tui_deo_cheo": {
+  "tep": "do_da_nghe/da_tui_deo_cheo.webp",
+  "dot": 86,
+  "ta": "túi da đeo chéo",
+  "luu_y": "Hình minh hoạ, không dùng thay ảnh sản phẩm thật đang bán"
+ },
+ "da_cap_tai_lieu": {
+  "tep": "do_da_nghe/da_cap_tai_lieu.webp",
+  "dot": 86,
+  "ta": "cặp da đựng tài liệu",
+  "luu_y": "Hình minh hoạ, không dùng thay ảnh sản phẩm thật đang bán"
+ },
+ "da_moc_khoa": {
+  "tep": "do_da_nghe/da_moc_khoa.webp",
+  "dot": 86,
+  "ta": "móc khoá da",
+  "luu_y": "Hình minh hoạ, không dùng thay ảnh sản phẩm thật đang bán"
+ },
+ "da_bia_so": {
+  "tep": "do_da_nghe/da_bia_so.webp",
+  "dot": 86,
+  "ta": "sổ tay bìa da có dây buộc",
+  "luu_y": "Hình minh hoạ, không dùng thay ảnh sản phẩm thật đang bán"
+ },
+ "nghe_kim_chi": {
+  "tep": "do_da_nghe/nghe_kim_chi.webp",
+  "dot": 86,
+  "ta": "hai cây kim khâu da và cuộn chỉ sáp",
+  "luu_y": "Hình minh hoạ, không dùng thay ảnh sản phẩm thật đang bán"
+ },
+ "nghe_dui_dao": {
+  "tep": "do_da_nghe/nghe_dui_dao.webp",
+  "dot": 86,
+  "ta": "bộ dùi, dao cắt da, búa nhỏ cán gỗ",
+  "luu_y": "Hình minh hoạ, không dùng thay ảnh sản phẩm thật đang bán"
+ },
+ "nghe_cuon_da": {
+  "tep": "do_da_nghe/nghe_cuon_da.webp",
+  "dot": 86,
+  "ta": "mấy cuộn da thuộc nhiều màu nâu",
+  "luu_y": "Hình minh hoạ, không dùng thay ảnh sản phẩm thật đang bán"
+ },
+ "nghe_kep_khau": {
+  "tep": "do_da_nghe/nghe_kep_khau.webp",
+  "dot": 86,
+  "ta": "cái kẹp gỗ giữ da để khâu tay, kẹp sẵn miếng da đang khâu dở",
+  "luu_y": "Hình minh hoạ, không dùng thay ảnh sản phẩm thật đang bán"
+ },
+ "nghe_khuon_giay": {
+  "tep": "do_da_nghe/nghe_khuon_giay.webp",
+  "dot": 86,
+  "ta": "đôi phom giày bằng gỗ",
+  "luu_y": "Hình minh hoạ, không dùng thay ảnh sản phẩm thật đang bán"
+ },
+ "nen_rung_thong_suong": {
+  "tep": "nen_doc/nen_rung_thong_suong.webp",
+  "dot": 87,
+  "ta": "rừng thông ba lá sáng sớm, sương mỏng, nắng xiên",
+  "luu_y": "Còn dấu ✦ mờ ở góc dưới phải, mép tranh loang màu nước → phóng to khoảng 10% khi dựng video"
+ },
+ "nen_ho_binh_minh": {
+  "tep": "nen_doc/nen_ho_binh_minh.webp",
+  "dot": 87,
+  "ta": "mặt hồ lặng lúc mặt trời mọc, đồi thông xa",
+  "luu_y": "Còn dấu ✦ mờ ở góc dưới phải, mép tranh loang màu nước → phóng to khoảng 10% khi dựng video"
+ },
+ "nen_san_may": {
+  "tep": "nen_doc/nen_san_may.webp",
+  "dot": 87,
+  "ta": "biển mây dưới đỉnh đồi, trời hồng cam",
+  "luu_y": "Còn dấu ✦ mờ ở góc dưới phải, mép tranh loang màu nước → phóng to khoảng 10% khi dựng video"
+ },
+ "nen_doc_pho_xua": {
+  "tep": "nen_doc/nen_doc_pho_xua.webp",
+  "dot": 87,
+  "ta": "con dốc phố xưa, nhà mái ngói hai bên, trời se lạnh",
+  "luu_y": "Còn dấu ✦ mờ ở góc dưới phải, mép tranh loang màu nước → phóng to khoảng 10% khi dựng video"
+ },
+ "nen_mai_anh_dao": {
+  "tep": "nen_doc/nen_mai_anh_dao.webp",
+  "dot": 87,
+  "ta": "đường vắng hai hàng mai anh đào nở",
+  "luu_y": "Còn dấu ✦ mờ ở góc dưới phải, mép tranh loang màu nước → phóng to khoảng 10% khi dựng video"
+ },
+ "nen_da_quy": {
+  "tep": "nen_doc/nen_da_quy.webp",
+  "dot": 87,
+  "ta": "triền đồi dã quỳ vàng",
+  "luu_y": "Còn dấu ✦ mờ ở góc dưới phải, mép tranh loang màu nước → phóng to khoảng 10% khi dựng video"
+ },
+ "nen_vuon_rau": {
+  "tep": "nen_doc/nen_vuon_rau.webp",
+  "dot": 87,
+  "ta": "vườn rau bậc thang trong nắng sớm",
+  "luu_y": "Còn dấu ✦ mờ ở góc dưới phải, mép tranh loang màu nước → phóng to khoảng 10% khi dựng video"
+ },
+ "nen_mua": {
+  "tep": "nen_doc/nen_mua.webp",
+  "dot": 87,
+  "ta": "cửa sổ gỗ nhìn ra đồi thông đang mưa, ly trà nóng trên bệ",
+  "luu_y": "Còn dấu ✦ mờ ở góc dưới phải, mép tranh loang màu nước → phóng to khoảng 10% khi dựng video"
+ },
+ "nen_dem_den": {
+  "tep": "nen_doc/nen_dem_den.webp",
+  "dot": 87,
+  "ta": "đêm Đà Lạt nhìn từ đồi, đèn nhà li ti trong thung lũng",
+  "luu_y": "Còn dấu ✦ mờ ở góc dưới phải, mép tranh loang màu nước → phóng to khoảng 10% khi dựng video"
+ },
+ "nen_ban_go": {
+  "tep": "nen_doc/nen_ban_go.webp",
+  "dot": 87,
+  "ta": "mặt bàn gỗ cũ nhìn từ trên xuống, vài lá thông khô ở góc",
+  "luu_y": "Còn dấu ✦ mờ ở góc dưới phải, mép tranh loang màu nước → phóng to khoảng 10% khi dựng video"
+ },
+ "tt_la_ban": {
+  "tep": "trang_tri_ban_do/tt_la_ban.webp",
+  "dot": 88,
+  "ta": "hoa la bàn tám cánh, không ghi chữ hướng"
+ },
+ "tt_cuon_giay": {
+  "tep": "trang_tri_ban_do/tt_cuon_giay.webp",
+  "dot": 88,
+  "ta": "cuộn giấy da mở ngang để trống"
+ },
+ "tt_bang_go": {
+  "tep": "trang_tri_ban_do/tt_bang_go.webp",
+  "dot": 88,
+  "ta": "bảng gỗ treo dây để trống",
+  "luu_y": "Còn dấu ✦ mờ dính ở góc dưới phải"
+ },
+ "tt_bang_chi_duong": {
+  "tep": "trang_tri_ban_do/tt_bang_chi_duong.webp",
+  "dot": 88,
+  "ta": "cột gỗ có ba mũi tên chỉ đường để trống"
+ },
+ "tt_ruy_bang": {
+  "tep": "trang_tri_ban_do/tt_ruy_bang.webp",
+  "dot": 88,
+  "ta": "dải ruy băng uốn lượn để trống"
+ },
+ "tt_khung_anh": {
+  "tep": "trang_tri_ban_do/tt_khung_anh.webp",
+  "dot": 88,
+  "ta": "khung ảnh gỗ cổ để trống bên trong",
+  "luu_y": "Còn dấu ✦ mờ dính ở góc dưới phải"
+ },
+ "tt_album": {
+  "tep": "trang_tri_ban_do/tt_album.webp",
+  "dot": 88,
+  "ta": "quyển album ảnh cũ mở ra, trang để trống"
+ },
+ "tt_tem_thu": {
+  "tep": "trang_tri_ban_do/tt_tem_thu.webp",
+  "dot": 88,
+  "ta": "con tem viền răng cưa để trống"
+ },
+ "tt_phong_bi": {
+  "tep": "trang_tri_ban_do/tt_phong_bi.webp",
+  "dot": 88,
+  "ta": "phong bì thư cũ sọc viền xanh đỏ để trống"
+ },
+ "tt_kinh_lup": {
+  "tep": "trang_tri_ban_do/tt_kinh_lup.webp",
+  "dot": 88,
+  "ta": "kính lúp cán gỗ"
+ },
+ "tt_ghim_da": {
+  "tep": "trang_tri_ban_do/tt_ghim_da.webp",
+  "dot": 88,
+  "ta": "ghim bản đồ đầu tròn bằng da đỏ"
+ },
+ "tt_goc_hoa": {
+  "tep": "trang_tri_ban_do/tt_goc_hoa.webp",
+  "dot": 88,
+  "ta": "nhánh thông và hoa dại uốn vuông góc để trang trí một góc trang"
+ },
+ "hoa_lay_on": {
+  "tep": "hoa_thu_2/hoa_lay_on.webp",
+  "dot": 89,
+  "ta": "bó hoa lay ơn nhiều màu"
+ },
+ "hoa_cuc": {
+  "tep": "hoa_thu_2/hoa_cuc.webp",
+  "dot": 89,
+  "ta": "bó cúc nhiều màu"
+ },
+ "hoa_cat_tuong": {
+  "tep": "hoa_thu_2/hoa_cat_tuong.webp",
+  "dot": 89,
+  "ta": "cành cát tường tím nhạt"
+ },
+ "hoa_bat_tu": {
+  "tep": "hoa_thu_2/hoa_bat_tu.webp",
+  "dot": 89,
+  "ta": "bó hoa bất tử khô nhiều màu"
+ },
+ "hoa_lan_dia": {
+  "tep": "hoa_thu_2/hoa_lan_dia.webp",
+  "dot": 89,
+  "ta": "chậu địa lan nở nhiều cành"
+ },
+ "hoa_xac_phao": {
+  "tep": "hoa_thu_2/hoa_xac_phao.webp",
+  "dot": 89,
+  "ta": "bụi xác pháo đỏ"
+ },
+ "qua_thong": {
+  "tep": "hoa_thu_2/qua_thong.webp",
+  "dot": 89,
+  "ta": "hai trái thông khô và nhánh lá kim"
+ },
+ "qua_man": {
+  "tep": "hoa_thu_2/qua_man.webp",
+  "dot": 89,
+  "ta": "chùm mận Đà Lạt đỏ tím"
+ },
+ "cu_ca_rot": {
+  "tep": "hoa_thu_2/cu_ca_rot.webp",
+  "dot": 89,
+  "ta": "bó cà rốt còn lá"
+ },
+ "vat_ngua": {
+  "tep": "hoa_thu_2/vat_ngua.webp",
+  "dot": 89,
+  "ta": "con ngựa nâu có yên đứng yên"
+ },
+ "vat_soc": {
+  "tep": "hoa_thu_2/vat_soc.webp",
+  "dot": 89,
+  "ta": "con sóc nhỏ trên cành thông"
+ },
+ "vat_chim_se": {
+  "tep": "hoa_thu_2/vat_chim_se.webp",
+  "dot": 89,
+  "ta": "hai con chim nhỏ đậu trên cành mai anh đào"
  }
 }

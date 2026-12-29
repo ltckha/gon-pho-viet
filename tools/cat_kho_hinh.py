@@ -32,8 +32,9 @@ if __name__ == '__main__':
         for ten, ta in re.findall(r'^\d+\. (\w+): (.+)$', open(md, encoding='utf-8').read(), re.M):
             f = glob.glob(os.path.join(sys.argv[1], 'd' + n, '**', ten + '.*'), recursive=True)
             if not f: print('THIẾU', n, ten); continue
-            ta, _, mau = ta.partition(' — mẫu: '); rel = '%s/%s.webp' % (nhom, ten)
-            ml[ten] = {'tep': rel, 'dot': int(n), 'ta': ta, **({'mau': mau.split(' và ')} if mau else {}), **{k: v for k, v in ml.get(ten, {}).items() if k == 'luu_y'}}
+            ta, _, mau = ta.partition(' — mẫu: '); cu = ml.get(ten, {})
+            rel = cu.get('tep') or '%s/%s.webp' % (nhom, ten)   # hình vẽ lại: cất đè vào nhóm cũ
+            ml[ten] = {'tep': rel, 'dot': int(n), 'ta': ta, **({'mau': mau.split(' và ')} if mau else {}), **({'luu_y': cu['luu_y']} if 'luu_y' in cu and cu.get('dot') == int(n) else {})}   # vẽ lại ở đợt khác thì bỏ lưu ý cũ
             viec.append((f[0], os.path.join(KHO, rel)))
     with ProcessPoolExecutor(4) as e: r = list(e.map(mot, viec))
     json.dump(ml, open(P, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

@@ -1104,5 +1104,46 @@
   "tep": "mon_nay_2/bt26_xe_dap_doi.webp",
   "dot": 93,
   "ta": "chiếc xe đạp đôi"
+ },
+ "kho_anh_dung": {
+  "tep": "nguoi_kho/kho_anh_dung.webp",
+  "dot": 94,
+  "ta": "anh đứng, hai tay thả tự nhiên",
+  "luu_y": "Màu sọc chưa có nguồn; là trang phục truyền thống, đừng kể như đồ mặc hằng ngày năm 1963"
+ },
+ "kho_anh_buoc": {
+  "tep": "nguoi_kho/kho_anh_buoc.webp",
+  "dot": 94,
+  "ta": "anh đang bước",
+  "luu_y": "Màu sọc chưa có nguồn; là trang phục truyền thống, đừng kể như đồ mặc hằng ngày năm 1963"
+ },
+ "kho_anh_day": {
+  "tep": "nguoi_kho/kho_anh_day.webp",
+  "dot": 94,
+  "ta": "anh chồm tới, hai tay đưa thẳng ra trước để đẩy, KHÔNG vẽ vật bị đẩy",
+  "luu_y": "Màu sọc chưa có nguồn; là trang phục truyền thống, đừng kể như đồ mặc hằng ngày năm 1963"
+ },
+ "kho_chi_dung": {
+  "tep": "nguoi_kho/kho_chi_dung.webp",
+  "dot": 94,
+  "ta": "chị đứng, hai tay thả tự nhiên",
+  "luu_y": "Áo có đường xẻ nhỏ bên hông, tư liệu (Võ Tấn Tú 2017) ghi không xẻ tà; màu sọc chưa có nguồn; là trang phục truyền thống, đừng kể như đồ mặc hằng ngày năm 1963"
+ },
+ "kho_chi_buoc": {
+  "tep": "nguoi_kho/kho_chi_buoc.webp",
+  "dot": 94,
+  "ta": "chị đang bước",
+  "luu_y": "Áo có đường xẻ nhỏ bên hông, tư liệu (Võ Tấn Tú 2017) ghi không xẻ tà; màu sọc chưa có nguồn; là trang phục truyền thống, đừng kể như đồ mặc hằng ngày năm 1963"
+ },
+ "kho_chi_day": {
+  "tep": "nguoi_kho/kho_chi_day.webp",
+  "dot": 94,
+  "ta": "chị chồm tới, hai tay đưa thẳng ra trước để đẩy, KHÔNG vẽ vật bị đẩy",
+  "luu_y": "Áo có đường xẻ nhỏ bên hông, tư liệu (Võ Tấn Tú 2017) ghi không xẻ tà; màu sọc chưa có nguồn; là trang phục truyền thống, đừng kể như đồ mặc hằng ngày năm 1963"
+ },
+ "kho_gio_soi": {
+  "tep": "nguoi_kho/kho_gio_soi.webp",
+  "dot": 94,
+  "ta": "giỏ tre đựng các cuộn sợi nhuộm xanh chàm, đỏ, vàng, không có người"
  }
 }

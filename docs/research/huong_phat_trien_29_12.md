@@ -1,6 +1,6 @@
 # Hướng phát triển bản đồ Đà Lạt (29/12/2026)
 
-Anh Kha: "nghiên cứu phát triển thêm cho bản đồ". Đây là đề xuất, CHƯA làm, chờ anh nói "làm".
+Anh Kha 30/12 "làm hết đi" → cả 3 mục đã làm (xem mục "Trang riêng từng nơi" trong CLAUDE.md).
 
 ## Đo được trên trang thật và trong kho
 - `index.html` và trang sa bàn không có thẻ hình xem trước (og:) → dán link lên Zalo / Facebook không khai báo hình; tiêu đề, mô tả còn nói "Bản đồ phố Việt Nam".

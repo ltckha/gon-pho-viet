@@ -1347,6 +1347,16 @@
       });
     });
   }
+  // "Xưa và nay": kéo vạch để so hai ảnh cùng một nơi (chuyen_xua/xua_nay.json, tools/xua_nay.py). Hai ảnh không chụp cùng chỗ đứng.
+  function xnHtml(x) {
+    if (!x) return '';
+    function nguon(a) { return esc([a.nam, a.tac_gia, a.giay_phep].filter(Boolean).join(' · ')) + ' · <a href="' + esc(a.trang) + '" target="_blank" rel="noopener">Nguồn</a>'; }
+    return '<figure class="xn"><h3>↔️ Xưa và nay · kéo để so</h3><div class="xn-khung"><img loading="lazy" src="' + esc(x.nay.tep) + '" alt="' + esc(x.ten + ', ' + x.nay.nam) + '"><img class="xn-xua" loading="lazy" src="' + esc(x.xua.tep) + '" alt="' + esc(x.ten + ', ' + x.xua.nam) + '">' +
+      '<span class="xn-nam trai">' + esc(x.xua.nam) + '</span><span class="xn-nam phai">' + esc(x.nay.nam) + '</span><input type="range" min="0" max="100" value="50" aria-label="Kéo để so ảnh xưa và nay"></div>' +
+      '<figcaption>' + esc(x.cau) + '<br><span>Hai ảnh không chụp cùng một chỗ đứng, đã cắt khung. ' + nguon(x.xua) + ' — ' + nguon(x.nay) + '</span>' +
+      (CONG_KHAI ? '<br><a href="xua-nay/">Xem đủ các cặp ảnh xưa và nay →</a>' : '') + '</figcaption></figure>';
+  }
+  document.addEventListener('input', function (e) { if (e.target.matches('.xn input')) e.target.parentNode.style.setProperty('--v', e.target.value + '%'); });
   var P_MUC = null, P_NOI = {};
   function nho(u) { return String(u || '').replace('chuyen_xua/anh/', 'chuyen_xua/anh_nho/'); }   // bản ảnh nhỏ ~55 KB cho khung ảnh (tools/anh_nho.py); xem to dùng ảnh gốc
   function napKeId(id, cho) { napKe(null, cho, id); }
@@ -1363,7 +1373,7 @@
         return '<figure><img class="ku-xem" loading="lazy" src="' + esc(nho(a.tep)) + '" data-to="' + esc(a.tep) + '" alt="' + esc(a.thay_gi) + '"><figcaption>' + (a.khong_ro_cho ? 'Phố Đà Lạt xưa, không rõ chỗ. ' : '') + esc(a.thay_gi) +
           '<br><span>' + esc([a.nam, a.tac_gia, a.giay_phep].filter(Boolean).join(' · ')) + ' · <a href="' + esc(a.trang) + '" target="_blank" rel="noopener">Nguồn</a></span></figcaption></figure>';
       }).join('') + '</div>' : '';
-      cho.innerHTML = '<section class="phan ky-uc">' + anh + keHtml(n.chuyen_ke) + (n.chuyen_them || []).map(keHtml).join('') + '</section>';
+      cho.innerHTML = '<section class="phan ky-uc">' + xnHtml(n.xua_nay) + anh + keHtml(n.chuyen_ke) + (n.chuyen_them || []).map(keHtml).join('') + '</section>';
       ganXemTo(cho);
     });
   }
@@ -1634,7 +1644,7 @@
       '<span>🚶 ' + (kc <= 100 ? 'sát Chợ Đà Lạt' : (kc >= 2000 ? fmt(kc / 100) / 10 + ' km' : fmt(kc) + ' m') + ' tới Chợ Đà Lạt') + '</span>' +
       gan.map(function (m) { return '<span>' + bieuTuong(m.ten) + ' ' + esc(m.ten) + '</span>'; }).join('') +
       '</div>' +
-      '<button class="go" type="button" id="seeMap">Xem trên bản đồ thật</button></section>';
+      '<button class="go" type="button" id="seeMap">Xem trên bản đồ thật</button> <button class="go" type="button" id="guiNoi">🔗 Gửi link nơi này</button></section>';
     h += '<div class="ke-pho"></div>';
     if (ph.chuyen) h += chuyenHtml(ph.chuyen);
     h += '<section class="phan nay"><h3>🧺 Nay có gì</h3>';
@@ -1662,6 +1672,12 @@
     srcSheet.hidden = true;
     sheet.hidden = false;
     document.getElementById('seeMap').addEventListener('click', function () { closeSheet(); zoomTo(phoBox); });
+    document.getElementById('guiNoi').addEventListener('click', function () {   // link riêng /noi/<slug>/ có hình xem trước (bản công khai, tools/trang_noi.py)
+      var nut = this, u = CONG_KHAI ? location.origin + '/noi/' + ph.slug + '/' : location.href;
+      if (navigator.share) navigator.share({ title: ten + ' — Đà Lạt xưa và nay', url: u }).catch(function () {});
+      else if (navigator.clipboard) navigator.clipboard.writeText(u).then(function () { nut.textContent = 'Đã chép link'; }, function () { nut.textContent = u; });
+      else nut.textContent = u;
+    });
     Array.prototype.forEach.call(sheetBody.querySelectorAll('.bd-list [data-q]'), function (b2) {
       b2.addEventListener('click', function () { showQuan(ph, ph.dia_diem[Number(b2.getAttribute('data-q'))]); });
     });
@@ -1867,6 +1883,76 @@
     document.getElementById('quanGo').addEventListener('click', function () { goPlace(d, ph); });
   }
 
+  /* ---------- quanh tôi (anh Kha 30/12): nơi có chuyện gần chỗ đứng nhất. Vị trí chỉ tính trong máy người xem, không gửi, không lưu ---------- */
+  var CHO_DL = { lon: 108.43721, lat: 11.94342 };
+  function cachM(a, b) { return Math.hypot((a.lon - b.lon) * 108900, (a.lat - b.lat) * 110540); }
+  function chuCach(m) { return m < 75 ? 'ngay đây' : m < 1000 ? '~' + Math.round(m / 50) * 50 + ' m' : '~' + fmt(m / 1000, m < 10000 ? 1 : 0) + ' km'; }
+  // con đường: tính tới đoạn gần nhất chứ không tới cái ghim giữa đường
+  function cachPho(ph, o) {
+    var d = cachM(ph, o);
+    if (ph.loai_noi !== 'diem') roadsOf(ph).forEach(function (r) {
+      for (var i = 0; i < r.pts.length - 1; i++) {
+        var ax = (r.pts[i][0] - o.lon) * 108900, ay = (r.pts[i][1] - o.lat) * 110540, bx = (r.pts[i + 1][0] - o.lon) * 108900, by = (r.pts[i + 1][1] - o.lat) * 110540;
+        var dx = bx - ax, dy = by - ay, l2 = dx * dx + dy * dy, k = l2 ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / l2)) : 0;
+        d = Math.min(d, Math.hypot(ax + k * dx, ay + k * dy));
+      }
+    });
+    return d;
+  }
+  function veQuanh(o, loi) {
+    (P_DIEM || Promise.resolve({ diem: [] })).then(function (D) {
+      if (layerIdMoi !== 'da-lat') return;
+      var ds = ((cache.pho && cache.pho.pho) || []).map(function (ph) { return { ten: ph.ten_hien || ph.ten_pho, d: cachPho(ph, o), pho: ph.slug, anh: ph.anh }; });
+      D.diem.forEach(function (p, i) { if (p.t === 'ke' || p.t === 'tq') ds.push({ ten: p.ten, d: cachM(p, o), dn: i, hinh: DIEM_HINH[p.t] }); });
+      ds.sort(function (a, b) { return a.d - b.d; });
+      // cùng một nơi có hai dòng (điểm tham quan + chuyện, 'Bảo tàng Lâm Đồng (…)'): giữ dòng gần hơn
+      var gocTen = function (x) { return boDau(x.ten.replace(/\s*\(.*$/, '')); };
+      ds = ds.filter(function (x, i) { return !ds.some(function (y, j) { return j < i && gocTen(y) === gocTen(x) && x.d - y.d < 600; }); });
+      sheetBody.innerHTML = '<h2>📍 ' + (o.that ? 'Quanh chỗ mình đứng' : 'Quanh Chợ Đà Lạt') + '</h2>' + (loi ? '<p class="note">' + esc(loi) + '</p>' : '') +
+        '<ul class="quanh-ds">' + ds.slice(0, 12).map(function (x) {
+          return '<li><button type="button" ' + (x.pho ? 'data-pho="' + esc(x.pho) + '"' : 'data-dn="' + x.dn + '"') + '>' + (x.anh ? '<img src="' + esc(x.anh) + '" alt="">' : '<span class="q-anh">' + x.hinh + '</span>') + '<b>' + esc(x.ten) + '</b><i>' + chuCach(x.d) + '</i></button></li>';
+        }).join('') + '</ul>' + (CONG_KHAI ? '<p><a href="xua-nay/">↔️ Ảnh Đà Lạt xưa và nay</a></p>' : '') +
+        '<p class="note">Đo theo đường chim bay, vị trí vài nơi là ước chừng. Chỗ đứng chỉ tính trong máy này, không gửi đi đâu.</p>';
+      sheet.classList.add('full'); sheet.scrollTop = 0; srcSheet.hidden = true; sheet.hidden = false;
+      Array.prototype.forEach.call(sheetBody.querySelectorAll('.quanh-ds button'), function (b) {
+        b.addEventListener('click', function () {
+          var s = b.getAttribute('data-pho');
+          if (s) { location.hash = 'pho-' + s; return; }
+          sheet.classList.remove('full'); moDiemNay(Number(b.getAttribute('data-dn'))); sheet.scrollTop = 0;
+          var lui = document.createElement('button'); lui.type = 'button'; lui.className = 'mini'; lui.textContent = '‹ Quanh đây';
+          lui.addEventListener('click', function () { veQuanh(o, loi); }); sheetBody.insertBefore(lui, sheetBody.firstChild);
+        });
+      });
+    });
+  }
+  function danhDauToi(o) {
+    var cu = document.getElementById('toiO'); if (cu) { pins = pins.filter(function (p) { return p.parentNode !== cu; }); cu.remove(); }
+    var x = px(o.lon), y = py(o.lat), g = el('g', { id: 'toiO', transform: 'translate(' + x.toFixed(4) + ' ' + y.toFixed(4) + ')' }), trong = el('g', {});
+    g.appendChild(el('circle', { r: (Math.min(o.sai || 0, 1500) / 110540 * K).toFixed(4), 'class': 'toi-vong' }));
+    trong.appendChild(el('circle', { r: 8, 'class': 'toi-cham' }));
+    trong._x = x; trong._y = y; trong._n = 0; trong._fixed = true;
+    g.appendChild(trong); pinsRoot.appendChild(g); pins.push(trong);
+    var m = 0.006 * K; zoomTo({ minX: x - m, maxX: x + m, minY: y - m, maxY: y + m });
+  }
+  function quanhToi() {
+    var nut = document.getElementById('quanhBtn'), chu = nut.textContent;
+    function thoi() { nut.disabled = false; nut.textContent = chu; }
+    if (!navigator.geolocation) { veQuanh(CHO_DL, 'Máy này không cho biết vị trí, nên xem tạm quanh Chợ Đà Lạt.'); return; }
+    nut.disabled = true; nut.textContent = '📍 Đang tìm…';
+    navigator.geolocation.getCurrentPosition(function (v) {
+      thoi();
+      var o = { lon: v.coords.longitude, lat: v.coords.latitude, sai: v.coords.accuracy, that: true }, xa = cachM(o, CHO_DL);
+      if (xa > 30000) { veQuanh(CHO_DL, 'Mình đang cách Đà Lạt khoảng ' + fmt(Math.round(xa / 10000) * 10) + ' km, nên xem tạm quanh Chợ Đà Lạt.'); return; }
+      if (layerIdMoi !== 'da-lat') return;
+      danhDauToi(o);
+      veQuanh(o, o.sai > 500 ? 'Máy định vị đang lệch chừng ' + chuCach(o.sai).replace('~', '') + ', ra chỗ thoáng bấm lại sẽ đúng hơn.' : '');
+    }, function (e) {
+      thoi();
+      veQuanh(CHO_DL, e.code === 1 ? 'Trang chưa được phép xem vị trí, nên xem tạm quanh Chợ Đà Lạt. Muốn dùng thì cho phép "Vị trí" trong cài đặt trình duyệt rồi bấm lại (mở từ Zalo, Facebook thì chọn mở bằng trình duyệt).' : 'Chưa tìm được vị trí, nên xem tạm quanh Chợ Đà Lạt. Ra chỗ thoáng rồi bấm lại.');
+    }, { enableHighAccuracy: true, timeout: 12000, maximumAge: 60000 });
+  }
+  document.getElementById('quanhBtn').addEventListener('click', quanhToi);
+
   /* ---------- lịch trình đi bộ theo phố ---------- */
   var lich = null;
   function moLich() {
@@ -1952,6 +2038,7 @@
       return '<li>' + esc(n.ten) + (n.link ? '<br><a href="' + esc(n.link) + '" target="_blank" rel="noopener">' + esc(n.link) + '</a>' : '') + '</li>';
     }).join('');
     document.getElementById('lichBtn').hidden = layer.kind !== 'duong';
+    document.getElementById('quanhBtn').hidden = layerIdMoi !== 'da-lat';
     var sang = document.getElementById('sangBtn');
     sang.hidden = !layer.sang;
     if (layer.sang) { sang.textContent = layer.sang[0]; sang.setAttribute('data-go', layer.sang[1]); }

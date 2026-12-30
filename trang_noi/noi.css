@@ -1,0 +1,20 @@
+/* Trang riêng của từng nơi (/noi/<slug>/) và trang /xua-nay/. Dùng chung màu, thẻ của style.css, chỉ đổi khung thành trang đọc cuộn được. */
+html, body { height: auto; }
+body { overflow: auto; background: var(--card); line-height: 1.55; }
+.bar { position: sticky; top: 0; }
+.bar a { color: var(--accent); text-decoration: none; }
+.bar .brand { white-space: nowrap; }
+.bai { max-width: 680px; margin: 0 auto; padding: 14px 16px 40px; }
+.bai .banner { width: 100%; height: auto; border-radius: 14px; display: block; }
+.bai h2 { font-size: 1.15rem; line-height: 1.3; margin: 18px 0 8px; }
+.bai h1 { font-size: 1.5rem; line-height: 1.25; margin: 16px 0 4px; }
+.bai img { max-width: 100%; height: auto; }
+.bai a { color: var(--accent); }
+.bai .nut-hang { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+.bai .nut-hang > * { box-sizing: border-box; min-height: 44px; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; flex: 1 1 150px; }
+.bai .nut-hang .chinh { background: var(--accent); color: #fffaf0; border-color: var(--accent); }
+.bai .ds-noi { list-style: none; margin: 12px 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.bai .ds-noi a { display: block; text-decoration: none; font-weight: 600; font-size: .9rem; line-height: 1.3; color: var(--ink); }
+.bai .ds-noi img { width: 100%; aspect-ratio: 2 / 1; object-fit: cover; border-radius: 10px; display: block; margin-bottom: 4px; }
+.bai .bd-list li { padding: 6px 0; display: flex; align-items: center; gap: 10px; }
+.bai .ku-xem { cursor: zoom-in; }

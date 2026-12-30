@@ -553,3 +553,31 @@ body.tang-duong .src-btn ~ .osm-credit, body.tang-duong .osm-credit { white-spac
 .bao-loi span { flex: 1; }
 .bao-loi button { flex: none; white-space: nowrap; font: inherit; min-height: 44px; padding: 0 14px; border: 0; border-radius: 10px; background: #fff8ec; color: #3b2a1e; font-weight: 700; cursor: pointer; }
 .bao-loi button.x { background: none; color: #fff8ec; font-size: 1.3rem; padding: 0 10px; min-width: 44px; }
+
+/* Xưa và nay: hai ảnh chồng nhau, kéo vạch để so (anh Kha 30/12). Vạch chạy theo --v do ô kéo (input range) đặt. */
+.xn { margin: 6px 0 14px; }
+.xn-khung { --v: 50%; position: relative; aspect-ratio: 4 / 3; border-radius: 12px; overflow: hidden; background: #e7dcc4; }
+.xn-khung img, #sheetBody .xn-khung img, .bai .xn-khung img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.xn-khung .xn-xua { clip-path: polygon(0 0, var(--v) 0, var(--v) 100%, 0 100%); }
+.xn-khung::after { content: '‹ ›'; position: absolute; top: 50%; left: var(--v); transform: translate(-50%, -50%); width: 40px; height: 40px; border-radius: 50%; background: var(--card); border: 2px solid var(--edge); display: grid; place-items: center; font-weight: 700; color: var(--accent); pointer-events: none; box-sizing: border-box; }
+.xn-khung::before { content: ''; position: absolute; z-index: 1; top: 0; bottom: 0; left: var(--v); width: 3px; margin-left: -1.5px; background: var(--card); pointer-events: none; }
+.xn-khung::after { z-index: 2; }
+.xn-khung input { position: absolute; z-index: 3; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; -webkit-appearance: none; appearance: none; }
+.xn-khung input::-webkit-slider-thumb { -webkit-appearance: none; width: 64px; height: 600px; }
+.xn-khung input::-moz-range-thumb { width: 64px; height: 600px; }
+.xn-khung:focus-within { outline: 3px solid var(--pick); outline-offset: 2px; }
+.xn-nam { position: absolute; z-index: 1; bottom: 8px; padding: 2px 9px; border-radius: 999px; background: rgba(43, 32, 22, .78); color: #fffaf0; font-size: .8rem; font-weight: 600; pointer-events: none; }
+.xn-nam.trai { left: 8px; } .xn-nam.phai { right: 8px; }
+.xn figcaption { font-size: .9rem; margin-top: 6px; }
+.xn figcaption span { font-size: .74rem; color: var(--muted); }
+.xn h3 { margin: 0 0 8px; font-size: 1.05rem; }
+
+/* Quanh tôi */
+.quanh-btn { position: fixed; left: max(12px, env(safe-area-inset-left, 0px)); bottom: calc(env(safe-area-inset-bottom, 0px) + 100px); z-index: 4; font: inherit; font-weight: 700; font-size: .95rem; padding: 10px 16px; border-radius: 999px; border: 2px solid var(--edge); background: var(--card); color: var(--accent); cursor: pointer; box-shadow: 0 2px 8px rgba(59, 42, 30, .2); }
+.quanh-ds { list-style: none; margin: 8px 0; padding: 0; display: grid; }
+.quanh-ds button { font: inherit; color: var(--ink); width: 100%; min-height: 52px; display: flex; align-items: center; gap: 12px; text-align: left; background: none; border: 0; border-bottom: 1px solid rgba(0, 0, 0, .08); padding: 6px 2px; cursor: pointer; }
+.quanh-ds .q-anh, #sheetBody .quanh-ds img { width: 64px; height: 44px; flex: none; border-radius: 8px; object-fit: cover; display: grid; place-items: center; background: #f3e7cb; font-size: 1.3rem; }
+.quanh-ds b { flex: 1; min-width: 0; font-weight: 600; line-height: 1.3; }
+.quanh-ds i { font-style: normal; color: var(--muted); font-size: .85rem; white-space: nowrap; }
+.toi-vong { fill: rgba(47, 107, 160, .16); stroke: rgba(47, 107, 160, .5); stroke-width: 1; vector-effect: non-scaling-stroke; pointer-events: none; }
+.toi-cham { fill: #2f6ba0; stroke: #fff; stroke-width: 3; pointer-events: none; }

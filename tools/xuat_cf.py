@@ -14,10 +14,13 @@ import os
 import shutil
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import trang_noi
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-TEP = ['style.css', 'data/lam-dong/phuong.json', 'data/viet-nam.json', 'data/lang-gieng.json']
-THU_MUC = ['assets/font', 'assets/vn', 'assets/bt', 'assets/dau_pho', 'ban_do_da_lat']
+TEP = ['style.css', 'trang_noi/noi.css', 'trang_noi/noi.js', 'data/lam-dong/phuong.json', 'data/viet-nam.json', 'data/lang-gieng.json']
+THU_MUC = ['assets/font', 'assets/vn', 'assets/bt', 'assets/dau_pho', 'assets/chia_se', 'ban_do_da_lat']
 BO = ('/nguon/', '/hien_nay/tranh_ai/', '/kho_hinh/')          # bảng chép tay; tranh bản đồ minh hoạ (đang tắt)
 
 
@@ -51,9 +54,21 @@ def main(out):
     n += 1
 
     html = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
-    html = html.replace('<title>Gọn Phố Việt</title>', '<title>Đà Lạt xưa và nay · Gọn Phố Việt</title>')
+    # tiêu đề, mô tả, hình xem trước khi dán link; chữ dự phòng cho máy tìm kiếm / máy tắt JavaScript
+    for cu, moi in (('<title>Gọn Phố Việt</title>', '<title>%s</title>' % trang_noi.TEN_CHU),
+                    ('<meta name="description" content="Bản đồ phố Việt Nam theo địa giới mới, ghi đúng tên đường thật.">', trang_noi.dau(trang_noi.TEN_CHU, trang_noi.TA_CHU, '/', 'trang_chu.jpg')),
+                    ('<ul id="srcList"></ul>', '<ul id="srcList"></ul>\n  <p><a href="/noi/">Danh sách các nơi</a> · <a href="/xua-nay/">Ảnh xưa và nay</a></p>')):
+        if html.count(cu) != 1: sys.exit('index.html đổi khác, không thay được: ' + cu)
+        html = html.replace(cu, moi)
     open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(html)
     n += 1
+
+    n += trang_noi.xuat(out)   # /noi/<slug>/, /noi/, /xua-nay/, sitemap, robots, 404
+    f3 = os.path.join(out, 'ban_do_da_lat/1963/3d/index.html')
+    ten3 = '<title>Sa bàn Đà Lạt 1963 · Đà Lạt xưa và nay</title>'
+    h3 = open(f3, encoding='utf-8').read()
+    if h3.count(ten3) != 1: sys.exit('Không thấy tiêu đề trang sa bàn')
+    open(f3, 'w', encoding='utf-8').write(h3.replace(ten3, ten3 + '\n' + trang_noi.dau('Sa bàn Đà Lạt 1963', 'Bay trên Đà Lạt năm 1963: đồi thông, hồ, chợ, nhà ga, bấm từng nơi nghe chuyện xưa.', '/ban_do_da_lat/1963/3d/', 'sa_ban.jpg')))
 
     # bộ nhớ đệm: ảnh giữ lâu, dữ liệu / code hỏi lại mỗi lần để bản mới hiện ngay
     open(os.path.join(out, '_headers'), 'w', encoding='utf-8').write(

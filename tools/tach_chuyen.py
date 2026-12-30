@@ -16,10 +16,12 @@ def tach():
     for f in glob.glob(os.path.join(ra, '*.json')):
         os.remove(f)
     muc, so, tong = {}, 0, 0
+    fx = os.path.join(GOC, 'xua_nay.json'); cap = json.load(open(fx, encoding='utf-8')) if os.path.exists(fx) else {}   # cặp ảnh xưa–nay (tools/xua_nay.py)
     for n in d['noi']:
         if not n.get('chuyen_ke'):
             continue
         x = {'id': n['id'], 'anh': n['anh'], 'chuyen_ke': n['chuyen_ke'], 'chuyen_them': n.get('chuyen_them') or []}
+        if n['id'] in cap: x['xua_nay'] = cap[n['id']]
         s = json.dumps(x, ensure_ascii=False, separators=(',', ':'))
         open(os.path.join(ra, n['id'] + '.json'), 'w', encoding='utf-8').write(s)
         if n.get('slug_pho'):

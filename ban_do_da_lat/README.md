@@ -103,6 +103,10 @@ Nguồn: phiên Nghiên cứu ngoài (Ecosystem-Hub `docs/research/2026-12-02_da
 - Công cụ dựng dữ liệu: `tools/dung_1963.py`, `gan_ten_1963.py`, `dia_hinh_1963.py`, `build_streets.py`, `ve_ban_do_dalat.py`.
 - Ghi chép chi tiết cách dựng bản 1963: `docs/research/ban_do_1963.md`.
 
+## chuyen_xua/xua_nay/ (cặp ảnh kéo để so)
+
+5 cặp ảnh cùng một nơi, cắt về khung 960 × 720 (`tools/xua_nay.py`, danh sách trong `xua_nay.json`). Hai ảnh KHÔNG chụp cùng một chỗ đứng. Tác giả, giấy phép, nguồn ghi trong tệp json; ảnh gốc ở `chuyen_xua/anh/`.
+
 ## kho_hinh/ (hình Spark lưu kho, cỡ gốc 1024, nền trong)
 
 Vẽ bằng AI (Spark), KHÔNG phải ảnh thật. `muc_luc.json`: tên hình → tệp, số đợt, tả, ảnh thật làm mẫu, `luu_y`. Đợt 75–95 (203 hình, 29/12/2026; đợt 90–95 thêm `moc_nay_4`, `moc_nay_5`, `mon_nay_1`, `mon_nay_2`, `nguoi_kho`, `ve_bu`): `moc_nay_1`, `_2`, `_3` (hình mốc hôm nay theo ảnh thật), `hoa_cay`, `do_vat_1960`, `mon_qua`, `nguoi_1960`, `nha_goc_nho`, `mua_thoi_tiet`, `giay_dep`, `do_da_nghe`, `nen_doc` (nền video 1080×1920), `trang_tri_ban_do`, `hoa_thu_2`. Hình có `luu_y` thì đọc trước khi dùng. Cất đợt mới: `python3 -I tools/lay_spark.py N <tạm>/dN` rồi `python3 tools/cat_kho_hinh.py <tạm> N` (tự gỡ dấu ✦; cần numpy, scipy, Pillow). Không đưa lên trang công khai (`BO` trong `xuat_cf.py`); dùng hình nào thì chép bản nhỏ sang chỗ dùng.

@@ -1,0 +1,92 @@
+{
+ "cho_da_lat": {
+  "ten": "Chợ cũ và rạp Hòa Bình",
+  "cau": "Ngôi chợ cũ về sau thành rạp Hòa Bình. Tháp vuông vẫn đứng đó.",
+  "xua": {
+   "tep": "ban_do_da_lat/chuyen_xua/xua_nay/cho_da_lat_xua.webp",
+   "nam": "1942",
+   "tac_gia": "Young",
+   "giay_phep": "Domaine public",
+   "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29774"
+  },
+  "nay": {
+   "tep": "ban_do_da_lat/chuyen_xua/xua_nay/cho_da_lat_nay.webp",
+   "nam": "2011",
+   "tac_gia": "Diane Selwyn",
+   "giay_phep": "Public domain",
+   "trang": "https://commons.wikimedia.org/wiki/File:Cinema_Da_Lat_01.JPG"
+  }
+ },
+ "khach_san_dalat_palace": {
+  "ten": "Khách sạn Dalat Palace",
+  "cau": "Mặt tiền xưa nhiều hoa văn. Đợt sửa năm 1943 trát phẳng, thành dáng bây giờ.",
+  "xua": {
+   "tep": "ban_do_da_lat/chuyen_xua/xua_nay/khach_san_dalat_palace_xua.webp",
+   "nam": "khoảng 1925",
+   "tac_gia": "Raymond Chagneau",
+   "giay_phep": "PD-Vietnam",
+   "trang": "https://commons.wikimedia.org/wiki/File:Langbian_Palace_1920s.jpg"
+  },
+  "nay": {
+   "tep": "ban_do_da_lat/chuyen_xua/xua_nay/khach_san_dalat_palace_nay.webp",
+   "nam": "2011",
+   "tac_gia": "Diane Selwyn",
+   "giay_phep": "Public domain",
+   "trang": "https://commons.wikimedia.org/wiki/File:Dalat_Palace_Hotel.jpg"
+  }
+ },
+ "toa_hanh_chanh_tuyen_duc": {
+  "ten": "Tòa nhà số 4 Trần Hưng Đạo",
+  "cau": "Biệt thự nghỉ mát của Thống đốc Nam Kỳ, sau thành trụ sở Ủy ban tỉnh.",
+  "xua": {
+   "tep": "ban_do_da_lat/chuyen_xua/xua_nay/toa_hanh_chanh_tuyen_duc_xua.webp",
+   "nam": "khoảng 1925",
+   "tac_gia": "Raymond Chagneau (nguồn nguyentl.free.fr, Commons)",
+   "giay_phep": "Public domain",
+   "trang": "https://commons.wikimedia.org/wiki/File:Cochinchina_Governor%27s_Palace_ca._1925.jpg"
+  },
+  "nay": {
+   "tep": "ban_do_da_lat/chuyen_xua/xua_nay/toa_hanh_chanh_tuyen_duc_nay.webp",
+   "nam": "2011",
+   "tac_gia": "Diane Selwyn (Commons, người chụp và người tải lên, ghi Own work)",
+   "giay_phep": "Phạm vi công cộng",
+   "trang": "https://commons.wikimedia.org/wiki/File:Uy_ban_nhan_dan_tinh_Lam_Dong_02.jpg"
+  }
+ },
+ "ho_xuan_huong": {
+  "ten": "Hồ Xuân Hương",
+  "cau": "Đồi quanh hồ từng trọc gần hết. Nay cây và nhà đã phủ quanh bờ.",
+  "xua": {
+   "tep": "ban_do_da_lat/chuyen_xua/xua_nay/ho_xuan_huong_xua.webp",
+   "nam": "khoảng 1925",
+   "tac_gia": "Raymond Chagneau",
+   "giay_phep": "PD",
+   "trang": "https://commons.wikimedia.org/wiki/File:Xuan_Huong_Lake_1920s.jpg"
+  },
+  "nay": {
+   "tep": "ban_do_da_lat/chuyen_xua/xua_nay/ho_xuan_huong_nay.webp",
+   "nam": "2009",
+   "tac_gia": "Caitlin Childs",
+   "giay_phep": "CC BY-SA 2.0",
+   "trang": "https://commons.wikimedia.org/wiki/File:The_Dalat_Lake_(3599592258).jpg"
+  }
+ },
+ "thac_cam_ly": {
+  "ten": "Thác Cam Ly",
+  "cau": "Trăm năm trước, thác nằm giữa rừng thông. Về sau quanh thác đã có đường đi, chòi nghỉ.",
+  "xua": {
+   "tep": "ban_do_da_lat/chuyen_xua/xua_nay/thac_cam_ly_xua.webp",
+   "nam": "1917–1919",
+   "tac_gia": "Không rõ (Hum@zur ghi \"Inconnu\"; mission photo-cinématographique du Gouvernement général de l'Indochine)",
+   "giay_phep": "Domaine public",
+   "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/6290"
+  },
+  "nay": {
+   "tep": "ban_do_da_lat/chuyen_xua/xua_nay/thac_cam_ly_nay.webp",
+   "nam": "2006",
+   "tac_gia": "Ian Armstrong from Travelling the world at moment, Australia",
+   "giay_phep": "CC BY-SA 2.0",
+   "trang": "https://commons.wikimedia.org/wiki/File:Th%C3%A1c_Cam_Ly.jpg"
+  }
+ }
+}

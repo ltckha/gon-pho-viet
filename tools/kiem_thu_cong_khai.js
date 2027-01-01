@@ -30,7 +30,7 @@ const ds = (D.pho || D.noi || Object.values(D).find((v) => Array.isArray(v) && v
     const t0 = await kh(); if (!t0 || t0 === goc) hong.push('nút + không phóng');
     await p.setViewportSize({ width: 390, height: 480 }); await p.waitForTimeout(500);
     if (t0 !== await kh()) hong.push('bàn phím bật lên làm bản đồ nhảy');
-    await p.setViewportSize({ width: 844, height: 390 }); await p.waitForTimeout(500);
+    await p.setViewportSize({ width: 844, height: 390 }); for (let i = 0; i < 30 && t0 === await kh(); i++) await p.waitForTimeout(100);   // thường 0,2 giây; máy thử nặng thì lâu hơn
     if (t0 === await kh()) hong.push('xoay ngang mà bản đồ không căn lại');
   };
   const san = (p) => p.waitForFunction(() => document.body.dataset.san === '1', null, { timeout: 60000 });

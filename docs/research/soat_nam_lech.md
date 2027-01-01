@@ -233,3 +233,9 @@ Biên bản đầy đủ: `docs/research/soat_nam_thang_10_12.md`. Các chỗ d�
 | Năm hoàng hậu Nam Phương đưa các con sang Pháp | Wikipedia Dinh III: "Từ năm 1949…"; Pháp Luật (tuoitre.vn/plo): "Vào năm 1949, bà cùng các con sang Pháp"; VietNamNet: "đưa các con sang Pháp định cư (1950-1953)" | **Chưa rõ** | `data/chuyen/trieu-viet-vuong.json`, places_1963 số 26, ký ức số 26 ghi cả hai |
 | Năm xây Viện Pasteur Đà Lạt | DAVAC, Wikipedia tiếng Việt: khởi công 1932, xong 6/1935; L'Avenir du Tonkin 21/9/1936 (ghi chú giám đốc Souchard): *"construit au cours des années 1933-1934, aménagé intérieurement en 1935"* | **Chưa rõ** (báo 1936 gần sự việc hơn nhưng DAVAC có thể tính cả san nền) | places_1963 số 87 ghi cả hai, khớp `data/chuyen/vien-pasteur.json` |
 | Domaine de Marie: nhà nguyện xong năm nào | Báo 24/8/1942: đặt viên đá đầu tiên nhà nguyện 23/8/1942; Wikipedia tiếng Anh: tu viện khánh thành 11/1942; vài trang du lịch, OSM: 1943; VnExpress "1940–1944" | **Chưa rõ** năm xong nhà nguyện | Câu ngắn tách "tu viện khánh thành 11/1942" khỏi nhà nguyện |
+
+## Soát thêm 01/01/2027 (đọc lại các số báo Indochine 1941–1944, Hum@zur)
+- **Dinh II:** báo nay ghi xây 1933–1937. Indochine số 155 (19/8/1943), tr. XXIV: "fin 1937" mới giao ba kiến trúc sư vẽ; tường là lớp trát giả đá, không phải ốp đá lửa. Đã ghi cả hai phía, mốc 1933 và 1937 để "chưa chắc".
+- **Nha Địa dư (14 Yersin):** báo nay ghi khởi công 1939, xong 1943. Indochine số 143 (27/5/1943): khởi công tháng 12/1942, Moncet vẽ; số 128 (11/2/1943): đang đào móng; số 205 (3/8/1944): mái vừa lợp, máy in đang lắp. Đã ghi cả hai phía.
+- **Đèo Prenn:** báo Sài Gòn 27/6/1942 ghi đường cũ 12 km, mới 8 km; Indochine số 156 (26/8/1943) ghi 14 km và 8,6 km, khởi công tháng 2/1943, dự tính xong cuối 1944. Chuyện trên web giữ lời báo Sài Gòn vì có ghi rõ là báo kể.
+- **Couvent des Oiseaux:** Indochine số 28 (13/3/1941) ghi trường "date de 1935"; nguồn khác: 1935 xây, 1936 khai giảng.

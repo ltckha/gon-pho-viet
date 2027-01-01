@@ -205,9 +205,10 @@
      "https://tienphong.vn/trung-tu-nang-cap-dinh-ii-da-lat-phuc-vu-du-lich-post1539298.tpo",
      "https://vi.wikipedia.org/wiki/Dinh_II",
      "https://news.tuoitre.vn/untold-stories-of-da-lat-p3-royal-partition-10344111.htm",
-     "https://mia.vn/cam-nang-du-lich/dinh-2-da-lat-dinh-toan-quyen-decoux-dinh-thu-xa-hoa-long-lay-giua-doi-thong-1309"
+     "https://mia.vn/cam-nang-du-lich/dinh-2-da-lat-dinh-toan-quyen-decoux-dinh-thu-xa-hoa-long-lay-giua-doi-thong-1309",
+     "https://humazur.univ-cotedazur.fr/s/humazur/item/30017"
     ],
-    "chua_chac": false
+    "chua_chac": true
    },
    {
     "nam": "1937",
@@ -216,9 +217,10 @@
      "https://tuoitre.vn/chuyen-da-lat-khong-phai-ai-cung-biet-ky-3-buc-binh-phong-trong-dinh-2-20171226112353537.htm",
      "https://vnexpress.net/trung-tu-dinh-thu-bao-dai-o-da-lat-phuc-vu-du-lich-4612753.html",
      "https://news.tuoitre.vn/untold-stories-of-da-lat-p3-royal-partition-10344111.htm",
-     "https://mia.vn/cam-nang-du-lich/dinh-2-da-lat-dinh-toan-quyen-decoux-dinh-thu-xa-hoa-long-lay-giua-doi-thong-1309"
+     "https://mia.vn/cam-nang-du-lich/dinh-2-da-lat-dinh-toan-quyen-decoux-dinh-thu-xa-hoa-long-lay-giua-doi-thong-1309",
+     "https://humazur.univ-cotedazur.fr/s/humazur/item/30017"
     ],
-    "chua_chac": false,
+    "chua_chac": true,
     "ghi_chu": "VnExpress viết 'xây năm 1937'."
    },
    {
@@ -372,9 +374,10 @@
     "su_kien": "Khởi công toà nhà.",
     "nguon": [
      "https://thanhtra.com.vn/an-ninh-trat-tu-D718A18CA/lam-dong-chay-no-lon-tai-xi-nghiep-ban-do-da-lat-481E5834.html",
-     "https://news.tuoitre.vn/news/society/20140610/french-style-historical-edifice-in-vietnam-resort-city-destroyed-in-fire/3268.html"
+     "https://news.tuoitre.vn/news/society/20140610/french-style-historical-edifice-in-vietnam-resort-city-destroyed-in-fire/3268.html",
+     "https://humazur.univ-cotedazur.fr/s/humazur/item/29884"
     ],
-    "chua_chac": false,
+    "chua_chac": true,
     "ghi_chu": "OSM ghi year_of_construction 1944 (không nguồn)."
    },
    {

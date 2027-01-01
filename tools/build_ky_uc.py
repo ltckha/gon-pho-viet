@@ -70,7 +70,7 @@ for n in (json.load(open(_cx, encoding='utf-8'))['noi'] if os.path.exists(_cx) e
     if n['chuyen_ke']: e['ke'] = n['chuyen_ke']
     co = {_ten_file(b['trang']) for b in e['anh'] if b.get('trang')}
     for x in n['anh']:
-        if _ten_file(x['trang']) in co: continue                     # ảnh này thẻ đã có
+        if x.get('chi_video') or _ten_file(x['trang']) in co: continue   # ảnh chỉ dành cho video (đoạn báo…), hoặc thẻ đã có
         a = {'src': x['tep'], 'goc': '', 'trang': x['trang'], 'nam': x['nam'], 'tac_gia': x.get('tac_gia', ''), 'giay_phep': x['giay_phep'],
              'mo_ta': ('Phố Đà Lạt xưa (không rõ chỗ). ' if x.get('khong_ro_cho') else '') + x['thay_gi']}
         if x['nam_so'] > '1963': e['anh'].append(a)

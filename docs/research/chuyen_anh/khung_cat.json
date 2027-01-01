@@ -367,5 +367,263 @@
    0.628,
    0.913
   ]
+ },
+ "photo_lang_biang_1942_ban_do_yersin": {
+  "quet": "c65df0ea_8",
+  "khung": [
+   0.131,
+   0.495,
+   0.96,
+   0.93
+  ]
+ },
+ "photo_xua_ben_suoi_cam_ly_1942_ban_do_yersin": {
+  "quet": "c65df0ea_8",
+  "khung": [
+   0.3,
+   0.6,
+   0.8,
+   0.9
+  ]
+ },
+ "photo_xua_tram_dankia_1943_humazur_30040_1": {
+  "quet": "07720505_12",
+  "khung": [
+   0.112,
+   0.083,
+   0.98,
+   0.442
+  ]
+ },
+ "photo_xua_tram_dankia_1943_humazur_30040_2": {
+  "quet": "07720505_12",
+  "khung": [
+   0.117,
+   0.535,
+   0.98,
+   0.893
+  ]
+ },
+ "photo_vien_pasteur_1942_humazur_29743": {
+  "quet": "7adc9b71_17",
+  "khung": [
+   0.057,
+   0.06,
+   0.96,
+   0.904
+  ]
+ },
+ "photo_deo_prenn_1943_humazur_29853": {
+  "quet": "1628f308_20",
+  "khung": [
+   0.494,
+   0.153,
+   0.956,
+   0.494
+  ]
+ },
+ "photo_deo_prenn_1943_so_do": {
+  "quet": "b0ca3ffc_19",
+  "khung": [
+   0.525,
+   0.326,
+   0.862,
+   0.69
+  ]
+ },
+ "photo_deo_prenn_1943_bang_so": {
+  "quet": "b0ca3ffc_19",
+  "khung": [
+   0.075,
+   0.58,
+   0.478,
+   0.76
+  ]
+ },
+ "photo_san_van_dong_1943_humazur_30004": {
+  "quet": "3f2817c5_24",
+  "khung": [
+   0.074,
+   0.665,
+   0.457,
+   0.862
+  ]
+ },
+ "photo_san_van_dong_1943_thu_da_lat": {
+  "quet": "3f2817c5_26",
+  "khung": [
+   0.05,
+   0.083,
+   0.893,
+   0.24
+  ]
+ },
+ "photo_san_van_dong_1943_doan_bao": {
+  "quet": "3f2817c5_26",
+  "khung": [
+   0.46,
+   0.302,
+   0.9,
+   0.492
+  ]
+ },
+ "photo_thac_cam_ly_1943_humazur_30004": {
+  "quet": "3f2817c5_24",
+  "khung": [
+   0.277,
+   0.026,
+   0.97,
+   0.212
+  ]
+ },
+ "photo_nha_dia_du_1943_humazur_29874": {
+  "quet": "865d9272_24",
+  "khung": [
+   0.071,
+   0.112,
+   0.873,
+   0.445
+  ]
+ },
+ "photo_nha_dia_du_1943_humazur_29884": {
+  "quet": "f2af5bc4_21",
+  "khung": [
+   0.065,
+   0.715,
+   0.865,
+   0.975
+  ]
+ },
+ "photo_dinh_ii_1943_humazur_30017_3": {
+  "quet": "6f3ac17b_26",
+  "khung": [
+   0.213,
+   0.085,
+   0.897,
+   0.442
+  ]
+ },
+ "photo_dinh_ii_1943_humazur_30017_1": {
+  "quet": "6f3ac17b_27",
+  "khung": [
+   0.126,
+   0.09,
+   0.832,
+   0.366
+  ]
+ },
+ "photo_dinh_ii_1943_humazur_30017_2": {
+  "quet": "6f3ac17b_27",
+  "khung": [
+   0.132,
+   0.603,
+   0.835,
+   0.916
+  ]
+ },
+ "photo_couvent_des_oiseaux_1942_humazur_29789_toan_canh": {
+  "quet": "1434d1e3_17",
+  "khung": [
+   0.024,
+   0.016,
+   0.967,
+   0.484
+  ]
+ },
+ "photo_couvent_des_oiseaux_1941_doan_bao": {
+  "quet": "f95c63da_10",
+  "khung": [
+   0.54,
+   0.301,
+   0.965,
+   0.478
+  ]
+ },
+ "photo_cu_xa_decoux_1943_humazur_29866_1": {
+  "quet": "cae0f5aa_19",
+  "khung": [
+   0.605,
+   0.056,
+   0.937,
+   0.4
+  ]
+ },
+ "photo_cu_xa_decoux_1943_humazur_29866_2": {
+  "quet": "cae0f5aa_19",
+  "khung": [
+   0.424,
+   0.475,
+   0.765,
+   0.962
+  ]
+ },
+ "photo_cu_xa_decoux_1943_humazur_29866_3": {
+  "quet": "cae0f5aa_20",
+  "khung": [
+   0.135,
+   0.322,
+   0.688,
+   0.608
+  ]
+ },
+ "photo_cu_xa_decoux_1943_humazur_29866_4": {
+  "quet": "cae0f5aa_20",
+  "khung": [
+   0.38,
+   0.628,
+   0.94,
+   0.91
+  ]
+ },
+ "photo_ho_xuan_huong_1943_ban_ve_30042_1": {
+  "quet": "6a160d79_60",
+  "khung": [
+   [
+    0.08,
+    0.905
+   ],
+   [
+    0.08,
+    0.06599999999999995
+   ],
+   [
+    0.88,
+    0.06599999999999995
+   ],
+   [
+    0.88,
+    0.905
+   ]
+  ]
+ },
+ "photo_ho_xuan_huong_1943_ban_ve_30042_2": {
+  "quet": "6a160d79_61",
+  "khung": [
+   [
+    0.143,
+    0.9299999999999999
+   ],
+   [
+    0.143,
+    0.050000000000000044
+   ],
+   [
+    0.82,
+    0.050000000000000044
+   ],
+   [
+    0.82,
+    0.9299999999999999
+   ]
+  ]
+ },
+ "photo_xua_ben_suoi_cam_ly_1942_doan_bao": {
+  "quet": "c65df0ea_7",
+  "khung": [
+   0.487,
+   0.715,
+   0.925,
+   0.938
+  ]
  }
 }

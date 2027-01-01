@@ -181,6 +181,32 @@
      "khong_ro_cho": false
     },
     {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ho_xuan_huong_1943_ban_ve_30042_1.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Tranh vẽ (không phải ảnh chụp) trung tâm Đà Lạt theo quy hoạch 1943: gần là sòng bạc, câu lạc bộ, vườn hoa; giữa là khối văn phòng; xa là tháp Lycée Yersin.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30042",
+     "tac_gia": "Tuần báo Indochine số 164–165 (28/10/1943), bài của A. Berjoan và J. Lagisquet, tranh không ghi người vẽ",
+     "co": "2400×1521",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ho_xuan_huong_1943_ban_ve_30042_2.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Tranh vẽ (không phải ảnh chụp) trung tâm Đà Lạt theo quy hoạch 1943, nhìn từ tháp chuông Lycée Yersin: khối văn phòng phía gần, dọc bờ hồ có khách sạn mới, nhà thờ, chợ mới.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30042",
+     "tac_gia": "Tuần báo Indochine số 164–165 (28/10/1943), bài của A. Berjoan và J. Lagisquet, tranh không ghi người vẽ",
+     "co": "2400×1227",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ho_xuan_huong_1943_humazur_29846.webp",
      "nam": "1943",
      "nam_so": "1943",
@@ -2826,9 +2852,9 @@
    },
    "cau_ngan": [
     {
-     "cau": "Dinh II ở số 12 Trần Hưng Đạo, xây từ khoảng năm 1933 đến năm 1937.",
-     "nguon": "https://mia.vn/cam-nang-du-lich/dinh-2-da-lat-dinh-toan-quyen-decoux-dinh-thu-xa-hoa-long-lay-giua-doi-thong-1309",
-     "do_chac": "cao"
+     "cau": "Dinh II ở số 12 Trần Hưng Đạo; báo năm 1943 ghi cuối năm 1937 mới giao vẽ dinh này, nhiều bài nay ghi xây 1933–1937.",
+     "nguon": "https://humazur.univ-cotedazur.fr/s/humazur/item/30017",
+     "do_chac": "vừa"
     },
     {
      "cau": "Dinh có 25 phòng, từng là nhà nghỉ mát mùa hè của Toàn quyền Đông Dương.",
@@ -2842,10 +2868,11 @@
     }
    ],
    "chuyen_ke": {
-    "tieu_de": "Dinh ốp đá và bức bình phong thơ",
+    "tieu_de": "Dinh trên đồi và bức bình phong thơ",
     "cau_mo": "Trên đồi thông đường Trần Hưng Đạo, bản đồ năm 1963 ghi Dinh Tổng Thống. Người Đà Lạt quen gọi là Dinh II, hay Dinh Toàn quyền đó bà con.",
-    "bai_ke": "Bà con mình ơi, trong ba toà dinh nổi tiếng của Đà Lạt, Dinh II là toà kín đáo nhất. Nó nằm trên một ngọn đồi thông rộng chừng hai mươi sáu héc-ta, từ sân nhìn được qua đồi Cù, hồ Xuân Hương.\n\nDinh khởi công năm 1933, làm nơi nghỉ hè cho quan Toàn quyền Đông Dương, bốn năm sau mới xong. Mấy kiến trúc sư người Pháp vẽ một toà lâu đài hai mươi lăm phòng, quanh là sân vườn rộng. Sách Địa chí Đà Lạt kể đây là công trình đầu tiên ở Đà Lạt lấy đá lửa màu sáng ốp kín tường ngoài. Nghe nói dưới dinh còn có đường hầm xây chắc chắn.\n\nMà cái người ta hay nhắc nhất là một bức bình phong gỗ. Bình phong ghép từ mười tấm ván, mỗi tấm cao chừng ba thước. Một mặt chạm lầu đài, vườn cung đình. Mặt kia khắc hai mươi hai bài thơ chữ Hán, trong đó mười hai bài của vua Tự Đức. Ai đem bức bình phong từ Huế lên đây thì tới giờ người ta vẫn chưa chắc, mỗi người kể một kiểu.\n\nSau này dinh làm nhà khách của tỉnh, ít khi mở cửa cho khách vô coi như Dinh I, Dinh III. Năm 2023, tỉnh Lâm Đồng tính trùng tu toà dinh và sân vườn theo dáng xưa, để một ngày bà con được bước vô.\n\nVậy đó bà con. Một toà dinh ốp đá, giữ trong lòng nó mấy chục câu thơ của vua Tự Đức, vẫn đứng lặng trên đồi thông.",
+    "bai_ke": "Bà con mình ơi, trong ba toà dinh nổi tiếng của Đà Lạt, Dinh II là toà kín đáo nhất. Nó nằm trên một ngọn đồi thông rộng chừng hai mươi sáu héc-ta, từ sân nhìn được qua đồi Cù, hồ Xuân Hương.\n\nDinh làm nơi nghỉ hè cho quan Toàn quyền Đông Dương. Nhiều bài bây giờ ghi dinh khởi công năm 1933. Mà tuần báo Indochine in năm 1943 lại kể: cuối năm 1937 người ta mới giao cho ba kiến trúc sư người Pháp vẽ dinh này, thay cho một căn biệt thự nhỏ có sẵn. Năm nào đúng thì tụi em chưa dám chắc.\n\nToà dinh có hai mươi lăm phòng, quanh là sân vườn rộng. Sách Địa chí Đà Lạt kể tường ngoài ốp đá lửa màu sáng. Tờ báo năm 1943 thì ghi đó là lớp trát giống đá, lần đầu dùng ở Đà Lạt. Nghe nói dưới dinh còn có đường hầm xây chắc chắn.\n\nMà cái người ta hay nhắc nhất là một bức bình phong gỗ. Bình phong ghép từ mười tấm ván, mỗi tấm cao chừng ba thước. Một mặt chạm lầu đài, vườn cung đình. Mặt kia khắc hai mươi hai bài thơ chữ Hán, trong đó mười hai bài của vua Tự Đức. Ai đem bức bình phong từ Huế lên đây thì tới giờ người ta vẫn chưa chắc, mỗi người kể một kiểu.\n\nSau này dinh làm nhà khách của tỉnh, ít khi mở cửa cho khách vô coi như Dinh I, Dinh III. Năm 2023, tỉnh Lâm Đồng tính trùng tu toà dinh và sân vườn theo dáng xưa, để một ngày bà con được bước vô.\n\nVậy đó bà con. Một toà dinh màu đá sáng, giữ trong lòng nó mấy chục câu thơ của vua Tự Đức, vẫn đứng lặng trên đồi thông.",
     "nguon": [
+     "https://humazur.univ-cotedazur.fr/s/humazur/item/30017",
      "https://tuoitre.vn/chuyen-da-lat-khong-phai-ai-cung-biet-ky-3-buc-binh-phong-trong-dinh-2-20171226112353537.htm",
      "https://vi.wikipedia.org/wiki/Dinh_II",
      "https://vnexpress.net/trung-tu-dinh-thu-bao-dai-o-da-lat-phuc-vu-du-lich-4612753.html",
@@ -2855,13 +2882,20 @@
     ],
     "nguon_du_kien": [
      {
+      "du_kien": "Indochine số 155 (19/8/1943), tr. XXIV: \"L'étude de ce bâtiment a été confiée, fin 1937, aux architectes A. Léonard, P. Veysseyre, A. Kruze\", thay \"la petite villa existante\"; tường dùng \"pour la première fois à Dalat un enduit granité ayant l'aspect d'une pierre de taille très claire\" → lệch với khởi công 1933 và ốp đá lửa (soát 01/01/2027)",
+      "nguon": [
+       "https://humazur.univ-cotedazur.fr/s/humazur/item/30017"
+      ],
+      "do_chac": "cao"
+     },
+     {
       "du_kien": "Dinh khởi công 1933, xong 1937, làm nơi nghỉ hè của Toàn quyền Đông Dương; khu đồi ~26 ha; kiến trúc sư Kruzé, Veysseyre, Léonard; 25 phòng, sân vườn rộng; có đường hầm",
       "nguon": [
        "https://tuoitre.vn/chuyen-da-lat-khong-phai-ai-cung-biet-ky-3-buc-binh-phong-trong-dinh-2-20171226112353537.htm",
        "https://vi.wikipedia.org/wiki/Dinh_II",
        "https://vnexpress.net/trung-tu-dinh-thu-bao-dai-o-da-lat-phuc-vu-du-lich-4612753.html"
       ],
-      "do_chac": "cao"
+      "do_chac": "vừa"
      },
      {
       "du_kien": "Địa chí Đà Lạt (Tuổi Trẻ dẫn): Dinh 2 là công trình đầu tiên dùng đá lửa màu sáng phủ tường ngoài",
@@ -2895,10 +2929,23 @@
       "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-04",
+    "ngay_kiem": "2027-01-01",
     "chua_chac": false
    },
    "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_dinh_ii_1943_humazur_30017_3.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Mặt vào của Dinh II: mái hiên tròn trên hàng cột thẳng, dây leo, cột cờ. Chú thích gốc 'Façade sur l'entrée'.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30017",
+     "tac_gia": "Tuần báo Indochine số 155 (19/8/1943), không ghi người chụp",
+     "co": "2048×1607",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
     {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_dinh_ii_1943_humazur_30017_1.webp",
      "nam": "1943",
@@ -2908,7 +2955,7 @@
      "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30017",
      "tac_gia": "Hesbay",
-     "co": "771×481",
+     "co": "2062×1237",
      "loai": "anh",
      "khong_ro_cho": false
     },
@@ -2921,7 +2968,7 @@
      "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30017",
      "tac_gia": "Hesbay (trang trí: P. Foinet)",
-     "co": "771×533",
+     "co": "2053×1403",
      "loai": "anh",
      "khong_ro_cho": false
     }
@@ -3397,6 +3444,19 @@
     "chua_chac": false
    },
    "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_vien_pasteur_1942_humazur_29743.webp",
+     "nam": "1942",
+     "nam_so": "1942",
+     "thay_gi": "Viện Pasteur Đà Lạt dưới tán thông: cửa chính có chữ INSTITUT PASTEUR và chân dung tròn phía trên cửa.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29743",
+     "tac_gia": "Tuần báo Indochine số 99 (23/7/1942), không ghi người chụp",
+     "co": "1785×2400",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
     {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_vien_pasteur_2011_pasteur_institute_of_da_lat_01.webp",
      "nam": "2011",
@@ -6962,6 +7022,47 @@
    },
    "anh": [
     {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_deo_prenn_1943_humazur_29853.webp",
+     "nam": "đầu năm 1943",
+     "nam_so": "1943",
+     "thay_gi": "Bên đường Prenn đang mở: lán mái lá dưới hai cây thông cao, một nhóm người đứng. Chú thích gốc 'La route de Prenn, futur accès à Dalat pour les voitures venant de Saigon'.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29853",
+     "tac_gia": "Hesbay, tuần báo Indochine số 128 (11/2/1943)",
+     "co": "1447×1499",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_deo_prenn_1943_so_do.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Sơ đồ đường Prenn: nét đậm là đường mới, nét đôi là đường cũ, từ thác lên Đà Lạt.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30026",
+     "tac_gia": "Tuần báo Indochine số 156 (26/8/1943), bài của P. T.",
+     "co": "1061×1632",
+     "loai": "anh",
+     "khong_ro_cho": false,
+     "chi_video": true
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_deo_prenn_1943_bang_so.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Bảng so đường cũ (14 km, 134 khúc cua) với đường mới (8,6 km, 79 khúc cua).",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30026",
+     "tac_gia": "Tuần báo Indochine số 156 (26/8/1943), bài của P. T.",
+     "co": "1268×807",
+     "loai": "anh",
+     "khong_ro_cho": false,
+     "chi_video": true
+    },
+    {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_deo_prenn_2015_deo_prenn.webp",
      "nam": "11/2015",
      "nam_so": "2015",
@@ -7375,6 +7476,19 @@
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/6290",
      "tac_gia": "Không rõ (Hum@zur ghi \"Inconnu\"; mission photo-cinématographique du Gouvernement général de l'Indochine)",
      "co": "1280×893",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_thac_cam_ly_1943_humazur_30004.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Thác Cam Ly năm 1943: nước đổ qua vách đá, bên phải là chòi mái lá và hàng rào gỗ sát mép nước (ảnh cắt phần trên).",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30004",
+     "tac_gia": "Tuần báo Indochine số 149 (8/7/1943), không ghi người chụp",
+     "co": "2154×837",
      "loai": "anh",
      "khong_ro_cho": false
     },
@@ -8275,6 +8389,19 @@
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/6286",
      "tac_gia": "Tétart, René",
      "co": "1280×903",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_lang_biang_1942_ban_do_yersin.webp",
+     "nam": "1942",
+     "nam_so": "1942",
+     "thay_gi": "Bản đồ vẽ tay in kèm bài bác sĩ Yersin kể những chuyến đi đầu tiên lên cao nguyên Lang Biang: biển và Nha Trang, Phan Rang bên phải, Đà Lạt, Đankia, Lang Biang bên trái. Góc dưới ký A.Y.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29747",
+     "tac_gia": "Tuần báo Indochine số 101 (6/8/1942), bản đồ ký A.Y. kèm bài của Alexandre Yersin",
+     "co": "2400×1802",
      "loai": "anh",
      "khong_ro_cho": false
     },
@@ -10984,6 +11111,33 @@
     "chua_chac": false
    },
    "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_couvent_des_oiseaux_1941_doan_bao.webp",
+     "nam": "1941",
+     "nam_so": "1941",
+     "thay_gi": "Đoạn báo kể ba con chim đón khách ở sân trường.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29570",
+     "tac_gia": "Tuần báo Indochine số 28 (13/3/1941), bài của Paul Munier",
+     "co": "1488×865",
+     "loai": "anh",
+     "khong_ro_cho": false,
+     "chi_video": true
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_couvent_des_oiseaux_1942_humazur_29789_toan_canh.webp",
+     "nam": "1942",
+     "nam_so": "1942",
+     "thay_gi": "Trường Couvent des Oiseaux nhìn qua hàng thông. Chú thích gốc '« Les Oiseaux » à Dalat : Notre-Dame du Lang-Bian'.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29789",
+     "tac_gia": "Tuần báo Indochine số 119 (10/12/1942), không ghi người chụp",
+     "co": "2400×1692",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
     {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_couvent_des_oiseaux_1942_humazur_29789.webp",
      "nam": "1942",
@@ -17911,7 +18065,49 @@
     "ngay_kiem": "2026-12-02",
     "chua_chac": false
    },
-   "anh": [],
+   "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_san_van_dong_1943_humazur_30004.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Sân vận động thành phố năm 1943: các đội xếp hàng trên cỏ, người xem đứng trên triền đất, phía sau là mặt hồ.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30004",
+     "tac_gia": "Tuần báo Indochine số 149 (8/7/1943), không ghi người chụp",
+     "co": "1190×887",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_san_van_dong_1943_thu_da_lat.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Tiêu đề mục 'Lettre de Dalat' (Thư Đà Lạt), hình vẽ cành thông.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30004",
+     "tac_gia": "Tuần báo Indochine số 149 (8/7/1943), mục của Claude Perrens",
+     "co": "2400×653",
+     "loai": "anh",
+     "khong_ro_cho": false,
+     "chi_video": true
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_san_van_dong_1943_doan_bao.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Đoạn báo kể lễ khánh thành sân vận động mới và mấy bà sơ che dù trắng.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30004",
+     "tac_gia": "Tuần báo Indochine số 149 (8/7/1943), mục của Claude Perrens",
+     "co": "1353×855",
+     "loai": "anh",
+     "khong_ro_cho": false,
+     "chi_video": true
+    }
+   ],
    "loai": "chuyen_xua",
    "chu_de": "sân thể thao",
    "duong": null,
@@ -18549,8 +18745,10 @@
    "chuyen_ke": {
     "tieu_de": "Ngôi nhà đá làm ra bản đồ",
     "cau_mo": "Trên đường Yersin, bản đồ năm 1963 ghi Nha Địa Dư Quốc Gia. Đây là nơi người ta vẽ và in bản đồ đó bà con.",
-    "bai_ke": "Bà con mình ơi, trên con dốc đường Yersin có một toà nhà đá, mái gỗ dốc, trông như nhà ở miền Nam nước Pháp. Nhà nghiên cứu Lê Phỉ xếp nó vào bốn công trình Pháp đẹp nhất Đà Lạt, cùng với nhà ga, nhà thờ Con Gà và trường Lycée Yersin.\n\nToà nhà khởi công năm 1939, mấy năm sau mới xong. Niên biểu Đà Lạt ghi Sở Địa dư Đông Dương dời từ Gia Định lên Đà Lạt. Từ đó, trong mấy bức tường đá này, người ta đo đạc, vẽ, rồi in ra những tấm bản đồ.\n\nTới thời bản đồ năm 1963, nơi đây mang tên Nha Địa Dư Quốc Gia. Niên biểu ghi cơ quan này lập năm 1955, vẫn ở trong toà nhà đường Yersin, lo làm và in bản đồ cho tới năm 1975.\n\nNghĩ cũng vui. Bà con đang coi tấm bản đồ Đà Lạt năm 1963, mà trên đó có in luôn cái nhà chuyên làm bản đồ.\n\nSau năm 1975, toà nhà vẫn giữ nghề cũ. Nó thành xưởng in của ngành bản đồ, rồi mang tên Xí nghiệp Bản đồ Đà Lạt. Ngoài bản đồ, xí nghiệp còn nhận in sách, in báo, in bao bì. Đây là nơi làm việc, không mở cho khách vô coi.\n\nVậy đó bà con. Hơn tám chục năm, ngôi nhà đá trên đường Yersin vẫn làm một việc: vẽ đất nước lên giấy.",
+    "bai_ke": "Bà con mình ơi, trên con dốc đường Yersin có một toà nhà đá, mái gỗ dốc, trông như nhà ở miền Nam nước Pháp. Nhà nghiên cứu Lê Phỉ xếp nó vào bốn công trình Pháp đẹp nhất Đà Lạt, cùng với nhà ga, nhà thờ Con Gà và trường Lycée Yersin.\n\nBáo bây giờ ghi toà nhà khởi công năm 1939. Còn tuần báo Indochine, in ngay lúc đang xây, thì ghi tháng 12 năm 1942 mới bắt đầu làm, người vẽ là kiến trúc sư Moncet. Xây xong, Sở Địa dư Đông Dương dời từ Gia Định lên đây. Từ đó, trong mấy bức tường đá này, người ta đo đạc, vẽ, rồi in ra những tấm bản đồ.\n\nTới thời bản đồ năm 1963, nơi đây mang tên Nha Địa Dư Quốc Gia. Niên biểu ghi cơ quan này lập năm 1955, vẫn ở trong toà nhà đường Yersin, lo làm và in bản đồ cho tới năm 1975.\n\nNghĩ cũng vui. Bà con đang coi tấm bản đồ Đà Lạt năm 1963, mà trên đó có in luôn cái nhà chuyên làm bản đồ.\n\nSau năm 1975, toà nhà vẫn giữ nghề cũ. Nó thành xưởng in của ngành bản đồ, rồi mang tên Xí nghiệp Bản đồ Đà Lạt. Ngoài bản đồ, xí nghiệp còn nhận in sách, in báo, in bao bì. Đây là nơi làm việc, không mở cho khách vô coi.\n\nVậy đó bà con. Hơn tám chục năm, ngôi nhà đá trên đường Yersin vẫn làm một việc: vẽ đất nước lên giấy.",
     "nguon": [
+     "https://humazur.univ-cotedazur.fr/s/humazur/item/29884",
+     "https://humazur.univ-cotedazur.fr/s/humazur/item/30212",
      "https://thanhtra.com.vn/an-ninh-trat-tu-D718A18CA/lam-dong-chay-no-lon-tai-xi-nghiep-ban-do-da-lat-481E5834.html",
      "https://news.tuoitre.vn/news/society/20140610/french-style-historical-edifice-in-vietnam-resort-city-destroyed-in-fire/3268.html",
      "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
@@ -18559,12 +18757,20 @@
     ],
     "nguon_du_kien": [
      {
+      "du_kien": "Indochine số 143 (27/5/1943): kiến trúc sư Moncet vẽ, \"les travaux ont été commencés depuis le mois de décembre 1942\", Sở đang ở tạm Gia Định; số 205 (3/8/1944): mái vừa lợp, máy in đang lắp → lệch với khởi công 1939 (soát 01/01/2027)",
+      "nguon": [
+       "https://humazur.univ-cotedazur.fr/s/humazur/item/29884",
+       "https://humazur.univ-cotedazur.fr/s/humazur/item/30212"
+      ],
+      "do_chac": "cao"
+     },
+     {
       "du_kien": "Toà nhà 14 Yersin khởi công 1939, xong 1943; nhà đá, mái gỗ dốc kiểu miền Nam nước Pháp; Lê Phỉ xếp vào 4 công trình Pháp tiêu biểu (cùng ga, nhà thờ Con Gà, Lycée Yersin)",
       "nguon": [
        "https://thanhtra.com.vn/an-ninh-trat-tu-D718A18CA/lam-dong-chay-no-lon-tai-xi-nghiep-ban-do-da-lat-481E5834.html",
        "https://news.tuoitre.vn/news/society/20140610/french-style-historical-edifice-in-vietnam-resort-city-destroyed-in-fire/3268.html"
       ],
-      "do_chac": "cao"
+      "do_chac": "vừa"
      },
      {
       "du_kien": "Năm 1944 Sở Địa dư Đông Dương dời từ Gia Định lên Đà Lạt (bài không nêu năm này để giữ tối đa 2 mốc)",
@@ -18604,10 +18810,36 @@
       "do_chac": "cao"
      }
     ],
-    "ngay_kiem": "2026-12-04",
+    "ngay_kiem": "2027-01-01",
     "chua_chac": false
    },
    "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nha_dia_du_1943_humazur_29874.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Mô hình tòa nhà Sở Địa dư lúc đang xây: mái dốc, hai đầu nhà nhô cao, dãy cửa vòm ở giữa. Chú thích gốc 'La maquette du futur bâtiment'.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29874",
+     "tac_gia": "Tuần báo Indochine số 138 (22/4/1943), không ghi người chụp",
+     "co": "2400×1423",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nha_dia_du_1943_humazur_29884.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Hình mặt tiền nhà trọ dự định làm cho nhân viên Sở Địa dư (Cercle-Hôtel): một tháp bên trái, hàng hiên vòm tròn.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29884",
+     "tac_gia": "Tuần báo Indochine số 143 (27/5/1943), không ghi người vẽ",
+     "co": "2400×1117",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
     {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_the1963_nha_dia_du_2011_commons_dianeselwyn_01.webp",
      "nam": "2011",
@@ -21037,6 +21269,34 @@
    },
    "anh": [
     {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_ben_suoi_cam_ly_1942_ban_do_yersin.webp",
+     "nam": "1942",
+     "nam_so": "1942",
+     "thay_gi": "Đoạn đường từ Phan Rang lên Đà Lạt trên bản đồ vẽ tay in kèm bài của bác sĩ Yersin.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29747",
+     "tac_gia": "Tuần báo Indochine số 101 (6/8/1942), bản đồ ký A.Y. kèm bài của Alexandre Yersin",
+     "co": "1529×1313",
+     "loai": "anh",
+     "khong_ro_cho": false,
+     "chi_video": true
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_ben_suoi_cam_ly_1942_doan_bao.webp",
+     "nam": "1942",
+     "nam_so": "1942",
+     "thay_gi": "Đoạn báo kể đêm tới Đà Lạt năm 1899, có câu 'J'ai entendu le tigre, j'ai reconnu sa voix'.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29747",
+     "tac_gia": "Tuần báo Indochine số 101 (6/8/1942), bài của Alexandre Yersin",
+     "co": "1304×963",
+     "loai": "anh",
+     "khong_ro_cho": false,
+     "chi_video": true
+    },
+    {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_ben_suoi_cam_ly_2011_commons_dianeselwyn.webp",
      "nam": "2011",
      "nam_so": "2011",
@@ -23442,6 +23702,32 @@
      "co": "1280×894",
      "loai": "anh",
      "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_tram_dankia_1943_humazur_30040_1.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Trại Đankia: người đội nón cối dắt con bò sữa giống Bordeaux, lông sáng có đốm, trước vách ván. Chú thích gốc 'Ferme de Dankia. Belle laitière de race bordelaise'.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30040",
+     "tac_gia": "Tuần báo Indochine số 163 (14/10/1943), không ghi người chụp",
+     "co": "2400×1439",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_tram_dankia_1943_humazur_30040_2.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Trại Đankia: bò sữa lai Sind – Bordeaux sẫm màu, hai người đứng phía sau. Chú thích gốc ghi con này cho 20 lít sữa mỗi ngày.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30040",
+     "tac_gia": "Tuần báo Indochine số 163 (14/10/1943), không ghi người chụp",
+     "co": "2400×1443",
+     "loai": "anh",
+     "khong_ro_cho": false
     }
    ],
    "loai": "chuyen_xua",
@@ -24081,6 +24367,58 @@
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29846",
      "tac_gia": "Không ghi người chụp — tuần báo Indochine hebdomadaire illustré, 1943, bài \"Dalat\" của A. Berjoan",
      "co": "1769×890",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_cu_xa_decoux_1943_humazur_29866_1.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Cư xá Decoux nhìn từ dưới đồi cỏ: mấy căn nhà mái dốc dưới tán cây trên sườn đồi.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29866",
+     "tac_gia": "Hesbay, tuần báo Indochine số 134 (25/3/1943)",
+     "co": "2064×1522",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_cu_xa_decoux_1943_humazur_29866_2.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Con đường giữa cư xá Decoux: nhà mái dốc hai bên, cây lớn giữa đường, một người đi bộ. Có vết gáy báo bên trái.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29866",
+     "tac_gia": "Hesbay, tuần báo Indochine số 134 (25/3/1943)",
+     "co": "2120×2155",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_cu_xa_decoux_1943_humazur_29866_3.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Một kiểu nhà trong cư xá Decoux: nhà trệt mái lệch, hiên có lan can.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29866",
+     "tac_gia": "Hesbay, tuần báo Indochine số 134 (25/3/1943)",
+     "co": "1727×1277",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_cu_xa_decoux_1943_humazur_29866_4.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Một kiểu nhà trong cư xá Decoux: nhà dựng cao trên cột, cầu thang gỗ lên hiên rộng.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29866",
+     "tac_gia": "Hesbay, tuần báo Indochine số 134 (25/3/1943)",
+     "co": "1749×1259",
      "loai": "anh",
      "khong_ro_cho": false
     },

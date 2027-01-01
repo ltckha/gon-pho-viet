@@ -305,20 +305,22 @@
  {
   "so": 20,
   "nam": "1939",
-  "chi_tiet": "Năm 1939, toà nhà ở số 14 đường Yersin được khởi công. Nhà xây kiên cố bằng đá, mái gỗ dốc, theo dáng kiến trúc miền Nam nước Pháp. Nhà nghiên cứu Lê Phỉ xếp nó vào bốn công trình Pháp tiêu biểu nhất Đà Lạt, cùng với Ga Đà Lạt, Nhà thờ Con Gà và trường Lycée Yersin.",
+  "chi_tiet": "Báo bây giờ ghi toà nhà ở số 14 đường Yersin khởi công năm 1939. Tuần báo Indochine, in tháng 5/1943 lúc đang xây, thì ghi tháng 12/1942 mới bắt đầu làm. Nhà xây kiên cố bằng đá, mái gỗ dốc, theo dáng kiến trúc miền Nam nước Pháp. Nhà nghiên cứu Lê Phỉ xếp nó vào bốn công trình Pháp tiêu biểu nhất Đà Lạt, cùng với Ga Đà Lạt, Nhà thờ Con Gà và trường Lycée Yersin.",
   "nguon": [
    "https://thanhtra.com.vn/an-ninh-trat-tu-D718A18CA/lam-dong-chay-no-lon-tai-xi-nghiep-ban-do-da-lat-481E5834.html",
-   "https://news.tuoitre.vn/news/society/20140610/french-style-historical-edifice-in-vietnam-resort-city-destroyed-in-fire/3268.html"
+   "https://news.tuoitre.vn/news/society/20140610/french-style-historical-edifice-in-vietnam-resort-city-destroyed-in-fire/3268.html",
+   "https://humazur.univ-cotedazur.fr/s/humazur/item/29884"
   ],
-  "chua_chac": false,
+  "chua_chac": true,
   "khong_them": false
  },
  {
   "so": 20,
   "nam": "1943",
-  "chi_tiet": "Năm 1943 toà nhà xây xong. Báo Thanh Tra ghi rõ toà nhà xây từ 1939 đến 1943; các nguồn khác chỉ ghi năm khởi công 1939.",
+  "chi_tiet": "Báo Thanh Tra ghi toà nhà xây từ 1939 đến 1943. Tuần báo Indochine tháng 8/1944 thì kể mái vừa lợp, cửa chưa gắn mà máy in đã đang lắp.",
   "nguon": [
-   "https://thanhtra.com.vn/an-ninh-trat-tu-D718A18CA/lam-dong-chay-no-lon-tai-xi-nghiep-ban-do-da-lat-481E5834.html"
+   "https://thanhtra.com.vn/an-ninh-trat-tu-D718A18CA/lam-dong-chay-no-lon-tai-xi-nghiep-ban-do-da-lat-481E5834.html",
+   "https://humazur.univ-cotedazur.fr/s/humazur/item/30212"
   ],
   "chua_chac": true,
   "khong_them": true
@@ -481,28 +483,30 @@
  {
   "so": 25,
   "nam": "1933",
-  "chi_tiet": "Năm 1933, dinh thự mùa hè của Toàn quyền Đông Dương được khởi công trên một đồi thông cao khoảng 1.540 m, cạnh đường Trần Hưng Đạo ngày nay. Các kiến trúc sư A. T. Kruzé, Paul Veysseyre và A. Léonard vẽ thiết kế, P. Foinet lo trang trí bên trong. Cả khu đồi rộng khoảng 26 ha; từ sân dinh nhìn được đồi Cù, hồ Xuân Hương và xa hơn là núi Lang Biang.",
+  "chi_tiet": "Nhiều bài bây giờ ghi năm 1933 dinh thự mùa hè của Toàn quyền Đông Dương được khởi công trên một đồi thông cao khoảng 1.540 m, cạnh đường Trần Hưng Đạo ngày nay. Các kiến trúc sư A. T. Kruzé, Paul Veysseyre và A. Léonard vẽ thiết kế, P. Foinet lo trang trí bên trong. Cả khu đồi rộng khoảng 26 ha; từ sân dinh nhìn được đồi Cù, hồ Xuân Hương và xa hơn là núi Lang Biang. Nhưng tuần báo Indochine in năm 1943 ghi cuối năm 1937 mới giao vẽ dinh này, thay cho một căn biệt thự nhỏ có sẵn. Năm nào đúng thì chưa chắc.",
   "nguon": [
    "https://tuoitre.vn/chuyen-da-lat-khong-phai-ai-cung-biet-ky-3-buc-binh-phong-trong-dinh-2-20171226112353537.htm",
    "https://news.tuoitre.vn/untold-stories-of-da-lat-p3-royal-partition-10344111.htm",
    "https://tienphong.vn/trung-tu-nang-cap-dinh-ii-da-lat-phuc-vu-du-lich-post1539298.tpo",
    "https://vi.wikipedia.org/wiki/Dinh_II",
-   "https://mia.vn/cam-nang-du-lich/dinh-2-da-lat-dinh-toan-quyen-decoux-dinh-thu-xa-hoa-long-lay-giua-doi-thong-1309"
+   "https://mia.vn/cam-nang-du-lich/dinh-2-da-lat-dinh-toan-quyen-decoux-dinh-thu-xa-hoa-long-lay-giua-doi-thong-1309",
+   "https://humazur.univ-cotedazur.fr/s/humazur/item/30017"
   ],
-  "chua_chac": false,
+  "chua_chac": true,
   "khong_them": false
  },
  {
   "so": 25,
   "nam": "1937",
-  "chi_tiet": "Năm 1937 dinh xây xong. Đây là một toà lâu đài có 25 phòng bài trí sang trọng, bên ngoài là sân vườn rộng, xây theo lối tân cổ điển châu Âu. Dinh còn có những đường hầm bí mật, xây kiên cố, để giữ an toàn cho Toàn quyền và gia đình.",
+  "chi_tiet": "Nhiều bài ghi năm 1937 dinh xây xong; theo tuần báo Indochine thì cuối năm đó mới giao vẽ. Đây là một toà lâu đài có 25 phòng bài trí sang trọng, bên ngoài là sân vườn rộng, xây theo lối tân cổ điển châu Âu. Dinh còn có những đường hầm bí mật, xây kiên cố, để giữ an toàn cho Toàn quyền và gia đình.",
   "nguon": [
    "https://tuoitre.vn/chuyen-da-lat-khong-phai-ai-cung-biet-ky-3-buc-binh-phong-trong-dinh-2-20171226112353537.htm",
    "https://vnexpress.net/trung-tu-dinh-thu-bao-dai-o-da-lat-phuc-vu-du-lich-4612753.html",
    "https://news.tuoitre.vn/untold-stories-of-da-lat-p3-royal-partition-10344111.htm",
-   "https://mia.vn/cam-nang-du-lich/dinh-2-da-lat-dinh-toan-quyen-decoux-dinh-thu-xa-hoa-long-lay-giua-doi-thong-1309"
+   "https://mia.vn/cam-nang-du-lich/dinh-2-da-lat-dinh-toan-quyen-decoux-dinh-thu-xa-hoa-long-lay-giua-doi-thong-1309",
+   "https://humazur.univ-cotedazur.fr/s/humazur/item/30017"
   ],
-  "chua_chac": false,
+  "chua_chac": true,
   "khong_them": false
  },
  {

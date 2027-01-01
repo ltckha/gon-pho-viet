@@ -8,7 +8,7 @@ from PIL import Image
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tach_chuyen import GOC, tach
 CAP = [
-    ('cho_da_lat', 'Chợ cũ và rạp Hòa Bình', '1942', '2011', 'Ngôi chợ cũ về sau thành rạp Hòa Bình. Tháp vuông vẫn đứng đó.',
+    ('cho_da_lat', 'Chợ cũ và rạp Hòa Bình', '1942', '2011', 'Chỗ chợ cũ, về sau là rạp Hòa Bình. Vẫn có ngọn tháp vuông bên góc phải.',
      'photo_cho_da_lat_cu_1942_humazur_29774', (0, 20, 1144, 878), 'photo_khu_hoa_binh_2011_cinema_da_lat_01', (334, 165, 995, 661)),
     ('khach_san_dalat_palace', 'Khách sạn Dalat Palace', 'khoảng 1925', '2011', 'Mặt tiền xưa nhiều hoa văn. Đợt sửa năm 1943 trát phẳng, thành dáng bây giờ.',
      'photo_khach_san_dalat_palace_1925_langbian_palace_1920s', (83, 0, 960, 658), 'photo_khach_san_dalat_palace_2011_dalat_palace_hotel', (64, 0, 1212, 861)),

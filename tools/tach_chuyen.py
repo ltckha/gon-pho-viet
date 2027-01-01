@@ -20,7 +20,7 @@ def tach():
     for n in d['noi']:
         if not n.get('chuyen_ke'):
             continue
-        x = {'id': n['id'], 'anh': n['anh'], 'chuyen_ke': n['chuyen_ke'], 'chuyen_them': n.get('chuyen_them') or []}
+        x = {'id': n['id'], 'anh': [a for a in n['anh'] if not a.get('chi_video')], 'chuyen_ke': n['chuyen_ke'], 'chuyen_them': n.get('chuyen_them') or []}
         if n['id'] in cap: x['xua_nay'] = cap[n['id']]
         s = json.dumps(x, ensure_ascii=False, separators=(',', ':'))
         open(os.path.join(ra, n['id'] + '.json'), 'w', encoding='utf-8').write(s)

@@ -103,6 +103,10 @@ Nguồn: phiên Nghiên cứu ngoài (Ecosystem-Hub `docs/research/2026-12-02_da
 - Công cụ dựng dữ liệu: `tools/dung_1963.py`, `gan_ten_1963.py`, `dia_hinh_1963.py`, `build_streets.py`, `ve_ban_do_dalat.py`.
 - Ghi chép chi tiết cách dựng bản 1963: `docs/research/ban_do_1963.md`.
 
+## chuyen_xua/photo_stories.json (chuyện kể từ ảnh, cho phiên Xưởng video)
+
+Mỗi mục một video 46–50 giây: `mo`, `bai`, `hoi`, `phan` (câu → ảnh + vùng phóng), `cach_doc`, `nguon`, `dang`, `anh` (năm, tác giả, giấy phép — phải ghi). Dựng bằng `tools/build_photo_stories.py`, không sửa tay. Không lên web.
+
 ## chuyen_xua/xua_nay/ (cặp ảnh kéo để so)
 
 5 cặp ảnh cùng một nơi, cắt về khung 960 × 720 (`tools/xua_nay.py`, danh sách trong `xua_nay.json`). Hai ảnh KHÔNG chụp cùng một chỗ đứng. Tác giả, giấy phép, nguồn ghi trong tệp json; ảnh gốc ở `chuyen_xua/anh/`.

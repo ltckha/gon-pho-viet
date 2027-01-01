@@ -88,6 +88,34 @@
      "khong_ro_cho": false
     },
     {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ho_xuan_huong_1919_humazur_6291_ben_phai.webp",
+     "nam": "1917–1919",
+     "nam_so": "1917",
+     "thay_gi": "Hồ Đà Lạt thuở đầu: mặt hồ phẳng giữa rừng thưa, thân cây và khúc gỗ nằm sát nước.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/6291",
+     "tac_gia": "L'Indochine française. I, Annam (Gouvernement général de l'Indochine, ảnh 1917–1919), không ghi người chụp",
+     "co": "1178×1866",
+     "loai": "anh",
+     "khong_ro_cho": false,
+     "chi_video": true
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ho_xuan_huong_1919_humazur_6291_ben_trai.webp",
+     "nam": "1917–1919",
+     "nam_so": "1917",
+     "thay_gi": "Hồ Đà Lạt thuở đầu: bên trái hồ, rừng cây thưa soi bóng xuống nước, bụi cỏ ven bờ.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/6291",
+     "tac_gia": "L'Indochine française. I, Annam (Gouvernement général de l'Indochine, ảnh 1917–1919), không ghi người chụp",
+     "co": "1193×1866",
+     "loai": "anh",
+     "khong_ro_cho": false,
+     "chi_video": true
+    },
+    {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ho_xuan_huong_1925_xuan_huong_lake_1920s.webp",
      "nam": "khoảng 1925",
      "nam_so": "1925",
@@ -135,7 +163,20 @@
      "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/10140",
      "tac_gia": "Aéronautique militaire (Escadrille n°2)",
-     "co": "1280×906",
+     "co": "2400×1642",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ho_xuan_huong_1943_humazur_29853.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Mặt hồ phẳng giữa hai cây thông lớn, đồi phía xa, mây cao (báo in đè chữ \"Dalat\").",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29853",
+     "tac_gia": "Hesbay — tuần báo Indochine hebdomadaire illustré, số 128, 11/2/1943",
+     "co": "2400×1603",
      "loai": "anh",
      "khong_ro_cho": false
     },
@@ -148,7 +189,7 @@
      "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29846",
      "tac_gia": "Không rõ tác giả (Hum@zur)",
-     "co": "1280×863",
+     "co": "1729×1180",
      "loai": "ban_ve",
      "khong_ro_cho": false
     },
@@ -974,7 +1015,7 @@
      "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29774",
      "tac_gia": "Young",
-     "co": "1144×1280",
+     "co": "2146×2400",
      "loai": "anh",
      "khong_ro_cho": false
     },
@@ -2072,6 +2113,84 @@
      "co": "1280×1013",
      "khong_ro_cho": false,
      "tac_gia": "Không rõ tác giả (Hum@zur)"
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_khach_san_dalat_palace_1943_humazur_29853_1.webp",
+     "nam": "1942–1943 (trước khi sửa)",
+     "nam_so": "1942",
+     "thay_gi": "Langbian Palace trước khi sửa: mặt tiền nhiều hoa văn, chữ LANGBIAN PALACE trên đỉnh, ban công, dây leo quanh cổng.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29853",
+     "tac_gia": "Loan (Dalat) — tuần báo Indochine hebdomadaire illustré, số 128, 11/2/1943",
+     "co": "1262×1837",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_khach_san_dalat_palace_1943_humazur_29853_4.webp",
+     "nam": "1942–1943 (trước khi sửa)",
+     "nam_so": "1942",
+     "thay_gi": "Góc Langbian Palace khi chưa sửa: nhiều cửa sổ, ban công trang trí, dây leo.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29853",
+     "tac_gia": "Loan (Dalat) — tuần báo Indochine hebdomadaire illustré, số 128, 11/2/1943",
+     "co": "1562×1133",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_khach_san_dalat_palace_1943_humazur_29853_2.webp",
+     "nam": "đầu tháng 1/1943",
+     "nam_so": "1943",
+     "thay_gi": "Langbian Palace đang sửa: mặt tiền đã bỏ hoa văn, giàn gỗ trước nhà, bậc thang.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29853",
+     "tac_gia": "Hesbay — tuần báo Indochine hebdomadaire illustré, số 128, 11/2/1943",
+     "co": "1155×1174",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_khach_san_dalat_palace_1943_humazur_29853_3.webp",
+     "nam": "đầu tháng 1/1943",
+     "nam_so": "1943",
+     "thay_gi": "Langbian Palace đang sửa nhìn chéo từ dưới dốc: khối nhà đã trát phẳng, giàn giáo.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29853",
+     "tac_gia": "Hesbay — tuần báo Indochine hebdomadaire illustré, số 128, 11/2/1943",
+     "co": "1455×1428",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_khach_san_dalat_palace_1943_humazur_29872.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Bản vẽ phối cảnh mặt tiền Palace sau khi sửa, nhìn từ phía hồ.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29872",
+     "tac_gia": "Bản vẽ, không ghi tên người vẽ — tuần báo Indochine hebdomadaire illustré, 1943, bài \"La modernisation du Lang Bian Palace\"",
+     "co": "2400×1204",
+     "loai": "bản vẽ",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_khach_san_dalat_palace_1943_humazur_29872_sanh.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Bản vẽ sảnh khách sạn sau khi sửa: trần khung gỗ, ghế bành.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29872",
+     "tac_gia": "Bản vẽ, không ghi tên người vẽ — tuần báo Indochine hebdomadaire illustré, 1943, bài \"La modernisation du Lang Bian Palace\"",
+     "co": "1482×1567",
+     "loai": "bản vẽ",
+     "khong_ro_cho": false
     },
     {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_khach_san_dalat_palace_2011_dalat_palace_hotel.webp",
@@ -4332,7 +4451,7 @@
      "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29853",
      "tac_gia": "Loan (Dalat)",
-     "co": "712×1280",
+     "co": "1262×1837",
      "loai": "anh",
      "khong_ro_cho": false
     },
@@ -4345,7 +4464,7 @@
      "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29853",
      "tac_gia": "Loan (Dalat)",
-     "co": "1280×920",
+     "co": "1562×1133",
      "loai": "anh",
      "khong_ro_cho": false
     },
@@ -4358,7 +4477,7 @@
      "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29853",
      "tac_gia": "Hesbay",
-     "co": "1124×1191",
+     "co": "1155×1174",
      "loai": "anh",
      "khong_ro_cho": false
     },
@@ -4371,7 +4490,7 @@
      "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29853",
      "tac_gia": "Hesbay",
-     "co": "933×1280",
+     "co": "1455×1428",
      "loai": "anh",
      "khong_ro_cho": false
     },
@@ -4384,7 +4503,7 @@
      "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29872",
      "tac_gia": "Không rõ tác giả (Hum@zur)",
-     "co": "1280×557",
+     "co": "2400×1204",
      "loai": "ban_ve",
      "khong_ro_cho": false
     },
@@ -5486,7 +5605,7 @@
      "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29690",
      "tac_gia": "Hesbay",
-     "co": "1280×1227",
+     "co": "2168×2013",
      "loai": "anh",
      "khong_ro_cho": false
     },
@@ -5499,7 +5618,7 @@
      "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29690",
      "tac_gia": "Hesbay",
-     "co": "1280×893",
+     "co": "2055×1486",
      "loai": "anh",
      "khong_ro_cho": false
     },
@@ -5512,7 +5631,7 @@
      "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29853",
      "tac_gia": "Hesbay",
-     "co": "1273×1280",
+     "co": "2395×2400",
      "loai": "anh",
      "khong_ro_cho": false
     },
@@ -9222,7 +9341,7 @@
      "giay_phep": "Domaine public — ghi trên trang tài liệu Hum@zur (Université Côte d'Azur): \"Droits : Domaine public\"",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29796",
      "tac_gia": "Tuần báo Indochine : hebdomadaire illustré n°122 (31/12/1942), bài 'Une visite aux maraîchers de Dalat' của Dinh Am; không ghi người chụp",
-     "co": "1280×846",
+     "co": "2400×1570",
      "loai": "anh",
      "khong_ro_cho": false
     }
@@ -11205,7 +11324,7 @@
      "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29570",
      "tac_gia": "Không rõ tác giả (Hum@zur)",
-     "co": "1280×875",
+     "co": "1859×1266",
      "loai": "anh",
      "khong_ro_cho": false
     },
@@ -11218,7 +11337,7 @@
      "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29570",
      "tac_gia": "Không rõ tác giả (Hum@zur)",
-     "co": "1280×1181",
+     "co": "1862×1681",
      "loai": "anh",
      "khong_ro_cho": false
     },
@@ -16663,6 +16782,19 @@
    },
    "anh": [
     {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nha_nguyen_bien_duc_1936_humazur_30123_tam.webp",
+     "nam": "1936–1940 (báo in 1944)",
+     "nam_so": "1936",
+     "thay_gi": "Nhà nguyện tạm của tu viện Biển Đức: nhà tường trắng mái thấp dưới tán cây, thánh giá nhỏ trên nóc. Chú thích gốc ghi 1936–1940.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30123",
+     "tac_gia": "Không ghi người chụp — tuần báo Indochine hebdomadaire illustré, số 182, 24/2/1944",
+     "co": "2400×1509",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_nha_nguyen_bien_duc_1944_humazur_30123.webp",
      "nam": "1944",
      "nam_so": "1944",
@@ -16671,7 +16803,7 @@
      "giay_phep": "Domaine public — ghi trên trang tài liệu Hum@zur (Université Côte d'Azur): \"Droits : Domaine public\"",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30123",
      "tac_gia": "Tuần báo Indochine : hebdomadaire illustré n°182 (24/2/1944), không ghi người chụp",
-     "co": "1280×761",
+     "co": "2400×1413",
      "loai": "anh",
      "khong_ro_cho": false
     }
@@ -17192,7 +17324,7 @@
      "giay_phep": "Domaine public — ghi trên trang tài liệu Hum@zur (Université Côte d'Azur): \"Droits : Domaine public\"",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
      "tac_gia": "Indochine française, Direction de l'instruction publique — sách 'Le petit lycée de Dalat' (1930), không ghi người chụp",
-     "co": "824×669",
+     "co": "2233×1733",
      "loai": "anh",
      "khong_ro_cho": false
     },
@@ -17205,7 +17337,7 @@
      "giay_phep": "Domaine public — ghi trên trang tài liệu Hum@zur (Université Côte d'Azur): \"Droits : Domaine public\"",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
      "tac_gia": "Indochine française, Direction de l'instruction publique — sách 'Le petit lycée de Dalat' (1930), không ghi người chụp",
-     "co": "830×664",
+     "co": "2210×1700",
      "loai": "anh",
      "khong_ro_cho": false
     },
@@ -17218,8 +17350,86 @@
      "giay_phep": "Domaine public — ghi trên trang tài liệu Hum@zur (Université Côte d'Azur): \"Droits : Domaine public\"",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
      "tac_gia": "Indochine française, Direction de l'instruction publique — sách 'Le petit lycée de Dalat' (1930), không ghi người chụp",
-     "co": "840×660",
+     "co": "2194×1693",
      "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_petit_lycee_1930_humazur_1572_4.webp",
+     "nam": "1930",
+     "nam_so": "1930",
+     "thay_gi": "Học trò chơi dưới nhà mái che khung gỗ. Chú thích gốc \"Sous le préau\".",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+     "tac_gia": "Sách 'Le petit lycée de Dalat' (Direction générale de l'instruction publique, 1930), không ghi người chụp",
+     "co": "2177×1707",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_petit_lycee_1930_humazur_1572_5.webp",
+     "nam": "1930",
+     "nam_so": "1930",
+     "thay_gi": "Phòng học khoa học: cô giáo đội mũ đứng sau bàn thí nghiệm, học trò ngồi nhìn lên. Chú thích gốc \"Dans la salle de sciences\".",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+     "tac_gia": "Sách 'Le petit lycée de Dalat' (Direction générale de l'instruction publique, 1930), không ghi người chụp",
+     "co": "2200×1702",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_petit_lycee_1930_humazur_1572_6.webp",
+     "nam": "1930",
+     "nam_so": "1930",
+     "thay_gi": "Sân cỏ có khung thành, học trò chạy chơi, hàng thông phía sau. Chú thích gốc \"Le terrain de jeux\".",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+     "tac_gia": "Sách 'Le petit lycée de Dalat' (Direction générale de l'instruction publique, 1930), không ghi người chụp",
+     "co": "2203×1701",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_petit_lycee_1930_humazur_1572_7.webp",
+     "nam": "1930",
+     "nam_so": "1930",
+     "thay_gi": "Học trò đội nón đi thành hàng trên đường rừng thông. Chú thích gốc \"En promenade sur la route\".",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+     "tac_gia": "Sách 'Le petit lycée de Dalat' (Direction générale de l'instruction publique, 1930), không ghi người chụp",
+     "co": "2194×1702",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_petit_lycee_1930_humazur_1572_8.webp",
+     "nam": "1930",
+     "nam_so": "1930",
+     "thay_gi": "Học trò ngồi chơi dưới tán thông. Chú thích gốc \"Sous les pins\".",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+     "tac_gia": "Sách 'Le petit lycée de Dalat' (Direction générale de l'instruction publique, 1930), không ghi người chụp",
+     "co": "2194×1702",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_petit_lycee_1930_humazur_1572_thuc_don.webp",
+     "nam": "1930",
+     "nam_so": "1930",
+     "thay_gi": "Trang sách in thực đơn tuần 12–18/10/1930.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+     "tac_gia": "Sách 'Le petit lycée de Dalat' (Direction générale de l'instruction publique, 1930), không ghi người chụp",
+     "co": "1780×2400",
+     "loai": "trang sách",
      "khong_ro_cho": false
     }
    ],
@@ -21176,6 +21386,19 @@
    },
    "anh": [
     {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ankroet_1943_humazur_29874_4.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Vũng đá \"Bồn tắm của nai\" (Le Bain des Biches) ở Ankroët, phía trước là thác nhỏ: nước chảy qua khe đá xuống vũng, rừng hai bên.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29874",
+     "tac_gia": "Không ghi người chụp — tuần báo Indochine hebdomadaire illustré, số 138, 22/4/1943",
+     "co": "1733×1310",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ankroet_1943_humazur_29853.webp",
      "nam": "1943",
      "nam_so": "1943",
@@ -21184,7 +21407,7 @@
      "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29853",
      "tac_gia": "Hesbay",
-     "co": "1203×1280",
+     "co": "1409×1505",
      "loai": "anh",
      "khong_ro_cho": false
     },
@@ -21197,7 +21420,7 @@
      "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29874",
      "tac_gia": "Không rõ tác giả (Hum@zur)",
-     "co": "948×1280",
+     "co": "1302×1769",
      "loai": "anh",
      "khong_ro_cho": false
     },
@@ -21210,7 +21433,7 @@
      "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29874",
      "tac_gia": "Không rõ tác giả (Hum@zur)",
-     "co": "1234×1280",
+     "co": "1744×1757",
      "loai": "anh",
      "khong_ro_cho": false
     },
@@ -21223,7 +21446,7 @@
      "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29874",
      "tac_gia": "Không rõ tác giả (Hum@zur)",
-     "co": "1280×947",
+     "co": "2283×1890",
      "loai": "anh",
      "khong_ro_cho": false
     },
@@ -23520,7 +23743,7 @@
      "giay_phep": "Domaine public — ghi trên trang tài liệu Hum@zur (Université Côte d'Azur): \"Droits : Domaine public\"",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29774",
      "tac_gia": "Photo YOUNG (ghi dưới ảnh) — tuần báo Indochine : hebdomadaire illustré n°114, 5/11/1942",
-     "co": "1144×1280",
+     "co": "2146×2400",
      "loai": "anh",
      "khong_ro_cho": false
     },
@@ -23700,7 +23923,7 @@
      "giay_phep": "Domaine public — ghi trên trang tài liệu Hum@zur (Université Côte d'Azur): \"Droits : Domaine public\"",
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29774",
      "tac_gia": "Photo YOUNG (ghi dưới ảnh) — tuần báo Indochine : hebdomadaire illustré n°114, 5/11/1942",
-     "co": "1144×1280",
+     "co": "2146×2400",
      "loai": "anh",
      "khong_ro_cho": false
     },
@@ -23822,6 +24045,45 @@
     "chua_chac": false
    },
    "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_cu_xa_decoux_1942_humazur_29846_1.webp",
+     "nam": "1942",
+     "nam_so": "1942",
+     "thay_gi": "Một trong những biệt thự của cư xá Decoux xây năm 1942: mái dốc, ban công gỗ.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29846",
+     "tac_gia": "Không ghi người chụp — tuần báo Indochine hebdomadaire illustré, 1943, bài \"Dalat\" của A. Berjoan",
+     "co": "1280×833",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_cu_xa_decoux_1942_so_do.webp",
+     "nam": "1942",
+     "nam_so": "1942",
+     "thay_gi": "Sơ đồ cư xá vườn: đường uốn vòng theo sườn đồi, nhà xếp hai bên.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29733",
+     "tac_gia": "Bản vẽ — tuần báo Indochine hebdomadaire illustré, 1942, bài \"La Cité Amiral-Jean-Decoux\"",
+     "co": "1646×1108",
+     "loai": "bản vẽ",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_cu_xa_decoux_1943_humazur_29846_2.webp",
+     "nam": "đầu tháng 1/1943",
+     "nam_so": "1943",
+     "thay_gi": "Toàn cảnh cư xá Decoux: dãy biệt thự mới trên sườn đồi trọc.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29846",
+     "tac_gia": "Không ghi người chụp — tuần báo Indochine hebdomadaire illustré, 1943, bài \"Dalat\" của A. Berjoan",
+     "co": "1769×890",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
     {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua3_cu_xa_decoux_2011_commons_dianeselwyn_07.webp",
      "nam": "2011",

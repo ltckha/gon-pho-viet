@@ -1,0 +1,1894 @@
+[
+ {
+  "id": "truong_nho_tuu_truong",
+  "noi": "petit_lycee",
+  "mo": "Xe chở học trò tới trường",
+  "doan": [
+   {
+    "loi": "Mấy chiếc xe này chở học trò tới. Ngày tựu trường ở Đà Lạt, năm 1930.",
+    "anh": "petit_lycee_1930_humazur_1572_1"
+   },
+   {
+    "loi": "Trên nóc xe còn người lo đống hành lý, dưới đất con nít đứng lố nhố.",
+    "anh": "petit_lycee_1930_humazur_1572_1",
+    "vung": [
+     0.3,
+     0.33,
+     0.42,
+     0.4
+    ],
+    "soi": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "loi": "Hai đứa nón trắng này chắc vừa leo xuống, còn chưa biết đi đâu.",
+    "anh": "petit_lycee_1930_humazur_1572_1",
+    "vung": [
+     0.66,
+     0.4,
+     0.34,
+     0.42
+    ],
+    "soi": [
+     0.55,
+     0.5
+    ]
+   },
+   {
+    "loi": "Trường tên Petit Lycée, trường nhỏ, nằm trên đồi thông cách phố hơn cây số.",
+    "anh": "petit_lycee_1930_humazur_1572_2"
+   },
+   {
+    "loi": "Hồi mới mở, cả trường đúng bốn đứa, sáng đi chiều về.",
+    "anh": "petit_lycee_1930_humazur_1572_2",
+    "vung": [
+     0.3,
+     0.1,
+     0.6,
+     0.55
+    ],
+    "soi": [
+     0.4,
+     0.5
+    ]
+   },
+   {
+    "loi": "Ba năm sau thành một trăm năm mươi mốt, giường nội trú kín hết.",
+    "anh": "petit_lycee_1930_humazur_1572_4"
+   },
+   {
+    "loi": "Trường mở cho con nhà người Âu, nhiều đứa có ba má ở tận Sài Gòn.",
+    "anh": "petit_lycee_1930_humazur_1572_5"
+   },
+   {
+    "loi": "Nhớ nhà thì chờ sáng thứ Năm, cả trường ngồi viết thư, tối tàu chở đi liền.",
+    "anh": "petit_lycee_1930_humazur_1572_5",
+    "vung": [
+     0,
+     0.45,
+     0.8,
+     0.55
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Vậy mà sách trường kể, hết kỳ nghỉ tụi nhỏ còn nôn lên lại.",
+    "anh": "petit_lycee_1930_humazur_1572_8"
+   },
+   {
+    "loi": "Hồi nhỏ bạn có từng đi học xa nhà chưa?"
+   }
+  ],
+  "cach_doc": {
+   "Petit Lycée": "pơ-ti li-xê"
+  },
+  "nguon": [
+   {
+    "cau": "Sách Le petit lycée de Dalat (1930): ảnh \"Une rentrée : l'arrivée des autocars\", in năm 1930",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Sách Le petit lycée de Dalat (1930): trường cách trung tâm hơn 1 km, trên sườn đồi thông, không rào",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Sách Le petit lycée de Dalat (1930): mở 16/9/1927 với 4 học trò ngoại trú; tháng 9/1930 tổng 151 em; 125 chỗ nội trú đều kín",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Sách Le petit lycée de Dalat (1930): chỉ nhận học trò người Âu; phụ huynh ở Sài Gòn, Phnôm Pênh; kỳ nghỉ có người đưa đón học trò tại Sài Gòn",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Sách Le petit lycée de Dalat (1930): sáng thứ Năm 9 giờ rưỡi – 11 giờ viết thư cho cha mẹ, thư đi ngay tàu đêm xuống Sài Gòn",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Sách Le petit lycée de Dalat (1930): có thư phụ huynh kể con nôn hết kỳ nghỉ để lên lại trường. Lời của chính nhà trường nên kể là \"sách trường kể\"",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+    "do_chac": "vừa"
+   }
+  ],
+  "dang": {
+   "title": "Ngày tựu trường ở Đà Lạt năm 1930",
+   "description": "Petit Lycée, trường nhỏ trên đồi thông. Ảnh: sách Le petit lycée de Dalat (1930), Hum@zur, phạm vi công cộng.",
+   "hashtags": [
+    "#DaLat",
+    "#DaLatXua",
+    "#ODaLatVayThoi",
+    "#TuuTruong"
+   ]
+  },
+  "ten_rieng": [],
+  "ngay_kiem": "2027-01-01"
+ },
+ {
+  "id": "truong_nho_thuc_don",
+  "noi": "petit_lycee",
+  "mo": "Học trò xưa ăn gì?",
+  "doan": [
+   {
+    "loi": "Tờ này là thực đơn một tuần của học trò Petit Lycée, tháng 10 năm 1930.",
+    "anh": "petit_lycee_1930_humazur_1572_thuc_don"
+   },
+   {
+    "loi": "Trưa Chủ nhật có cà ri gà ăn với cơm trắng, tráng miệng bánh su kem.",
+    "anh": "petit_lycee_1930_humazur_1572_thuc_don",
+    "vung": [
+     0.05,
+     0.1,
+     0.9,
+     0.17
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Tối thứ Ba ăn bánh crếp, tối thứ Tư tới chuối chiên bột.",
+    "anh": "petit_lycee_1930_humazur_1572_thuc_don",
+    "vung": [
+     0.05,
+     0.33,
+     0.9,
+     0.24
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Thứ Năm thịt bê nấu rau, xong còn miếng bánh dừa.",
+    "anh": "petit_lycee_1930_humazur_1572_thuc_don",
+    "vung": [
+     0.05,
+     0.56,
+     0.9,
+     0.15
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Nhà ăn đây, phòng sáng trưng, cửa vòm cao gần đụng trần.",
+    "anh": "petit_lycee_1930_humazur_1572_3"
+   },
+   {
+    "loi": "Ăn chưa no thì giơ tay, mấy chú nón trắng đem thêm liền.",
+    "anh": "petit_lycee_1930_humazur_1572_3",
+    "vung": [
+     0,
+     0.3,
+     0.45,
+     0.65
+    ],
+    "soi": [
+     0.35,
+     0.45
+    ]
+   },
+   {
+    "loi": "Đầu bữa, đứa nào có toa bác sĩ thì cô y tá gọi lên uống thuốc.",
+    "anh": "petit_lycee_1930_humazur_1572_3",
+    "vung": [
+     0.52,
+     0.3,
+     0.48,
+     0.6
+    ],
+    "soi": [
+     0.4,
+     0.35
+    ]
+   },
+   {
+    "loi": "Sáng ngày thường uống cà phê sữa. Thứ Năm với Chủ nhật mới được sô-cô-la sữa.",
+    "anh": "petit_lycee_1930_humazur_1572_3",
+    "vung": [
+     0.22,
+     0.5,
+     0.5,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Mưa thì có nhà mái che này, tụi nhỏ vẫn chạy giỡn được.",
+    "anh": "petit_lycee_1930_humazur_1572_4"
+   },
+   {
+    "loi": "Món nào trong tờ này bạn muốn ăn thử nhất?"
+   }
+  ],
+  "cach_doc": {
+   "Petit Lycée": "pơ-ti li-xê"
+  },
+  "nguon": [
+   {
+    "cau": "Sách Le petit lycée de Dalat (1930): thực đơn tuần 12–18/10/1930. Chủ nhật 12: cà ri gà, cơm trắng, choux à la crème; tối thứ Ba 14: crêpes; tối thứ Tư 15: beignets de bananes; trưa thứ Năm 16: veau jardinière, tarte à la noix de coco",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Sách Le petit lycée de Dalat (1930): muốn ăn thêm thì giơ tay, người phục vụ (tạp dề trắng, mũ trắng) đem tới ngay",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Sách Le petit lycée de Dalat (1930): y tá có mặt trong bữa, đầu bữa gọi từng em lên uống thuốc, thuốc bổ bác sĩ kê",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Sách Le petit lycée de Dalat (1930): sáng uống cà phê sữa; thứ Năm, Chủ nhật sô-cô-la sữa",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Sách Le petit lycée de Dalat (1930): trời mưa học trò vào đứng dưới préau (nhà mái che); ảnh \"Sous le préau\"",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+    "do_chac": "cao"
+   }
+  ],
+  "dang": {
+   "title": "Thực đơn một tuần của học trò Đà Lạt năm 1930",
+   "description": "Cà ri gà, bánh crếp, chuối chiên. Ảnh và thực đơn: sách Le petit lycée de Dalat (1930), Hum@zur, phạm vi công cộng.",
+   "hashtags": [
+    "#DaLat",
+    "#DaLatXua",
+    "#ODaLatVayThoi",
+    "#AnGiO"
+   ]
+  },
+  "ten_rieng": [],
+  "ngay_kiem": "2027-01-01"
+ },
+ {
+  "id": "truong_nho_rung_thong",
+  "noi": "petit_lycee",
+  "mo": "Trường không có tường rào",
+  "doan": [
+   {
+    "loi": "Ngôi trường này nằm giữa rừng thông, nhìn quanh không thấy tường rào đâu.",
+    "anh": "petit_lycee_1930_humazur_1572_6"
+   },
+   {
+    "loi": "Giờ chơi, đứa thì đá banh trên sân cỏ, đứa chạy tuốt vô rừng.",
+    "anh": "petit_lycee_1930_humazur_1572_6",
+    "vung": [
+     0.45,
+     0.3,
+     0.55,
+     0.5
+    ],
+    "soi": [
+     0.6,
+     0.55
+    ]
+   },
+   {
+    "loi": "Có nhóm bẻ nhánh cây dựng chòi, mấy bé gái ngồi chơi búp bê.",
+    "anh": "petit_lycee_1930_humazur_1572_8"
+   },
+   {
+    "loi": "Mấy đứa nhỏ xíu lượm trái thông, xếp thành hình cái nhà.",
+    "anh": "petit_lycee_1930_humazur_1572_8",
+    "vung": [
+     0,
+     0.55,
+     0.55,
+     0.45
+    ],
+    "soi": [
+     0.45,
+     0.5
+    ]
+   },
+   {
+    "loi": "Tới bữa đi dạo thì đội nón rộng vành, leo đồi ra mấy cái chòi ngắm cảnh.",
+    "anh": "petit_lycee_1930_humazur_1572_7"
+   },
+   {
+    "loi": "Sáng ra khỏi phòng ngủ phải có áo len, vì sớm tối gì cũng lạnh.",
+    "anh": "petit_lycee_1930_humazur_1572_7",
+    "vung": [
+     0,
+     0.4,
+     0.55,
+     0.55
+    ],
+    "soi": [
+     0.4,
+     0.5
+    ]
+   },
+   {
+    "loi": "Vui nhất là báo thức: chuông điện thoại reo ngay trong phòng.",
+    "anh": "petit_lycee_1930_humazur_1572_2"
+   },
+   {
+    "loi": "Nhà cửa rải rác trên đồi, đánh chuông một chỗ thì đâu nghe hết.",
+    "anh": "petit_lycee_1930_humazur_1572_2",
+    "vung": [
+     0.33,
+     0.15,
+     0.6,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Mấy chuyện này chép trong cuốn sách của trường, in năm 1930.",
+    "anh": "petit_lycee_1930_humazur_1572_5"
+   },
+   {
+    "loi": "Sân trường cũ của bạn có gì vui nhất?"
+   }
+  ],
+  "cach_doc": {},
+  "nguon": [
+   {
+    "cau": "Sách Le petit lycée de Dalat (1930): trường không tường rào, sân chơi trên đỉnh đồi, học trò đá banh, chạy trong rừng thưa, dựng chòi bằng nhánh cây, chơi búp bê, xếp đá hay trái thông thành hình nhà",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Sách Le petit lycée de Dalat (1930): đi dạo đội nón kiểu hướng đạo, leo đồi tới các chòi nhỏ do hội du lịch dựng quanh Đà Lạt",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Sách Le petit lycée de Dalat (1930): trước khi ra khỏi phòng ngủ giám thị xem học trò có áo len hay áo khoác, vì sáng và tối luôn lạnh",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Sách Le petit lycée de Dalat (1930): chuông điện ở giữa trường không đủ để đánh thức vì nhà cửa rải rác, nên báo thức bằng chuông điện thoại đặt trong từng phòng ngủ; sách in năm 1930",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/1572",
+    "do_chac": "cao"
+   }
+  ],
+  "dang": {
+   "title": "Ngôi trường giữa rừng thông Đà Lạt, không tường rào",
+   "description": "Petit Lycée năm 1930. Ảnh: sách Le petit lycée de Dalat, Hum@zur, phạm vi công cộng.",
+   "hashtags": [
+    "#DaLat",
+    "#DaLatXua",
+    "#ODaLatVayThoi",
+    "#RungThong"
+   ]
+  },
+  "ten_rieng": [],
+  "ngay_kiem": "2027-01-01"
+ },
+ {
+  "id": "palace_thay_ao",
+  "noi": "khach_san_dalat_palace",
+  "mo": "Khách sạn thay áo",
+  "doan": [
+   {
+    "loi": "Nhìn kỹ nha: đây là khách sạn Langbian Palace trước đợt sửa lớn.",
+    "anh": "khach_san_dalat_palace_1943_humazur_29853_1"
+   },
+   {
+    "loi": "Trên đỉnh nào hoa văn, nào chóp nhọn, bảng tên, không chừa chỗ trống.",
+    "anh": "khach_san_dalat_palace_1943_humazur_29853_1",
+    "vung": [
+     0.05,
+     0,
+     0.9,
+     0.38
+    ],
+    "soi": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "loi": "Dây leo phủ quanh cổng, bậc thềm rộng thênh thang.",
+    "anh": "khach_san_dalat_palace_1943_humazur_29853_1",
+    "vung": [
+     0,
+     0.55,
+     1,
+     0.45
+    ],
+    "soi": [
+     0.45,
+     0.4
+    ]
+   },
+   {
+    "loi": "Qua đầu năm 1943, cũng chỗ đó, hoa văn bay gần hết.",
+    "anh": "khach_san_dalat_palace_1943_humazur_29853_2"
+   },
+   {
+    "loi": "Giàn gỗ còn dựng trước nhà, tường đã trát phẳng lì.",
+    "anh": "khach_san_dalat_palace_1943_humazur_29853_2",
+    "vung": [
+     0,
+     0.42,
+     1,
+     0.58
+    ],
+    "soi": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "loi": "Đứng dưới dốc ngó lên, cả khối nhà giờ vuông vức, gọn gàng.",
+    "anh": "khach_san_dalat_palace_1943_humazur_29853_3"
+   },
+   {
+    "loi": "Báo hồi đó gọi vậy là làm mới, đăng luôn bản vẽ mặt tiền nhìn ra hồ.",
+    "anh": "khach_san_dalat_palace_1943_humazur_29872"
+   },
+   {
+    "loi": "Trong sảnh thì vẽ trần khung gỗ, nền gạch ca rô, ghế bành êm ru.",
+    "anh": "khach_san_dalat_palace_1943_humazur_29872_sanh"
+   },
+   {
+    "loi": "Tới năm 2011 ghé lại coi: vẫn mặt tiền trắng phẳng của đợt sửa ấy.",
+    "anh": "khach_san_dalat_palace_2011_dalat_palace_hotel"
+   },
+   {
+    "loi": "Bạn thích dáng cũ nhiều hoa văn hay dáng bây giờ?"
+   }
+  ],
+  "cach_doc": {
+   "Langbian Palace": "lang-bi-an pa-lát"
+  },
+  "nguon": [
+   {
+    "cau": "Tuần báo Indochine số 128 (11/2/1943), trang \"Les transformations du Langbian-Palace\": ảnh \"Avant les travaux\" và \"État des travaux au début de janvier 1943\"",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29853",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Tuần báo Indochine số 137 (15/4/1943), bài \"La modernisation du Lang Bian Palace\": bản vẽ mặt tiền phía hồ và sảnh",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29872",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Năm 1942 có dự án bỏ trang trí cũ ở mặt tiền; 1943 thành mặt tiền giản dị, dáng còn tới nay (tập trích báo Entreprises coloniales, tr. 38, 41)",
+    "link": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat-Langbiang_Palace.pdf#page=41",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Ảnh mặt tiền chụp năm 2011, Diane Selwyn",
+    "link": "https://commons.wikimedia.org/wiki/File:Dalat_Palace_Hotel.jpg",
+    "do_chac": "cao"
+   }
+  ],
+  "dang": {
+   "title": "Khách sạn Palace Đà Lạt từng có dáng khác hẳn",
+   "description": "Trước và sau đợt sửa năm 1943. Ảnh: tuần báo Indochine, Hum@zur (phạm vi công cộng); Diane Selwyn.",
+   "hashtags": [
+    "#DaLat",
+    "#DaLatXua",
+    "#ODaLatVayThoi",
+    "#DalatPalace"
+   ]
+  },
+  "ten_rieng": [],
+  "ngay_kiem": "2027-01-01"
+ },
+ {
+  "id": "ap_ha_dong_co_cao",
+  "noi": "ap_ha_dong",
+  "mo": "Cỏ cao bằng đầu người",
+  "doan": [
+   {
+    "loi": "Mấy ông áo dài khăn đóng này là dân trồng rau, hình in báo năm 1942.",
+    "anh": "ap_ha_dong_1942_humazur_29796"
+   },
+   {
+    "loi": "Tấm bảng cầm phía trước ghi rõ tên: ấp Hà Đông.",
+    "anh": "ap_ha_dong_1942_humazur_29796",
+    "vung": [
+     0.15,
+     0.45,
+     0.5,
+     0.55
+    ],
+    "soi": [
+     0.45,
+     0.75
+    ]
+   },
+   {
+    "loi": "Bốn năm trước, bảy gia đình từ mấy làng ngoài Bắc dắt nhau lên đây.",
+    "anh": "ap_ha_dong_1942_humazur_29796",
+    "vung": [
+     0,
+     0.35,
+     0.45,
+     0.6
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Chỗ được giao là cái thung lũng, cỏ mọc cao bằng người đứng.",
+    "anh": "ap_ha_dong_1942_humazur_29796",
+    "vung": [
+     0.3,
+     0,
+     0.7,
+     0.45
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Mới đặt chân tới nơi, có người đã thầm tính chuyện quay về.",
+    "anh": "ap_ha_dong_1942_humazur_29796",
+    "vung": [
+     0.5,
+     0.3,
+     0.45,
+     0.65
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Có nhóm về thật, về trước cả vụ rau đầu tiên.",
+    "anh": "ap_ha_dong_1942_humazur_29796",
+    "vung": [
+     0.25,
+     0.25,
+     0.45,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Nông cụ, heo, bò được ứng trước, khỏi lo miếng ăn lúc đầu.",
+    "anh": "ap_ha_dong_1942_humazur_29796",
+    "vung": [
+     0,
+     0.5,
+     0.6,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Ai ở lại thì ráng làm, hơn một năm sau đã tự nuôi được mình.",
+    "anh": "ap_ha_dong_1942_humazur_29796",
+    "vung": [
+     0.1,
+     0.1,
+     0.5,
+     0.45
+    ],
+    "soi": [
+     0.6,
+     0.6
+    ]
+   },
+   {
+    "loi": "Trả xong nợ, họ tự bỏ tiền rước thêm mấy nhà nữa vô.",
+    "anh": "ap_ha_dong_1942_humazur_29796",
+    "vung": [
+     0.45,
+     0.1,
+     0.5,
+     0.5
+    ],
+    "soi": [
+     0.4,
+     0.6
+    ]
+   },
+   {
+    "loi": "Lúc nhà báo ghé, ấp đã hơn hai trăm người, bắp cải với dâu chín đỏ từng luống.",
+    "anh": "ap_ha_dong_1942_humazur_29796",
+    "vung": [
+     0.04,
+     0.05,
+     0.92,
+     0.9
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Nhà bạn có ai gốc ấp Hà Đông không?"
+   }
+  ],
+  "cach_doc": {},
+  "nguon": [
+   {
+    "cau": "Tuần báo Indochine số 122 (31/12/1942), Dinh Am, \"Une visite aux maraîchers de Dalat\": tháng 6/1938, bảy gia đình khoảng 40 người từ Ngọc Hà, Quảng Bá, Nghi Tàm, Tây Tựu, Xuân Tảo, Vạn Phúc (Hà Đông)",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29796",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Cùng bài (tr. X): thung lũng \"cỏ cao bằng người đứng\", nhiều người vừa tới đã thầm tính chuyện về",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29796",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Cùng bài (tr. XI): có người, nhất là nhóm Nghi Tàm, về Bắc trước vụ thu đầu; tháng 8/1939 tự lo đủ sống; được ứng tiền, gạo, nông cụ, heo, bò; 1940–1941 trả hết nợ và tự đưa thêm gia đình vào",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29796",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Cùng bài: cuối năm 1942 có 28 gia đình, hơn 200 người; vườn có bắp cải, dâu chín đỏ",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29796",
+    "do_chac": "cao"
+   }
+  ],
+  "dang": {
+   "title": "Ấp Hà Đông ở Đà Lạt: cỏ cao bằng đầu người",
+   "description": "Lời kể của người trồng rau đăng báo năm 1942. Ảnh: tuần báo Indochine, Hum@zur, phạm vi công cộng.",
+   "hashtags": [
+    "#DaLat",
+    "#DaLatXua",
+    "#ODaLatVayThoi",
+    "#ApHaDong",
+    "#RauDaLat"
+   ]
+  },
+  "ten_rieng": [],
+  "ngay_kiem": "2027-01-01"
+ },
+ {
+  "id": "ankroet_dao_ham",
+  "noi": "xua_dap_ankroet",
+  "mo": "Xây đập giữa đồi thông",
+  "doan": [
+   {
+    "loi": "Giữa đồi thông thưa, người ta đang đào đất xây đập. Hình in báo năm 1943.",
+    "anh": "ankroet_1943_humazur_29853"
+   },
+   {
+    "loi": "Nhóm này đứng trên bờ coi, dưới kia đất đá còn ngổn ngang.",
+    "anh": "ankroet_1943_humazur_29853",
+    "vung": [
+     0,
+     0.33,
+     0.55,
+     0.55
+    ],
+    "soi": [
+     0.35,
+     0.45
+    ]
+   },
+   {
+    "loi": "Khúc sông Đa Dâng này có hai cái thác, đây là thác lớn.",
+    "anh": "ankroet_1943_humazur_29874_1"
+   },
+   {
+    "loi": "Kỹ sư tính chặn nước phía trên, rồi dẫn qua cái hầm xuyên núi.",
+    "anh": "ankroet_1943_humazur_29874_2"
+   },
+   {
+    "loi": "Hầm dài năm trăm mười mét, đào từ hai đầu đào vô.",
+    "anh": "ankroet_1943_humazur_29853",
+    "vung": [
+     0.3,
+     0,
+     0.7,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Dốc đứng quá, máy phải tháo rời từng khúc, dùng tời kéo lên.",
+    "anh": "ankroet_1943_humazur_29853",
+    "vung": [
+     0.4,
+     0.45,
+     0.6,
+     0.55
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Tua-bin thì lấy lại từ một mỏ vàng cũ ngoài Bắc.",
+    "anh": "ankroet_1943_humazur_29874_3"
+   },
+   {
+    "loi": "Quanh vùng hồi đó đồi cỏ trống trơn, thông mọc từng cụm.",
+    "anh": "ankroet_1943_humazur_29874_3",
+    "vung": [
+     0,
+     0.1,
+     0.6,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Xây xong đập sẽ có cái hồ dài ba cây số nằm phía trên.",
+    "anh": "ankroet_1943_humazur_29874_3",
+    "vung": [
+     0.35,
+     0,
+     0.65,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Nhưng kỹ sư hứa vẫn chừa nước cho thác, để cảnh đẹp còn nguyên.",
+    "anh": "ankroet_1943_humazur_29874_2",
+    "vung": [
+     0.3,
+     0.2,
+     0.7,
+     0.6
+    ],
+    "soi": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "loi": "Bạn đã ra tới thác Ankroët bao giờ chưa?"
+   }
+  ],
+  "cach_doc": {
+   "Ankroët": "ăng-cờ-rô-ét"
+  },
+  "nguon": [
+   {
+    "cau": "Tuần báo Indochine số 128 (11/2/1943): ảnh công trường \"Aménagements hydroélectriques d'Ankroët. Le barrage\"",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29853",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "R. Planté, \"L'électrification des chutes d'Ankroët\", Indochine số 138 (22/4/1943): hai thác, đập phía trên thác thứ nhất, hầm dài 510 m đào từ hai đầu; đập tạo hồ dài 3 km",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29874",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Cùng bài: máy hơi nước, máy nén phải tháo rời, dùng tời kéo lên sườn dốc",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29874",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Cùng bài: tua-bin, máy phát lấy từ nhà máy Bảo Lạc của một mỏ vàng ở Thượng du Bắc Kỳ đã ngừng nhiều năm",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29874",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Cùng bài: chỉ lấy 1 m³ nước mỗi giây, thác vẫn giữ dáng — đây là lời hứa lúc đang xây",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29874",
+    "do_chac": "vừa"
+   }
+  ],
+  "dang": {
+   "title": "Người ta xây đập Ankroët như thế nào?",
+   "description": "Công trường giữa đồi thông năm 1943. Ảnh: tuần báo Indochine, Hum@zur, phạm vi công cộng.",
+   "hashtags": [
+    "#DaLat",
+    "#DaLatXua",
+    "#ODaLatVayThoi",
+    "#Ankroet",
+    "#SuoiVang"
+   ]
+  },
+  "ten_rieng": [
+   "ankroët",
+   "đa dâng"
+  ],
+  "ngay_kiem": "2027-01-01"
+ },
+ {
+  "id": "ankroet_bon_tam_nai",
+  "noi": "xua_dap_ankroet",
+  "mo": "Bồn tắm của nai",
+  "doan": [
+   {
+    "loi": "Thác này ngày xưa là chỗ đi chơi xa của người lên Đà Lạt.",
+    "anh": "ankroet_1943_humazur_29874_2"
+   },
+   {
+    "loi": "Sách du lịch từ năm 1914 đã mách khách ra đây ngoạn cảnh.",
+    "anh": "ankroet_1943_humazur_29874_1"
+   },
+   {
+    "loi": "Muốn xuống tận chân thác phải qua hai bến đò, leo thêm con dốc.",
+    "anh": "ankroet_1943_humazur_29874_1",
+    "vung": [
+     0.05,
+     0.5,
+     0.95,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "loi": "Phía trên có dựng cái chòi, đứng đó ngó thẳng xuống dòng nước.",
+    "anh": "ankroet_1943_humazur_29874_1",
+    "vung": [
+     0.05,
+     0.05,
+     0.9,
+     0.45
+    ],
+    "soi": [
+     0.5,
+     0.6
+    ]
+   },
+   {
+    "loi": "Trong bụi rậm quanh hẻm núi, lan rừng mọc đẹp lắm.",
+    "anh": "ankroet_1943_humazur_29874_2",
+    "vung": [
+     0,
+     0,
+     0.55,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Đường ra đi ngang mấy ngọn đồi cỏ như vầy, mười mấy cây số.",
+    "anh": "ankroet_1943_humazur_29874_3"
+   },
+   {
+    "loi": "Đi bộ cũng được, không thì kêu xe kéo từ Đankia ra.",
+    "anh": "ankroet_1943_humazur_29874_1",
+    "vung": [
+     0.05,
+     0.25,
+     0.9,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Dưới nữa là thác nhỏ, nước luồn qua khe rồi nằm im trong vũng đá.",
+    "anh": "ankroet_1943_humazur_29874_4"
+   },
+   {
+    "loi": "Người Pháp đặt tên cái vũng này là Bồn tắm của nai.",
+    "anh": "ankroet_1943_humazur_29874_4",
+    "vung": [
+     0,
+     0.45,
+     0.62,
+     0.55
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Nghe cái tên là tưởng tượng ra cảnh nai rủ nhau xuống suối.",
+    "anh": "ankroet_1943_humazur_29874_4",
+    "vung": [
+     0.3,
+     0,
+     0.7,
+     0.65
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Cho đặt tên lại, bạn sẽ gọi cái vũng ấy là gì?"
+   }
+  ],
+  "cach_doc": {},
+  "nguon": [
+   {
+    "cau": "Sách Guide de l'Annam (Eberhardt, 1914), tr. 24: đi chơi thác Ankroët cách Đà Lạt 16 km",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/26822",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Bouvard & Millet 1920 (PDF tr. 51–52): đi đường Đankia 17 km hoặc lối mòn 13 km; từ Đankia đi bộ hay xe kéo; chòi ngắm phía trên thác, bờ trái; qua hai bến đò rồi leo dốc; lan rừng trong bụi quanh hẻm núi (bản scan Gallica)",
+    "link": "https://github.com/ltckha/gon-pho-viet/blob/main/docs/research/tu_lieu_xua/bouvard_millet_1920.json",
+    "do_chac": "vừa"
+   },
+   {
+    "cau": "R. Planté, Indochine số 138 (22/4/1943): dưới thác thứ hai nước lặng lại trong một vũng đá đẹp, \"le Bain des Biches\" (Bồn tắm của nai cái). Cùng số báo, trang PDF 15: hai ảnh đang dùng đều là \"La grande chute\" (thác lớn); ảnh đúng cái vũng nằm ở trang PDF 16, \"Le Bain des Biches. En face : La petite chute\"",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29874",
+    "do_chac": "cao"
+   }
+  ],
+  "dang": {
+   "title": "Bồn tắm của nai ở thác Ankroët",
+   "description": "Chuyện đi chơi thác hồi xưa. Ảnh: tuần báo Indochine (1943), Hum@zur, phạm vi công cộng.",
+   "hashtags": [
+    "#DaLat",
+    "#DaLatXua",
+    "#ODaLatVayThoi",
+    "#Ankroet"
+   ]
+  },
+  "ten_rieng": [],
+  "ngay_kiem": "2027-01-01"
+ },
+ {
+  "id": "lycee_yersin_nha_cong",
+  "noi": "duong_yersin",
+  "mo": "Dãy nhà cong như cái quạt",
+  "doan": [
+   {
+    "loi": "Ngửa cổ lên coi: cả dãy nhà uốn cong như cái quạt mở.",
+    "anh": "lycee_yersin_1943_humazur_29853"
+   },
+   {
+    "loi": "Vòm gạch nối vòm gạch, chạy vòng theo sườn đồi.",
+    "anh": "lycee_yersin_1943_humazur_29853",
+    "vung": [
+     0.15,
+     0.4,
+     0.75,
+     0.6
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Cuối dãy là cái tháp mái nhọn, đứng xa cũng thấy.",
+    "anh": "lycee_yersin_1943_humazur_29853",
+    "vung": [
+     0.6,
+     0,
+     0.4,
+     0.6
+    ],
+    "soi": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "loi": "Đây là Lycée Yersin, trường trung học thời Pháp của Đà Lạt.",
+    "anh": "lycee_yersin_1942_humazur_29690_1"
+   },
+   {
+    "loi": "Ông Moncet vẽ kiểu. Hai tấm này in báo đầu năm 1942.",
+    "anh": "lycee_yersin_1942_humazur_29690_2"
+   },
+   {
+    "loi": "Gạch đỏ với ngói đen, báo kể là chở từ bên Pháp qua.",
+    "anh": "lycee_yersin_1942_humazur_29690_2",
+    "vung": [
+     0.2,
+     0,
+     0.7,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Báo xưa kể nhà mới xây xong chưa vô ở liền được, học trò phải học nhờ trường nhỏ.",
+    "anh": "lycee_yersin_1942_humazur_29690_2",
+    "vung": [
+     0.05,
+     0.5,
+     0.9,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Trường lớn trường nhỏ nằm hai đầu thành phố, có xe buýt chở qua lại.",
+    "anh": "lycee_yersin_1942_humazur_29690_1",
+    "vung": [
+     0.3,
+     0.5,
+     0.7,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Tháp cao năm mươi bốn mét, mà có tờ báo kể bên trong không treo chuông.",
+    "anh": "lycee_yersin_1942_humazur_29690_1",
+    "vung": [
+     0.5,
+     0,
+     0.5,
+     0.55
+    ],
+    "soi": [
+     0.6,
+     0.45
+    ]
+   },
+   {
+    "loi": "Nay là Trường Cao đẳng Đà Lạt, di tích kiến trúc cấp quốc gia.",
+    "anh": "lycee_yersin_1942_humazur_29690_2",
+    "vung": [
+     0.3,
+     0.25,
+     0.7,
+     0.65
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Bạn có quen ai từng học ở đây không?"
+   }
+  ],
+  "cach_doc": {
+   "Lycée Yersin": "li-xê y-éc-xanh",
+   "Moncet": "mông-xê"
+  },
+  "nguon": [
+   {
+    "cau": "Tuần báo Indochine số 73 (22/1/1942): hai ảnh \"Le Lycée Yersin à Dalat\", ảnh Hesbay, kiến trúc sư Moncet",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29690",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Tuần báo Indochine số 128 (11/2/1943), ảnh bìa dãy nhà cong, Hesbay",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29853",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Nhân Dân: dãy lớp vòng cung theo sườn đồi; gạch đỏ, ngói đá đen chở từ Pháp; tháp cao 54 m; nay là Trường Cao đẳng Đà Lạt, di tích kiến trúc cấp quốc gia",
+    "link": "https://nhandan.vn/doc-dao-kien-truc-truong-cao-dang-da-lat-post958014.html",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "L'Avenir du Tonkin 6/8/1931: nhà xong nhưng còn \"trop frais\" (mới quá), vì vệ sinh chưa cho học trò vào; trường tính xếp chỗ học tạm ở Petit Lycée",
+    "link": "https://www.entreprises-coloniales.fr/inde-indochine/Lycee_Yersin-Dalat.pdf#page=4",
+    "do_chac": "vừa"
+   },
+   {
+    "cau": "P. Munier, Indochine số 28 (13/3/1941): hai trường ở hai đầu thành phố, có xe buýt đưa đón",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29570",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Tuổi Trẻ 14/9/2003: tháp không treo chuông (chỉ một báo)",
+    "link": "https://tuoitre.vn/dau-an-yersin-1298.htm",
+    "do_chac": "vừa"
+   }
+  ],
+  "dang": {
+   "title": "Dãy nhà cong như cái quạt ở Đà Lạt",
+   "description": "Lycée Yersin, nay là Trường Cao đẳng Đà Lạt. Ảnh: Hesbay, tuần báo Indochine 1942–1943, Hum@zur, phạm vi công cộng.",
+   "hashtags": [
+    "#DaLat",
+    "#DaLatXua",
+    "#ODaLatVayThoi",
+    "#LyceeYersin",
+    "#CaoDangDaLat"
+   ]
+  },
+  "ten_rieng": [],
+  "ngay_kiem": "2027-01-01"
+ },
+ {
+  "id": "ho_xuan_huong_thuo_dau",
+  "noi": "ho_xuan_huong",
+  "mo": "Hồ Xuân Hương thuở đầu",
+  "doan": [
+   {
+    "loi": "Mặt nước phẳng lì, cây cao soi bóng. Đây là hồ Xuân Hương thuở đầu.",
+    "anh": "ho_xuan_huong_1919_humazur_6291_ben_phai"
+   },
+   {
+    "loi": "Cành khô nằm ngổn ngang sát mép nước, bờ còn y như rừng.",
+    "anh": "ho_xuan_huong_1919_humazur_6291_ben_phai",
+    "vung": [
+     0,
+     0.5,
+     1,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Thời Pháp nơi này có tên là Grand Lac, tức Hồ Lớn.",
+    "anh": "ho_xuan_huong_1919_humazur_6291_ben_trai"
+   },
+   {
+    "loi": "Năm 1930, ngồi trên máy bay ngó xuống: đất quanh hồ trống trơn, nhà lác đác.",
+    "anh": "ho_xuan_huong_1930_humazur_10140"
+   },
+   {
+    "loi": "Con đường này đắp ngang qua đầu hồ, tới cuối thì uốn cong.",
+    "anh": "ho_xuan_huong_1930_humazur_10140",
+    "vung": [
+     0.35,
+     0.35,
+     0.35,
+     0.65
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Tòa nhà trắng trên đồi nhiều khả năng là khách sạn Palace.",
+    "anh": "ho_xuan_huong_1930_humazur_10140",
+    "vung": [
+     0.28,
+     0.1,
+     0.4,
+     0.4
+    ],
+    "soi": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "loi": "Qua năm 1943, có hai cây thông lớn đứng canh hai bên bờ.",
+    "anh": "ho_xuan_huong_1943_humazur_29853"
+   },
+   {
+    "loi": "Mây in xuống nước, báo lấy luôn tấm này mở đầu bài viết.",
+    "anh": "ho_xuan_huong_1943_humazur_29853",
+    "vung": [
+     0.2,
+     0.3,
+     0.6,
+     0.7
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Một nhà báo khen: đắp được cái hồ này là ý hay, là điều tuyệt diệu.",
+    "anh": "ho_xuan_huong_1943_humazur_29846"
+   },
+   {
+    "loi": "Bạn thích đi vòng hồ buổi sáng hay buổi tối?"
+   }
+  ],
+  "cach_doc": {
+   "Palace": "pa-lát",
+   "Grand Lac": "gờ-răng lắc"
+  },
+  "nguon": [
+   {
+    "cau": "Ảnh \"Le lac de Dalat\", sách L'Indochine française, ảnh chụp 1917–1919",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/6291",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Ảnh máy bay năm 1930; toà nhà trắng \"nhiều khả năng\" là Langbian Palace là nhận xét khi xem ảnh",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/10140",
+    "do_chac": "vừa"
+   },
+   {
+    "cau": "Thời Pháp hồ tên Grand Lac (Hồ Lớn)",
+    "link": "https://www.vietnamtourism.com/vi/quang-truong-lam-vien-va-ho-xuan-huong-o-a-lat-huong-dan-ay",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Tuần báo Indochine số 128 (11/2/1943), ảnh Hesbay mở đầu bài \"Dalat\"",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29853",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "P. Munier, Indochine số 28 (13/3/1941): \"La belle idée, la merveille, aura été ce lac artificiel\"",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29570",
+    "do_chac": "cao"
+   }
+  ],
+  "dang": {
+   "title": "Hồ Xuân Hương hồi bờ còn như rừng",
+   "description": "Ba thời của một mặt hồ. Ảnh: Hum@zur, phạm vi công cộng.",
+   "hashtags": [
+    "#DaLat",
+    "#DaLatXua",
+    "#ODaLatVayThoi",
+    "#HoXuanHuong"
+   ]
+  },
+  "ten_rieng": [],
+  "ngay_kiem": "2027-01-01"
+ },
+ {
+  "id": "cu_xa_dong_con",
+  "noi": "xua3_cu_xa_decoux",
+  "mo": "Xóm nghỉ cho nhà đông con",
+  "doan": [
+   {
+    "loi": "Căn nhà mái dốc, ban công gỗ này xây ở Đà Lạt năm 1942.",
+    "anh": "cu_xa_decoux_1942_humazur_29846_1"
+   },
+   {
+    "loi": "Nó thuộc một xóm biệt thự mới, nằm trên đồi phía bắc Đà Lạt.",
+    "anh": "cu_xa_decoux_1943_humazur_29846_2"
+   },
+   {
+    "loi": "Cả xóm lúc đầu ba chục căn, kiểu nhà đơn giản mà xinh.",
+    "anh": "cu_xa_decoux_1943_humazur_29846_2",
+    "vung": [
+     0.05,
+     0.1,
+     0.65,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Xóm này không dành cho người giàu, mà cho gia đình đông con.",
+    "anh": "cu_xa_decoux_1942_humazur_29846_1",
+    "vung": [
+     0.05,
+     0.1,
+     0.6,
+     0.8
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Mỗi nhà thuê được hai tháng, bàn ghế giường tủ có sẵn hết.",
+    "anh": "cu_xa_decoux_1942_humazur_29846_1",
+    "vung": [
+     0.38,
+     0.25,
+     0.55,
+     0.65
+    ],
+    "soi": [
+     0.4,
+     0.4
+    ]
+   },
+   {
+    "loi": "Coi bản vẽ nè: đường uốn vòng theo sườn đồi, đất chia lô hai bên.",
+    "anh": "cu_xa_decoux_1942_so_do"
+   },
+   {
+    "loi": "Góc dưới còn ghi chừa chỗ làm chợ, trường học, trạm y tế, sân vận động.",
+    "anh": "cu_xa_decoux_1942_so_do",
+    "vung": [
+     0,
+     0.6,
+     0.5,
+     0.4
+    ],
+    "soi": [
+     0.35,
+     0.55
+    ]
+   },
+   {
+    "loi": "Khởi công đầu tháng bảy, tới Tết là xong đợt đầu, lẹ thiệt.",
+    "anh": "cu_xa_decoux_1943_humazur_29846_2",
+    "vung": [
+     0.3,
+     0.1,
+     0.7,
+     0.6
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Tụi mình mới thấy một nguồn ghi chỗ đó nay là khu Đại học Yersin.",
+    "anh": "cu_xa_decoux_1943_humazur_29846_2",
+    "vung": [
+     0,
+     0.4,
+     0.8,
+     0.6
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Bạn có biết căn nào của xóm này còn sót lại không?"
+   }
+  ],
+  "cach_doc": {
+   "Yersin": "y-éc-xanh"
+  },
+  "nguon": [
+   {
+    "cau": "A. Berjoan, \"Dalat\", Indochine số 126 (28/1/1943): ảnh một trong ba mươi biệt thự xây năm 1942 và toàn cảnh đầu tháng 1/1943; khu ở phía bắc, ba mươi căn gần xong, dành cho gia đình không dư dả",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29846",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "La Volonté indochinoise 11 và 20/1/1943, L'Écho annamite 6/7/1942: khởi công đầu tháng 7/1942, Tết 1943 xong 30 nhà có đồ gỗ, mỗi lượt thuê 2 tháng, cho gia đình ít nhất hai con",
+    "link": "https://www.entreprises-coloniales.fr/inde-indochine/Dalat_Station_d_altitude.pdf#page=158",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Sơ đồ cư xá vườn, chú giải: bể nước, chợ, trường học, trạm y tế, sân vận động (Indochine 1942)",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29733",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Tuổi Trẻ 2014 (đăng lại Thư viện Lâm Đồng): khu vực Đại học Yersin ngày nay — chỉ một nguồn",
+    "link": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=van-hoi-trat-tu_93",
+    "do_chac": "chưa chắc"
+   }
+  ],
+  "dang": {
+   "title": "Xóm biệt thự Đà Lạt xây cho nhà đông con",
+   "description": "Ba chục căn nhà mái dốc năm 1942. Ảnh: tuần báo Indochine, Hum@zur, phạm vi công cộng.",
+   "hashtags": [
+    "#DaLat",
+    "#DaLatXua",
+    "#ODaLatVayThoi",
+    "#BietThuDaLat"
+   ]
+  },
+  "ten_rieng": [],
+  "ngay_kiem": "2027-01-01"
+ },
+ {
+  "id": "ngoan_muc_ngo_bien",
+  "noi": "dd1_deo_ngoan_muc_bellevue",
+  "mo": "Đứng trên đèo ngó ra biển",
+  "doan": [
+   {
+    "loi": "Ngày xưa từ Phan Rang lên Đà Lạt là phải leo con đèo này.",
+    "anh": "deo_ngoan_muc_1941_humazur_29570_1"
+   },
+   {
+    "loi": "Một bên vách núi, bên kia là bức tường đá thấp sát vực.",
+    "anh": "deo_ngoan_muc_1941_humazur_29570_1",
+    "vung": [
+     0,
+     0.45,
+     0.65,
+     0.55
+    ],
+    "soi": [
+     0.45,
+     0.5
+    ]
+   },
+   {
+    "loi": "Có một người đứng giữa đường, nhìn mới thấy đèo vắng cỡ nào.",
+    "anh": "deo_ngoan_muc_1941_humazur_29570_1",
+    "vung": [
+     0.42,
+     0.35,
+     0.42,
+     0.4
+    ],
+    "soi": [
+     0.48,
+     0.5
+    ]
+   },
+   {
+    "loi": "Sách in năm 1920 tả mấy khúc quanh ở đây đi muốn chóng mặt.",
+    "anh": "deo_ngoan_muc_1941_humazur_29570_1",
+    "vung": [
+     0.3,
+     0,
+     0.7,
+     0.55
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Lên tới đỉnh, cao gần ngàn mét, có chỗ tên Bellevue, nghĩa là cảnh đẹp.",
+    "anh": "deo_ngoan_muc_1941_humazur_29570_2"
+   },
+   {
+    "loi": "Cái chòi mái tranh, mấy cây cột gỗ, chắc dựng cho khách nghỉ chân.",
+    "anh": "deo_ngoan_muc_1941_humazur_29570_2",
+    "vung": [
+     0.3,
+     0,
+     0.7,
+     0.6
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Theo sách, ngó xuống là đồng bằng trải rộng tới tận chân núi.",
+    "anh": "deo_ngoan_muc_1941_humazur_29570_2",
+    "vung": [
+     0,
+     0.45,
+     0.6,
+     0.55
+    ],
+    "soi": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "loi": "Sách xưa nói hôm nào trời thật trong còn thấy được biển.",
+    "anh": "deo_ngoan_muc_1941_humazur_29570_2",
+    "vung": [
+     0,
+     0.2,
+     0.55,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.6
+    ]
+   },
+   {
+    "loi": "Giờ mình gọi là đèo Ngoạn Mục, nghe cũng hợp với cảnh đẹp như vầy.",
+    "anh": "dd1_deo_ngoan_muc_bellevue_2009_commons_nguyenthanhquang"
+   },
+   {
+    "loi": "Bạn qua đèo Ngoạn Mục có lần nào thấy biển chưa?"
+   }
+  ],
+  "cach_doc": {
+   "Bellevue": "ben-vuy"
+  },
+  "nguon": [
+   {
+    "cau": "Tuần báo Indochine số 28 (13/3/1941), tr. 11: ảnh \"Bellevue : la montée vers Dalat\" và \"Bellevue\"",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29570",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Bouvard & Millet 1920 (PDF tr. 41): khúc quanh chóng mặt, đồng bằng Phan Rang trải tới chân vách núi (bản scan Gallica)",
+    "link": "https://github.com/ltckha/gon-pho-viet/blob/main/docs/research/tu_lieu_xua/bouvard_millet_1920.json",
+    "do_chac": "vừa"
+   },
+   {
+    "cau": "Madrolle 1926 (PDF tr. 82): Bellevue cao 980 m, ngày thật trong thấy đường biển; sách Cao nguyên miền Thượng 1969 cũng kể ngắm biển từ đèo",
+    "link": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=lich-su-tinh-tuyen-duc_220",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Bellevue là đèo Ngoạn Mục ngày nay, đỉnh đèo 980 m",
+    "link": "https://vi.wikipedia.org/w/index.php?title=%C4%90%C3%A8o_Ngo%E1%BA%A1n_M%E1%BB%A5c&oldid=75856496",
+    "do_chac": "cao"
+   }
+  ],
+  "dang": {
+   "title": "Đèo Ngoạn Mục xưa: đứng trên đèo ngó ra biển",
+   "description": "Ảnh năm 1941: tuần báo Indochine, Hum@zur (phạm vi công cộng); ảnh 2009: Nguyễn Thanh Quang (CC BY-SA 3.0).",
+   "hashtags": [
+    "#DaLat",
+    "#DaLatXua",
+    "#ODaLatVayThoi",
+    "#DeoNgoanMuc"
+   ]
+  },
+  "ten_rieng": [],
+  "ngay_kiem": "2027-01-01"
+ },
+ {
+  "id": "cho_cu_cai_thap",
+  "noi": "xua2_bon_rap_chieu_bong_1953",
+  "mo": "Cái tháp bên chợ cũ",
+  "doan": [
+   {
+    "loi": "Đây là chợ Đà Lạt năm 1942. Nhớ kỹ cái tháp bên phải nha.",
+    "anh": "cho_da_lat_cu_1942_humazur_29774"
+   },
+   {
+    "loi": "Trước chợ có xe ngựa, bánh gỗ to đùng, nan hoa thấy rõ.",
+    "anh": "cho_da_lat_cu_1942_humazur_29774",
+    "vung": [
+     0,
+     0.55,
+     0.5,
+     0.42
+    ],
+    "soi": [
+     0.4,
+     0.5
+    ]
+   },
+   {
+    "loi": "Người đội nón lá đi ngang, bóng đổ dài dưới nắng.",
+    "anh": "cho_da_lat_cu_1942_humazur_29774",
+    "vung": [
+     0.5,
+     0.58,
+     0.5,
+     0.4
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Nhìn kỹ dưới mái hiên, người đi chợ đứng chật kín.",
+    "anh": "cho_da_lat_cu_1942_humazur_29774",
+    "vung": [
+     0.1,
+     0.5,
+     0.6,
+     0.25
+    ],
+    "soi": [
+     0.5,
+     0.6
+    ]
+   },
+   {
+    "loi": "Trên cửa có phù điêu tròn, phía dưới là ba ô thông gió.",
+    "anh": "cho_da_lat_cu_1942_humazur_29774",
+    "vung": [
+     0.15,
+     0.35,
+     0.58,
+     0.3
+    ],
+    "soi": [
+     0.5,
+     0.45
+    ]
+   },
+   {
+    "loi": "Cái tháp thì cao vượt hẳn lên, chắc đứng đâu quanh chợ cũng ngó thấy.",
+    "anh": "cho_da_lat_cu_1942_humazur_29774",
+    "vung": [
+     0.58,
+     0,
+     0.42,
+     0.6
+    ],
+    "soi": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "loi": "Về sau chợ dời xuống thung lũng, nhiều người kể nhà này sửa thành rạp Hòa Bình.",
+    "anh": "khu_hoa_binh_2011_cinema_da_lat_01"
+   },
+   {
+    "loi": "Năm 2011 ra coi, chỗ đó vẫn có ngọn tháp vuông.",
+    "anh": "khu_hoa_binh_2011_cinema_da_lat_01",
+    "vung": [
+     0.45,
+     0.1,
+     0.45,
+     0.65
+    ],
+    "soi": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "loi": "Mặt trước thêm mái hiên cột trắng, pa-nô treo kín.",
+    "anh": "khu_hoa_binh_2011_cinema_da_lat_01",
+    "vung": [
+     0.15,
+     0.4,
+     0.7,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Vòng qua hông thì vẫn thấy dãy nhà dài của khu chợ xưa.",
+    "anh": "xua2_bon_rap_chieu_bong_1953_2011_khu_hoa_binh_da_lat_03"
+   },
+   {
+    "loi": "Bạn từng coi phim gì ở rạp này?"
+   }
+  ],
+  "cach_doc": {},
+  "nguon": [
+   {
+    "cau": "Tuần báo Indochine số 114 (5/11/1942), ảnh bìa \"Le marché de Dalat\", Young",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29774",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Chợ chính trước 1960 ở chỗ rạp Hòa Bình (Nguyễn Hữu Tranh, Xưa & Nay số 150, 10/2003)",
+    "link": "https://thuvienlamdong.org.vn/chi-tiet-tin-tuc/?param=da-lat-nam-1953_219",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Chợ mới xây từ 1958 dưới vùng thung lũng sình, năm xong 1960 (có nguồn ghi 1962)",
+    "link": "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_%C4%90%C3%A0_L%E1%BA%A1t",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Ảnh rạp Hòa Bình năm 2011, Diane Selwyn: tháp vuông, mái hiên cột trắng, pa-nô; dãy nhà dài bên hông",
+    "link": "https://commons.wikimedia.org/wiki/File:Cinema_Da_Lat_01.JPG",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Nguồn lệch: phần nhiều ghi chợ cũ sửa thành rạp; Biên niên sử (Wikipedia) ghi chợ cũ bị phá năm 1958 để làm nhà hát, Tuổi Trẻ 2026 ghi rạp xây từ 1952 → lời kể nói \"nhiều người kể\", không nói tháp còn nguyên",
+    "link": "https://vi.wikipedia.org/wiki/Bi%C3%AAn_ni%C3%AAn_s%E1%BB%AD_%C4%90%C3%A0_L%E1%BA%A1t",
+    "do_chac": "chưa chắc"
+   }
+  ],
+  "dang": {
+   "title": "Cái tháp ở chợ cũ Đà Lạt, xưa và nay",
+   "description": "Chợ năm 1942 và rạp Hòa Bình năm 2011. Ảnh: Young, tuần báo Indochine, Hum@zur (phạm vi công cộng); Diane Selwyn (phạm vi công cộng và CC BY-SA 3.0).",
+   "hashtags": [
+    "#DaLat",
+    "#DaLatXua",
+    "#ODaLatVayThoi",
+    "#RapHoaBinh",
+    "#KhuHoaBinh"
+   ]
+  },
+  "ten_rieng": [],
+  "ngay_kiem": "2027-01-01"
+ },
+ {
+  "id": "bien_duc_trong_rung",
+  "noi": "nha_nguyen_bien_duc",
+  "mo": "Tu viện giấu trong rừng",
+  "doan": [
+   {
+    "loi": "Ngôi nhà nguyện mái thấp này dựng tạm, từ năm 1936, nép dưới tán cây.",
+    "anh": "nha_nguyen_bien_duc_1936_humazur_30123_tam"
+   },
+   {
+    "loi": "Trên nóc chỉ có một cây thánh giá nhỏ, nhìn kỹ mới thấy.",
+    "anh": "nha_nguyen_bien_duc_1936_humazur_30123_tam",
+    "vung": [
+     0.12,
+     0.08,
+     0.5,
+     0.6
+    ],
+    "soi": [
+     0.3,
+     0.3
+    ]
+   },
+   {
+    "loi": "Mấy thầy dòng Biển Đức dùng tạm vậy chừng bốn năm.",
+    "anh": "nha_nguyen_bien_duc_1936_humazur_30123_tam",
+    "vung": [
+     0.35,
+     0.4,
+     0.6,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Rồi họ xây tu viện này: chân tường đá, tháp vuông, cửa vòm nhọn.",
+    "anh": "nha_nguyen_bien_duc_1944_humazur_30123"
+   },
+   {
+    "loi": "Đứng dưới ngó lên giống lâu đài trong truyện cổ tích.",
+    "anh": "nha_nguyen_bien_duc_1944_humazur_30123",
+    "vung": [
+     0.18,
+     0.05,
+     0.42,
+     0.9
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Nhìn quanh cửa coi: đá ghép từng viên, gồ ghề mà thẳng thớm.",
+    "anh": "nha_nguyen_bien_duc_1944_humazur_30123",
+    "vung": [
+     0.2,
+     0.3,
+     0.45,
+     0.65
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Dãy nhà dài nối theo phía sau, thông mọc sát bên.",
+    "anh": "nha_nguyen_bien_duc_1944_humazur_30123",
+    "vung": [
+     0.5,
+     0.15,
+     0.5,
+     0.7
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Báo kể đây là dấu chân đầu tiên của dòng này ở Việt Nam.",
+    "anh": "nha_nguyen_bien_duc_1944_humazur_30123",
+    "vung": [
+     0,
+     0.3,
+     0.5,
+     0.7
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Sau đó các thầy dời ra Huế, tu viện thành trường học của mấy sơ.",
+    "anh": "nha_nguyen_bien_duc_1944_humazur_30123",
+    "vung": [
+     0.25,
+     0.35,
+     0.5,
+     0.6
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Có lúc bỏ hoang, giờ giao cho trường Kiến trúc sửa theo dáng cũ.",
+    "anh": "nha_nguyen_bien_duc_1944_humazur_30123",
+    "vung": [
+     0.1,
+     0,
+     0.8,
+     0.8
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Bạn đã ghé tu viện cũ này lần nào chưa?"
+   }
+  ],
+  "cach_doc": {},
+  "nguon": [
+   {
+    "cau": "Tuần báo Indochine số 182 (24/2/1944): ảnh \"Chapelle provisoire sur la Concession Miéville (1936-1940)\" và \"Le Monastère de Dalat\"",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/30123",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Tuổi Trẻ 3/3/2021: dấu chân đầu tiên của đan sĩ Biển Đức từ phương Tây vào Việt Nam; 1954 chuyển ra Huế, nhượng cho nữ tu, xây lớp học; có thời bỏ hoang",
+    "link": "https://tuoitre.vn/so-phan-nao-cho-tu-vien-co-cua-da-lat-20210303084826729.htm",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Thanh Niên 2025: khuôn viên giao Trường Đại học Kiến trúc TP.HCM, trùng tu giữ năm khối công trình",
+    "link": "https://thanhnien.vn/thuc-hu-chuyen-truong-dai-hoc-kien-truc-thao-do-tu-vien-co-o-da-lat-1851253420.htm",
+    "do_chac": "cao"
+   }
+  ],
+  "dang": {
+   "title": "Tu viện giấu trong rừng thông Đà Lạt",
+   "description": "Tu viện Biển Đức xưa. Ảnh: tuần báo Indochine (1944), Hum@zur, phạm vi công cộng.",
+   "hashtags": [
+    "#DaLat",
+    "#DaLatXua",
+    "#ODaLatVayThoi",
+    "#TuVienCo"
+   ]
+  },
+  "ten_rieng": [],
+  "ngay_kiem": "2027-01-01"
+ }
+]

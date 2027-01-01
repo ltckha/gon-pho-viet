@@ -186,7 +186,7 @@ def main():
             w, h = Image.open(os.path.join(ROOT, x['tep'])).size
             n['anh'].append({'tep': x['tep'], 'nam': str(x.get('nam', '')), 'nam_so': (re.search(r'\d{4}', str(x.get('nam', ''))) or re.search('', '')).group(0) or '0000',
                              'thay_gi': x.get('thay_gi', ''), 'goc_chup': '', 'giay_phep': x.get('giay_phep', ''), 'trang': x.get('trang', ''),
-                             'tac_gia': x.get('tac_gia', ''), 'co': '%d×%d' % (w, h), 'loai': x.get('loai', 'anh'), 'khong_ro_cho': False})
+                             'tac_gia': x.get('tac_gia', ''), 'co': '%d×%d' % (w, h), 'loai': x.get('loai', 'anh'), 'khong_ro_cho': False, **({'chi_video': True} if x.get('chi_video') else {})})   # chi_video: bản cắt chỉ cho xưởng video, trang web không hiện
         for n in noi: n['anh'].sort(key=lambda a: a['nam_so'])
     out = {'ngay': ke['ngay'], 'nguon': 'Ecosystem-Hub/docs/research/2026-12-02_dalat_* (phiên Nghiên cứu ngoài), bản chép: docs/research/chuyen_xua/',
            'cach_dung': facts['cach_dung'] + ke['cach_dung'] + ["anh[].khong_ro_cho = true: ảnh phố Đà Lạt xưa, KHÔNG nói là ảnh của nơi này"],

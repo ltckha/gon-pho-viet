@@ -1562,6 +1562,33 @@
    },
    "anh": [
     {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ga_da_lat_1941_humazur_29570.webp",
+     "nam": "1941",
+     "nam_so": "1941",
+     "thay_gi": "Ga Đà Lạt trên báo năm 1941: ba mái nhọn, mái dài lợp dốc, dãy cửa kính. Chú thích gốc 'La gare'.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29570",
+     "tac_gia": "Tuần báo Indochine số 28 (13/3/1941), bài của Paul Munier, không ghi người chụp",
+     "co": "2019×1194",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ga_da_lat_1943_thu_da_lat.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Tiêu đề mục 'Lettre de Dalat' (Thư Đà Lạt).",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29884",
+     "tac_gia": "Tuần báo Indochine số 143 (27/5/1943), mục của Claude Perrens",
+     "co": "2400×469",
+     "loai": "anh",
+     "khong_ro_cho": false,
+     "chi_video": true
+    },
+    {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_ga_da_lat_1966_vegetable_vendors_bring_their_goods_to_d.webp",
      "nam": "03/10/1966",
      "nam_so": "1966",
@@ -3609,6 +3636,19 @@
    },
    "anh": [
     {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_domaine_de_marie_1943_humazur_29878.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Ngọn đồi Domaine de Marie năm 1943: phía trước là trường đào tạo nữ hướng dẫn viên thể dục, phía sau là nhà tập của các sơ, triền đồi còn trống, có chòi lá.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29878",
+     "tac_gia": "Tuần báo Indochine số 140 (6/5/1943), không ghi người chụp",
+     "co": "1738×858",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_domaine_de_marie_2005_domaine_de_marie_01.webp",
      "nam": "05/2005",
      "nam_so": "2005",
@@ -3938,6 +3978,19 @@
     "chua_chac": false
    },
    "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_da_lat_thuo_ban_dau_1900_nam_dinh.webp",
+     "nam": "1899–1900",
+     "nam_so": "1899",
+     "thay_gi": "Con đường mòn giữa đồi cỏ trọc trên cao nguyên, phía xa là năm đỉnh Lang Biang. Chú thích gốc 'Les cinq pics du Lang-Bian'.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30332",
+     "tac_gia": "Sách 'Un sanatorium en Annam : La mission du Lang-Bian' của bác sĩ Étienne Tardif (in năm 1902), không ghi người chụp",
+     "co": "1525×1093",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
     {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_da_lat_thuo_ban_dau_1919_commons_buu_anh_la_pagode.webp",
      "nam": "trước 1919",
@@ -5679,6 +5732,19 @@
      "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29690",
      "tac_gia": "Hesbay",
      "co": "2055×1486",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_lycee_yersin_1943_humazur_30017.webp",
+     "nam": "1943",
+     "nam_so": "1943",
+     "thay_gi": "Lycée Yersin: dãy nhà gạch uốn cong, hàng vòm tầng trệt, tháp mái nhọn. Kiến trúc sư Moncet.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30017",
+     "tac_gia": "Tuần báo Indochine số 155 (19/8/1943), không ghi người chụp (có lẽ Hesbay)",
+     "co": "1858×1852",
      "loai": "anh",
      "khong_ro_cho": false
     },
@@ -19367,7 +19433,7 @@
    "chuyen_ke": {
     "tieu_de": "Đầm Ếch giữa hồ Xuân Hương",
     "cau_mo": "Sát bờ hồ Xuân Hương có một cái đảo nhỏ tròn, trên là nhà Thủy Tạ. Người Pháp năm xưa gọi chỗ này bằng một cái tên lạ hoắc: Đầm Ếch đó bà con.",
-    "bai_ke": "Bà con mình ơi, nhà Thủy Tạ nằm trên một cái đảo tròn nhỏ sát bờ hồ, có cây cầu bắc vô. Mà cái đảo đó không phải tự nhiên mà có.\n\nNgười ta kể, sau trận lũ năm 1932 làm vỡ đập, người Pháp làm lại hồ, đào quanh một khoảnh đất ven bờ thành cái đảo tròn, bắc cầu gỗ đi qua. Trên đảo, họ dựng một câu lạc bộ thể thao dưới nước. Nhà đặt trên những cây cột cắm xuống lòng hồ, dưới sàn để thuyền. Bên ngoài có cầu nhảy cho người ta thi bơi, thi nhảy xuống nước.\n\nNgười Pháp gọi chỗ này là La Grenouillère, nghĩa là Đầm Ếch. Báo Lâm Đồng kể, cái tên lấy theo một chỗ vui chơi nổi tiếng bên bờ sông Seine, ngoại ô Paris. Còn người Việt mình thì gọi là Thủy Tạ, nghĩa là ngôi nhà trên mặt nước.\n\nCó điều, chỗ bơi tên Grenouillère có từ trước trận lũ. Một cuốn sách hướng dẫn in năm 1930 đã mời khách ra Grenouillère bơi, nhảy cầu từ tháng Ba tới tháng Tám. Dịp Tết năm sau trận lũ, báo Pháp mừng chuyện \"mở lại\". Hồi trước lũ nó có nằm đúng chỗ này không thì chưa ai nói chắc. Còn tấm bản đồ Đà Lạt đo năm 1946 thì ghi tên La Grenouillère ngay chỗ đảo tròn Thủy Tạ bây giờ.\n\nBáo Tràng An năm 1938 còn in chương trình mấy ngày hội ở Đà Lạt, có mục tám giờ tối thắp đèn điện ở Grenouillère.\n\nHồi đó đây là câu lạc bộ riêng của người Pháp. Về sau Thủy Tạ thành chỗ giải khát, nhà hàng cho mọi người. Vì nằm trong danh thắng hồ Xuân Hương, tới giờ cái tên Thủy Tạ vẫn được giữ, không ai được đổi.\n\nVậy đó bà con. Một cái đảo đắp tay giữa hồ, mang tên Đầm Ếch theo kiểu Paris, mà người Đà Lạt chỉ gọi giản dị là Thủy Tạ.",
+    "bai_ke": "Bà con mình ơi, nhà Thủy Tạ nằm trên một cái đảo tròn nhỏ sát bờ hồ, có cây cầu bắc vô. Mà cái đảo đó không phải tự nhiên mà có.\n\nNgười ta kể, sau trận lũ năm 1932 làm vỡ đập, người Pháp làm lại hồ, đào quanh một khoảnh đất ven bờ thành cái đảo tròn, bắc cầu gỗ đi qua. Trên đảo, họ dựng một câu lạc bộ thể thao dưới nước. Nhà đặt trên những cây cột cắm xuống lòng hồ, dưới sàn để thuyền. Bên ngoài có cầu nhảy cho người ta thi bơi, thi nhảy xuống nước.\n\nNgười Pháp gọi chỗ này là La Grenouillère, nghĩa là Đầm Ếch. Báo Lâm Đồng kể, cái tên lấy theo một chỗ vui chơi nổi tiếng ở ngoại ô Paris. Còn người Việt mình thì gọi là Thủy Tạ, nghĩa là ngôi nhà trên mặt nước.\n\nCó điều, chỗ bơi tên Grenouillère có từ trước trận lũ. Một cuốn sách hướng dẫn in năm 1930 đã mời khách ra Grenouillère bơi, nhảy cầu từ tháng Ba tới tháng Tám. Dịp Tết năm sau trận lũ, báo Pháp mừng chuyện \"mở lại\". Hồi trước lũ nó có nằm đúng chỗ này không thì chưa ai nói chắc. Còn tấm bản đồ Đà Lạt đo năm 1946 thì ghi tên La Grenouillère ngay chỗ đảo tròn Thủy Tạ bây giờ.\n\nBáo Tràng An năm 1938 còn in chương trình mấy ngày hội ở Đà Lạt, có mục tám giờ tối thắp đèn điện ở Grenouillère.\n\nHồi đó đây là câu lạc bộ riêng của người Pháp. Về sau Thủy Tạ thành chỗ giải khát, nhà hàng cho mọi người. Vì nằm trong danh thắng hồ Xuân Hương, tới giờ cái tên Thủy Tạ vẫn được giữ, không ai được đổi.\n\nVậy đó bà con. Một cái đảo đắp tay giữa hồ, mang tên Đầm Ếch theo kiểu Paris, mà người Đà Lạt chỉ gọi giản dị là Thủy Tạ.",
     "nguon": [
      "https://www.muctimsonden.com/2023/04/thuy-ta-lat.html",
      "https://baolamdong.vn/print/388586.html",
@@ -19444,6 +19510,32 @@
     "chua_chac": false
    },
    "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_thuy_ta_1941_humazur_29570.webp",
+     "nam": "1941",
+     "nam_so": "1941",
+     "thay_gi": "Nhà Thủy Tạ năm 1941, đứng trên cột sát bờ hồ, có sân lan can và một khung cao phía sau. Chú thích gốc 'La Grenouillère'.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29570",
+     "tac_gia": "Tuần báo Indochine số 28 (13/3/1941), bài của Paul Munier, không ghi người chụp",
+     "co": "2016×1530",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_thuy_ta_1941_mat_ho.webp",
+     "nam": "1941",
+     "nam_so": "1941",
+     "thay_gi": "Mặt hồ Đà Lạt năm 1941, bờ cỏ lau, xa xa có núi. Chú thích gốc 'Dalat : le Lac'.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29570",
+     "tac_gia": "Tuần báo Indochine số 28 (13/3/1941), bài của Paul Munier, không ghi người chụp",
+     "co": "1869×1315",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
     {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_thuy_ta_2011_thuy_ta_restaurant_da_lat_05.webp",
      "nam": "2011",
@@ -22030,6 +22122,149 @@
    },
    "anh": [
     {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_duong_phan_rang_dran_1900_cang_nai.webp",
+     "nam": "1899–1900",
+     "nam_so": "1899",
+     "thay_gi": "Cảng Nại gần Phan Rang: phu đội nón khiêng bao gạo từ thuyền lên bờ cát. Chú thích gốc 'Le transport du riz dans les magasins'.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30332",
+     "tac_gia": "Sách 'Un sanatorium en Annam : La mission du Lang-Bian' của bác sĩ Étienne Tardif (in năm 1902), không ghi người chụp",
+     "co": "1501×1040",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_duong_phan_rang_dran_1900_doan_xe_bo.webp",
+     "nam": "1899–1900",
+     "nam_so": "1899",
+     "thay_gi": "Đoàn tiếp tế cho công trường đường lên Lang Biang nghỉ dưới tán cây, gánh gồng xếp hàng. Chú thích gốc 'Un convoi de ravitaillement pour le Lang-Bian'.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30332",
+     "tac_gia": "Sách 'Un sanatorium en Annam : La mission du Lang-Bian' của bác sĩ Étienne Tardif (in năm 1902), không ghi người chụp",
+     "co": "1521×645",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_duong_phan_rang_dran_1900_duong_dong_me.webp",
+     "nam": "1899–1900",
+     "nam_so": "1899",
+     "thay_gi": "Con đường mới mở gần Đồng Mé, hai bên là rừng. Chú thích gốc 'La route, près du pont Eiffel, à Dongmé'.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30332",
+     "tac_gia": "Sách 'Un sanatorium en Annam : La mission du Lang-Bian' của bác sĩ Étienne Tardif (in năm 1902), không ghi người chụp",
+     "co": "1539×1094",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_duong_phan_rang_dran_1900_cau_ba_lach.webp",
+     "nam": "1899–1900",
+     "nam_so": "1899",
+     "thay_gi": "Cầu gỗ dài 200 mét bắc qua sông ở Ba Lách. Chú thích gốc 'La passerelle de Balach (200 mètres)'.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30332",
+     "tac_gia": "Sách 'Un sanatorium en Annam : La mission du Lang-Bian' của bác sĩ Étienne Tardif (in năm 1902), không ghi người chụp",
+     "co": "1517×1093",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_duong_phan_rang_dran_1900_truc_lan.webp",
+     "nam": "1899–1900",
+     "nam_so": "1899",
+     "thay_gi": "Trục lăn đường làm bằng một khúc thân cây, tốp người đội nón kéo phía trước. Chú thích gốc 'Secteur de Somgon. Un rouleau fait avec un tronc d'arbre'.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30332",
+     "tac_gia": "Sách 'Un sanatorium en Annam : La mission du Lang-Bian' của bác sĩ Étienne Tardif (in năm 1902), không ghi người chụp",
+     "co": "1506×942",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_duong_phan_rang_dran_1900_cau_xom_gon.webp",
+     "nam": "1899–1900",
+     "nam_so": "1899",
+     "thay_gi": "Cầu gỗ 60 mét ở Xóm Gòn, dưới chân núi, giữa rừng cây lớn. Chú thích gốc 'Somgon. Le pont à arbalétriers (60 mètres)'.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30332",
+     "tac_gia": "Sách 'Un sanatorium en Annam : La mission du Lang-Bian' của bác sĩ Étienne Tardif (in năm 1902), không ghi người chụp",
+     "co": "1525×1089",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_duong_phan_rang_dran_1900_cau_halte_la.webp",
+     "nam": "1899–1900",
+     "nam_so": "1899",
+     "thay_gi": "Cầu gỗ và cái chòi nhỏ ở chỗ tên Halte-là, cao khoảng 900 mét, trên đường lên Dran. Chú thích gốc 'Le pont de « Halte-là ! » (altitude 900 mètres)'.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30332",
+     "tac_gia": "Sách 'Un sanatorium en Annam : La mission du Lang-Bian' của bác sĩ Étienne Tardif (in năm 1902), không ghi người chụp",
+     "co": "1520×1103",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_duong_phan_rang_dran_1900_choi_halte_la.webp",
+     "nam": "1899–1900",
+     "nam_so": "1899",
+     "thay_gi": "Nhóm người đứng trên và dưới chòi mái lá ở Halte-là ngày khánh thành. Chú thích gốc 'Inauguration du kiosque de « Halte-là ! »'.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30332",
+     "tac_gia": "Sách 'Un sanatorium en Annam : La mission du Lang-Bian' của bác sĩ Étienne Tardif (in năm 1902), không ghi người chụp",
+     "co": "1173×1645",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_duong_phan_rang_dran_1900_cop_con.webp",
+     "nam": "1899–1900",
+     "nam_so": "1899",
+     "thay_gi": "Bà Guynet, vợ trưởng đoàn làm đường, đứng cạnh hàng rào, một con cọp non chồm hai chân trước lên. Chú thích gốc 'Les tigres de Mme Guynet'.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30332",
+     "tac_gia": "Sách 'Un sanatorium en Annam : La mission du Lang-Bian' của bác sĩ Étienne Tardif (in năm 1902), không ghi người chụp",
+     "co": "1513×1027",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_duong_phan_rang_dran_1900_tram_krean.webp",
+     "nam": "1899–1900",
+     "nam_so": "1899",
+     "thay_gi": "Trạm nghỉ Kréan trên đường lên Đà Lạt: nhà lá, khói bếp, mấy tấm vải phơi dưới đất. Chú thích gốc 'Le tram (abri) de Kréan'.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30332",
+     "tac_gia": "Sách 'Un sanatorium en Annam : La mission du Lang-Bian' của bác sĩ Étienne Tardif (in năm 1902), không ghi người chụp",
+     "co": "1482×1045",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_duong_phan_rang_dran_1900_doan_nguoi_rung.webp",
+     "nam": "1899–1900",
+     "nam_so": "1899",
+     "thay_gi": "Một đoàn người đi trên lối mòn giữa rừng. Chú thích gốc 'Une caravane dans la forêt'.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30332",
+     "tac_gia": "Sách 'Un sanatorium en Annam : La mission du Lang-Bian' của bác sĩ Étienne Tardif (in năm 1902), không ghi người chụp",
+     "co": "1518×1089",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_duong_phan_rang_dran_1930_ap0015_sallet_annam_tourcham_1930_tour_cham_de_po_klaung_garai_vue_gen.webp",
      "nam": "1930",
      "nam_so": "1930",
@@ -22700,6 +22935,76 @@
    },
    "anh": [
     {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_khach_san_buoi_dau_1914_doan_sach_1.webp",
+     "nam": "1914",
+     "nam_so": "1914",
+     "thay_gi": "Trang sách chỉ đường từ Phan Rang lên Lang Biang.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/26822",
+     "tac_gia": "Sách 'Guide de l'Annam' của Philippe Eberhardt (in năm 1914)",
+     "co": "2052×2094",
+     "loai": "anh",
+     "khong_ro_cho": false,
+     "chi_video": true
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_khach_san_buoi_dau_1914_doan_sach_2.webp",
+     "nam": "1914",
+     "nam_so": "1914",
+     "thay_gi": "Đoạn sách tả mấy căn nhà gỗ đầu tiên ở Đà Lạt, có căn nhà trạm lớn sửa thành khách sạn.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/26822",
+     "tac_gia": "Sách 'Guide de l'Annam' của Philippe Eberhardt (in năm 1914)",
+     "co": "1951×295",
+     "loai": "anh",
+     "khong_ro_cho": false,
+     "chi_video": true
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_khach_san_buoi_dau_1914_doan_sach_3.webp",
+     "nam": "1914",
+     "nam_so": "1914",
+     "thay_gi": "Đoạn sách ghi ba ngày là đủ cho Đà Lạt và vùng quanh.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/26822",
+     "tac_gia": "Sách 'Guide de l'Annam' của Philippe Eberhardt (in năm 1914)",
+     "co": "2166×390",
+     "loai": "anh",
+     "khong_ro_cho": false,
+     "chi_video": true
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_khach_san_buoi_dau_1914_doan_sach_4.webp",
+     "nam": "1914",
+     "nam_so": "1914",
+     "thay_gi": "Đoạn sách ghi bốn phu khiêng một ghế, khách nặng hơn 75 kg cần tám phu.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/26822",
+     "tac_gia": "Sách 'Guide de l'Annam' của Philippe Eberhardt (in năm 1914)",
+     "co": "1587×253",
+     "loai": "anh",
+     "khong_ro_cho": false,
+     "chi_video": true
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_khach_san_buoi_dau_1914_thac_cam_ly.webp",
+     "nam": "1914",
+     "nam_so": "1914",
+     "thay_gi": "Thác Cam Ly mùa nước cạn, một người đeo gùi che dù đi trên mặt đá. Chú thích gốc 'Cascade du Kamly'.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/26822",
+     "tac_gia": "Philippe Eberhardt, sách 'Guide de l'Annam' (in năm 1914)",
+     "co": "1459×1051",
+     "loai": "anh",
+     "khong_ro_cho": false,
+     "chi_video": true
+    },
+    {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_khach_san_buoi_dau_1925_commons_chagneau_palace.webp",
      "nam": "những năm 1920",
      "nam_so": "1920",
@@ -23121,6 +23426,46 @@
     "chua_chac": false
    },
    "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_rung_thong_1941_humazur_29570_1.webp",
+     "nam": "1941",
+     "nam_so": "1941",
+     "thay_gi": "Rừng thông Đà Lạt năm 1941: Cành thông lớn phía gần, đồi nối đồi tới chân trời.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29570",
+     "tac_gia": "Tuần báo Indochine số 28 (13/3/1941), bài của Paul Munier, không ghi người chụp",
+     "co": "1891×1834",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_rung_thong_1941_humazur_29570_2.webp",
+     "nam": "1941",
+     "nam_so": "1941",
+     "thay_gi": "Rừng thông Đà Lạt năm 1941: Một thân thông giữa rừng, phía sau là đồi và mây.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29570",
+     "tac_gia": "Tuần báo Indochine số 28 (13/3/1941), bài của Paul Munier, không ghi người chụp",
+     "co": "1699×1662",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_rung_thong_1941_humazur_29570_3.webp",
+     "nam": "1941",
+     "nam_so": "1941",
+     "thay_gi": "Ba ảnh nhỏ biệt thự Đà Lạt dưới tán thông, đăng cạnh nhau. Chú thích gốc 'Paysages et châlets'.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29570",
+     "tac_gia": "Tuần báo Indochine số 28 (13/3/1941), bài của Paul Munier, không ghi người chụp",
+     "co": "2400×729",
+     "loai": "anh",
+     "khong_ro_cho": false,
+     "chi_video": true
+    },
     {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_rung_thong_canh_lua_2008_commons_liftold.webp",
      "nam": "12/2008",
@@ -23690,6 +24035,33 @@
     "chua_chac": false
    },
    "anh": [
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_tram_dankia_1900_song_dankia.webp",
+     "nam": "1899–1900",
+     "nam_so": "1899",
+     "thay_gi": "Khúc sông ở Đankia, cây hai bên soi bóng nước. Chú thích gốc 'Le bief du Donaï à Dang-Gia'.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30332",
+     "tac_gia": "Sách 'Un sanatorium en Annam : La mission du Lang-Bian' của bác sĩ Étienne Tardif (in năm 1902), không ghi người chụp",
+     "co": "1493×1089",
+     "loai": "anh",
+     "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_tram_dankia_1900_nam_dinh.webp",
+     "nam": "1899–1900",
+     "nam_so": "1899",
+     "thay_gi": "Con đường mòn giữa đồi cỏ trọc, phía xa là năm đỉnh Lang Biang.",
+     "goc_chup": "",
+     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
+     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30332",
+     "tac_gia": "Sách 'Un sanatorium en Annam : La mission du Lang-Bian' của bác sĩ Étienne Tardif (in năm 1902), không ghi người chụp",
+     "co": "1525×1093",
+     "loai": "anh",
+     "khong_ro_cho": false,
+     "chi_video": true
+    },
     {
      "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_tram_dankia_1919_humazur_6281.webp",
      "nam": "1917–1919",

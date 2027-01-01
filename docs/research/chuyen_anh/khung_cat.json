@@ -625,5 +625,257 @@
    0.925,
    0.938
   ]
+ },
+ "photo_thuy_ta_1941_humazur_29570": {
+  "quet": "f95c63da_13",
+  "khung": [
+   0.377,
+   0.016,
+   0.965,
+   0.33
+  ]
+ },
+ "photo_ga_da_lat_1941_humazur_29570": {
+  "quet": "f95c63da_13",
+  "khung": [
+   0.386,
+   0.735,
+   0.975,
+   0.98
+  ]
+ },
+ "photo_xua_rung_thong_1941_humazur_29570_1": {
+  "quet": "f95c63da_14",
+  "khung": [
+   0.053,
+   0.02,
+   0.593,
+   0.395
+  ]
+ },
+ "photo_xua_rung_thong_1941_humazur_29570_2": {
+  "quet": "f95c63da_14",
+  "khung": [
+   0.465,
+   0.64,
+   0.95,
+   0.98
+  ]
+ },
+ "photo_xua_rung_thong_1941_humazur_29570_3": {
+  "quet": "f95c63da_14",
+  "khung": [
+   0.112,
+   0.426,
+   0.967,
+   0.612
+  ]
+ },
+ "photo_lycee_yersin_1943_humazur_30017": {
+  "quet": "6f3ac17b_25",
+  "khung": [
+   0.162,
+   0.145,
+   0.798,
+   0.558
+  ]
+ },
+ "photo_domaine_de_marie_1943_humazur_29878": {
+  "quet": "98099d51_19",
+  "khung": [
+   0.07,
+   0.13,
+   0.632,
+   0.323
+  ]
+ },
+ "photo_ga_da_lat_1943_thu_da_lat": {
+  "quet": "f2af5bc4_31",
+  "khung": [
+   0.05,
+   0.08,
+   0.93,
+   0.2
+  ]
+ },
+ "photo_thuy_ta_1941_mat_ho": {
+  "quet": "f95c63da_13",
+  "khung": [
+   0.008,
+   0.398,
+   0.553,
+   0.668
+  ]
+ },
+ "photo_xua_duong_phan_rang_dran_1900_cang_nai": {
+  "quet": "d4463607_13",
+  "khung": [
+   0.151,
+   0.383,
+   0.69,
+   0.617
+  ]
+ },
+ "photo_xua_duong_phan_rang_dran_1900_doan_xe_bo": {
+  "quet": "d4463607_19",
+  "khung": [
+   0.162,
+   0.388,
+   0.708,
+   0.533
+  ]
+ },
+ "photo_xua_duong_phan_rang_dran_1900_duong_dong_me": {
+  "quet": "d4463607_35",
+  "khung": [
+   0.176,
+   0.352,
+   0.727,
+   0.598
+  ]
+ },
+ "photo_xua_duong_phan_rang_dran_1900_cau_ba_lach": {
+  "quet": "d4463607_53",
+  "khung": [
+   0.156,
+   0.36,
+   0.699,
+   0.606
+  ]
+ },
+ "photo_xua_duong_phan_rang_dran_1900_truc_lan": {
+  "quet": "d4463607_59",
+  "khung": [
+   0.172,
+   0.36,
+   0.711,
+   0.572
+  ]
+ },
+ "photo_xua_duong_phan_rang_dran_1900_cau_xom_gon": {
+  "quet": "d4463607_71",
+  "khung": [
+   0.175,
+   0.385,
+   0.721,
+   0.63
+  ]
+ },
+ "photo_xua_duong_phan_rang_dran_1900_cau_halte_la": {
+  "quet": "d4463607_75",
+  "khung": [
+   0.167,
+   0.363,
+   0.711,
+   0.611
+  ]
+ },
+ "photo_xua_duong_phan_rang_dran_1900_choi_halte_la": {
+  "quet": "d4463607_79",
+  "khung": [
+   0.225,
+   0.292,
+   0.645,
+   0.662
+  ]
+ },
+ "photo_xua_duong_phan_rang_dran_1900_cop_con": {
+  "quet": "d4463607_82",
+  "khung": [
+   0.306,
+   0.369,
+   0.862,
+   0.6
+  ]
+ },
+ "photo_xua_duong_phan_rang_dran_1900_tram_krean": {
+  "quet": "d4463607_101",
+  "khung": [
+   0.192,
+   0.363,
+   0.733,
+   0.598
+  ]
+ },
+ "photo_xua_duong_phan_rang_dran_1900_doan_nguoi_rung": {
+  "quet": "d4463607_107",
+  "khung": [
+   0.146,
+   0.363,
+   0.7,
+   0.608
+  ]
+ },
+ "photo_xua_tram_dankia_1900_song_dankia": {
+  "quet": "d4463607_129",
+  "khung": [
+   0.208,
+   0.37,
+   0.753,
+   0.615
+  ]
+ },
+ "photo_xua_tram_dankia_1900_nam_dinh": {
+  "quet": "d4463607_41",
+  "khung": [
+   0.147,
+   0.342,
+   0.693,
+   0.588
+  ]
+ },
+ "photo_da_lat_thuo_ban_dau_1900_nam_dinh": {
+  "quet": "d4463607_41",
+  "khung": [
+   0.147,
+   0.342,
+   0.693,
+   0.588
+  ]
+ },
+ "photo_xua_khach_san_buoi_dau_1914_doan_sach_1": {
+  "quet": "93a56590_22",
+  "khung": [
+   0.12,
+   0.24,
+   0.84,
+   0.83
+  ]
+ },
+ "photo_xua_khach_san_buoi_dau_1914_doan_sach_2": {
+  "quet": "93a56590_25",
+  "khung": [
+   0.17,
+   0.125,
+   0.86,
+   0.208
+  ]
+ },
+ "photo_xua_khach_san_buoi_dau_1914_doan_sach_3": {
+  "quet": "93a56590_26",
+  "khung": [
+   0.12,
+   0.665,
+   0.88,
+   0.775
+  ]
+ },
+ "photo_xua_khach_san_buoi_dau_1914_doan_sach_4": {
+  "quet": "93a56590_28",
+  "khung": [
+   0.12,
+   0.125,
+   0.86,
+   0.22
+  ]
+ },
+ "photo_xua_khach_san_buoi_dau_1914_thac_cam_ly": {
+  "quet": "93a56590_26",
+  "khung": [
+   0.196,
+   0.282,
+   0.708,
+   0.578
+  ]
  }
 }

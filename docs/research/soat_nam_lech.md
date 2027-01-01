@@ -239,3 +239,6 @@ Biên bản đầy đủ: `docs/research/soat_nam_thang_10_12.md`. Các chỗ d�
 - **Nha Địa dư (14 Yersin):** báo nay ghi khởi công 1939, xong 1943. Indochine số 143 (27/5/1943): khởi công tháng 12/1942, Moncet vẽ; số 128 (11/2/1943): đang đào móng; số 205 (3/8/1944): mái vừa lợp, máy in đang lắp. Đã ghi cả hai phía.
 - **Đèo Prenn:** báo Sài Gòn 27/6/1942 ghi đường cũ 12 km, mới 8 km; Indochine số 156 (26/8/1943) ghi 14 km và 8,6 km, khởi công tháng 2/1943, dự tính xong cuối 1944. Chuyện trên web giữ lời báo Sài Gòn vì có ghi rõ là báo kể.
 - **Couvent des Oiseaux:** Indochine số 28 (13/3/1941) ghi trường "date de 1935"; nguồn khác: 1935 xây, 1936 khai giảng.
+- **Domaine de Marie:** web ghi khu tu viện khởi công khoảng 1940; Indochine số 140 (6/5/1943) kể năm 1941 thợ mới tới đồi, trường nữ hướng dẫn viên thể dục mở 5/2/1942. Chưa sửa web (web đã ghi "báo nay ghi").
+- **Lycée Yersin:** Indochine số 155 (19/8/1943) chỉ ghi đá phiến lợp mái chở từ Pháp, không ghi nơi làm gạch; web viết "nghe nói" cả gạch lẫn ngói.
+- **Chọn Đà Lạt thay Đankia:** lời kể của chính bác sĩ Tardif (sách 1902, tr. 37–42; sách 1949, tr. 128, 219, 273): tháng 11/1899 toàn quyền Doumer ngưng chi ở Đankia; EFEO ghi chốt năm 1901.

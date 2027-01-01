@@ -3506,5 +3506,1564 @@
    "Đà Lạt"
   ],
   "ngay_kiem": "2027-01-01"
+ },
+ {
+  "id": "mo_duong_len_da_lat",
+  "noi": "xua_duong_phan_rang_dran",
+  "mo": "Mở đường lên Đà Lạt",
+  "doan": [
+   {
+    "loi": "Tháng 5 năm 1899, đoàn làm đường đổ bộ ở cảng Nại, gần Phan Rang.",
+    "anh": "xua_duong_phan_rang_dran_1900_cang_nai"
+   },
+   {
+    "loi": "Gạo khiêng lên bờ từng bao, để nuôi chừng hai ngàn người làm.",
+    "anh": "xua_duong_phan_rang_dran_1900_cang_nai",
+    "vung": [
+     0.45,
+     0.3,
+     0.55,
+     0.45
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Đoàn tiếp tế ngồi nghỉ dưới tán cây, gánh gồng xếp thành hàng.",
+    "anh": "xua_duong_phan_rang_dran_1900_doan_xe_bo"
+   },
+   {
+    "loi": "Xe lu hồi đó là một khúc thân cây, cả tốp xúm lại kéo.",
+    "anh": "xua_duong_phan_rang_dran_1900_truc_lan"
+   },
+   {
+    "loi": "Cầu gỗ ở Ba Lách dài hai trăm mét, dựng trong một tháng.",
+    "anh": "xua_duong_phan_rang_dran_1900_cau_ba_lach"
+   },
+   {
+    "loi": "Thợ phải đứng dưới sông cả ngày mới đóng xong chân cầu.",
+    "anh": "xua_duong_phan_rang_dran_1900_cau_ba_lach",
+    "vung": [
+     0.3,
+     0.4,
+     0.6,
+     0.55
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Tới Xóm Gòn, sát chân núi, lại thêm một cây cầu nữa.",
+    "anh": "xua_duong_phan_rang_dran_1900_cau_xom_gon"
+   },
+   {
+    "loi": "Từ đó leo lên chỉ có lối mòn xuyên rừng, gạo thồ bằng ngựa, bằng la.",
+    "anh": "xua_duong_phan_rang_dran_1900_doan_nguoi_rung"
+   },
+   {
+    "loi": "Một năm sau, lối mòn đủ rộng cho xe kéo, cả mấy loại xe nhẹ.",
+    "anh": "xua_duong_phan_rang_dran_1900_doan_nguoi_rung",
+    "vung": [
+     0.3,
+     0.35,
+     0.7,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Giờ chạy vài tiếng là tới, bạn có thấy mình sướng không?"
+   }
+  ],
+  "cach_doc": {
+   "Ba Lách": "ba lách"
+  },
+  "nguon": [
+   {
+    "cau": "Étienne Tardif, Un sanatorium en Annam : La mission du Lang-Bian (1899–1900), in năm 1902: đổ bộ ở Nại 15/5/1899 (tr. 4); đoàn tiếp tế (tr. 13); cầu Balach 200 m làm trong một tháng, thợ ngâm nước cả ngày (tr. 75–76); trục lăn bằng thân cây (tr. 53); cầu Somgon 60 m; ngựa, la thồ gạo (tr. 62, 70); tháng 5/1900 đường mòn thành đường nhỏ cho xe kéo, xe nhẹ (tr. 69)",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/30332",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Étienne Tardif, La Naissance de Dalat 1899–1900, in năm 1949: khoảng hai ngàn người làm (tr. 189)",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/30342",
+    "do_chac": "cao"
+   }
+  ],
+  "dang": {
+   "title": "Con đường đầu tiên lên Đà Lạt được làm ra sao?",
+   "description": "Chuyện làm đường năm 1899–1900; ảnh: sách của bác sĩ Étienne Tardif (1902), Hum@zur (phạm vi công cộng).",
+   "hashtags": [
+    "#DaLat",
+    "#DaLatXua",
+    "#ODaLatVayThoi",
+    "#DuongLenDaLat"
+   ]
+  },
+  "ten_rieng": [
+   "Đà Lạt"
+  ],
+  "ngay_kiem": "2027-01-01"
+ },
+ {
+  "id": "cop_con_bu_sua_cho",
+  "noi": "xua_duong_phan_rang_dran",
+  "mo": "Nuôi cọp như nuôi mèo",
+  "doan": [
+   {
+    "loi": "Hình này không phải ghép đâu, cọp thật đó, chụp khoảng năm 1900.",
+    "anh": "xua_duong_phan_rang_dran_1900_cop_con"
+   },
+   {
+    "loi": "Nó chồm hai chân lên với bà Guynet, vợ ông trưởng đoàn làm đường.",
+    "anh": "xua_duong_phan_rang_dran_1900_cop_con",
+    "vung": [
+     0.2,
+     0.1,
+     0.6,
+     0.8
+    ],
+    "soi": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "loi": "Tháng 10 năm 1899, ông coi thợ gặp ba con cọp con trong hang, gần Ba Lách.",
+    "anh": "xua_duong_phan_rang_dran_1900_cau_ba_lach"
+   },
+   {
+    "loi": "Đêm đó cọp lớn rảo quanh lán, gầm rú, hai bên sông không ai ngủ nổi.",
+    "anh": "xua_duong_phan_rang_dran_1900_cau_ba_lach",
+    "vung": [
+     0,
+     0.4,
+     0.65,
+     0.6
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Mấy đứa nhỏ được đem về Phan Rang, cho bú ké một con chó mẹ.",
+    "anh": "xua_duong_phan_rang_dran_1900_cop_con",
+    "vung": [
+     0,
+     0.05,
+     0.55,
+     0.9
+    ],
+    "soi": [
+     0.4,
+     0.4
+    ]
+   },
+   {
+    "loi": "Chó mẹ tên Tio, nuôi riết rồi quấn quýt, thương lắm.",
+    "anh": "xua_duong_phan_rang_dran_1900_cop_con",
+    "vung": [
+     0.45,
+     0.3,
+     0.55,
+     0.65
+    ],
+    "soi": [
+     0.4,
+     0.5
+    ]
+   },
+   {
+    "loi": "Giờ cơm, chúng chui gầm bàn giỡn, cào rách ống quần bác sĩ Tardif.",
+    "anh": "xua_duong_phan_rang_dran_1900_cop_con",
+    "vung": [
+     0.5,
+     0.5,
+     0.5,
+     0.5
+    ],
+    "soi": [
+     0.4,
+     0.5
+    ]
+   },
+   {
+    "loi": "Mê nhất là vòi sen gắn trong chuồng, như con nít gặp mưa.",
+    "anh": "xua_duong_phan_rang_dran_1900_cop_con",
+    "vung": [
+     0.3,
+     0.02,
+     0.7,
+     0.6
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Có điều thú rừng vẫn là thú rừng, không con nào sống lâu với người.",
+    "anh": "xua_duong_phan_rang_dran_1900_duong_dong_me"
+   },
+   {
+    "loi": "Gặp cọp con giữa rừng, bạn bế về hay bỏ chạy?"
+   }
+  ],
+  "cach_doc": {
+   "Guynet": "ghi-nê",
+   "Tio": "ti-ô",
+   "Tardif": "tác-đíp"
+  },
+  "nguon": [
+   {
+    "cau": "Étienne Tardif, Un sanatorium en Annam : La mission du Lang-Bian (1899–1900), in năm 1902: ngày 15/10/1899 ông Tomi tìm được ba cọp con gần Balach, nuôi ở Phan Rang bằng sữa chó, hiền như mèo, không con nào sống lâu (tr. 76–77); ảnh \"Les tigres de Mme Guynet\"",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/30332",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Étienne Tardif, La Naissance de Dalat 1899–1900, in năm 1949: cọp lớn rảo quanh lán cả đêm, hai bờ sông không ai ngủ; chó mẹ tên Tio; chơi dưới gầm bàn, mê vòi sen (tr. 213–214)",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/30342",
+    "do_chac": "cao"
+   }
+  ],
+  "dang": {
+   "title": "Ba con cọp con bú sữa chó hồi làm đường lên Đà Lạt",
+   "description": "Chuyện thật khoảng năm 1899; ảnh: sách của bác sĩ Étienne Tardif (1902), Hum@zur (phạm vi công cộng).",
+   "hashtags": [
+    "#DaLat",
+    "#DaLatXua",
+    "#ODaLatVayThoi",
+    "#ChuyenXua"
+   ]
+  },
+  "ten_rieng": [],
+  "ngay_kiem": "2027-01-01"
+ },
+ {
+  "id": "choi_dung_lai",
+  "noi": "xua_duong_phan_rang_dran",
+  "mo": "Cái chòi tên Đứng Lại",
+  "doan": [
+   {
+    "loi": "Giữa rừng sâu bỗng có cây cầu gỗ với cái chòi, nhìn xinh như đồ chơi.",
+    "anh": "xua_duong_phan_rang_dran_1900_cau_halte_la"
+   },
+   {
+    "loi": "Chỗ này tên Halte-là, nghĩa là đứng lại đó, cao chừng chín trăm mét.",
+    "anh": "xua_duong_phan_rang_dran_1900_cau_halte_la",
+    "vung": [
+     0.1,
+     0.15,
+     0.6,
+     0.5
+    ],
+    "soi": [
+     0.4,
+     0.5
+    ]
+   },
+   {
+    "loi": "Bữa khánh thành, cả nhóm leo lên leo xuống chụp chung một tấm.",
+    "anh": "xua_duong_phan_rang_dran_1900_choi_halte_la"
+   },
+   {
+    "loi": "Mái lá tròn, cột bằng cây rừng, dựng vài tiếng là xong.",
+    "anh": "xua_duong_phan_rang_dran_1900_choi_halte_la",
+    "vung": [
+     0,
+     0,
+     1,
+     0.45
+    ],
+    "soi": [
+     0.4,
+     0.5
+    ]
+   },
+   {
+    "loi": "Kế bên có suối, người ta bắt ống tre dẫn nước về uống, mát lạnh.",
+    "anh": "xua_duong_phan_rang_dran_1900_choi_halte_la",
+    "vung": [
+     0.45,
+     0.5,
+     0.55,
+     0.45
+    ],
+    "soi": [
+     0.4,
+     0.5
+    ]
+   },
+   {
+    "loi": "Khách cưỡi ngựa leo dốc, tới đây thì xuống ngồi nghỉ trong bóng mát.",
+    "anh": "xua_duong_phan_rang_dran_1900_doan_nguoi_rung"
+   },
+   {
+    "loi": "Xa nữa là trạm Kréan: nhà lá, khói bếp, mấy tấm vải phơi dưới đất.",
+    "anh": "xua_duong_phan_rang_dran_1900_tram_krean"
+   },
+   {
+    "loi": "Bác sĩ Tardif viết: tới khúc núi này, mệt mỏi bay hết.",
+    "anh": "xua_duong_phan_rang_dran_1900_cau_halte_la",
+    "vung": [
+     0.45,
+     0.1,
+     0.55,
+     0.9
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Cây cầu cùng cái chòi ấy nay ở khúc nào, tụi em tìm chưa ra.",
+    "anh": "xua_duong_phan_rang_dran_1900_cau_halte_la",
+    "vung": [
+     0.05,
+     0.3,
+     0.75,
+     0.45
+    ],
+    "soi": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "loi": "Chạy đèo lên Đà Lạt, bạn hay dừng nghỉ ở đâu?"
+   }
+  ],
+  "cach_doc": {
+   "Halte-là": "an-tơ la",
+   "Kréan": "krê-an",
+   "Tardif": "tác-đíp"
+  },
+  "nguon": [
+   {
+    "cau": "Étienne Tardif, Un sanatorium en Annam : La mission du Lang-Bian (1899–1900), in năm 1902: cầu Halte-là ở 900–950 m, chòi dựng trong vài giờ, suối mát, khách quên hết mệt (tr. 69–70); ảnh khánh thành chòi (tr. 73); trạm Kréan (tr. 95)",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/30332",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Étienne Tardif, La Naissance de Dalat 1899–1900, in năm 1949: chòi ở cầu Halte-là, nước suối dẫn bằng ống tre (tr. 255)",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/30342",
+    "do_chac": "cao"
+   }
+  ],
+  "dang": {
+   "title": "Cái chòi nghỉ chân giữa rừng trên đường lên Đà Lạt",
+   "description": "Một cái chòi lá giữa rừng khoảng năm 1900; ảnh: sách của bác sĩ Étienne Tardif (1902), Hum@zur (phạm vi công cộng).",
+   "hashtags": [
+    "#DaLat",
+    "#DaLatXua",
+    "#ODaLatVayThoi",
+    "#DuongLenDaLat"
+   ]
+  },
+  "ten_rieng": [
+   "Đà Lạt"
+  ],
+  "ngay_kiem": "2027-01-01"
+ },
+ {
+  "id": "con_cop_tren_cau",
+  "noi": "xua_duong_phan_rang_dran",
+  "mo": "Con cọp nằm trên cầu",
+  "doan": [
+   {
+    "loi": "Khúc đường vắng này gần Đồng Mé, dưới Phan Rang, chụp khoảng năm 1900.",
+    "anh": "xua_duong_phan_rang_dran_1900_duong_dong_me"
+   },
+   {
+    "loi": "Một chiều tháng 3, bác sĩ Tardif cưỡi ngựa một mình, súng để lại phía sau.",
+    "anh": "xua_duong_phan_rang_dran_1900_duong_dong_me",
+    "vung": [
+     0.35,
+     0.3,
+     0.6,
+     0.6
+    ],
+    "soi": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "loi": "Gần tới cây cầu, ông khựng lại: có cọp, nằm chắn ngay đầu bên kia.",
+    "anh": "xua_duong_phan_rang_dran_1900_duong_dong_me",
+    "vung": [
+     0.25,
+     0.25,
+     0.5,
+     0.4
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Ông quay lại nhà người quen gần đó, ông này xách cây súng bắn voi đi liền.",
+    "anh": "xua_duong_phan_rang_dran_1900_duong_dong_me",
+    "vung": [
+     0,
+     0.15,
+     0.6,
+     0.75
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Hai ông núp sau đống đá, thấy sọc vằn trên cái bụng trắng.",
+    "anh": "xua_duong_phan_rang_dran_1900_truc_lan"
+   },
+   {
+    "loi": "Một ông vừa nhắm, vừa đếm một… thì bỗng nó đứng thẳng dậy.",
+    "anh": "xua_duong_phan_rang_dran_1900_duong_dong_me",
+    "vung": [
+     0.1,
+     0.35,
+     0.55,
+     0.6
+    ],
+    "soi": [
+     0.6,
+     0.4
+    ]
+   },
+   {
+    "loi": "Hóa ra là một ông người Thượng nghỉ chân, áo trắng, trước mặt để cái gùi có sọc.",
+    "anh": "xua_duong_phan_rang_dran_1900_duong_dong_me",
+    "vung": [
+     0.45,
+     0.1,
+     0.5,
+     0.8
+    ],
+    "soi": [
+     0.3,
+     0.4
+    ]
+   },
+   {
+    "loi": "May mà chưa ai bóp cò. Cả ba người chắc nhớ buổi chiều đó suốt đời.",
+    "anh": "xua_duong_phan_rang_dran_1900_doan_nguoi_rung"
+   },
+   {
+    "loi": "Bạn từng nhìn nhầm thứ gì mà hết hồn chưa?"
+   }
+  ],
+  "cach_doc": {
+   "Tardif": "tác-đíp"
+  },
+  "nguon": [
+   {
+    "cau": "Étienne Tardif, La Naissance de Dalat 1899–1900, in năm 1949: ngày 15/3/1900 trên đường từ Phan Rang lên, gần cầu Eiffel ở Đồng Mé, tưởng người nghỉ chân là cọp (tr. 235–237)",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/30342",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Étienne Tardif, Un sanatorium en Annam : La mission du Lang-Bian (1899–1900), in năm 1902: ảnh \"La route, près du pont Eiffel, à Dongmé\" (tr. 29) và các ảnh cầu, đường",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/30332",
+    "do_chac": "cao"
+   }
+  ],
+  "dang": {
+   "title": "Tưởng con cọp nằm trên cầu, ai dè…",
+   "description": "Chuyện bác sĩ Tardif tự kể; ảnh: sách của bác sĩ Étienne Tardif (1902), Hum@zur (phạm vi công cộng).",
+   "hashtags": [
+    "#DaLat",
+    "#DaLatXua",
+    "#ODaLatVayThoi",
+    "#ChuyenXua"
+   ]
+  },
+  "ten_rieng": [],
+  "ngay_kiem": "2027-01-01"
+ },
+ {
+  "id": "suyt_khong_co_da_lat",
+  "noi": "da_lat_thuo_ban_dau",
+  "mo": "Suýt không có Đà Lạt",
+  "doan": [
+   {
+    "loi": "Năm 1899, khu nghỉ mát trên núi được định cất ở Đankia, chớ không phải đây.",
+    "anh": "da_lat_thuo_ban_dau_1900_nam_dinh"
+   },
+   {
+    "loi": "Hai chỗ cách nhau mười ba cây số, đường len giữa mấy quả đồi trọc.",
+    "anh": "da_lat_thuo_ban_dau_1900_nam_dinh",
+    "vung": [
+     0.1,
+     0.45,
+     0.75,
+     0.55
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Bác sĩ Tardif theo đoàn làm đường, lên tận nơi so từng chút.",
+    "anh": "da_lat_thuo_ban_dau_1900_nam_dinh",
+    "vung": [
+     0.1,
+     0.3,
+     0.6,
+     0.35
+    ],
+    "soi": [
+     0.4,
+     0.5
+    ]
+   },
+   {
+    "loi": "Đankia nằm như trong lòng chảo, hay có sương dày, chín mười giờ sáng mới tan.",
+    "anh": "da_lat_thuo_ban_dau_1900_nam_dinh",
+    "vung": [
+     0.35,
+     0.35,
+     0.65,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "loi": "Chỗ này thì cao hơn, dốc thoải, gió thông thoáng.",
+    "anh": "da_lat_thuo_ban_dau_1925_commons_chagneau_toan_canh_thung_lung"
+   },
+   {
+    "loi": "Lại kề bên rừng thông, hít vô là nghe mùi nhựa.",
+    "anh": "da_lat_thuo_ban_dau_1925_commons_chagneau_toan_canh_thung_lung",
+    "vung": [
+     0,
+     0.3,
+     0.65,
+     0.45
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Ông tính xa luôn: nước máy, cống rãnh, chỗ cho xe cộ chạy.",
+    "anh": "da_lat_thuo_ban_dau_1925_commons_chagneau_toan_canh_thung_lung",
+    "vung": [
+     0.3,
+     0.3,
+     0.7,
+     0.55
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Tháng 11 năm ấy, toàn quyền Doumer chịu ngưng đổ tiền vô Đankia.",
+    "anh": "da_lat_thuo_ban_dau_1925_commons_chagneau_nha_tho_nho"
+   },
+   {
+    "loi": "Rồi Đà Lạt được chọn. Về già, ông bác sĩ than: chẳng ai nhắc mình.",
+    "anh": "da_lat_thuo_ban_dau_1925_commons_chagneau_nha_tho_nho",
+    "vung": [
+     0.1,
+     0.1,
+     0.65,
+     0.8
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Nếu hồi đó chọn Đankia, giờ mình đi chơi ở đâu ta?"
+   }
+  ],
+  "cach_doc": {
+   "Đankia": "đăng-ki-a",
+   "Tardif": "tác-đíp",
+   "Doumer": "đu-me"
+  },
+  "nguon": [
+   {
+    "cau": "Étienne Tardif, Un sanatorium en Annam : La mission du Lang-Bian (1899–1900), in năm 1902: so Đà Lạt với Dang-Gia (Dankia): độ cao, sương mù, rừng thông, nước, thoát nước, xe cộ (tr. 37–42)",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/30332",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Étienne Tardif, La Naissance de Dalat 1899–1900, in năm 1949: tháng 11/1899 toàn quyền Doumer đồng ý ngưng chi ở Dangkia, chờ báo cáo (tr. 219); than không ai nhớ tới mình (tr. 129, 273)",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/30342",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Ảnh khoảng năm 1925, Raymond Chagneau",
+    "link": "https://commons.wikimedia.org/wiki/Category:Raymond_Chagneau",
+    "do_chac": "vừa"
+   }
+  ],
+  "dang": {
+   "title": "Vì sao là Đà Lạt mà không phải Đankia?",
+   "description": "Báo cáo của một bác sĩ trẻ năm 1899; ảnh: sách của bác sĩ Étienne Tardif (1902), Hum@zur (phạm vi công cộng); Raymond Chagneau (phạm vi công cộng).",
+   "hashtags": [
+    "#DaLat",
+    "#DaLatXua",
+    "#ODaLatVayThoi",
+    "#LichSuDaLat"
+   ]
+  },
+  "ten_rieng": [
+   "Đà Lạt"
+  ],
+  "ngay_kiem": "2027-01-01"
+ },
+ {
+  "id": "am_ba_do_dankia",
+  "noi": "xua_tram_dankia",
+  "mo": "Sáng ra, nước đóng đá",
+  "doan": [
+   {
+    "loi": "Khúc sông êm này ở Đankia, dưới chân Lang Biang, chụp khoảng năm 1900.",
+    "anh": "xua_tram_dankia_1900_song_dankia"
+   },
+   {
+    "loi": "Một sáng tháng 1 năm 1899, ông Canivey giữ trạm trên này thức dậy.",
+    "anh": "xua_tram_dankia_1900_song_dankia",
+    "vung": [
+     0.3,
+     0.3,
+     0.6,
+     0.65
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Ngó vô bình nước thì thấy đóng đá, nhiệt kế chỉ âm ba độ.",
+    "anh": "xua_tram_dankia_1900_nam_dinh"
+   },
+   {
+    "loi": "Bác sĩ Tardif ghi chuyện đó vô sách, rồi dặn cách cất nhà cho ấm.",
+    "anh": "xua_tram_dankia_1900_nam_dinh",
+    "vung": [
+     0.1,
+     0.3,
+     0.6,
+     0.4
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Nhà phải có lò sưởi, cửa sổ nhỏ vừa thôi, gắn kính hai lớp càng tốt.",
+    "anh": "xua_tram_dankia_1900_nam_dinh",
+    "vung": [
+     0.35,
+     0.35,
+     0.65,
+     0.6
+    ],
+    "soi": [
+     0.4,
+     0.5
+    ]
+   },
+   {
+    "loi": "Củi khỏi lo, rừng gần Đà Lạt sẵn sồi với thông.",
+    "anh": "xua_tram_dankia_1900_song_dankia",
+    "vung": [
+     0.45,
+     0,
+     0.55,
+     0.75
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Ngủ thì đắp ba bốn cái mền, nhất là từ tháng 11 tới tháng 3.",
+    "anh": "xua_tram_dankia_1900_nam_dinh",
+    "vung": [
+     0,
+     0.45,
+     0.8,
+     0.55
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Bù lại, một trưa tháng 6 ông đo, Đà Lạt chỉ hai mươi hai độ.",
+    "anh": "xua_tram_dankia_1900_song_dankia",
+    "vung": [
+     0,
+     0.1,
+     0.7,
+     0.7
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Có người sống trên này hai năm liền, lúc xuống núi mặt mày tươi rói.",
+    "anh": "xua_tram_dankia_1900_song_dankia",
+    "vung": [
+     0.1,
+     0.5,
+     0.8,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Bữa lạnh nhất bạn từng gặp ở Đà Lạt là mấy độ?"
+   }
+  ],
+  "cach_doc": {
+   "Đankia": "đăng-ki-a",
+   "Canivey": "ca-ni-vây",
+   "Tardif": "tác-đíp"
+  },
+  "nguon": [
+   {
+    "cau": "Étienne Tardif, Un sanatorium en Annam : La mission du Lang-Bian (1899–1900), in năm 1902: tháng 1/1899 ông Canivey thấy nước trong bình đóng đá, nhiệt kế âm 3 độ (tr. 47); nhà cần lò sưởi, kính hai lớp (tr. 46–47); trưa 14/6/1899 ở Đà Lạt 22 độ (tr. 17); sồi, thông quanh Đà Lạt làm củi (tr. 47); người ở hai năm trên cao nguyên xuống núi mặt mày tươi tốt (tr. 86)",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/30332",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Étienne Tardif, La Naissance de Dalat 1899–1900, in năm 1949: đêm cần ba bốn cái mền, nhất là từ tháng 11 tới tháng 3 (tr. 160)",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/30342",
+    "do_chac": "cao"
+   }
+  ],
+  "dang": {
+   "title": "Có năm cao nguyên Lang Biang lạnh tới âm 3 độ",
+   "description": "Ghi chép năm 1899 của bác sĩ Tardif; ảnh: sách của bác sĩ Étienne Tardif (1902), Hum@zur (phạm vi công cộng).",
+   "hashtags": [
+    "#DaLat",
+    "#DaLatXua",
+    "#ODaLatVayThoi",
+    "#DaLatLanh"
+   ]
+  },
+  "ten_rieng": [
+   "Lang Biang"
+  ],
+  "ngay_kiem": "2027-01-01"
+ },
+ {
+  "id": "so_tay_du_lich_1914",
+  "noi": "xua_khach_san_buoi_dau",
+  "mo": "Nặng 75 ký, thêm bốn phu",
+  "doan": [
+   {
+    "loi": "Năm 1914, sổ tay du lịch tiếng Pháp đã có phần chỉ đường lên Đà Lạt.",
+    "anh": "xua_khach_san_buoi_dau_1914_doan_sach_1",
+    "vung": [
+     0,
+     0,
+     1,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "loi": "Năm giờ rưỡi sáng rời Phan Rang, nhớ đem theo đồ ăn nguội.",
+    "anh": "xua_khach_san_buoi_dau_1914_doan_sach_1",
+    "vung": [
+     0,
+     0.52,
+     1,
+     0.4
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Tới chân núi thì đổi sang ngựa hoặc ghế khiêng, bốn người một ghế.",
+    "anh": "xua_khach_san_buoi_dau_1914_doan_sach_1",
+    "vung": [
+     0,
+     0.25,
+     1,
+     0.35
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Ai nặng hơn bảy mươi lăm ký thì phải mướn tới tám người.",
+    "anh": "xua_khach_san_buoi_dau_1914_doan_sach_4"
+   },
+   {
+    "loi": "Lên tới nơi, thấy vài căn nhà gỗ, căn nhà trạm lớn sửa thành khách sạn.",
+    "anh": "xua_khach_san_buoi_dau_1914_doan_sach_2"
+   },
+   {
+    "loi": "Sách rủ ra thác Cam Ly, cách đó ba cây số, hoặc đi săn.",
+    "anh": "xua_khach_san_buoi_dau_1914_thac_cam_ly",
+    "vung": [
+     0.5,
+     0.1,
+     0.5,
+     0.85
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Ba ngày là đủ cho Đà Lạt với vùng quanh, người viết chắc nịch.",
+    "anh": "xua_khach_san_buoi_dau_1914_doan_sach_3"
+   },
+   {
+    "loi": "Chừng chục năm sau, khách sạn Langbian Palace đã đứng sừng sững.",
+    "anh": "xua_khach_san_buoi_dau_1925_commons_chagneau_palace"
+   },
+   {
+    "loi": "Quanh đó thì nhà cửa còn rải rác, đường đất băng ngang đồi.",
+    "anh": "xua_khach_san_buoi_dau_1925_commons_chagneau_emplacement"
+   },
+   {
+    "loi": "Còn bạn, ba ngày ở đây đã đủ chưa?"
+   }
+  ],
+  "cach_doc": {
+   "Langbian Palace": "lang-bi-an pa-lát"
+  },
+  "nguon": [
+   {
+    "cau": "Philippe Eberhardt, Guide de l'Annam (1914), tr. 21–27: rời Phan Rang 5 giờ 30 với bữa ăn nguội; bốn phu một ghế, tám phu nếu trên 75 kg; nhà gỗ và sala thành khách sạn; thác Kamly cách 3 km; ba ngày là đủ",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/26822",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Ảnh khách sạn và khu đất khoảng năm 1925, Raymond Chagneau",
+    "link": "https://commons.wikimedia.org/wiki/Category:Raymond_Chagneau",
+    "do_chac": "vừa"
+   }
+  ],
+  "dang": {
+   "title": "Sổ tay du lịch Đà Lạt năm 1914 dặn gì?",
+   "description": "Đi ghế khiêng, mang đồ ăn nguội, ở ba ngày. Ảnh: Guide de l'Annam (1914), Hum@zur; Raymond Chagneau (phạm vi công cộng).",
+   "hashtags": [
+    "#DaLat",
+    "#DaLatXua",
+    "#ODaLatVayThoi",
+    "#DuLichDaLat"
+   ]
+  },
+  "ten_rieng": [
+   "Đà Lạt"
+  ],
+  "ngay_kiem": "2027-01-01"
+ },
+ {
+  "id": "di_tau_len_da_lat_1943",
+  "noi": "ga_da_lat",
+  "mo": "Giành chỗ bằng cái nón",
+  "doan": [
+   {
+    "loi": "Đây là Ga Đà Lạt trên báo năm 1941, ba mái nhọn y như bây giờ.",
+    "anh": "ga_da_lat_1941_humazur_29570"
+   },
+   {
+    "loi": "Mái lớn lợp dốc, bên dưới là hàng cửa kính chạy suốt.",
+    "anh": "ga_da_lat_1941_humazur_29570",
+    "vung": [
+     0.05,
+     0.3,
+     0.55,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Năm 1943, có người viết thư gửi báo, kể chuyện ngồi tàu hỏa lên đây chơi.",
+    "anh": "ga_da_lat_1943_thu_da_lat"
+   },
+   {
+    "loi": "Tới Tháp Chàm phải đổi tàu, ai nấy giành chỗ bằng vali, gậy, cả cái nón.",
+    "anh": "ga_da_lat_1943_thu_da_lat",
+    "vung": [
+     0,
+     0,
+     0.5,
+     1
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Chậm chân thì phải đứng ngoài đầu toa, bụi than đầu máy phun cho một trận đen thui.",
+    "anh": "ga_da_lat_1941_humazur_29570",
+    "vung": [
+     0.5,
+     0.45,
+     0.5,
+     0.55
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Lên tới phố, cuối chiều nghe còi tàu hú từ xa là biết sắp có thư.",
+    "anh": "ga_da_lat_1941_humazur_29570",
+    "vung": [
+     0,
+     0.55,
+     0.6,
+     0.45
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Một bài báo khác thì khen đây là nhà ga xinh nhất Đông Dương.",
+    "anh": "ga_da_lat_1941_humazur_29570",
+    "vung": [
+     0.5,
+     0.25,
+     0.45,
+     0.6
+    ],
+    "soi": [
+     0.4,
+     0.5
+    ]
+   },
+   {
+    "loi": "Năm 2006, mái nhọn còn nguyên, đường ray cỏ mọc hai bên.",
+    "anh": "ga_da_lat_2006_474_vietnam_bahnhof_dalat"
+   },
+   {
+    "loi": "Bạn đã ngồi thử chuyến tàu nào ở ga này chưa?"
+   }
+  ],
+  "cach_doc": {},
+  "nguon": [
+   {
+    "cau": "Tuần báo Indochine số 28 (13/3/1941), ảnh \"La gare\", tr. III",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29570",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Tuần báo Indochine số 143 (27/5/1943), mục \"Lettre de Dalat\" của Claude Perrens, tr. 17: đổi tàu ở Tour Cham, giữ chỗ bằng vali, gậy, nón; đứng đầu toa bị bụi than",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29884",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Tuần báo Indochine số 149 (8/7/1943), \"Lettre de Dalat\": thư đi tàu răng cưa bốn lần một tuần, tới cuối chiều, nghe còi là biết",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/30004",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Tuần báo Indochine số 128 (11/2/1943), bài \"Dalat\" của Pierre Andelle: \"la gare la plus coquette d'Indochine\"",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29853",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Ảnh Ga Đà Lạt tháng 3/2006, Alice Stoecklin",
+    "link": "https://commons.wikimedia.org/wiki/File:474_Vietnam_Bahnhof_Dalat.jpg",
+    "do_chac": "cao"
+   }
+  ],
+  "dang": {
+   "title": "Đi tàu lên Đà Lạt năm 1943 cực mà vui",
+   "description": "Một lá thư kể chuyện giành chỗ trên tàu. Ảnh: tuần báo Indochine, Hum@zur (phạm vi công cộng); Alice Stoecklin (CC BY-SA 3.0).",
+   "hashtags": [
+    "#DaLat",
+    "#DaLatXua",
+    "#ODaLatVayThoi",
+    "#GaDaLat"
+   ]
+  },
+  "ten_rieng": [
+   "Ga Đà Lạt"
+  ],
+  "ngay_kiem": "2027-01-01"
+ },
+ {
+  "id": "thuy_ta_dam_ech",
+  "noi": "thuy_ta",
+  "mo": "Thủy Tạ tên cũ: Đầm Ếch",
+  "doan": [
+   {
+    "loi": "Đây là nhà Thủy Tạ trên báo năm 1941, đứng trên hàng cột giữa nước.",
+    "anh": "thuy_ta_1941_humazur_29570"
+   },
+   {
+    "loi": "Người Pháp kêu chỗ này là La Grenouillère, tức Đầm Ếch.",
+    "anh": "thuy_ta_1941_humazur_29570",
+    "vung": [
+     0.3,
+     0.4,
+     0.7,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Báo Lâm Đồng kể, tên đó gợi nhớ một chốn vui chơi cùng tên ở ngoại ô Paris.",
+    "anh": "thuy_ta_1941_mat_ho"
+   },
+   {
+    "loi": "Cái khung cao phía sau, nhiều khả năng là giàn nhảy cầu.",
+    "anh": "thuy_ta_1941_humazur_29570",
+    "vung": [
+     0.3,
+     0.15,
+     0.4,
+     0.45
+    ],
+    "soi": [
+     0.4,
+     0.4
+    ]
+   },
+   {
+    "loi": "Sách năm 1930 đã rủ khách ra Đầm Ếch bơi, có đúng chỗ này không thì chưa rõ.",
+    "anh": "thuy_ta_1941_mat_ho",
+    "vung": [
+     0.3,
+     0.2,
+     0.7,
+     0.6
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Mé nước hồi ấy toàn cỏ lau mọc dày, xa xa là bóng núi.",
+    "anh": "thuy_ta_1941_mat_ho",
+    "vung": [
+     0,
+     0.25,
+     0.6,
+     0.7
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Dưới sàn để trống, nghe kể thuyền chui vô đậu được.",
+    "anh": "thuy_ta_1941_humazur_29570",
+    "vung": [
+     0.15,
+     0.6,
+     0.8,
+     0.4
+    ],
+    "soi": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "loi": "Năm 2011, vẫn nhà trắng nằm sát mặt hồ, giờ là nhà hàng.",
+    "anh": "thuy_ta_2011_thuy_ta_restaurant_da_lat_05"
+   },
+   {
+    "loi": "Năm 2015, trên bức tường phía kia vẫn thấy gắn hàng chữ tên xưa.",
+    "anh": "thuy_ta_2015_la_grenouillere_23022176326"
+   },
+   {
+    "loi": "Đi ngang Thủy Tạ, bạn có để ý mấy chữ này chưa?"
+   }
+  ],
+  "cach_doc": {
+   "La Grenouillère": "la grơ-nui-e"
+  },
+  "nguon": [
+   {
+    "cau": "Tuần báo Indochine số 28 (13/3/1941), ảnh \"La Grenouillère\" và \"Dalat : le Lac\", tr. III",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29570",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Tên La Grenouillère (Đầm Ếch) gợi nhớ chỗ giải trí cùng tên ở ngoại ô Paris (Báo Lâm Đồng 25/8/2025)",
+    "link": "https://baolamdong.vn/print/388586.html",
+    "do_chac": "vừa"
+   },
+   {
+    "cau": "Nhà dựng trên cọc, dưới sàn để thuyền; có thi nhảy xuống nước, bơi (blog Mực Tím Sơn Đen)",
+    "link": "https://www.muctimsonden.com/2023/04/thuy-ta-lat.html",
+    "do_chac": "vừa"
+   },
+   {
+    "cau": "André Bon, Petit guide illustré de Dalat (1930): bơi, nhảy cầu \"à la Grenouillère\" từ tháng 3 tới tháng 8; chỗ bơi trước lũ 1932 nằm đâu chưa rõ (Gallica, tr. PDF 57–58, trích ở docs/research/tu_lieu_xua/bon_1930_petit_guide.json; chưa có link thẳng)",
+    "link": "https://gallica.bnf.fr/",
+    "do_chac": "vừa"
+   },
+   {
+    "cau": "Ảnh Thủy Tạ năm 2011, Diane Selwyn",
+    "link": "https://commons.wikimedia.org/wiki/File:Thuy_Ta_Restaurant,_Da_Lat_05.JPG",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Ảnh chữ La Grenouillère trên tường, tháng 11/2015, Sandra Cohen-Rose và Colin Rose",
+    "link": "https://commons.wikimedia.org/wiki/File:La_Grenouill%C3%A8re_(23022176326).jpg",
+    "do_chac": "cao"
+   }
+  ],
+  "dang": {
+   "title": "Thủy Tạ Đà Lạt từng có tên là Đầm Ếch",
+   "description": "Ảnh năm 2015 còn thấy tên xưa trên tường. Ảnh: tuần báo Indochine, Hum@zur (phạm vi công cộng); Diane Selwyn (phạm vi công cộng); Sandra Cohen-Rose và Colin Rose (CC BY-SA 2.0).",
+   "hashtags": [
+    "#DaLat",
+    "#DaLatXua",
+    "#ODaLatVayThoi",
+    "#ThuyTa"
+   ]
+  },
+  "ten_rieng": [
+   "Thủy Tạ"
+  ],
+  "ngay_kiem": "2027-01-01"
+ },
+ {
+  "id": "rung_thong_tu_lua",
+  "noi": "xua_rung_thong_canh_lua",
+  "mo": "Rừng thông mọc từ tro",
+  "doan": [
+   {
+    "loi": "Năm 1941, ngó qua tán thông là thấy đồi nối đồi tới chân trời.",
+    "anh": "xua_rung_thong_1941_humazur_29570_1"
+   },
+   {
+    "loi": "Ông Paul Munier viết báo, kể lời giới khoa học: rừng này do lửa mà có.",
+    "anh": "xua_rung_thong_1941_humazur_29570_2"
+   },
+   {
+    "loi": "Đồi cháy đi cháy lại, đất cằn tới nỗi cây khác chê, chỉ thông chịu mọc.",
+    "anh": "xua_rung_thong_1941_humazur_29570_2",
+    "vung": [
+     0.15,
+     0,
+     0.6,
+     0.6
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Gặp đất tốt, nó lại thua, vì bị mấy cây tham ăn chen lấn.",
+    "anh": "xua_rung_thong_1941_humazur_29570_1",
+    "vung": [
+     0,
+     0,
+     0.7,
+     0.6
+    ],
+    "soi": [
+     0.4,
+     0.5
+    ]
+   },
+   {
+    "loi": "Ở chỗ nghèo, thông cứ thong thả lớn, từ từ bồi cho đất mập.",
+    "anh": "xua_rung_thong_1941_humazur_29570_2",
+    "vung": [
+     0.3,
+     0.3,
+     0.45,
+     0.7
+    ],
+    "soi": [
+     0.4,
+     0.5
+    ]
+   },
+   {
+    "loi": "Mập rồi, mấy cây kia đòi về, mà thông đã đủ cao để giữ chỗ.",
+    "anh": "xua_rung_thong_1941_humazur_29570_1",
+    "vung": [
+     0.1,
+     0.45,
+     0.9,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Ông tả dưới gốc không có bụi rậm, chỉ cỏ thấp điểm hoa vàng, hoa tím.",
+    "anh": "xua_rung_thong_1941_humazur_29570_2",
+    "vung": [
+     0,
+     0.55,
+     1,
+     0.45
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Nhà cửa thì nép dưới tán cây, mái dốc, rào gỗ, nhìn êm ghê.",
+    "anh": "xua_rung_thong_1941_humazur_29570_3"
+   },
+   {
+    "loi": "Năm 2008, từ núi Lang Biang ngó xuống, đồi vẫn lấm tấm thông.",
+    "anh": "xua_rung_thong_canh_lua_2008_commons_liftold"
+   },
+   {
+    "loi": "Mùi nhựa thông có làm bạn nhớ Đà Lạt không?"
+   }
+  ],
+  "cach_doc": {
+   "Paul Munier": "pôn muy-ni-ê"
+  },
+  "nguon": [
+   {
+    "cau": "Tuần báo Indochine số 28 (13/3/1941), bài \"Dalat\" của Paul Munier, tr. 6: rừng thông \"fille de catastrophe et de pauvreté\"; cỏ điểm hoa vàng, xanh, tím; ảnh \"Paysages et châlets\", tr. IV",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29570",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Ảnh nhìn từ núi tháng 12/2008, Liftold",
+    "link": "https://commons.wikimedia.org/wiki/File:R%E1%BB%ABng_th%C3%B4ng_nh%C3%ACn_t%E1%BB%AB_%C4%91%E1%BB%89nh_Langbiang.JPG",
+    "do_chac": "cao"
+   }
+  ],
+  "dang": {
+   "title": "Rừng thông Đà Lạt sinh ra từ lửa?",
+   "description": "Một cách giải thích trên báo năm 1941. Ảnh: tuần báo Indochine, Hum@zur (phạm vi công cộng); Liftold (CC BY-SA 3.0).",
+   "hashtags": [
+    "#DaLat",
+    "#DaLatXua",
+    "#ODaLatVayThoi",
+    "#RungThong"
+   ]
+  },
+  "ten_rieng": [
+   "Đà Lạt"
+  ],
+  "ngay_kiem": "2027-01-01"
+ },
+ {
+  "id": "yersin_khong_kieu_nao",
+  "noi": "duong_yersin",
+  "mo": "Trường không theo kiểu nào",
+  "doan": [
+   {
+    "loi": "Báo năm 1943 kể: ông Moncet vẽ Lycée Yersin mà không chọn kiểu kiến trúc nào.",
+    "anh": "lycee_yersin_1943_humazur_30017"
+   },
+   {
+    "loi": "Thay vì vậy, ông lo chọn vật liệu: tường để gạch trần, khỏi tô.",
+    "anh": "lycee_yersin_1943_humazur_30017",
+    "vung": [
+     0.35,
+     0.5,
+     0.55,
+     0.4
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Mái lợp đá phiến ánh xanh, chở từ Pháp qua, hồi đó trên này hiếm thấy.",
+    "anh": "lycee_yersin_1943_humazur_30017",
+    "vung": [
+     0,
+     0.15,
+     0.7,
+     0.45
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Tầng trệt là dãy vòm nối nhau, đều tăm tắp, lượn theo thân nhà.",
+    "anh": "lycee_yersin_1943_humazur_30017",
+    "vung": [
+     0.2,
+     0.68,
+     0.7,
+     0.25
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Giữa mái nhô lên một mảng tường giật cấp, y như bậc thang.",
+    "anh": "lycee_yersin_1943_humazur_30017",
+    "vung": [
+     0.3,
+     0.25,
+     0.4,
+     0.3
+    ],
+    "soi": [
+     0.4,
+     0.5
+    ]
+   },
+   {
+    "loi": "Cái tháp thì cao quá, ngồi bên khách sạn Palace còn thấy bóng nó dưới hồ.",
+    "anh": "lycee_yersin_1943_humazur_30017",
+    "vung": [
+     0.6,
+     0.1,
+     0.4,
+     0.8
+    ],
+    "soi": [
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "loi": "Có người viết thư gửi báo đùa: tưởng đâu tháp tòa thị chính Stockholm.",
+    "anh": "lycee_yersin_1942_humazur_29690_2"
+   },
+   {
+    "loi": "Trường lại đứng gần ga, nên ai đi tàu lên Đà Lạt cũng khó mà không thấy.",
+    "anh": "lycee_yersin_1943_humazur_29853"
+   },
+   {
+    "loi": "Theo bạn, trường này giống xứ nào nhất?"
+   }
+  ],
+  "cach_doc": {
+   "Moncet": "mông-xê",
+   "Lycée Yersin": "li-xê yéc-xanh",
+   "Stockholm": "xtốc-hôm",
+   "Palace": "pa-lát"
+  },
+  "nguon": [
+   {
+    "cau": "Tuần báo Indochine số 155 (19/8/1943), \"Le grand lycée de Dalat\", tr. XXIII: Moncet không chọn phong cách nào, gạch ép để trần, đá phiến xanh từ Pháp, tòa nhà trùm khu ga",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/30017",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Tuần báo Indochine số 143 (27/5/1943), \"Lettre de Dalat\" của Claude Perrens, tr. 18: từ khách sạn thấy bóng tháp trường dưới hồ, như tháp tòa thị chính Stockholm",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29884",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Tuần báo Indochine số 73 (22/1/1942) và số 128 (11/2/1943): ảnh Lycée Yersin",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29690",
+    "do_chac": "cao"
+   }
+  ],
+  "dang": {
+   "title": "Lycée Yersin: ngôi trường không theo kiểu kiến trúc nào",
+   "description": "Gạch trần, mái đá phiến và cái tháp soi bóng hồ. Ảnh: Hesbay, tuần báo Indochine, Hum@zur (phạm vi công cộng).",
+   "hashtags": [
+    "#DaLat",
+    "#DaLatXua",
+    "#ODaLatVayThoi",
+    "#LyceeYersin"
+   ]
+  },
+  "ten_rieng": [
+   "Lycée Yersin"
+  ],
+  "ngay_kiem": "2027-01-01"
+ },
+ {
+  "id": "ngon_doi_giat_minh",
+  "noi": "nha_tho_domaine_de_marie",
+  "mo": "Ngọn đồi giật mình",
+  "doan": [
+   {
+    "loi": "Ngọn đồi còn trống trải trong hình năm 1943 này, giờ là Domaine de Marie.",
+    "anh": "domaine_de_marie_1943_humazur_29878"
+   },
+   {
+    "loi": "Trước đó chỉ có cỏ thấp, thông viền quanh, cao một ngàn năm trăm mười sáu mét.",
+    "anh": "domaine_de_marie_1943_humazur_29878",
+    "vung": [
+     0,
+     0.35,
+     0.55,
+     0.6
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Năm 1941, thợ thuyền kéo tới đào xới, đất đỏ lộ ra dưới trời trong.",
+    "anh": "domaine_de_marie_1943_humazur_29878",
+    "vung": [
+     0.3,
+     0.45,
+     0.7,
+     0.5
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Tờ báo viết vui: ngọn đồi đang yên hé mắt ra hỏi, chuyện gì vậy ta?",
+    "anh": "domaine_de_marie_1943_humazur_29878",
+    "vung": [
+     0,
+     0.1,
+     0.7,
+     0.6
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Căn nhà mái dài phía trước là trường đào tạo các cô dạy thể dục.",
+    "anh": "domaine_de_marie_1943_humazur_29878",
+    "vung": [
+     0.5,
+     0.25,
+     0.48,
+     0.35
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Ló lên đằng sau là nhà dành cho mấy sơ trẻ đang tập tu.",
+    "anh": "domaine_de_marie_1943_humazur_29878",
+    "vung": [
+     0.25,
+     0.22,
+     0.4,
+     0.3
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "loi": "Còn hai cái chòi lá bên triền dốc, báo không ghi chú là chòi gì.",
+    "anh": "domaine_de_marie_1943_humazur_29878",
+    "vung": [
+     0,
+     0.4,
+     0.5,
+     0.45
+    ],
+    "soi": [
+     0.4,
+     0.5
+    ]
+   },
+   {
+    "loi": "Giờ ở đây là nhà thờ màu hồng, người Đà Lạt gọi nhà thờ Mai Anh.",
+    "anh": "domaine_de_marie_2011_domaine_de_marie_00"
+   },
+   {
+    "loi": "Bạn thích lên ngọn đồi này lúc sáng sớm hay chiều muộn?"
+   }
+  ],
+  "cach_doc": {
+   "Domaine de Marie": "đô-men đờ ma-ri"
+  },
+  "nguon": [
+   {
+    "cau": "Tuần báo Indochine số 140 (6/5/1943), bài \"La jeunesse féminine à Dalat\", tr. VI–VII: đồi cao 1.516 m, thợ tới năm 1941, trường đào tạo nữ hướng dẫn viên thể dục, nhà tập của các sơ dòng Bác Ái Thánh Vinh Sơn; ảnh. Bài không ghi tên Domaine de Marie, nhận ra nhờ nhà tập và cộng đoàn dòng này trên đỉnh đồi",
+    "link": "https://humazur.univ-cotedazur.fr/s/humazur/item/29878",
+    "do_chac": "cao"
+   },
+   {
+    "cau": "Domaine de Marie, tu viện và nhà nguyện các sơ dòng Bác Ái, người Đà Lạt gọi nhà thờ Mai Anh",
+    "link": "https://vi.wikipedia.org/wiki/Domaine_de_Marie",
+    "do_chac": "vừa"
+   },
+   {
+    "cau": "Ảnh Domaine de Marie năm 2011, Diane Selwyn",
+    "link": "https://commons.wikimedia.org/wiki/File:Domaine_de_Marie_00.JPG",
+    "do_chac": "cao"
+   }
+  ],
+  "dang": {
+   "title": "Ngọn đồi Domaine de Marie năm 1943 trông ra sao?",
+   "description": "Ngọn đồi năm 1943 và năm 2011. Ảnh: tuần báo Indochine, Hum@zur (phạm vi công cộng); Diane Selwyn (phạm vi công cộng).",
+   "hashtags": [
+    "#DaLat",
+    "#DaLatXua",
+    "#ODaLatVayThoi",
+    "#DomaineDeMarie"
+   ]
+  },
+  "ten_rieng": [
+   "Domaine de Marie"
+  ],
+  "ngay_kiem": "2027-01-01"
  }
 ]

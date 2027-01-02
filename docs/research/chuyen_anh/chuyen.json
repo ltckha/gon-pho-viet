@@ -2190,26 +2190,16 @@
    },
    {
     "loi": "Tháng 10 năm trước, cả trại mỗi ngày chỉ được sáu chục lít.",
-    "anh": "xua_tram_dankia_1943_humazur_30040_1",
-    "vung": [
-     0.4,
-     0.2,
-     0.6,
-     0.7
-    ],
-    "soi": [
-     0.5,
-     0.5
-    ]
+    "anh": "story_bo_sua_vat_sua"
    },
    {
     "loi": "Tới tháng 7 năm sau, con số nhảy lên hai trăm sáu.",
-    "anh": "xua_tram_dankia_1943_humazur_30040_2",
+    "anh": "story_bo_sua_vat_sua",
     "vung": [
-     0.4,
-     0.15,
-     0.6,
-     0.8
+     0.32,
+     0.32,
+     0.5,
+     0.6
     ],
     "soi": [
      0.5,
@@ -2218,26 +2208,16 @@
    },
    {
     "loi": "Báo nói nhờ cho ăn no: cỏ tươi, bắp, lúa, khoai lang, thêm bột cá.",
-    "anh": "xua_tram_dankia_1943_humazur_30040_1",
-    "vung": [
-     0.35,
-     0.5,
-     0.65,
-     0.5
-    ],
-    "soi": [
-     0.4,
-     0.5
-    ]
+    "anh": "story_bo_sua_an_co"
    },
    {
     "loi": "Nhiều chỗ còn nấu chín thức ăn cho bò, tốn người làm hết sức.",
-    "anh": "xua_tram_dankia_1943_humazur_30040_2",
+    "anh": "story_bo_sua_an_co",
     "vung": [
-     0,
-     0,
-     1,
-     0.5
+     0.12,
+     0.5,
+     0.55,
+     0.48
     ],
     "soi": [
      0.5,
@@ -2276,7 +2256,7 @@
   ],
   "dang": {
    "title": "Trại bò sữa Đankia năm 1943",
-   "description": "Hai cô bò sữa Đà Lạt lên báo thời xưa. Ảnh: tuần báo Indochine, Hum@zur (phạm vi công cộng).",
+   "description": "Hai cô bò sữa Đà Lạt lên báo thời xưa. Ảnh: tuần báo Indochine, Hum@zur (phạm vi công cộng). Có tranh minh hoạ.",
    "hashtags": [
     "#DaLat",
     "#DaLatXua",
@@ -2322,58 +2302,48 @@
    },
    {
     "loi": "Một mẻ bắt đầu từ đúng một con vi trùng, nuôi vài giờ là sinh sôi đầy chai.",
-    "anh": "vien_pasteur_1942_humazur_29743",
+    "anh": "story_pasteur_ong_thuoc",
     "vung": [
-     0,
+     0.1,
      0.5,
-     0.55,
-     0.35
+     0.6,
+     0.48
     ],
     "soi": [
-     0.5,
-     0.5
+     0.4,
+     0.6
     ]
    },
    {
     "loi": "Ống thuốc bằng thủy tinh trong, hễ có vết nứt là loại liền.",
-    "anh": "vien_pasteur_1942_humazur_29743",
+    "anh": "story_pasteur_ong_thuoc",
     "vung": [
-     0.35,
+     0.45,
+     0.15,
      0.55,
-     0.5,
-     0.28
+     0.6
     ],
     "soi": [
-     0.5,
-     0.5
+     0.4,
+     0.4
     ]
    },
    {
     "loi": "Áo blouse cũng vậy: vải màu dính dơ khó thấy, vải trắng thì lộ ngay.",
-    "anh": "vien_pasteur_1942_humazur_29743",
-    "vung": [
-     0.55,
-     0.62,
-     0.4,
-     0.25
-    ],
-    "soi": [
-     0.5,
-     0.5
-    ]
+    "anh": "story_pasteur_ao_blouse"
    },
    {
     "loi": "Dơ một chấm cũng thay. Báo viết: nghề này không chấp nhận nghi ngờ.",
-    "anh": "vien_pasteur_1942_humazur_29743",
+    "anh": "story_pasteur_ao_blouse",
     "vung": [
-     0.2,
-     0.38,
-     0.8,
-     0.3
+     0.18,
+     0.5,
+     0.35,
+     0.38
     ],
     "soi": [
-     0.6,
-     0.5
+     0.5,
+     0.7
     ]
    },
    {
@@ -2416,7 +2386,7 @@
   ],
   "dang": {
    "title": "Viện Pasteur Đà Lạt năm 1942 làm gì bên trong?",
-   "description": "Chuyện vắc xin và chiếc áo blouse trắng. Ảnh: tuần báo Indochine, Hum@zur (phạm vi công cộng); Trần Huy Phương (CC BY-SA 3.0).",
+   "description": "Chuyện vắc xin và chiếc áo blouse trắng. Ảnh: tuần báo Indochine, Hum@zur (phạm vi công cộng); Trần Huy Phương (CC BY-SA 3.0). Có tranh minh hoạ.",
    "hashtags": [
     "#DaLat",
     "#DaLatXua",
@@ -3240,59 +3210,43 @@
    },
    {
     "loi": "Đầu tiên, một con chim cu đáp xuống gần ông, tỉnh bơ.",
-    "anh": "couvent_des_oiseaux_1941_doan_bao",
+    "anh": "story_ba_con_chim",
     "vung": [
-     0,
-     0.2,
-     1,
-     0.32
+     0.1,
+     0.62,
+     0.45,
+     0.38
     ],
     "soi": [
-     0.5,
+     0.4,
      0.5
     ]
    },
    {
     "loi": "Rồi con vàng anh đậu cành thông, hót tặng hai nốt như tiếng sáo.",
-    "anh": "couvent_des_oiseaux_1942_humazur_29789_toan_canh",
+    "anh": "story_ba_con_chim",
     "vung": [
-     0,
-     0,
-     0.6,
-     0.5
+     0.52,
+     0.15,
+     0.48,
+     0.48
     ],
     "soi": [
-     0.4,
+     0.5,
      0.5
     ]
    },
    {
     "loi": "Cuối cùng là chú chim xanh thật đẹp, lượn ngang đầu rồi biến vô rừng.",
-    "anh": "couvent_des_oiseaux_1941_doan_bao",
-    "vung": [
-     0,
-     0.55,
-     1,
-     0.45
-    ],
+    "anh": "story_ba_con_chim",
     "soi": [
-     0.5,
-     0.5
+     0.58,
+     0.25
     ]
    },
    {
     "loi": "Được đón ba lần, ông bớt nhát, mới dám bấm chuông.",
-    "anh": "couvent_des_oiseaux_1942_humazur_29789_toan_canh",
-    "vung": [
-     0.4,
-     0.35,
-     0.45,
-     0.35
-    ],
-    "soi": [
-     0.5,
-     0.5
-    ]
+    "anh": "story_ong_khach_bam_chuong"
    },
    {
     "loi": "Ông còn kể trên trán tòa nhà có bầy bồ câu đá đang bay.",
@@ -3358,7 +3312,7 @@
   ],
   "dang": {
    "title": "Trường Couvent des Oiseaux và ba con chim đón khách",
-   "description": "Chuyện kể của một nhà báo năm 1941. Ảnh: tuần báo Indochine, Hum@zur (phạm vi công cộng).",
+   "description": "Chuyện kể của một nhà báo năm 1941. Ảnh: tuần báo Indochine, Hum@zur (phạm vi công cộng). Có tranh minh hoạ.",
    "hashtags": [
     "#DaLat",
     "#DaLatXua",
@@ -3898,16 +3852,10 @@
     ]
    },
    {
-    "loi": "Gần tới cây cầu, ông khựng lại: có cọp, nằm chắn ngay đầu bên kia.",
-    "anh": "xua_duong_phan_rang_dran_1900_duong_dong_me",
-    "vung": [
-     0.25,
-     0.25,
-     0.5,
-     0.4
-    ],
+    "loi": "Gần tới cây cầu, ông khựng lại: có cọp, chắn ngay đầu bên kia.",
+    "anh": "story_tuong_cop_tren_cau",
     "soi": [
-     0.5,
+     0.35,
      0.5
     ]
    },
@@ -3927,34 +3875,38 @@
    },
    {
     "loi": "Hai ông núp sau đống đá, thấy sọc vằn trên cái bụng trắng.",
-    "anh": "xua_duong_phan_rang_dran_1900_truc_lan"
+    "anh": "story_tuong_cop_tren_cau",
+    "vung": [
+     0.12,
+     0.33,
+     0.38,
+     0.35
+    ],
+    "soi": [
+     0.45,
+     0.4
+    ]
    },
    {
     "loi": "Một ông vừa nhắm, vừa đếm một… thì bỗng nó đứng thẳng dậy.",
-    "anh": "xua_duong_phan_rang_dran_1900_duong_dong_me",
+    "anh": "story_nguoi_nghi_tren_cau",
     "vung": [
-     0.1,
-     0.35,
-     0.55,
-     0.6
+     0.14,
+     0.3,
+     0.36,
+     0.38
     ],
     "soi": [
-     0.6,
+     0.4,
      0.4
     ]
    },
    {
     "loi": "Hóa ra là một ông người Thượng nghỉ chân, áo trắng, trước mặt để cái gùi có sọc.",
-    "anh": "xua_duong_phan_rang_dran_1900_duong_dong_me",
-    "vung": [
-     0.45,
-     0.1,
-     0.5,
-     0.8
-    ],
+    "anh": "story_nguoi_nghi_tren_cau",
     "soi": [
-     0.3,
-     0.4
+     0.4,
+     0.5
     ]
    },
    {
@@ -3982,7 +3934,7 @@
   ],
   "dang": {
    "title": "Tưởng con cọp nằm trên cầu, ai dè…",
-   "description": "Chuyện bác sĩ Tardif tự kể; ảnh: sách của bác sĩ Étienne Tardif (1902), Hum@zur (phạm vi công cộng).",
+   "description": "Chuyện bác sĩ Tardif tự kể; ảnh: sách của bác sĩ Étienne Tardif (1902), Hum@zur (phạm vi công cộng). Có tranh minh hoạ.",
    "hashtags": [
     "#DaLat",
     "#DaLatXua",
@@ -4160,7 +4112,17 @@
    },
    {
     "loi": "Ngó vô bình nước thì thấy đóng đá, nhiệt kế chỉ âm ba độ.",
-    "anh": "xua_tram_dankia_1900_nam_dinh"
+    "anh": "story_binh_nuoc_dong_da",
+    "vung": [
+     0.1,
+     0.3,
+     0.37,
+     0.65
+    ],
+    "soi": [
+     0.5,
+     0.5
+    ]
    },
    {
     "loi": "Bác sĩ Tardif ghi chuyện đó vô sách, rồi dặn cách cất nhà cho ấm.",
@@ -4178,26 +4140,26 @@
    },
    {
     "loi": "Nhà phải có lò sưởi, cửa sổ nhỏ vừa thôi, gắn kính hai lớp càng tốt.",
-    "anh": "xua_tram_dankia_1900_nam_dinh",
+    "anh": "story_dap_men_lo_suoi",
     "vung": [
-     0.35,
-     0.35,
-     0.65,
-     0.6
+     0.66,
+     0.1,
+     0.32,
+     0.78
     ],
     "soi": [
-     0.4,
+     0.5,
      0.5
     ]
    },
    {
     "loi": "Củi khỏi lo, rừng gần Đà Lạt sẵn sồi với thông.",
-    "anh": "xua_tram_dankia_1900_song_dankia",
+    "anh": "story_dap_men_lo_suoi",
     "vung": [
-     0.45,
-     0,
      0.55,
-     0.75
+     0.55,
+     0.42,
+     0.4
     ],
     "soi": [
      0.5,
@@ -4206,12 +4168,12 @@
    },
    {
     "loi": "Ngủ thì đắp ba bốn cái mền, nhất là từ tháng 11 tới tháng 3.",
-    "anh": "xua_tram_dankia_1900_nam_dinh",
+    "anh": "story_dap_men_lo_suoi",
     "vung": [
      0,
-     0.45,
-     0.8,
-     0.55
+     0.35,
+     0.48,
+     0.6
     ],
     "soi": [
      0.5,
@@ -4269,7 +4231,7 @@
   ],
   "dang": {
    "title": "Có năm cao nguyên Lang Biang lạnh tới âm 3 độ",
-   "description": "Ghi chép năm 1899 của bác sĩ Tardif; ảnh: sách của bác sĩ Étienne Tardif (1902), Hum@zur (phạm vi công cộng).",
+   "description": "Ghi chép năm 1899 của bác sĩ Tardif; ảnh: sách của bác sĩ Étienne Tardif (1902), Hum@zur (phạm vi công cộng). Có tranh minh hoạ.",
    "hashtags": [
     "#DaLat",
     "#DaLatXua",

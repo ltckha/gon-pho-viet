@@ -2935,59 +2935,53 @@
    },
    {
     "tu": "Tháng 10 năm trước, cả",
-    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_xua_tram_dankia_1943_humazur_30040_1.webp",
-    "vung": [
-     0.4,
-     0.2,
-     0.6,
-     0.7
-    ],
+    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_story_bo_sua_vat_sua.webp",
+    "vung": null,
     "soi": {
      "x": 0.5,
      "y": 0.5
-    }
+    },
+    "minh_hoa": true
    },
    {
     "tu": "Tới tháng 7 năm sau,",
-    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_xua_tram_dankia_1943_humazur_30040_2.webp",
+    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_story_bo_sua_vat_sua.webp",
     "vung": [
-     0.4,
-     0.15,
-     0.6,
-     0.8
+     0.32,
+     0.32,
+     0.5,
+     0.6
     ],
     "soi": {
      "x": 0.5,
      "y": 0.5
-    }
+    },
+    "minh_hoa": true
    },
    {
     "tu": "Báo nói nhờ cho ăn",
-    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_xua_tram_dankia_1943_humazur_30040_1.webp",
-    "vung": [
-     0.35,
-     0.5,
-     0.65,
-     0.5
-    ],
+    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_story_bo_sua_an_co.webp",
+    "vung": null,
     "soi": {
-     "x": 0.4,
+     "x": 0.5,
      "y": 0.5
-    }
+    },
+    "minh_hoa": true
    },
    {
     "tu": "Nhiều chỗ còn nấu chín",
-    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_xua_tram_dankia_1943_humazur_30040_2.webp",
+    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_story_bo_sua_an_co.webp",
     "vung": [
-     0,
-     0,
-     1,
-     0.5
+     0.12,
+     0.5,
+     0.55,
+     0.48
     ],
     "soi": {
      "x": 0.5,
      "y": 0.5
-    }
+    },
+    "minh_hoa": true
    },
    {
     "tu": "Trời mát cũng giúp: dưới",
@@ -3024,7 +3018,7 @@
   ],
   "dang": {
    "title": "Trại bò sữa Đankia năm 1943",
-   "description": "Hai cô bò sữa Đà Lạt lên báo thời xưa. Ảnh: tuần báo Indochine, Hum@zur (phạm vi công cộng).",
+   "description": "Hai cô bò sữa Đà Lạt lên báo thời xưa. Ảnh: tuần báo Indochine, Hum@zur (phạm vi công cộng). Có tranh minh hoạ.",
    "hashtags": [
     "#DaLat",
     "#DaLatXua",
@@ -3046,6 +3040,22 @@
     "tac_gia": "Tuần báo Indochine số 163 (14/10/1943), không ghi người chụp",
     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30040"
+   },
+   {
+    "tep": "ban_do_da_lat/chuyen_xua/anh/photo_story_bo_sua_vat_sua.webp",
+    "nam": "2027 (tranh minh hoạ)",
+    "tac_gia": "Tranh minh hoạ do máy vẽ (Spark, đợt 97), không phải ảnh chụp",
+    "giay_phep": "Tranh minh hoạ của kênh",
+    "trang": "https://dalat.yenleather.com",
+    "minh_hoa": true
+   },
+   {
+    "tep": "ban_do_da_lat/chuyen_xua/anh/photo_story_bo_sua_an_co.webp",
+    "nam": "2027 (tranh minh hoạ)",
+    "tac_gia": "Tranh minh hoạ do máy vẽ (Spark, đợt 97), không phải ảnh chụp",
+    "giay_phep": "Tranh minh hoạ của kênh",
+    "trang": "https://dalat.yenleather.com",
+    "minh_hoa": true
    }
   ],
   "ngay_kiem": "2027-01-01"
@@ -3096,59 +3106,58 @@
    },
    {
     "tu": "Một mẻ bắt đầu từ",
-    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_vien_pasteur_1942_humazur_29743.webp",
+    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_story_pasteur_ong_thuoc.webp",
     "vung": [
-     0,
+     0.1,
      0.5,
-     0.55,
-     0.35
+     0.6,
+     0.48
     ],
     "soi": {
-     "x": 0.5,
-     "y": 0.5
-    }
+     "x": 0.4,
+     "y": 0.6
+    },
+    "minh_hoa": true
    },
    {
     "tu": "Ống thuốc bằng thủy tinh",
-    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_vien_pasteur_1942_humazur_29743.webp",
+    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_story_pasteur_ong_thuoc.webp",
     "vung": [
-     0.35,
+     0.45,
+     0.15,
      0.55,
-     0.5,
-     0.28
+     0.6
     ],
     "soi": {
-     "x": 0.5,
-     "y": 0.5
-    }
+     "x": 0.4,
+     "y": 0.4
+    },
+    "minh_hoa": true
    },
    {
     "tu": "Áo blouse cũng vậy: vải",
-    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_vien_pasteur_1942_humazur_29743.webp",
-    "vung": [
-     0.55,
-     0.62,
-     0.4,
-     0.25
-    ],
+    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_story_pasteur_ao_blouse.webp",
+    "vung": null,
     "soi": {
      "x": 0.5,
      "y": 0.5
-    }
+    },
+    "minh_hoa": true
    },
    {
     "tu": "Dơ một chấm cũng thay.",
-    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_vien_pasteur_1942_humazur_29743.webp",
+    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_story_pasteur_ao_blouse.webp",
     "vung": [
-     0.2,
-     0.38,
-     0.8,
-     0.3
+     0.18,
+     0.5,
+     0.35,
+     0.38
     ],
     "soi": {
-     "x": 0.6,
-     "y": 0.5
-    }
+     "x": 0.5,
+     "y": 0.7
+    },
+    "minh_hoa": true
    },
    {
     "tu": "Còn chọn Đà Lạt vì",
@@ -3198,7 +3207,7 @@
   ],
   "dang": {
    "title": "Viện Pasteur Đà Lạt năm 1942 làm gì bên trong?",
-   "description": "Chuyện vắc xin và chiếc áo blouse trắng. Ảnh: tuần báo Indochine, Hum@zur (phạm vi công cộng); Trần Huy Phương (CC BY-SA 3.0).",
+   "description": "Chuyện vắc xin và chiếc áo blouse trắng. Ảnh: tuần báo Indochine, Hum@zur (phạm vi công cộng); Trần Huy Phương (CC BY-SA 3.0). Có tranh minh hoạ.",
    "hashtags": [
     "#DaLat",
     "#DaLatXua",
@@ -3213,6 +3222,22 @@
     "tac_gia": "Tuần báo Indochine số 99 (23/7/1942), không ghi người chụp",
     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29743"
+   },
+   {
+    "tep": "ban_do_da_lat/chuyen_xua/anh/photo_story_pasteur_ong_thuoc.webp",
+    "nam": "2027 (tranh minh hoạ)",
+    "tac_gia": "Tranh minh hoạ do máy vẽ (Spark, đợt 97), không phải ảnh chụp",
+    "giay_phep": "Tranh minh hoạ của kênh",
+    "trang": "https://dalat.yenleather.com",
+    "minh_hoa": true
+   },
+   {
+    "tep": "ban_do_da_lat/chuyen_xua/anh/photo_story_pasteur_ao_blouse.webp",
+    "nam": "2027 (tranh minh hoạ)",
+    "tac_gia": "Tranh minh hoạ do máy vẽ (Spark, đợt 97), không phải ảnh chụp",
+    "giay_phep": "Tranh minh hoạ của kênh",
+    "trang": "https://dalat.yenleather.com",
+    "minh_hoa": true
    },
    {
     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_vien_pasteur_2012_vien_pasteur_phuong_huy_1.webp",
@@ -4311,59 +4336,53 @@
    },
    {
     "tu": "Đầu tiên, một con chim",
-    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_couvent_des_oiseaux_1941_doan_bao.webp",
+    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_story_ba_con_chim.webp",
     "vung": [
-     0,
-     0.2,
-     1,
-     0.32
-    ],
-    "soi": {
-     "x": 0.5,
-     "y": 0.5
-    }
-   },
-   {
-    "tu": "Rồi con vàng anh đậu",
-    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_couvent_des_oiseaux_1942_humazur_29789_toan_canh.webp",
-    "vung": [
-     0,
-     0,
-     0.6,
-     0.5
+     0.1,
+     0.62,
+     0.45,
+     0.38
     ],
     "soi": {
      "x": 0.4,
      "y": 0.5
-    }
+    },
+    "minh_hoa": true
+   },
+   {
+    "tu": "Rồi con vàng anh đậu",
+    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_story_ba_con_chim.webp",
+    "vung": [
+     0.52,
+     0.15,
+     0.48,
+     0.48
+    ],
+    "soi": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "minh_hoa": true
    },
    {
     "tu": "Cuối cùng là chú chim",
-    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_couvent_des_oiseaux_1941_doan_bao.webp",
-    "vung": [
-     0,
-     0.55,
-     1,
-     0.45
-    ],
+    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_story_ba_con_chim.webp",
+    "vung": null,
     "soi": {
-     "x": 0.5,
-     "y": 0.5
-    }
+     "x": 0.58,
+     "y": 0.25
+    },
+    "minh_hoa": true
    },
    {
     "tu": "Được đón ba lần, ông",
-    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_couvent_des_oiseaux_1942_humazur_29789_toan_canh.webp",
-    "vung": [
-     0.4,
-     0.35,
-     0.45,
-     0.35
-    ],
+    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_story_ong_khach_bam_chuong.webp",
+    "vung": null,
     "soi": {
      "x": 0.5,
      "y": 0.5
-    }
+    },
+    "minh_hoa": true
    },
    {
     "tu": "Ông còn kể trên trán",
@@ -4432,7 +4451,7 @@
   ],
   "dang": {
    "title": "Trường Couvent des Oiseaux và ba con chim đón khách",
-   "description": "Chuyện kể của một nhà báo năm 1941. Ảnh: tuần báo Indochine, Hum@zur (phạm vi công cộng).",
+   "description": "Chuyện kể của một nhà báo năm 1941. Ảnh: tuần báo Indochine, Hum@zur (phạm vi công cộng). Có tranh minh hoạ.",
    "hashtags": [
     "#DaLat",
     "#DaLatXua",
@@ -4454,6 +4473,22 @@
     "tac_gia": "Tuần báo Indochine số 28 (13/3/1941), bài của Paul Munier",
     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/29570"
+   },
+   {
+    "tep": "ban_do_da_lat/chuyen_xua/anh/photo_story_ba_con_chim.webp",
+    "nam": "2027 (tranh minh hoạ)",
+    "tac_gia": "Tranh minh hoạ do máy vẽ (Spark, đợt 97), không phải ảnh chụp",
+    "giay_phep": "Tranh minh hoạ của kênh",
+    "trang": "https://dalat.yenleather.com",
+    "minh_hoa": true
+   },
+   {
+    "tep": "ban_do_da_lat/chuyen_xua/anh/photo_story_ong_khach_bam_chuong.webp",
+    "nam": "2027 (tranh minh hoạ)",
+    "tac_gia": "Tranh minh hoạ do máy vẽ (Spark, đợt 97), không phải ảnh chụp",
+    "giay_phep": "Tranh minh hoạ của kênh",
+    "trang": "https://dalat.yenleather.com",
+    "minh_hoa": true
    }
   ],
   "ngay_kiem": "2027-01-01"
@@ -5175,7 +5210,7 @@
   "id": "con_cop_tren_cau",
   "noi": "xua_duong_phan_rang_dran",
   "mo": "Con cọp nằm trên cầu",
-  "bai": "Khúc đường vắng này gần Đồng Mé, dưới Phan Rang, chụp khoảng năm 1900. Một chiều tháng 3, bác sĩ Tardif cưỡi ngựa một mình, súng để lại phía sau. Gần tới cây cầu, ông khựng lại: có cọp, nằm chắn ngay đầu bên kia. Ông quay lại nhà người quen gần đó, ông này xách cây súng bắn voi đi liền. Hai ông núp sau đống đá, thấy sọc vằn trên cái bụng trắng. Một ông vừa nhắm, vừa đếm một… thì bỗng nó đứng thẳng dậy. Hóa ra là một ông người Thượng nghỉ chân, áo trắng, trước mặt để cái gùi có sọc. May mà chưa ai bóp cò. Cả ba người chắc nhớ buổi chiều đó suốt đời. Bạn từng nhìn nhầm thứ gì mà hết hồn chưa?",
+  "bai": "Khúc đường vắng này gần Đồng Mé, dưới Phan Rang, chụp khoảng năm 1900. Một chiều tháng 3, bác sĩ Tardif cưỡi ngựa một mình, súng để lại phía sau. Gần tới cây cầu, ông khựng lại: có cọp, chắn ngay đầu bên kia. Ông quay lại nhà người quen gần đó, ông này xách cây súng bắn voi đi liền. Hai ông núp sau đống đá, thấy sọc vằn trên cái bụng trắng. Một ông vừa nhắm, vừa đếm một… thì bỗng nó đứng thẳng dậy. Hóa ra là một ông người Thượng nghỉ chân, áo trắng, trước mặt để cái gùi có sọc. May mà chưa ai bóp cò. Cả ba người chắc nhớ buổi chiều đó suốt đời. Bạn từng nhìn nhầm thứ gì mà hết hồn chưa?",
   "hoi": "Bạn từng nhìn nhầm thứ gì mà hết hồn chưa?",
   "phan": [
    {
@@ -5203,17 +5238,13 @@
    },
    {
     "tu": "Gần tới cây cầu, ông",
-    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_xua_duong_phan_rang_dran_1900_duong_dong_me.webp",
-    "vung": [
-     0.25,
-     0.25,
-     0.5,
-     0.4
-    ],
+    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_story_tuong_cop_tren_cau.webp",
+    "vung": null,
     "soi": {
-     "x": 0.5,
+     "x": 0.35,
      "y": 0.5
-    }
+    },
+    "minh_hoa": true
    },
    {
     "tu": "Ông quay lại nhà người",
@@ -5231,40 +5262,43 @@
    },
    {
     "tu": "Hai ông núp sau đống",
-    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_xua_duong_phan_rang_dran_1900_truc_lan.webp",
-    "vung": null,
+    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_story_tuong_cop_tren_cau.webp",
+    "vung": [
+     0.12,
+     0.33,
+     0.38,
+     0.35
+    ],
     "soi": {
-     "x": 0.5,
-     "y": 0.5
-    }
+     "x": 0.45,
+     "y": 0.4
+    },
+    "minh_hoa": true
    },
    {
     "tu": "Một ông vừa nhắm, vừa",
-    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_xua_duong_phan_rang_dran_1900_duong_dong_me.webp",
+    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_story_nguoi_nghi_tren_cau.webp",
     "vung": [
-     0.1,
-     0.35,
-     0.55,
-     0.6
+     0.14,
+     0.3,
+     0.36,
+     0.38
     ],
     "soi": {
-     "x": 0.6,
+     "x": 0.4,
      "y": 0.4
-    }
+    },
+    "minh_hoa": true
    },
    {
     "tu": "Hóa ra là một ông",
-    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_xua_duong_phan_rang_dran_1900_duong_dong_me.webp",
-    "vung": [
-     0.45,
-     0.1,
-     0.5,
-     0.8
-    ],
+    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_story_nguoi_nghi_tren_cau.webp",
+    "vung": null,
     "soi": {
-     "x": 0.3,
-     "y": 0.4
-    }
+     "x": 0.4,
+     "y": 0.5
+    },
+    "minh_hoa": true
    },
    {
     "tu": "May mà chưa ai bóp",
@@ -5299,7 +5333,7 @@
   ],
   "dang": {
    "title": "Tưởng con cọp nằm trên cầu, ai dè…",
-   "description": "Chuyện bác sĩ Tardif tự kể; ảnh: sách của bác sĩ Étienne Tardif (1902), Hum@zur (phạm vi công cộng).",
+   "description": "Chuyện bác sĩ Tardif tự kể; ảnh: sách của bác sĩ Étienne Tardif (1902), Hum@zur (phạm vi công cộng). Có tranh minh hoạ.",
    "hashtags": [
     "#DaLat",
     "#DaLatXua",
@@ -5316,11 +5350,20 @@
     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30332"
    },
    {
-    "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_duong_phan_rang_dran_1900_truc_lan.webp",
-    "nam": "1899–1900",
-    "tac_gia": "Sách 'Un sanatorium en Annam : La mission du Lang-Bian' của bác sĩ Étienne Tardif (in năm 1902), không ghi người chụp",
-    "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
-    "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30332"
+    "tep": "ban_do_da_lat/chuyen_xua/anh/photo_story_tuong_cop_tren_cau.webp",
+    "nam": "2027 (tranh minh hoạ)",
+    "tac_gia": "Tranh minh hoạ do máy vẽ (Spark, đợt 97), không phải ảnh chụp",
+    "giay_phep": "Tranh minh hoạ của kênh",
+    "trang": "https://dalat.yenleather.com",
+    "minh_hoa": true
+   },
+   {
+    "tep": "ban_do_da_lat/chuyen_xua/anh/photo_story_nguoi_nghi_tren_cau.webp",
+    "nam": "2027 (tranh minh hoạ)",
+    "tac_gia": "Tranh minh hoạ do máy vẽ (Spark, đợt 97), không phải ảnh chụp",
+    "giay_phep": "Tranh minh hoạ của kênh",
+    "trang": "https://dalat.yenleather.com",
+    "minh_hoa": true
    },
    {
     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_duong_phan_rang_dran_1900_doan_nguoi_rung.webp",
@@ -5546,12 +5589,18 @@
    },
    {
     "tu": "Ngó vô bình nước thì",
-    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_xua_tram_dankia_1900_nam_dinh.webp",
-    "vung": null,
+    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_story_binh_nuoc_dong_da.webp",
+    "vung": [
+     0.1,
+     0.3,
+     0.37,
+     0.65
+    ],
     "soi": {
      "x": 0.5,
      "y": 0.5
-    }
+    },
+    "minh_hoa": true
    },
    {
     "tu": "Bác sĩ Tardif ghi chuyện",
@@ -5569,45 +5618,48 @@
    },
    {
     "tu": "Nhà phải có lò sưởi,",
-    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_xua_tram_dankia_1900_nam_dinh.webp",
+    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_story_dap_men_lo_suoi.webp",
     "vung": [
-     0.35,
-     0.35,
-     0.65,
-     0.6
+     0.66,
+     0.1,
+     0.32,
+     0.78
     ],
     "soi": {
-     "x": 0.4,
+     "x": 0.5,
      "y": 0.5
-    }
+    },
+    "minh_hoa": true
    },
    {
     "tu": "Củi khỏi lo, rừng gần",
-    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_xua_tram_dankia_1900_song_dankia.webp",
+    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_story_dap_men_lo_suoi.webp",
     "vung": [
-     0.45,
-     0,
      0.55,
-     0.75
+     0.55,
+     0.42,
+     0.4
     ],
     "soi": {
      "x": 0.5,
      "y": 0.5
-    }
+    },
+    "minh_hoa": true
    },
    {
     "tu": "Ngủ thì đắp ba bốn",
-    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_xua_tram_dankia_1900_nam_dinh.webp",
+    "hinh": "ban_do_da_lat/chuyen_xua/anh/photo_story_dap_men_lo_suoi.webp",
     "vung": [
      0,
-     0.45,
-     0.8,
-     0.55
+     0.35,
+     0.48,
+     0.6
     ],
     "soi": {
      "x": 0.5,
      "y": 0.5
-    }
+    },
+    "minh_hoa": true
    },
    {
     "tu": "Bù lại, một trưa tháng",
@@ -5663,7 +5715,7 @@
   ],
   "dang": {
    "title": "Có năm cao nguyên Lang Biang lạnh tới âm 3 độ",
-   "description": "Ghi chép năm 1899 của bác sĩ Tardif; ảnh: sách của bác sĩ Étienne Tardif (1902), Hum@zur (phạm vi công cộng).",
+   "description": "Ghi chép năm 1899 của bác sĩ Tardif; ảnh: sách của bác sĩ Étienne Tardif (1902), Hum@zur (phạm vi công cộng). Có tranh minh hoạ.",
    "hashtags": [
     "#DaLat",
     "#DaLatXua",
@@ -5680,11 +5732,27 @@
     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30332"
    },
    {
+    "tep": "ban_do_da_lat/chuyen_xua/anh/photo_story_binh_nuoc_dong_da.webp",
+    "nam": "2027 (tranh minh hoạ)",
+    "tac_gia": "Tranh minh hoạ do máy vẽ (Spark, đợt 97), không phải ảnh chụp",
+    "giay_phep": "Tranh minh hoạ của kênh",
+    "trang": "https://dalat.yenleather.com",
+    "minh_hoa": true
+   },
+   {
     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_xua_tram_dankia_1900_nam_dinh.webp",
     "nam": "1899–1900",
     "tac_gia": "Sách 'Un sanatorium en Annam : La mission du Lang-Bian' của bác sĩ Étienne Tardif (in năm 1902), không ghi người chụp",
     "giay_phep": "Domaine public (Hum@zur, Université Côte d'Azur)",
     "trang": "https://humazur.univ-cotedazur.fr/s/humazur/item/30332"
+   },
+   {
+    "tep": "ban_do_da_lat/chuyen_xua/anh/photo_story_dap_men_lo_suoi.webp",
+    "nam": "2027 (tranh minh hoạ)",
+    "tac_gia": "Tranh minh hoạ do máy vẽ (Spark, đợt 97), không phải ảnh chụp",
+    "giay_phep": "Tranh minh hoạ của kênh",
+    "trang": "https://dalat.yenleather.com",
+    "minh_hoa": true
    }
   ],
   "ngay_kiem": "2027-01-01"

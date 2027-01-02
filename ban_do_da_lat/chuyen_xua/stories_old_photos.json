@@ -3522,6 +3522,34 @@
      "co": "1280×960",
      "loai": "anh",
      "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_story_pasteur_ong_thuoc.webp",
+     "nam": "2027 (tranh minh hoạ)",
+     "nam_so": "2027",
+     "thay_gi": "Tranh minh hoạ (không phải ảnh chụp): Bàn phòng thí nghiệm bên cửa sổ nhìn ra rừng thông, bàn tay đeo găng giơ một ống thuốc thuỷ tinh lên soi.",
+     "goc_chup": "",
+     "giay_phep": "Tranh minh hoạ của kênh",
+     "trang": "https://dalat.yenleather.com",
+     "tac_gia": "Tranh minh hoạ do máy vẽ (Spark, đợt 97), không phải ảnh chụp",
+     "co": "1800×1200",
+     "loai": "tranh",
+     "khong_ro_cho": false,
+     "chi_video": true
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_story_pasteur_ao_blouse.webp",
+     "nam": "2027 (tranh minh hoạ)",
+     "nam_so": "2027",
+     "thay_gi": "Tranh minh hoạ (không phải ảnh chụp): Áo blouse trắng treo trên móc gỗ, gần gấu áo có một chấm bẩn nhỏ.",
+     "goc_chup": "",
+     "giay_phep": "Tranh minh hoạ của kênh",
+     "trang": "https://dalat.yenleather.com",
+     "tac_gia": "Tranh minh hoạ do máy vẽ (Spark, đợt 97), không phải ảnh chụp",
+     "co": "1800×1200",
+     "loai": "tranh",
+     "khong_ro_cho": false,
+     "chi_video": true
     }
    ],
    "slug_pho": "vien-pasteur"
@@ -11216,6 +11244,34 @@
      "co": "932×1280",
      "loai": "anh",
      "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_story_ba_con_chim.webp",
+     "nam": "2027 (tranh minh hoạ)",
+     "nam_so": "2027",
+     "thay_gi": "Tranh minh hoạ (không phải ảnh chụp): Sân vườn rừng thông có chim cu dưới đất, vàng anh trên cành, chim xanh bay ngang, xa xa là toà nhà trắng.",
+     "goc_chup": "",
+     "giay_phep": "Tranh minh hoạ của kênh",
+     "trang": "https://dalat.yenleather.com",
+     "tac_gia": "Tranh minh hoạ do máy vẽ (Spark, đợt 97), không phải ảnh chụp",
+     "co": "1800×1200",
+     "loai": "tranh",
+     "khong_ro_cho": false,
+     "chi_video": true
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_story_ong_khach_bam_chuong.webp",
+     "nam": "2027 (tranh minh hoạ)",
+     "nam_so": "2027",
+     "thay_gi": "Tranh minh hoạ (không phải ảnh chụp): Ông khách đội mũ đứng bấm chuông trước cửa gỗ lớn, mấy con chim bay trên trời.",
+     "goc_chup": "",
+     "giay_phep": "Tranh minh hoạ của kênh",
+     "trang": "https://dalat.yenleather.com",
+     "tac_gia": "Tranh minh hoạ do máy vẽ (Spark, đợt 97), không phải ảnh chụp",
+     "co": "1800×1200",
+     "loai": "tranh",
+     "khong_ro_cho": false,
+     "chi_video": true
     }
    ],
    "loai": "chuyen_xua",
@@ -22276,6 +22332,34 @@
      "co": "960×600",
      "loai": "anh",
      "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_story_tuong_cop_tren_cau.webp",
+     "nam": "2027 (tranh minh hoạ)",
+     "nam_so": "2027",
+     "thay_gi": "Tranh minh hoạ (không phải ảnh chụp): Chiều nhá nhem, người cưỡi ngựa đứng trước cây cầu gỗ, bên kia thấp thoáng bóng sọc vằn như con cọp.",
+     "goc_chup": "",
+     "giay_phep": "Tranh minh hoạ của kênh",
+     "trang": "https://dalat.yenleather.com",
+     "tac_gia": "Tranh minh hoạ do máy vẽ (Spark, đợt 97), không phải ảnh chụp",
+     "co": "1800×1200",
+     "loai": "tranh",
+     "khong_ro_cho": false,
+     "chi_video": true
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_story_nguoi_nghi_tren_cau.webp",
+     "nam": "2027 (tranh minh hoạ)",
+     "nam_so": "2027",
+     "thay_gi": "Tranh minh hoạ (không phải ảnh chụp): Cùng cây cầu đó, bên kia là một người đàn ông áo trắng đứng vẫy tay, cạnh chân có cái gùi.",
+     "goc_chup": "",
+     "giay_phep": "Tranh minh hoạ của kênh",
+     "trang": "https://dalat.yenleather.com",
+     "tac_gia": "Tranh minh hoạ do máy vẽ (Spark, đợt 97), không phải ảnh chụp",
+     "co": "1800×1200",
+     "loai": "tranh",
+     "khong_ro_cho": false,
+     "chi_video": true
     }
    ],
    "loai": "chuyen_xua",
@@ -24100,6 +24184,62 @@
      "co": "2400×1443",
      "loai": "anh",
      "khong_ro_cho": false
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_story_bo_sua_vat_sua.webp",
+     "nam": "2027 (tranh minh hoạ)",
+     "nam_so": "2027",
+     "thay_gi": "Tranh minh hoạ (không phải ảnh chụp): Người vắt sữa ngồi cạnh bò lông sẫm trong chuồng gỗ, ngoài cửa là sương sớm.",
+     "goc_chup": "",
+     "giay_phep": "Tranh minh hoạ của kênh",
+     "trang": "https://dalat.yenleather.com",
+     "tac_gia": "Tranh minh hoạ do máy vẽ (Spark, đợt 97), không phải ảnh chụp",
+     "co": "1800×1200",
+     "loai": "tranh",
+     "khong_ro_cho": false,
+     "chi_video": true
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_story_bo_sua_an_co.webp",
+     "nam": "2027 (tranh minh hoạ)",
+     "nam_so": "2027",
+     "thay_gi": "Tranh minh hoạ (không phải ảnh chụp): Bò trắng đốm nâu ăn cỏ trong máng gỗ, cạnh đó là bắp và khoai lang.",
+     "goc_chup": "",
+     "giay_phep": "Tranh minh hoạ của kênh",
+     "trang": "https://dalat.yenleather.com",
+     "tac_gia": "Tranh minh hoạ do máy vẽ (Spark, đợt 97), không phải ảnh chụp",
+     "co": "1800×1200",
+     "loai": "tranh",
+     "khong_ro_cho": false,
+     "chi_video": true
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_story_binh_nuoc_dong_da.webp",
+     "nam": "2027 (tranh minh hoạ)",
+     "nam_so": "2027",
+     "thay_gi": "Tranh minh hoạ (không phải ảnh chụp): Bình nước đóng đá trên bàn gỗ, nhiệt kế treo trên vách, cửa sổ bám sương giá. Lưu ý: cửa sổ trong tranh vẽ có tuyết, Đà Lạt không có tuyết → không để cửa sổ vào khung hình.",
+     "goc_chup": "",
+     "giay_phep": "Tranh minh hoạ của kênh",
+     "trang": "https://dalat.yenleather.com",
+     "tac_gia": "Tranh minh hoạ do máy vẽ (Spark, đợt 97), không phải ảnh chụp",
+     "co": "1800×1200",
+     "loai": "tranh",
+     "khong_ro_cho": false,
+     "chi_video": true
+    },
+    {
+     "tep": "ban_do_da_lat/chuyen_xua/anh/photo_story_dap_men_lo_suoi.webp",
+     "nam": "2027 (tranh minh hoạ)",
+     "nam_so": "2027",
+     "thay_gi": "Tranh minh hoạ (không phải ảnh chụp): Phòng ngủ nhà gỗ ban đêm: giường đắp nhiều lớp mền, lò sưởi cháy, củi xếp cạnh. Lưu ý: cửa sổ trong tranh vẽ có tuyết, Đà Lạt không có tuyết → không để cửa sổ vào khung hình.",
+     "goc_chup": "",
+     "giay_phep": "Tranh minh hoạ của kênh",
+     "trang": "https://dalat.yenleather.com",
+     "tac_gia": "Tranh minh hoạ do máy vẽ (Spark, đợt 97), không phải ảnh chụp",
+     "co": "1800×1200",
+     "loai": "tranh",
+     "khong_ro_cho": false,
+     "chi_video": true
     }
    ],
    "loai": "chuyen_xua",

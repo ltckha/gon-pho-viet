@@ -24,18 +24,20 @@ def main():
             if cuoi: phan.append({'tu': tu, 'hinh': 'hoi', 'vung': None, 'soi': None}); continue
             a = anh.get(d['anh'])
             if not a: loi('ảnh không thuộc nơi', d['anh']); continue
-            if a['tep'] in bo or a.get('khong_ro_cho') or not re.search(r'public domain|domaine public|công cộng|^PD|CC BY|CC0', a['giay_phep'], re.I): loi('ảnh không được dùng', a['tep'])
+            tranh = a.get('loai') == 'tranh'   # tranh minh hoạ Spark (đợt 97): bỏ qua kiểm năm + giấy phép, ghi minh_hoa để xưởng biết
+            if a['tep'] in bo or a.get('khong_ro_cho') or not tranh and not re.search(r'public domain|domaine public|công cộng|^PD|CC BY|CC0', a['giay_phep'], re.I): loi('ảnh không được dùng', a['tep'])
             w, h = map(int, a['co'].split('×')); v = d.get('vung')
             if v:
                 if not (0 <= v[0] and 0 <= v[1] and v[0] + v[2] <= 1.001 and v[1] + v[3] <= 1.001): loi('vùng ra ngoài', v)
                 if v[2] * w < 540: loi('vùng hẹp', round(v[2] * w), d['loi'])
             if (d['anh'], str(v)) in thay: loi('lặp ảnh + vùng', d['anh'], v)
             thay.add((d['anh'], str(v))); na = max(map(int, NAM.findall(a['nam']) or [0]))
-            if any(int(y) > na for y in NAM.findall(d['loi'])): loi('năm muộn hơn ảnh', d['loi'], a['nam'])
-            if na >= 1975: qua75 = True
+            if not tranh and any(int(y) > na for y in NAM.findall(d['loi'])): loi('năm muộn hơn ảnh', d['loi'], a['nam'])
+            if tranh: pass
+            elif na >= 1975: qua75 = True
             elif qua75: loi('ảnh xưa đứng sau ảnh mới', d['anh'])
             if a not in dung: dung.append(a)
-            phan.append({'tu': tu, 'hinh': a['tep'], 'vung': v, 'soi': dict(zip('xy', d['soi'])) if d.get('soi') else {'x': .5, 'y': .5}})
+            phan.append({'tu': tu, 'hinh': a['tep'], 'vung': v, 'soi': dict(zip('xy', d['soi'])) if d.get('soi') else {'x': .5, 'y': .5}, **({'minh_hoa': True} if tranh else {})})
         n, hoi = dai(bai), c['doan'][-1]['loi']
         if not 600 <= n <= 650: loi('bài dài', n)
         if not 8 <= len(phan) <= 12: loi('số đoạn', len(phan))
@@ -53,7 +55,7 @@ def main():
             if not re.match(r'https?://', s['link']): loi('nguồn thiếu link', s['cau'])
         if len(c['dang']['title']) > 100: loi('tiêu đề dài')
         ra.append({'id': c['id'], 'noi': c['noi'], 'mo': c['mo'], 'bai': bai, 'hoi': hoi, 'phan': phan, 'cach_doc': c['cach_doc'], 'nguon': c['nguon'], 'dang': c['dang'],
-                   'anh': [{k: a[k] for k in ('tep', 'nam', 'tac_gia', 'giay_phep', 'trang')} for a in dung], 'ngay_kiem': c['ngay_kiem']})
+                   'anh': [{k: a[k] for k in ('tep', 'nam', 'tac_gia', 'giay_phep', 'trang')} | ({'minh_hoa': True} if a.get('loai') == 'tranh' else {}) for a in dung], 'ngay_kiem': c['ngay_kiem']})
         print('%-28s %d ký tự · %d đoạn · %d ảnh' % (c['id'], n, len(phan), len(dung)))
     if sai: sys.exit('CHƯA ĐẠT:\n' + '\n'.join(sai))
     json.dump(ra, open(os.path.join(CX, 'photo_stories.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1); print('Ổn', len(ra), 'chuyện')
